@@ -32,60 +32,83 @@ status: validated
 # Print vs. Digital Design Contexts
 
 ## Core Idea
-Print and digital design share foundational principles but operate under entirely different material constraints that govern every production decision. Print uses the CMYK subtractive color model, requires 300 DPI resolution, must account for bleed and trim, cannot be changed after printing, and is consumed in a fixed size by a reader who controls pacing. Digital design uses RGB additive color, works at 72-144 PPI screen resolution, is never truly 'finished' (it can always be updated), is viewed on variable-size viewports, and supports motion, interactivity, and real-time data. Designing without understanding these constraints leads to systematic failures: RGB colors that shift on press, screen designs that are too small to print, print designs with no interactive affordances.
+The same notice can hang on a wall or show on a phone. Paper has one size, is cut, and cannot be changed after printing. A screen page must fit many widths, can be tapped, and can be changed. Colors differ too, since screens mix light and printers mix inks. In both places readers must find what they need.
 
 ## How It's Best Learned
-Take the same content (e.g., a brand one-pager) and design it as both a print PDF (300 DPI, CMYK, with bleed) and a digital landing page (RGB, fluid grid, with hover states). Document every decision that differs between the two and why the constraint caused the divergence.
+Work alone or with any partner. You need paper, a small slip, colored pencils, a ruler and scissors.
+
+1. Choose a notice. Write down its four most needed facts.
+2. Draw it for a wall.
+3. Draw it on a slip as small as a phone.
+4. List the differences and give a reason for each.
+5. Work out how wide a photo of 1200 pixels is, printed with 300 per inch.
+6. Color one card to the line and another past it. Cut both a little outside the line.
+
+If you are stuck, ask first how near the reader is.
 
 ## Common Misconceptions
-- Good digital design automatically translates to good print design — the conversion requires explicit rethinking of resolution, color mode, interactivity, and fixed versus fluid layout.
-- Screen resolution is always 72 DPI — modern high-density displays range from 220 to 500 PPI, and design for screens must account for device pixel ratios.
+- “What looks good on screen will look good on paper.” Colors, size and tapping differ, so make a test print.
+- “All prints need 300 pixels per inch.” It is a common target for things held in the hand; a banner seen from far away needs far fewer.
+- “Screens have 72 pixels per inch.” Screens differ, and many are much finer.
+- “Paper is outdated.” It needs no power and can hang where people pass by.
 
 ## Questions
 
 ```yaml
-- question: "A designer creates a vibrant poster in Photoshop using RGB colors, then sends the file directly to a commercial printer without any color conversion. The printed poster comes back noticeably duller. What is the most likely cause?"
+- question: "A photo is 1200 pixels wide. It is printed with 300 pixels per inch. How wide is the print?"
   type: multiple-choice
   options:
-    - "The printer used low-quality ink that cannot reproduce bright colors faithfully"
-    - "RGB colors were converted to CMYK at printing, and CMYK's narrower gamut cannot reproduce the full range of RGB colors"
-    - "The file resolution was too low for the printer to reproduce the colors accurately"
-    - "The designer's monitor was too bright, making colors appear more vivid than they actually were"
+    - "2 inches"
+    - "4 inches"
+    - "12 inches"
+    - "300 inches"
   answer: 1
-  explanation: "RGB is an additive color model for emitted light with a wider gamut than CMYK, which is subtractive (ink absorbs light from paper). Vibrant RGB blues and electric purples are especially prone to shifting when converted to CMYK. The fix is to design print work in CMYK from the start, not convert at the end after all decisions have been made within the wider RGB gamut."
+  explanation: "1200 ÷ 300 = 4. With 150 pixels per inch it would be 8 inches wide, but coarser."
 
-- question: "A design team needs to produce a company report as both a printed booklet and a mobile-responsive website. Why can't they use identical layout files for both?"
+- question: "A blue card shows a thin white line at its edge after cutting. What was forgotten?"
   type: multiple-choice
   options:
-    - "Print and digital design use incompatible font formats that don't translate across media"
-    - "Print designs are static and fixed to a physical size, while digital designs must reflow across variable viewports and support interactivity"
-    - "Color specifications are proprietary to each medium and cannot be reliably translated"
-    - "Accessibility requirements apply only to digital media, not to print"
+    - "a finer photo"
+    - "color past the line"
+    - "a second blue"
+    - "a wider frame of white"
   answer: 1
-  explanation: "The fundamental material difference is permanence and fixed vs. fluid dimensions. A printed booklet is locked to a physical size; a website must respond to screens from phone to widescreen monitor. Digital also introduces interactive states, hover effects, loading behavior, responsive breakpoints, and accessibility concerns — none of which have print analogues. The same visual principles apply, but the production realities demand different files entirely."
+  explanation: "Cuts are often a little off. If the color goes past the line by about 3 millimeters, nobody sees it."
 
-- question: "A design that looks polished and complete on screen will transfer to print with only minor adjustments, since the underlying visual principles are the same."
+- question: "A banner that is seen from far away needs as many pixels per inch as a page in your hand."
   type: true-false
   answer: false
-  explanation: "This is the central misconception the topic addresses. The same visual principles (hierarchy, balance, color relationships) apply to both, but the material constraints differ enough to require explicit rethinking: color mode must shift from RGB to CMYK, resolution must increase from screen to 300 DPI, layout must shift from fluid to fixed with bleed and trim marks, and all interactivity is lost. These are systematic failures, not minor tweaks."
+  explanation: "From far away the eye cannot part the single dots. How near people stand decides how fine it must be."
 
-- question: "Digital design is never truly finished in the way print design is, because it can be updated after publication in response to feedback or analytics."
+- question: "A mistake on a web page can be mended after it is out; on 500 printed sheets it cannot."
   type: true-false
   answer: true
-  explanation: "Print is permanently fixed the moment ink hits paper — errors are locked in. Digital design can be iterated after launch: copy can be rewritten, layouts adjusted, A/B tests run, accessibility issues fixed. This mutability fundamentally changes the design mindset: print rewards front-loaded quality control and perfectionism; digital rewards iteration, progressive enhancement, and designing for states that evolve over time."
+  explanation: "For paper you need a note or a new print. So check it with special care before printing."
 
-- question: "Why must a designer working on a print project start in CMYK rather than designing in RGB and converting at the end?"
+- question: "Why can a glowing green on your screen look duller on paper? What should you do before you order 200 copies?"
   type: short-answer
-  answer: "Designing in RGB means making color decisions within a wider gamut than print can reproduce. When the file is converted to CMYK at the end, colors shift — often dramatically for saturated blues and purples — in ways that couldn't be anticipated during design. Starting in CMYK means every color choice is made within the actual constraints of the output medium, so what you see during design is what will appear on press."
-  explanation: "The deeper principle is that every decision in print design must account for the output medium from the start. Color, resolution, layout dimensions, and bleed all have print-specific requirements that differ fundamentally from screen defaults. Treating print as 'digital plus conversion' produces systematically inferior results."
+  answer: "A screen sends out light, and ink on paper only takes some light away. Some bright screen colors cannot be made with ink. So I look at a test print first."
+  explanation: "If the green matters very much, choose one that also looks right on paper. Ask the print shop which kind of file it wants."
 ```
 
 ## Explainer
 
-You already understand typography, grid systems, and color theory — the tools that structure any visual communication. Print vs. digital design is about understanding that these same tools behave differently depending on the physical medium that delivers them to a viewer. The distinction is not cosmetic; it is structural. Every decision you make — from color selection to font sizing to layout strategy — must account for the constraints of the output medium, or the design will fail in ways that no amount of aesthetic skill can rescue.
+Picture one notice in two places: on a wall and on a phone.
 
-The most immediate difference is **color model**. Print uses **CMYK** (Cyan, Magenta, Yellow, Key/Black), a subtractive system where ink absorbs light from white paper. Screens use **RGB** (Red, Green, Blue), an additive system where pixels emit light. A vivid electric blue that glows on screen may print as a muddy, desaturated version of itself because CMYK's gamut is narrower than RGB's. This is not a minor nuance — it means you must design print work in CMYK from the start and proof colors on press sheets, not monitors. Conversely, designing a website in CMYK and converting to RGB wastes the broader color range screens offer. Think of it this way: your grid and typography knowledge gave you spatial structure; color model awareness gives you material structure.
+A sheet of paper stays the size it is. A window on a screen can be narrow or wide. So the parts of a web page move under one another.
 
-**Resolution** is the second critical constraint. Print requires approximately **300 DPI** (dots per inch) because ink on paper is viewed at arm's length and the eye resolves fine detail. Screen design works at the display's native pixel density, historically 72-96 PPI but now 220-500 PPI on retina and high-density displays. An image that looks sharp on screen at 72 DPI will print as a blurry, pixelated mess. In the other direction, a 300 DPI print file is unnecessarily heavy for web delivery and will slow page loads. Resolution also intersects with your grid knowledge: print grids are fixed at a known physical size (an A4 page, a business card), while digital grids must be **fluid**, reflowing content across viewports from phone screens to ultrawide monitors.
+A photo is made of dots called pixels. They have no fixed size.
 
-The deeper distinction is **permanence versus mutability**. A printed piece is finished the moment ink hits paper — every error is locked in, every design choice is final. This demands rigorous pre-flight checking: bleed areas, trim marks, color proofs, and press tests. Digital design is never truly finished. You can update a website minutes after launch, A/B test variations, and iterate based on analytics. This changes the design mindset: print rewards perfectionism and front-loaded quality control; digital rewards iteration, progressive enhancement, and designing for states that print never encounters — hover effects, loading indicators, responsive breakpoints, and accessibility across screen readers and input devices. Understanding which medium you are designing for shapes not just what you make, but how you think about the entire design process.
+Here is an example. A photo is 1500 pixels wide. Printed at 300 pixels per inch, it is 1500 ÷ 300 = 5 inches wide, and fine. At 100 per inch it is 15 inches wide, and coarser up close. A phone may use 3 dots for each unit of a web page. There the photo fills 500 units. It is the same photo in three sizes.
+
+How fine is fine enough? About 300 per inch is a common target for paper in your hand. A banner seen from far away needs much less.
+
+Machines cut printed paper, and the cuts are a little off. So color goes about 3 millimeters past the line on each side. This extra strip is called bleed. A card 85 millimeters wide needs color 85 + 3 + 3 = 91 millimeters wide.
+
+Color differs too. A screen starts dark and adds red, green and blue light. Paper starts white, and inks take light away. The inks are cyan (a greenish blue), magenta (a pinkish red), yellow and black. Some screen colors cannot be made with them. So look at a test print.
+
+A web page can be mended after it is out. Paper cannot, but it needs no power.
+
+Some questions belong only to screens: tapping, loading, larger letters if the reader wants them, and reading aloud.
+
+Other questions belong to both. Is the date easy to find? Do the headings tell what follows?

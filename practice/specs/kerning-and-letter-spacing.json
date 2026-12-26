@@ -1,0 +1,940 @@
+{
+ "topic": "kerning-and-letter-spacing",
+ "learner": "self",
+ "understand": {
+  "two": "kerning changes the gap between two certain letters; tracking (letter spacing) changes all gaps by the same amount",
+  "white": "letters with slanted or open sides, such as A, V, T, L, leave more white between them than H and I at the same smallest distance; so equal distances do not look equal",
+  "three": "method: look at three letters at a time and compare the white on both sides of the middle one",
+  "sum": "a word of n letters has n − 1 gaps inside; tracking of 2 px makes a word of 8 letters 14 px wider",
+  "study": "in one study with readers about 13 years old, very wide letter spacing raised reading speed, more so for those with dyslexia; in another, wide spacing slowed fast readers over 18; so it helps some and not all",
+  "web": "the web standard wants a page to survive a reader who sets the letter spacing to 0.12 times the type size"
+ },
+ "can": {
+  "white": {
+   "claim": "recognize",
+   "does": "compares the white between two pairs of letters instead of the smallest distance"
+  },
+  "tool": {
+   "claim": "explain",
+   "does": "chooses kerning or tracking, works out widths, weighs two studies"
+  },
+  "slide": {
+   "claim": "produce",
+   "does": "evens out a word by sliding cut letters and can say how"
+  },
+  "far": {
+   "claim": "transfer",
+   "does": "tests letter spacing from a distance instead of believing a rule"
+  }
+ },
+ "errors": {
+  "compares-one-row": {
+   "looks": "compares one row of squares instead of all",
+   "suggests": "the widest or narrowest place draws the eye",
+   "next": "add up the white squares of every row"
+  },
+  "equal-means-looks-equal": {
+   "looks": "takes the same distance for the same look",
+   "suggests": "trusts the ruler",
+   "next": "count the white between the letters, not only the narrowest place"
+  },
+  "counts-letters-not-gaps": {
+   "looks": "takes as many gaps as letters",
+   "suggests": "forgets that the last letter has no neighbor",
+   "next": "draw the word and mark each gap"
+  },
+  "loses-the-factor": {
+   "looks": "reads the factor as pixels or adds it",
+   "suggests": "0.05 looks like a length",
+   "next": "times what?"
+  },
+  "one-tool-for-both": {
+   "looks": "tracks a whole word for one bad pair, or kerns every pair",
+   "suggests": "mixes the two tools",
+   "next": "is one gap wrong, or all?"
+  },
+  "too-large-a-claim": {
+   "looks": "makes a rule for everyone from one test",
+   "suggests": "overlooks who was tested",
+   "next": "who read, and what was measured?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "count-the-white",
+   "can": "white",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "white",
+    "groups": {
+     "a": "in pair 1",
+     "b": "in pair 2",
+     "e": "the same in both"
+    },
+    "items": [
+     {
+      "t": "Pair 1, “HY”:\n⬛⬜⬛⬜⬛⬜⬛\n⬛⬜⬛⬜⬛⬜⬛\n⬛⬛⬛⬜⬜⬛⬜\n⬛⬜⬛⬜⬜⬛⬜\n⬛⬜⬛⬜⬜⬛⬜\nPair 2, “HE”:\n⬛⬜⬛⬜⬛⬛⬛\n⬛⬜⬛⬜⬛⬜⬜\n⬛⬛⬛⬜⬛⬛⬜\n⬛⬜⬛⬜⬛⬜⬜\n⬛⬜⬛⬜⬛⬛⬛\nWhite squares between the letters, from the top row down.\nPair 1: 1, 1, 2, 2, 2\nPair 2: 1, 1, 1, 1, 1",
+      "g": "a",
+      "e": {
+       "b": "compares-one-row",
+       "e": "equal-means-looks-equal"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Pair 1, “YT”:\n⬛⬜⬛⬜⬛⬛⬛\n⬛⬜⬛⬜⬜⬛⬜\n⬜⬛⬜⬜⬜⬛⬜\n⬜⬛⬜⬜⬜⬛⬜\n⬜⬛⬜⬜⬜⬛⬜\nPair 2, “IY”:\n⬛⬜⬛⬜⬛\n⬛⬜⬛⬜⬛\n⬛⬜⬜⬛⬜\n⬛⬜⬜⬛⬜\n⬛⬜⬜⬛⬜\nWhite squares between the letters, from the top row down.\nPair 1: 1, 2, 3, 3, 3\nPair 2: 1, 1, 2, 2, 2",
+      "g": "a",
+      "e": {
+       "b": "compares-one-row",
+       "e": "equal-means-looks-equal"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Pair 1, “YT”:\n⬛⬜⬛⬜⬛⬛⬛\n⬛⬜⬛⬜⬜⬛⬜\n⬜⬛⬜⬜⬜⬛⬜\n⬜⬛⬜⬜⬜⬛⬜\n⬜⬛⬜⬜⬜⬛⬜\nPair 2, “PP”:\n⬛⬛⬛⬜⬛⬛⬛\n⬛⬜⬛⬜⬛⬜⬛\n⬛⬛⬛⬜⬛⬛⬛\n⬛⬜⬜⬜⬛⬜⬜\n⬛⬜⬜⬜⬛⬜⬜\nWhite squares between the letters, from the top row down.\nPair 1: 1, 2, 3, 3, 3\nPair 2: 1, 1, 1, 3, 3",
+      "g": "a",
+      "e": {
+       "b": "compares-one-row",
+       "e": "equal-means-looks-equal"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Pair 1, “YT”:\n⬛⬜⬛⬜⬛⬛⬛\n⬛⬜⬛⬜⬜⬛⬜\n⬜⬛⬜⬜⬜⬛⬜\n⬜⬛⬜⬜⬜⬛⬜\n⬜⬛⬜⬜⬜⬛⬜\nPair 2, “VO”:\n⬛⬜⬜⬜⬛⬜⬛⬛⬛\n⬛⬜⬜⬜⬛⬜⬛⬜⬛\n⬜⬛⬜⬛⬜⬜⬛⬜⬛\n⬜⬛⬜⬛⬜⬜⬛⬜⬛\n⬜⬜⬛⬜⬜⬜⬛⬛⬛\nWhite squares between the letters, from the top row down.\nPair 1: 1, 2, 3, 3, 3\nPair 2: 1, 1, 2, 2, 3",
+      "g": "a",
+      "e": {
+       "b": "compares-one-row",
+       "e": "equal-means-looks-equal"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Pair 1, “YT”:\n⬛⬜⬛⬜⬛⬛⬛\n⬛⬜⬛⬜⬜⬛⬜\n⬜⬛⬜⬜⬜⬛⬜\n⬜⬛⬜⬜⬜⬛⬜\n⬜⬛⬜⬜⬜⬛⬜\nPair 2, “JL”:\n⬜⬜⬛⬜⬛⬜⬜\n⬜⬜⬛⬜⬛⬜⬜\n⬜⬜⬛⬜⬛⬜⬜\n⬛⬜⬛⬜⬛⬜⬜\n⬛⬛⬛⬜⬛⬛⬛\nWhite squares between the letters, from the top row down.\nPair 1: 1, 2, 3, 3, 3\nPair 2: 1, 1, 1, 1, 1",
+      "g": "a",
+      "e": {
+       "b": "compares-one-row",
+       "e": "equal-means-looks-equal"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Pair 1, “PE”:\n⬛⬛⬛⬜⬛⬛⬛\n⬛⬜⬛⬜⬛⬜⬜\n⬛⬛⬛⬜⬛⬛⬜\n⬛⬜⬜⬜⬛⬜⬜\n⬛⬜⬜⬜⬛⬛⬛\nPair 2, “IH”:\n⬛⬜⬛⬜⬛\n⬛⬜⬛⬜⬛\n⬛⬜⬛⬛⬛\n⬛⬜⬛⬜⬛\n⬛⬜⬛⬜⬛\nWhite squares between the letters, from the top row down.\nPair 1: 1, 1, 1, 3, 3\nPair 2: 1, 1, 1, 1, 1",
+      "g": "a",
+      "e": {
+       "b": "compares-one-row",
+       "e": "equal-means-looks-equal"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Pair 1, “HA”:\n⬛⬜⬛⬜⬜⬜⬛⬜⬜\n⬛⬜⬛⬜⬜⬜⬛⬜⬜\n⬛⬛⬛⬜⬜⬛⬜⬛⬜\n⬛⬜⬛⬜⬜⬛⬛⬛⬜\n⬛⬜⬛⬜⬛⬜⬜⬜⬛\nPair 2, “OT”:\n⬛⬛⬛⬜⬛⬛⬛\n⬛⬜⬛⬜⬜⬛⬜\n⬛⬜⬛⬜⬜⬛⬜\n⬛⬜⬛⬜⬜⬛⬜\n⬛⬛⬛⬜⬜⬛⬜\nWhite squares between the letters, from the top row down.\nPair 1: 3, 3, 2, 2, 1\nPair 2: 1, 2, 2, 2, 2",
+      "g": "a",
+      "e": {
+       "b": "compares-one-row",
+       "e": "equal-means-looks-equal"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Pair 1, “HA”:\n⬛⬜⬛⬜⬜⬜⬛⬜⬜\n⬛⬜⬛⬜⬜⬜⬛⬜⬜\n⬛⬛⬛⬜⬜⬛⬜⬛⬜\n⬛⬜⬛⬜⬜⬛⬛⬛⬜\n⬛⬜⬛⬜⬛⬜⬜⬜⬛\nPair 2, “YE”:\n⬛⬜⬛⬜⬛⬛⬛\n⬛⬜⬛⬜⬛⬜⬜\n⬜⬛⬜⬜⬛⬛⬜\n⬜⬛⬜⬜⬛⬜⬜\n⬜⬛⬜⬜⬛⬛⬛\nWhite squares between the letters, from the top row down.\nPair 1: 3, 3, 2, 2, 1\nPair 2: 1, 1, 2, 2, 2",
+      "g": "a",
+      "e": {
+       "b": "compares-one-row",
+       "e": "equal-means-looks-equal"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Pair 1, “HA”:\n⬛⬜⬛⬜⬜⬜⬛⬜⬜\n⬛⬜⬛⬜⬜⬜⬛⬜⬜\n⬛⬛⬛⬜⬜⬛⬜⬛⬜\n⬛⬜⬛⬜⬜⬛⬛⬛⬜\n⬛⬜⬛⬜⬛⬜⬜⬜⬛\nPair 2, “JI”:\n⬜⬜⬛⬜⬛\n⬜⬜⬛⬜⬛\n⬜⬜⬛⬜⬛\n⬛⬜⬛⬜⬛\n⬛⬛⬛⬜⬛\nWhite squares between the letters, from the top row down.\nPair 1: 3, 3, 2, 2, 1\nPair 2: 1, 1, 1, 1, 1",
+      "g": "a",
+      "e": {
+       "b": "compares-one-row",
+       "e": "equal-means-looks-equal"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Pair 1, “IJ”:\n⬛⬜⬜⬜⬛\n⬛⬜⬜⬜⬛\n⬛⬜⬜⬜⬛\n⬛⬜⬛⬜⬛\n⬛⬜⬛⬛⬛\nPair 2, “OI”:\n⬛⬛⬛⬜⬛\n⬛⬜⬛⬜⬛\n⬛⬜⬛⬜⬛\n⬛⬜⬛⬜⬛\n⬛⬛⬛⬜⬛\nWhite squares between the letters, from the top row down.\nPair 1: 3, 3, 3, 1, 1\nPair 2: 1, 1, 1, 1, 1",
+      "g": "a",
+      "e": {
+       "b": "compares-one-row",
+       "e": "equal-means-looks-equal"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Pair 1, “IJ”:\n⬛⬜⬜⬜⬛\n⬛⬜⬜⬜⬛\n⬛⬜⬜⬜⬛\n⬛⬜⬛⬜⬛\n⬛⬜⬛⬛⬛\nPair 2, “PP”:\n⬛⬛⬛⬜⬛⬛⬛\n⬛⬜⬛⬜⬛⬜⬛\n⬛⬛⬛⬜⬛⬛⬛\n⬛⬜⬜⬜⬛⬜⬜\n⬛⬜⬜⬜⬛⬜⬜\nWhite squares between the letters, from the top row down.\nPair 1: 3, 3, 3, 1, 1\nPair 2: 1, 1, 1, 3, 3",
+      "g": "a",
+      "e": {
+       "b": "compares-one-row",
+       "e": "equal-means-looks-equal"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Pair 1, “TE”:\n⬛⬛⬛⬜⬛⬛⬛\n⬜⬛⬜⬜⬛⬜⬜\n⬜⬛⬜⬜⬛⬛⬜\n⬜⬛⬜⬜⬛⬜⬜\n⬜⬛⬜⬜⬛⬛⬛\nPair 2, “IF”:\n⬛⬜⬛⬛⬛\n⬛⬜⬛⬜⬜\n⬛⬜⬛⬛⬜\n⬛⬜⬛⬜⬜\n⬛⬜⬛⬜⬜\nWhite squares between the letters, from the top row down.\nPair 1: 1, 2, 2, 2, 2\nPair 2: 1, 1, 1, 1, 1",
+      "g": "a",
+      "e": {
+       "b": "compares-one-row",
+       "e": "equal-means-looks-equal"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Pair 1, “TE”:\n⬛⬛⬛⬜⬛⬛⬛\n⬜⬛⬜⬜⬛⬜⬜\n⬜⬛⬜⬜⬛⬛⬜\n⬜⬛⬜⬜⬛⬜⬜\n⬜⬛⬜⬜⬛⬛⬛\nPair 2, “IP”:\n⬛⬜⬛⬛⬛\n⬛⬜⬛⬜⬛\n⬛⬜⬛⬛⬛\n⬛⬜⬛⬜⬜\n⬛⬜⬛⬜⬜\nWhite squares between the letters, from the top row down.\nPair 1: 1, 2, 2, 2, 2\nPair 2: 1, 1, 1, 1, 1",
+      "g": "a",
+      "e": {
+       "b": "compares-one-row",
+       "e": "equal-means-looks-equal"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Pair 1, “HY”:\n⬛⬜⬛⬜⬛⬜⬛\n⬛⬜⬛⬜⬛⬜⬛\n⬛⬛⬛⬜⬜⬛⬜\n⬛⬜⬛⬜⬜⬛⬜\n⬛⬜⬛⬜⬜⬛⬜\nPair 2, “EP”:\n⬛⬛⬛⬜⬛⬛⬛\n⬛⬜⬜⬜⬛⬜⬛\n⬛⬛⬜⬜⬛⬛⬛\n⬛⬜⬜⬜⬛⬜⬜\n⬛⬛⬛⬜⬛⬜⬜\nWhite squares between the letters, from the top row down.\nPair 1: 1, 1, 2, 2, 2\nPair 2: 1, 3, 2, 3, 1",
+      "g": "b",
+      "e": {
+       "a": "compares-one-row",
+       "e": "equal-means-looks-equal"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Pair 1, “HY”:\n⬛⬜⬛⬜⬛⬜⬛\n⬛⬜⬛⬜⬛⬜⬛\n⬛⬛⬛⬜⬜⬛⬜\n⬛⬜⬛⬜⬜⬛⬜\n⬛⬜⬛⬜⬜⬛⬜\nPair 2, “AH”:\n⬜⬜⬛⬜⬜⬜⬛⬜⬛\n⬜⬜⬛⬜⬜⬜⬛⬜⬛\n⬜⬛⬜⬛⬜⬜⬛⬛⬛\n⬜⬛⬛⬛⬜⬜⬛⬜⬛\n⬛⬜⬜⬜⬛⬜⬛⬜⬛\nWhite squares between the letters, from the top row down.\nPair 1: 1, 1, 2, 2, 2\nPair 2: 3, 3, 2, 2, 1",
+      "g": "b",
+      "e": {
+       "a": "compares-one-row",
+       "e": "equal-means-looks-equal"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Pair 1, “HY”:\n⬛⬜⬛⬜⬛⬜⬛\n⬛⬜⬛⬜⬛⬜⬛\n⬛⬛⬛⬜⬜⬛⬜\n⬛⬜⬛⬜⬜⬛⬜\n⬛⬜⬛⬜⬜⬛⬜\nPair 2, “FF”:\n⬛⬛⬛⬜⬛⬛⬛\n⬛⬜⬜⬜⬛⬜⬜\n⬛⬛⬜⬜⬛⬛⬜\n⬛⬜⬜⬜⬛⬜⬜\n⬛⬜⬜⬜⬛⬜⬜\nWhite squares between the letters, from the top row down.\nPair 1: 1, 1, 2, 2, 2\nPair 2: 1, 3, 2, 3, 3",
+      "g": "b",
+      "e": {
+       "a": "compares-one-row",
+       "e": "equal-means-looks-equal"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Pair 1, “PE”:\n⬛⬛⬛⬜⬛⬛⬛\n⬛⬜⬛⬜⬛⬜⬜\n⬛⬛⬛⬜⬛⬛⬜\n⬛⬜⬜⬜⬛⬜⬜\n⬛⬜⬜⬜⬛⬛⬛\nPair 2, “FN”:\n⬛⬛⬛⬜⬛⬜⬜⬛\n⬛⬜⬜⬜⬛⬛⬜⬛\n⬛⬛⬜⬜⬛⬜⬛⬛\n⬛⬜⬜⬜⬛⬜⬜⬛\n⬛⬜⬜⬜⬛⬜⬜⬛\nWhite squares between the letters, from the top row down.\nPair 1: 1, 1, 1, 3, 3\nPair 2: 1, 3, 2, 3, 3",
+      "g": "b",
+      "e": {
+       "a": "compares-one-row",
+       "e": "equal-means-looks-equal"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Pair 1, “PE”:\n⬛⬛⬛⬜⬛⬛⬛\n⬛⬜⬛⬜⬛⬜⬜\n⬛⬛⬛⬜⬛⬛⬜\n⬛⬜⬜⬜⬛⬜⬜\n⬛⬜⬜⬜⬛⬛⬛\nPair 2, “LH”:\n⬛⬜⬜⬜⬛⬜⬛\n⬛⬜⬜⬜⬛⬜⬛\n⬛⬜⬜⬜⬛⬛⬛\n⬛⬜⬜⬜⬛⬜⬛\n⬛⬛⬛⬜⬛⬜⬛\nWhite squares between the letters, from the top row down.\nPair 1: 1, 1, 1, 3, 3\nPair 2: 3, 3, 3, 3, 1",
+      "g": "b",
+      "e": {
+       "a": "compares-one-row",
+       "e": "equal-means-looks-equal"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Pair 1, “JP”:\n⬜⬜⬛⬜⬛⬛⬛\n⬜⬜⬛⬜⬛⬜⬛\n⬜⬜⬛⬜⬛⬛⬛\n⬛⬜⬛⬜⬛⬜⬜\n⬛⬛⬛⬜⬛⬜⬜\nPair 2, “IV”:\n⬛⬜⬛⬜⬜⬜⬛\n⬛⬜⬛⬜⬜⬜⬛\n⬛⬜⬜⬛⬜⬛⬜\n⬛⬜⬜⬛⬜⬛⬜\n⬛⬜⬜⬜⬛⬜⬜\nWhite squares between the letters, from the top row down.\nPair 1: 1, 1, 1, 1, 1\nPair 2: 1, 1, 2, 2, 3",
+      "g": "b",
+      "e": {
+       "a": "compares-one-row",
+       "e": "equal-means-looks-equal"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Pair 1, “JP”:\n⬜⬜⬛⬜⬛⬛⬛\n⬜⬜⬛⬜⬛⬜⬛\n⬜⬜⬛⬜⬛⬛⬛\n⬛⬜⬛⬜⬛⬜⬜\n⬛⬛⬛⬜⬛⬜⬜\nPair 2, “YN”:\n⬛⬜⬛⬜⬛⬜⬜⬛\n⬛⬜⬛⬜⬛⬛⬜⬛\n⬜⬛⬜⬜⬛⬜⬛⬛\n⬜⬛⬜⬜⬛⬜⬜⬛\n⬜⬛⬜⬜⬛⬜⬜⬛\nWhite squares between the letters, from the top row down.\nPair 1: 1, 1, 1, 1, 1\nPair 2: 1, 1, 2, 2, 2",
+      "g": "b",
+      "e": {
+       "a": "compares-one-row",
+       "e": "equal-means-looks-equal"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Pair 1, “HA”:\n⬛⬜⬛⬜⬜⬜⬛⬜⬜\n⬛⬜⬛⬜⬜⬜⬛⬜⬜\n⬛⬛⬛⬜⬜⬛⬜⬛⬜\n⬛⬜⬛⬜⬜⬛⬛⬛⬜\n⬛⬜⬛⬜⬛⬜⬜⬜⬛\nPair 2, “LF”:\n⬛⬜⬜⬜⬛⬛⬛\n⬛⬜⬜⬜⬛⬜⬜\n⬛⬜⬜⬜⬛⬛⬜\n⬛⬜⬜⬜⬛⬜⬜\n⬛⬛⬛⬜⬛⬜⬜\nWhite squares between the letters, from the top row down.\nPair 1: 3, 3, 2, 2, 1\nPair 2: 3, 3, 3, 3, 1",
+      "g": "b",
+      "e": {
+       "a": "compares-one-row",
+       "e": "equal-means-looks-equal"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Pair 1, “JE”:\n⬜⬜⬛⬜⬛⬛⬛\n⬜⬜⬛⬜⬛⬜⬜\n⬜⬜⬛⬜⬛⬛⬜\n⬛⬜⬛⬜⬛⬜⬜\n⬛⬛⬛⬜⬛⬛⬛\nPair 2, “HJ”:\n⬛⬜⬛⬜⬜⬜⬛\n⬛⬜⬛⬜⬜⬜⬛\n⬛⬛⬛⬜⬜⬜⬛\n⬛⬜⬛⬜⬛⬜⬛\n⬛⬜⬛⬜⬛⬛⬛\nWhite squares between the letters, from the top row down.\nPair 1: 1, 1, 1, 1, 1\nPair 2: 3, 3, 3, 1, 1",
+      "g": "b",
+      "e": {
+       "a": "compares-one-row",
+       "e": "equal-means-looks-equal"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Pair 1, “JE”:\n⬜⬜⬛⬜⬛⬛⬛\n⬜⬜⬛⬜⬛⬜⬜\n⬜⬜⬛⬜⬛⬛⬜\n⬛⬜⬛⬜⬛⬜⬜\n⬛⬛⬛⬜⬛⬛⬛\nPair 2, “VO”:\n⬛⬜⬜⬜⬛⬜⬛⬛⬛\n⬛⬜⬜⬜⬛⬜⬛⬜⬛\n⬜⬛⬜⬛⬜⬜⬛⬜⬛\n⬜⬛⬜⬛⬜⬜⬛⬜⬛\n⬜⬜⬛⬜⬜⬜⬛⬛⬛\nWhite squares between the letters, from the top row down.\nPair 1: 1, 1, 1, 1, 1\nPair 2: 1, 1, 2, 2, 3",
+      "g": "b",
+      "e": {
+       "a": "compares-one-row",
+       "e": "equal-means-looks-equal"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Pair 1, “JE”:\n⬜⬜⬛⬜⬛⬛⬛\n⬜⬜⬛⬜⬛⬜⬜\n⬜⬜⬛⬜⬛⬛⬜\n⬛⬜⬛⬜⬛⬜⬜\n⬛⬛⬛⬜⬛⬛⬛\nPair 2, “AO”:\n⬜⬜⬛⬜⬜⬜⬛⬛⬛\n⬜⬜⬛⬜⬜⬜⬛⬜⬛\n⬜⬛⬜⬛⬜⬜⬛⬜⬛\n⬜⬛⬛⬛⬜⬜⬛⬜⬛\n⬛⬜⬜⬜⬛⬜⬛⬛⬛\nWhite squares between the letters, from the top row down.\nPair 1: 1, 1, 1, 1, 1\nPair 2: 3, 3, 2, 2, 1",
+      "g": "b",
+      "e": {
+       "a": "compares-one-row",
+       "e": "equal-means-looks-equal"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Pair 1, “JE”:\n⬜⬜⬛⬜⬛⬛⬛\n⬜⬜⬛⬜⬛⬜⬜\n⬜⬜⬛⬜⬛⬛⬜\n⬛⬜⬛⬜⬛⬜⬜\n⬛⬛⬛⬜⬛⬛⬛\nPair 2, “FP”:\n⬛⬛⬛⬜⬛⬛⬛\n⬛⬜⬜⬜⬛⬜⬛\n⬛⬛⬜⬜⬛⬛⬛\n⬛⬜⬜⬜⬛⬜⬜\n⬛⬜⬜⬜⬛⬜⬜\nWhite squares between the letters, from the top row down.\nPair 1: 1, 1, 1, 1, 1\nPair 2: 1, 3, 2, 3, 3",
+      "g": "b",
+      "e": {
+       "a": "compares-one-row",
+       "e": "equal-means-looks-equal"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Pair 1, “IJ”:\n⬛⬜⬜⬜⬛\n⬛⬜⬜⬜⬛\n⬛⬜⬜⬜⬛\n⬛⬜⬛⬜⬛\n⬛⬜⬛⬛⬛\nPair 2, “AA”:\n⬜⬜⬛⬜⬜⬜⬜⬜⬛⬜⬜\n⬜⬜⬛⬜⬜⬜⬜⬜⬛⬜⬜\n⬜⬛⬜⬛⬜⬜⬜⬛⬜⬛⬜\n⬜⬛⬛⬛⬜⬜⬜⬛⬛⬛⬜\n⬛⬜⬜⬜⬛⬜⬛⬜⬜⬜⬛\nWhite squares between the letters, from the top row down.\nPair 1: 3, 3, 3, 1, 1\nPair 2: 5, 5, 3, 3, 1",
+      "g": "b",
+      "e": {
+       "a": "compares-one-row",
+       "e": "equal-means-looks-equal"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Pair 1, “PE”:\n⬛⬛⬛⬜⬛⬛⬛\n⬛⬜⬛⬜⬛⬜⬜\n⬛⬛⬛⬜⬛⬛⬜\n⬛⬜⬜⬜⬛⬜⬜\n⬛⬜⬜⬜⬛⬛⬛\nPair 2, “OT”:\n⬛⬛⬛⬜⬛⬛⬛\n⬛⬜⬛⬜⬜⬛⬜\n⬛⬜⬛⬜⬜⬛⬜\n⬛⬜⬛⬜⬜⬛⬜\n⬛⬛⬛⬜⬜⬛⬜\nWhite squares between the letters, from the top row down.\nPair 1: 1, 1, 1, 3, 3\nPair 2: 1, 2, 2, 2, 2",
+      "g": "e",
+      "e": {
+       "a": "compares-one-row",
+       "b": "compares-one-row"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Pair 1, “JP”:\n⬜⬜⬛⬜⬛⬛⬛\n⬜⬜⬛⬜⬛⬜⬛\n⬜⬜⬛⬜⬛⬛⬛\n⬛⬜⬛⬜⬛⬜⬜\n⬛⬛⬛⬜⬛⬜⬜\nPair 2, “NN”:\n⬛⬜⬜⬛⬜⬛⬜⬜⬛\n⬛⬛⬜⬛⬜⬛⬛⬜⬛\n⬛⬜⬛⬛⬜⬛⬜⬛⬛\n⬛⬜⬜⬛⬜⬛⬜⬜⬛\n⬛⬜⬜⬛⬜⬛⬜⬜⬛\nWhite squares between the letters, from the top row down.\nPair 1: 1, 1, 1, 1, 1\nPair 2: 1, 1, 1, 1, 1",
+      "g": "e",
+      "e": {
+       "a": "compares-one-row",
+       "b": "compares-one-row"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Pair 1, “JP”:\n⬜⬜⬛⬜⬛⬛⬛\n⬜⬜⬛⬜⬛⬜⬛\n⬜⬜⬛⬜⬛⬛⬛\n⬛⬜⬛⬜⬛⬜⬜\n⬛⬛⬛⬜⬛⬜⬜\nPair 2, “HO”:\n⬛⬜⬛⬜⬛⬛⬛\n⬛⬜⬛⬜⬛⬜⬛\n⬛⬛⬛⬜⬛⬜⬛\n⬛⬜⬛⬜⬛⬜⬛\n⬛⬜⬛⬜⬛⬛⬛\nWhite squares between the letters, from the top row down.\nPair 1: 1, 1, 1, 1, 1\nPair 2: 1, 1, 1, 1, 1",
+      "g": "e",
+      "e": {
+       "a": "compares-one-row",
+       "b": "compares-one-row"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Pair 1, “IJ”:\n⬛⬜⬜⬜⬛\n⬛⬜⬜⬜⬛\n⬛⬜⬜⬜⬛\n⬛⬜⬛⬜⬛\n⬛⬜⬛⬛⬛\nPair 2, “AI”:\n⬜⬜⬛⬜⬜⬜⬛\n⬜⬜⬛⬜⬜⬜⬛\n⬜⬛⬜⬛⬜⬜⬛\n⬜⬛⬛⬛⬜⬜⬛\n⬛⬜⬜⬜⬛⬜⬛\nWhite squares between the letters, from the top row down.\nPair 1: 3, 3, 3, 1, 1\nPair 2: 3, 3, 2, 2, 1",
+      "g": "e",
+      "e": {
+       "a": "compares-one-row",
+       "b": "compares-one-row"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Pair 1, “OO”:\n⬛⬛⬛⬜⬛⬛⬛\n⬛⬜⬛⬜⬛⬜⬛\n⬛⬜⬛⬜⬛⬜⬛\n⬛⬜⬛⬜⬛⬜⬛\n⬛⬛⬛⬜⬛⬛⬛\nPair 2, “JI”:\n⬜⬜⬛⬜⬛\n⬜⬜⬛⬜⬛\n⬜⬜⬛⬜⬛\n⬛⬜⬛⬜⬛\n⬛⬛⬛⬜⬛\nWhite squares between the letters, from the top row down.\nPair 1: 1, 1, 1, 1, 1\nPair 2: 1, 1, 1, 1, 1",
+      "g": "e",
+      "e": {
+       "a": "compares-one-row",
+       "b": "compares-one-row"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Pair 1, “OO”:\n⬛⬛⬛⬜⬛⬛⬛\n⬛⬜⬛⬜⬛⬜⬛\n⬛⬜⬛⬜⬛⬜⬛\n⬛⬜⬛⬜⬛⬜⬛\n⬛⬛⬛⬜⬛⬛⬛\nPair 2, “JF”:\n⬜⬜⬛⬜⬛⬛⬛\n⬜⬜⬛⬜⬛⬜⬜\n⬜⬜⬛⬜⬛⬛⬜\n⬛⬜⬛⬜⬛⬜⬜\n⬛⬛⬛⬜⬛⬜⬜\nWhite squares between the letters, from the top row down.\nPair 1: 1, 1, 1, 1, 1\nPair 2: 1, 1, 1, 1, 1",
+      "g": "e",
+      "e": {
+       "a": "compares-one-row",
+       "b": "compares-one-row"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Pair 1, “OO”:\n⬛⬛⬛⬜⬛⬛⬛\n⬛⬜⬛⬜⬛⬜⬛\n⬛⬜⬛⬜⬛⬜⬛\n⬛⬜⬛⬜⬛⬜⬛\n⬛⬛⬛⬜⬛⬛⬛\nPair 2, “HH”:\n⬛⬜⬛⬜⬛⬜⬛\n⬛⬜⬛⬜⬛⬜⬛\n⬛⬛⬛⬜⬛⬛⬛\n⬛⬜⬛⬜⬛⬜⬛\n⬛⬜⬛⬜⬛⬜⬛\nWhite squares between the letters, from the top row down.\nPair 1: 1, 1, 1, 1, 1\nPair 2: 1, 1, 1, 1, 1",
+      "g": "e",
+      "e": {
+       "a": "compares-one-row",
+       "b": "compares-one-row"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "Pair 1, “OO”:\n⬛⬛⬛⬜⬛⬛⬛\n⬛⬜⬛⬜⬛⬜⬛\n⬛⬜⬛⬜⬛⬜⬛\n⬛⬜⬛⬜⬛⬜⬛\n⬛⬛⬛⬜⬛⬛⬛\nPair 2, “NH”:\n⬛⬜⬜⬛⬜⬛⬜⬛\n⬛⬛⬜⬛⬜⬛⬜⬛\n⬛⬜⬛⬛⬜⬛⬛⬛\n⬛⬜⬜⬛⬜⬛⬜⬛\n⬛⬜⬜⬛⬜⬛⬜⬛\nWhite squares between the letters, from the top row down.\nPair 1: 1, 1, 1, 1, 1\nPair 2: 1, 1, 1, 1, 1",
+      "g": "e",
+      "e": {
+       "a": "compares-one-row",
+       "b": "compares-one-row"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "Pair 1, “TE”:\n⬛⬛⬛⬜⬛⬛⬛\n⬜⬛⬜⬜⬛⬜⬜\n⬜⬛⬜⬜⬛⬛⬜\n⬜⬛⬜⬜⬛⬜⬜\n⬜⬛⬜⬜⬛⬛⬛\nPair 2, “VN”:\n⬛⬜⬜⬜⬛⬜⬛⬜⬜⬛\n⬛⬜⬜⬜⬛⬜⬛⬛⬜⬛\n⬜⬛⬜⬛⬜⬜⬛⬜⬛⬛\n⬜⬛⬜⬛⬜⬜⬛⬜⬜⬛\n⬜⬜⬛⬜⬜⬜⬛⬜⬜⬛\nWhite squares between the letters, from the top row down.\nPair 1: 1, 2, 2, 2, 2\nPair 2: 1, 1, 2, 2, 3",
+      "g": "e",
+      "e": {
+       "a": "compares-one-row",
+       "b": "compares-one-row"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "Pair 1, “TE”:\n⬛⬛⬛⬜⬛⬛⬛\n⬜⬛⬜⬜⬛⬜⬜\n⬜⬛⬜⬜⬛⬛⬜\n⬜⬛⬜⬜⬛⬜⬜\n⬜⬛⬜⬜⬛⬛⬛\nPair 2, “IT”:\n⬛⬜⬛⬛⬛\n⬛⬜⬜⬛⬜\n⬛⬜⬜⬛⬜\n⬛⬜⬜⬛⬜\n⬛⬜⬜⬛⬜\nWhite squares between the letters, from the top row down.\nPair 1: 1, 2, 2, 2, 2\nPair 2: 1, 2, 2, 2, 2",
+      "g": "e",
+      "e": {
+       "a": "compares-one-row",
+       "b": "compares-one-row"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "Pair 1, “EJ”:\n⬛⬛⬛⬜⬜⬜⬛\n⬛⬜⬜⬜⬜⬜⬛\n⬛⬛⬜⬜⬜⬜⬛\n⬛⬜⬜⬜⬛⬜⬛\n⬛⬛⬛⬜⬛⬛⬛\nPair 2, “FV”:\n⬛⬛⬛⬜⬛⬜⬜⬜⬛\n⬛⬜⬜⬜⬛⬜⬜⬜⬛\n⬛⬛⬜⬜⬜⬛⬜⬛⬜\n⬛⬜⬜⬜⬜⬛⬜⬛⬜\n⬛⬜⬜⬜⬜⬜⬛⬜⬜\nWhite squares between the letters, from the top row down.\nPair 1: 3, 5, 4, 3, 1\nPair 2: 1, 3, 3, 4, 5",
+      "g": "e",
+      "e": {
+       "a": "compares-one-row",
+       "b": "compares-one-row"
+      },
+      "w": "w37"
+     },
+     {
+      "t": "Pair 1, “EJ”:\n⬛⬛⬛⬜⬜⬜⬛\n⬛⬜⬜⬜⬜⬜⬛\n⬛⬛⬜⬜⬜⬜⬛\n⬛⬜⬜⬜⬛⬜⬛\n⬛⬛⬛⬜⬛⬛⬛\nPair 2, “FT”:\n⬛⬛⬛⬜⬛⬛⬛\n⬛⬜⬜⬜⬜⬛⬜\n⬛⬛⬜⬜⬜⬛⬜\n⬛⬜⬜⬜⬜⬛⬜\n⬛⬜⬜⬜⬜⬛⬜\nWhite squares between the letters, from the top row down.\nPair 1: 3, 5, 4, 3, 1\nPair 2: 1, 4, 3, 4, 4",
+      "g": "e",
+      "e": {
+       "a": "compares-one-row",
+       "b": "compares-one-row"
+      },
+      "w": "w38"
+     },
+     {
+      "t": "Pair 1, “PT”:\n⬛⬛⬛⬜⬛⬛⬛\n⬛⬜⬛⬜⬜⬛⬜\n⬛⬛⬛⬜⬜⬛⬜\n⬛⬜⬜⬜⬜⬛⬜\n⬛⬜⬜⬜⬜⬛⬜\nPair 2, “LN”:\n⬛⬜⬜⬜⬛⬜⬜⬛\n⬛⬜⬜⬜⬛⬛⬜⬛\n⬛⬜⬜⬜⬛⬜⬛⬛\n⬛⬜⬜⬜⬛⬜⬜⬛\n⬛⬛⬛⬜⬛⬜⬜⬛\nWhite squares between the letters, from the top row down.\nPair 1: 1, 2, 2, 4, 4\nPair 2: 3, 3, 3, 3, 1",
+      "g": "e",
+      "e": {
+       "a": "compares-one-row",
+       "b": "compares-one-row"
+      },
+      "w": "w39"
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-gap-or-all",
+   "can": "tool",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tool",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“MUSEUM”. Each gap between its letters grows by 3 px.",
+      "a": "15 px",
+      "no": {
+       "12 px": "counts-letters-not-gaps",
+       "18 px": "counts-letters-not-gaps"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“LIBRARY”. Each gap between its letters grows by 2 px.",
+      "a": "12 px",
+      "no": {
+       "10 px": "counts-letters-not-gaps",
+       "2 px": "one-tool-for-both"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“GARDEN”. Each gap between its letters grows by 4 px.",
+      "a": "20 px",
+      "no": {
+       "24 px": "counts-letters-not-gaps",
+       "28 px": "counts-letters-not-gaps"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“EXIT”. Each gap between its letters grows by 5 px.",
+      "a": "15 px",
+      "no": {
+       "10 px": "counts-letters-not-gaps",
+       "20 px": "counts-letters-not-gaps"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“WORKSHOP”. Each gap between its letters grows by 2 px.",
+      "a": "14 px",
+      "no": {
+       "12 px": "counts-letters-not-gaps",
+       "2 px": "one-tool-for-both"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“HARBOR”. Each gap between its letters grows by 1.5 px.",
+      "a": "7.5 px",
+      "no": {
+       "9 px": "counts-letters-not-gaps",
+       "10.5 px": "counts-letters-not-gaps"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Type of 40 px. The letter spacing is 0.05 times the type size.",
+      "a": "2 px",
+      "no": {
+       "0.05 px": "loses-the-factor",
+       "40.05 px": "loses-the-factor"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Type of 20 px. The letter spacing is 0.1 times the type size.",
+      "a": "2 px",
+      "no": {
+       "0.1 px": "loses-the-factor",
+       "1 px": "loses-the-factor"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Type of 50 px. The letter spacing is 0.12 times the type size.",
+      "a": "6 px",
+      "no": {
+       "50.12 px": "loses-the-factor",
+       "12 px": "loses-the-factor"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Type of 30 px. The letter spacing is 0.2 times the type size.",
+      "a": "6 px",
+      "no": {
+       "0.2 px": "loses-the-factor",
+       "30.2 px": "loses-the-factor"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“HTAH”. White between neighbors, as counted squares: 9, 15, 11.",
+      "a": "T and A",
+      "no": {
+       "H and T": "equal-means-looks-equal",
+       "A and H": "equal-means-looks-equal"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“LINE”. White between neighbors, as counted squares: 13, 5, 5.",
+      "a": "L and I",
+      "no": {
+       "I and N": "equal-means-looks-equal",
+       "N and E": "equal-means-looks-equal"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“MILL”. White between neighbors, as counted squares: 5, 5, 13.",
+      "a": "L and L",
+      "no": {
+       "M and I": "equal-means-looks-equal",
+       "I and L": "equal-means-looks-equal"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“HOLT”. White between neighbors, as counted squares: 5, 5, 17.",
+      "a": "L and T",
+      "no": {
+       "H and O": "equal-means-looks-equal",
+       "O and L": "equal-means-looks-equal"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“NAVE”. White between neighbors, as counted squares: 11, 15, 9.",
+      "a": "A and V",
+      "no": {
+       "N and A": "equal-means-looks-equal",
+       "V and E": "equal-means-looks-equal"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "In a title, only the gap between W and A is too wide.",
+      "a": "kerning of this pair",
+      "no": {
+       "tracking of the title": "one-tool-for-both",
+       "a smaller type size": "one-tool-for-both"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A line in small capitals looks clotted from its first letter to its last.",
+      "a": "a little more tracking",
+      "no": {
+       "kerning of one pair": "one-tool-for-both",
+       "less room between lines": "one-tool-for-both"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“I measured: all gaps are exactly 3 px. So the word must look even.”",
+      "a": "the shapes of the letters",
+      "no": {
+       "the size of the last gap": "counts-letters-not-gaps",
+       "the color of the letters": "too-large-a-claim"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Three letters: L, T, I. You look at the white left and right of the T.",
+      "a": "whether both sides look alike",
+      "no": {
+       "whether the T is in the middle": "equal-means-looks-equal",
+       "whether all letters are equal": "equal-means-looks-equal"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Readers in a test were about 13. Very wide letter spacing raised their speed, more so for those with dyslexia.",
+      "a": "It can help some readers.",
+      "no": {
+       "All books should be printed so.": "too-large-a-claim",
+       "It cures dyslexia.": "too-large-a-claim"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A test with 24 people over 18: wider spacing slowed those who read fast.",
+      "a": "It may help some and slow others.",
+      "no": {
+       "One of the two tests must be wrong.": "too-large-a-claim",
+       "Adults always need tight letters.": "too-large-a-claim"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A reader sets the letter spacing of a web page to 0.12 times the type size.",
+      "a": "that words are cut off",
+      "no": {
+       "that lines hold fewer letters": "counts-letters-not-gaps",
+       "that the page grows longer": "counts-letters-not-gaps"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“FLICK” on a poster: L and I stand so close that they read as a U.",
+      "a": "more room between L and I",
+      "no": {
+       "less room between all letters": "one-tool-for-both",
+       "the same room as F and L": "equal-means-looks-equal"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Word A: “rn” with a normal gap. Word B: “rn” pushed together.",
+      "a": "It can be read as m.",
+      "no": {
+       "It gets wider than A.": "counts-letters-not-gaps",
+       "It turns into a capital.": "equal-means-looks-equal"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A font file has a table that says: A and V, closer by 80.",
+      "a": "the program that sets the text",
+      "no": {
+       "the reader, with a ruler": "equal-means-looks-equal",
+       "nobody, it is decoration": "one-tool-for-both"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A small text and a wall poster have the same uneven pair in proportion.",
+      "a": "on the poster",
+      "no": {
+       "in the small text": "equal-means-looks-equal",
+       "nowhere: it is equal": "equal-means-looks-equal"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "M U S E U M",
+      "a": "where a word begins and ends",
+      "no": {
+       "the order of the letters": "equal-means-looks-equal",
+       "the difference of U and M": "one-tool-for-both"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Someone kerns a title at 20 px on the screen and prints it 40 centimeters high.",
+      "a": "look at it again at full size",
+      "no": {
+       "add 20 px to every gap": "one-tool-for-both",
+       "trust the numbers": "equal-means-looks-equal"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Typists used to write “V A N” with a machine whose every step was equal.",
+      "a": "kern",
+      "no": {
+       "make a gap": "one-tool-for-both",
+       "write capitals": "one-tool-for-both"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Ben kerns every pair of a book of 300 pages by hand.",
+      "a": "The font’s table does most of it.",
+      "no": {
+       "Books should have no kerning.": "too-large-a-claim",
+       "He should use wider lines instead.": "one-tool-for-both"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "A reader widens all letter gaps on a page. The gaps between words stay as they were.",
+      "a": "seeing where words end",
+      "no": {
+       "telling A from V": "equal-means-looks-equal",
+       "finding the last page": "counts-letters-not-gaps"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "slide-the-letters",
+   "can": "slide",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "LAVA"
+     },
+     {
+      "w": "WAVY"
+     },
+     {
+      "w": "TALLY"
+     },
+     {
+      "w": "VALLEY"
+     }
+    ]
+   },
+   "materials": "paper, thick pencil, scissors, ruler, a table",
+   "setup": "word: {w}",
+   "ask": "draw each letter about 5 centimeters high and cut it out close to its lines | lay the word with the same smallest distance everywhere; use the ruler | look from across the room: which gap looks widest? | now put the ruler away and slide | check three letters at a time: is the white on both sides of the middle one alike? | half-close your eyes and look again | measure the distances: which one is now the smallest? say why",
+   "watch": [
+    {
+     "see": "all distances are still equal",
+     "means": "the ruler won",
+     "next": "look only at the white shapes, as if they were the letters"
+    },
+    {
+     "see": "A and V overlap",
+     "means": "an A may stand under the arm of a V, but they should not touch",
+     "next": "pull them apart by the width of a pencil line"
+    },
+    {
+     "see": "somebody else would move one letter",
+     "means": "eyes differ a little",
+     "next": "try both and keep what more people choose"
+    }
+   ],
+   "safety": "scissors: cut at a table, away from your fingers"
+  },
+  {
+   "id": "letters-that-breathe",
+   "can": "far",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "ROOM 14"
+     },
+     {
+      "w": "MIND THE GAP"
+     },
+     {
+      "w": "MILL LANE"
+     }
+    ]
+   },
+   "materials": "three strips of paper, pencil, ruler, tape",
+   "setup": "sign: {w}",
+   "ask": "write it three times, letters 1 centimeter high: letters nearly touching; normal; with a gap as wide as an I between all | keep size and thickness the same | write your bet: which can be read from farthest away? | hang them at eye level; start far away and walk toward them until you can read each one; count the steps that are left | mix the order and ask someone else | write what you found and for whom it holds",
+   "watch": [
+    {
+     "see": "you know the words by heart",
+     "means": "then you do not read, you remember",
+     "next": "use new words of the same length for each strip"
+    },
+    {
+     "see": "all three have the same distance",
+     "means": "the letters may be too thick or too thin to show a difference",
+     "next": "try letters half as high"
+    },
+    {
+     "see": "one test becomes a rule",
+     "means": "two people and one sign are little",
+     "next": "write “for us, with this sign”"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "telling the three spaces apart": "typography-fundamentals",
+  "the gap between lines": "leading-and-line-spacing"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Kerning",
+  "https://en.wikipedia.org/wiki/Letter_spacing",
+  "https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html",
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34600780&resultType=core (abstract: Room to read, 2021)",
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC7090332&resultType=core (abstract: 24 fast and slow adult readers, 2020)"
+ ],
+ "lines": {
+  "white": "Where is more white between the two letters?",
+  "white.a": "Pair 1 has more white squares in all.",
+  "white.b": "Pair 2 has more white squares in all.",
+  "white.e": "The white squares add up to the same number.",
+  "white.w1": "Pair 1 has 1 + 1 + 2 + 2 + 2 = 8 white squares, pair 2 has 1 + 1 + 1 + 1 + 1 = 5. The narrowest place is 1 in both.",
+  "white.w2": "Pair 1 has 1 + 2 + 3 + 3 + 3 = 12 white squares, pair 2 has 1 + 1 + 2 + 2 + 2 = 8. The narrowest place is 1 in both.",
+  "white.w3": "Pair 1 has 1 + 2 + 3 + 3 + 3 = 12 white squares, pair 2 has 1 + 1 + 1 + 3 + 3 = 9. The narrowest place is 1 in both.",
+  "white.w4": "Pair 1 has 1 + 2 + 3 + 3 + 3 = 12 white squares, pair 2 has 1 + 1 + 2 + 2 + 3 = 9. The narrowest place is 1 in both.",
+  "white.w5": "Pair 1 has 1 + 2 + 3 + 3 + 3 = 12 white squares, pair 2 has 1 + 1 + 1 + 1 + 1 = 5. The narrowest place is 1 in both.",
+  "white.w6": "Pair 1 has 1 + 1 + 1 + 3 + 3 = 9 white squares, pair 2 has 1 + 1 + 1 + 1 + 1 = 5. The narrowest place is 1 in both.",
+  "white.w7": "Pair 1 has 3 + 3 + 2 + 2 + 1 = 11 white squares, pair 2 has 1 + 2 + 2 + 2 + 2 = 9. The narrowest place is 1 in both.",
+  "white.w8": "Pair 1 has 3 + 3 + 2 + 2 + 1 = 11 white squares, pair 2 has 1 + 1 + 2 + 2 + 2 = 8. The narrowest place is 1 in both.",
+  "white.w9": "Pair 1 has 3 + 3 + 2 + 2 + 1 = 11 white squares, pair 2 has 1 + 1 + 1 + 1 + 1 = 5. The narrowest place is 1 in both.",
+  "white.w10": "Pair 1 has 3 + 3 + 3 + 1 + 1 = 11 white squares, pair 2 has 1 + 1 + 1 + 1 + 1 = 5. The narrowest place is 1 in both.",
+  "white.w11": "Pair 1 has 3 + 3 + 3 + 1 + 1 = 11 white squares, pair 2 has 1 + 1 + 1 + 3 + 3 = 9. The narrowest place is 1 in both.",
+  "white.w12": "Pair 1 has 1 + 2 + 2 + 2 + 2 = 9 white squares, pair 2 has 1 + 1 + 1 + 1 + 1 = 5. The narrowest place is 1 in both.",
+  "white.w13": "Pair 1 has 1 + 2 + 2 + 2 + 2 = 9 white squares, pair 2 has 1 + 1 + 1 + 1 + 1 = 5. The narrowest place is 1 in both.",
+  "white.w14": "Pair 1 has 1 + 1 + 2 + 2 + 2 = 8 white squares, pair 2 has 1 + 3 + 2 + 3 + 1 = 10. The narrowest place is 1 in both.",
+  "white.w15": "Pair 1 has 1 + 1 + 2 + 2 + 2 = 8 white squares, pair 2 has 3 + 3 + 2 + 2 + 1 = 11. The narrowest place is 1 in both.",
+  "white.w16": "Pair 1 has 1 + 1 + 2 + 2 + 2 = 8 white squares, pair 2 has 1 + 3 + 2 + 3 + 3 = 12. The narrowest place is 1 in both.",
+  "white.w17": "Pair 1 has 1 + 1 + 1 + 3 + 3 = 9 white squares, pair 2 has 1 + 3 + 2 + 3 + 3 = 12. The narrowest place is 1 in both.",
+  "white.w18": "Pair 1 has 1 + 1 + 1 + 3 + 3 = 9 white squares, pair 2 has 3 + 3 + 3 + 3 + 1 = 13. The narrowest place is 1 in both.",
+  "white.w19": "Pair 1 has 1 + 1 + 1 + 1 + 1 = 5 white squares, pair 2 has 1 + 1 + 2 + 2 + 3 = 9. The narrowest place is 1 in both.",
+  "white.w20": "Pair 1 has 1 + 1 + 1 + 1 + 1 = 5 white squares, pair 2 has 1 + 1 + 2 + 2 + 2 = 8. The narrowest place is 1 in both.",
+  "white.w21": "Pair 1 has 3 + 3 + 2 + 2 + 1 = 11 white squares, pair 2 has 3 + 3 + 3 + 3 + 1 = 13. The narrowest place is 1 in both.",
+  "white.w22": "Pair 1 has 1 + 1 + 1 + 1 + 1 = 5 white squares, pair 2 has 3 + 3 + 3 + 1 + 1 = 11. The narrowest place is 1 in both.",
+  "white.w23": "Pair 1 has 1 + 1 + 1 + 1 + 1 = 5 white squares, pair 2 has 1 + 1 + 2 + 2 + 3 = 9. The narrowest place is 1 in both.",
+  "white.w24": "Pair 1 has 1 + 1 + 1 + 1 + 1 = 5 white squares, pair 2 has 3 + 3 + 2 + 2 + 1 = 11. The narrowest place is 1 in both.",
+  "white.w25": "Pair 1 has 1 + 1 + 1 + 1 + 1 = 5 white squares, pair 2 has 1 + 3 + 2 + 3 + 3 = 12. The narrowest place is 1 in both.",
+  "white.w26": "Pair 1 has 3 + 3 + 3 + 1 + 1 = 11 white squares, pair 2 has 5 + 5 + 3 + 3 + 1 = 17. The narrowest place is 1 in both.",
+  "white.w27": "Pair 1 has 1 + 1 + 1 + 3 + 3 = 9 white squares, pair 2 has 1 + 2 + 2 + 2 + 2 = 9. The narrowest place is 1 in both.",
+  "white.w28": "Pair 1 has 1 + 1 + 1 + 1 + 1 = 5 white squares, pair 2 has 1 + 1 + 1 + 1 + 1 = 5. The narrowest place is 1 in both.",
+  "white.w29": "Pair 1 has 1 + 1 + 1 + 1 + 1 = 5 white squares, pair 2 has 1 + 1 + 1 + 1 + 1 = 5. The narrowest place is 1 in both.",
+  "white.w30": "Pair 1 has 3 + 3 + 3 + 1 + 1 = 11 white squares, pair 2 has 3 + 3 + 2 + 2 + 1 = 11. The narrowest place is 1 in both.",
+  "white.w31": "Pair 1 has 1 + 1 + 1 + 1 + 1 = 5 white squares, pair 2 has 1 + 1 + 1 + 1 + 1 = 5. The narrowest place is 1 in both.",
+  "white.w32": "Pair 1 has 1 + 1 + 1 + 1 + 1 = 5 white squares, pair 2 has 1 + 1 + 1 + 1 + 1 = 5. The narrowest place is 1 in both.",
+  "white.w33": "Pair 1 has 1 + 1 + 1 + 1 + 1 = 5 white squares, pair 2 has 1 + 1 + 1 + 1 + 1 = 5. The narrowest place is 1 in both.",
+  "white.w34": "Pair 1 has 1 + 1 + 1 + 1 + 1 = 5 white squares, pair 2 has 1 + 1 + 1 + 1 + 1 = 5. The narrowest place is 1 in both.",
+  "white.w35": "Pair 1 has 1 + 2 + 2 + 2 + 2 = 9 white squares, pair 2 has 1 + 1 + 2 + 2 + 3 = 9. The narrowest place is 1 in both.",
+  "white.w36": "Pair 1 has 1 + 2 + 2 + 2 + 2 = 9 white squares, pair 2 has 1 + 2 + 2 + 2 + 2 = 9. The narrowest place is 1 in both.",
+  "white.w37": "Pair 1 has 3 + 5 + 4 + 3 + 1 = 16 white squares, pair 2 has 1 + 3 + 3 + 4 + 5 = 16. The narrowest place is 1 in both.",
+  "white.w38": "Pair 1 has 3 + 5 + 4 + 3 + 1 = 16 white squares, pair 2 has 1 + 4 + 3 + 4 + 4 = 16. The narrowest place is 1 in both.",
+  "white.w39": "Pair 1 has 1 + 2 + 2 + 4 + 4 = 13 white squares, pair 2 has 3 + 3 + 3 + 3 + 1 = 13. The narrowest place is 1 in both.",
+  "tool.i1": "How much wider does the word get, from its first to its last letter?",
+  "tool.i1.why": "6 letters have 5 gaps: 5 × 3 = 15.",
+  "tool.i2": "How much wider does the word get, from its first to its last letter?",
+  "tool.i2.why": "7 letters have 6 gaps: 6 × 2 = 12.",
+  "tool.i3": "How much wider does the word get, from its first to its last letter?",
+  "tool.i3.why": "6 letters have 5 gaps: 5 × 4 = 20.",
+  "tool.i4": "How much wider does the word get, from its first to its last letter?",
+  "tool.i4.why": "4 letters have 3 gaps: 3 × 5 = 15.",
+  "tool.i5": "How much wider does the word get, from its first to its last letter?",
+  "tool.i5.why": "8 letters have 7 gaps: 7 × 2 = 14.",
+  "tool.i6": "How much wider does the word get, from its first to its last letter?",
+  "tool.i6.why": "6 letters have 5 gaps: 5 × 1.5 = 7.5.",
+  "tool.i7": "By how much does each gap grow?",
+  "tool.i7.why": "40 × 0.05 = 2. If the type grows, the gap grows with it.",
+  "tool.i8": "By how much does each gap grow?",
+  "tool.i8.why": "20 × 0.1 = 2. If the type grows, the gap grows with it.",
+  "tool.i9": "By how much does each gap grow?",
+  "tool.i9.why": "50 × 0.12 = 6. If the type grows, the gap grows with it.",
+  "tool.i10": "By how much does each gap grow?",
+  "tool.i10.why": "30 × 0.2 = 6. If the type grows, the gap grows with it.",
+  "tool.i11": "Which pair should move closer to even out the word?",
+  "tool.i11.why": "Between T and A there are 15 squares, more than the 9 and 11 beside them.",
+  "tool.i12": "Which pair should move closer to even out the word?",
+  "tool.i12.why": "Between L and I there are 13 squares, and 5 between the others.",
+  "tool.i13": "Which pair should move closer to even out the word?",
+  "tool.i13.why": "Between L and L there are 13 squares, and 5 between the others.",
+  "tool.i14": "Which pair should move closer to even out the word?",
+  "tool.i14.why": "Between L and T there are 17 squares, and 5 between the others.",
+  "tool.i15": "Which pair should move closer to even out the word?",
+  "tool.i15.why": "Between A and V there are 15 squares, more than the 11 and 9 beside them.",
+  "tool.i16": "Which tool fits?",
+  "tool.i16.why": "One gap is wrong, so change one gap. Tracking would move all the others too.",
+  "tool.i17": "Which tool fits?",
+  "tool.i17.why": "All gaps are too tight, so all grow by the same amount.",
+  "tool.i18": "What was overlooked?",
+  "tool.i18.why": "Between A and V the slanted sides leave a lot of white, though the narrowest place is 3 px.",
+  "tool.i19": "What are you checking?",
+  "tool.i19.why": "Then you move on by one letter and compare again. So each gap is seen beside a neighbor.",
+  "tool.i20": "Which conclusion is careful?",
+  "tool.i20.why": "The test speaks for its readers and texts. Reading became easier; the dyslexia did not go away.",
+  "tool.i21": "How does this fit with a test in which it helped children with dyslexia?",
+  "tool.i21.why": "Different readers were tested. A page that lets each reader set the spacing serves both.",
+  "tool.i22": "What must not happen?",
+  "tool.i22.why": "The web standard asks that nothing gets lost. More lines are normal.",
+  "tool.i23": "What helps?",
+  "tool.i23.why": "Kerning can also push letters apart. Here the pair must open.",
+  "tool.i24": "What is the danger in B?",
+  "tool.i24.why": "So “corner” may look like “comer”. Tight is not always better.",
+  "tool.i25": "Who uses this table?",
+  "tool.i25.why": "Most programs kern by such a table. That is why small text usually needs no hand work.",
+  "tool.i26": "Where will people notice it sooner?",
+  "tool.i26.why": "On the poster the hole may be as wide as a hand. So hand kerning goes mostly into large words.",
+  "tool.i27": "The gaps are now nearly as wide as the gaps between words. What gets lost?",
+  "tool.i27.why": "If letter gaps grow, the gaps between words must grow too, or words fall apart.",
+  "tool.i28": "What is the sensible next step?",
+  "tool.i28.why": "What you could not see at 20 px can be a wide hole on the wall.",
+  "tool.i29": "What could the machine not do?",
+  "tool.i29.why": "Each letter got the same width, so no pair could move closer.",
+  "tool.i30": "What would you tell him?",
+  "tool.i30.why": "Hand work pays in large words. In small text the program follows the table of the font.",
+  "tool.i31": "What gets harder?",
+  "tool.i31.why": "When letter gaps come near to word gaps, the words run together. So the web standard names a value for both."
+ }
+}

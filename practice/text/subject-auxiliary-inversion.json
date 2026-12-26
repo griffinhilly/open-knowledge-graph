@@ -1,0 +1,196 @@
+{
+ "title": "When the helper steps in front",
+ "intro": "You are learning when a helping verb goes before the subject, and how to turn a sentence that way.",
+ "errors": {
+  "takes-it-for-a-question": {
+   "means": "You took it for a question. The order is known best from questions.",
+   "next": "Look for a question mark and ask whether it wants an answer."
+  },
+  "overlooks-the-opening": {
+   "means": "You missed the limiting word at the front. A word such as “seldom” does not look negative.",
+   "next": "Look at the first words and ask whether they limit the verb."
+  },
+  "overlooks-the-if": {
+   "means": "You missed that “if” is hidden. The word itself is missing.",
+   "next": "Put “if” in front and see whether the sentence stays the same."
+  },
+  "overlooks-the-echo": {
+   "means": "You missed that it answers another sentence. The short line has lost its verb.",
+   "next": "Look at the sentence that came before it."
+  },
+  "leaves-the-order": {
+   "means": "You left the subject before the helper, which is the usual order.",
+   "next": "Put the first helper in front of the subject."
+  },
+  "moves-the-main-verb": {
+   "means": "You moved the main verb. Old books do so.",
+   "next": "Bring in “do,” “does” or “did.”"
+  },
+  "takes-another-helper": {
+   "means": "You took a helper that does not belong there. You may have looked only at the subject.",
+   "next": "Check which helper the first sentence has, and in which time."
+  },
+  "turns-yes-into-no": {
+   "means": "You agreed where you should deny, or the other way round. “So” and “neither” are easy to swap.",
+   "next": "Ask whether the first sentence is a yes or a no."
+  },
+  "overlooks-the-question": {
+   "means": "You missed that this is a question. You may have looked for a rarer reason.",
+   "next": "Look at the end mark and ask whether somebody wants an answer."
+  }
+ },
+ "tasks": {
+  "why-is-it-turned": {
+   "title": "Why is it turned?",
+   "about": "This checks that you can give the reason why the helper stands before the subject."
+  },
+  "turn-it-keep-the-sense": {
+   "title": "Turn it, keep the sense",
+   "about": "This checks that you can choose the turned version in school English."
+  },
+  "loud-and-quiet": {
+   "title": "Loud and quiet",
+   "materials": "paper, pencil",
+   "setup": "Two versions:\n{t}\n{p}",
+   "say": "Find the place where they differ and ring the helper. Which word weighs more in the first one? Here are two places: {w}. Which version fits where, and why? There may be two good answers. Write a third version of your own. Read a page of a novel or a newspaper. Can you find one turned sentence that is no question?",
+   "watch": [
+    {
+     "see": "If you call the turned one better:",
+     "means": "It is only more formal or louder.",
+     "next": "Say whom it would make smile, and whom it would tire."
+    },
+    {
+     "see": "If you turn a sentence with “sometimes”:",
+     "means": "“Sometimes” does not limit as “never” does.",
+     "next": "Try “rarely” or “only then.”"
+    },
+    {
+     "see": "If you find none on the page:",
+     "means": "Turned sentences that ask nothing are rare.",
+     "next": "Look for openings with “not,” “only,” “nor” or “neither.”"
+    },
+    {
+     "see": "If both places get the same version:",
+     "means": "That is fine if you can say why.",
+     "next": "Think of the reader who is in a hurry."
+    }
+   ]
+  },
+  "echo-game": {
+   "title": "The echo game",
+   "materials": "slips of paper, pencil",
+   "setup": "Write each sentence on a slip and mix them:\n{a}",
+   "say": "Draw one and answer at once that the same is so for you. The answers, one for each:\n{b}\nNow answer that it is not so for you: “I do.” “I don’t.” There is no turning here. Why? Write six new slips: two with “have,” one with “be” and one in the past. With a partner, one draws and reads, and the other echoes.",
+   "safety": "Play with the sentences on the slips. Nobody has to tell true things.",
+   "watch": [
+    {
+     "see": "If you say “me too”:",
+     "means": "That is right in talk, and the turned echo is a second way.",
+     "next": "Add it: “So do I.”"
+    },
+    {
+     "see": "If you echo “I went” with “So was I”:",
+     "means": "The helper is borrowed from another sentence.",
+     "next": "Ask “Did you go?” and then say “So did I.”"
+    },
+    {
+     "see": "If you echo a no with “so”:",
+     "means": "Then you say yes.",
+     "next": "Use “neither” or “nor” after a no."
+    },
+    {
+     "see": "If you answer “So have I” to “I have a sister”:",
+     "means": "Some speakers do, above all in Britain, and America usually says “So do I.”",
+     "next": "Keep either, since both are fine."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "why": "The helper stands before the subject. Why? Tap one. Then tap the check mark.",
+  "why.q": "The sentence wants an answer.",
+  "why.n": "The opening says no, hardly or only, and the helper follows it at once.",
+  "why.i": "Put “if” in front and the usual order back, and the sense is the same.",
+  "why.e": "“So,” “neither” or “nor” picks up what was said, and the helper follows.",
+  "why.q1": "The asker wants a yes or a no.",
+  "why.n1": "“Seldom” means not often.",
+  "why.i1": "It means “if I had seen the sign.”",
+  "why.e1": "Her aunt plays chess too.",
+  "why.q2": "“What” asks, and “did” comes before “the inspector.”",
+  "why.n2": "“Not until” holds the arrival back.",
+  "why.i2": "It means “if you should need a blanket.”",
+  "why.e2": "My dad can’t swim either.",
+  "why.q3": "The sentence wants a yes or a no.",
+  "why.n3": "“Under no circumstances” forbids.",
+  "why.i3": "It means “if the lake were deeper.”",
+  "why.e3": "The train was late too.",
+  "why.q4": "“Where” asks.",
+  "why.n4": "“Only after” rules out any time before.",
+  "why.i4": "It means “if anyone had told us.” This part can also stand last.",
+  "why.e4": "His sister hasn’t called either.",
+  "why.q5": "This is a request in the form of a question.",
+  "why.n5": "“No sooner” is negative.",
+  "why.i5": "It means “if the rope had been shorter.”",
+  "why.e5": "I love them too.",
+  "why.q6": "The short form n’t moves along with “is,” and it still asks.",
+  "why.n6": "Here “little” means not at all.",
+  "why.i6": "It means “if it should rain.”",
+  "why.e6": "The café won’t open either.",
+  "why.q7": "“How long” asks.",
+  "why.n7": "“Rarely” means not often.",
+  "why.i7": "It means “if I were the captain.”",
+  "why.e7": "The Garcias have moved away too.",
+  "why.q8": "“Does” comes in, since “speak” has no helper.",
+  "why.n8": "“At no point” means never.",
+  "why.i8": "It means “if you had not been so hungry.”",
+  "why.e8": "We didn’t laugh either.",
+  "turn.i1": "Which version is in school English and keeps the sense? Tap one. Then tap the check mark.",
+  "turn.i1.why": "“Have” steps before “I.”",
+  "turn.i2": "Which version is in school English and keeps the sense? Tap one. Then tap the check mark.",
+  "turn.i2.why": "There is no helper, so “does” comes in, and “speak” is plain.",
+  "turn.i3": "Which version is in school English and keeps the sense? Tap one. Then tap the check mark.",
+  "turn.i3.why": "“Had” steps to the front and does the work of “if.”",
+  "turn.i4": "Which version is in school English and keeps the sense? Tap one. Then tap the check mark.",
+  "turn.i4.why": "The first sentence has “am,” so the echo has “am.”",
+  "turn.i5": "Which version is in school English and keeps the sense? Tap one. Then tap the check mark.",
+  "turn.i5.why": "The first sentence is a no with “do.”",
+  "turn.i6": "Which version is in school English and keeps the sense? Tap one. Then tap the check mark.",
+  "turn.i6.why": "The sentence is in the past, so “did” comes in.",
+  "turn.i7": "Which version is in school English and keeps the sense? Tap one. Then tap the check mark.",
+  "turn.i7.why": "“Should” steps before “you.”",
+  "turn.i8": "Which version is in school English and keeps the sense? Tap one. Then tap the check mark.",
+  "turn.i8.why": "“Paints” has no helper, so the echo takes “does.”",
+  "turn.i9": "Which version is in school English and keeps the sense? Tap one. Then tap the check mark.",
+  "turn.i9.why": "A form of “be” moves by itself.",
+  "turn.i10": "Which version is in school English and keeps the sense? Tap one. Then tap the check mark.",
+  "turn.i10.why": "The first sentence is a no with “has,” so you need “neither has.”",
+  "turn.i11": "Which version is in school English and keeps the sense? Tap one. Then tap the check mark.",
+  "turn.i11.why": "Only the first half turns.",
+  "turn.i12": "Which version is in school English and keeps the sense? Tap one. Then tap the check mark.",
+  "turn.i12.why": "“Were” steps before “the wall.”",
+  "turn.i13": "Which version is in school English and keeps the sense? Tap one. Then tap the check mark.",
+  "turn.i13.why": "The sentence is in the past, so “did” comes in, and “understand” is plain.",
+  "turn.i14": "Which version is in school English and keeps the sense? Tap one. Then tap the check mark.",
+  "turn.i14.why": "“Went” has no helper, so “did” comes in.",
+  "turn.i15": "Which version is in school English and keeps the sense? Tap one. Then tap the check mark.",
+  "turn.i15.why": "“Had” steps before “the guests.”",
+  "turn.i16": "Which version is in school English and keeps the sense? Tap one. Then tap the check mark.",
+  "turn.i16.why": "The first sentence is a no with “can.”",
+  "turn.i17": "Which version is in school English and keeps the sense? Tap one. Then tap the check mark.",
+  "turn.i17.why": "“May” is the helper.",
+  "turn.i18": "Which version is in usual school English? Tap one. Then tap the check mark.",
+  "turn.i18.why": "“Not long ago” only gives a time. The fox did live here.",
+  "turn.i19": "Which version is in school English and keeps the sense? Tap one. Then tap the check mark.",
+  "turn.i19.why": "“Did” shows the past, so “win” is plain.",
+  "turn.i20": "Which version is in school English and keeps the sense? Tap one. Then tap the check mark.",
+  "turn.i20.why": "“Had” steps before “anyone.”",
+  "turn.i21": "Which version is in school English and keeps the sense? Tap one. Then tap the check mark.",
+  "turn.i21.why": "The helper of the first sentence is “is.”",
+  "turn.i22": "Which version is in school English and keeps the sense? Tap one. Then tap the check mark.",
+  "turn.i22.why": "Only the first helper moves, and “been” stays.",
+  "turn.i23": "Which version is in school English and keeps the sense? Tap one. Then tap the check mark.",
+  "turn.i23.why": "The first sentence is a no with “have.”",
+  "turn.i24": "Which version is in school English and keeps the sense? Tap one. Then tap the check mark.",
+  "turn.i24.why": "The verb is past with no helper, so “did” comes, then plain “give.”"
+ }
+}

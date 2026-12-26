@@ -1,0 +1,192 @@
+{
+ "title": "Antithesis and chiasmus",
+ "intro": "You are learning two ways to balance a line: opposites side by side, and an order turned round. You also test whether such a line is true.",
+ "errors": {
+  "antithesis-as-turned": {
+   "means": "You saw a turn where the order stays. The opposites may have jumped out at you.",
+   "next": "Write A and B over the main words. Is it A B A B or A B B A?"
+  },
+  "antithesis-as-plain": {
+   "means": "You missed the opposites. The even form is easier to see.",
+   "next": "Look for a pair such as “early” and “late.”"
+  },
+  "turned-as-antithesis": {
+   "means": "You looked for opposites and overlooked the turn. Both halves look alike.",
+   "next": "Check in which order the two main words come back."
+  },
+  "turned-as-plain": {
+   "means": "You missed the turn. The same words return, so it may seem a plain repeat.",
+   "next": "Find the word that ends the first half and the word that begins the second."
+  },
+  "plain-as-antithesis": {
+   "means": "You saw opposites where there are none. Two halves in one form can feel like a contrast.",
+   "next": "Name the two opposites."
+  },
+  "plain-as-turned": {
+   "means": "You saw a turn where there is none. A word coming back is not enough.",
+   "next": "Check whether the order changes."
+  },
+  "keeps-the-order": {
+   "means": "This ending keeps the old order. It is even, but it does not turn.",
+   "next": "Let the second half begin with what came last in the first."
+  },
+  "turns-into-nonsense": {
+   "means": "The words are moved, but the sense breaks. Not every pair of words can be swapped.",
+   "next": "Say the second half plainly and see what it claims."
+  },
+  "no-opposite": {
+   "means": "This ending has an even form but no opposites.",
+   "next": "Name the pair of opposites before you choose."
+  }
+ },
+ "tasks": {
+  "straight-turned-or-only-even": {
+   "title": "Turned or not?",
+   "about": "This checks that you can tell opposites, a turned order and plain even form apart."
+  },
+  "finish-the-line": {
+   "title": "Finish the line",
+   "about": "This checks that you can finish a line with opposites or with a turn that makes sense."
+  },
+  "is-the-turned-half-true": {
+   "title": "Test a turned line",
+   "materials": "paper, pencil",
+   "setup": "A line to test:\n{l}",
+   "say": "Write A and B over the main words. Where is the turn? Write each half in plain words. Test each half alone: does it always hold, sometimes, or only sound good? Then think about this:\n{q}\nWrite a fair, less brilliant sentence that says what is true in the line. When would you still use the first one?",
+   "watch": [
+    {
+     "see": "If you say that it sounds right:",
+     "means": "The form helps it to sound right.",
+     "next": "Say it plainly and ask again."
+    },
+    {
+     "see": "If you call the line false because it is polished:",
+     "means": "Polish proves nothing, in either direction.",
+     "next": "Test the halves."
+    },
+    {
+     "see": "If you cannot say the second half plainly:",
+     "means": "Perhaps it says little.",
+     "next": "Write what the listener is meant to feel."
+    },
+    {
+     "see": "If you jump to agreeing or disagreeing with the speaker:",
+     "means": "Agreeing is a further step.",
+     "next": "Describe what the turn does first."
+    }
+   ]
+  },
+  "write-one-turn": {
+   "title": "Write a turn",
+   "materials": "paper, pencil",
+   "setup": "Your subject: {t}.",
+   "say": "Collect opposites, for example: {w}. Write three lines with opposites in the same places. Then choose two words and write a turned line: A B, B A. Does the second half say something new and true? If not, try two other words. Put your best line at the end of three plain sentences. Read it aloud, or sign or tap it. Where is the turn?",
+   "watch": [
+    {
+     "see": "If your turn is only a swap, such as “cats like boxes, boxes like cats”:",
+     "means": "It is a joke at best.",
+     "next": "Look for a verb that works both ways: “make,” “need” or “find.”"
+    },
+    {
+     "see": "If your line has opposites, but the halves differ in form:",
+     "means": "The contrast is then hard to hear.",
+     "next": "Let both halves begin with the same kind of word."
+    },
+    {
+     "see": "If you have a turned line in every sentence:",
+     "means": "Your reader gets tired.",
+     "next": "Keep one."
+    },
+    {
+     "see": "If you know your line from somewhere:",
+     "means": "That happens to writers.",
+     "next": "Say where it comes from, or change it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "kind": "How are the two halves built? Tap one. Then tap the check mark.",
+  "kind.a": "Two opposites stand in the same places.",
+  "kind.c": "What comes last in the first half comes first in the second.",
+  "kind.p": "The halves match in form and add to one another.",
+  "kind.a1": "“Best” and “worst” stand in the same place.",
+  "kind.c1": "“Fair, foul” turns into “foul, fair.”",
+  "kind.p1": "The halves give two sounds of one kind.",
+  "kind.a2": "“Came” faces “left,” and “smile” faces “sigh.”",
+  "kind.c2": "“Man, slave” turns into “slave, man.”",
+  "kind.p2": "The halves give two jobs.",
+  "kind.a3": "“Rich” and “poor” stand in the same place.",
+  "kind.c3": "“Work, live” turns into “live, work.”",
+  "kind.p3": "One act comes after the other.",
+  "kind.a4": "“Softly” faces “loudly,” and “anger” faces “joy.”",
+  "kind.c4": "“Sailors, captain” turns into “captain, sailors.”",
+  "kind.p4": "Both halves name good things.",
+  "kind.a5": "“Narrow” and “wide” stand in the same place.",
+  "kind.c5": "“Plan, people” turns into “people, plan.”",
+  "kind.p5": "“The names” returns in the same order. Stars and stones are no opposites.",
+  "kind.a6": "“Forgets” faces “remembers,” and “insult” faces “kindness.”",
+  "kind.c6": "“You, phone” turns into “phone, you.”",
+  "kind.p6": "The halves name two kinds of animal that go together.",
+  "kind.a7": "“Early” and “late” stand in the same place.",
+  "kind.c7": "Thing and place turn into place and thing: “heart, city” and “village, hat.”",
+  "kind.p7": "The halves name two materials.",
+  "kind.a8": "“Summer” faces “winter,” and “gave” faces “took.”",
+  "kind.c8": "“Read, forget” turns into “forget, read.”",
+  "kind.p8": "“I like” returns in the same place.",
+  "kind.a9": "“Beginning” faces “end,” and “noise” faces “silence.”",
+  "kind.c9": "“We, garden” turns into “garden, us.”",
+  "kind.p9": "Two people do two jobs, in the same order.",
+  "kind.a10": "“Small” faces “large,” and “built” faces “broke.”",
+  "kind.c10": "“Guest, song” turns into “song, guest.”",
+  "kind.p10": "“Rain filled” returns in the same place.",
+  "finish.i1": "Which ending does what is asked? Tap one. Then tap the check mark.",
+  "finish.i1.why": "“River, town” turns into “town, river.”",
+  "finish.i2": "Which ending does what is asked? Tap one. Then tap the check mark.",
+  "finish.i2.why": "“Soft” and “hard” are opposites.",
+  "finish.i3": "Which ending does what is asked? Tap one. Then tap the check mark.",
+  "finish.i3.why": "“Boat, water” turns into “water, boat.”",
+  "finish.i4": "Which ending does what is asked? Tap one. Then tap the check mark.",
+  "finish.i4.why": "“Day” faces “night,” and “sold” faces “bought.”",
+  "finish.i5": "Which ending does what is asked? Tap one. Then tap the check mark.",
+  "finish.i5.why": "“Teachers, pupils” turns into “pupils, teachers.”",
+  "finish.i6": "Which ending does what is asked? Tap one. Then tap the check mark.",
+  "finish.i6.why": "“Many” faces “few,” and “begin” faces “finish.”",
+  "finish.i7": "Which ending does what is asked? Tap one. Then tap the check mark.",
+  "finish.i7.why": "“Write, alone” turns into “alone, write.” Now the reason runs the other way.",
+  "finish.i8": "Which ending does what is asked? Tap one. Then tap the check mark.",
+  "finish.i8.why": "“Young” and “old” stand in the same place.",
+  "finish.i9": "Which ending does what is asked? Tap one. Then tap the check mark.",
+  "finish.i9.why": "“Going, quiet” turns into “quiet, going.”",
+  "finish.i10": "Which ending does what is asked? Tap one. Then tap the check mark.",
+  "finish.i10.why": "“First” faces “last,” and “hurry” faces “rest.”",
+  "finish.i11": "Which ending does what is asked? Tap one. Then tap the check mark.",
+  "finish.i11.why": "“Host, guest” turns into “guest, host.”",
+  "finish.i12": "Which ending does what is asked? Tap one. Then tap the check mark.",
+  "finish.i12.why": "“Town, woods” turns into “woods, town.”",
+  "finish.i13": "Which ending does what is asked? Tap one. Then tap the check mark.",
+  "finish.i13.why": "“Small” and “huge” stand in the same place.",
+  "finish.i14": "Which ending does what is asked? Tap one. Then tap the check mark.",
+  "finish.i14.why": "“We, fire” turns into “fire, us.” Here “feeds” now means cooking.",
+  "finish.i15": "Which ending does what is asked? Tap one. Then tap the check mark.",
+  "finish.i15.why": "“Yesterday” faces “today,” and “shout” faces “whisper.”",
+  "finish.i16": "Which ending does what is asked? Tap one. Then tap the check mark.",
+  "finish.i16.why": "“Questions, answers” turns into “answers, questions.”",
+  "finish.i17": "Which ending does what is asked? Tap one. Then tap the check mark.",
+  "finish.i17.why": "“Proud” faces “humble,” and “down” faces “up.”",
+  "finish.i18": "Which ending does what is asked? Tap one. Then tap the check mark.",
+  "finish.i18.why": "“Dog, boy” turns into “boy, dog.”",
+  "finish.i19": "Which ending does what is asked? Tap one. Then tap the check mark.",
+  "finish.i19.why": "“Castle” and “trash” stand in the same place.",
+  "finish.i20": "Which ending does what is asked? Tap one. Then tap the check mark.",
+  "finish.i20.why": "“Face, town” turns into “town, face.”",
+  "finish.i21": "Which ending does what is asked? Tap one. Then tap the check mark.",
+  "finish.i21.why": "“Storm” faces “sunshine,” and “united” faces “divided.”",
+  "finish.i22": "Which ending does what is asked? Tap one. Then tap the check mark.",
+  "finish.i22.why": "“Sings, happy” turns into “happy, sings.”",
+  "finish.i23": "Which ending does what is asked? Tap one. Then tap the check mark.",
+  "finish.i23.why": "“Up” faces “down,” and “some” faces “others.”",
+  "finish.i24": "Which ending does what is asked? Tap one. Then tap the check mark.",
+  "finish.i24.why": "“Hide, afraid” turns into “afraid, hide.”"
+ }
+}

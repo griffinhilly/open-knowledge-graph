@@ -1,0 +1,253 @@
+{
+ "title": "Cash flow",
+ "intro": "You are learning to follow money by its dates. You find the lowest day and ways to get through it.",
+ "errors": {
+  "howoftendoesit-as-m": {
+   "means": "You may have thought of usual bills, not of how often they come.",
+   "next": "Does it come in April and in May?"
+  },
+  "howoftendoesit-as-y": {
+   "means": "You may have taken a surprise or a monthly bill for one that comes once or twice a year at a known time.",
+   "next": "Do they know today about when it comes, and is it only now and then?"
+  },
+  "howoftendoesit-as-s": {
+   "means": "You may think that rare and unknown are the same.",
+   "next": "Could it have been written into a calendar?"
+  },
+  "leaves-out-the-first": {
+   "means": "You may have stopped before the last bill in front of the pay.",
+   "next": "Which bills come before the pay?"
+  },
+  "adds-instead": {
+   "means": "You may have added a bill to the balance.",
+   "next": "A bill makes the balance smaller."
+  },
+  "forgets-one-bill": {
+   "means": "You may have counted only one of the bills.",
+   "next": "Count both bills."
+  },
+  "whole-bill-at-once": {
+   "means": "You may have taken the bill in full.",
+   "next": "Share it by the months."
+  },
+  "gives-what-is-there": {
+   "means": "You may have given what is in the account.",
+   "next": "Take the account away from the bills."
+  },
+  "takes-a-later-bill": {
+   "means": "You may have taken off a bill that comes after the pay.",
+   "next": "Stop on the day before the pay."
+  },
+  "by-the-wrong-months": {
+   "means": "You may have shared by the wrong number of months.",
+   "next": "For how many months is one bill?"
+  },
+  "gives-the-bills": {
+   "means": "You may have stopped at the sum of the bills.",
+   "next": "How much of it is there already?"
+  },
+  "looks-at-the-end": {
+   "means": "You may have looked at the end instead of the lowest point.",
+   "next": "Write the balance after every line."
+  },
+  "totals-are-enough": {
+   "means": "You may be looking at the totals only.",
+   "next": "What is in the account on that day?"
+  },
+  "blames-the-person": {
+   "means": "You may take a gap for a fault.",
+   "next": "Which dates does the person not choose?"
+  },
+  "cannot-be-known": {
+   "means": "You may treat a known bill as a surprise.",
+   "next": "Did it come last year?"
+  },
+  "borrow-and-forget": {
+   "means": "You may have closed the gap without counting its price.",
+   "next": "What does it cost, and will the gap come back?"
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again. What follows from it?"
+  }
+ },
+ "tasks": {
+  "how-often-does-it-come": {
+   "title": "How often does it come?",
+   "about": "This checks that you can tell a monthly cost, a rare known one and a surprise apart."
+  },
+  "follow-the-balance": {
+   "title": "Follow the balance",
+   "about": "This checks that you can work out the lowest balance, a gap or a monthly share."
+  },
+  "why-did-it-run-dry": {
+   "title": "Why did it run dry?",
+   "about": "This checks that you can say why money ran short and what would help."
+  },
+  "a-calendar-that-holds": {
+   "title": "A calendar that holds",
+   "materials": "Paper, a pencil and a page with 31 boxes.",
+   "setup": "An invented month:\n{p}",
+   "say": "1. Write each sum in the box of its day, with plus or minus.\n2. Go from day to day. Write the balance in each box that changes it.\n3. Circle the lowest day.\n4. Find two ways to lift it: move a date, pay in parts or keep a small sum back.\n5. Redraw the month with one of them.\n6. This rare bill is known:\n{y}\nWrite its share into each month.",
+   "watch": [
+    {
+     "see": "If you worked out only the last day:",
+     "means": "The gap hides in the middle.",
+     "next": "Write the balance after every line."
+    },
+    {
+     "see": "If your lowest day is still below zero:",
+     "means": "Then one step is not enough.",
+     "next": "Move a second date or split a bill."
+    },
+    {
+     "see": "If you put the rare bill in full into one month:",
+     "means": "That makes the next gap.",
+     "next": "Share it by the months until it is due."
+    },
+    {
+     "see": "If you closed the gap with a loan:",
+     "means": "It may cost a fee, and the gap comes back.",
+     "next": "Try the dates first."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home.",
+   "values": {
+    "start 200; rent 650 on the 1st; pay 900 on the 5th and on the 19th; food 80 on the 6th, 13th, 20th and 27th; phone 40 on the 10th": "Start 200.\nRent 650 on the 1st.\nPay 900 on the 5th and on the 19th.\nFood 80 on the 6th, 13th, 20th and 27th.\nPhone 40 on the 10th.",
+    "120 dollars in six months": "120 dollars in six months.",
+    "start 500; power 90 on the 3rd; car loan 210 on the 8th; rent 700 on the 12th; pay 1,500 on the 15th; food 300 on the 16th": "Start 500.\nPower 90 on the 3rd.\nCar loan 210 on the 8th.\nRent 700 on the 12th.\nPay 1,500 on the 15th.\nFood 300 on the 16th.",
+    "240 dollars in a year": "240 dollars in a year.",
+    "start 100; pay 400 each Friday, the 5th, 12th, 19th and 26th; rent 600 on the 10th; food 70 on each Saturday; bus 50 on the 2nd": "Start 100.\nPay 400 each Friday, the 5th, 12th, 19th and 26th.\nRent 600 on the 10th.\nFood 70 on each Saturday.\nBus 50 on the 2nd.",
+    "96 dollars in eight months": "96 dollars in eight months.",
+    "start 900; rent 800 on the 1st; insurance 180 on the 4th; pay 2,000 on the 14th; food 100 on the 7th, 15th and 23rd": "Start 900.\nRent 800 on the 1st.\nInsurance 180 on the 4th.\nPay 2,000 on the 14th.\nFood 100 on the 7th, 15th and 23rd.",
+    "600 dollars in a year": "600 dollars in a year."
+   }
+  }
+ },
+ "lines": {
+  "howoftendoesit": "An invented household looks ahead for a year. What kind of cost is this? Tap one. Then tap the check mark.",
+  "howoftendoesit.m": "It comes each month, so it belongs in each month.",
+  "howoftendoesit.y": "The date or the season is known, so it can be shared by the months.",
+  "howoftendoesit.s": "Nobody can know when it comes or if it comes.",
+  "followthebalan.i1": "What is the lowest balance of the month? Tap one. Then tap the check mark.",
+  "followthebalan.i1.why": "400 less 150 is 250. 250 less 80 is 170. The pay comes only after that.",
+  "followthebalan.i2": "How much should be put aside each month for both? Tap one. Then tap the check mark.",
+  "followthebalan.i2.why": "192 shared by 12 is 16.\n78 shared by 6 is 13.\n16 plus 13 is 29.",
+  "followthebalan.i3": "How much is missing before the pay comes? Tap one. Then tap the check mark.",
+  "followthebalan.i3.why": "600 plus 100 is 700.\n700 less 260 is 440.\nThe pay of 900 is not there yet.",
+  "followthebalan.i4": "How low does the balance go? Tap one. Then tap the check mark.",
+  "followthebalan.i4.why": "400 less 100 is 300. 300 less 60 is 240. The pay comes only after that.",
+  "followthebalan.i5": "What is the share of one month? Tap one. Then tap the check mark.",
+  "followthebalan.i5.why": "168 shared by 12 is 14.\n60 shared by 6 is 10.\n14 plus 10 is 24.",
+  "followthebalan.i6": "How large is the gap on the 3rd? Tap one. Then tap the check mark.",
+  "followthebalan.i6.why": "350 plus 40 is 390.\n390 less 70 is 320.\nThe pay of 1,500 is not there yet.",
+  "followthebalan.i7": "What is there on Friday morning, before the pay? Tap one. Then tap the check mark.",
+  "followthebalan.i7.why": "700 less 300 is 400. 400 less 140 is 260. The pay comes only after that.",
+  "followthebalan.i8": "Which monthly amount covers them? Tap one. Then tap the check mark.",
+  "followthebalan.i8.why": "204 shared by 12 is 17.\n78 shared by 6 is 13.\n17 plus 13 is 30.",
+  "followthebalan.i9": "How much is short by Tuesday evening? Tap one. Then tap the check mark.",
+  "followthebalan.i9.why": "600 plus 100 is 700.\n700 less 310 is 390.\nThe pay of 1,800 is not there yet.",
+  "followthebalan.i10": "What is the lowest balance of the month? Tap one. Then tap the check mark.",
+  "followthebalan.i10.why": "1,100 less 350 is 750. 750 less 100 is 650. The pay comes only after that.",
+  "followthebalan.i11": "How much should be put aside each month for both? Tap one. Then tap the check mark.",
+  "followthebalan.i11.why": "168 shared by 12 is 14.\n72 shared by 6 is 12.\n14 plus 12 is 26.",
+  "followthebalan.i12": "How much is missing before the pay comes? Tap one. Then tap the check mark.",
+  "followthebalan.i12.why": "450 plus 20 is 470.\n470 less 20 is 450.\nThe pay of 1,400 is not there yet.",
+  "followthebalan.i13": "How low does the balance go? Tap one. Then tap the check mark.",
+  "followthebalan.i13.why": "500 less 150 is 350. 350 less 80 is 270. The pay comes only after that.",
+  "followthebalan.i14": "What is the share of one month? Tap one. Then tap the check mark.",
+  "followthebalan.i14.why": "72 shared by 12 is 6.\n60 shared by 6 is 10.\n6 plus 10 is 16.",
+  "followthebalan.i15": "How large is the gap on the 3rd? Tap one. Then tap the check mark.",
+  "followthebalan.i15.why": "600 plus 140 is 740.\n740 less 320 is 420.\nThe pay of 1,300 is not there yet.",
+  "followthebalan.i16": "What is there on Friday morning, before the pay? Tap one. Then tap the check mark.",
+  "followthebalan.i16.why": "1,100 less 300 is 800. 800 less 60 is 740. The pay comes only after that.",
+  "followthebalan.i17": "Which monthly amount covers them? Tap one. Then tap the check mark.",
+  "followthebalan.i17.why": "144 shared by 12 is 12.\n24 shared by 6 is 4.\n12 plus 4 is 16.",
+  "followthebalan.i18": "How much is short by Tuesday evening? Tap one. Then tap the check mark.",
+  "followthebalan.i18.why": "550 plus 20 is 570.\n570 less 30 is 540.\nThe pay of 1,300 is not there yet.",
+  "followthebalan.i19": "What is the lowest balance of the month? Tap one. Then tap the check mark.",
+  "followthebalan.i19.why": "1,000 less 450 is 550. 550 less 120 is 430. The pay comes only after that.",
+  "followthebalan.i20": "How much should be put aside each month for both? Tap one. Then tap the check mark.",
+  "followthebalan.i20.why": "216 shared by 12 is 18.\n108 shared by 6 is 18.\n18 plus 18 is 36.",
+  "followthebalan.i21": "How much is missing before the pay comes? Tap one. Then tap the check mark.",
+  "followthebalan.i21.why": "650 plus 60 is 710.\n710 less 40 is 670.\nThe pay of 900 is not there yet.",
+  "followthebalan.i22": "How low does the balance go? Tap one. Then tap the check mark.",
+  "followthebalan.i22.why": "400 less 100 is 300. 300 less 60 is 240. The pay comes only after that.",
+  "followthebalan.i23": "What is the share of one month? Tap one. Then tap the check mark.",
+  "followthebalan.i23.why": "228 shared by 12 is 19.\n54 shared by 6 is 9.\n19 plus 9 is 28.",
+  "followthebalan.i24": "How large is the gap on the 3rd? Tap one. Then tap the check mark.",
+  "followthebalan.i24.why": "650 plus 20 is 670.\n670 less 30 is 640.\nThe pay of 1,400 is not there yet.",
+  "followthebalan.i25": "What is there on Friday morning, before the pay? Tap one. Then tap the check mark.",
+  "followthebalan.i25.why": "400 less 100 is 300. 300 less 60 is 240. The pay comes only after that.",
+  "followthebalan.i26": "Which monthly amount covers them? Tap one. Then tap the check mark.",
+  "followthebalan.i26.why": "36 shared by 12 is 3.\n96 shared by 6 is 16.\n3 plus 16 is 19.",
+  "followthebalan.i27": "How much is short by Tuesday evening? Tap one. Then tap the check mark.",
+  "followthebalan.i27.why": "450 plus 20 is 470.\n470 less 210 is 260.\nThe pay of 900 is not there yet.",
+  "followthebalan.i28": "What is the lowest balance of the month? Tap one. Then tap the check mark.",
+  "followthebalan.i28.why": "1,100 less 400 is 700. 700 less 80 is 620. The pay comes only after that.",
+  "followthebalan.i29": "How much should be put aside each month for both? Tap one. Then tap the check mark.",
+  "followthebalan.i29.why": "192 shared by 12 is 16.\n48 shared by 6 is 8.\n16 plus 8 is 24.",
+  "followthebalan.i30": "How much is missing before the pay comes? Tap one. Then tap the check mark.",
+  "followthebalan.i30.why": "450 plus 20 is 470.\n470 less 180 is 290.\nThe pay of 1,500 is not there yet.",
+  "followthebalan.i31": "How low does the balance go? Tap one. Then tap the check mark.",
+  "followthebalan.i31.why": "600 less 200 is 400. 400 less 40 is 360. The pay comes only after that.",
+  "followthebalan.i32": "What is the share of one month? Tap one. Then tap the check mark.",
+  "followthebalan.i32.why": "192 shared by 12 is 16.\n72 shared by 6 is 12.\n16 plus 12 is 28.",
+  "followthebalan.i33": "How large is the gap on the 3rd? Tap one. Then tap the check mark.",
+  "followthebalan.i33.why": "600 plus 140 is 740.\n740 less 330 is 410.\nThe pay of 900 is not there yet.",
+  "followthebalan.i34": "What is there on Friday morning, before the pay? Tap one. Then tap the check mark.",
+  "followthebalan.i34.why": "700 less 250 is 450. 450 less 80 is 370. The pay comes only after that.",
+  "followthebalan.i35": "Which monthly amount covers them? Tap one. Then tap the check mark.",
+  "followthebalan.i35.why": "48 shared by 12 is 4.\n84 shared by 6 is 14.\n4 plus 14 is 18.",
+  "followthebalan.i36": "How much is short by Tuesday evening? Tap one. Then tap the check mark.",
+  "followthebalan.i36.why": "400 plus 60 is 460.\n460 less 170 is 290.\nThe pay of 800 is not there yet.",
+  "whydiditrundry.i1": "Why is there trouble? Tap one. Then tap the check mark.",
+  "whydiditrundry.i1.why": "The totals are even, the dates are not.",
+  "whydiditrundry.i2": "What was missing? Tap one. Then tap the check mark.",
+  "whydiditrundry.i2.why": "A bill that came last March was known ahead.",
+  "whydiditrundry.i3": "What does this change? Tap one. Then tap the check mark.",
+  "whydiditrundry.i3.why": "The same bill hurts less two days after the pay.",
+  "whydiditrundry.i4": "What does it do? Tap one. Then tap the check mark.",
+  "whydiditrundry.i4.why": "The fee has to be paid too.",
+  "whydiditrundry.i5": "What is a sound use of the third? Tap one. Then tap the check mark.",
+  "whydiditrundry.i5.why": "It comes twice a year and can be planned.",
+  "whydiditrundry.i6": "Which day needs a look? Tap one. Then tap the check mark.",
+  "whydiditrundry.i6.why": "One small surprise on that day would have broken it.",
+  "whydiditrundry.i7": "What does the plan have to do? Tap one. Then tap the check mark.",
+  "whydiditrundry.i7.why": "The year may be even while the months are not.",
+  "whydiditrundry.i8": "When does this plan break? Tap one. Then tap the check mark.",
+  "whydiditrundry.i8.why": "The average hides the expensive months, unless the summer share is kept.",
+  "whydiditrundry.i9": "What is it for? Tap one. Then tap the check mark.",
+  "whydiditrundry.i9.why": "A bill that comes a day early does not break anything.",
+  "whydiditrundry.i10": "What can happen? Tap one. Then tap the check mark.",
+  "whydiditrundry.i10.why": "The day it leaves is not the day it arrives.",
+  "whydiditrundry.i11": "Why? Tap one. Then tap the check mark.",
+  "whydiditrundry.i11.why": "Money on its way is not yet there.",
+  "whydiditrundry.i12": "How can both be true? Tap one. Then tap the check mark.",
+  "whydiditrundry.i12.why": "A year that is fine can hold a bad week.",
+  "whydiditrundry.i13": "What does the shop need? Tap one. Then tap the check mark.",
+  "whydiditrundry.i13.why": "Sold is not yet paid.",
+  "whydiditrundry.i14": "What is the slip? Tap one. Then tap the check mark.",
+  "whydiditrundry.i14.why": "The date is known, so it belongs on the list.",
+  "whydiditrundry.i15": "What happens in December? Tap one. Then tap the check mark.",
+  "whydiditrundry.i15.why": "25 times 12 is 300.",
+  "whydiditrundry.i16": "What is one good question to ask? Tap one. Then tap the check mark.",
+  "whydiditrundry.i16.why": "Many companies move a due date when asked in time.",
+  "whydiditrundry.i17": "What is really free? Tap one. Then tap the check mark.",
+  "whydiditrundry.i17.why": "400 less 380 is 20.",
+  "whydiditrundry.i18": "Will better dates fix it? Tap one. Then tap the check mark.",
+  "whydiditrundry.i18.why": "A gap in the totals needs less cost, more income or help.",
+  "whydiditrundry.i19": "What would have helped most? Tap one. Then tap the check mark.",
+  "whydiditrundry.i19.why": "Then one day of delay would not matter.",
+  "whydiditrundry.i20": "What can she see that a total does not show? Tap one. Then tap the check mark.",
+  "whydiditrundry.i20.why": "The total has no dates.",
+  "whydiditrundry.i21": "What can be planned for this year? Tap one. Then tap the check mark.",
+  "whydiditrundry.i21.why": "Which one comes is unknown. That some come is likely.",
+  "whydiditrundry.i22": "What does the gap cost? Tap one. Then tap the check mark.",
+  "whydiditrundry.i22.why": "15 times 2 is 30.",
+  "whydiditrundry.i23": "What could be tried? Tap one. Then tap the check mark.",
+  "whydiditrundry.i23.why": "The amount may be right and the timing not.",
+  "whydiditrundry.i24": "What does that do? Tap one. Then tap the check mark.",
+  "whydiditrundry.i24.why": "Even payments help with dates. The gap in the total needs help of its own."
+ }
+}

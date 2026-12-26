@@ -1,0 +1,917 @@
+{
+ "topic": "picking-the-right-search-result",
+ "learner": "self",
+ "understand": {
+  "need": "the right result depends on your question: say first what kind of page would answer it: a table, a law, a tester, an eyewitness, a drawing",
+  "wait": "read the whole list before you open anything; in a study professional fact checkers did this and were faster and more often right than historians and students",
+  "three": "look at three things: the address (who?), the title (about what?), the snippet (does it answer, or only promise?)",
+  "near": "nearest to the source wins for facts about somebody’s own affairs: hours, rules, results; for praise and tests take somebody who does not sell it",
+  "fresh": "some questions need this week’s page, others an old one",
+  "rank": "first place is a guess of a program, or paid for (“Sponsored”); it is no verdict",
+  "two": "when it matters, open two that did not copy from each other"
+ },
+ "can": {
+  "line": {
+   "claim": "recognize",
+   "does": "says whether a snippet answers, only names the topic, or means something else"
+  },
+  "pick": {
+   "claim": "explain",
+   "does": "picks the best of three results for a need"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "puts five results in an order and defends it"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "finds what went wrong in somebody’s choice"
+  }
+ },
+ "errors": {
+  "takes-the-topic-for-the-answer": {
+   "looks": "takes a line that only names the topic",
+   "suggests": "the search words are there, so it feels right",
+   "next": "put your question beside the line: could you answer now?"
+  },
+  "overlooks-the-answer": {
+   "looks": "does not see an answer in other words",
+   "suggests": "may look for the words of the question",
+   "next": "what does the line let you say?"
+  },
+  "misses-the-other-meaning": {
+   "looks": "takes a page about something else with the same name",
+   "suggests": "the letters are the same",
+   "next": "which other word in the line shows what it is about?"
+  },
+  "falls-for-the-title": {
+   "looks": "picks a page that has the words but not what is needed",
+   "suggests": "may stop at the title",
+   "next": "say what kind of page you need before you look"
+  },
+  "forgets-who-speaks": {
+   "looks": "picks a page that sells, praises, guesses or is out of date",
+   "suggests": "may not have looked at the address or the date",
+   "next": "who gains if you believe it?"
+  },
+  "calls-it-another-topic": {
+   "looks": "calls a line about the right thing something else",
+   "suggests": "it does not help, so it seems to be about something else",
+   "next": "is it the same thing, only without the answer?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-the-line-tell",
+   "can": "line",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "line",
+    "silent": true,
+    "groups": {
+     "a": "it answers the question",
+     "t": "right topic, no answer yet",
+     "o": "about something else"
+    },
+    "items": [
+     {
+      "t": "How long do owls live?\n“... in the wild a barn owl lives about four years ...”",
+      "g": "a",
+      "e": {
+       "t": "overlooks-the-answer",
+       "o": "overlooks-the-answer"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "When was the Moss Bridge opened?\n“... since 1911, when the mayor cut the ribbon, ...”",
+      "g": "a",
+      "e": {
+       "t": "overlooks-the-answer",
+       "o": "overlooks-the-answer"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Can you freeze cooked rice?\n“Spread it flat to cool, freeze it within the hour.”",
+      "g": "a",
+      "e": {
+       "t": "overlooks-the-answer",
+       "o": "overlooks-the-answer"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Who wrote “The Last Lamp”?\n“Ida Moor finished her only novel, The Last Lamp, in ...”",
+      "g": "a",
+      "e": {
+       "t": "overlooks-the-answer",
+       "o": "overlooks-the-answer"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Does the 7 bus run after midnight?\n“Line 7: first 5:40, last 23:10.”",
+      "g": "a",
+      "e": {
+       "t": "overlooks-the-answer",
+       "o": "overlooks-the-answer"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Why do leaves turn red?\n“... as the green fades, a red color is made in some ...”",
+      "g": "a",
+      "e": {
+       "t": "overlooks-the-answer",
+       "o": "overlooks-the-answer"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "What does “tittle” mean?\n“the small dot above an i or a j”",
+      "g": "a",
+      "e": {
+       "t": "overlooks-the-answer",
+       "o": "overlooks-the-answer"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "How deep is Lake Moss?\n“Divers reach the bottom of Lake Moss at 31 meters.”",
+      "g": "a",
+      "e": {
+       "t": "overlooks-the-answer",
+       "o": "overlooks-the-answer"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "May dogs come into the garden?\n“Visitors: bikes stay at the gate, dogs on a lead.”",
+      "g": "a",
+      "e": {
+       "t": "overlooks-the-answer",
+       "o": "overlooks-the-answer"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "How do you get gum out of wool?\n“... an hour in the freezer, then break it off ...”",
+      "g": "a",
+      "e": {
+       "t": "overlooks-the-answer",
+       "o": "overlooks-the-answer"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Is a tomato a fruit?\n“To a botanist yes, to a cook no.”",
+      "g": "a",
+      "e": {
+       "t": "overlooks-the-answer",
+       "o": "overlooks-the-answer"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "How long do owls live?\n“Everything about owls: our big page for owl lovers.”",
+      "g": "t",
+      "e": {
+       "a": "takes-the-topic-for-the-answer",
+       "o": "calls-it-another-topic"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "When was the Moss Bridge opened?\n“Ten lovely walks across the Moss Bridge.”",
+      "g": "t",
+      "e": {
+       "a": "takes-the-topic-for-the-answer",
+       "o": "calls-it-another-topic"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Can you freeze cooked rice?\n“Rice is eaten all over the world. Read our guide.”",
+      "g": "t",
+      "e": {
+       "a": "takes-the-topic-for-the-answer",
+       "o": "calls-it-another-topic"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Who wrote “The Last Lamp”?\n“The Last Lamp: buy the book at a low price.”",
+      "g": "t",
+      "e": {
+       "a": "takes-the-topic-for-the-answer",
+       "o": "calls-it-another-topic"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Does the 7 bus run after midnight?\n“Line 7 gets new buses with more seats.”",
+      "g": "t",
+      "e": {
+       "a": "takes-the-topic-for-the-answer",
+       "o": "calls-it-another-topic"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Why do leaves turn red?\n“The most beautiful red forests in fall: 40 photos.”",
+      "g": "t",
+      "e": {
+       "a": "takes-the-topic-for-the-answer",
+       "o": "calls-it-another-topic"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "How deep is Lake Moss?\n“Lake Moss is one of the finest lakes for a boat trip.”",
+      "g": "t",
+      "e": {
+       "a": "takes-the-topic-for-the-answer",
+       "o": "calls-it-another-topic"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "May dogs come into the garden?\n“The town garden: opening hours and how to get there.”",
+      "g": "t",
+      "e": {
+       "a": "takes-the-topic-for-the-answer",
+       "o": "calls-it-another-topic"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "How do you get gum out of wool?\n“Wool: how it is made and why it is warm.”",
+      "g": "t",
+      "e": {
+       "a": "takes-the-topic-for-the-answer",
+       "o": "calls-it-another-topic"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Is a tomato a fruit?\n“Tomatoes: when to sow, when to water.”",
+      "g": "t",
+      "e": {
+       "a": "takes-the-topic-for-the-answer",
+       "o": "calls-it-another-topic"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "What is the longest river in Peru?\n“Peru’s rivers and how people use them.”",
+      "g": "t",
+      "e": {
+       "a": "takes-the-topic-for-the-answer",
+       "o": "calls-it-another-topic"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "How long do owls live?\n“The Owls live! Tickets for the spring tour.”",
+      "g": "o",
+      "e": {
+       "a": "misses-the-other-meaning",
+       "t": "misses-the-other-meaning"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "How fast can a jaguar run?\n“Jaguar: test drive at your dealer.”",
+      "g": "o",
+      "e": {
+       "a": "misses-the-other-meaning",
+       "t": "misses-the-other-meaning"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "How do you train a python?\n“Python for beginners: write your first loop.”",
+      "g": "o",
+      "e": {
+       "a": "misses-the-other-meaning",
+       "t": "misses-the-other-meaning"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "What do cranes eat?\n“Cranes for rent, up to 40 tons.”",
+      "g": "o",
+      "e": {
+       "a": "misses-the-other-meaning",
+       "t": "misses-the-other-meaning"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "How warm is it in Paris, Texas?\n“Paris: spring on the river Seine.”",
+      "g": "o",
+      "e": {
+       "a": "misses-the-other-meaning",
+       "t": "misses-the-other-meaning"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "How do you tie a bow?\n“Bow and arrow: clubs near you.”",
+      "g": "o",
+      "e": {
+       "a": "misses-the-other-meaning",
+       "t": "misses-the-other-meaning"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "How big does a bat get?\n“Bats of ash wood, 28 to 32 inches.”",
+      "g": "o",
+      "e": {
+       "a": "misses-the-other-meaning",
+       "t": "misses-the-other-meaning"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "What is a mole on the skin?\n“A mole digs up to 20 meters a day.”",
+      "g": "o",
+      "e": {
+       "a": "misses-the-other-meaning",
+       "t": "misses-the-other-meaning"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "How do you play the horn?\n“The Horn: a mountain hut with twelve beds.”",
+      "g": "o",
+      "e": {
+       "a": "misses-the-other-meaning",
+       "t": "misses-the-other-meaning"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Why does Mercury have no moon?\n“Mercury: the messenger of the old gods.”",
+      "g": "o",
+      "e": {
+       "a": "misses-the-other-meaning",
+       "t": "misses-the-other-meaning"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "How do seals sleep?\n“Rubber seals for windows, cut to size.”",
+      "g": "o",
+      "e": {
+       "a": "misses-the-other-meaning",
+       "t": "misses-the-other-meaning"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "best-of-three",
+   "can": "pick",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "pick",
+    "silent": true,
+    "items": [
+     {
+      "id": "i1",
+      "show": "You want to know when the pool opens today.",
+      "a": "milltown-pool.example: “Hours and closed days, changed this week”",
+      "no": {
+       "things-to-do.example: “The ten best pools for families in summer”": "falls-for-the-title",
+       "milltown-news.example: “Pool opens its doors after repairs” (2021)": "forgets-who-speaks"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "You are 12 and want to understand how a volcano works.",
+      "a": "young-geology.example: “Volcanoes explained in 12 drawings”",
+      "no": {
+       "journal-rocks.example: “Magma viscosity in subduction zones”": "falls-for-the-title",
+       "volcano-toys.example: “Volcanoes at home: kit with red foam”": "forgets-who-speaks"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "You want to know what the town council decided on June 4.",
+      "a": "milltown.example: “Council, minutes of June 4”",
+      "no": {
+       "fair-streets.example: “Why the council must say yes to us”": "forgets-who-speaks",
+       "milltown.example: “How the council works”": "falls-for-the-title"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "You compare two bikes before you buy one.",
+      "a": "cycle-club.example: “Eight bikes tested: good and bad points”",
+      "no": {
+       "swift-bikes.example: “Swift 3 and Swift 4: which one suits you?”": "forgets-who-speaks",
+       "cheap-deals.example: “Swift 3, today only, 30 percent off”": "falls-for-the-title"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A report needs a photo of a barn owl that you may use.",
+      "a": "open-photos.example: “Barn owl, free to use with name”",
+      "no": {
+       "owl-prints.example: “Barn owl posters from 12 dollars”": "forgets-who-speaks",
+       "my-owl-blog.example: “My best owl photos, all rights mine”": "falls-for-the-title"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "You want to mend a flat tire, right now, on your phone.",
+      "a": "fix-a-bike.example: “Flat tire: six steps with pictures”",
+      "no": {
+       "bike-history.example: “Who invented the air-filled tire?”": "falls-for-the-title",
+       "bike-school.example: “Our course: repair, 5 evenings”": "forgets-who-speaks"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "For a talk you want to read what people wrote about the flood of 1908.",
+      "a": "town-archive.example: “Letters from the flood, 1908, scanned”",
+      "no": {
+       "flood-game.example: “The flood of 1908: can you save the town?”": "falls-for-the-title",
+       "weather-now.example: “Flood warnings for today”": "falls-for-the-title"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "You wonder whether the film is worth two hours.",
+      "a": "film-readers.example: “31 reviews, from bad to very good”",
+      "no": {
+       "moonship-film.example: “The film that everybody loves”": "forgets-who-speaks",
+       "moonship-film.example: “Watch the trailer”": "forgets-who-speaks"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "You want to know whether the museum is easy to enter with a wheelchair.",
+      "a": "ship-museum.example: “Getting in: ramps, lift, doors”",
+      "no": {
+       "ship-museum.example: “The old ship: 200 years of history”": "falls-for-the-title",
+       "travel-tips.example: “Museums you must see”": "forgets-who-speaks"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You need the meaning of “ebb”.",
+      "a": "plain-dictionary.example: “ebb: the going out of the tide”",
+      "no": {
+       "ebb-and-flow.example: “Ebb, our new scent for the home”": "forgets-who-speaks",
+       "sea-poems.example: “At ebb I walked alone”": "falls-for-the-title"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You want last week’s result of your team, the Hill Foxes.",
+      "a": "hill-league.example: “Results, week 14”",
+      "no": {
+       "fox-facts.example: “Foxes on the hill: how they live”": "falls-for-the-title",
+       "hill-foxes.example: “Results of our greatest games, 1990 to 2010”": "forgets-who-speaks"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You want to know which side of the street has the shop.",
+      "a": "milltown-map.example: “Mill Street, map with shops”",
+      "no": {
+       "milltown.example: “How Mill Street got its name”": "falls-for-the-title",
+       "shop-ideas.example: “How to open a shop”": "falls-for-the-title"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A classmate says: “The Moss Bridge is 200 years old.” You want to check it.",
+      "a": "town-museum.example: “Moss Bridge, built 1908 to 1911”",
+      "no": {
+       "answers-by-all.example: “i think its 200 years old”": "forgets-who-speaks",
+       "moss-bridge-hotel.example: “Sleep beside the ancient bridge”": "forgets-who-speaks"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "You want to learn to draw hands.",
+      "a": "draw-along.example: “Hands in five lines, lesson 1”",
+      "no": {
+       "hand-doctor.example: “Pain in the hand: what to do”": "falls-for-the-title",
+       "art-shop.example: “Pencils for hands of every size”": "forgets-who-speaks"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You ask whether a lamp may stand near a curtain.",
+      "a": "fire-service.example: “Lamps, curtains and heat: keep apart”",
+      "no": {
+       "nice-rooms.example: “Lamps and curtains: ideas in warm colors”": "falls-for-the-title",
+       "lamp-world.example: “Our lamps are safe and beautiful”": "forgets-who-speaks"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You need tide times at Moss Bay for this Saturday.",
+      "a": "tides.example: “Moss Bay, table for this month”",
+      "no": {
+       "tides.example: “Why there are tides”": "falls-for-the-title",
+       "moss-bay-inn.example: “Rooms with a view of the tide”": "forgets-who-speaks"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You want to know how to say “good evening” in Turkish, with the sound.",
+      "a": "first-words.example: “Turkish greetings, spoken slowly”",
+      "no": {
+       "turkey-trips.example: “Good evening, Istanbul: our night tours”": "forgets-who-speaks",
+       "grammar-turkish.example: “Vowel harmony, chapter 7”": "falls-for-the-title"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Your printer blinks twice. It is an Inkwell 200.",
+      "a": "inkwell.example: “Inkwell 200: what the lights mean”",
+      "no": {
+       "printer-help-now.example: “Call us! We fix all printers”": "forgets-who-speaks",
+       "inkwell.example: “Meet the new Inkwell 300”": "falls-for-the-title"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You want to know what beavers did to the lake near you.",
+      "a": "lake-moss-watch.example: “Beavers at Lake Moss, count and map”",
+      "no": {
+       "beaver-facts.example: “Beavers and their lakes: 20 fun facts”": "falls-for-the-title",
+       "log-cabins.example: “Beaver Lodge: cabins to rent”": "forgets-who-speaks"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You look for the rules of the science fair in your school this year.",
+      "a": "hill-school.example: “Science fair, rules, this spring”",
+      "no": {
+       "science-fairs.example: “How to win any science fair”": "falls-for-the-title",
+       "hill-school.example: “Science fair, photos from last year”": "forgets-who-speaks"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You want to understand why some people are for the new road and some against it.",
+      "a": "milltown-news.example: “New road: four people, four views”",
+      "no": {
+       "road-yes.example: “New road: six good reasons to say yes”": "forgets-who-speaks",
+       "road-no.example: “Stop the road now”": "forgets-who-speaks"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You want the words of a song that your grandmother sang.",
+      "a": "folk-songs.example: “The Miller’s Goat, all five verses”",
+      "no": {
+       "folk-songs.example: “Who collected our songs?”": "falls-for-the-title",
+       "goat-cheese.example: “The miller’s goat cheese”": "forgets-who-speaks"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You ask how many people live in Milltown today.",
+      "a": "county-numbers.example: “People per town, count of this year”",
+      "no": {
+       "milltown.example: “Milltown in 1950: a town of 900”": "forgets-who-speaks",
+       "move-here.example: “Milltown is growing fast!”": "forgets-who-speaks"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You have a rash after a walk in the woods, and your father looks it up with you.",
+      "a": "health-service.example: “Rash after a walk: when to see a doctor”",
+      "no": {
+       "my-story.example: “How I cured my rash with tea”": "forgets-who-speaks",
+       "skin-cream.example: “The cream that helps with every rash”": "forgets-who-speaks"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You want to know who made the statue at the station.",
+      "a": "town-art.example: “Statues of Milltown: artists and years”",
+      "no": {
+       "station-pizza.example: “Meet at the statue, eat with us”": "forgets-who-speaks",
+       "milltown-rail.example: “Station: trains and tickets”": "falls-for-the-title"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A word in an old letter puzzles you: “thou”.",
+      "a": "old-english-words.example: “thou, thee, thine: who said it to whom”",
+      "no": {
+       "letters-today.example: “Old words that make your letter shine”": "falls-for-the-title",
+       "thou-band.example: “THOU: loud, slow, live”": "falls-for-the-title"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "You want a quiet place to read on Sunday afternoon.",
+      "a": "milltown-library.example: “Reading room, open on Sundays”",
+      "no": {
+       "book-chat.example: “Reading on a Sunday: where do you do it?”": "falls-for-the-title",
+       "milltown-library.example: “New books in May”": "falls-for-the-title"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You want to know whether you can keep a hedgehog as a pet where you live.",
+      "a": "state-wildlife.example: “Which wild animals may be kept”",
+      "no": {
+       "hedgehog-love.example: “Our Hedgy is so cute”": "falls-for-the-title",
+       "pet-world.example: “Everything for your hedgehog”": "forgets-who-speaks"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You search for the first page of a story to see whether you like it.",
+      "a": "moor-books.example: “The Last Lamp: read chapter 1”",
+      "no": {
+       "moor-books.example: “The Last Lamp: a note on the cover”": "falls-for-the-title",
+       "book-reports.example: “The Last Lamp: how it ends”": "falls-for-the-title"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You want to know what the weather was like on the day you were born.",
+      "a": "weather-archive.example: “Every day since 1950, by town”",
+      "no": {
+       "weather-now.example: “Milltown: the next ten days”": "falls-for-the-title",
+       "baby-names.example: “Born in the rain? 50 names”": "falls-for-the-title"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "You want to hear both how bees dance and what it means.",
+      "a": "bee-institute.example: “The bee dance, film with comments”",
+      "no": {
+       "honey-house.example: “Honey from happy bees”": "forgets-who-speaks",
+       "dance-club.example: “Learn the bee dance for your party”": "forgets-who-speaks"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "For a debate you need the exact words of a speech.",
+      "a": "speech-archive.example: “Speech at the harbor, full text”",
+      "no": {
+       "milltown-news.example: “Five things we learned from the speech”": "falls-for-the-title",
+       "harbor-fans.example: “What a speech! My favorite line”": "forgets-who-speaks"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "hands-off-the-first-one",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "how loud may music be before it harms the ears?",
+      "l": "1 loud-boxes.example, Sponsored: “Feel the bass!” 2 my-ears.example: “I hear badly, my story” 3 hearing-institute.example: “Noise: levels and hours” 4 band-tips.example: “Ear plugs for drummers” 5 quiz-fun.example: “How old are your ears?”",
+      "v": "3 first, since it names levels and hours; then 4"
+     },
+     {
+      "q": "why did the old mill close?",
+      "l": "1 mill-hotel.example, Sponsored: “Sleep in the old mill” 2 town-museum.example: “The mill, 1820 to 1931” 3 mills-of-the-world.example: “How mills work” 4 my-town-blog.example: “Grandpa worked there” 5 mill-music.example: “The Old Mill, song”",
+      "v": "2 first; 4 is worth reading as the memory of one person"
+     },
+     {
+      "q": "do cats see colors?",
+      "l": "1 cat-toys.example, Sponsored: “Red toys cats love” 2 vet-school.example: “What a cat’s eye can see” 3 cat-forum.example: “mine hates blue” 4 color-names.example: “Cat gray and mouse gray” 5 science-for-you.example: “How we test what animals see”",
+      "v": "2 first, then 5: it tells how one can know"
+     },
+     {
+      "q": "what does it cost to send a parcel to Peru?",
+      "l": "1 fast-parcel.example, Sponsored: “From 9 dollars!” 2 post-office.example: “Parcels abroad: prices” 3 peru-trips.example: “What to pack for Peru” 4 post-office.example: “Prices of 2016” 5 ask-anyone.example: “i paid 40”",
+      "v": "2 first, and compare with 1; “from” means the smallest parcel"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "somebody searches for: {q}\nthe list:\n{l}",
+   "ask": "open nothing yet: before you look at the list again, write what kind of page would answer the question best | write behind each result: who speaks, what for, and whether the line answers | number them from “open first” to “leave” and give the first and the last a reason | one good order begins like this: {v} | which one stood on top, and why? | what would you do if the first page did not help: back to the list, or new words?",
+   "watch": [
+    {
+     "see": "puts number 1 first without a reason",
+     "means": "the top place feels like a prize",
+     "next": "why is it there: did somebody pay?"
+    },
+    {
+     "see": "leaves out every shop",
+     "means": "a shop can be the right place for a price",
+     "next": "what was the question?"
+    },
+    {
+     "see": "trusts only what looks official",
+     "means": "one person’s memory can add something",
+     "next": "what can it show, and what not?"
+    },
+    {
+     "see": "has another order than the example",
+     "means": "several orders can be defended",
+     "next": "say your reason; if it holds, keep the order"
+    }
+   ],
+   "safety": "questions on your own health belong to a grown-up and a doctor, not to a list of results"
+  },
+  {
+   "id": "what-went-wrong-here",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Leo wants to know when the library closes. He opens the first result, a page of tips for tourists, and stands before a shut door.",
+      "w": "he took a page about the library instead of the library’s own page",
+      "m": "read the address; look for the owner of the hours"
+     },
+     {
+      "s": "Mei writes in her report that a tea makes people sleep. She has it from “sleepy-tea.example”, which came first.",
+      "w": "the seller speaks, and the place was perhaps paid for",
+      "m": "open a second page by somebody who sells no tea"
+     },
+     {
+      "s": "Tarek needs the number of people in his town. He takes 41,000 from the snippet. The page says further down: “That was in 1980.”",
+      "w": "he used the snippet as an answer",
+      "m": "open the page and read around the number"
+     },
+     {
+      "s": "Pia wants to know if her essay idea is right. She opens four results; all four say the same, word for word.",
+      "w": "four copies are one page",
+      "m": "look for one that uses other words and names its own source"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "a made-up case: {s}",
+   "ask": "mark the moment at which it went wrong | say what would have been the better look: address, title, snippet, date, or a second page | compare: {w} | write the mended way in three steps; one hint: {m} | which of the mistakes has happened to you, too? it happens to everybody | write a rule for your own use that fits on a sticky note",
+   "watch": [
+    {
+     "see": "blames the search engine",
+     "means": "it only makes a list",
+     "next": "what could the person have seen before opening?"
+    },
+    {
+     "see": "the rule says “always” or “never”",
+     "means": "there will be a case that breaks it",
+     "next": "write “look first” instead"
+    },
+    {
+     "see": "the rule is long",
+     "means": "nobody will remember it",
+     "next": "three words are enough"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "parts of the results page, AI answers": "using-google-search",
+  "better search words": "basic-web-searching",
+  "judging a page once it is open": "evaluating-online-information and evaluating-source-credibility-online",
+  "counterexample or error": "the card what-went-wrong-here"
+ },
+ "sources": [
+  "https://support.google.com/websearch/answer/12412910",
+  "https://blog.google/products/ads-commerce/google-search-sponsored-results-label/",
+  "https://ed.stanford.edu/news/stanford-scholars-observe-experts-see-how-they-evaluate-credibility-information-online (opened: 10 historians, 10 fact checkers, 25 students; fact checkers fastest and most accurate, read the results before clicking, opened new tabs)",
+  "all results, addresses and facts in the lists are invented; that leaves make a red color in fall and that a tittle is the dot: from memory"
+ ],
+ "lines": {
+  "line": "a question and a snippet, both made up. what does the line do?",
+  "line.a": "you could answer after reading the line",
+  "line.t": "it names the topic and does not answer",
+  "line.o": "the words are the same, the thing is not",
+  "line.r1": "A number of years stands there. Now open the page and check it.",
+  "line.r2": "The year is in the line, though the word “opened” is not.",
+  "line.r3": "It says how, so it says that one can.",
+  "line.r4": "The writer is named, in other words than yours.",
+  "line.r5": "The last bus leaves at 23:10. So none runs after midnight.",
+  "line.r6": "A cause is given, at least the beginning of one.",
+  "line.r7": "It is a meaning, short and complete.",
+  "line.r8": "The bottom is at 31 meters, and that is the depth.",
+  "line.r9": "Dogs on a lead may come in.",
+  "line.r10": "It tells what to do.",
+  "line.r11": "It answers twice, and it says for whom.",
+  "line.r12": "It promises everything and says no number.",
+  "line.r13": "The right bridge, but nothing about its age.",
+  "line.r14": "It is about rice, not about freezing it.",
+  "line.r15": "It is the right book, but the writer is not named.",
+  "line.r16": "It is the right line, but there is no hour.",
+  "line.r17": "It shows red leaves and gives no reason.",
+  "line.r18": "“Finest” is not a depth.",
+  "line.r19": "Hours and roads are there. The page may have the rule, but the line does not say it.",
+  "line.r20": "It is about wool, but the gum is missing.",
+  "line.r21": "It helps gardeners, but not with this question.",
+  "line.r22": "It may come on the page. The line does not say.",
+  "line.r23": "These Owls are a band, and “live” is another word here.",
+  "line.r24": "This one has wheels.",
+  "line.r25": "It means the programming language.",
+  "line.r26": "It is about machines.",
+  "line.r27": "That is Paris in France.",
+  "line.r28": "The same letters, another thing.",
+  "line.r29": "Those are for baseball.",
+  "line.r30": "It is about the animal.",
+  "line.r31": "The hut only has the same name.",
+  "line.r32": "It is about the god, not about the planet.",
+  "line.r33": "These seals keep out the wind.",
+  "pick.i1": "three made-up results. which one do you open first?",
+  "pick.i1.why": "The pool itself sets the hours, and the page is fresh.",
+  "pick.i2": "three made-up results. which one do you open first?",
+  "pick.i2.why": "It explains, and it is written for readers like you.",
+  "pick.i3": "three made-up results. which one do you open first?",
+  "pick.i3.why": "Minutes say what was decided. The others want something, or explain how it works in general.",
+  "pick.i4": "three made-up results. which one do you open first?",
+  "pick.i4.why": "A tester who sells neither can name bad points too.",
+  "pick.i5": "three made-up results. which one do you open first?",
+  "pick.i5.why": "The line says that you may use it, and on what condition.",
+  "pick.i6": "three made-up results. which one do you open first?",
+  "pick.i6.why": "Six steps with pictures are what helps at the roadside.",
+  "pick.i7": "three made-up results. which one do you open first?",
+  "pick.i7.why": "Letters from that year are as near as one can get.",
+  "pick.i8": "three made-up results. which one do you open first?",
+  "pick.i8.why": "Thirty-one people disagree there. The makers would not print the bad ones.",
+  "pick.i9": "three made-up results. which one do you open first?",
+  "pick.i9.why": "It is the museum’s own page, and the one about doors and ramps.",
+  "pick.i10": "three made-up results. which one do you open first?",
+  "pick.i10.why": "A dictionary gives the meaning. The poem only uses the word.",
+  "pick.i11": "three made-up results. which one do you open first?",
+  "pick.i11.why": "The league keeps the results, and week 14 was last week.",
+  "pick.i12": "three made-up results. which one do you open first?",
+  "pick.i12.why": "Only a map shows the side.",
+  "pick.i13": "three made-up results. which one do you open first?",
+  "pick.i13.why": "The museum gives years and keeps the papers. The others repeat or advertise.",
+  "pick.i14": "three made-up results. which one do you open first?",
+  "pick.i14.why": "It is a lesson, and it begins at the beginning.",
+  "pick.i15": "three made-up results. which one do you open first?",
+  "pick.i15.why": "The fire service deals with this danger and sells no lamps.",
+  "pick.i16": "three made-up results. which one do you open first?",
+  "pick.i16.why": "You need a table for the place and the day.",
+  "pick.i17": "three made-up results. which one do you open first?",
+  "pick.i17.why": "You want to hear it, and this page speaks.",
+  "pick.i18": "three made-up results. which one do you open first?",
+  "pick.i18.why": "The maker knows its own lights, and this page is about your model.",
+  "pick.i19": "three made-up results. which one do you open first?",
+  "pick.i19.why": "It is about your lake. The fun facts are about beavers anywhere.",
+  "pick.i20": "three made-up results. which one do you open first?",
+  "pick.i20.why": "It is the same school, the same fair and the right year.",
+  "pick.i21": "three made-up results. which one do you open first?",
+  "pick.i21.why": "One page with several views is a good beginning. After that, read one from each side.",
+  "pick.i22": "three made-up results. which one do you open first?",
+  "pick.i22.why": "All five verses are what you asked for.",
+  "pick.i23": "three made-up results. which one do you open first?",
+  "pick.i23.why": "A count from this year answers “today”. “Fast” is no number.",
+  "pick.i24": "three made-up results. which one do you open first?",
+  "pick.i24.why": "A health service says when a doctor is needed. That is the first thing to know.",
+  "pick.i25": "three made-up results. which one do you open first?",
+  "pick.i25.why": "It lists the artists.",
+  "pick.i26": "three made-up results. which one do you open first?",
+  "pick.i26.why": "It explains the word and its use.",
+  "pick.i27": "three made-up results. which one do you open first?",
+  "pick.i27.why": "It names the place, and it is open on the day.",
+  "pick.i28": "three made-up results. which one do you open first?",
+  "pick.i28.why": "The law differs from place to place. The office for wild animals knows yours.",
+  "pick.i29": "three made-up results. which one do you open first?",
+  "pick.i29.why": "Chapter 1 shows you the beginning and gives nothing away.",
+  "pick.i30": "three made-up results. which one do you open first?",
+  "pick.i30.why": "An archive looks back. A forecast looks forward.",
+  "pick.i31": "three made-up results. which one do you open first?",
+  "pick.i31.why": "You can see the dance there, and somebody explains it.",
+  "pick.i32": "three made-up results. which one do you open first?",
+  "pick.i32.why": "Only the full text lets you quote exactly."
+ }
+}

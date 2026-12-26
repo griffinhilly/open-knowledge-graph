@@ -1,0 +1,195 @@
+{
+ "title": "Clear definitions",
+ "intro": "You are learning to test definitions with cases and to mend them. You also find out when a quarrel is only about a word.",
+ "errors": {
+  "swaps-broad-and-narrow": {
+   "means": "You said too broad for too narrow, or the other way round. The words are easy to swap.",
+   "next": "Ask whether something wrong gets in (broad) or something right is left out (narrow)."
+  },
+  "overlooks-the-circle": {
+   "means": "The sentence may sound complete to you, but the word explains itself.",
+   "next": "Ask whether somebody who does not know the word would be any wiser."
+  },
+  "overlooks-the-fault": {
+   "means": "It may fit the first example that comes to your mind.",
+   "next": "Look for the oddest one of its kind."
+  },
+  "doubts-a-good-one": {
+   "means": "You found a fault in a good definition. You may be looking for a trap.",
+   "next": "Name the thing that is wrongly in or out. Is there one?"
+  },
+  "takes-a-fitting-case": {
+   "means": "You named a case on which the word and the definition agree. Good examples come to mind first.",
+   "next": "If the definition says yes and we say yes too, nothing breaks. Look on."
+  },
+  "takes-something-far-off": {
+   "means": "You named a thing that neither of them means.",
+   "next": "If the definition says no and we say no too, nothing breaks. Look on."
+  }
+ },
+ "tasks": {
+  "broad-narrow-or-a-circle": {
+   "title": "Broad, narrow or a circle",
+   "about": "This checks that you can say what is wrong with a definition."
+  },
+  "the-case-that-breaks-it": {
+   "title": "The case that breaks it",
+   "about": "This checks that you can find a case that shows a definition is not good."
+  },
+  "about-the-word-or-the-thing": {
+   "title": "The word or the thing?",
+   "materials": "paper and a pencil",
+   "setup": "Two people quarrel.\n{q}",
+   "say": "Underline the word on which the quarrel hangs.\nWrite what each of them means by it.\nPut the two meanings in place of the word and read the quarrel again. Do they still say opposite things?\nCompare: {g}.\nIf something is left, what could you measure, look up or decide?\nWrite the sentence with which you would end the quarrel.\nThink up a new quarrel of the other kind. If this one was about a word, make one about a thing.",
+   "watch": [
+    {
+     "see": "If you say “only about words, so it does not matter”:",
+     "means": "Sometimes much hangs on a word, such as who counts as a child on the bus.",
+     "next": "Ask what follows from the word here."
+    },
+    {
+     "see": "If you decide who is right before asking what they mean:",
+     "means": "Then you may give a prize for a misunderstanding.",
+     "next": "Find the two meanings first."
+    },
+    {
+     "see": "If you find both right in every case:",
+     "means": "In the quarrel about the lake, at least one of them is wrong.",
+     "next": "Put the meanings in and see whether they still say opposite things."
+    }
+   ],
+   "values": {
+    "A: “The tree is in front of the house.” B: “No, behind it!” A stands on the street, B in the garden.": "A: “The tree is in front of the house.”\nB: “No, behind it!”\nA stands on the street, B in the garden.",
+    "A: “I was first.” B: “No, I was.” A came first through the gate, B reached the bench first.": "A: “I was first.”\nB: “No, I was.”\nA came first through the gate, B reached the bench first.",
+    "A: “The lake is deeper than 20 meters.” B: “No, it is not even 15.”": "A: “The lake is deeper than 20 meters.”\nB: “No, it is not even 15.”",
+    "A: “A tomato is a fruit.” B: “A tomato is a vegetable.” A thinks of the plant, B of the kitchen.": "A: “A tomato is a fruit.”\nB: “A tomato is a vegetable.”\nA thinks of the plant, B of the kitchen."
+   }
+  },
+  "build-it-and-attack-it": {
+   "title": "Build it and attack it",
+   "materials": "paper and a pencil",
+   "setup": "You need a definition of {w} for {f}.",
+   "say": "Write the larger family first, then what sets it apart.\nAttack it with these cases: {c}. Is each one in or out, and is that what you want?\nMend it, and change as little as you can.\nLook for a new case that is in but should be out. Then look for one that is out but should be in.\nRead it to somebody and let them decide a case by it, or try it yourself tomorrow. Do they decide as you do?\nSay in one sentence what the definition is for. Would it do for other purposes too?",
+   "watch": [
+    {
+     "see": "If it gets longer with each case:",
+     "means": "Then it can no longer be used.",
+     "next": "Try saying who decides in doubtful cases."
+    },
+    {
+     "see": "If it uses the word itself:",
+     "means": "That is a circle.",
+     "next": "Cover the word and read on. Is it still clear?"
+    },
+    {
+     "see": "If you look for the one true definition:",
+     "means": "Here it is a definition for one purpose.",
+     "next": "Ask what it should do in this case."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "def": "What do you say to this definition? Tap one. Then tap the check mark.",
+  "def.br": "It lets in too much.",
+  "def.na": "It shuts out too much.",
+  "def.ci": "One must know the word already.",
+  "def.ok": "Nothing is wrongly in or out.",
+  "def.r1": "Tables and beds are furniture, too.",
+  "def.r2": "A slanted diamond has them as well. The right angles are missing.",
+  "def.r3": "So do frogs and most snakes.",
+  "def.r4": "Rulers and scales measure, too.",
+  "def.r5": "Married men would be bachelors then.",
+  "def.r6": "A phone book has many pages.",
+  "def.r7": "Every coast would be one. Water must be all round.",
+  "def.r8": "One rides horses, too.",
+  "def.r9": "Many know a lot and teach nobody.",
+  "def.r10": "A steel chair with three legs falls outside.",
+  "def.r11": "The penguin has been forgotten.",
+  "def.r12": "Clocks with numbers only are clocks as well.",
+  "def.r13": "Novels about ships or crimes are shut out.",
+  "def.r14": "Swimming and running would be out.",
+  "def.r15": "The hamster protests.",
+  "def.r16": "Drum and flute have none.",
+  "def.r17": "Shoes of cloth exist, and wooden ones.",
+  "def.r18": "The bank sends letters, too.",
+  "def.r19": "And a clockmaker is a person who makes clocks. One goes round.",
+  "def.r20": "Whoever does not know “brave” does not know “bravery”.",
+  "def.r21": "Each leans on the other, and nothing carries both.",
+  "def.r22": "Who is an artist? Somebody who makes art.",
+  "def.r23": "The word to be explained stands on both sides.",
+  "def.r24": "“Unfair” already has “fair” in it.",
+  "def.r25": "The word to be explained stands in the explanation.",
+  "def.r26": "It only bends the word.",
+  "def.r27": "And what does it take to win? That is what one wanted to know.",
+  "def.r28": "No shape too many and none too few.",
+  "def.r29": "It lets in every island and leaves the coast outside.",
+  "def.r30": "For the common use of the word it fits.",
+  "def.r31": "4, 0 and 100 are in, 7 is out.",
+  "def.r32": "Every triangle has them, and nothing else does.",
+  "def.r33": "It covers those we call so, and no others.",
+  "def.r34": "“In this list” says that it is fixed for this use. Elsewhere one parent may be enough.",
+  "def.r35": "Exactly these have the extra day.",
+  "def.r36": "Two known words, and all are covered.",
+  "break.i1": "Which case shows that the definition is not good? Tap one. Then tap the check mark.",
+  "break.i1.why": "We call a sled a vehicle, and the definition shuts it out.",
+  "break.i2": "Which case shows that the definition is not good? Tap one. Then tap the check mark.",
+  "break.i2.why": "One can play alone.",
+  "break.i3": "Which case shows that the definition is not good? Tap one. Then tap the check mark.",
+  "break.i3.why": "It is false, but nobody meant to deceive.",
+  "break.i4": "Which case shows that the definition is not good? Tap one. Then tap the check mark.",
+  "break.i4.why": "Whales feed their young with milk and live in the sea.",
+  "break.i5": "Which case shows that the definition is not good? Tap one. Then tap the check mark.",
+  "break.i5.why": "It lives on land and is no mammal.",
+  "break.i6": "Which case shows that the definition is not good? Tap one. Then tap the check mark.",
+  "break.i6.why": "Supper is a meal as well.",
+  "break.i7": "Which case shows that the definition is not good? Tap one. Then tap the check mark.",
+  "break.i7.why": "A frying pan can hurt somebody, and we do not call it a weapon.",
+  "break.i8": "Which case shows that the definition is not good? Tap one. Then tap the check mark.",
+  "break.i8.why": "Many are there, but it is no city.",
+  "break.i9": "Which case shows that the definition is not good? Tap one. Then tap the check mark.",
+  "break.i9.why": "It rhymes, and there is no tune.",
+  "break.i10": "Which case shows that the definition is not good? Tap one. Then tap the check mark.",
+  "break.i10.why": "It is sung, and it is a song.",
+  "break.i11": "Which case shows that the definition is not good? Tap one. Then tap the check mark.",
+  "break.i11.why": "One pays nothing for the cold. Yet nobody has given it as a present.",
+  "break.i12": "Which case shows that the definition is not good? Tap one. Then tap the check mark.",
+  "break.i12.why": "You meet daily and hardly know each other.",
+  "break.i13": "Which case shows that the definition is not good? Tap one. Then tap the check mark.",
+  "break.i13.why": "You see them seldom, and they are still your friend.",
+  "break.i14": "Which case shows that the definition is not good? Tap one. Then tap the check mark.",
+  "break.i14.why": "It is no book, and we call it a dictionary.",
+  "break.i15": "Which case shows that the definition is not good? Tap one. Then tap the check mark.",
+  "break.i15.why": "It is made of wood, and one works with it.",
+  "break.i16": "Which case shows that the definition is not good? Tap one. Then tap the check mark.",
+  "break.i16.why": "Deserts are defined by how dry they are, and this one is cold.",
+  "break.i17": "Which case shows that the definition is not good? Tap one. Then tap the check mark.",
+  "break.i17.why": "It flows and is no river.",
+  "break.i18": "Which case shows that the definition is not good? Tap one. Then tap the check mark.",
+  "break.i18.why": "It is a photo with nobody in it.",
+  "break.i19": "Which case shows that the definition is not good? Tap one. Then tap the check mark.",
+  "break.i19.why": "It shows a person and is no photo.",
+  "break.i20": "Which case shows that the definition is not good? Tap one. Then tap the check mark.",
+  "break.i20.why": "It is a spice and not hot at all.",
+  "break.i21": "Which case shows that the definition is not good? Tap one. Then tap the check mark.",
+  "break.i21.why": "No money, but no free will either.",
+  "break.i22": "Which case shows that the definition is not good? Tap one. Then tap the check mark.",
+  "break.i22.why": "It lives and is green, and it hops.",
+  "break.i23": "Which case shows that the definition is not good? Tap one. Then tap the check mark.",
+  "break.i23.why": "It is sweet, and it is no fruit.",
+  "break.i24": "Which case shows that the definition is not good? Tap one. Then tap the check mark.",
+  "break.i24.why": "What counts is one birth, not the face.",
+  "break.i25": "Which case shows that the definition is not good? Tap one. Then tap the check mark.",
+  "break.i25.why": "Two people know it, and it is still a secret.",
+  "break.i26": "Which case shows that the definition is not good? Tap one. Then tap the check mark.",
+  "break.i26.why": "It spans rails and no river.",
+  "break.i27": "Which case shows that the definition is not good? Tap one. Then tap the check mark.",
+  "break.i27.why": "It is over a river and carries nobody.",
+  "break.i28": "Which case shows that the definition is not good? Tap one. Then tap the check mark.",
+  "break.i28.why": "There is no school, and it is no holiday.",
+  "break.i29": "Which case shows that the definition is not good? Tap one. Then tap the check mark.",
+  "break.i29.why": "He is an uncle just as much.",
+  "break.i30": "Which case shows that the definition is not good? Tap one. Then tap the check mark.",
+  "break.i30.why": "Without cheese it is a sandwich still."
+ }
+}

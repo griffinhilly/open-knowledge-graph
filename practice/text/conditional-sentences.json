@@ -1,0 +1,195 @@
+{
+ "title": "Sentences with if",
+ "intro": "You are learning how the verbs in an “if” sentence show how real a case is. You also learn what follows from a condition, and what does not.",
+ "errors": {
+  "open-as-fixed": {
+   "means": "You took one possible case for a general truth. Both have a present form after “if.”",
+   "next": "Ask whether it speaks of one time or of every time."
+  },
+  "fixed-as-open": {
+   "means": "You took a general truth for one possible case. Both have a present form after “if.”",
+   "next": "Put “whenever” in place of “if” and see whether it still fits."
+  },
+  "unreal-as-open": {
+   "means": "You took an imagined case for a possible one. The word “would” may have slipped past.",
+   "next": "Ask whether the speaker thinks it is so."
+  },
+  "open-as-unreal": {
+   "means": "You took a real case for an imagined one. “If” alone can sound unsure.",
+   "next": "Look for “would.” Without it, the case is not imagined."
+  },
+  "mixes-the-times": {
+   "means": "You mixed up the unreal now and the unreal past. A plain past form after “if” speaks of now.",
+   "next": "Check for one step back (“had”) or two (“had had”)."
+  },
+  "drives-the-wrong-way": {
+   "means": "You read the condition backward, as people often do in daily talk.",
+   "next": "Ask whether the result could have another cause."
+  },
+  "says-too-little": {
+   "means": "You did not draw the conclusion that follows. “If” may have made you careful.",
+   "next": "Read the rule and the fact together. Say what must then be so."
+  },
+  "takes-it-as-fact": {
+   "means": "You took an imagined case for a fact. The word “would” may have slipped past.",
+   "next": "Ask whether it is so, or only would be so."
+  },
+  "says-more-than-the-rule": {
+   "means": "You went further than the rule goes. It may be likely, but the rule does not say it.",
+   "next": "Ask which words of the rule say so."
+  }
+ },
+ "tasks": {
+  "how-real-is-it": {
+   "title": "How real is it?",
+   "about": "This checks that you can read from the verbs how real the speaker thinks a case is."
+  },
+  "which-way-does-if-point": {
+   "title": "One-way street",
+   "about": "This checks that you draw only the conclusion that a condition allows."
+  },
+  "one-small-change": {
+   "title": "One small change",
+   "materials": "paper, pencil",
+   "setup": "A small story:\n{e}",
+   "say": "Write the first link of the other story:\n{f}\nWrite four more links. Each result becomes the next condition. Underline “had” and “would have” in each. End with now: “If …, … would … today.” Which link is the weakest? A doubter would say that it would have happened anyway.",
+   "watch": [
+    {
+     "see": "If you put “would have” after “if”:",
+     "means": "This is common in American talk, but school writing asks for “had.”",
+     "next": "Write “If the dog had stayed.”"
+    },
+    {
+     "see": "If your chain jumps back to the start:",
+     "means": "Each result has to carry the next step.",
+     "next": "Begin with the words you ended with."
+    },
+    {
+     "see": "If your last sentence stays in the past:",
+     "means": "The end is about today.",
+     "next": "Change “would have been” to “would be.”"
+    },
+    {
+     "see": "If every link seems sure:",
+     "means": "Nobody can know what would have been.",
+     "next": "Add “might” where you doubt."
+    }
+   ]
+  },
+  "write-a-rule-with-no-hole": {
+   "title": "A rule with no hole",
+   "materials": "paper, pencil",
+   "setup": "A rule:\n{r}",
+   "say": "Make four lines: condition yes or no, result yes or no. Mark each line as allowed, broken or not covered. Then think about this:\n{h}\nRewrite the rule so that no line is left open. You may use “only if,” “unless” or “even if.” Let a partner look for a hole, or look again yourself a day later.",
+   "watch": [
+    {
+     "see": "If you turn “if” round, as in “no coat, so no desk”:",
+     "means": "The rule says nothing about that case.",
+     "next": "Write “not covered.”"
+    },
+    {
+     "see": "If you read “only if” as “if”:",
+     "means": "“Only if” names what is needed, not what is enough.",
+     "next": "Ask whether there is any other way to get it."
+    },
+    {
+     "see": "If your new rule runs to three lines:",
+     "means": "It is complete, but nobody will read it.",
+     "next": "Keep the case that will happen most."
+    },
+    {
+     "see": "If you find no hole:",
+     "means": "The rule has still not met a stubborn player.",
+     "next": "Ask what silly thing it still allows."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "real": "How does the speaker see the case after “if”? Tap one. Then tap the check mark.",
+  "real.z": "The verb is present in both parts, and “if” means “whenever.”",
+  "real.r": "The verb after “if” is present, and the result looks ahead.",
+  "real.u": "A past form follows “if,” with “would” or “could” in the result. It speaks of now.",
+  "real.p": "“Had” and a participle follow “if.” It speaks of the past.",
+  "real.z1": "Whenever you mix them, this happens.",
+  "real.r1": "Today the bus may be late, or it may not.",
+  "real.u1": "The speaker does not have three hands.",
+  "real.p1": "The goat did not stay out.",
+  "real.z2": "This holds whenever the door is iron.",
+  "real.r2": "Everyone may come.",
+  "real.u2": "It is not warm enough here.",
+  "real.p2": "The speaker did not take the early train.",
+  "real.z3": "It is true for each such number.",
+  "real.r3": "You may see her.",
+  "real.u3": "Dogs cannot talk.",
+  "real.p3": "The letter came late or not at all.",
+  "real.z4": "It happens each time I do so.",
+  "real.r4": "He may remember it.",
+  "real.u4": "Money does not grow on trees.",
+  "real.p4": "She did not see it.",
+  "real.z5": "It is true for every such triangle.",
+  "real.r5": "The paint may be dry by then.",
+  "real.u5": "She lives too far away.",
+  "real.p5": "Somebody did shout.",
+  "real.z6": "This happens whenever you do so.",
+  "real.r6": "She may stop.",
+  "real.u6": "He is not tall enough.",
+  "real.p6": "You did not call.",
+  "real.z7": "It happens each time.",
+  "real.r7": "They may sell the house.",
+  "real.u7": "This is not gold.",
+  "real.p7": "The town built no wall.",
+  "real.z8": "This holds whenever the room is empty.",
+  "real.r8": "You may want the seat.",
+  "real.u8": "The speaker does not know.",
+  "real.p8": "The goalkeeper did not blink.",
+  "logic.i1": "What follows from this for certain? Tap one. Then tap the check mark.",
+  "logic.i1.why": "The condition is met, so the result holds.",
+  "logic.i2": "What follows from this for certain? Tap one. Then tap the check mark.",
+  "logic.i2.why": "The rule says nothing about a pool that is open without a flag.",
+  "logic.i3": "What follows from this for certain? Tap one. Then tap the check mark.",
+  "logic.i3.why": "With the flag up, the pool would be open.",
+  "logic.i4": "What follows from this for certain? Tap one. Then tap the check mark.",
+  "logic.i4.why": "The rule speaks only of the flag being up.",
+  "logic.i5": "What follows from this for certain? Tap one. Then tap the check mark.",
+  "logic.i5.why": "“Only if” makes the ticket necessary.",
+  "logic.i6": "What follows from this for certain? Tap one. Then tap the check mark.",
+  "logic.i6.why": "A ticket is needed. The rule does not say that it is enough.",
+  "logic.i7": "What follows from this for certain? Tap one. Then tap the check mark.",
+  "logic.i7.why": "“Unless” means “if not.”",
+  "logic.i8": "What does the speaker want you to understand? Tap one. Then tap the check mark.",
+  "logic.i8.why": "“Had” with “would” speaks of now and says that it is not so.",
+  "logic.i9": "What does the speaker want you to understand? Tap one. Then tap the check mark.",
+  "logic.i9.why": "Both parts are the opposite of what took place.",
+  "logic.i10": "What follows from this for certain? Tap one. Then tap the check mark.",
+  "logic.i10.why": "Many shapes have four sides.",
+  "logic.i11": "What follows from this for certain? Tap one. Then tap the check mark.",
+  "logic.i11.why": "A square would have four sides.",
+  "logic.i12": "What follows from this for certain? Tap one. Then tap the check mark.",
+  "logic.i12.why": "“As long as” sets a condition, and Mina meets it.",
+  "logic.i13": "What follows from this for certain? Tap one. Then tap the check mark.",
+  "logic.i13.why": "I may add potatoes for other reasons.",
+  "logic.i14": "What follows from this for certain? Tap one. Then tap the check mark.",
+  "logic.i14.why": "If Yan had gotten lost, Yan would have called.",
+  "logic.i15": "What does the speaker want you to understand? Tap one. Then tap the check mark.",
+  "logic.i15.why": "“Had rung” with “would have” means that it was not so.",
+  "logic.i16": "What follows from this for certain? Tap one. Then tap the check mark.",
+  "logic.i16.why": "The rule does not say that this is the only way.",
+  "logic.i17": "What follows from this for certain? Tap one. Then tap the check mark.",
+  "logic.i17.why": "“Only if” leaves no other way.",
+  "logic.i18": "What follows from this for certain? Tap one. Then tap the check mark.",
+  "logic.i18.why": "If Lina were at practice, her bag would be gone. Why she is not there stays open.",
+  "logic.i19": "What follows from this for certain? Tap one. Then tap the check mark.",
+  "logic.i19.why": "“Even if” says that the condition makes no difference.",
+  "logic.i20": "What does the speaker want you to understand? Tap one. Then tap the check mark.",
+  "logic.i20.why": "“Were” with “would” means that it is not so now.",
+  "logic.i21": "What follows from this for certain? Tap one. Then tap the check mark.",
+  "logic.i21.why": "A book not back by Friday would mean a fee.",
+  "logic.i22": "What follows from this for certain? Tap one. Then tap the check mark.",
+  "logic.i22.why": "The rule goes from noun to “the,” not back.",
+  "logic.i23": "What does the speaker want you to understand? Tap one. Then tap the check mark.",
+  "logic.i23.why": "This is an imagined past. There was no question.",
+  "logic.i24": "What follows from this for certain? Tap one. Then tap the check mark.",
+  "logic.i24.why": "The condition is met."
+ }
+}

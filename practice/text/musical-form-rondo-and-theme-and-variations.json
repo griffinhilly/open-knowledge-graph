@@ -1,0 +1,169 @@
+{
+ "title": "Rondo, and theme and variations",
+ "intro": "You are learning two plans for a piece of music. In a rondo one part comes back, and in variations one theme changes.",
+ "errors": {
+  "miscounts-the-parts": {
+   "means": "You may have skipped a letter.",
+   "next": "Put a finger on each letter."
+  },
+  "forgets-that-A-returns": {
+   "means": "You may have counted the kinds of parts instead of the parts.",
+   "next": "Count A each time it comes back."
+  },
+  "takes-new-parts-for-variations": {
+   "means": "A letter with a number can look like a new letter.",
+   "next": "Read A1 as a changed A, and B as something else."
+  },
+  "thinks-any-return-is-a-rondo": {
+   "means": "A part comes back, so it can look like a rondo. A B A has only one return.",
+   "next": "Look for at least two different parts between the returns of A."
+  },
+  "names-another-change": {
+   "means": "Two changes often come together, so another can seem to be the one.",
+   "next": "Check notes, lengths, chords and instrument one by one."
+  },
+  "mixes-up-the-forms": {
+   "means": "You may not have asked yet whether the material is new.",
+   "next": "Ask whether the part between is new, or the old one in new clothes."
+  },
+  "goes-by-the-label": {
+   "means": "A title, a speed or a mood can seem to decide the form.",
+   "next": "Leave out the name and write the letters."
+  }
+ },
+ "lines": {
+  "plan.i1": "How many bars in all? Tap one. Then tap the check mark.",
+  "plan.i1.why": "Add up all the parts: 3 × 8 + 2 × 4 = 32.",
+  "plan.i2": "At which bar does the last A begin? Tap one. Then tap the check mark.",
+  "plan.i2.why": "60 bars come before it, so it starts at bar 61.",
+  "plan.i3": "How many bars in all? Tap one. Then tap the check mark.",
+  "plan.i3.why": "Add up all the parts: 4 × 10 + 3 × 6 = 58.",
+  "plan.i4": "At which bar does the last A begin? Tap one. Then tap the check mark.",
+  "plan.i4.why": "48 bars come before it, so it starts at bar 49.",
+  "plan.i5": "How many bars in all? Tap one. Then tap the check mark.",
+  "plan.i5.why": "Add up all the parts: 3 × 16 + 3 × 8 = 72.",
+  "plan.i6": "At which bar does the last A begin? Tap one. Then tap the check mark.",
+  "plan.i6.why": "48 bars come before it, so it starts at bar 49.",
+  "plan.i7": "How many bars in all? Tap one. Then tap the check mark.",
+  "plan.i7.why": "Add up all the parts: 3 × 8 + 2 × 12 = 48.",
+  "plan.i8": "At which bar does the last A begin? Tap one. Then tap the check mark.",
+  "plan.i8.why": "48 bars come before it, so it starts at bar 49.",
+  "plan.i9": "How many bars in all? Tap one. Then tap the check mark.",
+  "plan.i9.why": "Add up all the parts: 4 × 12 + 3 × 4 = 60.",
+  "plan.i10": "At which bar does the last A begin? Tap one. Then tap the check mark.",
+  "plan.i10.why": "28 bars come before it, so it starts at bar 29.",
+  "plan.i11": "How many bars in all? Tap one. Then tap the check mark.",
+  "plan.i11.why": "Add up all the parts: 3 × 8 + 3 × 4 = 36.",
+  "plan.i12": "At which bar does the last A begin? Tap one. Then tap the check mark.",
+  "plan.i12.why": "44 bars come before it, so it starts at bar 45.",
+  "plan.i13": "Which plan is a rondo? Tap one. Then tap the check mark.",
+  "plan.i13.why": "A comes back at least twice, each time after other parts.",
+  "plan.i14": "Which plan is a rondo? Tap one. Then tap the check mark.",
+  "plan.i14.why": "A comes back at least twice, each time after other parts.",
+  "plan.i15": "Which plan is a rondo? Tap one. Then tap the check mark.",
+  "plan.i15.why": "A comes back at least twice, each time after other parts.",
+  "plan.i16": "Which plan is a rondo? Tap one. Then tap the check mark.",
+  "plan.i16.why": "A comes back at least twice, each time after a different part of its own.",
+  "plan.i17": "Which plan shows a theme with variations? Tap one. Then tap the check mark.",
+  "plan.i17.why": "The letter stays the same and the number shows a change.",
+  "plan.i18": "Which plan shows a theme with variations? Tap one. Then tap the check mark.",
+  "plan.i18.why": "The letter stays the same and the number shows a change.",
+  "plan.i19": "Which plan shows a theme with variations? Tap one. Then tap the check mark.",
+  "plan.i19.why": "The letter stays the same and the number shows a change.",
+  "plan.i20": "Which plan shows a theme with variations? Tap one. Then tap the check mark.",
+  "plan.i20.why": "The letter stays the same and the number shows a change.",
+  "plan.i21": "Which part do you expect next? Tap one. Then tap the check mark.",
+  "plan.i21.why": "In a rondo, A returns after the other parts.",
+  "plan.i22": "Which part belongs here? Tap one. Then tap the check mark.",
+  "plan.i22.why": "Without the return of A it would be just one new part after another.",
+  "plan.i23": "Which letters fit? Tap one. Then tap the check mark.",
+  "plan.i23.why": "Same part, same letter; parts 2 and 4 differ, so B and C.",
+  "plan.i24": "Which letters fit? Tap one. Then tap the check mark.",
+  "plan.i24.why": "Changed, but the same material: one letter with numbers.",
+  "plan.i25": "Which letters fit? Tap one. Then tap the check mark.",
+  "plan.i25.why": "The first tune gets its old letter back.",
+  "plan.i26": "How many bars in all? Tap one. Then tap the check mark.",
+  "plan.i26.why": "The theme and 5 variations are 6 parts, so 6 × 16 = 96.",
+  "plan.i27": "How many variations are there? Tap one. Then tap the check mark.",
+  "plan.i27.why": "72 ÷ 8 = 9 parts, and one of them is the theme.",
+  "plan.i28": "How long is the piece? Tap one. Then tap the check mark.",
+  "plan.i28.why": "Theme and 3 variations take 4 × 30 seconds. With 60 more for the slow one, that is 180 seconds.",
+  "plan.i29": "Which part has just ended? Tap one. Then tap the check mark.",
+  "plan.i29.why": "The first A is no return; the returns follow B, C and D.",
+  "plan.i30": "Which part did you miss just before? Tap one. Then tap the check mark.",
+  "plan.i30.why": "A that ends the piece follows C.",
+  "plan.i31": "What is missing? Tap one. Then tap the check mark.",
+  "plan.i31.why": "In a rondo A comes back between the others.",
+  "plan.i32": "What do B and C tell you? Tap one. Then tap the check mark.",
+  "plan.i32.why": "A new letter means new material, while variations would be A1 and A2.",
+  "var": "First the theme, then a variation. What is changed above all? Numbers are steps of the scale. Tap one. Then tap the check mark.",
+  "var.m": "Notes have been added, left out or replaced.",
+  "var.r": "The notes are the same, but their lengths or beats are not.",
+  "var.h": "The tune stays, and what is under it, or its mode, changes.",
+  "var.i": "The same notes come in the same time, with another sound.",
+  "var.w1": "The theme’s notes are still there, with extra ones between.",
+  "var.w2": "A variation can also thin the theme out.",
+  "var.w3": "Mozart does this in the last of his twelve variations.",
+  "var.w4": "The strokes are the same, the time has changed.",
+  "var.w5": "Mozart’s eighth variation changes to minor in this way.",
+  "var.w6": "The bassoon may play it lower, but the tune is the same.",
+  "form": "Which plan does this describe? Tap one. Then tap the check mark.",
+  "form.r": "One part returns, with other parts between.",
+  "form.v": "One theme goes through the whole piece, changed each time.",
+  "form.n": "No part returns at least twice, and no theme is varied again and again.",
+  "form.w1": "Many concertos of the time of Mozart end like this.",
+  "form.w2": "A return may be shortened or decorated.",
+  "form.w3": "The parts between are called couplets there.",
+  "form.w4": "This is a kayda, where only strokes of the theme are used.",
+  "form.w5": "The chords stay and a new melody is invented, which many call variation on a song.",
+  "form.w6": "This is a ground bass, where the bass is the theme.",
+  "form.w7": "This is how Bach’s Goldberg Variations are made.",
+  "form.w8": "In A B A, the first part returns only once.",
+  "form.w9": "The tune is repeated but not varied, as in a song in verses.",
+  "form.w10": "The title does not make the form.",
+  "form.w11": "The tune overlaps with itself, so nothing is varied and nothing comes between."
+ },
+ "tasks": {
+  "plans-in-letters": {
+   "title": "Plans in letters",
+   "about": "This checks that you can read and build plans written in letters."
+  },
+  "what-did-the-variation-change": {
+   "title": "What did the variation change?",
+   "about": "This checks that you can say what a variation changed."
+  },
+  "rondo-or-variations": {
+   "title": "Rondo or variations?",
+   "about": "This checks that you can tell a rondo from variations and from other plans."
+  },
+  "tap-a-form": {
+   "title": "Tap a form",
+   "materials": "a table, paper, colored pencils",
+   "setup": "Your part A is “{p}”, played twice.\nBuild {f}.",
+   "say": "Write A as signs or a colored strip.\nFor a rondo, invent B and C, each different in two ways (speed, sounds, loudness, length).\nFor variations, change one thing each time: first speed, then extra taps, then another sound.\nTap the whole piece, with short stops between parts.\nAsk a partner to lift a hand when A or the theme returns, or film yourself and do it tomorrow.\nWhich change nearly hid the theme?",
+   "watch": [
+    {
+     "see": "If nobody notices when A comes back:",
+     "means": "A may be too like B, or too long to remember.",
+     "next": "Make A shorter and B very different."
+    },
+    {
+     "see": "If variation 3 has nothing left of the theme:",
+     "means": "It is then a new part, with the letter B.",
+     "next": "Keep the order of the sounds or the rhythm."
+    },
+    {
+     "see": "If A comes back with a small change:",
+     "means": "That is allowed in a rondo.",
+     "next": "Mark it A1 and ask whether people still knew it."
+    },
+    {
+     "see": "If you change three things at once:",
+     "means": "Listeners lose the thread.",
+     "next": "Change one, then the next."
+    }
+   ],
+   "safety": "Use light taps and nothing made of glass. Keep the volume so low that you can talk over it; headphones low, or none; sing, do not shout. Nothing loud close to an ear."
+  }
+ }
+}

@@ -88,7 +88,7 @@
   }
  },
  "lines": {
-  "shape": "How much stands on each of eight parts? Which plan is it?",
+  "shape": "How much stands on each of eight parts? Which plan is it? Tap one. Then tap the check mark.",
   "shape.s": "The amounts hardly change.",
   "shape.b": "The amounts go in one direction.",
   "shape.p": "One part is nearly empty, the others are full.",
@@ -133,7 +133,7 @@
   "shape.w38": "From 1 to 12, each number is larger than the one before.",
   "shape.w39": "The fourth has only 1; all others have 10 or more.",
   "shape.w40": "Full and nearly empty take turns, every time.",
-  "clock": "Who decides how long each part is seen, if the thing is used as described?",
+  "clock": "Who decides how long each part is seen, if the thing is used as described? Tap one. Then tap the check mark.",
   "clock.m": "It runs at its own speed, and here nobody can stop it.",
   "clock.v": "The viewer can stay, go back or skip at any moment.",
   "clock.o": "A third person sets the time while it happens.",

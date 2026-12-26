@@ -1,0 +1,973 @@
+{
+ "topic": "gestalt-design-application",
+ "learner": "self",
+ "understand": {
+  "check": "the way of work: write down what is meant, look at what is seen, compare the two, change the smallest thing",
+  "five": "five signs to work with: closeness, likeness, a closed form or common field, a smooth line, figure and ground",
+  "anyway": "the signs work whether you meant them or not; so an accident of color or place says something too",
+  "truth": "a sign tells the truth only if it goes with the meaning in every case; one exception and it misleads",
+  "two": "if two signs say the same, the group is clearer and survives when one is lost, for example color in a copy",
+  "less": "each added line or box must earn its place; sometimes taking one away mends the page"
+ },
+ "can": {
+  "truth": {
+   "claim": "recognize",
+   "does": "checks whether color and place go with the meaning in every case"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "predicts a misreading and mends the sign that causes it"
+  },
+  "meant": {
+   "claim": "transfer",
+   "does": "compares meant and seen groups on a real thing and changes one sign"
+  },
+  "frame": {
+   "claim": "produce",
+   "does": "finds how much of a frame is needed"
+  }
+ },
+ "errors": {
+  "trusts-color": {
+   "looks": "takes color for the sign that tells, though it does not fit",
+   "suggests": "color is seen first",
+   "next": "does every card of this color mean the same?"
+  },
+  "trusts-place": {
+   "looks": "takes place for the sign that tells, though it does not fit",
+   "suggests": "left and right look tidy",
+   "next": "does every card on this side mean the same?"
+  },
+  "misses-a-sign": {
+   "looks": "overlooks that a second sign fits too, or that none fits",
+   "suggests": "stops at the first answer",
+   "next": "check color and place, one after the other"
+  },
+  "names-the-wrong-principle": {
+   "looks": "mixes up the principles",
+   "suggests": "several work at once",
+   "next": "which change would break the group?"
+  },
+  "adds-instead-of-mends": {
+   "looks": "adds signs before mending the wrong one",
+   "suggests": "more seems clearer",
+   "next": "which sign says something false? change that one"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-sign-tells-the-truth",
+   "can": "truth",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "truth",
+    "groups": {
+     "p": "only its place",
+     "c": "only its color",
+     "b": "place and color",
+     "n": "neither"
+    },
+    "items": [
+     {
+      "t": "Four cards for tasks.\nLeft: blue, open; red, done\nRight: blue, open; blue, done",
+      "g": "n",
+      "e": {
+       "p": "trusts-place",
+       "c": "trusts-color",
+       "b": "misses-a-sign"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Four cards for books.\nLeft: gray, to keep; white, to lend\nRight: gray, to keep; white, to lend",
+      "g": "c",
+      "e": {
+       "p": "trusts-place",
+       "b": "trusts-place",
+       "n": "misses-a-sign"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Four cards for tasks.\nLeft: yellow, open; green, done\nRight: green, open; green, done",
+      "g": "n",
+      "e": {
+       "p": "trusts-place",
+       "c": "trusts-color",
+       "b": "misses-a-sign"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Four cards for snacks.\nLeft: green, salty; green, salty\nRight: yellow, sweet; yellow, sweet",
+      "g": "b",
+      "e": {
+       "p": "misses-a-sign",
+       "c": "misses-a-sign",
+       "n": "misses-a-sign"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Four cards for games.\nLeft: orange, indoor; orange, indoor\nRight: black, outdoor; orange, outdoor",
+      "g": "p",
+      "e": {
+       "c": "trusts-color",
+       "b": "trusts-color",
+       "n": "misses-a-sign"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Four cards for snacks.\nLeft: black, sweet; black, salty\nRight: orange, salty; orange, sweet",
+      "g": "n",
+      "e": {
+       "p": "trusts-place",
+       "c": "trusts-color",
+       "b": "misses-a-sign"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Four cards for games.\nLeft: gray, outdoor; gray, outdoor\nRight: white, indoor; white, indoor",
+      "g": "b",
+      "e": {
+       "p": "misses-a-sign",
+       "c": "misses-a-sign",
+       "n": "misses-a-sign"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Four cards for books.\nLeft: black, to keep; orange, to lend\nRight: orange, to lend; black, to keep",
+      "g": "c",
+      "e": {
+       "p": "trusts-place",
+       "b": "trusts-place",
+       "n": "misses-a-sign"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Four cards for books.\nLeft: green, to lend; green, to lend\nRight: yellow, to keep; yellow, to keep",
+      "g": "b",
+      "e": {
+       "p": "misses-a-sign",
+       "c": "misses-a-sign",
+       "n": "misses-a-sign"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Four cards for snacks.\nLeft: white, salty; gray, sweet\nRight: white, salty; gray, sweet",
+      "g": "c",
+      "e": {
+       "p": "trusts-place",
+       "b": "trusts-place",
+       "n": "misses-a-sign"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Four cards for tasks.\nLeft: gray, done; gray, open\nRight: gray, open; white, done",
+      "g": "n",
+      "e": {
+       "p": "trusts-place",
+       "c": "trusts-color",
+       "b": "misses-a-sign"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Four cards for games.\nLeft: white, outdoor; white, outdoor\nRight: gray, indoor; white, indoor",
+      "g": "p",
+      "e": {
+       "c": "trusts-color",
+       "b": "trusts-color",
+       "n": "misses-a-sign"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Four cards for games.\nLeft: green, indoor; green, outdoor\nRight: green, indoor; yellow, outdoor",
+      "g": "n",
+      "e": {
+       "p": "trusts-place",
+       "c": "trusts-color",
+       "b": "misses-a-sign"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Four cards for puzzles.\nLeft: black, for two; orange, for four\nRight: black, for four; orange, for two",
+      "g": "n",
+      "e": {
+       "p": "trusts-place",
+       "c": "trusts-color",
+       "b": "misses-a-sign"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Four cards for snacks.\nLeft: white, sweet; gray, salty\nRight: gray, salty; white, sweet",
+      "g": "c",
+      "e": {
+       "p": "trusts-place",
+       "b": "trusts-place",
+       "n": "misses-a-sign"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Four cards for tasks.\nLeft: red, done; red, done\nRight: blue, open; blue, open",
+      "g": "b",
+      "e": {
+       "p": "misses-a-sign",
+       "c": "misses-a-sign",
+       "n": "misses-a-sign"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Four cards for books.\nLeft: blue, to lend; red, to lend\nRight: blue, to keep; red, to keep",
+      "g": "p",
+      "e": {
+       "c": "trusts-color",
+       "b": "trusts-color",
+       "n": "misses-a-sign"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Four cards for tasks.\nLeft: gray, done; gray, done\nRight: white, open; white, open",
+      "g": "b",
+      "e": {
+       "p": "misses-a-sign",
+       "c": "misses-a-sign",
+       "n": "misses-a-sign"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Four cards for games.\nLeft: gray, indoor; white, outdoor\nRight: white, outdoor; gray, indoor",
+      "g": "c",
+      "e": {
+       "p": "trusts-place",
+       "b": "trusts-place",
+       "n": "misses-a-sign"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Four cards for books.\nLeft: blue, to keep; red, to lend\nRight: red, to keep; blue, to lend",
+      "g": "n",
+      "e": {
+       "p": "trusts-place",
+       "c": "trusts-color",
+       "b": "misses-a-sign"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Four cards for snacks.\nLeft: orange, salty; black, sweet\nRight: black, sweet; orange, salty",
+      "g": "c",
+      "e": {
+       "p": "trusts-place",
+       "b": "trusts-place",
+       "n": "misses-a-sign"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Four cards for snacks.\nLeft: yellow, sweet; yellow, sweet\nRight: green, salty; green, salty",
+      "g": "b",
+      "e": {
+       "p": "misses-a-sign",
+       "c": "misses-a-sign",
+       "n": "misses-a-sign"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Four cards for tasks.\nLeft: green, open; yellow, done\nRight: yellow, done; green, open",
+      "g": "c",
+      "e": {
+       "p": "trusts-place",
+       "b": "trusts-place",
+       "n": "misses-a-sign"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Four cards for games.\nLeft: orange, indoor; black, outdoor\nRight: orange, indoor; black, outdoor",
+      "g": "c",
+      "e": {
+       "p": "trusts-place",
+       "b": "trusts-place",
+       "n": "misses-a-sign"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Four cards for books.\nLeft: white, to keep; gray, to keep\nRight: gray, to lend; white, to lend",
+      "g": "p",
+      "e": {
+       "c": "trusts-color",
+       "b": "trusts-color",
+       "n": "misses-a-sign"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Four cards for snacks.\nLeft: red, sweet; blue, salty\nRight: blue, salty; red, sweet",
+      "g": "c",
+      "e": {
+       "p": "trusts-place",
+       "b": "trusts-place",
+       "n": "misses-a-sign"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Four cards for books.\nLeft: blue, to lend; blue, to lend\nRight: blue, to keep; red, to keep",
+      "g": "p",
+      "e": {
+       "c": "trusts-color",
+       "b": "trusts-color",
+       "n": "misses-a-sign"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Four cards for puzzles.\nLeft: green, for four; green, for four\nRight: green, for two; yellow, for two",
+      "g": "p",
+      "e": {
+       "c": "trusts-color",
+       "b": "trusts-color",
+       "n": "misses-a-sign"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Four cards for snacks.\nLeft: gray, salty; gray, sweet\nRight: white, sweet; gray, salty",
+      "g": "n",
+      "e": {
+       "p": "trusts-place",
+       "c": "trusts-color",
+       "b": "misses-a-sign"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Four cards for puzzles.\nLeft: white, for four; white, for four\nRight: gray, for two; white, for two",
+      "g": "p",
+      "e": {
+       "c": "trusts-color",
+       "b": "trusts-color",
+       "n": "misses-a-sign"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Four cards for games.\nLeft: white, outdoor; white, outdoor\nRight: gray, indoor; gray, indoor",
+      "g": "b",
+      "e": {
+       "p": "misses-a-sign",
+       "c": "misses-a-sign",
+       "n": "misses-a-sign"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Four cards for tasks.\nLeft: gray, open; white, open\nRight: gray, done; white, done",
+      "g": "p",
+      "e": {
+       "c": "trusts-color",
+       "b": "trusts-color",
+       "n": "misses-a-sign"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Four cards for puzzles.\nLeft: yellow, for four; yellow, for two\nRight: green, for two; yellow, for four",
+      "g": "n",
+      "e": {
+       "p": "trusts-place",
+       "c": "trusts-color",
+       "b": "misses-a-sign"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "Four cards for tasks.\nLeft: white, open; white, open\nRight: gray, done; gray, done",
+      "g": "b",
+      "e": {
+       "p": "misses-a-sign",
+       "c": "misses-a-sign",
+       "n": "misses-a-sign"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "Four cards for tasks.\nLeft: orange, open; orange, open\nRight: black, done; black, done",
+      "g": "b",
+      "e": {
+       "p": "misses-a-sign",
+       "c": "misses-a-sign",
+       "n": "misses-a-sign"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "Four cards for books.\nLeft: black, to keep; orange, to lend\nRight: orange, to keep; orange, to lend",
+      "g": "n",
+      "e": {
+       "p": "trusts-place",
+       "c": "trusts-color",
+       "b": "misses-a-sign"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "Four cards for games.\nLeft: yellow, outdoor; green, outdoor\nRight: green, indoor; yellow, indoor",
+      "g": "p",
+      "e": {
+       "c": "trusts-color",
+       "b": "trusts-color",
+       "n": "misses-a-sign"
+      },
+      "w": "w37"
+     },
+     {
+      "t": "Four cards for games.\nLeft: blue, outdoor; red, outdoor\nRight: blue, indoor; red, indoor",
+      "g": "p",
+      "e": {
+       "c": "trusts-color",
+       "b": "trusts-color",
+       "n": "misses-a-sign"
+      },
+      "w": "w38"
+     },
+     {
+      "t": "Four cards for snacks.\nLeft: white, salty; white, salty\nRight: gray, sweet; gray, sweet",
+      "g": "b",
+      "e": {
+       "p": "misses-a-sign",
+       "c": "misses-a-sign",
+       "n": "misses-a-sign"
+      },
+      "w": "w39"
+     },
+     {
+      "t": "Four cards for snacks.\nLeft: orange, salty; black, sweet\nRight: orange, salty; black, sweet",
+      "g": "c",
+      "e": {
+       "p": "trusts-place",
+       "b": "trusts-place",
+       "n": "misses-a-sign"
+      },
+      "w": "w40"
+     }
+    ]
+   }
+  },
+  {
+   "id": "mend-the-sign",
+   "can": "mend",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mend",
+    "items": [
+     {
+      "id": "i1",
+      "show": "On a web page links are blue. Two headings are blue as well, though they are no links.",
+      "a": "tap the headings",
+      "no": {
+       "skip the links": "trusts-color",
+       "read the page aloud": "misses-a-sign"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The headings are blue like the links. A helper adds: “Note: headings are no links.”",
+      "a": "change the color of the headings",
+      "no": {
+       "print the note in larger letters": "adds-instead-of-mends",
+       "add an icon beside each heading": "adds-instead-of-mends"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Four corner marks, no lines between them. People speak of “the frame”.",
+      "a": "closure",
+      "no": {
+       "closeness": "names-the-wrong-principle",
+       "likeness": "names-the-wrong-principle"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Six buttons form a gentle curve. A seventh stands a little beside its end.",
+      "a": "the smooth line",
+      "no": {
+       "the closed form": "names-the-wrong-principle",
+       "figure and ground": "names-the-wrong-principle"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Dark text on a photo of dark leaves.",
+      "a": "figure and ground",
+      "no": {
+       "closure of the frame": "names-the-wrong-principle",
+       "the smooth line": "names-the-wrong-principle"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Three cards on one gray field, a fourth on white. All gaps are equal.",
+      "a": "They share a field.",
+      "no": {
+       "They are nearer to each other.": "names-the-wrong-principle",
+       "They have no edges.": "names-the-wrong-principle"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Color marks the three teams on a list. The school prints it in black and white.",
+      "a": "a second sign, such as place or form",
+      "no": {
+       "a stronger red for the first team": "trusts-color",
+       "more teams in the same three colors": "adds-instead-of-mends"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Seat plan: circles are free, squares are taken. One taken seat is drawn as a circle.",
+      "a": "Somebody chooses a taken seat.",
+      "no": {
+       "The plan looks less lively.": "misses-a-sign",
+       "Squares are now free as well.": "trusts-color"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Arrows and lines join steps 1, 2, 3. Step 4 stands right beside step 1, without a line.",
+      "a": "go from 1 to 4",
+      "no": {
+       "go from 3 to 2": "names-the-wrong-principle",
+       "stop after 2": "names-the-wrong-principle"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A page has frames around frames around frames.",
+      "a": "nothing for the groups",
+      "no": {
+       "they made the gaps": "names-the-wrong-principle",
+       "they made it figure and ground": "names-the-wrong-principle"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Meant: two groups, breakfast and dinner. Seen: three, since one dinner dish stands far off.",
+      "a": "move the one dish back",
+      "no": {
+       "color all the dinner dishes": "adds-instead-of-mends",
+       "write “dinner” on each dish": "adds-instead-of-mends"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Eight stars, all alike, evenly set. Four are for “very good” and four for “new”.",
+      "a": "one group of eight",
+      "no": {
+       "two groups of four": "misses-a-sign",
+       "eight single signs": "names-the-wrong-principle"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A row of dots leads over a gap in a map and goes on behind a lake.",
+      "a": "as one path",
+      "no": {
+       "as two paths that end": "names-the-wrong-principle",
+       "as dots of no meaning": "names-the-wrong-principle"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Someone wants to show that five photos are one story.",
+      "a": "one field, equal gaps, one frame style",
+      "no": {
+       "five colors, five sizes, one field": "adds-instead-of-mends",
+       "wide gaps, five frame styles": "misses-a-sign"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“I did not mean anything by the red one. I had run out of blue.”",
+      "a": "Viewers will still ask why it is red.",
+      "no": {
+       "Then viewers will not notice it.": "trusts-color",
+       "Then the red one is the best one.": "trusts-color"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A board game: safe fields are round, dangerous ones square. Colors are chosen at random.",
+      "a": "at the form",
+      "no": {
+       "at the color": "trusts-color",
+       "at both, one by one": "misses-a-sign"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A vase in white between two black faces.",
+      "a": "what is figure and what is ground",
+      "no": {
+       "which of the faces is nearer": "names-the-wrong-principle",
+       "which line is the smoothest": "names-the-wrong-principle"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Ten friends judge a layout: nine see the two groups that were meant, one sees three.",
+      "a": "ask the one what made three",
+      "no": {
+       "add boxes until all ten agree": "adds-instead-of-mends",
+       "leave the one out of the count": "misses-a-sign"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A list of prices: bread and its price stand at the two edges, 15 cm apart. The next line is 5 mm below.",
+      "a": "bread with the word below it",
+      "no": {
+       "bread with its own price": "misses-a-sign",
+       "all the words into one curve": "names-the-wrong-principle"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Red cards: 3 errors, 1 praise. Green cards: 4 praise.",
+      "a": "It may be either.",
+      "no": {
+       "It is an error.": "trusts-color",
+       "It is praise.": "trusts-color"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A poster half hides a word behind a picture: “LIBR_RY”.",
+      "a": "They fill in what is missing.",
+      "no": {
+       "The letters stand close together.": "names-the-wrong-principle",
+       "The picture has the same color.": "names-the-wrong-principle"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "All notes of the choir hang on one board. New ones are added wherever there is room.",
+      "a": "write down which groups are needed",
+      "no": {
+       "buy pins in ten different colors": "adds-instead-of-mends",
+       "draw a line between all the notes": "adds-instead-of-mends"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Two signs agree: all swimming courses are blue and stand on the left. A new swimming course gets blue but is put on the right.",
+      "a": "the color",
+      "no": {
+       "the place": "trusts-place",
+       "both signs": "misses-a-sign"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Equal gaps, equal color, equal form: nine tiles. Only the edges of three of them touch one long line drawn below.",
+      "a": "the line that they share",
+      "no": {
+       "their smaller gaps": "names-the-wrong-principle",
+       "their likeness": "names-the-wrong-principle"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A tidy page: all gaps equal, all boxes alike. Readers ask: “What goes with what?”",
+      "a": "the groups",
+      "no": {
+       "the letters": "misses-a-sign",
+       "the page number": "misses-a-sign"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "You may keep one sign only for “sold out” on a list that is also read aloud.",
+      "a": "the words “sold out”",
+      "no": {
+       "a gray tone on the line": "trusts-color",
+       "a wider gap below the line": "names-the-wrong-principle"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Two old maps use dashes: one for footpaths, one for borders.",
+      "a": "read the key of the map",
+      "no": {
+       "trust the form of the line": "misses-a-sign",
+       "follow the smoothest line": "names-the-wrong-principle"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Plan: “Birds left, fish right.” Seen: the penguin stands on the right.",
+      "a": "Is that a slip, or is it meant?",
+      "no": {
+       "Should fish be blue from now on?": "adds-instead-of-mends",
+       "Are penguins closer to fish?": "trusts-color"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A checker covers all words with paper strips and asks what belongs together.",
+      "a": "what the signs say without words",
+      "no": {
+       "whether the words are true": "names-the-wrong-principle",
+       "whether the strips are straight": "misses-a-sign"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You found four faults on a page. You have ten minutes.",
+      "a": "the one that sends people wrong",
+      "no": {
+       "the one that is quickest to draw": "adds-instead-of-mends",
+       "the one that you noticed first": "misses-a-sign"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "meant-and-seen",
+   "can": "meant",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "the buttons of a remote control or a calculator"
+     },
+     {
+      "x": "a timetable or a calendar page"
+     },
+     {
+      "x": "the back of a food package"
+     }
+    ]
+   },
+   "materials": "the thing, two sheets of paper, pencil",
+   "setup": "look at: {x}",
+   "ask": "sheet one: write what belongs together by its meaning | sheet two: draw only forms, gaps, colors and lines, no words; circle what seems to belong together | compare: where do the circles differ from the list? | name the sign behind each difference: near, alike, one field, smooth line | mend one difference by changing one sign; draw it | say it in one sentence: it seemed as if ..., because ...; now ...",
+   "watch": [
+    {
+     "see": "no difference is found",
+     "means": "some things are well made",
+     "next": "spoil it on purpose with one sign, and see what goes wrong"
+    },
+    {
+     "see": "three signs were changed at once",
+     "means": "then you do not know which one helped",
+     "next": "go back and change only one"
+    },
+    {
+     "see": "meaning and look were mixed on sheet two",
+     "means": "you read the words",
+     "next": "turn the thing upside down and draw again"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "take-the-frame-away",
+   "can": "frame",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "three jokes on one sheet"
+     },
+     {
+      "x": "a menu with three parts"
+     },
+     {
+      "x": "three tips for a new classmate"
+     }
+    ]
+   },
+   "materials": "pencil, eraser, paper, ruler",
+   "setup": "your sheet: {x}",
+   "ask": "write the three parts with equal gaps and draw a full frame around each | erase one side of each frame: do you still see three boxes? | erase again, side by side, corner by corner; look from two steps away each time | stop when the parts begin to run together | now put them farther apart: can the rest of the frames go too? | write under the sheet which signs hold each part together now",
+   "watch": [
+    {
+     "see": "the frames can go completely",
+     "means": "the gaps do the work",
+     "next": "say how wide the gaps are compared with those inside a part"
+    },
+    {
+     "see": "corners alone still look like a box",
+     "means": "the eye closes the gaps",
+     "next": "try with only two opposite corners"
+    },
+    {
+     "see": "you like the full frames better",
+     "means": "fine; a frame may also be there because you like it",
+     "next": "write “for looks” and not “for the groups”"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "names and dot patterns": "gestalt-principles-in-visual-perception",
+  "labels and forms": "gestalt-principles-in-design",
+  "numbers for gaps": "gestalt-grouping-proximity",
+  "logos of firms": "no brands"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Principles_of_grouping",
+  "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html",
+  "plain reasoning"
+ ],
+ "lines": {
+  "truth": "Which sign tells you the kind of every card?",
+  "truth.p": "Each side holds one kind only, but the colors are mixed.",
+  "truth.c": "Each color stands for one kind only, but the sides are mixed.",
+  "truth.b": "Both signs go with the kind in every case.",
+  "truth.n": "On one side and in one color, both kinds occur.",
+  "truth.w1": "On the left both kinds are mixed. The blue cards are of both kinds.",
+  "truth.w2": "On the left both kinds are mixed. Every gray card is “to keep”, every white one “to lend”.",
+  "truth.w3": "On the left both kinds are mixed. The green cards are of both kinds.",
+  "truth.w4": "Left is all “salty”, right is all “sweet”. Every green card is “salty”, every yellow one “sweet”.",
+  "truth.w5": "Left is all “indoor”, right is all “outdoor”. The orange cards are of both kinds.",
+  "truth.w6": "On the left both kinds are mixed. The orange cards are of both kinds.",
+  "truth.w7": "Left is all “outdoor”, right is all “indoor”. Every gray card is “outdoor”, every white one “indoor”.",
+  "truth.w8": "On the left both kinds are mixed. Every black card is “to keep”, every orange one “to lend”.",
+  "truth.w9": "Left is all “to lend”, right is all “to keep”. Every green card is “to lend”, every yellow one “to keep”.",
+  "truth.w10": "On the left both kinds are mixed. Every white card is “salty”, every gray one “sweet”.",
+  "truth.w11": "On the left both kinds are mixed. The gray cards are of both kinds.",
+  "truth.w12": "Left is all “outdoor”, right is all “indoor”. The white cards are of both kinds.",
+  "truth.w13": "On the left both kinds are mixed. The green cards are of both kinds.",
+  "truth.w14": "On the left both kinds are mixed. The orange cards are of both kinds.",
+  "truth.w15": "On the left both kinds are mixed. Every white card is “sweet”, every gray one “salty”.",
+  "truth.w16": "Left is all “done”, right is all “open”. Every red card is “done”, every blue one “open”.",
+  "truth.w17": "Left is all “to lend”, right is all “to keep”. The blue cards are of both kinds.",
+  "truth.w18": "Left is all “done”, right is all “open”. Every gray card is “done”, every white one “open”.",
+  "truth.w19": "On the left both kinds are mixed. Every gray card is “indoor”, every white one “outdoor”.",
+  "truth.w20": "On the left both kinds are mixed. The blue cards are of both kinds.",
+  "truth.w21": "On the left both kinds are mixed. Every orange card is “salty”, every black one “sweet”.",
+  "truth.w22": "Left is all “sweet”, right is all “salty”. Every yellow card is “sweet”, every green one “salty”.",
+  "truth.w23": "On the left both kinds are mixed. Every green card is “open”, every yellow one “done”.",
+  "truth.w24": "On the left both kinds are mixed. Every orange card is “indoor”, every black one “outdoor”.",
+  "truth.w25": "Left is all “to keep”, right is all “to lend”. The white cards are of both kinds.",
+  "truth.w26": "On the left both kinds are mixed. Every red card is “sweet”, every blue one “salty”.",
+  "truth.w27": "Left is all “to lend”, right is all “to keep”. The blue cards are of both kinds.",
+  "truth.w28": "Left is all “for four”, right is all “for two”. The green cards are of both kinds.",
+  "truth.w29": "On the left both kinds are mixed. The gray cards are of both kinds.",
+  "truth.w30": "Left is all “for four”, right is all “for two”. The white cards are of both kinds.",
+  "truth.w31": "Left is all “outdoor”, right is all “indoor”. Every white card is “outdoor”, every gray one “indoor”.",
+  "truth.w32": "Left is all “open”, right is all “done”. The white cards are of both kinds.",
+  "truth.w33": "On the left both kinds are mixed. The yellow cards are of both kinds.",
+  "truth.w34": "Left is all “open”, right is all “done”. Every white card is “open”, every gray one “done”.",
+  "truth.w35": "Left is all “open”, right is all “done”. Every orange card is “open”, every black one “done”.",
+  "truth.w36": "On the left both kinds are mixed. The orange cards are of both kinds.",
+  "truth.w37": "Left is all “outdoor”, right is all “indoor”. The green cards are of both kinds.",
+  "truth.w38": "Left is all “outdoor”, right is all “indoor”. The blue cards are of both kinds.",
+  "truth.w39": "Left is all “salty”, right is all “sweet”. Every white card is “salty”, every gray one “sweet”.",
+  "truth.w40": "On the left both kinds are mixed. Every orange card is “salty”, every black one “sweet”.",
+  "mend.i1": "What will some readers do?",
+  "mend.i1.why": "Alike means same kind. Give the headings another color, or make them links.",
+  "mend.i2": "What is the better repair?",
+  "mend.i2.why": "The wrong sign is the color. Mend that one, and the note is not needed.",
+  "mend.i3": "Which principle helps them see it?",
+  "mend.i3.why": "The eye fills in the missing sides. So a frame can often be hinted at.",
+  "mend.i4": "Which principle makes the seventh fall out?",
+  "mend.i4.why": "The curve seems to go on, and the seventh does not lie on its way.",
+  "mend.i5": "What fails here?",
+  "mend.i5.why": "The letters no longer part from what lies behind them. A calm, light field under the text would help.",
+  "mend.i6": "Why do three seem to belong together?",
+  "mend.i6.why": "The gaps are equal, so closeness cannot be the reason. The common field joins them.",
+  "mend.i7": "What would have saved the teams?",
+  "mend.i7.why": "Color was lost in the copy. A sign that does not depend on color stays.",
+  "mend.i8": "What is the harm?",
+  "mend.i8.why": "A sign must hold in every case. One exception, and you can trust none.",
+  "mend.i9": "What may hurried readers do?",
+  "mend.i9.why": "Closeness pulls to 4, the line pulls to 2. Move 4 to the end of the line.",
+  "mend.i10": "You remove the outer two. All groups can still be seen. What did they do?",
+  "mend.i10.why": "What can go without loss was not needed. The gaps had already done the work.",
+  "mend.i11": "What is the smallest repair?",
+  "mend.i11.why": "One gap tells the wrong story. Close it, and the groups are right.",
+  "mend.i12": "What do viewers see?",
+  "mend.i12.why": "Same look and same gaps say same kind. A second form for “new” would part them.",
+  "mend.i13": "How is it read?",
+  "mend.i13.why": "The direction goes on smoothly, so the eye joins the two pieces.",
+  "mend.i14": "Which set of signs works together?",
+  "mend.i14.why": "If the signs agree, the group is plain. If some say “all different”, they work against it.",
+  "mend.i15": "What is the best reply?",
+  "mend.i15.why": "Signs work without your permission. An accident of color is read as a message.",
+  "mend.i16": "Where should a new player look?",
+  "mend.i16.why": "Only the form goes with the meaning. Random colors distract, so one calm color would be better.",
+  "mend.i17": "The picture can flip. Which decision does the eye make?",
+  "mend.i17.why": "White as figure is a vase, black as figure is two faces. On a page you do not want such a flip.",
+  "mend.i18": "What do you do next?",
+  "mend.i18.why": "The tenth person points to a sign you missed. Then you know which one to mend.",
+  "mend.i19": "What do the gaps join?",
+  "mend.i19.why": "The line below is thirty times nearer than the price. Bring the price closer, or lead over with dots.",
+  "mend.i20": "What can you say about a red card?",
+  "mend.i20.why": "Red has one exception. Green is still safe: every green card is praise.",
+  "mend.i21": "Why can most people still read it?",
+  "mend.i21.why": "Closure works with words you know. With a strange name it would fail.",
+  "mend.i22": "After a month nobody finds the dates. What is the first step?",
+  "mend.i22.why": "Without a plan of the meaning you cannot judge any sign. Then move the notes, and only then add.",
+  "mend.i23": "Which sign still tells the truth?",
+  "mend.i23.why": "The right side now holds a swimming course too. Blue still means swimming in every case.",
+  "mend.i24": "What joins these three?",
+  "mend.i24.why": "All else is equal in all nine. The drawn line is the only difference.",
+  "mend.i25": "What did tidiness hide?",
+  "mend.i25.why": "Equal signs say equal kind. Groups need a difference that means something.",
+  "mend.i26": "Which one works for the ear as well?",
+  "mend.i26.why": "Tone and gaps are for eyes. Words can be seen and heard.",
+  "mend.i27": "What must a user do each time?",
+  "mend.i27.why": "Likeness groups things inside one map. What the group means, only the key can say.",
+  "mend.i28": "Which question comes first?",
+  "mend.i28.why": "By the plan the penguin is a bird and belongs on the left. If somebody meant “swims”, the plan must be rewritten.",
+  "mend.i29": "What does this test?",
+  "mend.i29.why": "Then the answer is compared with the plan. Differences show where a sign misleads.",
+  "mend.i30": "Which fault goes first?",
+  "mend.i30.why": "A misleading sign costs readers more than an ugly one."
+ }
+}

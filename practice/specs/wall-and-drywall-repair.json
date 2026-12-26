@@ -1,0 +1,954 @@
+{
+ "topic": "wall-and-drywall-repair",
+ "learner": "self",
+ "understand": {
+  "jobs": "a patch has three jobs: something holds it, something fills the gap, something makes it disappear",
+  "size": "the wider the hole, the more it needs something behind it; filler alone falls out",
+  "order": "each layer needs the one before it: hold, fill, dry, smooth, seal, paint",
+  "weak": "when a repair fails, the way it fails tells which job was missing",
+  "behind": "nobody cuts or drills before knowing what is behind the wall and how old it is",
+  "who": "you measure, draw, plan and practice on cardboard; the wall itself is for a grown-up"
+ },
+ "can": {
+  "job": {
+   "claim": "recognize",
+   "does": "names the job of a material or step"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "tells from a failed repair what was missing"
+  },
+  "steps": {
+   "claim": "produce",
+   "does": "puts a repair in order"
+  },
+  "model": {
+   "claim": "transfer",
+   "does": "tests on a model what backing does"
+  }
+ },
+ "errors": {
+  "mixes-the-jobs": {
+   "looks": "gives one part or step the job of another",
+   "suggests": "may know the names but not yet what each one does",
+   "next": "say in one sentence what this thing does; then compare with the group names"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or a bigger size",
+   "suggests": "may think that more always helps",
+   "next": "ask: where does the extra go?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer that does not fit the case",
+   "suggests": "may not have met this fact yet",
+   "next": "read the reason, then find the word in the case that points to it"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  },
+  "reads-past-the-case": {
+   "looks": "overlooks a word or a number in the case",
+   "suggests": "may have read fast",
+   "next": "read the case again and put a finger on each number, time and place"
+  },
+  "treats-the-trace": {
+   "looks": "cleans, covers or paints the sign and leaves the cause",
+   "suggests": "may think that what is out of sight is mended",
+   "next": "ask: what made this, and is it still there?"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "waits-too-long": {
+   "looks": "puts off something that gets worse by itself",
+   "suggests": "may look at today and not at next month",
+   "next": "ask: what does water, weight or weather do to this in a year?"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that belongs to a grown-up or a licensed professional",
+   "suggests": "may want to help or to save money, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained for it?"
+  },
+  "old-rule": {
+   "looks": "uses a rule that many people repeat",
+   "suggests": "may have heard it often and never tested it",
+   "next": "ask: what would have to be true for this rule to work here?"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in reverse",
+   "suggests": "may have started from the result",
+   "next": "ask: which step needs nothing before it?"
+  },
+  "swaps-two-steps": {
+   "looks": "changes the places of two steps",
+   "suggests": "may not see yet what the later step needs",
+   "next": "ask: could this step be done if the other one were missing?"
+  },
+  "job-as-h": {
+   "looks": "chooses this group by mistake",
+   "suggests": "It sounds strong or goes on tight. But it carries no weight and joins nothing.",
+   "next": "Ask what would fall or open if this were missing."
+  },
+  "job-as-f": {
+   "looks": "chooses this group by mistake",
+   "suggests": "Something is added to the wall, so it sounds like filling. But no hollow is brought up to the level of the wall.",
+   "next": "Ask which empty space gets full here."
+  },
+  "job-as-b": {
+   "looks": "chooses this group by mistake",
+   "suggests": "The wall looks better afterward, so it sounds like the finish. But this does its work before looks matter.",
+   "next": "Ask whether it holds something or fills a gap."
+  }
+ },
+ "tasks": [
+  {
+   "id": "three-jobs-of-a-patch",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "job",
+    "groups": {
+     "h": "gives hold",
+     "f": "fills",
+     "b": "makes it disappear"
+    },
+    "items": [
+     {
+      "t": "A strip of wood sits behind the hole, screwed to the old board.",
+      "g": "h",
+      "e": {
+       "f": "job-as-f",
+       "b": "job-as-b"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Paper tape lies bedded over the seam.",
+      "g": "h",
+      "e": {
+       "f": "job-as-f",
+       "b": "job-as-b"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Screws go through the board into the stud.",
+      "g": "h",
+      "e": {
+       "f": "job-as-f",
+       "b": "job-as-b"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A metal mesh with a sticky back spans the hole.",
+      "g": "h",
+      "e": {
+       "f": "job-as-f",
+       "b": "job-as-b"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A clip grips the old edge with one side, the new piece with the other.",
+      "g": "h",
+      "e": {
+       "f": "job-as-f",
+       "b": "job-as-b"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The cut is made wider, until it reaches the middle of a stud.",
+      "g": "h",
+      "e": {
+       "f": "job-as-f",
+       "b": "job-as-b"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A metal angle sits on the outside corner.",
+      "g": "h",
+      "e": {
+       "f": "job-as-f",
+       "b": "job-as-b"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Fiberglass tape is pressed across a crack that opens and closes.",
+      "g": "h",
+      "e": {
+       "f": "job-as-f",
+       "b": "job-as-b"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A toggle opens behind the board and pulls against it.",
+      "g": "h",
+      "e": {
+       "f": "job-as-f",
+       "b": "job-as-b"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A second screw is set beside the nail that has crept out.",
+      "g": "h",
+      "e": {
+       "f": "job-as-f",
+       "b": "job-as-b"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A dab of spackling goes into a nail hole.",
+      "g": "f",
+      "e": {
+       "h": "job-as-h",
+       "b": "job-as-b"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A piece of new board, cut to size, is set into the opening.",
+      "g": "f",
+      "e": {
+       "h": "job-as-h",
+       "b": "job-as-b"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A deep dent gets a thick powder mix that hardens by itself.",
+      "g": "f",
+      "e": {
+       "h": "job-as-h",
+       "b": "job-as-b"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The gap of a finger around the new piece is packed before taping.",
+      "g": "f",
+      "e": {
+       "h": "job-as-h",
+       "b": "job-as-b"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Gypsum mix goes into the dip that the door handle left.",
+      "g": "f",
+      "e": {
+       "h": "job-as-h",
+       "b": "job-as-b"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The old anchor hole gets two rounds of filler, for the first has sunk.",
+      "g": "f",
+      "e": {
+       "h": "job-as-h",
+       "b": "job-as-b"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A chipped corner is built up again with a stiff mix.",
+      "g": "f",
+      "e": {
+       "h": "job-as-h",
+       "b": "job-as-b"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A groove along the pipe chase is brought level with a trowel.",
+      "g": "f",
+      "e": {
+       "h": "job-as-h",
+       "b": "job-as-b"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A splinter of missing plaster is replaced with patching plaster.",
+      "g": "f",
+      "e": {
+       "h": "job-as-h",
+       "b": "job-as-b"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The hollow around a sunken screw head is loaded with compound.",
+      "g": "f",
+      "e": {
+       "h": "job-as-h",
+       "b": "job-as-b"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The last thin coat runs out a hand's width on both sides.",
+      "g": "b",
+      "e": {
+       "h": "job-as-h",
+       "f": "job-as-f"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A damp sponge goes over the dry patch.",
+      "g": "b",
+      "e": {
+       "h": "job-as-h",
+       "f": "job-as-f"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Primer goes on before the color.",
+      "g": "b",
+      "e": {
+       "h": "job-as-h",
+       "f": "job-as-f"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A roller gives the patch the same light bumps as its neighbors.",
+      "g": "b",
+      "e": {
+       "h": "job-as-h",
+       "f": "job-as-f"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Paint is rolled from corner to corner.",
+      "g": "b",
+      "e": {
+       "h": "job-as-h",
+       "f": "job-as-f"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A shine that matches the old wall is chosen in the store.",
+      "g": "b",
+      "e": {
+       "h": "job-as-h",
+       "f": "job-as-f"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A stain blocker covers the brown edge of an old, dry leak.",
+      "g": "b",
+      "e": {
+       "h": "job-as-h",
+       "f": "job-as-f"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Side light shows a ridge, and it is taken down.",
+      "g": "b",
+      "e": {
+       "h": "job-as-h",
+       "f": "job-as-f"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The spray texture is tried on cardboard first.",
+      "g": "b",
+      "e": {
+       "h": "job-as-h",
+       "f": "job-as-f"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The new coat of color has the same thickness as on the old wall.",
+      "g": "b",
+      "e": {
+       "h": "job-as-h",
+       "f": "job-as-f"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-did-it-fail",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fail",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A hole as big as a fist, filled with compound only. Next day a lump lies on the floor.",
+      "a": "Something behind it to hold it",
+      "no": {
+       "A whole day more to dry before painting": "does-not-know-it-yet",
+       "A second lump on top": "more-is-better"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A new piece of board is in, neatly taped. A thin line shows where each edge is, each time the door slams.",
+      "a": "The piece can move",
+      "no": {
+       "The paint was too thin": "does-not-know-it-yet",
+       "The tape was too wide": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "One thick coat, painted the same evening. Now the patch has cracks like dry mud.",
+      "a": "The thick, wet coat shrank as it dried",
+      "no": {
+       "The filler had been left to dry for too long": "does-not-know-it-yet",
+       "The paint was too cheap": "goes-by-price"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The patch is flat and smooth. After painting it looks dull in a shiny wall.",
+      "a": "Primer",
+      "no": {
+       "A third coat of compound over the whole room": "more-is-better",
+       "Tape around the edge of the patch": "mixes-the-jobs"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The patch feels smooth. In the evening sun a round hill shows.",
+      "a": "The last coat",
+      "no": {
+       "The hole": "reads-past-the-case",
+       "The sponge that smoothed the patch": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A nail hole was mended with mesh, a board and four screws.",
+      "a": "It is far too much work for a nail hole",
+      "no": {
+       "Four screws are not enough for a board": "more-is-better",
+       "Nothing, for more is safer": "more-is-better"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Filler sits in the wall, and around it is a brown edge, still damp.",
+      "a": "Finding the leak",
+      "no": {
+       "Painting a stain blocker over the edge": "treats-the-trace",
+       "A faster fan": "treats-the-trace"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A towel bar tears out for the third time. Each time the holes were filled and the bar was put back there.",
+      "a": "Wood behind the bar",
+      "no": {
+       "A longer bar with bigger end plates": "does-not-know-it-yet",
+       "Much more filler": "more-is-better"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The hole is as wide as an apple. A store sells sticky mesh patches of 4 by 4 and 8 by 8 inches.",
+      "a": "The mesh must reach well past the edge of the hole",
+      "no": {
+       "The larger one costs more": "goes-by-price",
+       "The mesh must be smaller than the hole": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A dent of 2 by 3 inches. The square to be cut out is 1 inch larger on each side.",
+      "a": "4 by 5 inches",
+      "no": {
+       "3 by 4 inches": "wrong-number",
+       "6 by 6 inches": "wrong-number"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Studs are 16 inches apart, middle to middle. A hole lies 6 inches to the right of one.",
+      "a": "10 inches",
+      "no": {
+       "22 inches": "wrong-number",
+       "16 inches": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A cutout reaches from the middle of one stud to the middle of the next.",
+      "a": "Old and new board each get half of the wood",
+      "no": {
+       "The wood is softer there": "does-not-know-it-yet",
+       "It looks even": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Two coats, each dries 24 hours. The first goes on Friday at 6 p.m.",
+      "a": "Sunday, 6 p.m., at the earliest",
+      "no": {
+       "Saturday, 6 p.m., if the window is open": "reads-past-the-case",
+       "Friday, midnight": "wrong-number"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Compound from a pail dries. Powder mix hardens with water, in a set time.",
+      "a": "The powder mix",
+      "no": {
+       "The pail, for it is always ready and needs no water": "does-not-know-it-yet",
+       "Either one, since both fill the hole": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A grown-up is about to cut a neat square with a saw. An outlet is right below the hole.",
+      "a": "Where the cable runs",
+      "no": {
+       "How old the outlet is, and who set it": "does-not-know-it-yet",
+       "How sharp the saw is": "more-is-better"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The patch is in a home from 1965. A lead test of the paint was clear.",
+      "a": "No, the compound itself may hold asbestos",
+      "no": {
+       "Yes, for the test was clear": "stays-in-danger",
+       "Yes, if the window is open": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A doorknob has made a hole. The hole is mended, and in May there is a new one.",
+      "a": "A stop for the door",
+      "no": {
+       "A round patch, which would fit a knob better": "goes-by-the-look",
+       "A harder filler in the hole": "more-is-better"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Between two studs, no backing, a piece of 10 by 10 inches.",
+      "a": "Two strips of wood behind the edges",
+      "no": {
+       "Three layers of tape": "more-is-better",
+       "A thick bead of glue around the edge": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The new piece is thicker than the old wall.",
+      "a": "A step that no thin coat can hide",
+      "no": {
+       "More strength": "goes-by-the-look",
+       "A wall that keeps more of the heat in": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A tenant has filled 30 pinholes with toothpaste.",
+      "a": "It shrinks, turns yellow and takes no paint",
+      "no": {
+       "It makes each of the holes a little wider": "does-not-know-it-yet",
+       "It cannot be pressed flat": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The repair has cost 18 dollars for tools and 7 for material. The next one needs only the material.",
+      "a": "7 dollars",
+      "no": {
+       "25 dollars": "reads-past-the-case",
+       "11 dollars": "wrong-number"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Paper tape and mesh tape. The mesh is used with ready-mixed compound, and the seam cracks.",
+      "a": "Setting compound",
+      "no": {
+       "Twice as much ready-mixed compound as before": "more-is-better",
+       "No compound at all": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Someone presses on the patch to test it. It gives way at one side.",
+      "a": "One edge has nothing behind it",
+      "no": {
+       "The paint is still soft and will get hard by itself": "waits-too-long",
+       "It is a good patch, since it bends": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A hole in the garage wall next to the house. “It's only the garage.”",
+      "a": "That wall slows fire and exhaust gas",
+      "no": {
+       "Garage walls are the oldest": "does-not-know-it-yet",
+       "It gets more knocks than others": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Water stood in the wall for a week. The board feels soft up to knee height.",
+      "a": "A trained person cuts it out",
+      "no": {
+       "It dries behind new paint, given enough time": "treats-the-trace",
+       "It gets a thick coat of filler": "treats-the-trace"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Your part in the repair at 12.",
+      "a": "Measure, draw, list materials, note drying times",
+      "no": {
+       "Saw, sand, and screw in the new piece": "stays-in-danger",
+       "Cut the square, but slowly": "does-too-much"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The patch is perfect. The wall has a light orange-peel texture, and the patch has none.",
+      "a": "Practice the texture on cardboard",
+      "no": {
+       "Sand down the texture of the whole wall": "more-is-better",
+       "Roll on a thicker coat of paint": "more-is-better"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A crack over a door was filled three times and comes back.",
+      "a": "Whether something moves there",
+      "no": {
+       "Which filler gets the hardest": "does-not-know-it-yet",
+       "How to get filler in with more pressure": "more-is-better"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Two people mend equal holes. A waits a day between coats, B uses a hot-air gun.",
+      "a": "Dry skin outside, wet and cracking inside",
+      "no": {
+       "A stronger patch": "old-rule",
+       "It dries as well as A’s patch, only sooner": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The hole shows wood strips and gray, hard crumbs with hairs in them.",
+      "a": "Old plaster",
+      "no": {
+       "Drywall that has gotten wet": "does-not-know-it-yet",
+       "Cement board": "does-not-know-it-yet"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "repair-in-order",
+   "can": "steps",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 6,
+   "params": {
+    "lines": [
+     {
+      "id": "nail",
+      "steps": [
+       "take out the nail",
+       "press a little filler in",
+       "let it dry",
+       "smooth it with a barely damp sponge",
+       "dab on primer",
+       "paint"
+      ]
+     },
+     {
+      "id": "mesh",
+      "steps": [
+       "cut off loose paper at the edge",
+       "stick the mesh patch over the hole",
+       "first thin coat over the mesh",
+       "let it dry",
+       "second coat, wider than the first",
+       "smooth, prime and paint"
+      ]
+     },
+     {
+      "id": "board",
+      "steps": [
+       "find out what is behind the wall",
+       "cut a neat square",
+       "screw wood strips behind the edges",
+       "screw in the new piece",
+       "tape and coat the seams",
+       "prime and paint"
+      ]
+     },
+     {
+      "id": "leak",
+      "steps": [
+       "stop the water",
+       "cut out the soft board (a trained person)",
+       "let the wall dry",
+       "put in new board",
+       "tape, coat and smooth",
+       "prime and paint"
+      ]
+     },
+     {
+      "id": "plan",
+      "steps": [
+       "ask how old the home is, before anybody starts",
+       "measure the hole and draw it",
+       "mark outlets and switches on the drawing",
+       "list what is needed",
+       "compare the list with a grown-up"
+      ]
+     },
+     {
+      "id": "shelf",
+      "steps": [
+       "clear away the shelf and what was on it",
+       "mend the holes",
+       "let the patch dry and paint it",
+       "find the studs",
+       "a grown-up checks for cables and screws into the wood"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "hole-and-backing",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "test": "dough alone against dough with a backing",
+      "build": "tape the third cardboard behind one of the two holes",
+      "key": "without backing the dough sags or drops out; with it, it stays"
+     },
+     {
+      "test": "a coin-sized hole against the large one",
+      "build": "let a grown-up cut a hole as wide as a coin into the third piece; no backing for either",
+      "key": "in the small hole the dough holds by its edges; in the large one it does not"
+     },
+     {
+      "test": "a loose backing against a tight one",
+      "build": "cut the third piece in half; tape one half on all four sides behind a hole, the other half only along its top",
+      "key": "the loose backing swings away when you tap and press, and the dough goes with it; the tight one holds"
+     },
+     {
+      "test": "a soft backing against a stiff one",
+      "build": "tape a sheet of paper behind one hole and the third cardboard behind the other",
+      "key": "the paper bends under your finger and the dough cracks; the stiff cardboard carries it"
+     }
+    ]
+   },
+   "materials": "three pieces of cardboard; a grown-up cuts a hole as wide as a jar lid in two of them; tape, a coin, a spoon; play dough from a shop, or dough from a recipe that cooks it (never dough made with raw flour)",
+   "setup": "both cardboards lean upright against a book | today: {test}",
+   "ask": "bet first: what will hold? | build it: {build} | press the dough in, as flat as the cardboard | wait ten minutes, then tap three times beside the hole with the spoon | press gently on the middle with one finger | compare: {key} | what held the dough, and what only filled? | write one sentence for somebody who wants to close a fist-sized hole with filler only",
+   "watch": [
+    {
+     "see": "If both sides hold or both fall",
+     "means": "The dough may be too stiff or too wet.",
+     "next": "Tap a little harder, or change the dough and try again."
+    },
+    {
+     "see": "If you call the dough “the strong part”",
+     "means": "It only fills.",
+     "next": "Take the backing away and tap again."
+    },
+    {
+     "see": "If your sentence says “use more filler”",
+     "means": "More weight falls sooner.",
+     "next": "Name what must sit behind it."
+    },
+    {
+     "see": "If you want to try this on a real wall",
+     "means": "That one is for a grown-up.",
+     "next": "Give them your drawing with sizes and outlets."
+    }
+   ],
+   "safety": "a grown-up cuts the holes in the cardboard | never dough made with raw flour, since it can carry germs; it is not eaten; pets stay away; many doughs contain wheat: check for allergy | no real wall is opened: A wall can hide live cables, pipes and gas lines. Nobody cuts, drills or screws into it before knowing what is behind it."
+  }
+ ],
+ "lines": {
+  "job": "A grown-up mends a wall. Which job does this do?",
+  "job.h": "it carries weight or keeps two parts together",
+  "job.f": "it brings the hole up to the level of the wall",
+  "job.b": "it smooths, seals or colors, and carries nothing",
+  "job.w1": "the new piece is screwed to it",
+  "job.w2": "it keeps the two edges from opening",
+  "job.w3": "the stud carries the board",
+  "job.w4": "filler gets something to cling to",
+  "job.w5": "it joins both without a stud",
+  "job.w6": "now the new piece rests on wood",
+  "job.w7": "it takes the knocks",
+  "job.w8": "The tape ties both sides together.",
+  "job.w9": "it spreads the pull over more board",
+  "job.w10": "the board is tight at the stud again",
+  "job.w11": "the tiny hole is full",
+  "job.w12": "it takes up the missing space",
+  "job.w13": "it does not shrink much in a deep place",
+  "job.w14": "the tape then lies on something solid",
+  "job.w15": "the dip comes up to the level of the wall",
+  "job.w16": "the second makes up for the shrinking",
+  "job.w17": "the lost shape comes back",
+  "job.w18": "the low place is gone",
+  "job.w19": "the space is taken up again",
+  "job.w20": "the hollow is full",
+  "job.w21": "the eye finds no edge",
+  "job.w22": "small ridges vanish",
+  "job.w23": "the patch drinks paint like the rest of the wall",
+  "job.w24": "the light falls on it in the same way",
+  "job.w25": "there is no border between old and new color",
+  "job.w26": "the patch does not flash in side light",
+  "job.w27": "the brown cannot bleed through",
+  "job.w28": "the shadow goes away",
+  "job.w29": "it has to look like the old one",
+  "job.w30": "The color looks the same all over.",
+  "fail.i1": "What was missing?",
+  "fail.i1.why": "filler has no strength over a wide gap",
+  "fail.i2": "What is the weak place?",
+  "fail.i2.why": "it needs screws into wood on two sides at least",
+  "fail.i3": "What went wrong?",
+  "fail.i3.why": "thin coats, each one dry before the next",
+  "fail.i4": "Which step was left out?",
+  "fail.i4.why": "bare filler soaks up paint more than the wall around it",
+  "fail.i5": "What was too narrow?",
+  "fail.i5.why": "a coat that runs out wide has no edge that throws a shadow",
+  "fail.i6": "What is odd here?",
+  "fail.i6.why": "a dab of filler is enough",
+  "fail.i7": "What was skipped?",
+  "fail.i7.why": "the water comes back and softens the patch",
+  "fail.i8": "What would break the chain?",
+  "fail.i8.why": "filled holes hold less than the board did; a grown-up mounts it on a stud or a strip of wood",
+  "fail.i9": "What decides?",
+  "fail.i9.why": "it has to stick on sound wall all around",
+  "fail.i10": "How large is the piece?",
+  "fail.i10.why": "1 inch is added on both sides",
+  "fail.i11": "How far is the next stud on the right?",
+  "fail.i11.why": "16 less 6",
+  "fail.i12": "Why the middle?",
+  "fail.i12.why": "both edges need something to be screwed to",
+  "fail.i13": "When is the second one dry?",
+  "fail.i13.why": "2 × 24 hours; damp air makes it longer",
+  "fail.i14": "Which is better for a deep hole?",
+  "fail.i14.why": "it hardens all the way through and shrinks little",
+  "fail.i15": "What has to be known?",
+  "fail.i15.why": "cables often go straight up from an outlet; an electrician can tell",
+  "fail.i16": "May the old joint compound be sanded now?",
+  "fail.i16.why": "a lead test says nothing about asbestos",
+  "fail.i17": "What was forgotten?",
+  "fail.i17.why": "the cause was still there",
+  "fail.i18": "What can a grown-up add?",
+  "fail.i18.why": "the strips are screwed to the old board, then the new piece to the strips",
+  "fail.i19": "What will the wall have?",
+  "fail.i19.why": "a grown-up measures the old board first: 1/2 inch is common, 5/8 also",
+  "fail.i20": "What is the trouble with it?",
+  "fail.i20.why": "filler costs little; the lease says who mends",
+  "fail.i21": "What does the next one cost?",
+  "fail.i21.why": "the tools are there already (invented prices)",
+  "fail.i22": "What do makers advise for mesh?",
+  "fail.i22.why": "mesh stretches a little; the hardening mix makes up for it",
+  "fail.i23": "What does this tell?",
+  "fail.i23.why": "it will crack there first",
+  "fail.i24": "Why does this one matter more?",
+  "fail.i24.why": "it is mended with the right thickness, soon and tightly",
+  "fail.i25": "What is right for the board?",
+  "fail.i25.why": "soaked board loses its strength and can grow mold inside",
+  "fail.i26": "Which list fits?",
+  "fail.i26.why": "a good drawing saves a second trip to the store",
+  "fail.i27": "What does a careful painter do?",
+  "fail.i27.why": "then spray lightly and let it dry before painting",
+  "fail.i28": "What would you try to find out?",
+  "fail.i28.why": "if it grows or steps, an engineer looks; if it swings with the seasons, tape helps",
+  "fail.i29": "What can happen to B's patch?",
+  "fail.i29.why": "water has to leave slowly from inside too; and the hot gun can start a fire",
+  "fail.i30": "What is this wall?",
+  "fail.i30.why": "another kind of repair; old paint may hold lead, so nobody scrapes yet",
+  "nail": "A grown-up mends a nail hole in a wall that is safe to work on. Put the steps in order.",
+  "nail.why": "filler needs a clean hole, primer needs a smooth surface, paint needs primer",
+  "mesh": "A hole is as wide as a plum. A grown-up mends it. Put the steps in order.",
+  "mesh.why": "the mesh holds, the coats hide the mesh, and each coat needs a dry one below",
+  "board": "A hole is as large as a book, and the paint has been tested. A grown-up mends it. Put the steps in order.",
+  "board.why": "nobody cuts before knowing what is behind; the backing comes before the piece, the tape after it",
+  "leak": "There is a stain, soft board and a dripping pipe behind it. A plumber and trained people do the repair. Put the steps in order.",
+  "leak.why": "as long as water comes or stays, each patch is lost",
+  "plan": "You help with the plan for a patch. Put your steps in order.",
+  "plan.why": "age decides who may work at all; the marks go on the drawing, and the list comes from it",
+  "shelf": "A shelf has torn out of the wall. Grown-ups mend the wall first and then hang the shelf again. Put the steps in order.",
+  "shelf.why": "mend first, then hang it on wood, or it tears out again"
+ },
+ "jobs": "find the error: why-did-it-fail (30 cases); counterexample: more filler, a clear lead test; new place: hole-and-backing",
+ "left_out": {
+  "choice of method by size of hole": "in drywall-patch-and-hole-repair",
+  "finish levels and coats": "in drywall-finishing-mudding-techniques"
+ },
+ "sources": [
+  "https://www.nationalgypsum.com/ (opened: finish levels, tape and compound)",
+  "practice/SAFETY-FACTS.md: lead, asbestos in old joint compound, drywall dust",
+  "the page itself: sizes, mesh, tape and coats",
+  "from memory, please check: mesh with setting compound; board of 1/2 and 5/8 inch; wall between garage and house slows fire; cables often run up or down from outlets",
+  "prices are invented"
+ ]
+}

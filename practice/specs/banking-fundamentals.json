@@ -1,0 +1,1178 @@
+{
+ "topic": "banking-fundamentals",
+ "learner": "self",
+ "understand": {
+  "two": "checking is for money that comes and goes; savings is for money that waits and earns a little interest",
+  "safe": "US: deposits are insured up to 250,000 dollars per person, per insured bank, per kind of ownership (FDIC); credit unions have a like insurance",
+  "left": "what the app shows is not always what is left: a check or a card payment may still be on its way",
+  "over": "overdraft: more goes out than is there; a bank may pay it and take a fee, or refuse (CFPB); for one-time card payments and cash machines a fee needs a yes from the owner first",
+  "debit": "debit takes from the own account; credit is a loan",
+  "card": "loss of a debit card: tell the bank within 2 business days after noticing: at most 50 dollars; later up to 500, and after 60 days more",
+  "secret": "no bank asks for a PIN or a code by phone or message",
+  "without": "some people have no account: fees, no papers, no bank nearby, bad experience; that is no fault"
+ },
+ "can": {
+  "place": {
+   "claim": "recognize",
+   "does": "tells what belongs in checking, in savings, or stays with oneself"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "works out what is left, what fees add up to, and what is insured"
+  },
+  "act": {
+   "claim": "explain",
+   "does": "finds the careful step or the slip with an account"
+  },
+  "keep": {
+   "claim": "transfer",
+   "does": "keeps a register of an account and compares it with the screen"
+  }
+ },
+ "errors": {
+  "whichplacefori-as-c": {
+   "looks": "puts something else under \"in checking\"",
+   "suggests": "may think of the size and not of the use",
+   "next": "will it leave again this month?"
+  },
+  "whichplacefori-as-s": {
+   "looks": "puts something else under \"in savings\"",
+   "suggests": "may put everything in one place",
+   "next": "when is it needed?"
+  },
+  "whichplacefori-as-k": {
+   "looks": "puts something else under \"told to nobody\"",
+   "suggests": "may have treated ordinary money as a secret",
+   "next": "could a stranger get into the account with this?"
+  },
+  "trusts-the-screen": {
+   "looks": "takes the balance on the screen",
+   "suggests": "it is the bank’s own number",
+   "next": "what is still on its way?"
+  },
+  "adds-the-payments": {
+   "looks": "adds what should go off",
+   "suggests": "may have lost the direction",
+   "next": "this money leaves"
+  },
+  "fee-forgotten": {
+   "looks": "leaves the free months in",
+   "suggests": "may have missed a word",
+   "next": "in which months is it free?"
+  },
+  "free-months-only": {
+   "looks": "counts the free months",
+   "suggests": "may have mixed up the two",
+   "next": "the other months cost"
+  },
+  "gives-the-rest": {
+   "looks": "gives the part over the limit",
+   "suggests": "may have answered the other question",
+   "next": "which part is covered?"
+  },
+  "digit-lost": {
+   "looks": "a zero has got lost",
+   "suggests": "long numbers are hard to read",
+   "next": "read it in groups of three"
+  },
+  "gives-the-payments": {
+   "looks": "gives the payments and not what is left",
+   "suggests": "may have stopped early",
+   "next": "take them off the balance"
+  },
+  "one-month": {
+   "looks": "gives one month",
+   "suggests": "may have stopped early",
+   "next": "how many months are there?"
+  },
+  "all-covered": {
+   "looks": "takes everything as covered",
+   "suggests": "insured sounds like all of it",
+   "next": "what is the most for one bank?"
+  },
+  "counts-twice": {
+   "looks": "counts it twice",
+   "suggests": "may have thought of two banks or two people",
+   "next": "how many banks, how many owners?"
+  },
+  "forgets-one": {
+   "looks": "leaves one payment out",
+   "suggests": "may have missed a line",
+   "next": "tick each one as you take it off"
+  },
+  "one-off": {
+   "looks": "is off by one month",
+   "suggests": "may have slipped while counting",
+   "next": "count the months that cost"
+  },
+  "gives-the-limit": {
+   "looks": "gives the limit",
+   "suggests": "the number is known",
+   "next": "the question asks for something else"
+  },
+  "gives-it-away": {
+   "looks": "would give a code or a PIN away",
+   "suggests": "the caller sounded official",
+   "next": "does a bank ever ask for it?"
+  },
+  "debit-is-credit": {
+   "looks": "mixes up debit and credit",
+   "suggests": "both are cards",
+   "next": "whose money pays at once?"
+  },
+  "screen-is-truth": {
+   "looks": "thinks that the screen knows everything",
+   "suggests": "it is quick, so it seems complete",
+   "next": "what have you signed that has not arrived?"
+  },
+  "cash-is-safest": {
+   "looks": "thinks cash at home is safest, or banks are never safe",
+   "suggests": "one can see and touch it",
+   "next": "what happens in a fire, and what if a bank fails?"
+  },
+  "covers-everything": {
+   "looks": "thinks the insurance covers every kind of loss",
+   "suggests": "the sign is at the door",
+   "next": "what exactly is insured?"
+  },
+  "blames-the-person": {
+   "looks": "blames the person",
+   "suggests": "fees look like carelessness",
+   "next": "what could have caused it, and what helps next time?"
+  },
+  "does-not-fit-the-scene": {
+   "looks": "picks something that sounds possible",
+   "suggests": "may have gone by what sounds right",
+   "next": "read the scene again: what follows from it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-place-for-it",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whichplacefori",
+    "groups": {
+     "c": "in checking",
+     "s": "in savings",
+     "k": "told to nobody"
+    },
+    "items": [
+     {
+      "t": "Pay that is needed for this month's rent",
+      "g": "c",
+      "e": {
+       "s": "whichplacefori-as-s",
+       "k": "whichplacefori-as-k"
+      }
+     },
+     {
+      "t": "The money for groceries this week",
+      "g": "c",
+      "e": {
+       "s": "whichplacefori-as-s",
+       "k": "whichplacefori-as-k"
+      }
+     },
+     {
+      "t": "The payment for the phone on the 5th",
+      "g": "c",
+      "e": {
+       "s": "whichplacefori-as-s",
+       "k": "whichplacefori-as-k"
+      }
+     },
+     {
+      "t": "What the debit card takes from",
+      "g": "c",
+      "e": {
+       "s": "whichplacefori-as-s",
+       "k": "whichplacefori-as-k"
+      }
+     },
+     {
+      "t": "The bus pass each Monday",
+      "g": "c",
+      "e": {
+       "s": "whichplacefori-as-s",
+       "k": "whichplacefori-as-k"
+      }
+     },
+     {
+      "t": "Tips that pay for lunch",
+      "g": "c",
+      "e": {
+       "s": "whichplacefori-as-s",
+       "k": "whichplacefori-as-k"
+      }
+     },
+     {
+      "t": "The electric bill, taken by the bank each month",
+      "g": "c",
+      "e": {
+       "s": "whichplacefori-as-s",
+       "k": "whichplacefori-as-k"
+      }
+     },
+     {
+      "t": "Money for gas on the way to work",
+      "g": "c",
+      "e": {
+       "s": "whichplacefori-as-s",
+       "k": "whichplacefori-as-k"
+      }
+     },
+     {
+      "t": "A check for the music teacher, written today",
+      "g": "c",
+      "e": {
+       "s": "whichplacefori-as-s",
+       "k": "whichplacefori-as-k"
+      }
+     },
+     {
+      "t": "What is left for small things until Friday",
+      "g": "c",
+      "e": {
+       "s": "whichplacefori-as-s",
+       "k": "whichplacefori-as-k"
+      }
+     },
+     {
+      "t": "Money for a bike next summer",
+      "g": "s",
+      "e": {
+       "c": "whichplacefori-as-c",
+       "k": "whichplacefori-as-k"
+      }
+     },
+     {
+      "t": "What is kept for a broken heater",
+      "g": "s",
+      "e": {
+       "c": "whichplacefori-as-c",
+       "k": "whichplacefori-as-k"
+      }
+     },
+     {
+      "t": "A gift from an aunt, for later",
+      "g": "s",
+      "e": {
+       "c": "whichplacefori-as-c",
+       "k": "whichplacefori-as-k"
+      }
+     },
+     {
+      "t": "One month of rent, just in case",
+      "g": "s",
+      "e": {
+       "c": "whichplacefori-as-c",
+       "k": "whichplacefori-as-k"
+      }
+     },
+     {
+      "t": "Ten dollars a week for a trip next year",
+      "g": "s",
+      "e": {
+       "c": "whichplacefori-as-c",
+       "k": "whichplacefori-as-k"
+      }
+     },
+     {
+      "t": "Money for winter tires, needed in five months",
+      "g": "s",
+      "e": {
+       "c": "whichplacefori-as-c",
+       "k": "whichplacefori-as-k"
+      }
+     },
+     {
+      "t": "Money that should earn a little interest until fall",
+      "g": "s",
+      "e": {
+       "c": "whichplacefori-as-c",
+       "k": "whichplacefori-as-k"
+      }
+     },
+     {
+      "t": "A prize that nobody wants to spend yet",
+      "g": "s",
+      "e": {
+       "c": "whichplacefori-as-c",
+       "k": "whichplacefori-as-k"
+      }
+     },
+     {
+      "t": "The start of a sum for a used car, in two years",
+      "g": "s",
+      "e": {
+       "c": "whichplacefori-as-c",
+       "k": "whichplacefori-as-k"
+      }
+     },
+     {
+      "t": "What is set aside for the vet, if the cat falls ill",
+      "g": "s",
+      "e": {
+       "c": "whichplacefori-as-c",
+       "k": "whichplacefori-as-k"
+      }
+     },
+     {
+      "t": "The PIN of the card",
+      "g": "k",
+      "e": {
+       "c": "whichplacefori-as-c",
+       "s": "whichplacefori-as-s"
+      }
+     },
+     {
+      "t": "The code that has just come by text",
+      "g": "k",
+      "e": {
+       "c": "whichplacefori-as-c",
+       "s": "whichplacefori-as-s"
+      }
+     },
+     {
+      "t": "The password of the banking app",
+      "g": "k",
+      "e": {
+       "c": "whichplacefori-as-c",
+       "s": "whichplacefori-as-s"
+      }
+     },
+     {
+      "t": "The answer to the secret question",
+      "g": "k",
+      "e": {
+       "c": "whichplacefori-as-c",
+       "s": "whichplacefori-as-s"
+      }
+     },
+     {
+      "t": "The three digits on the back, when a caller asks",
+      "g": "k",
+      "e": {
+       "c": "whichplacefori-as-c",
+       "s": "whichplacefori-as-s"
+      }
+     },
+     {
+      "t": "A photo of the card, front and back, that a new friend wants",
+      "g": "k",
+      "e": {
+       "c": "whichplacefori-as-c",
+       "s": "whichplacefori-as-s"
+      }
+     },
+     {
+      "t": "The code of the app for signing in",
+      "g": "k",
+      "e": {
+       "c": "whichplacefori-as-c",
+       "s": "whichplacefori-as-s"
+      }
+     },
+     {
+      "t": "The number of the card, asked for by a stranger on the phone",
+      "g": "k",
+      "e": {
+       "c": "whichplacefori-as-c",
+       "s": "whichplacefori-as-s"
+      }
+     },
+     {
+      "t": "A screen shared with a caller while signing in",
+      "g": "k",
+      "e": {
+       "c": "whichplacefori-as-c",
+       "s": "whichplacefori-as-s"
+      }
+     },
+     {
+      "t": "The PIN, written on a slip in the wallet",
+      "g": "k",
+      "e": {
+       "c": "whichplacefori-as-c",
+       "s": "whichplacefori-as-s"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-really-there",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatisreallyth",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The app shows $191. A check for $49 and a card payment of $33 have not arrived yet.",
+      "a": "$109",
+      "no": {
+       "$191": "trusts-the-screen",
+       "$273": "adds-the-payments"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "An account costs $10 a month. In 2 months of the year Diego had enough in it, and the fee was dropped.",
+      "a": "$100",
+      "no": {
+       "$120": "fee-forgotten",
+       "$20": "free-months-only"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Yara alone has $310,000 in savings at one insured US bank. It fails.",
+      "a": "$250,000",
+      "no": {
+       "$60,000": "gives-the-rest",
+       "$25,000": "digit-lost"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Balance: $197. Tomorrow the bank takes $22 for the phone and $61 for the bus.",
+      "a": "$114",
+      "no": {
+       "$83": "gives-the-payments",
+       "$280": "adds-the-payments"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Fee: $8 a month. The first 3 months of the year are free.",
+      "a": "$72",
+      "no": {
+       "$24": "free-months-only",
+       "$8": "one-month"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "One owner, one insured US bank, one savings account: $305,000.",
+      "a": "$55,000",
+      "no": {
+       "$305,000": "all-covered",
+       "$5,500": "digit-lost"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Hana sees $237. Still on the way: $19 and $69, both going out.",
+      "a": "$149",
+      "no": {
+       "$237": "trusts-the-screen",
+       "$218": "forgets-one"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "2 of 12 months were free, the others $6 each.",
+      "a": "$60",
+      "no": {
+       "$72": "fee-forgotten",
+       "$66": "one-off"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "US deposit insurance, one person, one bank: the savings account holds $350,000.",
+      "a": "$100,000",
+      "no": {
+       "$250,000": "gives-the-limit",
+       "$10,000": "digit-lost"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The app shows $248. A check for $89 and a card payment of $33 have not arrived yet.",
+      "a": "$126",
+      "no": {
+       "$122": "gives-the-payments",
+       "$370": "adds-the-payments"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "An account costs $4 a month. In 3 months of the year Goran had enough in it, and the fee was dropped.",
+      "a": "$36",
+      "no": {
+       "$12": "free-months-only",
+       "$4": "one-month"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Jamal alone has $375,000 in savings at one insured US bank. It fails.",
+      "a": "$125,000",
+      "no": {
+       "$250,000": "gives-the-limit",
+       "$375,000": "all-covered"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Balance: $231. Tomorrow the bank takes $74 for the phone and $9 for the bus.",
+      "a": "$148",
+      "no": {
+       "$231": "trusts-the-screen",
+       "$157": "forgets-one"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Fee: $4 a month. The first 8 months of the year are free.",
+      "a": "$16",
+      "no": {
+       "$32": "free-months-only",
+       "$20": "one-off"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "One owner, one insured US bank, one savings account: $310,000.",
+      "a": "$60,000",
+      "no": {
+       "$250,000": "gives-the-limit",
+       "$6,000": "digit-lost"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Nia sees $81. Still on the way: $48 and $14, both going out.",
+      "a": "$19",
+      "no": {
+       "$33": "forgets-one",
+       "$62": "gives-the-payments"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "4 of 12 months were free, the others $5 each.",
+      "a": "$40",
+      "no": {
+       "$60": "fee-forgotten",
+       "$20": "free-months-only"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "US deposit insurance, one person, one bank: the savings account holds $320,000.",
+      "a": "$250,000",
+      "no": {
+       "$70,000": "gives-the-rest",
+       "$25,000": "digit-lost"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The app shows $178. A check for $55 and a card payment of $14 have not arrived yet.",
+      "a": "$109",
+      "no": {
+       "$178": "trusts-the-screen",
+       "$123": "forgets-one"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "An account costs $15 a month. In 5 months of the year Jamal had enough in it, and the fee was dropped.",
+      "a": "$105",
+      "no": {
+       "$180": "fee-forgotten",
+       "$120": "one-off"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Mina alone has $380,000 in savings at one insured US bank. It fails.",
+      "a": "$130,000",
+      "no": {
+       "$250,000": "gives-the-limit",
+       "$13,000": "digit-lost"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Balance: $108. Tomorrow the bank takes $67 for the phone and $17 for the bus.",
+      "a": "$24",
+      "no": {
+       "$91": "forgets-one",
+       "$192": "adds-the-payments"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Fee: $15 a month. The first 8 months of the year are free.",
+      "a": "$60",
+      "no": {
+       "$180": "fee-forgotten",
+       "$15": "one-month"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "One owner, one insured US bank, one savings account: $395,000.",
+      "a": "$250,000",
+      "no": {
+       "$145,000": "gives-the-rest",
+       "$25,000": "digit-lost"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Ana sees $159. Still on the way: $11 and $48, both going out.",
+      "a": "$100",
+      "no": {
+       "$159": "trusts-the-screen",
+       "$59": "gives-the-payments"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "5 of 12 months were free, the others $15 each.",
+      "a": "$105",
+      "no": {
+       "$75": "free-months-only",
+       "$15": "one-month"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "US deposit insurance, one person, one bank: the savings account holds $300,000.",
+      "a": "$50,000",
+      "no": {
+       "$300,000": "all-covered",
+       "$5,000": "digit-lost"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The app shows $59. A check for $24 and a card payment of $22 have not arrived yet.",
+      "a": "$13",
+      "no": {
+       "$59": "trusts-the-screen",
+       "$35": "forgets-one"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "An account costs $4 a month. In 8 months of the year Yara had enough in it, and the fee was dropped.",
+      "a": "$16",
+      "no": {
+       "$48": "fee-forgotten",
+       "$4": "one-month"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Zoe alone has $375,000 in savings at one insured US bank. It fails.",
+      "a": "$250,000",
+      "no": {
+       "$125,000": "gives-the-rest",
+       "$25,000": "digit-lost"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Balance: $217. Tomorrow the bank takes $62 for the phone and $39 for the bus.",
+      "a": "$116",
+      "no": {
+       "$101": "gives-the-payments",
+       "$318": "adds-the-payments"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Fee: $4 a month. The first 2 months of the year are free.",
+      "a": "$40",
+      "no": {
+       "$8": "free-months-only",
+       "$4": "one-month"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "One owner, one insured US bank, one savings account: $385,000.",
+      "a": "$135,000",
+      "no": {
+       "$250,000": "gives-the-limit",
+       "$385,000": "all-covered"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Ivo sees $205. Still on the way: $29 and $62, both going out.",
+      "a": "$114",
+      "no": {
+       "$205": "trusts-the-screen",
+       "$176": "forgets-one"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "7 of 12 months were free, the others $5 each.",
+      "a": "$25",
+      "no": {
+       "$35": "free-months-only",
+       "$30": "one-off"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "US deposit insurance, one person, one bank: the savings account holds $275,000.",
+      "a": "$250,000",
+      "no": {
+       "$25,000": "gives-the-rest",
+       "$500,000": "counts-twice"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-would-you-do-first",
+   "can": "act",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatwouldyoudo",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A caller: “This is your bank. Read me the code that we have just sent you.”",
+      "a": "hang up and call the number on the card",
+      "no": {
+       "read the code, since it came from the bank": "gives-it-away",
+       "read only half of it": "gives-it-away"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Bo's app shows 60. Yesterday he wrote a check for 45. He wants shoes for 50.",
+      "a": "The check has not arrived yet.",
+      "no": {
+       "Shoes cannot be paid for with a card.": "does-not-fit-the-scene",
+       "Nothing, 60 is enough.": "screen-is-truth"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“I pay with my debit card and get the bill later.”",
+      "a": "debit and credit",
+      "no": {
+       "checking and cash": "debit-is-credit",
+       "nothing": "debit-is-credit"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Uma's debit card is gone since noon.",
+      "a": "today",
+      "no": {
+       "after a week, it may turn up": "does-not-fit-the-scene",
+       "when the first money is missing": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "An insured bank closes for good. Zoe has 3,000 dollars there.",
+      "a": "The insurance pays it back, or another bank takes over the account.",
+      "no": {
+       "It is gone for good.": "cash-is-safest",
+       "She must sue the bank to get back a part of it, and wait for years.": "cash-is-safest"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A bank also sells funds that hold shares. The sign at the door says “insured.”",
+      "a": "the funds",
+      "no": {
+       "the savings account": "covers-everything",
+       "the checking account": "covers-everything"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Mr. Hill keeps 4,000 dollars in a drawer. “Banks fail.”",
+      "a": "fire and theft",
+      "no": {
+       "that money gets old": "cash-is-safest",
+       "none, he can see it": "cash-is-safest"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Ada paid 34 in fees because two bills came on one day.",
+      "a": "a small amount that always stays there",
+      "no": {
+       "being less careless with her money": "blames-the-person",
+       "having no account": "blames-the-person"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The bank asks: “May we pay overdrafts at the cash machine, for a fee?” Lee says no.",
+      "a": "It gives no money, and no fee is due for it.",
+      "no": {
+       "It pays and takes a fee all the same.": "does-not-fit-the-scene",
+       "The account is closed.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“She has no bank account, so she cannot handle money.”",
+      "a": "the reasons people have for it",
+      "no": {
+       "the sum she earns in a year": "blames-the-person",
+       "nothing, all careful people have one": "blames-the-person"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A friend asks Kai, 15, to let 500 dollars pass through his account. He may keep 50.",
+      "a": "stolen money that needs a way",
+      "no": {
+       "a kind of saving": "does-not-fit-the-scene",
+       "a small job like any other one": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Savings: 200 dollars at 1% a year.",
+      "a": "about 2 dollars",
+      "no": {
+       "about 20 dollars": "does-not-fit-the-scene",
+       "about 200 dollars": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Mina gets her pay by direct deposit. Payday is Friday.",
+      "a": "the way to the bank with a check",
+      "no": {
+       "the tax on her pay": "does-not-fit-the-scene",
+       "every fee, at every bank there is": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Ola checks her account once a year. In May somebody took 9 dollars, and each month since.",
+      "a": "a look every week or two",
+      "no": {
+       "a larger balance": "screen-is-truth",
+       "a second PIN on a slip": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A bank card, a PIN on a slip of paper, one wallet.",
+      "a": "Whoever finds it has both.",
+      "no": {
+       "The slip may fade.": "does-not-fit-the-scene",
+       "The card may bend.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Account A: 5 dollars a month, a bank around the corner. Account B: free, only by phone.",
+      "a": "That depends on what the person needs.",
+      "no": {
+       "A, because what costs more is better.": "does-not-fit-the-scene",
+       "B, for all people.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "An app keeps money but is not a bank and has no insurance. It goes broke.",
+      "a": "They may be lost or stuck.",
+      "no": {
+       "The state pays them back at once.": "covers-everything",
+       "They turn into savings.": "covers-everything"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A joint account: Eva and Jon both may use it. Eva takes out all of it.",
+      "a": "Yes, each of the two may.",
+      "no": {
+       "No, she may take only half of it.": "does-not-fit-the-scene",
+       "No, only with Jon's PIN.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Rafi, 13, wants an account of his own. US.",
+      "a": "An adult opens it with him.",
+      "no": {
+       "He opens it alone by phone.": "does-not-fit-the-scene",
+       "It is forbidden until 21.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“Pending: 40.” Two days later it says 48. It was a restaurant, and Al left 8 as a tip.",
+      "a": "The tip was added later.",
+      "no": {
+       "He paid twice.": "does-not-fit-the-scene",
+       "The bank took a fee of 8.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A check from a stranger: 900 dollars. “Keep 100 and send me 800 back.”",
+      "a": "The check is false, and the 800 are gone.",
+      "no": {
+       "The bank takes 100 as a tax.": "does-not-fit-the-scene",
+       "There is none, once the 900 show in the account.": "screen-is-truth"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Tess moves 25 dollars to savings on payday, before she spends.",
+      "a": "It makes saving happen by itself.",
+      "no": {
+       "It makes the 25 grow quickly.": "does-not-fit-the-scene",
+       "It protects her from every fee there is.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The bank sends a list each month. Hugo throws it away unread.",
+      "a": "finding what is not his",
+      "no": {
+       "nothing, the bank makes no mistakes": "does-not-fit-the-scene",
+       "only for grown-ups with large sums": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“The bank just keeps my money in a box with my name on it.”",
+      "a": "It lends much of it to others.",
+      "no": {
+       "It keeps each bill in a box.": "does-not-fit-the-scene",
+       "It sends it to the state.": "does-not-fit-the-scene"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "keep-the-register",
+   "can": "keep",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper and pencil",
+   "setup": "an invented account: {p}",
+   "ask": "draw four columns: date, what, in or out, what is left | enter each payment on the day it is decided, and money coming in only when it is there | write what is left after each line | now the app says: {e} | find the reason why the two numbers differ | write the lowest point of the week and what could lift it | write three things that this person tells nobody, not even “the bank”",
+   "watch": [
+    {
+     "see": "your number and the app differ",
+     "means": "that is the point of the game",
+     "next": "look for what is still on its way"
+    },
+    {
+     "see": "you got below zero",
+     "means": "it shows on paper, where it costs nothing",
+     "next": "move one date, or keep a small rest"
+    },
+    {
+     "see": "the fee is not in your list",
+     "means": "the bank takes it without asking on that day",
+     "next": "look for the line with the month's end"
+    },
+    {
+     "see": "you wrote a real number of a card or an account",
+     "means": "it should not lie around",
+     "next": "tear it up and make one up"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home | nobody opens an account for this, and no real number, PIN or password is written down",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "starts with 90; bus 12 on Monday; a check of 40 on Tuesday; tips 25 on Friday",
+      "e": "on Wednesday: 78"
+     },
+     {
+      "p": "starts with 140; phone 35 on the 1st; groceries 48 on the 2nd; pay 200 on the 5th",
+      "e": "on the 3rd: 105"
+     },
+     {
+      "p": "starts with 60; a gift check of 20, handed in at the bank today; a fee of 5 at the end of the month; babysitting 30, not yet paid",
+      "e": "at the end of the month: 55"
+     },
+     {
+      "p": "starts with 210; rent share 150 on the 1st; a refund of 18 is promised; lunch 9",
+      "e": "on the 2nd: 201"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "how to use a credit card": "credit-cards-and-revolving-credit",
+  "which bank": "no product is named",
+  "logins": "account-login-and-password-recovery",
+  "saving or investing": "saving-versus-investing-fundamental-distinction"
+ },
+ "sources": [
+  "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+  "https://www.consumerfinance.gov/ask-cfpb/what-is-an-overdraft-en-1035/",
+  "https://www.consumerfinance.gov/rules-policy/regulations/1005/17/",
+  "https://consumer.ftc.gov/articles/lost-or-stolen-credit-atm-and-debit-cards"
+ ],
+ "lines": {
+  "whichplacefori": "where does this belong for an invented person?",
+  "whichplacefori.c": "it comes and goes often",
+  "whichplacefori.s": "it waits, and nobody needs it this week",
+  "whichplacefori.k": "whoever has it can get at the money; a bank does not ask for it",
+  "whatisreallyth.i1": "How much can Mina really spend?",
+  "whatisreallyth.i1.why": "191 less 49 is 142; 142 less 33 is 109",
+  "whatisreallyth.i2": "What did the year cost?",
+  "whatisreallyth.i2.why": "12 less 2 is 10; 10 times 10 is 100",
+  "whatisreallyth.i3": "How much of it is covered?",
+  "whatisreallyth.i3.why": "one person at one bank: at most 250,000 are covered; 60,000 are over it",
+  "whatisreallyth.i4": "What is left after that?",
+  "whatisreallyth.i4.why": "197 less 22 is 175; 175 less 61 is 114",
+  "whatisreallyth.i5": "How much is paid by December?",
+  "whatisreallyth.i5.why": "12 less 3 is 9; 9 times 8 is 72",
+  "whatisreallyth.i6": "What part is not covered by the insurance?",
+  "whatisreallyth.i6.why": "305,000 less 250,000 is 55,000",
+  "whatisreallyth.i7": "What is truly there?",
+  "whatisreallyth.i7.why": "237 less 19 is 218; 218 less 69 is 149",
+  "whatisreallyth.i8": "What did the account of Rosa cost in that year?",
+  "whatisreallyth.i8.why": "12 less 2 is 10; 10 times 6 is 60",
+  "whatisreallyth.i9": "How much is not covered?",
+  "whatisreallyth.i9.why": "350,000 less 250,000 is 100,000",
+  "whatisreallyth.i10": "How much can Zoe really spend?",
+  "whatisreallyth.i10.why": "248 less 89 is 159; 159 less 33 is 126",
+  "whatisreallyth.i11": "What did the year cost?",
+  "whatisreallyth.i11.why": "12 less 3 is 9; 9 times 4 is 36",
+  "whatisreallyth.i12": "How much of it is not covered?",
+  "whatisreallyth.i12.why": "375,000 less 250,000 is 125,000",
+  "whatisreallyth.i13": "What is left after that?",
+  "whatisreallyth.i13.why": "231 less 74 is 157; 157 less 9 is 148",
+  "whatisreallyth.i14": "How much is paid by December?",
+  "whatisreallyth.i14.why": "12 less 8 is 4; 4 times 4 is 16",
+  "whatisreallyth.i15": "What part is not covered by the insurance?",
+  "whatisreallyth.i15.why": "310,000 less 250,000 is 60,000",
+  "whatisreallyth.i16": "What is truly there?",
+  "whatisreallyth.i16.why": "81 less 48 is 33; 33 less 14 is 19",
+  "whatisreallyth.i17": "What did the account of Yara cost in that year?",
+  "whatisreallyth.i17.why": "12 less 4 is 8; 8 times 5 is 40",
+  "whatisreallyth.i18": "How much is covered?",
+  "whatisreallyth.i18.why": "one person at one bank: at most 250,000 are covered; 70,000 are over it",
+  "whatisreallyth.i19": "How much can Zoe really spend?",
+  "whatisreallyth.i19.why": "178 less 55 is 123; 123 less 14 is 109",
+  "whatisreallyth.i20": "What did the year cost?",
+  "whatisreallyth.i20.why": "12 less 5 is 7; 7 times 15 is 105",
+  "whatisreallyth.i21": "How much of it is not covered?",
+  "whatisreallyth.i21.why": "380,000 less 250,000 is 130,000",
+  "whatisreallyth.i22": "What is left after that?",
+  "whatisreallyth.i22.why": "108 less 67 is 41; 41 less 17 is 24",
+  "whatisreallyth.i23": "How much is paid by December?",
+  "whatisreallyth.i23.why": "12 less 8 is 4; 4 times 15 is 60",
+  "whatisreallyth.i24": "What part is covered by the insurance?",
+  "whatisreallyth.i24.why": "one person at one bank: at most 250,000 are covered; 145,000 are over it",
+  "whatisreallyth.i25": "What is truly there?",
+  "whatisreallyth.i25.why": "159 less 11 is 148; 148 less 48 is 100",
+  "whatisreallyth.i26": "What did the account of Hana cost in that year?",
+  "whatisreallyth.i26.why": "12 less 5 is 7; 7 times 15 is 105",
+  "whatisreallyth.i27": "How much is not covered?",
+  "whatisreallyth.i27.why": "300,000 less 250,000 is 50,000",
+  "whatisreallyth.i28": "How much can Ana really spend?",
+  "whatisreallyth.i28.why": "59 less 24 is 35; 35 less 22 is 13",
+  "whatisreallyth.i29": "What did the year cost?",
+  "whatisreallyth.i29.why": "12 less 8 is 4; 4 times 4 is 16",
+  "whatisreallyth.i30": "How much of it is covered?",
+  "whatisreallyth.i30.why": "one person at one bank: at most 250,000 are covered; 125,000 are over it",
+  "whatisreallyth.i31": "What is left after that?",
+  "whatisreallyth.i31.why": "217 less 62 is 155; 155 less 39 is 116",
+  "whatisreallyth.i32": "How much is paid by December?",
+  "whatisreallyth.i32.why": "12 less 2 is 10; 10 times 4 is 40",
+  "whatisreallyth.i33": "What part is not covered by the insurance?",
+  "whatisreallyth.i33.why": "385,000 less 250,000 is 135,000",
+  "whatisreallyth.i34": "What is truly there?",
+  "whatisreallyth.i34.why": "205 less 29 is 176; 176 less 62 is 114",
+  "whatisreallyth.i35": "What did the account of Rosa cost in that year?",
+  "whatisreallyth.i35.why": "12 less 7 is 5; 5 times 5 is 25",
+  "whatisreallyth.i36": "How much is covered?",
+  "whatisreallyth.i36.why": "one person at one bank: at most 250,000 are covered; 25,000 are over it",
+  "whatwouldyoudo.i1": "What is the careful step?",
+  "whatwouldyoudo.i1.why": "no bank asks for it; the caller wants to get in",
+  "whatwouldyoudo.i2": "What did he overlook?",
+  "whatwouldyoudo.i2.why": "60 less 45 is 15",
+  "whatwouldyoudo.i3": "What was mixed up?",
+  "whatwouldyoudo.i3.why": "a debit card takes the money from your own account, mostly at once",
+  "whatwouldyoudo.i4": "When should she tell the bank?",
+  "whatwouldyoudo.i4.why": "if she tells the bank within two business days after she notices, she risks at most 50 dollars; it grows after that",
+  "whatwouldyoudo.i5": "What happens?",
+  "whatwouldyoudo.i5.why": "deposits up to 250,000 dollars are covered in the US",
+  "whatwouldyoudo.i6": "What does the sign not cover?",
+  "whatwouldyoudo.i6.why": "the insurance is for deposits, not for things that go up and down",
+  "whatwouldyoudo.i7": "What is the other danger?",
+  "whatwouldyoudo.i7.why": "the drawer has no insurance for all of it",
+  "whatwouldyoudo.i8": "What helps for next time?",
+  "whatwouldyoudo.i8.why": "it happens to many; dates and pay do not always fit",
+  "whatwouldyoudo.i9": "What happens at the machine if too little is there?",
+  "whatwouldyoudo.i9.why": "in the US the bank needs a yes for this kind of fee",
+  "whatwouldyoudo.i10": "What is missing?",
+  "whatwouldyoudo.i10.why": "fees, papers, long ways or bad experience can be the reason",
+  "whatwouldyoudo.i11": "What is this likely to be?",
+  "whatwouldyoudo.i11.why": "this is called being a money mule; it can be a crime; say no and tell an adult",
+  "whatwouldyoudo.i12": "What does a year bring?",
+  "whatwouldyoudo.i12.why": "1% of 200 is 2; the main use is that it is there",
+  "whatwouldyoudo.i13": "What does this save her?",
+  "whatwouldyoudo.i13.why": "the money comes straight into the account",
+  "whatwouldyoudo.i14": "What would have shown it sooner?",
+  "whatwouldyoudo.i14.why": "small sums are often a test by thieves",
+  "whatwouldyoudo.i15": "What is the weak place?",
+  "whatwouldyoudo.i15.why": "the PIN is what keeps a finder out",
+  "whatwouldyoudo.i16": "Which one is better?",
+  "whatwouldyoudo.i16.why": "who brings cash each week may want the corner",
+  "whatwouldyoudo.i17": "What can happen to the 80 dollars in it?",
+  "whatwouldyoudo.i17.why": "look for the words “FDIC insured” and what they refer to",
+  "whatwouldyoudo.i18": "Was she allowed to, as far as the bank goes?",
+  "whatwouldyoudo.i18.why": "that is why a joint account needs trust",
+  "whatwouldyoudo.i19": "What is usual?",
+  "whatwouldyoudo.i19.why": "most banks ask for an adult until 18",
+  "whatwouldyoudo.i20": "What happened?",
+  "whatwouldyoudo.i20.why": "pending means that the last word is not spoken",
+  "whatwouldyoudo.i21": "What is the danger?",
+  "whatwouldyoudo.i21.why": "a false check can take weeks to come back",
+  "whatwouldyoudo.i22": "What does this do?",
+  "whatwouldyoudo.i22.why": "it works only if enough stays for the bills",
+  "whatwouldyoudo.i23": "What is it good for?",
+  "whatwouldyoudo.i23.why": "mistakes that are told early are easier to put right",
+  "whatwouldyoudo.i24": "What does it do in truth?",
+  "whatwouldyoudo.i24.why": "that is why it can pay interest, and why the insurance matters"
+ }
+}

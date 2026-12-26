@@ -24,61 +24,82 @@ status: validated
 # HVAC Thermostat Programming and Scheduling
 
 ## Core Idea
-Modern thermostats can be programmed to adjust temperature based on time of day and day of week, reducing energy waste when the home is empty or asleep. Understanding setpoints and schedules optimizes both comfort and energy efficiency.
+A thermostat program is a list of times and temperatures, and each line holds until the next one starts. It is warm while you are up and at home, and cooler while nobody is there or all sleep; in summer it is the other way around. Start the warm line a little early, since rooms warm slowly. A single event calls for a hold, not a new program. A cooler home loses less heat, and that is where the saving comes from.
 
 ## How It's Best Learned
-Read your thermostat manual and program a simple schedule with setbacks for when you're away and sleeping. Monitor utility bills over months to see the real energy impact of different programming strategies.
+1. For three days, write down when people get up, leave, come back and go to bed.
+2. Draw a line of 24 hours and mark the empty and sleeping hours.
+3. Write four lines, each with a time and a temperature.
+4. Measure how long a room takes to get warm, and move the warm lines forward by that time.
+5. Test the plan on paper at 7 a.m., 1 p.m. and 11 p.m.
+6. Show it to the family, and press buttons only if they agree.
+7. After a week, change one line and not all.
+
+Nobody opens the cover or touches wires.
+
+If you are stuck, ask which hours nobody is at home, and start with those.
 
 ## Common Misconceptions
-Lowering temperature dramatically uses proportionally less energy (7-10 degree setbacks are optimal); older thermostats can't be programmed (many simple models can); frequent temperature changes save more energy than steady schedules.
+- “The furnace works so hard afterward that nothing is saved.” The cool hours save more than the warm-up takes. A heat pump with electric extra heat can be different.
+- “Seven to ten degrees is the limit.” That is an example with a known saving; people, pets and pipes set the limit.
+- “Many small changes save most.” Long cool hours do.
+- “A programmable thermostat saves by itself.” It saves only if its lines fit the day.
+- “Hold means until tonight.” On many models it stays until somebody ends it.
 
 ## Questions
 
 ```yaml
-- question: "A homeowner sets their thermostat back from 70°F to 52°F (an 18°F setback) while away at work, reasoning that a bigger setback means more savings. What is the most likely problem with this strategy?"
+- question: "An ordinary furnace. The home is empty for 9 hours, and the family sets 60 instead of 68. What happens to the heat it loses?"
   type: multiple-choice
   options:
-    - "The thermostat hardware cannot maintain temperatures below 55°F accurately"
-    - "The system will switch into emergency heat mode, which costs more to run"
-    - "The recovery run time from 52°F back to 70°F may be long enough to negate much of the energy saved during the setback"
-    - "Large setbacks cause the refrigerant to overheat on the return cycle"
-  answer: 2
-  explanation: "The key insight is that setback savings are bounded by recovery cost. Energy.gov recommends 7-10°F setbacks because at that range, the energy saved during the setback period clearly exceeds the energy needed to recover comfortable temperature. Extreme setbacks (15-20°F) require long, continuous system runs to recover, especially in poorly insulated homes — the system may run longer than it would have if temperature had been maintained. 'Bigger setback = more savings' ignores recovery time."
+    - "It loses less all day, and warming up again takes less than that"
+    - "It loses the same, only later in the day"
+    - "It loses more, because the furnace has to work harder in the evening"
+  answer: 0
+  explanation: "Heat leaks out in step with the difference to the outside. The cooler home leaks less for nine hours. Warming up costs something, but less than was saved. A heat pump with electric extra heat can be an exception."
 
-- question: "Why does lowering the thermostat setpoint while you're away actually save energy?"
+- question: "Why does a lower setting save energy while nobody is home?"
   type: multiple-choice
   options:
-    - "The thermostat runs fewer on/off cycles per hour at lower temperatures, reducing wear-based energy losses"
-    - "A smaller temperature difference between indoors and outdoors means the house loses heat more slowly, so the system runs less"
-    - "The HVAC compressor operates at a lower capacity setting when maintaining a lower setpoint"
-    - "Lower indoor temperatures reduce the workload on the air handler's circulation fan"
+    - "The furnace burns a cheaper gas"
+    - "The home loses heat more slowly"
+    - "The furnace burns hotter, so it needs less time"
+    - "The walls store the heat until evening"
   answer: 1
-  explanation: "Heat loss is driven by the temperature differential between indoors and outdoors (Newton's Law of Cooling). A house at 70°F on a 25°F winter day loses heat faster than the same house at 62°F — the larger the gap, the faster energy escapes. At the lower setpoint, the system needs to run less to offset that reduced heat loss. This is the physical mechanism behind setback savings, not a change in equipment efficiency or operating mode."
+  explanation: "The smaller the difference between inside and outside, the slower heat leaves. The furnace itself works just as before. It only runs less."
 
-- question: "For maximum energy savings, you should set the thermostat back as far as possible when leaving the house — the bigger the setback, the greater the savings."
+- question: "With an ordinary furnace, a lower setting during empty hours saves more, but people, pets and pipes set a limit."
+  type: true-false
+  answer: true
+  explanation: "A cooler home loses less heat, hour after hour. Still, a home in frost stays at 55 degrees or more, so that pipes do not freeze."
+
+- question: "A program makes the furnace itself work more efficiently."
   type: true-false
   answer: false
-  explanation: "This intuition ignores recovery time. Setback savings come from the period when the house is at a lower temperature differential with the outdoors. But when you return, the system must run continuously to recover — and the larger the setback, the longer this recovery run. Energy.gov's recommendation of 7-10°F setbacks reflects the range where savings during the setback period consistently outweigh recovery costs. Beyond that range, particularly in poorly insulated homes, recovery time can equal or exceed the savings."
+  explanation: "The furnace stays the same machine. The program lets it run less, because the home is cooler while nobody needs the warmth."
 
-- question: "A programmable thermostat captures most of its energy savings by making the HVAC equipment run more efficiently at scheduled times."
-  type: true-false
-  answer: false
-  explanation: "Programmable thermostats do not change equipment efficiency — the furnace or heat pump operates at the same efficiency whether running on a schedule or not. The savings come from reduced runtime: during setback periods, the indoor-outdoor temperature differential is smaller, so less heat escapes and the system runs less. The equipment itself is unchanged; the savings are from doing less work, not doing the same work more efficiently."
-
-- question: "Why does the recommended setback magnitude cap at approximately 7-10°F rather than allowing the largest possible setback?"
+- question: "A family gets up at 6:30. Their rooms need 40 minutes to get warm. When should the wake line start, and why not at 6:30?"
   type: short-answer
-  answer: "At 7-10°F, the energy saved during the setback period clearly exceeds the energy spent recovering to the comfortable temperature. Larger setbacks increase the recovery run time: the system must run longer and harder to bring the house back up, especially in poorly insulated homes. At some setback magnitude, the recovery cost approaches or exceeds the savings, making larger setbacks counterproductive. The 7-10°F range is where the tradeoff consistently favors setback savings."
-  explanation: "This is a practical optimization, not a hard physical law — the exact optimal setback depends on insulation quality, outdoor temperature, and system efficiency. But the principle is universal: setback savings scale with differential reduction, while recovery costs scale with the gap that must be recovered. The 7-10°F range is where most homes find the net savings maximized."
+  answer: "At 5:50. If it started at 6:30, the rooms would be warm only at 7:10."
+  explanation: "A line sets the start of the heating, not the moment when the room is warm. So the warm-up time is taken away from the wanted time."
 ```
 
 ## Explainer
 
-You know from your HVAC prerequisites how the system responds to thermostat signals — the thermostat calls for heating or cooling, the system runs until the setpoint is reached, and then shuts off. Thermostat programming is simply extending that basic control logic across time: instead of a fixed setpoint all day, you define a schedule of setpoints that match your actual occupancy and activity patterns, and the thermostat executes them automatically.
+A thermostat program is a list. Each line has a time and a temperature, and it holds until the next line starts. Many thermostats call the four lines Wake, Leave, Return and Sleep. Weekends can have lines of their own.
 
-The key concept is the **setback** — deliberately setting the temperature to a less comfortable (but more efficient) level when you don't need comfort. In winter, setting the temperature to 62°F while you're at work and 70°F when you return home is a setback. In summer, it's the reverse: allowing the house to warm to 80°F while empty and cooling to 74°F before you arrive. Why does this save energy? Because your HVAC system works harder as the difference between indoor and outdoor temperatures increases. A house held at 70°F on a 20°F winter day is losing heat to the outside continuously; a house at 62°F loses heat more slowly. The longer you can spend at the reduced setpoint, the more energy you recover.
+Here is one example from start to end. A family gets up at 6:30, is away from 8:00 to 3:30 and goes to bed at 10. Their rooms need 30 minutes to get warm. So they write 68 degrees at 6:00 and 60 at 8:00. Then 68 at 3:00 p.m. and 62 at 10:00 p.m. They test it on paper. At 1 p.m. nobody is home, and the setting is 60, which is good. At 3:30 the rooms are warm. In the first week, it is still cool at 6:30. So they move the wake line to 5:50.
 
-The optimal setback magnitude is 7–10°F — this is where the energy savings are substantial without triggering the scenario where your system runs longer to recover than it would have to maintain the comfortable temperature. Larger setbacks (15–20°F) can lead to overshoot and excessive recovery run time, especially in poorly insulated homes. The misconception that "the colder the setback, the more I save" ignores recovery time. Energy.gov estimates that 7–10° setbacks for 8 hours a day can save roughly 10% on heating and cooling bills annually.
+Why does this save? Heat leaks out faster when inside and outside differ more. A cooler home loses less. The US energy department names about 10 percent a year. That is for 7 to 10 degrees less during 8 hours a day.
 
-Modern **programmable thermostats** allow up to four daily periods per day — typically Wake, Leave, Return, and Sleep — independently configurable for each day of the week. This lets you run a different schedule on weekends when you're home all day versus weekdays when the house is empty. **Smart thermostats** (like Nest or Ecobee) add learning capabilities that observe your adjustments and occupancy patterns through built-in sensors, and some integrate with utility pricing to pre-cool or pre-heat when electricity is cheaper.
+Warming up again does not eat the saving with an ordinary furnace. A heat pump with electric extra heat wants small steps.
 
-One practical note on setup: the biggest gain isn't from fine-tuning a complex schedule — it's from having *any* setback versus running at a fixed comfortable temperature all day. Program your "away" setback first; get that working and verify the timing matches your actual schedule by checking whether you're returning to a comfortable home. Then add a sleep setback. Many households capture 90% of the available savings with just those two setpoints correctly configured.
+There are three kinds of setting. The program repeats each week. A hold is for something that happens once. A vacation hold has dates.
+
+Watch for three slips: a.m. for p.m., a clock that is an hour off and a forgotten hold.
+
+People and animals set limits. Think of babies, old or ill people and pets. An empty home in frost stays at 55 degrees or more.
+
+Nobody opens the cover or touches the wires. Some thermostats carry full house voltage.
+
+Carbon monoxide alarm: Everyone goes out to fresh air at once, also when nobody feels ill. Then call 911 from outside. Go back only when the responders say so.

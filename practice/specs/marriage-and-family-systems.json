@@ -1,0 +1,836 @@
+{
+ "topic": "marriage-and-family-systems",
+ "learner": "self",
+ "understand": {
+  "what": "marriage is a tie that a community recognizes; what it includes (home, property, children, links between families) differs from group to group, so no single definition fits all",
+  "who": "rules on whom one may marry: exogamy, outside one’s group; endogamy, inside it; both can hold at once, for example outside the clan and inside the people",
+  "where": "where a couple lives: neolocal, a new home; patrilocal, with or near his family; matrilocal, with or near hers; others leave it open (ambilocal)",
+  "how": "number of partners: monogamy, two; polygamy, more than two: polygyny, one man and several women; polyandry, one woman and several men; in most societies that allow several, most marriages still have two partners",
+  "gifts": "bride wealth: goods from his side to hers; dowry: goods that come with her; bride service: work for her family; these are not a sale of a person; critics point to debts and pressure",
+  "forms": "families have many forms: one parent, two parents, grandparents, two mothers or fathers, brothers and sisters, adopted and chosen kin; none is the normal one from which others stray",
+  "mosuo": "among the Mosuo in southwest China many households follow the mother’s line; partners may live apart, and mothers’ brothers help to raise the children",
+  "free": "both partners must be grown up and must agree; marriage under 18 is child marriage, and it breaks human rights (UNICEF)"
+ },
+ "can": {
+  "rule": {
+   "claim": "recognize",
+   "does": "tells what a marriage rule or custom governs"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains a family form in its setting and checks claims about it"
+  },
+  "house": {
+   "claim": "produce",
+   "does": "plans fair households for invented people"
+  },
+  "say": {
+   "claim": "transfer",
+   "does": "finds words in a form or a story that leave families out"
+  }
+ },
+ "errors": {
+  "own-form-is-the-norm": {
+   "looks": "takes one form of family as normal and others as strays",
+   "suggests": "one’s own form feels natural",
+   "next": "who is at home there, and who does the caring?"
+  },
+  "gift-is-a-price": {
+   "looks": "takes bride wealth or dowry for a sale",
+   "suggests": "goods change hands",
+   "next": "who may leave, and what happens to the goods then?"
+  },
+  "mixes-up-the-terms": {
+   "looks": "mixes up the terms",
+   "suggests": "many begin with the same syllables",
+   "next": "is it about whom, where, how many or what is given?"
+  },
+  "one-cause": {
+   "looks": "gives one cause for all cases",
+   "suggests": "a neat reason is satisfying",
+   "next": "is there a neighbor in the same setting who does otherwise?"
+  },
+  "rule-is-the-practice": {
+   "looks": "takes the rule for what all do",
+   "suggests": "rules are easier to hear than lives",
+   "next": "how many in fact do so?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-the-rule-govern",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "rule",
+    "groups": {
+     "o": "marry outside a group (exogamy)",
+     "i": "marry inside a group (endogamy)",
+     "g": "what passes between the families",
+     "w": "where the couple lives"
+    },
+    "items": [
+     {
+      "t": "Among the Diné (Navajo) one does not marry into one’s mother’s or father’s clan.",
+      "g": "o",
+      "e": {
+       "i": "mixes-up-the-terms",
+       "g": "mixes-up-the-terms",
+       "w": "mixes-up-the-terms"
+      }
+     },
+     {
+      "t": "People of the Bear clan look for partners in any other clan.",
+      "g": "o",
+      "e": {
+       "i": "mixes-up-the-terms",
+       "g": "mixes-up-the-terms",
+       "w": "mixes-up-the-terms"
+      }
+     },
+     {
+      "t": "Nobody marries within the village; the valley across is fine.",
+      "g": "o",
+      "e": {
+       "i": "mixes-up-the-terms",
+       "g": "mixes-up-the-terms",
+       "w": "mixes-up-the-terms"
+      }
+     },
+     {
+      "t": "Each half of the town finds its partners in the other half.",
+      "g": "o",
+      "e": {
+       "i": "mixes-up-the-terms",
+       "g": "mixes-up-the-terms",
+       "w": "mixes-up-the-terms"
+      }
+     },
+     {
+      "t": "Two people with the same clan name are treated like brother and sister.",
+      "g": "o",
+      "e": {
+       "i": "mixes-up-the-terms",
+       "g": "mixes-up-the-terms",
+       "w": "mixes-up-the-terms"
+      }
+     },
+     {
+      "t": "A partner from one’s own lineage is ruled out, however distant.",
+      "g": "o",
+      "e": {
+       "i": "mixes-up-the-terms",
+       "g": "mixes-up-the-terms",
+       "w": "mixes-up-the-terms"
+      }
+     },
+     {
+      "t": "“She is of our house, so look elsewhere,” says the aunt.",
+      "g": "o",
+      "e": {
+       "i": "mixes-up-the-terms",
+       "g": "mixes-up-the-terms",
+       "w": "mixes-up-the-terms"
+      }
+     },
+     {
+      "t": "In the hamlet by the lake, every husband or wife comes from somewhere else.",
+      "g": "o",
+      "e": {
+       "i": "mixes-up-the-terms",
+       "g": "mixes-up-the-terms",
+       "w": "mixes-up-the-terms"
+      }
+     },
+     {
+      "t": "The weavers’ families marry other weavers’ families.",
+      "g": "i",
+      "e": {
+       "o": "mixes-up-the-terms",
+       "g": "mixes-up-the-terms",
+       "w": "mixes-up-the-terms"
+      }
+     },
+     {
+      "t": "The old noble houses accepted only nobles.",
+      "g": "i",
+      "e": {
+       "o": "mixes-up-the-terms",
+       "g": "mixes-up-the-terms",
+       "w": "mixes-up-the-terms"
+      }
+     },
+     {
+      "t": "Parents hope for someone who speaks the same mother tongue.",
+      "g": "i",
+      "e": {
+       "o": "mixes-up-the-terms",
+       "g": "mixes-up-the-terms",
+       "w": "mixes-up-the-terms"
+      }
+     },
+     {
+      "t": "The islanders seldom marry anyone from the mainland.",
+      "g": "i",
+      "e": {
+       "o": "mixes-up-the-terms",
+       "g": "mixes-up-the-terms",
+       "w": "mixes-up-the-terms"
+      }
+     },
+     {
+      "t": "“One of ours, please,” says the uncle, and he means the same valley.",
+      "g": "i",
+      "e": {
+       "o": "mixes-up-the-terms",
+       "g": "mixes-up-the-terms",
+       "w": "mixes-up-the-terms"
+      }
+     },
+     {
+      "t": "In that town the rich marry the rich, though no law says so.",
+      "g": "i",
+      "e": {
+       "o": "mixes-up-the-terms",
+       "g": "mixes-up-the-terms",
+       "w": "mixes-up-the-terms"
+      }
+     },
+     {
+      "t": "Members of the small community look for partners in the community.",
+      "g": "i",
+      "e": {
+       "o": "mixes-up-the-terms",
+       "g": "mixes-up-the-terms",
+       "w": "mixes-up-the-terms"
+      }
+     },
+     {
+      "t": "The rule: any clan will do, as long as it is of our people. What does the second half ask for?",
+      "g": "i",
+      "e": {
+       "o": "mixes-up-the-terms",
+       "g": "mixes-up-the-terms",
+       "w": "mixes-up-the-terms"
+      }
+     },
+     {
+      "t": "His relatives give cattle to hers; most go back if the two part.",
+      "g": "g",
+      "e": {
+       "o": "mixes-up-the-terms",
+       "i": "mixes-up-the-terms",
+       "w": "mixes-up-the-terms"
+      }
+     },
+     {
+      "t": "She brings linen, pots and money into the new home.",
+      "g": "g",
+      "e": {
+       "o": "mixes-up-the-terms",
+       "i": "mixes-up-the-terms",
+       "w": "mixes-up-the-terms"
+      }
+     },
+     {
+      "t": "For a year he works in her parents’ fields.",
+      "g": "g",
+      "e": {
+       "o": "mixes-up-the-terms",
+       "i": "mixes-up-the-terms",
+       "w": "mixes-up-the-terms"
+      }
+     },
+     {
+      "t": "Lobola, long counted in cattle, is now often paid in money.",
+      "g": "g",
+      "e": {
+       "o": "mixes-up-the-terms",
+       "i": "mixes-up-the-terms",
+       "w": "mixes-up-the-terms"
+      }
+     },
+     {
+      "t": "Both sides give the same number of blankets.",
+      "g": "g",
+      "e": {
+       "o": "mixes-up-the-terms",
+       "i": "mixes-up-the-terms",
+       "w": "mixes-up-the-terms"
+      }
+     },
+     {
+      "t": "Lobola is talked over by uncles from both families.",
+      "g": "g",
+      "e": {
+       "o": "mixes-up-the-terms",
+       "i": "mixes-up-the-terms",
+       "w": "mixes-up-the-terms"
+      }
+     },
+     {
+      "t": "Her aunts receive cloth, his aunts receive baskets.",
+      "g": "g",
+      "e": {
+       "o": "mixes-up-the-terms",
+       "i": "mixes-up-the-terms",
+       "w": "mixes-up-the-terms"
+      }
+     },
+     {
+      "t": "The herd that came with the sister’s marriage helps the brother to marry.",
+      "g": "g",
+      "e": {
+       "o": "mixes-up-the-terms",
+       "i": "mixes-up-the-terms",
+       "w": "mixes-up-the-terms"
+      }
+     },
+     {
+      "t": "After the wedding they rent a flat of their own.",
+      "g": "w",
+      "e": {
+       "o": "mixes-up-the-terms",
+       "i": "mixes-up-the-terms",
+       "g": "mixes-up-the-terms"
+      }
+     },
+     {
+      "t": "He moves into the house of her mother and sisters.",
+      "g": "w",
+      "e": {
+       "o": "mixes-up-the-terms",
+       "i": "mixes-up-the-terms",
+       "g": "mixes-up-the-terms"
+      }
+     },
+     {
+      "t": "She moves to the farm where his brothers live.",
+      "g": "w",
+      "e": {
+       "o": "mixes-up-the-terms",
+       "i": "mixes-up-the-terms",
+       "g": "mixes-up-the-terms"
+      }
+     },
+     {
+      "t": "They try a year here and a year there, and then choose.",
+      "g": "w",
+      "e": {
+       "o": "mixes-up-the-terms",
+       "i": "mixes-up-the-terms",
+       "g": "mixes-up-the-terms"
+      }
+     },
+     {
+      "t": "Each stays with his or her own mother; he visits in the evening.",
+      "g": "w",
+      "e": {
+       "o": "mixes-up-the-terms",
+       "i": "mixes-up-the-terms",
+       "g": "mixes-up-the-terms"
+      }
+     },
+     {
+      "t": "The young pair gets a room beside his parents.",
+      "g": "w",
+      "e": {
+       "o": "mixes-up-the-terms",
+       "i": "mixes-up-the-terms",
+       "g": "mixes-up-the-terms"
+      }
+     },
+     {
+      "t": "The two build a hut next to that of his mother’s brother.",
+      "g": "w",
+      "e": {
+       "o": "mixes-up-the-terms",
+       "i": "mixes-up-the-terms",
+       "g": "mixes-up-the-terms"
+      }
+     },
+     {
+      "t": "A house of their own is expected before the feast.",
+      "g": "w",
+      "e": {
+       "o": "mixes-up-the-terms",
+       "i": "mixes-up-the-terms",
+       "g": "mixes-up-the-terms"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "explain-or-check-it",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "why",
+    "items": [
+     {
+      "id": "i1",
+      "show": "His family gives hers twelve cows. If the marriage ends, most of the cows go back.",
+      "a": "it ties both families to the marriage",
+      "no": {
+       "it buys the woman like a cow": "gift-is-a-price",
+       "it pays for the wedding meal": "gift-is-a-price"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "In some places the number of cows asked for has risen fast.",
+      "a": "Poor men cannot marry, and wives can feel pressed to stay.",
+      "no": {
+       "Cows are too heavy to be given as a present to a family.": "gift-is-a-price",
+       "The custom has no effect on anyone in either of the families.": "rule-is-the-practice"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "In some valleys of Nepal, brothers have shared one wife. Fields there are small, and split fields would feed nobody.",
+      "a": "The land stays in one piece.",
+      "no": {
+       "There are no other women in the whole valley.": "one-cause",
+       "They have not heard of other forms of marriage.": "own-form-is-the-norm"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Other valleys nearby have small fields too, but no such marriages.",
+      "a": "“Small fields always lead to it.”",
+      "no": {
+       "“Small fields may play a part.”": "one-cause",
+       "“People there talk about land.”": "one-cause"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "An atlas lists 1,231 societies. In 588 it was common for some men to have several wives, in 453 it happened now and then, in 186 marriage was for two. 4 allowed a woman several husbands.",
+      "a": "what was allowed, not how most people lived",
+      "no": {
+       "that most people in the world have several partners": "rule-is-the-practice",
+       "that marriage for two is a mistake in the list": "own-form-is-the-norm"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "1,231 societies: 588 + 453 + 186 + 4.",
+      "a": "none: the four add up to 1,231",
+      "no": {
+       "100 are missing from the four": "mixes-up-the-terms",
+       "the four add up to 1,000": "mixes-up-the-terms"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“Not from our clan.” “But from our people.”",
+      "a": "outside the clan, inside the people",
+      "no": {
+       "inside the clan, outside the people": "mixes-up-the-terms",
+       "the two cannot both be true": "mixes-up-the-terms"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Every village on a dry plain finds its partners in other villages.",
+      "a": "It gives each one relatives to turn to in a drought.",
+      "no": {
+       "It keeps all fields in the hands of one single family.": "mixes-up-the-terms",
+       "It makes sure that the villages never meet again.": "mixes-up-the-terms"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The shipowners’ families marry only each other.",
+      "a": "Wealth and names stay in the circle.",
+      "no": {
+       "The circle makes new friends far away.": "mixes-up-the-terms",
+       "Every sailor can become an owner.": "rule-is-the-practice"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A Mosuo household in southwest China: a grandmother, her two daughters, her son, and the daughters’ children. The daughters’ partners live with their own mothers.",
+      "a": "the mothers, the grandmother and the uncle",
+      "no": {
+       "nobody, since the fathers live elsewhere": "own-form-is-the-norm",
+       "only the grandmother, as the head of the house": "one-cause"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A film says of the Mosuo: “The land without fathers.”",
+      "a": "what fathers and uncles do there",
+      "no": {
+       "why they have not copied us yet": "own-form-is-the-norm",
+       "how many rooms such a house has": "rule-is-the-practice"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Two sisters, their children and an old neighbor share a kitchen, money and care. A form asks: “Father? Mother?”",
+      "a": "those who care for one another there",
+      "no": {
+       "only the mothers with their own children": "own-form-is-the-norm",
+       "none, until a man moves into the house": "own-form-is-the-norm"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“Name of father: ... Name of mother: ...”",
+      "a": "“Who looks after you? Name one or two people.”",
+      "no": {
+       "“Why do you have no father? Give a reason.”": "own-form-is-the-norm",
+       "“Name of father: ... (please do not leave empty)”": "own-form-is-the-norm"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“She comes from a broken home,” says a book about a girl who lives with her father.",
+      "a": "It takes one form as whole and others as damaged.",
+      "no": {
+       "It ought to say that the house needs repair.": "rule-is-the-practice",
+       "It is far too short for such a sad matter.": "own-form-is-the-norm"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "After the wedding he moves in with her mother and her sisters.",
+      "a": "matrilocal",
+      "no": {
+       "patrilocal": "mixes-up-the-terms",
+       "neolocal": "mixes-up-the-terms"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Two people marry and move into a flat that belongs to neither family.",
+      "a": "neolocal",
+      "no": {
+       "matrilocal": "mixes-up-the-terms",
+       "ambilocal": "mixes-up-the-terms"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "For generations young couples lived on his parents’ farm. Now most jobs are in the city.",
+      "a": "More couples set up a home of their own.",
+      "no": {
+       "The parents’ farm moves to the city as well.": "one-cause",
+       "Couples stop marrying from one day to the next.": "one-cause"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“They are a couple of two, as is right.”",
+      "a": "whether the two treat each other well",
+      "no": {
+       "whether there are two people or three": "mixes-up-the-terms",
+       "whether the marriage is for two": "mixes-up-the-terms"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "People differ about gifts, homes, feasts and numbers.",
+      "a": "that all are grown up and freely agree",
+      "no": {
+       "that the couple has a home of its own": "own-form-is-the-norm",
+       "that both families bring the same gifts": "gift-is-a-price"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A: parents suggest three people, and the two say yes or no. B: the two are not asked.",
+      "a": "in A the two decide; B is force",
+      "no": {
+       "none: parents take part in both": "rule-is-the-practice",
+       "A is modern and B is a tradition": "own-form-is-the-norm"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“Marriage is the union of a man and a woman that makes their children lawful.”",
+      "a": "couples without children, or of the same sex",
+      "no": {
+       "couples who have two children and a house": "own-form-is-the-norm",
+       "nothing: it holds for all known societies": "own-form-is-the-norm"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You need a sentence that also fits peoples you do not know.",
+      "a": "“a tie that the community recognizes, with rights and duties”",
+      "no": {
+       "“a feast with white clothes, a cake and two gold rings”": "own-form-is-the-norm",
+       "“a contract for two under the law of our own country”": "own-form-is-the-norm"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "She brings furniture and money from her parents into the marriage.",
+      "a": "goods that come with the bride",
+      "no": {
+       "goods that go to the bride’s parents": "mixes-up-the-terms",
+       "work that he does for her family": "mixes-up-the-terms"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "In India, giving or asking for dowry has been against the law since 1961. Yet demands are still made.",
+      "a": "demands put brides and their families under pressure",
+      "no": {
+       "since weddings with furniture take up too much room": "gift-is-a-price",
+       "because no one there wants to give any gifts at all": "rule-is-the-practice"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“A family is a couple with their children under one roof.” In a village, the grandparents raise three children whose parents work abroad and send money.",
+      "a": "the words “couple with their children” and “one roof”",
+      "no": {
+       "only the word “children”, for there are three": "mixes-up-the-terms",
+       "nothing, for this is not really a family at all": "own-form-is-the-norm"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“Here everyone lives with the husband’s family. That is the custom.” Of 40 couples in the village, 22 do.",
+      "a": "what is said and what is done",
+      "no": {
+       "his family and her family": "mixes-up-the-terms",
+       "the number 22 and the number 40": "mixes-up-the-terms"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "You want to know how people in an invented town live together. They have agreed to talk.",
+      "a": "“Who belongs to your household?”",
+      "no": {
+       "“Is yours a normal family?”": "own-form-is-the-norm",
+       "“How much did your wife cost?”": "gift-is-a-price"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "At a wedding his family gives pigs and hers gives mats. At the next feast it goes the other way round.",
+      "a": "Gifts back and forth keep the tie alive.",
+      "no": {
+       "They have forgotten who owes whom something.": "gift-is-a-price",
+       "Pigs and mats are worth the same everywhere.": "gift-is-a-price"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A bride wealth was once paid in cattle. Now the family gives money.",
+      "a": "the goods changed, the tie between families stayed",
+      "no": {
+       "it has turned from a sale into a present": "gift-is-a-price",
+       "nothing at all, since money and cows are the same": "rule-is-the-practice"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A worksheet about families is to be written.",
+      "a": "“Draw a household from a story you know.”",
+      "no": {
+       "“Draw your mother, father, sister and brother.”": "own-form-is-the-norm",
+       "“Tell the class why your parents live apart.”": "own-form-is-the-norm"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-lives-where",
+   "can": "house",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a grandfather, two grown sisters, three children, an old friend",
+      "q": "a farm far from the next town"
+     },
+     {
+      "p": "two fathers, their son, an aunt who works at night",
+      "q": "a small flat in a big city"
+     },
+     {
+      "p": "a mother with a baby, her two grown brothers, a grandmother in a wheelchair",
+      "q": "a house with stairs by a river"
+     },
+     {
+      "p": "a couple in their sixties, four foster children, a cousin who studies",
+      "q": "a village with one bus a day"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "invented people: {p}\nthe place: {q}",
+   "ask": "give each person a name, an age and one thing they need each day | draw the house or houses, with a bed for each | draw arrows: who cooks for whom, who looks after whom, who brings in money or food | is anybody without an arrow? change something | write the rule for where a new couple would live, and one reason for it | next year one person moves away: what breaks, and who steps in? | give the household a name that its people would like",
+   "watch": [
+    {
+     "see": "one person cares for all",
+     "means": "that happens, and it wears people out",
+     "next": "Move two arrows to someone else."
+    },
+    {
+     "see": "somebody only receives",
+     "means": "look again: who tells stories, keeps watch, teaches?",
+     "next": "What does that person give?"
+    },
+    {
+     "see": "you want to change the people",
+     "means": "you may add one more",
+     "next": "What would this one bring?"
+    }
+   ],
+   "safety": "Use the invented people only. You need not write or say anything about your own family."
+  },
+  {
+   "id": "who-is-left-out",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "Bring your mom and dad to the school play! Moms bring cake."
+     },
+     {
+      "t": "Every child has one home, with a father who works and a mother who waits."
+     },
+     {
+      "t": "Family ticket: two parents and two children, 20 dollars."
+     },
+     {
+      "t": "Fill in: maiden name of mother; job of father."
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "text (made up):\n“{t}”",
+   "ask": "name three households that would not find themselves in this text | underline the words that shut them out | what does the writer really need to know or say? | write it anew so that it fits all three | read it through the eyes of each of the three | is it still short and clear? if not, cut",
+   "watch": [
+    {
+     "see": "the new text has a long list of all forms",
+     "means": "a list always forgets someone",
+     "next": "Is there one word that covers them, such as “the people you live with”?"
+    },
+    {
+     "see": "nobody seems left out",
+     "means": "think of one parent, grandparents, two mothers, a foster home",
+     "next": "Who would have to explain themselves?"
+    },
+    {
+     "see": "you do not know why the text asks",
+     "means": "then ask that first",
+     "next": "Could the question simply go?"
+    }
+   ],
+   "safety": "Use invented households. You need not speak about your own."
+  }
+ ],
+ "left_out": {
+  "finding a person’s clan": "kinship-and-descent",
+  "lines through mother or father": "descent-systems-unilineal",
+  "one practice, many jobs": "holistic-analysis-cultural-systems"
+ },
+ "sources": [
+  "https://openstax.org/books/introduction-anthropology/pages/11-4-marriage-and-families-across-cultures",
+  "https://en.wikipedia.org/wiki/Polyandry",
+  "https://en.wikipedia.org/wiki/Bride_price",
+  "https://en.wikipedia.org/wiki/Mosuo",
+  "https://www.unicef.org/protection/child-marriage",
+  "https://en.wikipedia.org/wiki/Navajo",
+  "https://en.wikipedia.org/wiki/Lobolo"
+ ],
+ "lines": {
+  "rule": "All partners are grown up and agree. What does this rule or custom govern?",
+  "rule.o": "The partner must come from another group than one’s own.",
+  "rule.i": "The partner is expected to come from one’s own group.",
+  "rule.g": "Goods or work go from one side to the other.",
+  "rule.w": "It is about the home: with his family, with hers, or a new one.",
+  "why.i1": "What does the gift of cattle do here?",
+  "why.i1.why": "She can leave, and she keeps her own kin. Both families now have a reason to help the two get on.",
+  "why.i2": "And what do critics of the same custom say?",
+  "why.i2.why": "A custom can tie families and still weigh on some people. Both belong in the picture.",
+  "why.i3": "What may explain this form?",
+  "why.i3.why": "That is the reason most often given. Not all valleys with small fields do so, and there it has become rarer.",
+  "why.i4": "Which claim breaks on that fact?",
+  "why.i4.why": "“Always” cannot stand when a neighbor does otherwise.",
+  "why.i5": "What does the list show about rule and life?",
+  "why.i5.why": "Where it is allowed, most marriages may still have two partners. And a small society counts as much as a large one here.",
+  "why.i6": "How many societies in the list are left if you add the four numbers?",
+  "why.i6.why": "588 + 453 = 1,041; plus 186 is 1,227; plus 4 is 1,231.",
+  "why.i7": "Which rule fits both sentences?",
+  "why.i7.why": "A person belongs to groups of several sizes. The rule can be exogamy for one and endogamy for the other.",
+  "why.i8": "What can marrying outside do for a village?",
+  "why.i8.why": "That is an effect one can see. It is not proof that the rule was made for this.",
+  "why.i9": "And what can marrying inside do?",
+  "why.i9.why": "It keeps what one has and shuts others out. Ask who gains and who stays outside.",
+  "why.i10": "Who raises the children in this house?",
+  "why.i10.why": "Fathers may visit, bring gifts and take part. The daily care lies in the mother’s house.",
+  "why.i11": "What should the film have asked?",
+  "why.i11.why": "Many Mosuo object to such films. Fathers are known and matter; the uncle does much of what a father does elsewhere.",
+  "why.i12": "What is a family here?",
+  "why.i12.why": "Many researchers look at who lives, eats and cares together. The form knows only one kind.",
+  "why.i13": "How would you mend the form?",
+  "why.i13.why": "It asks for what the school needs to know and leaves out nobody.",
+  "why.i14": "What is wrong with the word “broken”?",
+  "why.i14.why": "She has a home. “She lives with her father” says what is known.",
+  "why.i15": "Which term fits?",
+  "why.i15.why": "Local means place; matri means mother. The place is with her mother’s family.",
+  "why.i16": "Which term fits?",
+  "why.i16.why": "Neo means new. Where work is far from the parents and homes can be rented, this is common.",
+  "why.i17": "What could lead to a change of home?",
+  "why.i17.why": "Work, rent and wishes shift the habit. Some still live on the farm, so “more” and not “all”.",
+  "why.i18": "What does the number of partners not tell you?",
+  "why.i18.why": "A form says how many. It does not say how they live.",
+  "why.i19": "What must be there in every marriage, whatever its form?",
+  "why.i19.why": "That is what human rights say. A marriage by force or of someone under 18 breaks them, in any culture.",
+  "why.i20": "What is the difference between these two?",
+  "why.i20.why": "Families help to find partners in many places. What counts is that a no is accepted.",
+  "why.i21": "What did the old definition leave out?",
+  "why.i21.why": "Anthropologists have given up looking for one sentence that covers all cases.",
+  "why.i22": "What is the more careful definition?",
+  "why.i22.why": "It names what many cases share and leaves the rest open.",
+  "why.i23": "What is dowry?",
+  "why.i23.why": "The second is bride wealth, the third bride service.",
+  "why.i24": "Why have some countries made laws against dowry demands?",
+  "why.i24.why": "A gift that is demanded is no longer free. The law and the practice are two things here too.",
+  "why.i25": "What does this case break?",
+  "why.i25.why": "Care, money and kinship stretch across a border here.",
+  "why.i26": "What has the visitor mixed up?",
+  "why.i26.why": "22 of 40 is a bit more than half. The custom is real, and so are the other 18.",
+  "why.i27": "Which question fits an interview best?",
+  "why.i27.why": "It is open. The other two judge before the answer is there.",
+  "why.i28": "Why do both sides give here?",
+  "why.i28.why": "If all were paid at once, there would be no more reason to meet.",
+  "why.i29": "What changed, and what stayed?",
+  "why.i29.why": "The custom lives in our time and moves with it. New goods can also make it dearer for some.",
+  "why.i30": "Which sentence is fair to all in the class?",
+  "why.i30.why": "Nobody has to show their own home, and every form can turn up."
+ }
+}

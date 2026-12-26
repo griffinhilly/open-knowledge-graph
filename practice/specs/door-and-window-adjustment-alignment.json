@@ -1,0 +1,935 @@
+{
+ "topic": "door-and-window-adjustment-alignment",
+ "learner": "self",
+ "understand": {
+  "small": "a thin change at the hinge moves the far edge of the door; small moves have clear directions",
+  "dir": "a shim behind the lower hinge lifts the latch side; a shim behind the upper hinge lowers it",
+  "kinds": "four answers: a screw, a shim, a new part, or no adjustment at all but a call",
+  "test": "one change at a time, then the same test again",
+  "square": "a frame is square when its two diagonals are equal",
+  "who": "you test, measure and draw; a grown-up holds the heavy door, turns screws and sets shims; glass, old paint and upper windows are for trained people"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "chooses the kind of repair"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "finds the wrong direction, order or danger in a plan"
+  },
+  "square": {
+   "claim": "produce",
+   "does": "tells a square corner by its three lengths"
+  },
+  "model": {
+   "claim": "transfer",
+   "does": "shows with a paper model which way a door turns"
+  }
+ },
+ "errors": {
+  "mixes-the-jobs": {
+   "looks": "gives one part or step the job of another",
+   "suggests": "may know the names but not yet what each one does",
+   "next": "say in one sentence what this thing does; then compare with the group names"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  },
+  "too-careful": {
+   "looks": "stops or hands over something that is safe and simple",
+   "suggests": "may think that every sign in a house is an emergency",
+   "next": "write down what was seen and what would really go wrong"
+  },
+  "reads-past-the-case": {
+   "looks": "overlooks a word or a number in the case",
+   "suggests": "may have read fast",
+   "next": "read the case again and put a finger on each number, time and place"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that belongs to a grown-up or a licensed professional",
+   "suggests": "may want to help or to save money, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained for it?"
+  },
+  "waits-too-long": {
+   "looks": "puts off something that gets worse by itself",
+   "suggests": "may look at today and not at next month",
+   "next": "ask: what does water, weight or weather do to this in a year?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer that does not fit the case",
+   "suggests": "may not have met this fact yet",
+   "next": "read the reason, then find the word in the case that points to it"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or a bigger size",
+   "suggests": "may think that more always helps",
+   "next": "ask: where does the extra go?"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "acts-too-early": {
+   "looks": "starts before one important thing is known",
+   "suggests": "may want to see progress",
+   "next": "ask: which single fact could change the plan? get that first"
+  },
+  "sure-too-soon": {
+   "looks": "calls something proved that is only possible",
+   "suggests": "may take one sign for the whole story",
+   "next": "name one other cause that would leave the same sign"
+  },
+  "old-rule": {
+   "looks": "uses a rule that many people repeat",
+   "suggests": "may have heard it often and never tested it",
+   "next": "ask: what would have to be true for this rule to work here?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "treats-the-trace": {
+   "looks": "cleans, covers or paints the sign and leaves the cause",
+   "suggests": "may think that what is out of sight is mended",
+   "next": "ask: what made this, and is it still there?"
+  },
+  "fix-as-s": {
+   "looks": "chooses this group by mistake",
+   "suggests": "The part sits wrong, so a shim seems to help. But a shim moves only what is tight and whole.",
+   "next": "Ask first whether something is loose or broken."
+  },
+  "fix-as-p": {
+   "looks": "chooses this group by mistake",
+   "suggests": "A new part sounds like a sure cure. But nothing is broken or worn out here.",
+   "next": "Look for a crack, a bend or worn teeth. If there is none, the part can stay."
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-adjustment",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "adj",
+    "groups": {
+     "t": "a screw: tighten it or refill its hole",
+     "s": "a thin shim behind the hinge or frame",
+     "p": "a new part",
+     "x": "call a professional first"
+    },
+    "items": [
+     {
+      "t": "The top hinge plate lifts off the wood as the door opens.",
+      "g": "t",
+      "e": {
+       "s": "fix-as-s",
+       "p": "fix-as-p",
+       "x": "too-careful"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "One screw head stands out and scrapes the other plate.",
+      "g": "t",
+      "e": {
+       "s": "fix-as-s",
+       "p": "fix-as-p",
+       "x": "too-careful"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The bedroom handle wobbles, and the tiny screw under it is loose.",
+      "g": "t",
+      "e": {
+       "s": "fix-as-s",
+       "p": "fix-as-p",
+       "x": "too-careful"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The metal plate for the latch rattles in the frame.",
+      "g": "t",
+      "e": {
+       "s": "fix-as-s",
+       "p": "fix-as-p",
+       "x": "too-careful"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A hinge screw turns and turns and never gets tight.",
+      "g": "t",
+      "e": {
+       "s": "fix-as-s",
+       "p": "fix-as-p",
+       "x": "too-careful"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The window lock swings, though its hook is whole.",
+      "g": "t",
+      "e": {
+       "s": "fix-as-s",
+       "p": "fix-as-p",
+       "x": "too-careful"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The little guide of a sliding closet door has slid sideways on the floor.",
+      "g": "t",
+      "e": {
+       "s": "fix-as-s",
+       "p": "fix-as-p",
+       "x": "too-careful"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The rail over the closet doors dips where its end has come away.",
+      "g": "t",
+      "e": {
+       "s": "fix-as-s",
+       "p": "fix-as-p",
+       "x": "too-careful"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "All hinges hold, and the latch just fails to reach its hole.",
+      "g": "s",
+      "e": {
+       "t": "reads-past-the-case",
+       "p": "fix-as-p",
+       "x": "too-careful"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The door touches on the hinge side, and the other gap is wide.",
+      "g": "s",
+      "e": {
+       "t": "reads-past-the-case",
+       "p": "fix-as-p",
+       "x": "too-careful"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The pocket for one hinge was cut too deep, so the plate lies below the wood.",
+      "g": "s",
+      "e": {
+       "t": "reads-past-the-case",
+       "p": "fix-as-p",
+       "x": "too-careful"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "New hinges are thinner than the old ones. Since then the door binds.",
+      "g": "s",
+      "e": {
+       "t": "reads-past-the-case",
+       "p": "fix-as-p",
+       "x": "too-careful"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A new frame stands in its hole with a finger of space, before nailing.",
+      "g": "s",
+      "e": {
+       "t": "reads-past-the-case",
+       "p": "fix-as-p",
+       "x": "too-careful"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A window unit is being set and leans a little, by the level.",
+      "g": "s",
+      "e": {
+       "t": "reads-past-the-case",
+       "p": "fix-as-p",
+       "x": "too-careful"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The latch corner scrapes the floor. The lower hinge lies deeper than the upper.",
+      "g": "s",
+      "e": {
+       "t": "reads-past-the-case",
+       "p": "fix-as-p",
+       "x": "too-careful"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The door springs open by itself just before it shuts. Both plates sit too deep.",
+      "g": "s",
+      "e": {
+       "t": "reads-past-the-case",
+       "p": "fix-as-p",
+       "x": "too-careful"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The rubber foot of the door stop has crumbled away.",
+      "g": "p",
+      "e": {
+       "t": "reads-past-the-case",
+       "s": "fix-as-s",
+       "x": "too-careful"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "You turn the crank, and the window does not move.",
+      "g": "p",
+      "e": {
+       "t": "reads-past-the-case",
+       "s": "fix-as-s",
+       "x": "too-careful"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A roller of the patio door has cracked in two.",
+      "g": "p",
+      "e": {
+       "t": "reads-past-the-case",
+       "s": "fix-as-s",
+       "x": "too-careful"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The rubber strip crumbles between your fingers.",
+      "g": "p",
+      "e": {
+       "t": "reads-past-the-case",
+       "s": "fix-as-s",
+       "x": "too-careful"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Oil drips from the arm that shuts the storm door.",
+      "g": "p",
+      "e": {
+       "t": "reads-past-the-case",
+       "s": "fix-as-s",
+       "x": "too-careful"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The hook of the window lock has snapped off.",
+      "g": "p",
+      "e": {
+       "t": "reads-past-the-case",
+       "s": "fix-as-s",
+       "x": "too-careful"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The hinge pin is bent like a banana.",
+      "g": "p",
+      "e": {
+       "t": "reads-past-the-case",
+       "s": "fix-as-s",
+       "x": "too-careful"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The spring of the screen door has stretched and hangs.",
+      "g": "p",
+      "e": {
+       "t": "reads-past-the-case",
+       "s": "fix-as-s",
+       "x": "too-careful"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Three doors and two windows have begun to stick since spring.",
+      "g": "x",
+      "e": {
+       "t": "does-too-much",
+       "s": "does-too-much",
+       "p": "waits-too-long"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Paint from 1950 has glued the window shut.",
+      "g": "x",
+      "e": {
+       "t": "does-too-much",
+       "s": "does-too-much",
+       "p": "waits-too-long"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A crack runs across the pane.",
+      "g": "x",
+      "e": {
+       "t": "does-too-much",
+       "s": "does-too-much",
+       "p": "waits-too-long"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The frame is dark and soft at the bottom.",
+      "g": "x",
+      "e": {
+       "t": "does-too-much",
+       "s": "does-too-much",
+       "p": "waits-too-long"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The sash of an upstairs window hangs outside on one arm.",
+      "g": "x",
+      "e": {
+       "t": "does-too-much",
+       "s": "does-too-much",
+       "p": "waits-too-long"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The gap over the door grows a little each month.",
+      "g": "x",
+      "e": {
+       "t": "does-too-much",
+       "s": "does-too-much",
+       "p": "waits-too-long"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "The front door has come off two of its three hinges.",
+      "g": "x",
+      "e": {
+       "t": "does-too-much",
+       "s": "does-too-much",
+       "p": "waits-too-long"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "The big spring over the garage door has a gap in its coils.",
+      "g": "x",
+      "e": {
+       "t": "does-too-much",
+       "s": "does-too-much",
+       "p": "waits-too-long"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "small-moves",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "move",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A door hangs on two hinges, left side. A thin card goes behind the LOWER hinge.",
+      "a": "It goes up a little",
+      "no": {
+       "It goes down, since something was added below": "mixes-the-jobs",
+       "It stays where it was": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A thin card goes behind the UPPER hinge.",
+      "a": "It sinks a little",
+      "no": {
+       "It rises, because higher means up": "mixes-the-jobs",
+       "It stays, and only the hinge side moves": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The latch corner scrapes the floor. All screws are tight.",
+      "a": "The lower one",
+      "no": {
+       "The upper one, since the trouble must be pushed down": "mixes-the-jobs",
+       "Both, with equally thick cards": "more-is-better"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The top edge rubs on the frame above, near the latch. All screws are tight.",
+      "a": "Down",
+      "no": {
+       "Up, so that the wood presses itself free": "more-is-better",
+       "Sideways, toward the wall": "mixes-the-jobs"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Cards of equal thickness go behind both hinges.",
+      "a": "Straight toward the latch",
+      "no": {
+       "It turns, with its top going first": "mixes-the-jobs",
+       "It rises by the thickness of one card": "wrong-number"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Hinges 60 inches apart, door 30 inches wide. The far edge moves by the card's thickness times 30/60.",
+      "a": "1/16 inch",
+      "no": {
+       "1/4 inch": "wrong-number",
+       "30/8 inch": "wrong-number"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The same door. It has to rise 1/8 inch at the far edge.",
+      "a": "1/4 inch, and that is already a lot",
+      "no": {
+       "1/16 inch, half as much as the rise": "wrong-number",
+       "30 inches": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A door scrapes. Dad reaches for the plane before he has touched a screw.",
+      "a": "“Is the top hinge loose?”",
+      "no": {
+       "“Take a little off and see, there is plenty of wood.”": "acts-too-early",
+       "“Buy a new door.”": "goes-by-price"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A frame measures 85 1/2 inches on one diagonal and 85 on the other.",
+      "a": "The frame leans",
+      "no": {
+       "It is square, for half an inch is nothing": "goes-by-the-look",
+       "The frame is half an inch too wide": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Someone turned four screws and set two cards, then tried the door. It jams worse.",
+      "a": "Too many changes at once",
+      "no": {
+       "Too few cards, since two are never enough": "more-is-better",
+       "The screws were turned by hand": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“A shim is a sign of bad work.”",
+      "a": "New frames are set with shims on purpose",
+      "no": {
+       "Shims are only for doors that will soon be thrown out": "old-rule",
+       "Shims hold only while the wood is damp": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The shim behind a frame is pushed in only on one side, as one single wedge.",
+      "a": "Together they stay flat and do not tilt the frame",
+      "no": {
+       "Two look tidier than one": "goes-by-the-look",
+       "One wedge is too cheap": "goes-by-price"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Toothpicks and wood glue fill a worn hole.",
+      "a": "New wood to bite into",
+      "no": {
+       "A cushion that stops the squeak": "does-not-know-it-yet",
+       "A way through to the next stud": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The screw in the top hinge is 3/4 inch long. The grown-up wants 3 inches.",
+      "a": "What runs behind the frame",
+      "no": {
+       "If a 6 inch screw would hold even better": "more-is-better",
+       "If the head has the same color": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A window stays up only with a stick below it.",
+      "a": "The sash can crash onto a hand",
+      "no": {
+       "The spring winds itself up again": "does-not-know-it-yet",
+       "Nothing, for sticks have always been used": "old-rule"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Somebody wants to take the window spring out to look at it.",
+      "a": "It is wound up and can snap back",
+      "no": {
+       "It breaks the seal of the glass": "does-not-know-it-yet",
+       "The window can never be shut again": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Second floor. The crank window gapes at one corner, and the arm can only be reached by leaning out.",
+      "a": "A window firm",
+      "no": {
+       "An uncle, who only has to lean out for a minute": "stays-in-danger",
+       "Nobody; a gap that high does no harm": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A new window costs 700 dollars, a new arm 40 plus one visit of 110.",
+      "a": "550 dollars",
+      "no": {
+       "660 dollars": "reads-past-the-case",
+       "590 dollars": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The closet doors slide well at one end and drag at the other.",
+      "a": "The height of the rail at both ends",
+      "no": {
+       "The weight of all the clothes in the closet": "does-not-know-it-yet",
+       "The age of the rail": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The door shuts well in May. In August it rubs. The plan: a card behind the hinge.",
+      "a": "In fall the gap will be wrong",
+      "no": {
+       "One card is never enough": "more-is-better",
+       "In August cards are damp": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A fire door between garage and house no longer shuts by itself.",
+      "a": "Today",
+      "no": {
+       "When the next door has to be mended as well": "waits-too-long",
+       "Never, because it is only the garage": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You hold a strip of paper in the shut door and pull. It slides out below and holds above.",
+      "a": "The seal is weak below",
+      "no": {
+       "The door is too short and must be replaced": "sure-too-soon",
+       "Paper is a bad tool": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The gap is even all around, and the door still rattles in the wind.",
+      "a": "The latch plate sits too far from the stop",
+      "no": {
+       "The hinges are upside down": "does-not-know-it-yet",
+       "The whole house is moving": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The bottom of the door scrapes since a thick new carpet was laid.",
+      "a": "The floor",
+      "no": {
+       "The hinges, which felt the weight of the carpet": "sure-too-soon",
+       "The frame": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The bedroom window has been painted shut. The home is from 1998.",
+      "a": "It may be a way out in a fire",
+      "no": {
+       "Paint gets harder to look at": "goes-by-the-look",
+       "The paint will crack by itself": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The same window, but the home is from 1948.",
+      "a": "A lead test",
+      "no": {
+       "A sharper blade and a steady hand": "more-is-better",
+       "A thicker coat of new paint": "treats-the-trace"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The hinge side of the door is by the couch. A toddler plays there.",
+      "a": "Fingers in the gap on that side",
+      "no": {
+       "Dust on the hinges": "goes-by-the-look",
+       "The noise of the door": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "After the repair the gap is even. Three weeks later the corner rubs again.",
+      "a": "Find out what is still moving or loose",
+      "no": {
+       "A card that is twice as thick": "more-is-better",
+       "Leaving the door open for good": "treats-the-trace"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“If it sticks, spray it.” The door rubs along its top edge.",
+      "a": "Wood presses on wood",
+      "no": {
+       "Oil needs a full day to soak in": "does-not-know-it-yet",
+       "It needs two or three coats of oil": "more-is-better"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You report to a grown-up. Which line can be used at once?",
+      "a": "“Rubs at the top, 4 inches from the latch corner, since the rain.”",
+      "no": {
+       "“The door is acting up again.”": "does-not-know-it-yet",
+       "“It rubs somewhere, probably the hinge.”": "does-not-know-it-yet"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "is-the-corner-square",
+   "can": "square",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "triangleCheck",
+   "items": 8,
+   "params": {
+    "forms": [
+     "right"
+    ]
+   },
+   "note": "read as: three lengths measured at a corner; do they make a right angle?"
+  },
+  {
+   "id": "paper-door",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "the latch corner scrapes the floor",
+      "where": "the lower one",
+      "key": "the card turns, and its right side goes up. That is what this door needs"
+     },
+     {
+      "case": "the top edge rubs above, near the latch",
+      "where": "the upper one",
+      "key": "the card turns the other way, and its right side goes down. That is what this door needs"
+     },
+     {
+      "case": "the latch misses its hole by a hair, the gaps are even",
+      "where": "both, with equal strips",
+      "key": "the card moves to the right and does not turn. The latch reaches farther"
+     },
+     {
+      "case": "somebody set the shim behind the upper hinge of a door that scrapes the floor",
+      "where": "the upper one",
+      "key": "the right side goes down, so it scrapes even more. The shim belongs behind the lower hinge"
+     }
+    ]
+   },
+   "materials": "a large sheet of paper, a stiff card of about 4 by 8 inches as the door, a ruler, a pencil, a strip of cardboard folded two or three times as the shim",
+   "setup": "the case: {case}",
+   "ask": "draw a frame a finger wider and higher than your card | lay the card in it: its left edge touches the frame line at two marks, the upper and the lower hinge | bet first: which way will the top right corner go? | now put the shim between line and card at this hinge: {where}; with one shim, the card still touches the line at the other hinge; with two, it touches at neither | draw the new place of the card in another color | compare: {key} | write the rule in one line, then test it with the other hinge",
+   "watch": [
+    {
+     "see": "If the card moved without turning",
+     "means": "It has probably slipped at the other hinge.",
+     "next": "Hold the other hinge mark with one finger."
+    },
+    {
+     "see": "If the corner goes the other way than you bet",
+     "means": "Most people guess wrong once.",
+     "next": "Say what the lower edge does, then what the far edge does."
+    },
+    {
+     "see": "If the move is hard to see",
+     "means": "Real moves are tiny too.",
+     "next": "Fold the shim once more, or draw a line along the top edge."
+    },
+    {
+     "see": "If your rule names one hinge only",
+     "means": "That is half of it.",
+     "next": "Add what the other hinge does."
+    }
+   ],
+   "safety": "paper and card only; no real door comes off its hinges and no screw comes out: a door is heavy and falls | at a real door fingers stay away from the hinge side | nobody leans out of a window | Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up."
+  }
+ ],
+ "lines": {
+  "adj": "A grown-up works on it only if nobody can get hurt. What is needed? Tap one. Then tap the check mark.",
+  "adj.t": "something has worked loose",
+  "adj.s": "everything is tight, but it sits too deep",
+  "adj.p": "a part is broken or worn out",
+  "adj.x": "It could hurt somebody, or the trouble is bigger than the door.",
+  "adj.w1": "the plate has to lie flat again",
+  "adj.w2": "it has crept out and goes back in",
+  "adj.w3": "that screw holds the handle on its bar",
+  "adj.w4": "two loose screws hold it",
+  "adj.w5": "its hole is worn; wood and glue refill it",
+  "adj.w6": "its base has come loose",
+  "adj.w7": "it is set back and screwed down",
+  "adj.w8": "its end is fastened again",
+  "adj.w9": "the door has to move a hair toward the latch",
+  "adj.w10": "both hinges are brought out a little",
+  "adj.w11": "thin card fills the pocket up",
+  "adj.w12": "the missing thickness is added behind them",
+  "adj.w13": "wedges in pairs hold it straight",
+  "adj.w14": "wedges under one end bring it level",
+  "adj.w15": "bringing the lower hinge out lifts the latch side",
+  "adj.w16": "the hinges are squeezed; a thin layer frees them",
+  "adj.w17": "A foot that is gone protects no wall.",
+  "adj.w18": "the teeth inside are worn smooth",
+  "adj.w19": "a cracked roller cannot be set right",
+  "adj.w20": "it has aged and closes nothing",
+  "adj.w21": "its seal is gone, and it will slam",
+  "adj.w22": "metal that has broken needs a new lock",
+  "adj.w23": "a bent pin turns badly and cannot be trusted",
+  "adj.w24": "it no longer pulls the door shut",
+  "adj.w25": "many at once means that the house may be moving",
+  "adj.w26": "it may hold lead; a test comes before any blade",
+  "adj.w27": "glass can fall out at any touch",
+  "adj.w28": "rot and its water source come first",
+  "adj.w29": "it can fall on somebody below",
+  "adj.w30": "something is still moving above it",
+  "adj.w31": "it is heavy and can fall at any time",
+  "adj.w32": "the spring is broken and under great force",
+  "move.i1": "What does the latch side do?",
+  "move.i1.why": "the bottom is pushed out, so the door leans back toward the hinge side at the top, and the far edge rises",
+  "move.i2": "What does the latch side do now?",
+  "move.i2.why": "the top is pushed out, the door leans forward, and the far edge sinks",
+  "move.i3": "Behind which hinge does the card go?",
+  "move.i3.why": "the latch side has to rise",
+  "move.i4": "Which way must the latch side go?",
+  "move.i4.why": "down is a card behind the upper hinge",
+  "move.i5": "How does the door move?",
+  "move.i5.why": "equal pushes at both ends shift it without turning it",
+  "move.i6": "The card is 1/8 inch. How far does the edge move?",
+  "move.i6.why": "half of 1/8 is 1/16",
+  "move.i7": "How thick must the card behind the lower hinge be?",
+  "move.i7.why": "the edge moves half as much as the card; for so much, a carpenter looks",
+  "move.i8": "What do you say?",
+  "move.i8.why": "a screw can be turned back; wood that is gone stays gone",
+  "move.i9": "What does this say?",
+  "move.i9.why": "in a square frame both diagonals are equal",
+  "move.i10": "What went wrong with the method?",
+  "move.i10.why": "now nobody knows which change did it",
+  "move.i11": "What is true?",
+  "move.i11.why": "wedges carry the frame's force to the studs around it",
+  "move.i12": "Why do carpenters use two, from both sides?",
+  "move.i12.why": "two wedges with opposite slopes make a flat pad",
+  "move.i13": "What does the screw get from them?",
+  "move.i13.why": "a grown-up lets the glue dry, cuts it flush and drives the screw again",
+  "move.i14": "What has to be known first?",
+  "move.i14.why": "a cable or pipe may lie there; if it is clear, a long screw reaches the stud",
+  "move.i15": "What can happen?",
+  "move.i15.why": "the spring is a part that can be ordered by brand and size",
+  "move.i16": "Why should a trained person do it?",
+  "move.i16.why": "a tight spring lets go all at once",
+  "move.i17": "Who does it?",
+  "move.i17.why": "nobody leans out of a window for a gap",
+  "move.i18": "How much less is the repair?",
+  "move.i18.why": "700 less 150 (invented prices)",
+  "move.i19": "What does a grown-up measure?",
+  "move.i19.why": "a rail that dips on one side lets the door sink there",
+  "move.i20": "What is the weak point?",
+  "move.i20.why": "the wood has swelled and will shrink again; dry air first, then look",
+  "move.i21": "How soon is it looked at?",
+  "move.i21.why": "it keeps fire and exhaust gas out of the rooms",
+  "move.i22": "What do you know?",
+  "move.i22.why": "the strip shows where the door does not press",
+  "move.i23": "What is a good guess?",
+  "move.i23.why": "the plate can be moved a little, or a new strip fills the space",
+  "move.i24": "What has changed?",
+  "move.i24.why": "look for what is new; the door hangs as it did",
+  "move.i25": "Why can it not wait long?",
+  "move.i25.why": "each bedroom needs a second way out that opens at once",
+  "move.i26": "What comes before any blade?",
+  "move.i26.why": "old paint may hold lead; a lead-safe certified contractor frees the window",
+  "move.i27": "What do grown-ups think of first?",
+  "move.i27.why": "the gap by the hinges closes with great force",
+  "move.i28": "What is a better idea than the same card once more?",
+  "move.i28.why": "a fault that comes back has a cause that was missed",
+  "move.i29": "Why does oil not help here?",
+  "move.i29.why": "the space is missing; oil makes only moving metal quieter",
+  "move.i30": "Which one is it?",
+  "move.i30.why": "place, size and time shorten the search"
+ },
+ "jobs": "find the error: small-moves (wrong hinge, too many changes); counterexample: a shim in August; new place: paper-door",
+ "left_out": {
+  "which cause it is, season against loose hinge": "in door-and-window-function-troubleshooting",
+  "reading the gap": "in interior-door-repair"
+ },
+ "sources": [
+  "https://www.hometips.com/repair-fix/how-to-fix-a-sagging-door.html (opened for the sister topic)",
+  "https://www.finehomebuilding.com/2021/05/17/quick-door-fixes (opened for the sister topic)",
+  "https://www.usfa.fema.gov/ (ways out; from SAFETY-FACTS.md)",
+  "own geometry: which way a door turns, and by how much",
+  "from memory, please check: wedges in pairs, springs of windows under tension, self-closing garage doors",
+  "prices are invented"
+ ]
+}

@@ -1,0 +1,942 @@
+{
+ "topic": "gestalt-grouping-proximity",
+ "learner": "self",
+ "understand": {
+  "ratio": "what counts is the gap to one neighbor compared with the gap to the other, not the size in millimeters",
+  "rows": "equal things in a field: closer side by side, and you see rows; closer up and down, and you see columns; equal gaps, and neither wins",
+  "wrong": "one wrong gap makes a wrong group, also where nobody meant one",
+  "against": "closeness and likeness can pull against each other; experiments with dot patterns show that both add up: none of them always wins",
+  "apart": "keep far apart what must not be mixed up, such as Save and Delete",
+  "words": "a gap says that things belong together, not why; a word says why"
+ },
+ "can": {
+  "field": {
+   "claim": "recognize",
+   "does": "predicts from two gaps whether rows or columns are seen"
+  },
+  "gap": {
+   "claim": "explain",
+   "does": "finds the gap that tells the wrong story and weighs closeness against likeness"
+  },
+  "turn": {
+   "claim": "transfer",
+   "does": "finds the step at which rows turn into columns"
+  },
+  "move": {
+   "claim": "produce",
+   "does": "makes groups by moving only, and tests them with covered words"
+  }
+ },
+ "errors": {
+  "takes-the-wrong-direction": {
+   "looks": "mixes gaps beside and gaps below",
+   "suggests": "the first number is read first",
+   "next": "which neighbor is nearer: beside or below?"
+  },
+  "sees-order-in-equal-gaps": {
+   "looks": "sees rows or columns though both gaps are equal",
+   "suggests": "expects reading lines",
+   "next": "compare the two numbers"
+  },
+  "looks-at-one-gap": {
+   "looks": "judges a gap by itself",
+   "suggests": "forgets that gaps are compared",
+   "next": "what are the other gaps?"
+  },
+  "always-wins": {
+   "looks": "makes closeness win in every case",
+   "suggests": "has learned it as a law",
+   "next": "what if the gaps differ only a little and the colors a lot?"
+  },
+  "adds-before-moving": {
+   "looks": "adds frames and colors where a gap would do",
+   "suggests": "thinks that signs must be added",
+   "next": "what happens if you only move things?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "rows-columns-or-neither",
+   "can": "field",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "field",
+    "groups": {
+     "r": "rows that run across",
+     "c": "columns that run down",
+     "n": "neither stands out"
+    },
+    "items": [
+     {
+      "t": "Dots on paper. Side by side they are 3 mm apart, up and down 9 mm.",
+      "g": "r",
+      "e": {
+       "c": "takes-the-wrong-direction",
+       "n": "looks-at-one-gap"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Stickers on a door. Up and down: 7 cm. To the left and right: 4 cm.",
+      "g": "r",
+      "e": {
+       "c": "takes-the-wrong-direction",
+       "n": "looks-at-one-gap"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Chairs in a hall: 60 cm to the chair in front, 20 cm to the chair next to it.",
+      "g": "r",
+      "e": {
+       "c": "takes-the-wrong-direction",
+       "n": "looks-at-one-gap"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Icons on a screen: 48 px from each one down to the next, 20 px to the one beside it.",
+      "g": "r",
+      "e": {
+       "c": "takes-the-wrong-direction",
+       "n": "looks-at-one-gap"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Tiles on a wall. The upright joints are 6 mm wide, the level joints 10 mm.",
+      "g": "r",
+      "e": {
+       "c": "takes-the-wrong-direction",
+       "n": "looks-at-one-gap"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Stamps on a page. From top to bottom the gap is 5 mm, across it is 3 mm.",
+      "g": "r",
+      "e": {
+       "c": "takes-the-wrong-direction",
+       "n": "looks-at-one-gap"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A flower bed from above: 40 cm to the plant at the side, 70 cm to the plant behind.",
+      "g": "r",
+      "e": {
+       "c": "takes-the-wrong-direction",
+       "n": "looks-at-one-gap"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Words in a list with columns: 2 mm between neighbors in a line, 4 mm between lines.",
+      "g": "r",
+      "e": {
+       "c": "takes-the-wrong-direction",
+       "n": "looks-at-one-gap"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Dots on paper. Side by side they are 7 mm apart, up and down 12 mm.",
+      "g": "r",
+      "e": {
+       "c": "takes-the-wrong-direction",
+       "n": "looks-at-one-gap"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Stickers on a door. Up and down: 9 cm. To the left and right: 3 cm.",
+      "g": "r",
+      "e": {
+       "c": "takes-the-wrong-direction",
+       "n": "looks-at-one-gap"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Chairs in a hall: 70 cm to the chair in front, 40 cm to the chair next to it.",
+      "g": "r",
+      "e": {
+       "c": "takes-the-wrong-direction",
+       "n": "looks-at-one-gap"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Icons on a screen: 24 px from each one down to the next, 8 px to the one beside it.",
+      "g": "r",
+      "e": {
+       "c": "takes-the-wrong-direction",
+       "n": "looks-at-one-gap"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Tiles on a wall. The upright joints are 5 mm wide, the level joints 12 mm.",
+      "g": "r",
+      "e": {
+       "c": "takes-the-wrong-direction",
+       "n": "looks-at-one-gap"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Stamps on a page. From top to bottom the gap is 10 mm, across it is 6 mm.",
+      "g": "r",
+      "e": {
+       "c": "takes-the-wrong-direction",
+       "n": "looks-at-one-gap"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Icons on a screen: 12 px from each one down to the next, 36 px to the one beside it.",
+      "g": "c",
+      "e": {
+       "r": "takes-the-wrong-direction",
+       "n": "looks-at-one-gap"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Tiles on a wall. The upright joints are 7 mm wide, the level joints 4 mm.",
+      "g": "c",
+      "e": {
+       "r": "takes-the-wrong-direction",
+       "n": "looks-at-one-gap"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Stamps on a page. From top to bottom the gap is 2 mm, across it is 6 mm.",
+      "g": "c",
+      "e": {
+       "r": "takes-the-wrong-direction",
+       "n": "looks-at-one-gap"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A flower bed from above: 60 cm to the plant at the side, 25 cm to the plant behind.",
+      "g": "c",
+      "e": {
+       "r": "takes-the-wrong-direction",
+       "n": "looks-at-one-gap"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Words in a list with columns: 10 mm between neighbors in a line, 6 mm between lines.",
+      "g": "c",
+      "e": {
+       "r": "takes-the-wrong-direction",
+       "n": "looks-at-one-gap"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Dots on paper. Side by side they are 5 mm apart, up and down 3 mm.",
+      "g": "c",
+      "e": {
+       "r": "takes-the-wrong-direction",
+       "n": "looks-at-one-gap"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Stickers on a door. Up and down: 8 cm. To the left and right: 14 cm.",
+      "g": "c",
+      "e": {
+       "r": "takes-the-wrong-direction",
+       "n": "looks-at-one-gap"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Chairs in a hall: 20 cm to the chair in front, 40 cm to the chair next to it.",
+      "g": "c",
+      "e": {
+       "r": "takes-the-wrong-direction",
+       "n": "looks-at-one-gap"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Icons on a screen: 28 px from each one down to the next, 48 px to the one beside it.",
+      "g": "c",
+      "e": {
+       "r": "takes-the-wrong-direction",
+       "n": "looks-at-one-gap"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Tiles on a wall. The upright joints are 9 mm wide, the level joints 3 mm.",
+      "g": "c",
+      "e": {
+       "r": "takes-the-wrong-direction",
+       "n": "looks-at-one-gap"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Stamps on a page. From top to bottom the gap is 4 mm, across it is 7 mm.",
+      "g": "c",
+      "e": {
+       "r": "takes-the-wrong-direction",
+       "n": "looks-at-one-gap"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A flower bed from above: 30 cm to the plant at the side, 10 cm to the plant behind.",
+      "g": "c",
+      "e": {
+       "r": "takes-the-wrong-direction",
+       "n": "looks-at-one-gap"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Words in a list with columns: 12 mm between neighbors in a line, 5 mm between lines.",
+      "g": "c",
+      "e": {
+       "r": "takes-the-wrong-direction",
+       "n": "looks-at-one-gap"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A flower bed from above: 15 cm to the plant at the side, 15 cm to the plant behind.",
+      "g": "n",
+      "e": {
+       "r": "sees-order-in-equal-gaps",
+       "c": "sees-order-in-equal-gaps"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Words in a list with columns: 4 mm between neighbors in a line, 4 mm between lines.",
+      "g": "n",
+      "e": {
+       "r": "sees-order-in-equal-gaps",
+       "c": "sees-order-in-equal-gaps"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Dots on paper. Side by side they are 6 mm apart, up and down 6 mm.",
+      "g": "n",
+      "e": {
+       "r": "sees-order-in-equal-gaps",
+       "c": "sees-order-in-equal-gaps"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Stickers on a door. Up and down: 5 cm. To the left and right: 5 cm.",
+      "g": "n",
+      "e": {
+       "r": "sees-order-in-equal-gaps",
+       "c": "sees-order-in-equal-gaps"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Chairs in a hall: 80 cm to the chair in front, 80 cm to the chair next to it.",
+      "g": "n",
+      "e": {
+       "r": "sees-order-in-equal-gaps",
+       "c": "sees-order-in-equal-gaps"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Icons on a screen: 28 px from each one down to the next, 28 px to the one beside it.",
+      "g": "n",
+      "e": {
+       "r": "sees-order-in-equal-gaps",
+       "c": "sees-order-in-equal-gaps"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "Tiles on a wall. The upright joints are 9 mm wide, the level joints 9 mm.",
+      "g": "n",
+      "e": {
+       "r": "sees-order-in-equal-gaps",
+       "c": "sees-order-in-equal-gaps"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "Stamps on a page. From top to bottom the gap is 10 mm, across it is 10 mm.",
+      "g": "n",
+      "e": {
+       "r": "sees-order-in-equal-gaps",
+       "c": "sees-order-in-equal-gaps"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "A flower bed from above: 60 cm to the plant at the side, 60 cm to the plant behind.",
+      "g": "n",
+      "e": {
+       "r": "sees-order-in-equal-gaps",
+       "c": "sees-order-in-equal-gaps"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "Words in a list with columns: 3 mm between neighbors in a line, 3 mm between lines.",
+      "g": "n",
+      "e": {
+       "r": "sees-order-in-equal-gaps",
+       "c": "sees-order-in-equal-gaps"
+      },
+      "w": "w37"
+     },
+     {
+      "t": "Dots on paper. Side by side they are 4 mm apart, up and down 4 mm.",
+      "g": "n",
+      "e": {
+       "r": "sees-order-in-equal-gaps",
+       "c": "sees-order-in-equal-gaps"
+      },
+      "w": "w38"
+     },
+     {
+      "t": "Stickers on a door. Up and down: 6 cm. To the left and right: 6 cm.",
+      "g": "n",
+      "e": {
+       "r": "sees-order-in-equal-gaps",
+       "c": "sees-order-in-equal-gaps"
+      },
+      "w": "w39"
+     },
+     {
+      "t": "Chairs in a hall: 50 cm to the chair in front, 50 cm to the chair next to it.",
+      "g": "n",
+      "e": {
+       "r": "sees-order-in-equal-gaps",
+       "c": "sees-order-in-equal-gaps"
+      },
+      "w": "w40"
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-gap-is-wrong",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "gap",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Meant groups: Mon / Tue + Wed + Thu + Fri\nGaps in the draft: Mon –6– Tue –2– Wed –6– Thu –2– Fri",
+      "a": "between Wed and Thu",
+      "no": {
+       "between Thu and Fri": "looks-at-one-gap",
+       "between Tue and Wed": "looks-at-one-gap"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Meant groups: Ana + Ben / Cleo + Dan + Eve\nGaps in the draft: Ana –3– Ben –3– Cleo –3– Dan –3– Eve",
+      "a": "between Ben and Cleo",
+      "no": {
+       "between Ana and Ben": "looks-at-one-gap",
+       "between Dan and Eve": "looks-at-one-gap"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Meant groups: A + B + C / D + E\nGaps in the draft: A –12– B –4– C –12– D –4– E",
+      "a": "between A and B",
+      "no": {
+       "between B and C": "looks-at-one-gap",
+       "between C and D": "looks-at-one-gap"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Meant groups: cup + plate + fork + spoon / knife\nGaps in the draft: cup –5– plate –5– fork –5– spoon –5– knife",
+      "a": "between spoon and knife",
+      "no": {
+       "between plate and fork": "looks-at-one-gap",
+       "between fork and spoon": "looks-at-one-gap"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Meant groups: oak + elm / fir + rose / lily\nGaps in the draft: oak –6– elm –18– fir –18– rose –18– lily",
+      "a": "between fir and rose",
+      "no": {
+       "between oak and elm": "looks-at-one-gap",
+       "between rose and lily": "looks-at-one-gap"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Meant groups: Mon / Tue + Wed / Thu + Fri\nGaps in the draft: Mon –6– Tue –6– Wed –6– Thu –2– Fri",
+      "a": "between Tue and Wed",
+      "no": {
+       "between Mon and Tue": "looks-at-one-gap",
+       "between Wed and Thu": "looks-at-one-gap"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Meant groups: Ana / Ben + Cleo + Dan + Eve\nGaps in the draft: Ana –3– Ben –3– Cleo –3– Dan –3– Eve",
+      "a": "between Ana and Ben",
+      "no": {
+       "between Cleo and Dan": "looks-at-one-gap",
+       "between Ben and Cleo": "looks-at-one-gap"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Meant groups: A + B / C + D + E\nGaps in the draft: A –4– B –12– C –4– D –12– E",
+      "a": "between D and E",
+      "no": {
+       "between C and D": "looks-at-one-gap",
+       "between A and B": "looks-at-one-gap"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Meant groups: cup + plate + fork / spoon + knife\nGaps in the draft: cup –5– plate –5– fork –5– spoon –5– knife",
+      "a": "between fork and spoon",
+      "no": {
+       "between cup and plate": "looks-at-one-gap",
+       "between plate and fork": "looks-at-one-gap"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Meant groups: oak + elm + fir + rose / lily\nGaps in the draft: oak –6– elm –18– fir –6– rose –18– lily",
+      "a": "between elm and fir",
+      "no": {
+       "between fir and rose": "looks-at-one-gap",
+       "between oak and elm": "looks-at-one-gap"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Meant groups: Mon + Tue / Wed + Thu / Fri\nGaps in the draft: Mon –6– Tue –6– Wed –2– Thu –6– Fri",
+      "a": "between Mon and Tue",
+      "no": {
+       "between Wed and Thu": "looks-at-one-gap",
+       "between Tue and Wed": "looks-at-one-gap"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Meant groups: Ana / Ben + Cleo / Dan + Eve\nGaps in the draft: Ana –9– Ben –3– Cleo –9– Dan –9– Eve",
+      "a": "between Dan and Eve",
+      "no": {
+       "between Cleo and Dan": "looks-at-one-gap",
+       "between Ana and Ben": "looks-at-one-gap"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Meant groups: A / B + C + D + E\nGaps in the draft: A –12– B –4– C –12– D –4– E",
+      "a": "between C and D",
+      "no": {
+       "between B and C": "looks-at-one-gap",
+       "between A and B": "looks-at-one-gap"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Meant groups: cup + plate / fork + spoon + knife\nGaps in the draft: cup –5– plate –5– fork –5– spoon –5– knife",
+      "a": "between plate and fork",
+      "no": {
+       "between spoon and knife": "looks-at-one-gap",
+       "between fork and spoon": "looks-at-one-gap"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Red dot, blue dot: 3 mm apart. The next red dot is 40 mm away.",
+      "a": "the red and the blue dot",
+      "no": {
+       "the two red dots": "looks-at-one-gap",
+       "no dots at all": "adds-before-moving"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Dots in a field. Beside: 10 mm. Below: 11 mm. Every column has its own strong color.",
+      "a": "columns, by color",
+      "no": {
+       "rows, since 10 is less than 11": "always-wins",
+       "nothing, since two signs disagree": "looks-at-one-gap"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Closeness always beats color.”",
+      "a": "one field in which color wins",
+      "no": {
+       "one field in which closeness wins": "always-wins",
+       "one field without any color": "adds-before-moving"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Buttons: Save –4– Delete –4– Print.",
+      "a": "Delete farther from the others",
+      "no": {
+       "Print closer to Delete": "looks-at-one-gap",
+       "all three closer together": "looks-at-one-gap"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Inside groups 12 mm, between groups 14 mm.",
+      "a": "14 is hardly more than 12",
+      "no": {
+       "12 is too large for any group": "looks-at-one-gap",
+       "14 is too small for any page": "looks-at-one-gap"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Inside groups 1 mm, between groups 3 mm. On a poster everything is ten times as large: 10 and 30.",
+      "a": "They stay as clear as before.",
+      "no": {
+       "They fall apart at 10 mm.": "looks-at-one-gap",
+       "They melt together at 30 mm.": "looks-at-one-gap"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Twelve equal frames, one around each word, all gaps equal.",
+      "a": "one wide gap in the middle",
+      "no": {
+       "a second frame around each word": "adds-before-moving",
+       "twelve different colors": "adds-before-moving"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A photo stands 3 mm above caption 1 and 3 mm below caption 2.",
+      "a": "Which caption belongs to it?",
+      "no": {
+       "Why is the photo so small?": "looks-at-one-gap",
+       "Where is a frame for all three?": "adds-before-moving"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A crowd waits at a bus stop. Four people stand a hand apart, a fifth stands five steps away.",
+      "a": "Four stand together; if they are friends is open.",
+      "no": {
+       "Four are friends, and the fifth is a stranger to them.": "always-wins",
+       "All five belong together, for they all wait there.": "looks-at-one-gap"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A list for the ear: “apples pears soap brushes”. On paper a gap parted food from the rest.",
+      "a": "two words that name the groups",
+      "no": {
+       "a longer list with more fruit": "adds-before-moving",
+       "a darker print of the list": "adds-before-moving"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Letters in a word: 1 mm apart. Words: 4 mm apart. Now all gaps are 2.5 mm.",
+      "a": "where one word ends",
+      "no": {
+       "which letters are meant": "looks-at-one-gap",
+       "how large the letters are": "looks-at-one-gap"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Study: people looked at dot fields in which gaps and lightness differed. Both changed what people saw.",
+      "a": "Let gap and color say the same.",
+      "no": {
+       "Use only gaps; color does nothing.": "always-wins",
+       "Use only color; gaps do nothing.": "looks-at-one-gap"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Pim draws a box around name and address, though they are 2 mm apart and all else is 20 mm away.",
+      "a": "hardly anything; the gaps show it",
+      "no": {
+       "the group itself, which was unseen": "looks-at-one-gap",
+       "the order of name and address": "adds-before-moving"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A seating plan: tables of six. People sit 60 cm apart at a table, tables stand 80 cm apart.",
+      "a": "not very: 60 and 80 are close",
+      "no": {
+       "yes: 80 is more than 60": "looks-at-one-gap",
+       "no: people are never groups": "adds-before-moving"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A game sheet: attack cards above, defense cards below, a gap of 1 cm between all cards.",
+      "a": "widen the gap between above and below",
+      "no": {
+       "widen the gaps between all the cards": "looks-at-one-gap",
+       "close all the gaps until they touch": "looks-at-one-gap"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Two photos of the same shelf. In one, each price stands 1 cm under its toy; in the other, 6 cm under it and 1 cm above the next toy.",
+      "a": "Prices are read for the wrong toy.",
+      "no": {
+       "Prices look higher than they are.": "adds-before-moving",
+       "Prices are not seen by anybody.": "looks-at-one-gap"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Four stars near each other in the night sky are given one name as a picture.",
+      "a": "nothing",
+      "no": {
+       "they are equally far from us": "always-wins",
+       "they were born together": "always-wins"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "when-does-it-turn",
+   "can": "turn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "coins of one kind"
+     },
+     {
+      "t": "dry beans"
+     },
+     {
+      "t": "small paper dots of one color"
+     }
+    ]
+   },
+   "materials": "sixteen {t}, ruler, paper, pencil",
+   "setup": "field: four by four, all gaps 2 centimeters",
+   "ask": "look at the field: rows, columns, or neither? | leave the gaps up and down as they are; widen the gaps side by side by half a centimeter each time | after each step look away, look back, write what you see first | at which step do you see columns? work out side gap divided by the other gap | now a trick: color or turn over every second row, so that rows look alike; how much wider must the side gaps be now? | ask somebody else and compare the numbers",
+   "watch": [
+    {
+     "see": "you see columns at the first step",
+     "means": "you know what is coming",
+     "next": "let somebody else look who does not know the plan"
+    },
+    {
+     "see": "with colored rows the turn comes later",
+     "means": "likeness pulls the other way",
+     "next": "say it: here color holds against closeness until ..."
+    },
+    {
+     "see": "it jumps back and forth",
+     "means": "that is the zone where neither wins",
+     "next": "write from where to where it lasts"
+    }
+   ],
+   "safety": "keep coins and beans away from very small children and pets"
+  },
+  {
+   "id": "mend-it-by-moving",
+   "can": "move",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "remote control: on/off, louder, quieter, next channel, last channel, mute"
+     },
+     {
+      "l": "packing list: tent, pegs, soap, towel, rope, toothbrush"
+     },
+     {
+      "l": "snack table: grapes, forks, cheese, napkins, melon, cups"
+     }
+    ]
+   },
+   "materials": "six slips of paper, pencil, ruler",
+   "setup": "things: {l}",
+   "ask": "write each thing on a slip | decide on the groups and write them down secretly | lay the slips with equal gaps in any order, then move them; no lines, no colors | turn the slips face down without shifting them: do the backs still show groups? | let somebody count the groups, or look again after ten minutes | measure the smallest gap between groups and the largest inside one: which is larger, and how many times? | one slip fits in two groups: where did you put it, and why?",
+   "watch": [
+    {
+     "see": "somebody counts more groups than you meant",
+     "means": "a gap inside is too large",
+     "next": "compare it with the gap between the groups"
+    },
+    {
+     "see": "the slips stand in one long line",
+     "means": "that works, but there are two directions to use",
+     "next": "try rows with a wider gap below"
+    },
+    {
+     "see": "the groups were seen, but not what they mean",
+     "means": "gaps join; words explain",
+     "next": "add one word above each group"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "groups in one line of squares": "whitespace-and-breathing-room",
+  "labels between two boxes": "gestalt-principles-in-design",
+  "names of the other principles": "gestalt-principles-in-visual-perception",
+  "gaps between edges on a line": "alignment-and-proximity-in-layout"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Principles_of_grouping",
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37740153&resultType=core (abstract: closeness and likeness in lightness, 2024)",
+  "https://www.nngroup.com/articles/gestalt-proximity/ (opened for an earlier batch)"
+ ],
+ "lines": {
+  "field": "All things in the field look alike. What will most people see?",
+  "field.r": "The gap to the side is the smaller one.",
+  "field.c": "The gap up and down is the smaller one.",
+  "field.n": "The two gaps are equal.",
+  "field.w1": "Beside: 3 mm. Above and below: 9 mm. The neighbor beside is nearer, so the eye joins rows.",
+  "field.w2": "Beside: 4 cm. Above and below: 7 cm. The neighbor beside is nearer, so the eye joins rows.",
+  "field.w3": "Beside: 20 cm. Above and below: 60 cm. The neighbor beside is nearer, so the eye joins rows.",
+  "field.w4": "Beside: 20 px. Above and below: 48 px. The neighbor beside is nearer, so the eye joins rows.",
+  "field.w5": "Beside: 6 mm. Above and below: 10 mm. The neighbor beside is nearer, so the eye joins rows.",
+  "field.w6": "Beside: 3 mm. Above and below: 5 mm. The neighbor beside is nearer, so the eye joins rows.",
+  "field.w7": "Beside: 40 cm. Above and below: 70 cm. The neighbor beside is nearer, so the eye joins rows.",
+  "field.w8": "Beside: 2 mm. Above and below: 4 mm. The neighbor beside is nearer, so the eye joins rows.",
+  "field.w9": "Beside: 7 mm. Above and below: 12 mm. The neighbor beside is nearer, so the eye joins rows.",
+  "field.w10": "Beside: 3 cm. Above and below: 9 cm. The neighbor beside is nearer, so the eye joins rows.",
+  "field.w11": "Beside: 40 cm. Above and below: 70 cm. The neighbor beside is nearer, so the eye joins rows.",
+  "field.w12": "Beside: 8 px. Above and below: 24 px. The neighbor beside is nearer, so the eye joins rows.",
+  "field.w13": "Beside: 5 mm. Above and below: 12 mm. The neighbor beside is nearer, so the eye joins rows.",
+  "field.w14": "Beside: 6 mm. Above and below: 10 mm. The neighbor beside is nearer, so the eye joins rows.",
+  "field.w15": "Beside: 36 px. Above and below: 12 px. The neighbor above or below is nearer, so the eye joins columns.",
+  "field.w16": "Beside: 7 mm. Above and below: 4 mm. The neighbor above or below is nearer, so the eye joins columns.",
+  "field.w17": "Beside: 6 mm. Above and below: 2 mm. The neighbor above or below is nearer, so the eye joins columns.",
+  "field.w18": "Beside: 60 cm. Above and below: 25 cm. The neighbor above or below is nearer, so the eye joins columns.",
+  "field.w19": "Beside: 10 mm. Above and below: 6 mm. The neighbor above or below is nearer, so the eye joins columns.",
+  "field.w20": "Beside: 5 mm. Above and below: 3 mm. The neighbor above or below is nearer, so the eye joins columns.",
+  "field.w21": "Beside: 14 cm. Above and below: 8 cm. The neighbor above or below is nearer, so the eye joins columns.",
+  "field.w22": "Beside: 40 cm. Above and below: 20 cm. The neighbor above or below is nearer, so the eye joins columns.",
+  "field.w23": "Beside: 48 px. Above and below: 28 px. The neighbor above or below is nearer, so the eye joins columns.",
+  "field.w24": "Beside: 9 mm. Above and below: 3 mm. The neighbor above or below is nearer, so the eye joins columns.",
+  "field.w25": "Beside: 7 mm. Above and below: 4 mm. The neighbor above or below is nearer, so the eye joins columns.",
+  "field.w26": "Beside: 30 cm. Above and below: 10 cm. The neighbor above or below is nearer, so the eye joins columns.",
+  "field.w27": "Beside: 12 mm. Above and below: 5 mm. The neighbor above or below is nearer, so the eye joins columns.",
+  "field.w28": "Beside: 15 cm. Above and below: 15 cm. Both are equally near, so neither rows nor columns stand out.",
+  "field.w29": "Beside: 4 mm. Above and below: 4 mm. Both are equally near, so neither rows nor columns stand out.",
+  "field.w30": "Beside: 6 mm. Above and below: 6 mm. Both are equally near, so neither rows nor columns stand out.",
+  "field.w31": "Beside: 5 cm. Above and below: 5 cm. Both are equally near, so neither rows nor columns stand out.",
+  "field.w32": "Beside: 80 cm. Above and below: 80 cm. Both are equally near, so neither rows nor columns stand out.",
+  "field.w33": "Beside: 28 px. Above and below: 28 px. Both are equally near, so neither rows nor columns stand out.",
+  "field.w34": "Beside: 9 mm. Above and below: 9 mm. Both are equally near, so neither rows nor columns stand out.",
+  "field.w35": "Beside: 10 mm. Above and below: 10 mm. Both are equally near, so neither rows nor columns stand out.",
+  "field.w36": "Beside: 60 cm. Above and below: 60 cm. Both are equally near, so neither rows nor columns stand out.",
+  "field.w37": "Beside: 3 mm. Above and below: 3 mm. Both are equally near, so neither rows nor columns stand out.",
+  "field.w38": "Beside: 4 mm. Above and below: 4 mm. Both are equally near, so neither rows nor columns stand out.",
+  "field.w39": "Beside: 6 cm. Above and below: 6 cm. Both are equally near, so neither rows nor columns stand out.",
+  "field.w40": "Beside: 50 cm. Above and below: 50 cm. Both are equally near, so neither rows nor columns stand out.",
+  "gap.i1": "Which gap must change?",
+  "gap.i1.why": "These two belong together, but the gap is 6. Inside a group it should be 2.",
+  "gap.i2": "One gap tells the wrong story. Which?",
+  "gap.i2.why": "Here a new group begins, but the gap is only 3. It should be as wide as a gap between groups.",
+  "gap.i3": "Where does the draft join or part the wrong things?",
+  "gap.i3.why": "These two belong together, but the gap is 12. Inside a group it should be 4.",
+  "gap.i4": "Which gap must change?",
+  "gap.i4.why": "Here a new group begins, but the gap is only 5. It should be as wide as a gap between groups.",
+  "gap.i5": "One gap tells the wrong story. Which?",
+  "gap.i5.why": "These two belong together, but the gap is 18. Inside a group it should be 6.",
+  "gap.i6": "Where does the draft join or part the wrong things?",
+  "gap.i6.why": "These two belong together, but the gap is 6. Inside a group it should be 2.",
+  "gap.i7": "Which gap must change?",
+  "gap.i7.why": "Here a new group begins, but the gap is only 3. It should be as wide as a gap between groups.",
+  "gap.i8": "One gap tells the wrong story. Which?",
+  "gap.i8.why": "These two belong together, but the gap is 12. Inside a group it should be 4.",
+  "gap.i9": "Where does the draft join or part the wrong things?",
+  "gap.i9.why": "Here a new group begins, but the gap is only 5. It should be as wide as a gap between groups.",
+  "gap.i10": "Which gap must change?",
+  "gap.i10.why": "These two belong together, but the gap is 18. Inside a group it should be 6.",
+  "gap.i11": "One gap tells the wrong story. Which?",
+  "gap.i11.why": "These two belong together, but the gap is 6. Inside a group it should be 2.",
+  "gap.i12": "Where does the draft join or part the wrong things?",
+  "gap.i12.why": "These two belong together, but the gap is 9. Inside a group it should be 3.",
+  "gap.i13": "Which gap must change?",
+  "gap.i13.why": "These two belong together, but the gap is 12. Inside a group it should be 4.",
+  "gap.i14": "One gap tells the wrong story. Which?",
+  "gap.i14.why": "Here a new group begins, but the gap is only 5. It should be as wide as a gap between groups.",
+  "gap.i15": "What do most people join first?",
+  "gap.i15.why": "The gaps differ very much, 3 against 40. Here closeness has the upper hand.",
+  "gap.i16": "What will probably be seen?",
+  "gap.i16.why": "The gaps hardly differ, but the colors do. Then likeness can win.",
+  "gap.i17": "What would break this rule?",
+  "gap.i17.why": "Against “always” a single counterexample is enough. Try gaps that are nearly equal.",
+  "gap.i18": "Which single move prevents the worst slip?",
+  "gap.i18.why": "Neighbors are hit by mistake, and Delete does the most harm. Distance is one help, a question before deleting another.",
+  "gap.i19": "Why are the groups hard to see?",
+  "gap.i19.why": "Gaps are compared with each other. Three times as much would be clear at once.",
+  "gap.i20": "What happens to the groups?",
+  "gap.i20.why": "The larger gap is still three times the smaller one. The comparison counts.",
+  "gap.i21": "Two groups of six were meant. What is the simplest repair?",
+  "gap.i21.why": "Frames around single words say nothing about groups. A gap does it without adding a thing.",
+  "gap.i22": "What do readers ask?",
+  "gap.i22.why": "Both captions are equally near. Move one of them away.",
+  "gap.i23": "What can you see, and what can you not know?",
+  "gap.i23.why": "Closeness makes us see a group. Whether they belong together must be found out in another way.",
+  "gap.i24": "What does a listener need?",
+  "gap.i24.why": "A gap cannot be heard. “Food: ... Cleaning: ...” says it.",
+  "gap.i25": "What gets lost?",
+  "gap.i25.why": "Words are groups made by gaps. With equal gaps you must spell your way through.",
+  "gap.i26": "What does this mean for a page?",
+  "gap.i26.why": "If two signs agree, the group gets clearer. If they disagree, one weakens the other.",
+  "gap.i27": "What does the box add?",
+  "gap.i27.why": "2 against 20 is clear. A box may be wanted for looks, but the group is there without it.",
+  "gap.i28": "From above, the tables are not drawn. Will the groups be clear?",
+  "gap.i28.why": "The difference is there but small. With 200 cm between the tables you would see the groups at once.",
+  "gap.i29": "You may move, but not draw. What do you do?",
+  "gap.i29.why": "Only the gap where the groups meet has to grow. If all grow, nothing changes in the comparison.",
+  "gap.i30": "What happens in the second photo?",
+  "gap.i30.why": "The price is joined to the nearer toy, and that is the one below.",
+  "gap.i31": "What does their closeness in the sky prove about their distance in space?",
+  "gap.i31.why": "We see them side by side, but one may be far behind another. Seeing a group is not knowing one."
+ }
+}

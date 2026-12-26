@@ -1,0 +1,149 @@
+{
+ "title": "Tone and personality",
+ "intro": "You are learning how a page comes across and which choices make it so. You also say what the evidence allows.",
+ "errors": {
+  "trait-for-choice": {
+   "means": "You may be taking a trait for something one can draw.",
+   "next": "Ask: what exactly would you change on the page?"
+  },
+  "own-taste-for-tone": {
+   "means": "You may be taking what it feels like to you as what it says to everyone.",
+   "next": "Ask: what did others say before you told them?"
+  },
+  "law-for-tendency": {
+   "means": "You may be making a rule out of a habit.",
+   "next": "Ask: for whom, and how often?"
+  },
+  "tone-before-use": {
+   "means": "You may be putting mood above being understood.",
+   "next": "Ask: can everyone who needs it read it?"
+  },
+  "mixes-up-the-notes": {
+   "means": "You may be mixing up what is wanted, what is on the page and what readers said.",
+   "next": "Ask: who says it, and can you point to it?"
+  }
+ },
+ "tasks": {
+  "trait-choice-or-finding": {
+   "title": "Trait, choice or finding",
+   "about": "This checks that you can tell a trait, a choice and a finding apart."
+  },
+  "does-the-tone-fit": {
+   "title": "Does the tone fit?",
+   "about": "This checks that you can judge whether parts and traits fit."
+  },
+  "same-news-two-voices": {
+   "title": "Same news, two voices",
+   "materials": "pencil and paper",
+   "setup": "News: {n}\nVoice one: {a}\nVoice two: {b}",
+   "say": "Write down the facts: what, where and when. They may not change. Write the news in voice one, in at most 25 words. Then write it in voice two. For each, choose letters, lines, space and one picture or none. Underline the word that carries the voice most. Would a reader of either one arrive at the right place and time? Tomorrow, hide the names of the voices and read both, or show them to a partner. Which three words do they call up?",
+   "watch": [
+    {
+     "see": "If one version has lost a fact.",
+     "means": "The voice ran away with you.",
+     "next": "Read your list of facts again."
+    },
+    {
+     "see": "If only the colors differ.",
+     "means": "Words and letters can do more.",
+     "next": "Read both aloud and listen for two voices."
+    },
+    {
+     "see": "If a partner hears something else.",
+     "means": "That is what you wanted to learn.",
+     "next": "Ask which word or line made them think so."
+    }
+   ]
+  },
+  "three-words-from-strangers-eyes": {
+   "title": "Through other eyes",
+   "materials": "pencil and paper",
+   "setup": "Thing to ask about: {x}",
+   "say": "Write three traits you think it should have, and hide the sheet. Write a list of ten words. Half should not be what you hope for: strict, warm, old, loud, calm, cheap, careful, funny, cold, clear. Ask three people you know, one at a time, to choose two words. Do not say what you hope for. Alone, choose two words today and again in three days. Count, and compare with your hidden sheet. Name one part you would change, and why.",
+   "watch": [
+    {
+     "see": "If everybody chose other words.",
+     "means": "The thing may speak with several voices, or the readers differ.",
+     "next": "Ask each one which spot made them choose."
+    },
+    {
+     "see": "If all chose exactly your words.",
+     "means": "Check that you gave nothing away.",
+     "next": "See whether your words were the only friendly ones on the list."
+    },
+    {
+     "see": "If you want to argue.",
+     "means": "An impression is theirs, so it cannot be wrong.",
+     "next": "Write it down first."
+    }
+   ],
+   "safety": "Ask only people you know. The question is about the thing, never about how a person looks."
+  }
+ },
+ "lines": {
+  "kind": "Notes on a poster for a night walk. What kind of note is this? Tap one. Then tap the check mark.",
+  "kind.t": "It names a character. It does not yet say what to draw.",
+  "kind.c": "One can see it, measure it or draw it.",
+  "kind.f": "It came from other people, after they had seen it.",
+  "tone.i1": "Which part speaks another language? Tap one. Then tap the check mark.",
+  "tone.i1.why": "Capitals and three exclamation marks shout, while all the rest speaks quietly.",
+  "tone.i2": "Which choice goes with “patient”? Tap one. Then tap the check mark.",
+  "tone.i2.why": "You can see patience in it: nobody is rushed, and each step is shown.",
+  "tone.i3": "What is missing to work with this? Tap one. Then tap the check mark.",
+  "tone.i3.why": "A trait helps when it shuts something out: “warm, not sweet”.",
+  "tone.i4": "What did the study show? Tap one. Then tap the check mark.",
+  "tone.i4.why": "Many people lean the same way, but not all groups do.",
+  "tone.i5": "What may a designer take from that study? Tap one. Then tap the check mark.",
+  "tone.i5.why": "It is a hint to start from. It says nothing about safety or about your readers.",
+  "tone.i6": "Which sentence is fair? Tap one. Then tap the check mark.",
+  "tone.i6.why": "They were asked how it seems. The firm behind it may be anything.",
+  "tone.i7": "Which words fit a pool that is closed after an accident? Tap one. Then tap the check mark.",
+  "tone.i7.why": "Tone bends to the moment. The same voice can be serious when something serious has happened.",
+  "tone.i8": "Which facts must stay the same? Tap one. Then tap the check mark.",
+  "tone.i8.why": "Tone may change how you say it. Whoever reads either one must know the same.",
+  "tone.i9": "What got lost? Tap one. Then tap the check mark.",
+  "tone.i9.why": "It is lively, but nobody knows where to go or until when.",
+  "tone.i10": "What would you do with this answer? Tap one. Then tap the check mark.",
+  "tone.i10.why": "For most of them it does not come across as planned. One picture or line may be enough.",
+  "tone.i11": "Why ask before you show your list? Tap one. Then tap the check mark.",
+  "tone.i11.why": "Asked “Is it calm?”, many people simply nod.",
+  "tone.i12": "What does this count tell you? Tap one. Then tap the check mark.",
+  "tone.i12.why": "Whether that is good depends on the traits you wanted.",
+  "tone.i13": "The aim was “strict and clear”. What now? Tap one. Then tap the check mark.",
+  "tone.i13.why": "Two of the three fit. Only “old” was not planned.",
+  "tone.i14": "Which claim is too strong? Tap one. Then tap the check mark.",
+  "tone.i14.why": "“Always” makes a law of a habit. On a small screen thin letters may only feel hard to read.",
+  "tone.i15": "What comes first here? Tap one. Then tap the check mark.",
+  "tone.i15.why": "No mood is worth a warning that cannot be read.",
+  "tone.i16": "What makes the joke work? Tap one. Then tap the check mark.",
+  "tone.i16.why": "The clash is meant. A clash by accident only confuses.",
+  "tone.i17": "Which pair says the same trait? Tap one. Then tap the check mark.",
+  "tone.i17.why": "Eye and ear get one message. In the others, one half speaks like a factory.",
+  "tone.i18": "What is the trouble with “for girls” as a trait? Tap one. Then tap the check mark.",
+  "tone.i18.why": "Ask what the set should be like: daring, exact, surprising? Many people like that, of any gender.",
+  "tone.i19": "How does a listener get the tone? Tap one. Then tap the check mark.",
+  "tone.i19.why": "Tone in the words reaches readers and listeners alike.",
+  "tone.i20": "Which note can be drawn at once? Tap one. Then tap the check mark.",
+  "tone.i20.why": "The other two are traits or moods. Somebody still has to find a form for them.",
+  "tone.i21": "What would be a fair test of “round looks friendlier”? Tap one. Then tap the check mark.",
+  "tone.i21.why": "If color changes too, you do not know which of the two did it.",
+  "tone.i22": "What did she mix up? Tap one. Then tap the check mark.",
+  "tone.i22.why": "Ask several people, on other days.",
+  "tone.i23": "What does the change of one word do? Tap one. Then tap the check mark.",
+  "tone.i23.why": "The fact is the same; the voice has changed.",
+  "tone.i24": "Which trait do these three choices share? Tap one. Then tap the check mark.",
+  "tone.i24.why": "Nothing decorates or chats. Whether it seems cold or clear, your readers will tell.",
+  "tone.i25": "When should a designer go against the usual look? Tap one. Then tap the check mark.",
+  "tone.i25.why": "Custom is a habit and may be left, but the people it is for decide how it feels.",
+  "tone.i26": "Which “not” helps most? Tap one. Then tap the check mark.",
+  "tone.i26.why": "It marks where too much of the trait begins. “Not timid” only says bold again.",
+  "tone.i27": "Why can that not be added at the end? Tap one. Then tap the check mark.",
+  "tone.i27.why": "A smiling sun on top would not make the words easier.",
+  "tone.i28": "What did the readers show? Tap one. Then tap the check mark.",
+  "tone.i28.why": "A joke needs shared habits. For other readers, ask those readers.",
+  "tone.i29": "Which of the two would you print? Tap one. Then tap the check mark.",
+  "tone.i29.why": "Both come across as warm. Only one brings the guests on the right day.",
+  "tone.i30": "What is a good sign that the parts agree? Tap one. Then tap the check mark.",
+  "tone.i30.why": "Then type, picture and words speak with one voice."
+ }
+}

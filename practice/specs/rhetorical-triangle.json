@@ -1,0 +1,804 @@
+{
+ "topic": "rhetorical-triangle",
+ "learner": "self",
+ "understand": {
+  "corners": "each attempt to persuade has three corners: who speaks, who listens, and what is said",
+  "three": "Aristotle names three means: ethos (the speaker seems worth trusting), pathos (the listeners are moved), logos (the case itself shows something)",
+  "later": "the drawing as a triangle is a later teaching picture",
+  "ethos": "Aristotle wants the trust to come from the speech itself, not from what people thought of the speaker before",
+  "fit": "which corner needs work depends on the doubt of these listeners",
+  "fair": "all three can be used fairly or unfairly; a feeling may fit the facts, a number may mislead",
+  "test": "take one corner away and see what is left"
+ },
+ "can": {
+  "corner": {
+   "claim": "explain",
+   "does": "tells which corner of the triangle a listener’s question tests"
+  },
+  "answer": {
+   "claim": "transfer",
+   "does": "chooses the change that answers the listener’s doubt"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "writes one request so that all three corners carry it"
+  },
+  "trust": {
+   "claim": "transfer",
+   "does": "finds out where the trust in a message comes from and whether it reaches the case"
+  }
+ },
+ "errors": {
+  "speaker-for-listener": {
+   "looks": "takes a question about the speaker for one about the listeners",
+   "suggests": "both are about people",
+   "next": "whose honesty, skill or gain is in doubt?"
+  },
+  "speaker-for-message": {
+   "looks": "takes a question about the speaker for one about the case",
+   "suggests": "what they say and who they are lie close together",
+   "next": "would the question remain if somebody else said the same?"
+  },
+  "listener-for-speaker": {
+   "looks": "takes a question about the listeners for one about the speaker",
+   "suggests": "the speaker has to answer it",
+   "next": "whose life, wish or fear is it about?"
+  },
+  "listener-for-message": {
+   "looks": "takes a question about the listeners for one about the case",
+   "suggests": "it asks for a reason",
+   "next": "would other listeners ask it, too?"
+  },
+  "message-for-speaker": {
+   "looks": "takes a question about the case for one about the speaker",
+   "suggests": "doubt feels like distrust",
+   "next": "would the question remain if somebody else said the same?"
+  },
+  "message-for-listener": {
+   "looks": "takes a question about the case for one about the listeners",
+   "suggests": "the listener asks it",
+   "next": "is it about the proof or about what it means to them?"
+  },
+  "answers-another-doubt": {
+   "looks": "chooses something good that answers another doubt",
+   "suggests": "it would help with other listeners",
+   "next": "say the doubt again: what would make it go away?"
+  },
+  "only-louder": {
+   "looks": "chooses more force, not an answer",
+   "suggests": "strong words feel strong",
+   "next": "what does the listener know now that they did not know before?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-corner-is-in-doubt",
+   "can": "corner",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "corner",
+    "groups": {
+     "s": "The speaker: can I trust this person here?",
+     "a": "The listeners: what is it to us?",
+     "m": "The message: does the case hold?"
+    },
+    "items": [
+     {
+      "t": "“Has she ever kept bees herself?”",
+      "g": "s",
+      "w": "s1",
+      "e": {
+       "a": "speaker-for-listener",
+       "m": "speaker-for-message"
+      }
+     },
+     {
+      "t": "“We rent our homes. What does a new roof law have to do with us?”",
+      "g": "a",
+      "w": "a1",
+      "e": {
+       "s": "listener-for-speaker",
+       "m": "listener-for-message"
+      }
+     },
+     {
+      "t": "“Does that number cover the whole year or only July?”",
+      "g": "m",
+      "w": "m1",
+      "e": {
+       "s": "message-for-speaker",
+       "a": "message-for-listener"
+      }
+     },
+     {
+      "t": "“Who pays him to say this?”",
+      "g": "s",
+      "w": "s2",
+      "e": {
+       "a": "speaker-for-listener",
+       "m": "speaker-for-message"
+      }
+     },
+     {
+      "t": "“We work at night. When would we ever use it?”",
+      "g": "a",
+      "w": "a2",
+      "e": {
+       "s": "listener-for-speaker",
+       "m": "listener-for-message"
+      }
+     },
+     {
+      "t": "“One case went well. Are there others?”",
+      "g": "m",
+      "w": "m2",
+      "e": {
+       "s": "message-for-speaker",
+       "a": "message-for-listener"
+      }
+     },
+     {
+      "t": "“Did they admit it the last time they were wrong?”",
+      "g": "s",
+      "w": "s3",
+      "e": {
+       "a": "speaker-for-listener",
+       "m": "speaker-for-message"
+      }
+     },
+     {
+      "t": "“All of us are over seventy. Will there be a bench?”",
+      "g": "a",
+      "w": "a3",
+      "e": {
+       "s": "listener-for-speaker",
+       "m": "listener-for-message"
+      }
+     },
+     {
+      "t": "“If the road is closed, how does it follow that the shop must close?”",
+      "g": "m",
+      "w": "m3",
+      "e": {
+       "s": "message-for-speaker",
+       "a": "message-for-listener"
+      }
+     },
+     {
+      "t": "“He sells pumps. Would he tell us if the old one could be mended?”",
+      "g": "s",
+      "w": "s4",
+      "e": {
+       "a": "speaker-for-listener",
+       "m": "speaker-for-message"
+      }
+     },
+     {
+      "t": "“Why talk about cars? Nobody in this room drives.”",
+      "g": "a",
+      "w": "a4",
+      "e": {
+       "s": "listener-for-speaker",
+       "m": "listener-for-message"
+      }
+     },
+     {
+      "t": "“Compared to what?”",
+      "g": "m",
+      "w": "m4",
+      "e": {
+       "s": "message-for-speaker",
+       "a": "message-for-listener"
+      }
+     },
+     {
+      "t": "“How long has she lived in this valley?”",
+      "g": "s",
+      "w": "s5",
+      "e": {
+       "a": "speaker-for-listener",
+       "m": "speaker-for-message"
+      }
+     },
+     {
+      "t": "“What would it change for our children?”",
+      "g": "a",
+      "w": "a5",
+      "e": {
+       "s": "listener-for-speaker",
+       "m": "listener-for-message"
+      }
+     },
+     {
+      "t": "“Could something else have caused it?”",
+      "g": "m",
+      "w": "m5",
+      "e": {
+       "s": "message-for-speaker",
+       "a": "message-for-listener"
+      }
+     },
+     {
+      "t": "“Does he do what he asks others to do?”",
+      "g": "s",
+      "w": "s6",
+      "e": {
+       "a": "speaker-for-listener",
+       "m": "speaker-for-message"
+      }
+     },
+     {
+      "t": "“Can this be said in words that we use at home?”",
+      "g": "a",
+      "w": "a6",
+      "e": {
+       "s": "listener-for-speaker",
+       "m": "listener-for-message"
+      }
+     },
+     {
+      "t": "“You say two things that cannot both be true. Which one is it?”",
+      "g": "m",
+      "w": "m6",
+      "e": {
+       "s": "message-for-speaker",
+       "a": "message-for-listener"
+      }
+     },
+     {
+      "t": "“Why does he leave out that the owner is his cousin?”",
+      "g": "s",
+      "w": "s7",
+      "e": {
+       "a": "speaker-for-listener",
+       "m": "speaker-for-message"
+      }
+     },
+     {
+      "t": "“We have heard four talks today. Can this one be short?”",
+      "g": "a",
+      "w": "a7",
+      "e": {
+       "s": "listener-for-speaker",
+       "m": "listener-for-message"
+      }
+     },
+     {
+      "t": "“Where can one look up the count?”",
+      "g": "m",
+      "w": "m7",
+      "e": {
+       "s": "message-for-speaker",
+       "a": "message-for-listener"
+      }
+     },
+     {
+      "t": "“Has this doctor worked with such cases before?”",
+      "g": "s",
+      "w": "s8",
+      "e": {
+       "a": "speaker-for-listener",
+       "m": "speaker-for-message"
+      }
+     },
+     {
+      "t": "“We love that old tree. Will anybody say so?”",
+      "g": "a",
+      "w": "a8",
+      "e": {
+       "s": "listener-for-speaker",
+       "m": "listener-for-message"
+      }
+     },
+     {
+      "t": "“What does ‘safe’ mean in this sentence?”",
+      "g": "m",
+      "w": "m8",
+      "e": {
+       "s": "message-for-speaker",
+       "a": "message-for-listener"
+      }
+     },
+     {
+      "t": "“Is she speaking for the club or only for herself?”",
+      "g": "s",
+      "w": "s9",
+      "e": {
+       "a": "speaker-for-listener",
+       "m": "speaker-for-message"
+      }
+     },
+     {
+      "t": "“Nobody asked us before. Why should we care now?”",
+      "g": "a",
+      "w": "a9",
+      "e": {
+       "s": "listener-for-speaker",
+       "m": "listener-for-message"
+      }
+     },
+     {
+      "t": "“The plan has three steps. What happens after the second?”",
+      "g": "m",
+      "w": "m9",
+      "e": {
+       "s": "message-for-speaker",
+       "a": "message-for-listener"
+      }
+     },
+     {
+      "t": "“Would he say the same if his own shop were not on that street?”",
+      "g": "s",
+      "w": "s10",
+      "e": {
+       "a": "speaker-for-listener",
+       "m": "speaker-for-message"
+      }
+     },
+     {
+      "t": "“We are afraid of losing our jobs. Will that come up?”",
+      "g": "a",
+      "w": "a10",
+      "e": {
+       "s": "listener-for-speaker",
+       "m": "listener-for-message"
+      }
+     },
+     {
+      "t": "“How many people were asked?”",
+      "g": "m",
+      "w": "m10",
+      "e": {
+       "s": "message-for-speaker",
+       "a": "message-for-listener"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "answer-this-doubt",
+   "can": "answer",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "answer",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A baker asks the town for a later market. Doubt: “He only thinks of his own sleep.”",
+      "a": "“I would lose an hour of sales myself.”",
+      "no": {
+       "“In three other towns the market begins at nine.”": "answers-another-doubt",
+       "“This market must change now!”": "only-louder"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A pupil asks for a longer break. Doubt: “Is there any proof that it helps?”",
+      "a": "“We tried it for a month and counted late arrivals.”",
+      "no": {
+       "“I have been at this school for six years and know it well.”": "answers-another-doubt",
+       "“Everybody knows that we need it!”": "only-louder"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A nurse speaks to farmers about rest. Doubt: “She does not know our day.”",
+      "a": "“I know the cows need milking at five, so let us begin there.”",
+      "no": {
+       "“Three studies with many people show what rest can do for us.”": "answers-another-doubt",
+       "“Rest is truly important!”": "only-louder"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Lin wants the club to buy a boat. Doubt: “Has she ever sailed?”",
+      "a": "“I sailed with my aunt for four summers.”",
+      "no": {
+       "“The boat costs only half as much as a new one would.”": "answers-another-doubt",
+       "“A club without a boat is no club!”": "only-louder"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Lin wants the club to buy a boat. Doubt: “Can we pay for it?”",
+      "a": "“We have 900 dollars; the boat costs 700.”",
+      "no": {
+       "“I sailed with my aunt for four summers.”": "answers-another-doubt",
+       "“Just picture all of us out on the lake at sunset!”": "answers-another-doubt"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Lin wants the club to buy a boat. Doubt: “I get seasick. What is in it for me?”",
+      "a": "“We also need a crew on land: for ropes, maps and food.”",
+      "no": {
+       "“The boat costs 700 dollars.”": "answers-another-doubt",
+       "“You will love it, believe me, you will never want to go home again!”": "only-louder"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A letter says the bridge is dangerous. Doubt: “Who says so?”",
+      "a": "“I am the engineer who tests it each spring.”",
+      "no": {
+       "“Hundreds of people use it on their way to work.”": "answers-another-doubt",
+       "“It is very, very dangerous.”": "only-louder"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A letter says the bridge is dangerous. Doubt: “What exactly is wrong with it?”",
+      "a": "“Four of the twelve bolts are rusted through.”",
+      "no": {
+       "“I have tested bridges for years.”": "answers-another-doubt",
+       "“How long do you want to wait before you act?”": "only-louder"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A shop owner asks for quiet in the evening. Doubt: “She has always been against us young people.”",
+      "a": "“Last year I spoke up for your music room.”",
+      "no": {
+       "“The noise reached 80 decibels on nine evenings.”": "answers-another-doubt",
+       "“Quiet is a right!”": "only-louder"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A report says our town is the friendliest. Doubt: “How do they know?”",
+      "a": "“They dropped 40 wallets and counted those that came back.”",
+      "no": {
+       "“The writer was born here.”": "answers-another-doubt",
+       "“No other town in the whole wide world comes anywhere near it!”": "only-louder"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Mr. Haddad wants to plant trees in the yard. Doubt: “Then where will the small ones play?”",
+      "a": "“The trees go along the wall; the middle stays free.”",
+      "no": {
+       "“I have planted trees in school yards for thirty years.”": "answers-another-doubt",
+       "“Trees are the future!”": "only-louder"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Mr. Haddad wants to plant trees in the yard. Doubt: “Will they live in that soil?”",
+      "a": "“Two of the same kind have grown behind the gym since 2010.”",
+      "no": {
+       "“Think how lovely it will be to sit in the shade in June.”": "answers-another-doubt",
+       "“Of course they will live!”": "only-louder"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A speech asks for money for the choir. Doubt: “The room is full of people who never sing.”",
+      "a": "“You hear us at each wedding and each funeral here.”",
+      "no": {
+       "“Our notes cost 200 dollars a year, and the room is free.”": "answers-another-doubt",
+       "“Singing is the best thing there is!”": "only-louder"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A guide says that the cave is worth the walk. Doubt: “He gets paid for each visitor.”",
+      "a": "“If you are short of time, skip it and see the mill, which is free.”",
+      "no": {
+       "“The cave is 300 meters long and has a lake, two halls and very old drawings.”": "answers-another-doubt",
+       "“You will never forget it!”": "only-louder"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Ana says the test was unfair. Doubt: “She is only cross about her grade.”",
+      "a": "“I got full marks, and I still think question 4 was unfair.”",
+      "no": {
+       "“Question 4 was about chapter 9.”": "answers-another-doubt",
+       "“It was the most unfair test that anybody has ever seen!”": "only-louder"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Ana says the test was unfair. Doubt: “In what way?”",
+      "a": "“Question 4 was about a chapter that we had not read yet.”",
+      "no": {
+       "“I got full marks myself.”": "answers-another-doubt",
+       "“Everyone in the whole class was completely shocked!”": "only-louder"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "An ad says a lamp saves power. Doubt: “Compared to which lamp?”",
+      "a": "“It uses 6 watts; our old model used 40.”",
+      "no": {
+       "“We have made lamps in this town since 1920.”": "answers-another-doubt",
+       "“It saves more than ever!”": "only-louder"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A coach wants training at six. Doubt: “Some of us ride the bus for an hour.”",
+      "a": "“We could begin at seven, when the first bus has come in.”",
+      "no": {
+       "“Morning training made my old team faster within a single month.”": "answers-another-doubt",
+       "“Winners get up early!”": "only-louder"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A scientist warns of floods. Doubt: “He was wrong in 2016.”",
+      "a": "“In 2016 I was wrong, and here is what I measure differently now.”",
+      "no": {
+       "“Many of your cellars lie lower than the river does in spring.”": "answers-another-doubt",
+       "“This time it is serious!”": "only-louder"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A scientist warns of floods. Doubt: “I live on the hill. So what?”",
+      "a": "“Your water and your only road come through the valley.”",
+      "no": {
+       "“I have measured rivers all over the country for twenty years.”": "answers-another-doubt",
+       "“Floods are terrible!”": "only-louder"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A cook wants less salt in the canteen. Doubt: “Nobody will eat it.”",
+      "a": "“For two weeks we used less, and the plates came back just as empty.”",
+      "no": {
+       "“I have cooked here since 2008.”": "answers-another-doubt",
+       "“You simply must trust me on this, it will be wonderful for all of us here!”": "only-louder"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A group wants to save an old barn. Doubt: “It is a heap of wood. Why should I care?”",
+      "a": "“Your grandparents danced in it on the first night with electric light.”",
+      "no": {
+       "“The repair takes three weeks.”": "answers-another-doubt",
+       "“It simply has to be saved!”": "only-louder"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A group wants to save an old barn. Doubt: “And if the roof falls in anyway?”",
+      "a": "“A carpenter checked it: the beams are sound, only the tiles are gone.”",
+      "no": {
+       "“Your grandparents danced in it.”": "answers-another-doubt",
+       "“We will never give up!”": "only-louder"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Teo says the river is clean again. Doubt: “How would a boy of twelve know that?”",
+      "a": "“I took samples each week with the water office.”",
+      "no": {
+       "“Clean rivers are good for fish, birds and people.”": "answers-another-doubt",
+       "“It really is, I swear!”": "only-louder"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-wish-three-corners",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "a bench at the bus stop",
+      "l": "the town council; then the neighbors who fear noise"
+     },
+     {
+      "w": "one afternoon a week without homework",
+      "l": "your teachers; then your parents or the grown-ups at home"
+     },
+     {
+      "w": "a shelf where people swap games",
+      "l": "the librarian; then classmates who think it is boring"
+     },
+     {
+      "w": "a shared meal for the whole house or street",
+      "l": "somebody new; then somebody who never comes"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "you want: {w}",
+   "ask": "write one line for each corner: why trust you, why it matters to them, what shows that it would work | first for these listeners, then for others: {l} | which corner changed most? | take one corner away: what falls down? | make a speech of one minute, spoken, signed or written | mark every line that you could not prove if somebody asked",
+   "watch": [
+    {
+     "see": "your trust line is only “trust me”",
+     "means": "nothing to go by",
+     "next": "show what you know, what it costs you, or what speaks against you"
+    },
+    {
+     "see": "you frighten the listeners",
+     "means": "a feeling should fit the facts",
+     "next": "ask: would I say it if they knew all?"
+    },
+    {
+     "see": "all lines are numbers",
+     "means": "then nobody knows what it is to them",
+     "next": "add one person or one day"
+    },
+    {
+     "see": "both versions are alike",
+     "means": "you see your wish, not the listeners",
+     "next": "write down their first worry"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "borrowed-trust",
+   "can": "trust",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "a famous singer praises a brand of soup in an ad",
+      "t": "the singer knows music"
+     },
+     {
+      "m": "a page with a white coat and a clock in the picture sells a pillow",
+      "t": "the coat stands for medicine"
+     },
+     {
+      "m": "a letter begins: “As a father of three I know that this bridge is safe”",
+      "t": "being a father says nothing about bridges"
+     },
+     {
+      "m": "a talk opens with: “I was wrong about this for ten years. Here is what changed my mind”",
+      "t": "it shows openness, and the reasons can be tested"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a message: {m}",
+   "ask": "why might somebody trust it? name what is shown, worn or said | does this trust reach the subject? think of: {t} | Aristotle asks that trust should come from what is said, not from what people thought before; what in this message would pass? | what could you ask to test the case itself? | find a message around you, in print or on a wall, and do the same",
+   "watch": [
+    {
+     "see": "you say: famous, so a lie",
+     "means": "the soup can be good all the same",
+     "next": "separate the person from the case"
+    },
+    {
+     "see": "you trust nobody any more",
+     "means": "one cannot test everything alone",
+     "next": "ask who knows the subject and what they gain"
+    },
+    {
+     "see": "you say: a feeling, so it is a trick",
+     "means": "feelings can fit",
+     "next": "does the case support this feeling?"
+    },
+    {
+     "see": "you only name ethos, pathos, logos",
+     "means": "names are a beginning",
+     "next": "say what it does to whom"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "labels ethos, pathos, logos on single lines": "rhetorical-analysis; one line can do several",
+  "who, for whom, what for in a text": "rhetorical-situation-awareness",
+  "is the argument sound": "argument-structure",
+  "which appeal is best": "depends on the listeners; not scored"
+ },
+ "sources": [
+  "https://classics.mit.edu/Aristotle/rhetoric.1.i.html",
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/establishing_arguments/rhetorical_strategies.html"
+ ],
+ "lines": {
+  "corner": "A listener asks this. Which corner of the triangle does the question test?",
+  "corner.s": "it asks about knowledge, honesty or gain of the one who speaks",
+  "corner.a": "it asks about the life, the worries or the wishes of those who listen",
+  "corner.m": "it asks about facts, numbers or steps, whoever speaks",
+  "corner.s1": "it asks about her experience",
+  "corner.a1": "it asks what it means for renters",
+  "corner.m1": "it asks what the number shows",
+  "corner.s2": "it asks about his gain",
+  "corner.a2": "It is about their own day and night.",
+  "corner.m2": "it asks whether the proof is enough",
+  "corner.s3": "it asks about their honesty",
+  "corner.a3": "it is about their own need",
+  "corner.m3": "it asks about a step",
+  "corner.s4": "it asks about his gain",
+  "corner.a4": "the talk misses these listeners",
+  "corner.m4": "a “more” needs something beside it",
+  "corner.s5": "it asks how well she knows the place",
+  "corner.a5": "it is about what they care for",
+  "corner.m5": "it asks about the cause",
+  "corner.s6": "it asks whether he lives by it",
+  "corner.a6": "it is about the language of the listeners",
+  "corner.m6": "it asks whether the parts fit",
+  "corner.s7": "it asks about his openness",
+  "corner.a7": "it is about their state",
+  "corner.m7": "it asks for the source of a fact",
+  "corner.s8": "it asks about her skill",
+  "corner.a8": "it is about a feeling in the room",
+  "corner.m8": "it asks for the sense of a word",
+  "corner.s9": "it asks in whose name she speaks",
+  "corner.a9": "it is about what they lived through",
+  "corner.m9": "a part of the case is missing",
+  "corner.s10": "it asks about his gain",
+  "corner.a10": "it is about their fear",
+  "corner.m10": "it asks what the result rests on",
+  "answer.i1": "Which addition answers the doubt?",
+  "answer.i1.why": "the doubt is about his gain; he shows a cost to himself",
+  "answer.i2": "Which addition answers the doubt?",
+  "answer.i2.why": "the doubt is about the case; a trial with a count speaks to it",
+  "answer.i3": "Which addition answers the doubt?",
+  "answer.i3.why": "the doubt is that she misses their life",
+  "answer.i4": "Which addition answers the doubt?",
+  "answer.i4.why": "the doubt is about her knowledge",
+  "answer.i5": "Which addition answers the doubt?",
+  "answer.i5.why": "two numbers that can be checked",
+  "answer.i6": "Which addition answers the doubt?",
+  "answer.i6.why": "it gives this listener a place in the plan",
+  "answer.i7": "Which addition answers the doubt?",
+  "answer.i7.why": "the doubt asks for the speaker’s knowledge",
+  "answer.i8": "Which addition answers the doubt?",
+  "answer.i8.why": "the doubt asks for the facts of the case",
+  "answer.i9": "Which addition answers the doubt?",
+  "answer.i9.why": "the doubt is about her good will",
+  "answer.i10": "Which addition answers the doubt?",
+  "answer.i10.why": "it tells how the claim was tested",
+  "answer.i11": "Which addition answers the doubt?",
+  "answer.i11.why": "it speaks to what these listeners worry about",
+  "answer.i12": "Which addition answers the doubt?",
+  "answer.i12.why": "a case from the same soil",
+  "answer.i13": "Which addition answers the doubt?",
+  "answer.i13.why": "it shows what the choir is to these listeners",
+  "answer.i14": "Which addition answers the doubt?",
+  "answer.i14.why": "he says something against his own gain",
+  "answer.i15": "Which addition answers the doubt?",
+  "answer.i15.why": "the doubt is about her motive",
+  "answer.i16": "Which addition answers the doubt?",
+  "answer.i16.why": "the doubt asks for the case",
+  "answer.i17": "Which addition answers the doubt?",
+  "answer.i17.why": "It names the lamp that the new one is compared to.",
+  "answer.i18": "Which addition answers the doubt?",
+  "answer.i18.why": "it takes up their situation",
+  "answer.i19": "Which addition answers the doubt?",
+  "answer.i19.why": "he owns the mistake and shows the change; that can earn trust",
+  "answer.i20": "Which addition answers the doubt?",
+  "answer.i20.why": "it shows what it is to a listener on the hill",
+  "answer.i21": "Which addition answers the doubt?",
+  "answer.i21.why": "the doubt is about what will happen; the trial speaks to it",
+  "answer.i22": "Which addition answers the doubt?",
+  "answer.i22.why": "it ties the barn to the listener; it should be true, of course",
+  "answer.i23": "Which addition answers the doubt?",
+  "answer.i23.why": "the doubt is about the state of the roof",
+  "answer.i24": "Which addition answers the doubt?",
+  "answer.i24.why": "the doubt is about what he can know"
+ }
+}

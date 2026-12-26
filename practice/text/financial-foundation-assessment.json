@@ -1,0 +1,257 @@
+{
+ "title": "How sturdy is a household?",
+ "intro": "You are learning four checks on how sturdy a household stands. They show where a cushion or help would do most.",
+ "errors": {
+  "howfastisitthe-as-r": {
+   "means": "You may think that everything owned is ready.",
+   "next": "Must something be sold first, or a penalty be paid?"
+  },
+  "howfastisitthe-as-s": {
+   "means": "You may think that it must first be sold or waited for.",
+   "next": "Could they pay with it by Friday, and is it their own money?"
+  },
+  "howfastisitthe-as-b": {
+   "means": "You may take their own money for a loan.",
+   "next": "Must it be paid back?"
+  },
+  "counts-what-is-not-ready": {
+   "means": "You may have counted money that cannot be reached quickly.",
+   "next": "Which of it could pay a bill on Friday?"
+  },
+  "uses-the-wants": {
+   "means": "You may have shared by the costs that could stop.",
+   "next": "The needed costs decide how long it lasts."
+  },
+  "gives-the-target": {
+   "means": "You may have given the whole target.",
+   "next": "Take off what is there."
+  },
+  "one-month-only": {
+   "means": "You may have taken one month instead of all of them.",
+   "next": "Multiply by the number of months first."
+  },
+  "one-debt-only": {
+   "means": "You may have counted one of the two debts.",
+   "next": "Both cost interest."
+  },
+  "uses-all-costs": {
+   "means": "You may have shared by all the costs.",
+   "next": "In a hard month, what must be paid?"
+  },
+  "gives-what-is-there": {
+   "means": "You may have given what is there already.",
+   "next": "How much is still missing?"
+  },
+  "adds-the-rates": {
+   "means": "You may have added the two percents.",
+   "next": "Work out each debt on its own."
+  },
+  "swaps-the-rates": {
+   "means": "You may have put each rate on the other debt.",
+   "next": "Which rate belongs to which debt?"
+  },
+  "goes-by-income": {
+   "means": "You may be looking at the pay only.",
+   "next": "What if it stops for two months?"
+  },
+  "goes-by-net-worth": {
+   "means": "You may be looking at the net worth only.",
+   "next": "Could it pay a bill this week?"
+  },
+  "blames-the-person": {
+   "means": "You may take a thin cushion for a fault.",
+   "next": "What do pay, rent and health have to do with it?"
+  },
+  "largest-debt-first": {
+   "means": "You may be looking at the size of the debt, not its price.",
+   "next": "What does each one cost in a year?"
+  },
+  "borrowing-is-reserve": {
+   "means": "You may count borrowing as a cushion.",
+   "next": "It has to be paid back, with interest."
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again. What follows from it?"
+  }
+ },
+ "tasks": {
+  "how-fast-is-it-there": {
+   "title": "How fast is it there?",
+   "about": "This checks that you can tell ready money, slow things and borrowing apart."
+  },
+  "how-long-would-it-last": {
+   "title": "How long would it last?",
+   "about": "This checks that you can work out months of cover, a shortfall or a year of interest."
+  },
+  "where-is-it-thin": {
+   "title": "Where is it thin?",
+   "about": "This checks that you can find the weak place and say what it means."
+  },
+  "a-check-up": {
+   "title": "A check-up",
+   "materials": "Paper and pencil.",
+   "setup": "An invented household:\n{p}",
+   "say": "1. Draw a house on four posts: months, ready, debts, income.\n2. For how many months of needs does the ready money last?\n3. Mark what is ready and what is slow.\n4. Beside each debt, write what a year of it costs.\n5. Write how the income could stop.\n6. Shade the thinnest post.\n7. Now this happens:\n{e}\n8. Which post is hit first, and what step helps?",
+   "watch": [
+    {
+     "see": "If you counted the car or the house as ready:",
+     "means": "It is owned, but slow.",
+     "next": "Ask what could be paid with it on Friday."
+    },
+    {
+     "see": "If you shaded the largest debt:",
+     "means": "A large loan can cost less for each dollar.",
+     "next": "Compare what each dollar costs in a year."
+    },
+    {
+     "see": "If your step is to spend less, and only needs are left:",
+     "means": "Then there is nothing to cut.",
+     "next": "Look for help or for more income."
+    },
+    {
+     "see": "If two posts look equally thin to you:",
+     "means": "That can be so.",
+     "next": "Say which trouble is more likely to come first."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home.",
+   "values": {
+    "needs 1,200 a month; savings 600; card debt 500 at 24%; one steady job": "Needs 1,200 a month.\nSavings 600.\nCard debt 500 at 24%.\nOne steady job.",
+    "the refrigerator breaks and a used one costs 200": "The refrigerator breaks and a used one costs 200.",
+    "needs 1,500; savings 4,500; car worth 6,000; loan 3,000 at 5%; pay only from April to October": "Needs 1,500.\nSavings 4,500.\nCar worth 6,000.\nLoan 3,000 at 5%.\nPay only from April to October.",
+    "the season begins a month late": "The season begins a month late.",
+    "needs 2,000; savings 1,000; house worth 120,000 with a loan of 90,000 at 4%; two pays from the same store": "Needs 2,000.\nSavings 1,000.\nHouse worth 120,000 with a loan of 90,000 at 4%.\nTwo pays from the same store.",
+    "the store closes for six weeks": "The store closes for six weeks.",
+    "needs 900; savings 0; no debt; three small jobs; rent takes more than half": "Needs 900.\nSavings 0.\nNo debt.\nThree small jobs.\nRent takes more than half.",
+    "one of the jobs ends": "One of the jobs ends."
+   }
+  }
+ },
+ "lines": {
+  "howfastisitthe": "An invented household needs 300 dollars by Friday. What is this? Tap one. Then tap the check mark.",
+  "howfastisitthe.r": "It can be paid out at once or within a few days, without a loss.",
+  "howfastisitthe.s": "It has to be sold, waited for, or loses a part when taken early.",
+  "howfastisitthe.b": "The money belongs to somebody else and has to be paid back.",
+  "howlongwouldit.i1": "How many months of needs does the ready money cover? Tap one. Then tap the check mark.",
+  "howlongwouldit.i1.why": "Only the ready money counts, and only what must be paid. 9,500 shared by 1,900 is 5.",
+  "howlongwouldit.i2": "How much is still missing? Tap one. Then tap the check mark.",
+  "howlongwouldit.i2.why": "1,000 times 2 is 2,000.\n2,000 less 200 is 1,800.",
+  "howlongwouldit.i3": "About how much interest do the two cost in a year, if neither shrinks? Tap one. Then tap the check mark.",
+  "howlongwouldit.i3.why": "24% of 2,200 is 528.\n4% of 2,200 is 88.\n528 plus 88 is 616.",
+  "howlongwouldit.i4": "If the pay stops, how long could the savings pay the needs? Tap one. Then tap the check mark.",
+  "howlongwouldit.i4.why": "Only the ready money counts, and only what must be paid. 4,000 shared by 800 is 5.",
+  "howlongwouldit.i5": "How far is it to go? Tap one. Then tap the check mark.",
+  "howlongwouldit.i5.why": "1,700 times 2 is 3,400.\n3,400 less 500 is 2,900.",
+  "howlongwouldit.i6": "What do both debts cost in a year of interest, on these sums? Tap one. Then tap the check mark.",
+  "howlongwouldit.i6.why": "22% of 2,200 is 484.\n3% of 5,300 is 159.\n484 plus 159 is 643.",
+  "howlongwouldit.i7": "For how many months of needs is there ready money? Tap one. Then tap the check mark.",
+  "howlongwouldit.i7.why": "Only the ready money counts, and only what must be paid. 9,600 shared by 1,600 is 6.",
+  "howlongwouldit.i8": "What has to be added? Tap one. Then tap the check mark.",
+  "howlongwouldit.i8.why": "1,700 times 2 is 3,400.\n3,400 less 2,900 is 500.",
+  "howlongwouldit.i9": "How much interest is that in one year, on what is owed today? Tap one. Then tap the check mark.",
+  "howlongwouldit.i9.why": "24% of 1,000 is 240.\n4% of 8,800 is 352.\n240 plus 352 is 592.",
+  "howlongwouldit.i10": "How many months of needs does the ready money cover? Tap one. Then tap the check mark.",
+  "howlongwouldit.i10.why": "Only the ready money counts, and only what must be paid. 6,000 shared by 1,000 is 6.",
+  "howlongwouldit.i11": "How much is still missing? Tap one. Then tap the check mark.",
+  "howlongwouldit.i11.why": "1,700 times 4 is 6,800.\n6,800 less 3,000 is 3,800.",
+  "howlongwouldit.i12": "About how much interest do the two cost in a year, if neither shrinks? Tap one. Then tap the check mark.",
+  "howlongwouldit.i12.why": "22% of 2,800 is 616.\n4% of 7,300 is 292.\n616 plus 292 is 908.",
+  "howlongwouldit.i13": "If the pay stops, how long could the savings pay the needs? Tap one. Then tap the check mark.",
+  "howlongwouldit.i13.why": "Only the ready money counts, and only what must be paid. 2,800 shared by 1,400 is 2.",
+  "howlongwouldit.i14": "How far is it to go? Tap one. Then tap the check mark.",
+  "howlongwouldit.i14.why": "900 times 4 is 3,600.\n3,600 less 3,000 is 600.",
+  "howlongwouldit.i15": "What do both debts cost in a year of interest, on these sums? Tap one. Then tap the check mark.",
+  "howlongwouldit.i15.why": "20% of 2,000 is 400.\n3% of 3,000 is 90.\n400 plus 90 is 490.",
+  "howlongwouldit.i16": "For how many months of needs is there ready money? Tap one. Then tap the check mark.",
+  "howlongwouldit.i16.why": "Only the ready money counts, and only what must be paid. 4,200 shared by 1,400 is 3.",
+  "howlongwouldit.i17": "What has to be added? Tap one. Then tap the check mark.",
+  "howlongwouldit.i17.why": "1,000 times 3 is 3,000.\n3,000 less 1,000 is 2,000.",
+  "howlongwouldit.i18": "How much interest is that in one year, on what is owed today? Tap one. Then tap the check mark.",
+  "howlongwouldit.i18.why": "24% of 1,700 is 408.\n4% of 4,300 is 172.\n408 plus 172 is 580.",
+  "howlongwouldit.i19": "How many months of needs does the ready money cover? Tap one. Then tap the check mark.",
+  "howlongwouldit.i19.why": "Only the ready money counts, and only what must be paid. 4,800 shared by 1,200 is 4.",
+  "howlongwouldit.i20": "How much is still missing? Tap one. Then tap the check mark.",
+  "howlongwouldit.i20.why": "1,800 times 2 is 3,600.\n3,600 less 2,400 is 1,200.",
+  "howlongwouldit.i21": "About how much interest do the two cost in a year, if neither shrinks? Tap one. Then tap the check mark.",
+  "howlongwouldit.i21.why": "18% of 2,800 is 504.\n4% of 7,200 is 288.\n504 plus 288 is 792.",
+  "howlongwouldit.i22": "If the pay stops, how long could the savings pay the needs? Tap one. Then tap the check mark.",
+  "howlongwouldit.i22.why": "Only the ready money counts, and only what must be paid. 3,900 shared by 1,300 is 3.",
+  "howlongwouldit.i23": "How far is it to go? Tap one. Then tap the check mark.",
+  "howlongwouldit.i23.why": "1,400 times 4 is 5,600.\n5,600 less 400 is 5,200.",
+  "howlongwouldit.i24": "What do both debts cost in a year of interest, on these sums? Tap one. Then tap the check mark.",
+  "howlongwouldit.i24.why": "25% of 2,200 is 550.\n6% of 3,300 is 198.\n550 plus 198 is 748.",
+  "howlongwouldit.i25": "For how many months of needs is there ready money? Tap one. Then tap the check mark.",
+  "howlongwouldit.i25.why": "Only the ready money counts, and only what must be paid. 9,000 shared by 1,500 is 6.",
+  "howlongwouldit.i26": "What has to be added? Tap one. Then tap the check mark.",
+  "howlongwouldit.i26.why": "1,600 times 2 is 3,200.\n3,200 less 1,300 is 1,900.",
+  "howlongwouldit.i27": "How much interest is that in one year, on what is owed today? Tap one. Then tap the check mark.",
+  "howlongwouldit.i27.why": "24% of 1,400 is 336.\n3% of 2,900 is 87.\n336 plus 87 is 423.",
+  "howlongwouldit.i28": "How many months of needs does the ready money cover? Tap one. Then tap the check mark.",
+  "howlongwouldit.i28.why": "Only the ready money counts, and only what must be paid. 1,600 shared by 800 is 2.",
+  "howlongwouldit.i29": "How much is still missing? Tap one. Then tap the check mark.",
+  "howlongwouldit.i29.why": "1,700 times 4 is 6,800.\n6,800 less 3,500 is 3,300.",
+  "howlongwouldit.i30": "About how much interest do the two cost in a year, if neither shrinks? Tap one. Then tap the check mark.",
+  "howlongwouldit.i30.why": "20% of 2,700 is 540.\n3% of 4,200 is 126.\n540 plus 126 is 666.",
+  "howlongwouldit.i31": "If the pay stops, how long could the savings pay the needs? Tap one. Then tap the check mark.",
+  "howlongwouldit.i31.why": "Only the ready money counts, and only what must be paid. 8,500 shared by 1,700 is 5.",
+  "howlongwouldit.i32": "How far is it to go? Tap one. Then tap the check mark.",
+  "howlongwouldit.i32.why": "1,700 times 2 is 3,400.\n3,400 less 1,000 is 2,400.",
+  "howlongwouldit.i33": "What do both debts cost in a year of interest, on these sums? Tap one. Then tap the check mark.",
+  "howlongwouldit.i33.why": "22% of 1,700 is 374.\n3% of 8,600 is 258.\n374 plus 258 is 632.",
+  "howlongwouldit.i34": "For how many months of needs is there ready money? Tap one. Then tap the check mark.",
+  "howlongwouldit.i34.why": "Only the ready money counts, and only what must be paid. 4,000 shared by 1,000 is 4.",
+  "howlongwouldit.i35": "What has to be added? Tap one. Then tap the check mark.",
+  "howlongwouldit.i35.why": "1,200 times 3 is 3,600.\n3,600 less 1,900 is 1,700.",
+  "howlongwouldit.i36": "How much interest is that in one year, on what is owed today? Tap one. Then tap the check mark.",
+  "howlongwouldit.i36.why": "24% of 2,700 is 648.\n6% of 4,800 is 288.\n648 plus 288 is 936.",
+  "whereisitthin.i1": "What is thin? Tap one. Then tap the check mark.",
+  "whereisitthin.i1.why": "A house cannot pay a repair on Friday.",
+  "whereisitthin.i2": "What happens if the pay is two weeks late? Tap one. Then tap the check mark.",
+  "whereisitthin.i2.why": "High pay without ready money is not steady.",
+  "whereisitthin.i3": "Which check needs a close look? Tap one. Then tap the check mark.",
+  "whereisitthin.i3.why": "Uneven pay asks for a larger cushion.",
+  "whereisitthin.i4": "Which costs more for each dollar owed? Tap one. Then tap the check mark.",
+  "whereisitthin.i4.why": "25 cents a year for each dollar, against 4 cents.",
+  "whereisitthin.i5": "What is that? Tap one. Then tap the check mark.",
+  "whereisitthin.i5.why": "A limit belongs to the bank.",
+  "whereisitthin.i6": "What would be unfair to say? Tap one. Then tap the check mark.",
+  "whereisitthin.i6.why": "The numbers show a high rent, not a lack of care.",
+  "whereisitthin.i7": "Who can pay a doctor's bill of 900 more easily? Tap one. Then tap the check mark.",
+  "whereisitthin.i7.why": "Savings are ready money.",
+  "whereisitthin.i8": "What happens to the cushion? Tap one. Then tap the check mark.",
+  "whereisitthin.i8.why": "2,400 shared by 1,200 is 2.\n2,400 shared by 1,600 is 1.5.",
+  "whereisitthin.i9": "What does the household pay for holding both? Tap one. Then tap the check mark.",
+  "whereisitthin.i9.why": "22% of 1,000 is 220.",
+  "whereisitthin.i10": "What is the thin place? Tap one. Then tap the check mark.",
+  "whereisitthin.i10.why": "If the company does badly, both are hit at once.",
+  "whereisitthin.i11": "What keeps him standing? Tap one. Then tap the check mark.",
+  "whereisitthin.i11.why": "Income from several places does not stop all at once.",
+  "whereisitthin.i12": "What is missing? Tap one. Then tap the check mark.",
+  "whereisitthin.i12.why": "One good month hides thin places.",
+  "whereisitthin.i13": "What is the useful next question? Tap one. Then tap the check mark.",
+  "whereisitthin.i13.why": "When needs take everything, planning alone cannot make a cushion.",
+  "whereisitthin.i14": "What is overlooked? Tap one. Then tap the check mark.",
+  "whereisitthin.i14.why": "In the US a part is usually lost when it is taken early.",
+  "whereisitthin.i15": "What does he need for that? Tap one. Then tap the check mark.",
+  "whereisitthin.i15.why": "The rate says what each dollar costs a year.",
+  "whereisitthin.i16": "What can be said? Tap one. Then tap the check mark.",
+  "whereisitthin.i16.why": "Even a small cushion can stop a small trouble from growing.",
+  "whereisitthin.i17": "What could stop both at once? Tap one. Then tap the check mark.",
+  "whereisitthin.i17.why": "Two pays from one place are less steady than they look.",
+  "whereisitthin.i18": "How should she plan? Tap one. Then tap the check mark.",
+  "whereisitthin.i18.why": "Income that stops each year is known ahead.",
+  "whereisitthin.i19": "What does it leave out most? Tap one. Then tap the check mark.",
+  "whereisitthin.i19.why": "Pay is one of four checks.",
+  "whereisitthin.i20": "Is there a danger this month? Tap one. Then tap the check mark.",
+  "whereisitthin.i20.why": "The bills of the next weeks can be paid.",
+  "whereisitthin.i21": "What is the difference? Tap one. Then tap the check mark.",
+  "whereisitthin.i21.why": "A cushion makes a repair cheaper.",
+  "whereisitthin.i22": "What do you know about their safety? Tap one. Then tap the check mark.",
+  "whereisitthin.i22.why": "Loan, savings and pay are not visible from outside.",
+  "whereisitthin.i23": "What does the second look give her? Tap one. Then tap the check mark.",
+  "whereisitthin.i23.why": "Two looks show what has become stronger or thinner.",
+  "whereisitthin.i24": "Which two things can both be true? Tap one. Then tap the check mark.",
+  "whereisitthin.i24.why": "Which comes first depends on how likely the next trouble is."
+ }
+}

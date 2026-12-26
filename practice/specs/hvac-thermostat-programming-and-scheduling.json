@@ -1,0 +1,904 @@
+{
+ "topic": "hvac-thermostat-programming-and-scheduling",
+ "learner": "self",
+ "understand": {
+  "period": "a program is a list of times and temperatures; each line holds until the next line starts",
+  "kinds": "what repeats goes into the weekly program, what happens once is a hold, a trip is a vacation hold with dates",
+  "early": "the warm period starts before people get up or come home, because a home warms slowly",
+  "saves": "the longer and the cooler the empty hours, the less heat is lost; warming up again does not eat the saving with an ordinary furnace; a heat pump may need smaller steps",
+  "who": "you read, plan, and press buttons if the family agrees; wires, covers and the heating itself are for a technician"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "chooses program, hold, vacation hold or a look elsewhere"
+  },
+  "read": {
+   "claim": "explain",
+   "does": "reads a program and finds the wrong line"
+  },
+  "back": {
+   "claim": "produce",
+   "does": "works out how a warm-up grows with the degrees"
+  },
+  "write": {
+   "claim": "transfer",
+   "does": "writes and tests a program for a new household"
+  }
+ },
+ "errors": {
+  "reads-past-the-case": {
+   "looks": "overlooks a word or a number in the case",
+   "suggests": "may have read fast",
+   "next": "read the case again and put a finger on each number, time and place"
+  },
+  "too-careful": {
+   "looks": "stops or hands over something that is safe and simple",
+   "suggests": "may think that every sign in a house is an emergency",
+   "next": "write down what was seen and what would really go wrong"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or a bigger size",
+   "suggests": "may think that more always helps",
+   "next": "ask: where does the extra go?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer that does not fit the case",
+   "suggests": "may not have met this fact yet",
+   "next": "read the reason, then find the word in the case that points to it"
+  },
+  "treats-the-trace": {
+   "looks": "cleans, covers or paints the sign and leaves the cause",
+   "suggests": "may think that what is out of sight is mended",
+   "next": "ask: what made this, and is it still there?"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "old-rule": {
+   "looks": "uses a rule that many people repeat",
+   "suggests": "may have heard it often and never tested it",
+   "next": "ask: what would have to be true for this rule to work here?"
+  },
+  "sure-too-soon": {
+   "looks": "calls something proved that is only possible",
+   "suggests": "may take one sign for the whole story",
+   "next": "name one other cause that would leave the same sign"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-setting",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "set",
+    "groups": {
+     "p": "change the weekly program",
+     "h": "a hold for a few hours",
+     "v": "a vacation hold with dates",
+     "n": "no setting helps, look elsewhere"
+    },
+    "items": [
+     {
+      "t": "School starts at 8 instead of 9 for the whole year.",
+      "g": "p",
+      "e": {
+       "h": "reads-past-the-case",
+       "v": "reads-past-the-case",
+       "n": "too-careful"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Mom has a new job and works each Saturday.",
+      "g": "p",
+      "e": {
+       "h": "reads-past-the-case",
+       "v": "reads-past-the-case",
+       "n": "too-careful"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "On all weekdays the warmth comes half an hour after the family does.",
+      "g": "p",
+      "e": {
+       "h": "reads-past-the-case",
+       "v": "reads-past-the-case",
+       "n": "too-careful"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The family goes to bed at 9:30. The night line starts at 11.",
+      "g": "p",
+      "e": {
+       "h": "reads-past-the-case",
+       "v": "reads-past-the-case",
+       "n": "too-careful"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Dad works from home on Wednesdays from now on.",
+      "g": "p",
+      "e": {
+       "h": "reads-past-the-case",
+       "v": "reads-past-the-case",
+       "n": "too-careful"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Heat comes on at 6 p.m., and the family wanted 6 a.m.",
+      "g": "p",
+      "e": {
+       "h": "reads-past-the-case",
+       "v": "reads-past-the-case",
+       "n": "too-careful"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The rooms are cool each Sunday when the grandparents come for lunch.",
+      "g": "p",
+      "e": {
+       "h": "reads-past-the-case",
+       "v": "reads-past-the-case",
+       "n": "too-careful"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Band practice has moved to Tuesdays, and the house is empty until 7.",
+      "g": "p",
+      "e": {
+       "h": "reads-past-the-case",
+       "v": "reads-past-the-case",
+       "n": "too-careful"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Grandma visits this afternoon and feels cold.",
+      "g": "h",
+      "e": {
+       "p": "more-is-better",
+       "v": "reads-past-the-case",
+       "n": "too-careful"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Snow has closed the school, and everybody is at home.",
+      "g": "h",
+      "e": {
+       "p": "more-is-better",
+       "v": "reads-past-the-case",
+       "n": "too-careful"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Friends stay until midnight for a birthday.",
+      "g": "h",
+      "e": {
+       "p": "more-is-better",
+       "v": "reads-past-the-case",
+       "n": "too-careful"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "You lie on the sofa with a cold until supper.",
+      "g": "h",
+      "e": {
+       "p": "more-is-better",
+       "v": "reads-past-the-case",
+       "n": "too-careful"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Ten guests heat up the living room at a party.",
+      "g": "h",
+      "e": {
+       "p": "more-is-better",
+       "v": "reads-past-the-case",
+       "n": "too-careful"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The movie runs an hour past the night line.",
+      "g": "h",
+      "e": {
+       "p": "more-is-better",
+       "v": "reads-past-the-case",
+       "n": "too-careful"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Dad comes home at noon with a headache.",
+      "g": "h",
+      "e": {
+       "p": "more-is-better",
+       "v": "reads-past-the-case",
+       "n": "too-careful"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The oven has baked bread for hours, and the kitchen is hot.",
+      "g": "h",
+      "e": {
+       "p": "more-is-better",
+       "v": "reads-past-the-case",
+       "n": "too-careful"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The house is empty from July 3 to July 17.",
+      "g": "v",
+      "e": {
+       "p": "reads-past-the-case",
+       "h": "reads-past-the-case",
+       "n": "does-not-know-it-yet"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The family skis for a week, and there is no pet at home.",
+      "g": "v",
+      "e": {
+       "p": "reads-past-the-case",
+       "h": "reads-past-the-case",
+       "n": "does-not-know-it-yet"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "From Friday to Monday everyone is at a wedding in another state.",
+      "g": "v",
+      "e": {
+       "p": "reads-past-the-case",
+       "h": "reads-past-the-case",
+       "n": "does-not-know-it-yet"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The children are at camp and the parents travel until the 20th.",
+      "g": "v",
+      "e": {
+       "p": "reads-past-the-case",
+       "h": "reads-past-the-case",
+       "n": "does-not-know-it-yet"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "An apartment stands empty between two renters, March 1 to 15.",
+      "g": "v",
+      "e": {
+       "p": "reads-past-the-case",
+       "h": "reads-past-the-case",
+       "n": "does-not-know-it-yet"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Winter break: ten days with the cousins, and a neighbor looks in.",
+      "g": "v",
+      "e": {
+       "p": "reads-past-the-case",
+       "h": "reads-past-the-case",
+       "n": "does-not-know-it-yet"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A summer house is closed from Sunday until the next long weekend.",
+      "g": "v",
+      "e": {
+       "p": "reads-past-the-case",
+       "h": "reads-past-the-case",
+       "n": "does-not-know-it-yet"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The hospital keeps Grandpa for five days, and he lives alone.",
+      "g": "v",
+      "e": {
+       "p": "reads-past-the-case",
+       "h": "reads-past-the-case",
+       "n": "does-not-know-it-yet"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The screen stays blank after a grown-up has put in new batteries.",
+      "g": "n",
+      "e": {
+       "p": "treats-the-trace",
+       "h": "treats-the-trace",
+       "v": "treats-the-trace"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "One bedroom is cold, and all other rooms are right.",
+      "g": "n",
+      "e": {
+       "p": "treats-the-trace",
+       "h": "treats-the-trace",
+       "v": "treats-the-trace"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "It is set to heat, and cold air has come from the vents for two hours.",
+      "g": "n",
+      "e": {
+       "p": "treats-the-trace",
+       "h": "treats-the-trace",
+       "v": "treats-the-trace"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "It shows 75, and a lamp burns right below it.",
+      "g": "n",
+      "e": {
+       "p": "treats-the-trace",
+       "h": "treats-the-trace",
+       "v": "treats-the-trace"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The air filter is gray and as thick as felt.",
+      "g": "n",
+      "e": {
+       "p": "treats-the-trace",
+       "h": "treats-the-trace",
+       "v": "treats-the-trace"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The furnace starts, runs for two minutes and stops, again and again.",
+      "g": "n",
+      "e": {
+       "p": "treats-the-trace",
+       "h": "treats-the-trace",
+       "v": "treats-the-trace"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "A loud bang comes at each start of the heater.",
+      "g": "n",
+      "e": {
+       "p": "treats-the-trace",
+       "h": "treats-the-trace",
+       "v": "treats-the-trace"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Ice covers the pipe of the air conditioner in July.",
+      "g": "n",
+      "e": {
+       "p": "treats-the-trace",
+       "h": "treats-the-trace",
+       "v": "treats-the-trace"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-the-program",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pro",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Weekdays: Wake 6:00 a.m. 68; Leave 8:00 a.m. 60; Return 4:00 p.m. 68; Sleep 10:00 p.m. 62.",
+      "a": "60",
+      "no": {
+       "62": "reads-past-the-case",
+       "68": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Weekdays: Wake 6:00 a.m. 68; Leave 8:00 a.m. 60; Return 4:00 p.m. 68; Sleep 10:00 p.m. 62.",
+      "a": "62, still the night line",
+      "no": {
+       "60": "reads-past-the-case",
+       "68": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Summer cooling: Leave 8:30 a.m. 82; Return 3:30 p.m. 76.",
+      "a": "7",
+      "no": {
+       "5": "wrong-number",
+       "12": "wrong-number"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The night line starts at 9:30 p.m., and the wake line at 6:30 a.m.",
+      "a": "9",
+      "no": {
+       "3": "wrong-number",
+       "15": "wrong-number"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Weekdays: Wake 6:00 a.m. 68; Leave 8:00 a.m. 60; Return 4:00 p.m. 68; Sleep 10:00 p.m. 62. The rooms need 40 minutes to warm up. School ends early, and you are home at 3:30.",
+      "a": "2:50 p.m.",
+      "no": {
+       "3:30 p.m.": "reads-past-the-case",
+       "4:10 p.m.": "wrong-number"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Weekdays: Wake 6:00 a.m. 68; Leave 8:00 a.m. 60; Return 4:00 p.m. 68; Sleep 10:00 p.m. 62. On Saturday the family sleeps until 9.",
+      "a": "A program of its own with a later wake line",
+      "no": {
+       "The weekday lines": "old-rule",
+       "No heat at all": "more-is-better"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Wake 6:00 a.m. 68. Leave 8:00 p.m. 60. Return 4:00 p.m. 68.",
+      "a": "The Leave line",
+      "no": {
+       "The Wake line, because it comes first": "reads-past-the-case",
+       "The Return line": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The clock of the thermostat was never moved when daylight saving time began. Now the heat comes an hour late by the kitchen clock.",
+      "a": "The clock of the thermostat",
+      "no": {
+       "All four lines, one by one": "more-is-better",
+       "The furnace": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Hold” was pressed during a party in March. In May the program still does nothing.",
+      "a": "The hold was never ended",
+      "no": {
+       "The program was erased": "sure-too-soon",
+       "It ended by itself after a month": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "An ordinary furnace. Plan A: 60 for 8 empty hours. Plan B: 54 for the same 8 hours.",
+      "a": "B, since the home is cooler for hours",
+      "no": {
+       "A, because warming up costs more": "old-rule",
+       "Both the same": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“A deep setback costs more, because the furnace has to work so hard afterward.”",
+      "a": "The cool hours save more than the warm-up takes",
+      "no": {
+       "The warm-up takes twice what was saved": "old-rule",
+       "Nobody has tested it": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A heat pump has electric strips that help when it must warm fast. The family jumps from 58 to 70 each morning.",
+      "a": "It may rise, since the strips cost more",
+      "no": {
+       "It falls by half": "more-is-better",
+       "Nothing": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Inside 70 and outside 30. At night inside 62 and outside 30.",
+      "a": "One fifth",
+      "no": {
+       "One half": "wrong-number",
+       "One eighth": "wrong-number"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The US energy department names about 10 percent a year for 7 to 10 degrees less during 8 hours a day. A family pays 900 dollars a year.",
+      "a": "Up to 90 dollars",
+      "no": {
+       "Up to 9 dollars": "wrong-number",
+       "Up to 810 dollars": "wrong-number"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Somebody sets four fine lines but the family is at home all day, all week.",
+      "a": "Little",
+      "no": {
+       "As much as in any other home, since the lines are the same": "old-rule",
+       "Twice as much": "more-is-better"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Summer. At home 76. The family is away from 9 to 5.",
+      "a": "84",
+      "no": {
+       "70": "reads-past-the-case",
+       "76": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A cat stays at home in August. The plan says 92 while the family is away.",
+      "a": "It is too hot for the cat",
+      "no": {
+       "It is too cool for the machine to run well in the afternoon": "does-not-know-it-yet",
+       "Nothing, since a cat brings its own fur along": "old-rule"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Winter trip of ten days. The plan says: heating off.",
+      "a": "Pipes can freeze",
+      "no": {
+       "The program forgets the time and has to be taught again": "does-not-know-it-yet",
+       "The furnace rusts": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The screen says 68, a second thermometer on the table says 63.",
+      "a": "Is a lamp, vent or sunbeam near the thermostat?",
+      "no": {
+       "Which of the two devices was more expensive to buy?": "goes-by-price",
+       "Does the thermometer show half degrees?": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A new line starts at 6:00, and the room is warm at 6:35. The family gets up at 6:30.",
+      "a": "5 minutes earlier",
+      "no": {
+       "35 minutes earlier": "wrong-number",
+       "5 minutes later": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Gas use: January last year 100 units, this January 80. This January was much milder.",
+      "a": "Not much alone",
+      "no": {
+       "That the program saves exactly 20 units each month": "sure-too-soon",
+       "That it has failed": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Two weeks with the program, two weeks without, and the outside temperature is written down each day.",
+      "a": "So that days of the same cold can be compared",
+      "no": {
+       "Since cold days do not count and must be crossed out later": "does-not-know-it-yet",
+       "To see which week felt better": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A plan has nine lines a day, with changes of one degree.",
+      "a": "Two long, clear setbacks for the empty hours and the night",
+      "no": {
+       "Fifteen lines": "more-is-better",
+       "Changes of half a degree": "more-is-better"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Your sister wants 72, your father 66, on the same evening.",
+      "a": "Hold what the family has agreed on",
+      "no": {
+       "Give each of them another temperature in the same room": "does-not-know-it-yet",
+       "Find out which of the two is right in the end": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The thermostat hangs in the hall. Your room is always colder.",
+      "a": "The hall gets hot while your room stays behind",
+      "no": {
+       "Your room is farther from the button": "does-not-know-it-yet",
+       "Settings above 70 make the furnace run more slowly": "old-rule"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "You want to see if the program works. Nobody is home at 1 p.m.",
+      "a": "Look at the history or ask for one early return",
+      "no": {
+       "Trust the screen in the evening, which shows the same thing": "goes-by-the-look",
+       "Feel the vents at supper": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The old round thermostat has a small glass bulb with silver liquid.",
+      "a": "Leave it shut and on the wall, and tell a grown-up",
+      "no": {
+       "Say nothing, since it has hung there for years": "stays-in-danger",
+       "Put it into the trash": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“A smart thermostat learns, so nobody needs a plan.” The family's hours change every week.",
+      "a": "Guess wrong often",
+      "no": {
+       "Know the hours in advance from the calendar in the kitchen": "old-rule",
+       "Save half the bill": "more-is-better"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A sick baby is at home. The program drops to 60 at 8:00 as on every day.",
+      "a": "A hold",
+      "no": {
+       "The saving, since a plan is a plan": "old-rule",
+       "Deleting the week": "more-is-better"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You write the program on a card beside the thermostat.",
+      "a": "Anybody can see what should happen now",
+      "no": {
+       "It makes the thermostat more exact": "does-not-know-it-yet",
+       "It keeps the program from being lost in a power cut": "does-not-know-it-yet"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "minutes-and-degrees",
+   "can": "back",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "direct",
+     "solve"
+    ]
+   },
+   "note": "read as: a room that warms by the same number of degrees each minute; from one pair of numbers you get the next, and so the time by which the warm line has to start early"
+  },
+  {
+   "id": "four-lines",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "home": "winter; up at 6:30, away from 8:00 to 3:30, in bed at 10; Sunday at home all day",
+      "heat": "a gas furnace; 30 minutes until it is warm",
+      "key": "Wake 6:00, Leave 8:00, Return 3:00, Sleep 10:00. Sunday has no Leave line. For example 68 at home, 60 to 62 away and asleep"
+     },
+     {
+      "home": "winter; one parent works at night and sleeps from 9 a.m. to 4 p.m.; children away from 8 to 3",
+      "heat": "radiators; 60 minutes until it is warm",
+      "key": "somebody is at home all day, so the Leave line would hit the sleeper. Ask what is wanted for sleep; 8 a.m. to 2 p.m. can be a sleep setting"
+     },
+     {
+      "home": "summer; away from 9 to 5; an old dog at home",
+      "heat": "cooling; 45 minutes until it is cool",
+      "key": "the empty hours may get warmer, but the dog sets the limit; ask the vet’s office. Return line at 4:15"
+     },
+     {
+      "home": "winter; up at 7, away from 8 to 6; often cold in the morning",
+      "heat": "a heat pump with electric extra heat",
+      "key": "small steps of a few degrees and an early start, or a thermostat made for heat pumps; a jump of 12 degrees can turn on the costly extra heat"
+     }
+    ]
+   },
+   "materials": "paper, a pencil, a ruler",
+   "setup": "the household: {home} | the heating: {heat}",
+   "ask": "draw one line of 24 hours for a weekday and one for Sunday | mark: awake at home, away, asleep | write Wake, Leave, Return and Sleep, each with a time and a temperature | move each warm line forward by the warm-up time | test it: put a finger on 7 a.m., 1 p.m. and 11 p.m.; who is at home, and what is the setting? | compare: {key} | write one line for a day when everything is different: what is a hold, what is a change?",
+   "watch": [
+    {
+     "see": "If a warm line starts at the very minute people come home",
+     "means": "The rooms will still be cool.",
+     "next": "Take away the warm-up time."
+    },
+    {
+     "see": "If Sunday looks just like Monday",
+     "means": "It may still be right.",
+     "next": "Ask who is at home at 1 p.m. on Sunday."
+    },
+    {
+     "see": "If your temperatures differ from ours",
+     "means": "Comfort is a choice of the family.",
+     "next": "Check only that nobody freezes, no pet overheats and no pipe is at risk."
+    },
+    {
+     "see": "If the plan has more than six lines",
+     "means": "It will be hard to keep.",
+     "next": "Keep the two longest savings and strike the rest."
+    }
+   ],
+   "safety": "paper first; press buttons at home only if the family agrees | nobody opens a thermostat or touches its wires | in winter an empty home stays at 55 degrees or more | Carbon monoxide alarm: Everyone goes out to fresh air at once, also when nobody feels ill. Then call 911 from outside. Go back only when the responders say so."
+  }
+ ],
+ "lines": {
+  "set": "What fits this case?",
+  "set.p": "it comes back week after week",
+  "set.h": "it happens once and is over soon",
+  "set.v": "the home stands empty for days",
+  "set.n": "the program is fine, something else is not",
+  "set.w1": "the wake time moves on every school day",
+  "set.w2": "Saturday gets an empty period of its own",
+  "set.w3": "the return line starts too late, day after day",
+  "set.w4": "the sleep line does not fit the habit any more",
+  "set.w5": "one day of the week gets its own lines",
+  "set.w6": "a.m. and p.m. are mixed up in the wake line",
+  "set.w7": "Sunday needs a warm line before noon",
+  "set.w8": "the return line moves on Tuesdays",
+  "set.w9": "a few warmer hours, then the program goes on",
+  "set.w10": "one unusual day does not change the week",
+  "set.w11": "the evening setting lasts longer for one night",
+  "set.w12": "a few hours of warmth, once",
+  "set.w13": "a lower setting until they have gone",
+  "set.w14": "one late evening, then all is as before",
+  "set.w15": "it happens once, so the program stays",
+  "set.w16": "the extra heat is gone by evening",
+  "set.w17": "two weeks with one saving setting and a return date",
+  "set.w18": "a low setting that still protects the pipes, 55 degrees or more",
+  "set.w19": "three empty days need no warm mornings",
+  "set.w20": "the return date brings the warmth back in time",
+  "set.w21": "a safe low setting holds until the new people come",
+  "set.w22": "low, but at least 55 degrees, so that pipes do not freeze",
+  "set.w23": "the setting should last until the next visit",
+  "set.w24": "five empty days, with a warm home on the day he returns",
+  "set.w25": "a technician looks at the power supply",
+  "set.w26": "a shut vent, a draft or a duct may be the cause",
+  "set.w27": "the heater itself may have failed",
+  "set.w28": "the lamp warms the sensor, so the lamp moves",
+  "set.w29": "a grown-up changes the filter with the system off",
+  "set.w30": "the program does not do that; a technician looks",
+  "set.w31": "a new bang can mean danger: a grown-up switches the heater off and calls a technician",
+  "set.w32": "a grown-up switches the cooling off and calls a technician",
+  "pro.i1": "What is the setting at 9:30 a.m.?",
+  "pro.i1.why": "the Leave line started at 8:00 and holds until 4:00",
+  "pro.i2": "What is the setting at 5:00 a.m.?",
+  "pro.i2.why": "the night line holds until 6:00",
+  "pro.i3": "How many hours is it set to 82?",
+  "pro.i3.why": "from 8:30 a.m. to 3:30 p.m. are 7 hours",
+  "pro.i4": "How many hours does the night line hold?",
+  "pro.i4.why": "2 and a half hours to midnight, 6 and a half after it",
+  "pro.i5": "When should the Return line start?",
+  "pro.i5.why": "40 minutes before 3:30 is 2:50",
+  "pro.i6": "What fits Saturday?",
+  "pro.i6.why": "most programs let each day, or the weekend, have its own lines",
+  "pro.i7": "Which line has the slip?",
+  "pro.i7.why": "8:00 p.m. is evening; the family leaves in the morning",
+  "pro.i8": "What has to be corrected?",
+  "pro.i8.why": "the lines are right, and the clock they follow is wrong",
+  "pro.i9": "What happened?",
+  "pro.i9.why": "a permanent hold wins over all lines until somebody ends it",
+  "pro.i10": "Which plan loses less heat?",
+  "pro.i10.why": "a cooler home loses less all day; people, pets, damp and pipes set the limit, not the warm-up",
+  "pro.i11": "What do studies of ordinary furnaces say?",
+  "pro.i11.why": "the US energy department calls the idea a common misconception",
+  "pro.i12": "What may happen to the bill?",
+  "pro.i12.why": "with a heat pump small steps, or a thermostat made for one, are the better choice",
+  "pro.i13": "By which share is the difference smaller?",
+  "pro.i13.why": "from 40 to 32 degrees, 8 of 40",
+  "pro.i14": "About how much is that?",
+  "pro.i14.why": "a tenth of 900 is 90",
+  "pro.i15": "How much will the Leave line save?",
+  "pro.i15.why": "the home is never empty, and the saving comes from hours in which nobody needs the warmth",
+  "pro.i16": "Which Leave line saves cooling?",
+  "pro.i16.why": "in summer the empty home may get warmer",
+  "pro.i17": "What is wrong with it?",
+  "pro.i17.why": "living things set the limit before the bill does",
+  "pro.i18": "What can go wrong?",
+  "pro.i18.why": "a home stays at 55 degrees or more while it stands empty in frost",
+  "pro.i19": "What is a good first check?",
+  "pro.i19.why": "a warm spot at the wall fools the sensor",
+  "pro.i20": "By how much should the line move?",
+  "pro.i20.why": "warm at 6:35, wanted at 6:30",
+  "pro.i21": "What does it prove about the new program?",
+  "pro.i21.why": "the milder weather helped too; a fair test compares days of the same cold",
+  "pro.i22": "Why write down the weather?",
+  "pro.i22.why": "only the program should differ between the two sides",
+  "pro.i23": "What would help more?",
+  "pro.i23.why": "long hours at a lower setting do the work",
+  "pro.i24": "What can a program do here?",
+  "pro.i24.why": "a program carries out a decision and does not make it",
+  "pro.i25": "Why does a higher setting only half help?",
+  "pro.i25.why": "the thermostat feels only the place where it hangs",
+  "pro.i26": "How can you check without staying at home?",
+  "pro.i26.why": "a test looks at the very hour that the line is about",
+  "pro.i27": "What do you do?",
+  "pro.i27.why": "the liquid is mercury; it is taken off by a grown-up and goes to a collection point",
+  "pro.i28": "What will it probably do?",
+  "pro.i28.why": "it learns from patterns, and here there is none",
+  "pro.i29": "What comes first?",
+  "pro.i29.why": "babies cool quickly; the hold lasts as long as the baby is ill",
+  "pro.i30": "What is the card good for?",
+  "pro.i30.why": "a plan that only one person knows breaks when that person is away"
+ },
+ "jobs": "find the error: read-the-program; counterexample: the smart thermostat, the family at home all day; new place: four-lines",
+ "left_out": {
+  "why a higher setting is not faster, and what saves in general": "in thermostat-and-hvac-control",
+  "the filter": "in hvac-filter-maintenance"
+ },
+ "sources": [
+  "https://www.energy.gov/sites/default/files/2022-08/energy-saver-guide-2022.pdf (opened for the sister topic: up to 10 percent a year for 7 to 10 F less for 8 hours a day; heat pumps are an exception)",
+  "https://www.energy.gov/energysaver/programmable-thermostats (summary only: the page did not load; it calls the idea that a furnace works harder after a setback a misconception)",
+  "https://www.trane.com/residential/en/resources/thermostat-hvac-myths/ (summary only: recovery is outweighed by the saving)",
+  "practice/SAFETY-FACTS.md: 55 degrees in an empty home, carbon monoxide",
+  "from memory: mercury in old round thermostats (EPA page opened for the sister topic)"
+ ]
+}

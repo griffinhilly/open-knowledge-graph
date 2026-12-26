@@ -1,0 +1,830 @@
+{
+ "topic": "writing-modes-overview",
+ "learner": "self",
+ "understand": {
+  "four": "four modes, a school scheme: narrative tells what happened; descriptive shows how something is; expository explains; persuasive wants you to think or do something",
+  "aim": "go by the main aim of the text, not by its subject and not by a single sentence",
+  "blend": "most real texts blend modes: a story describes, an argument tells a story",
+  "signs": "signs: steps in time; what one can see, hear, smell; how and why; should, better, reasons",
+  "history": "the scheme is from schoolbooks of the 19th century; many teachers find it too narrow; other lists have other names, for example argument in place of persuasion",
+  "use": "it helps you to ask before you write: what should the reader have at the end: a story, a picture, an understanding, a decision?"
+ },
+ "can": {
+  "aim": {
+   "claim": "recognize",
+   "does": "finds the main aim of a short text"
+  },
+  "change": {
+   "claim": "transfer",
+   "does": "finds the sentence that treats a subject in the mode that is asked for"
+  },
+  "four": {
+   "claim": "produce",
+   "does": "writes four short texts on one thing, one for each aim"
+  },
+  "blend": {
+   "claim": "explain",
+   "does": "marks the modes in a real text and says what each does for the main aim"
+  }
+ },
+ "errors": {
+  "tells": {
+   "looks": "sees a story",
+   "suggests": "there are people or a past tense",
+   "next": "does one event lead to the next?"
+  },
+  "shows": {
+   "looks": "sees a description",
+   "suggests": "there are details",
+   "next": "do the details make a picture, or do they serve something else?"
+  },
+  "explains": {
+   "looks": "sees an explanation",
+   "suggests": "it sounds factual",
+   "next": "would you understand how or why something works after it?"
+  },
+  "argues": {
+   "looks": "sees an attempt to persuade",
+   "suggests": "there is a judgment or a strong word",
+   "next": "does the text want you to think or do something?"
+  },
+  "another-mode": {
+   "looks": "chooses a sentence in another mode",
+   "suggests": "it is on the same subject",
+   "next": "what does the sentence do: tell, show, explain, urge?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-it-mainly-do",
+   "can": "aim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "aim",
+    "groups": {
+     "n": "It tells what happened (narrative)",
+     "d": "It shows how something is (descriptive)",
+     "e": "It explains (expository)",
+     "p": "It wants to win you over (persuasive)"
+    },
+    "items": [
+     {
+      "t": "The ferry left without us. We sat down on our bags, shared the last orange, and then heard a horn: it was coming back.",
+      "g": "n",
+      "w": "n1",
+      "e": {
+       "d": "shows",
+       "e": "explains",
+       "p": "argues"
+      }
+     },
+     {
+      "t": "The hall is long and low. Coats hang on both sides, and it smells of wax and wet dog.",
+      "g": "d",
+      "w": "d1",
+      "e": {
+       "n": "tells",
+       "e": "explains",
+       "p": "argues"
+      }
+     },
+     {
+      "t": "Bread rises because yeast makes gas. The dough traps the bubbles, and so it grows.",
+      "g": "e",
+      "w": "e1",
+      "e": {
+       "n": "tells",
+       "d": "shows",
+       "p": "argues"
+      }
+     },
+     {
+      "t": "The town should mend the old pool. It is used by three schools, and a new one costs ten times as much.",
+      "g": "p",
+      "w": "p1",
+      "e": {
+       "n": "tells",
+       "d": "shows",
+       "e": "explains"
+      }
+     },
+     {
+      "t": "Grandpa pushed the piano as far as the second step. There it stayed until my wedding.",
+      "g": "n",
+      "w": "n2",
+      "e": {
+       "d": "shows",
+       "e": "explains",
+       "p": "argues"
+      }
+     },
+     {
+      "t": "Her hands are brown and quick, with a scar like a small moon on the left thumb.",
+      "g": "d",
+      "w": "d2",
+      "e": {
+       "n": "tells",
+       "e": "explains",
+       "p": "argues"
+      }
+     },
+     {
+      "t": "A lock lifts a boat. The gates close, water flows in from above, and the boat rises with it.",
+      "g": "e",
+      "w": "e2",
+      "e": {
+       "n": "tells",
+       "d": "shows",
+       "p": "argues"
+      }
+     },
+     {
+      "t": "Take the stairs today. Your bus will wait, and the view from the third floor is free.",
+      "g": "p",
+      "w": "p2",
+      "e": {
+       "n": "tells",
+       "d": "shows",
+       "e": "explains"
+      }
+     },
+     {
+      "t": "Yusuf opened the letter, read it twice and ran out without his shoes.",
+      "g": "n",
+      "w": "n3",
+      "e": {
+       "d": "shows",
+       "e": "explains",
+       "p": "argues"
+      }
+     },
+     {
+      "t": "The market at six: blue tents, wet stones, a radio that nobody listens to.",
+      "g": "d",
+      "w": "d3",
+      "e": {
+       "n": "tells",
+       "e": "explains",
+       "p": "argues"
+      }
+     },
+     {
+      "t": "Leap years exist because a trip round the sun takes about a quarter of a day more than 365 days.",
+      "g": "e",
+      "w": "e3",
+      "e": {
+       "n": "tells",
+       "d": "shows",
+       "p": "argues"
+      }
+     },
+     {
+      "t": "Homework over the holidays helps nobody. Tired pupils forget it, and tired teachers have to read it.",
+      "g": "p",
+      "w": "p3",
+      "e": {
+       "n": "tells",
+       "d": "shows",
+       "e": "explains"
+      }
+     },
+     {
+      "t": "On Monday the hen vanished. On Tuesday we found six eggs in the mailbox.",
+      "g": "n",
+      "w": "n4",
+      "e": {
+       "d": "shows",
+       "e": "explains",
+       "p": "argues"
+      }
+     },
+     {
+      "t": "The old bus has nineteen seats, no two alike, and a bell that sounds like a spoon in a cup.",
+      "g": "d",
+      "w": "d4",
+      "e": {
+       "n": "tells",
+       "e": "explains",
+       "p": "argues"
+      }
+     },
+     {
+      "t": "There are three kinds of lever. They differ in where the turning point lies.",
+      "g": "e",
+      "w": "e4",
+      "e": {
+       "n": "tells",
+       "d": "shows",
+       "p": "argues"
+      }
+     },
+     {
+      "t": "Do not cut the lime tree. Nothing else on this square gives shade in August.",
+      "g": "p",
+      "w": "p4",
+      "e": {
+       "n": "tells",
+       "d": "shows",
+       "e": "explains"
+      }
+     },
+     {
+      "t": "She bet that the clock would stop at noon. At noon it did. Nobody has bet with her since.",
+      "g": "n",
+      "w": "n5",
+      "e": {
+       "d": "shows",
+       "e": "explains",
+       "p": "argues"
+      }
+     },
+     {
+      "t": "Behind the mill the water is black and still, and willow leaves turn on it like small boats.",
+      "g": "d",
+      "w": "d5",
+      "e": {
+       "n": "tells",
+       "e": "explains",
+       "p": "argues"
+      }
+     },
+     {
+      "t": "An echo is sound that comes back from a wall or a cliff. The farther away the wall, the later it comes.",
+      "g": "e",
+      "w": "e5",
+      "e": {
+       "n": "tells",
+       "d": "shows",
+       "p": "argues"
+      }
+     },
+     {
+      "t": "Of all board games, this one is the best for a rainy day: the rules fit on a card, and nobody is thrown out.",
+      "g": "p",
+      "w": "p5",
+      "e": {
+       "n": "tells",
+       "d": "shows",
+       "e": "explains"
+      }
+     },
+     {
+      "t": "The bread fell, the dog was faster, and we had soup without bread.",
+      "g": "n",
+      "w": "n6",
+      "e": {
+       "d": "shows",
+       "e": "explains",
+       "p": "argues"
+      }
+     },
+     {
+      "t": "His voice is dry and warm, like toast.",
+      "g": "d",
+      "w": "d6",
+      "e": {
+       "n": "tells",
+       "e": "explains",
+       "p": "argues"
+      }
+     },
+     {
+      "t": "To read a contour map, look at the lines: where they lie close together, the slope is steep.",
+      "g": "e",
+      "w": "e6",
+      "e": {
+       "n": "tells",
+       "d": "shows",
+       "p": "argues"
+      }
+     },
+     {
+      "t": "We need a night bus. Ask the nurse who walks home at two.",
+      "g": "p",
+      "w": "p6",
+      "e": {
+       "n": "tells",
+       "d": "shows",
+       "e": "explains"
+      }
+     },
+     {
+      "t": "First he lost the map. Then he lost the path. In the evening he found an inn.",
+      "g": "n",
+      "w": "n7",
+      "e": {
+       "d": "shows",
+       "e": "explains",
+       "p": "argues"
+      }
+     },
+     {
+      "t": "The attic has one round window. Dust hangs in its light above trunks, skis and a stuffed owl.",
+      "g": "d",
+      "w": "d7",
+      "e": {
+       "n": "tells",
+       "e": "explains",
+       "p": "argues"
+      }
+     },
+     {
+      "t": "Cats see well in dim light: a layer behind the eye sends the light through a second time.",
+      "g": "e",
+      "w": "e7",
+      "e": {
+       "n": "tells",
+       "d": "shows",
+       "p": "argues"
+      }
+     },
+     {
+      "t": "Vote for the blue plan: it keeps the garden and costs less than the red one.",
+      "g": "p",
+      "w": "p7",
+      "e": {
+       "n": "tells",
+       "d": "shows",
+       "e": "explains"
+      }
+     },
+     {
+      "t": "We dug for the treasure all summer. What we hit in August was the water pipe.",
+      "g": "n",
+      "w": "n8",
+      "e": {
+       "d": "shows",
+       "e": "explains",
+       "p": "argues"
+      }
+     },
+     {
+      "t": "The soup is orange, thick and so hot that the spoon steams; bits of lime float on top.",
+      "g": "d",
+      "w": "d8",
+      "e": {
+       "n": "tells",
+       "e": "explains",
+       "p": "argues"
+      }
+     },
+     {
+      "t": "A mortgage is a loan for a house. If it is not paid back, the bank may take the house.",
+      "g": "e",
+      "w": "e8",
+      "e": {
+       "n": "tells",
+       "d": "shows",
+       "p": "argues"
+      }
+     },
+     {
+      "t": "Read this book before you see the film, or you will miss the best joke.",
+      "g": "p",
+      "w": "p8",
+      "e": {
+       "n": "tells",
+       "d": "shows",
+       "e": "explains"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-subject-another-mode",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "change",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Subject: rain. Tell what happened.",
+      "a": "It rained for a week, and on the eighth day the cellar floated.",
+      "no": {
+       "Rain falls when drops in a cloud become too heavy.": "another-mode",
+       "The rain hung gray and fine over the roofs, the river and the empty street.": "another-mode"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Subject: rain. Explain.",
+      "a": "Rain falls when drops in a cloud become too heavy to float.",
+      "no": {
+       "Let us stop complaining about rain, for our gardens need it.": "another-mode",
+       "It rained, and we ran for the barn.": "another-mode"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Subject: a kitchen. Show how it is.",
+      "a": "Copper pans hang over a table white with flour.",
+      "no": {
+       "A kitchen should be the largest room in a house.": "another-mode",
+       "He walked into the kitchen, dropped the pan and woke the cat.": "another-mode"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Subject: a kitchen. Win the reader over.",
+      "a": "A kitchen should be the largest room, since everybody ends up there.",
+      "no": {
+       "The kitchen has two windows and a blue door.": "another-mode",
+       "We painted the kitchen, had a nap, and then the ceiling came down.": "another-mode"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Subject: bicycles. Explain.",
+      "a": "A low gear makes the pedals easier to turn, but you turn them more often.",
+      "no": {
+       "Everyone in town ought to own a bicycle, because it is cheap and quiet and quick.": "another-mode",
+       "My bicycle is green, with a bell like a frog.": "another-mode"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Subject: bicycles. Show how one is.",
+      "a": "My bicycle is green and scratched, with a bell like a frog.",
+      "no": {
+       "My bicycle was stolen in May and came back by itself in June.": "another-mode",
+       "Bicycles stay up partly because they can steer.": "another-mode"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Subject: a goat. Tell what happened.",
+      "a": "The goat ate the ticket, so we stayed another day.",
+      "no": {
+       "The goat has yellow eyes and one horn.": "another-mode",
+       "Goats have a stomach with four parts, so they can live on tough plants.": "another-mode"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Subject: a goat. Win the reader over.",
+      "a": "Get a goat: it mows the lawn and laughs at your jokes.",
+      "no": {
+       "Goats eat leaves, bark and grass.": "another-mode",
+       "The goat ate the ticket at the pier, so we stayed another day.": "another-mode"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Subject: silence. Show how it is.",
+      "a": "The silence in the snow is thick, as if the air wore wool.",
+      "no": {
+       "Fresh snow swallows sound in the many small gaps between its flakes.": "another-mode",
+       "We need one hour of silence a day.": "another-mode"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Subject: silence in snow. Explain.",
+      "a": "Fresh snow is quiet because sound gets lost in its many gaps.",
+      "no": {
+       "The silence was thick and white, as if the air itself wore wool.": "another-mode",
+       "It snowed, and suddenly nobody spoke.": "another-mode"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Subject: a train station. Show how it is.",
+      "a": "Pigeons walk under a glass roof that hums when a train comes in.",
+      "no": {
+       "He missed the train and met his old teacher.": "another-mode",
+       "The station must not be sold, because the whole valley depends on it.": "another-mode"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Subject: a train station. Tell what happened.",
+      "a": "He missed the train, sat down and met his old teacher.",
+      "no": {
+       "The station has nine tracks and a clock tower.": "another-mode",
+       "Stations are often built where two or more lines meet.": "another-mode"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Subject: soup. Explain.",
+      "a": "Soup cools faster in a wide bowl, since more of it touches the air.",
+      "no": {
+       "The soup smelled of smoke and lime.": "another-mode",
+       "Soup is the best food in the world, so cook a pot of it every day.": "another-mode"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Subject: soup. Win the reader over.",
+      "a": "Put soup on the school menu: it is cheap, warm and quick.",
+      "no": {
+       "Soup cools faster in a wide bowl.": "another-mode",
+       "The soup boiled over, the cook cried, and we all had bread.": "another-mode"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Subject: an old wall. Tell what happened.",
+      "a": "In March the wall fell, and behind it we found a door.",
+      "no": {
+       "The wall is crooked, warm and full of snails.": "another-mode",
+       "Old walls should be mended with lime and not be torn down.": "another-mode"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Subject: an old wall. Show how it is.",
+      "a": "The wall is crooked and warm, and snails sleep in its cracks.",
+      "no": {
+       "Walls crack when the ground below them sinks on one side only.": "another-mode",
+       "The wall fell in March.": "another-mode"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Subject: maps. Win the reader over.",
+      "a": "Carry a paper map: it never runs out of power.",
+      "no": {
+       "A map shows the land from above at a much smaller size.": "another-mode",
+       "The map was yellow and soft at the folds.": "another-mode"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Subject: maps. Explain.",
+      "a": "On a map, one step of your finger may stand for a day of walking.",
+      "no": {
+       "She unfolded the map on the hill, and the wind took it out of her hands.": "another-mode",
+       "The map was yellow and soft at the folds.": "another-mode"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Subject: a violin. Show how it sounds.",
+      "a": "Its low notes are dark and a little rough, like a voice in the morning.",
+      "no": {
+       "The string shakes the wood, and the wood shakes the air.": "another-mode",
+       "Every child should be lent a violin, since the best way to learn is to play.": "another-mode"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Subject: a violin. Explain.",
+      "a": "The string shakes the wood, and the wood shakes the air.",
+      "no": {
+       "The violin broke on the night of the great concert in Lima.": "another-mode",
+       "Its low notes are dark and a little rough.": "another-mode"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Subject: sleep. Win the reader over.",
+      "a": "Go to bed an hour earlier this week and see how the mornings feel.",
+      "no": {
+       "He slept through the storm and through the wedding.": "another-mode",
+       "Sleep comes in stages that repeat several times in the course of the night.": "another-mode"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Subject: sleep. Tell what happened.",
+      "a": "He slept through the storm, the fire bell and his own wedding.",
+      "no": {
+       "His sleep is deep, with a whistle at the end of each breath.": "another-mode",
+       "Sleep comes in stages that repeat during the night.": "another-mode"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Subject: a bridge. Explain.",
+      "a": "The arch hands the weight down to the banks on both sides.",
+      "no": {
+       "The bridge is narrow, green with moss, and shakes a little.": "another-mode",
+       "The bridge must be closed before winter, or somebody will fall.": "another-mode"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Subject: a bridge. Show how it is.",
+      "a": "The bridge is narrow, green with moss, and shakes at every step.",
+      "no": {
+       "The arch hands the weight down to the banks.": "another-mode",
+       "They built the bridge in one summer, and it stood.": "another-mode"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-thing-four-ways",
+   "can": "four",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a chair in your home"
+     },
+     {
+      "t": "a game that you know well"
+     },
+     {
+      "t": "the way to school or to a shop"
+     },
+     {
+      "t": "a meal that you know how to make"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "your thing: {t}",
+   "ask": "write two or three sentences that tell something that happened with it | then two or three that show how it is, without anything happening | then two or three that explain how or why it works | then two or three that want to win the reader over | which one was easiest? which one needed facts that you had to look up? | let somebody match the four texts to the four aims, or do it yourself tomorrow with the slips mixed",
+   "watch": [
+    {
+     "see": "something happens in your description",
+     "means": "texts slide into telling",
+     "next": "keep one still moment"
+    },
+    {
+     "see": "your explanation says only that it is great",
+     "means": "that is a judgment",
+     "next": "finish: it works because …"
+    },
+    {
+     "see": "two texts could be swapped",
+     "means": "the main aim is not clear yet",
+     "next": "write the aim on the back and cut what does not serve it"
+    },
+    {
+     "see": "you find the four boxes too narrow",
+     "means": "many teachers do, too",
+     "next": "name a text that fits none"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "color-the-blend",
+   "can": "blend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a review of a film or a game"
+     },
+     {
+      "t": "a recipe with an introduction"
+     },
+     {
+      "t": "a newspaper report with quotations"
+     },
+     {
+      "t": "a chapter from a history book"
+     }
+    ]
+   },
+   "materials": "a printed text or a copy, four colors",
+   "setup": "take {t}",
+   "ask": "what is the main aim of the whole? write it in one sentence | color: what tells, what shows, what explains, what wants to win you over | choose one patch in another color than the main one: what does it do for the main aim? | leave that patch out: what does the text lose? | is there a place where you cannot decide? write both readings | who might be glad to know that a “report” contains a patch that wants to win them over?",
+   "watch": [
+    {
+     "see": "you color word by word",
+     "means": "a mode is a matter of sentences and parts",
+     "next": "take whole sentences"
+    },
+    {
+     "see": "all is one color",
+     "means": "rare, but it happens in short texts",
+     "next": "look at the opening and at the end"
+    },
+    {
+     "see": "you call the text bad because it blends",
+     "means": "nearly all good texts do",
+     "next": "ask what the blend is for"
+    },
+    {
+     "see": "you and a friend color differently",
+     "means": "some sentences do two things",
+     "next": "keep both and give reasons"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the features of each kind in detail": "the pages on narrative, descriptive, expository and persuasive writing",
+  "texts with two equal aims": "not scored",
+  "poems, letters, lists": "the scheme does not cover all"
+ },
+ "sources": [
+  "https://writingcommons.org/?p=4998"
+ ],
+ "lines": {
+  "aim": "What does this short text mainly do?",
+  "aim.n": "one event leads to the next",
+  "aim.d": "details make a picture; nothing has to happen",
+  "aim.e": "you know afterward how or why something works",
+  "aim.p": "it takes a side and gives reasons or a call",
+  "aim.n1": "left, sat, heard: one event after the other",
+  "aim.d1": "things to see and to smell",
+  "aim.e1": "it says why bread rises",
+  "aim.p1": "“should,” with two reasons",
+  "aim.n2": "an event and what came of it",
+  "aim.d2": "details of how the hands look",
+  "aim.e2": "it says how a lock works",
+  "aim.p2": "it calls on you to do something",
+  "aim.n3": "three acts in a row",
+  "aim.d3": "a picture of a moment",
+  "aim.e3": "it says why there are leap years",
+  "aim.p3": "it takes a side and gives reasons",
+  "aim.n4": "two days, two events",
+  "aim.d4": "details of the bus",
+  "aim.e4": "it puts things in order",
+  "aim.p4": "a call with a reason",
+  "aim.n5": "a bet, an event, a result",
+  "aim.d5": "a picture of a place",
+  "aim.e5": "it says what an echo is",
+  "aim.p5": "a judgment with reasons",
+  "aim.n6": "one thing leads to the next",
+  "aim.d6": "it shows how the voice sounds",
+  "aim.e6": "it says how to read it",
+  "aim.p6": "a demand with a reason",
+  "aim.n7": "first, then, in the evening",
+  "aim.d7": "what one sees in the attic",
+  "aim.e7": "it says why",
+  "aim.p7": "it asks for your vote",
+  "aim.n8": "a search and its end",
+  "aim.d8": "how the soup looks and feels",
+  "aim.e8": "it says what the word means",
+  "aim.p8": "it wants you to do something",
+  "change.i1": "Which sentence does what is asked?",
+  "change.i1.why": "a week, then the eighth day: events",
+  "change.i2": "Which sentence does what is asked?",
+  "change.i2.why": "it says why rain falls",
+  "change.i3": "Which sentence does what is asked?",
+  "change.i3.why": "things to see; nothing has to happen",
+  "change.i4": "Which sentence does what is asked?",
+  "change.i4.why": "“should,” with a reason",
+  "change.i5": "Which sentence does what is asked?",
+  "change.i5.why": "it says how gears work",
+  "change.i6": "Which sentence does what is asked?",
+  "change.i6.why": "color, scratches, sound",
+  "change.i7": "Which sentence does what is asked?",
+  "change.i7.why": "an event and its result",
+  "change.i8": "Which sentence does what is asked?",
+  "change.i8.why": "a call with reasons, even if in fun",
+  "change.i9": "Which sentence does what is asked?",
+  "change.i9.why": "it lets you feel the silence",
+  "change.i10": "Which sentence does what is asked?",
+  "change.i10.why": "“because”: it gives the cause",
+  "change.i11": "Which sentence does what is asked?",
+  "change.i11.why": "what one sees and hears there",
+  "change.i12": "Which sentence does what is asked?",
+  "change.i12.why": "three events",
+  "change.i13": "Which sentence does what is asked?",
+  "change.i13.why": "it gives a cause",
+  "change.i14": "Which sentence does what is asked?",
+  "change.i14.why": "a demand with three reasons",
+  "change.i15": "Which sentence does what is asked?",
+  "change.i15.why": "an event and a find",
+  "change.i16": "Which sentence does what is asked?",
+  "change.i16.why": "shape, warmth, snails",
+  "change.i17": "Which sentence does what is asked?",
+  "change.i17.why": "advice with a reason",
+  "change.i18": "Which sentence does what is asked?",
+  "change.i18.why": "it says what scale means",
+  "change.i19": "Which sentence does what is asked?",
+  "change.i19.why": "it makes you hear it",
+  "change.i20": "Which sentence does what is asked?",
+  "change.i20.why": "it says how the sound gets out",
+  "change.i21": "Which sentence does what is asked?",
+  "change.i21.why": "it calls on the reader to do something",
+  "change.i22": "Which sentence does what is asked?",
+  "change.i22.why": "what happened, or rather passed him by",
+  "change.i23": "Which sentence does what is asked?",
+  "change.i23.why": "it says how the bridge holds",
+  "change.i24": "Which sentence does what is asked?",
+  "change.i24.why": "width, color, how it feels"
+ }
+}

@@ -1,0 +1,210 @@
+{
+ "title": "A modular type scale",
+ "intro": "You are learning to build a row of type sizes by multiplying. You also learn how that differs from adding, and when to leave the scale.",
+ "errors": {
+  "tests-one-step": {
+   "means": "The first two numbers may fit a rule.",
+   "next": "Check that the same holds for every step."
+  },
+  "misses-the-rule": {
+   "means": "The steps can look uneven at first sight.",
+   "next": "Write down the differences, then divide each size by the one before."
+  },
+  "adds-instead": {
+   "means": "It is natural to see steps as equal amounts.",
+   "next": "Divide each size by the one before it."
+  },
+  "wrong-number-of-steps": {
+   "means": "The base can easily get counted as a step.",
+   "next": "Write the row and put your finger on the base."
+  },
+  "wrong-direction": {
+   "means": "The two ends of a scale are easy to mix up.",
+   "next": "Ask whether the result should be larger or smaller."
+  },
+  "does-not-divide": {
+   "means": "Numbers can look right before they are checked.",
+   "next": "Divide each size by the one before it."
+  },
+  "ratio-as-magic": {
+   "means": "You may have read that a number brings harmony.",
+   "next": "Ask which reader said so."
+  },
+  "scale-as-law": {
+   "means": "A helper can start to feel like a law.",
+   "next": "Ask what the reader needs here."
+  }
+ },
+ "tasks": {
+  "one-step-up-one-step-down": {
+   "title": "Step up, step down",
+   "about": "This checks that you can work out sizes on a scale and judge claims about ratios."
+  },
+  "what-made-this-row": {
+   "title": "What made this row?",
+   "about": "This checks that you can tell multiplying from adding and from no rule."
+  },
+  "strips-that-grow": {
+   "title": "Strips that grow",
+   "materials": "paper, ruler, pencil, scissors",
+   "setup": "Your shortest strip: {b}.\nRow one: times {r}.\nRow two: plus {d}.",
+   "say": "Work out five lengths for each row. Cut five strips for each. Stand each row on one line, like stairs. Cover the numbers and look only at the last two strips of each row. Where is the step easier to see?\nFinish this aloud: “With adding, the steps look … at the top, because …” Then check your lengths. Times gives {t}. Plus gives {p}.",
+   "watch": [
+    {
+     "see": "If both rows look alike at the start:",
+     "means": "The first step is the same in both.",
+     "next": "Compare the last two strips, not the first two."
+    },
+    {
+     "see": "If you rounded a length at each step:",
+     "means": "Small errors pile up.",
+     "next": "Keep the full number and round only when you cut."
+    },
+    {
+     "see": "If you find one row prettier:",
+     "means": "That is taste, and it is allowed.",
+     "next": "Say also which row keeps its steps in proportion."
+    }
+   ],
+   "safety": "Scissors: cut at a table, away from your fingers."
+  },
+  "a-notice-on-four-sizes": {
+   "title": "A notice in four sizes",
+   "materials": "paper, pencil, ruler",
+   "setup": "Your notice: {n}.\nSmall text: 5 millimeters high.\nRatio: {r}.",
+   "say": "Work out four letter heights, going one step down or up from 5 millimeters until you have four. Beside each, write which line of the notice gets it, and why. Rule light lines at these heights and letter the notice by hand.\nHang it up and look from the other side of the room. Which two heights can you not tell apart? Change one height against the scale if that helps, and write down your reason.",
+   "watch": [
+    {
+     "see": "If every line got its own height:",
+     "means": "You used up the scale because it was there.",
+     "next": "Let lines with the same job share a height."
+    },
+    {
+     "see": "If the lowest step is too small to write:",
+     "means": "Dividing goes below what a hand or an eye can manage.",
+     "next": "Stop one step earlier."
+    },
+    {
+     "see": "If your changed height is off the scale:",
+     "means": "That is fine when the reason names the reader.",
+     "next": "Say the reason in one sentence."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "step.i1": "Which size comes next, one step up? Tap one. Then tap the check mark.",
+  "step.i1.why": "One step up is one multiplication: 17 × 1.5 = 25.5.",
+  "step.i2": "You go up one step from the base. Where do you land? Tap one. Then tap the check mark.",
+  "step.i2.why": "One step up is one multiplication: 15 × 1.25 = 18.75.",
+  "step.i3": "Which size comes next, one step up? Tap one. Then tap the check mark.",
+  "step.i3.why": "One step up is one multiplication: 14 × 1.2 = 16.8.",
+  "step.i4": "You go up one step from the base. Where do you land? Tap one. Then tap the check mark.",
+  "step.i4.why": "One step up is one multiplication: 11 × 1.5 = 16.5.",
+  "step.i5": "Which size comes next, one step up? Tap one. Then tap the check mark.",
+  "step.i5.why": "One step up is one multiplication: 13 × 1.4 = 18.2.",
+  "step.i6": "You go up one step from the base. Where do you land? Tap one. Then tap the check mark.",
+  "step.i6.why": "One step up is one multiplication: 18 × 1.25 = 22.5.",
+  "step.i7": "Which size comes next, one step up? Tap one. Then tap the check mark.",
+  "step.i7.why": "One step up is one multiplication: 22 × 1.2 = 26.4.",
+  "step.i8": "How large is the title? Tap one. Then tap the check mark.",
+  "step.i8.why": "Multiply twice: 10 × 1.5 = 15, and 15 × 1.5 = 22.5.",
+  "step.i9": "How large is the title? Tap one. Then tap the check mark.",
+  "step.i9.why": "Multiply twice: 9 × 1.5 = 13.5, and 13.5 × 1.5 = 20.25.",
+  "step.i10": "How large is the title? Tap one. Then tap the check mark.",
+  "step.i10.why": "Multiply twice: 20 × 1.25 = 25, and 25 × 1.25 = 31.25.",
+  "step.i11": "How large is the title? Tap one. Then tap the check mark.",
+  "step.i11.why": "Multiply twice: 15 × 1.2 = 18, and 18 × 1.2 = 21.6.",
+  "step.i12": "How large is the title? Tap one. Then tap the check mark.",
+  "step.i12.why": "Multiply twice: 10 × 1.4 = 14, and 14 × 1.4 = 19.6.",
+  "step.i13": "How large is the title? Tap one. Then tap the check mark.",
+  "step.i13.why": "Multiply twice: 9 × 2 = 18, and 18 × 2 = 36.",
+  "step.i14": "How large is the caption? Tap one. Then tap the check mark.",
+  "step.i14.why": "Going down means dividing: 20 ÷ 1.5 = 13.33, rounded.",
+  "step.i15": "How large is the caption? Tap one. Then tap the check mark.",
+  "step.i15.why": "Going down means dividing: 18 ÷ 1.25 = 14.4.",
+  "step.i16": "How large is the caption? Tap one. Then tap the check mark.",
+  "step.i16.why": "Going down means dividing: 30 ÷ 1.2 = 25.",
+  "step.i17": "How large is the caption? Tap one. Then tap the check mark.",
+  "step.i17.why": "Going down means dividing: 28 ÷ 1.4 = 20.",
+  "step.i18": "How large is the caption? Tap one. Then tap the check mark.",
+  "step.i18.why": "Going down means dividing: 33 ÷ 1.5 = 22.",
+  "step.i19": "Which ratio made this row? Tap one. Then tap the check mark.",
+  "step.i19.why": "18 ÷ 12 and 27 ÷ 18 both give 1.5.",
+  "step.i20": "Which ratio made this row? Tap one. Then tap the check mark.",
+  "step.i20.why": "40 ÷ 32 and 50 ÷ 40 both give 1.25.",
+  "step.i21": "Which ratio made this row? Tap one. Then tap the check mark.",
+  "step.i21.why": "35 ÷ 25 and 49 ÷ 35 both give 1.4.",
+  "step.i22": "Which ratio made this row? Tap one. Then tap the check mark.",
+  "step.i22.why": "36 ÷ 27 and 48 ÷ 36 both give four thirds, about 1.33.",
+  "step.i23": "One size is wrong. Which one? Tap one. Then tap the check mark.",
+  "step.i23.why": "With ratio 1.5 it should be 27; all the other sizes follow the rule.",
+  "step.i24": "One size is wrong. Which one? Tap one. Then tap the check mark.",
+  "step.i24.why": "With ratio 1.2 it should be 14.4; all the other sizes follow the rule.",
+  "step.i25": "One size is wrong. Which one? Tap one. Then tap the check mark.",
+  "step.i25.why": "With ratio 2 it should be 32; all the other sizes follow the rule.",
+  "step.i26": "One size is wrong. Which one? Tap one. Then tap the check mark.",
+  "step.i26.why": "With ratio 1.25 it should be 20; all the other sizes follow the rule.",
+  "step.i27": "What did Kim do? Tap one. Then tap the check mark.",
+  "step.i27.why": "16 + 1.5 is 17.5. A scale multiplies: 16 × 1.5 = 24.",
+  "step.i28": "Which one gives sizes that are hard to tell apart? Tap one. Then tap the check mark.",
+  "step.i28.why": "A goes 16, 17.6, 19.4; B goes 16, 25.6, 41. Small ratios give close neighbors.",
+  "step.i29": "What is wrong with this “so”? Tap one. Then tap the check mark.",
+  "step.i29.why": "The ratio decides how far the sizes lie apart. Whether the page works depends on much else, and readers can tell you.",
+  "step.i30": "What is a sensible step? Tap one. Then tap the check mark.",
+  "step.i30.why": "A scale is a list to choose from. You need not use every size on it.",
+  "step.i31": "What may you do? Tap one. Then tap the check mark.",
+  "step.i31.why": "You can use a lower step on a small screen and still stay on the scale.",
+  "step.i32": "Which row stays closer to the ratio? Tap one. Then tap the check mark.",
+  "step.i32.why": "Each rounding adds a small error, and the next multiplication carries it on.",
+  "step.i33": "What does the name prove about the page? Tap one. Then tap the check mark.",
+  "step.i33.why": "Tones and type sizes are different things. The name only tells you the number 1.5.",
+  "step.i34": "What would a shared scale change? Tap one. Then tap the check mark.",
+  "step.i34.why": "It makes the list of sizes short and common to all. Which size goes where is still a decision.",
+  "step.i35": "From 12 to 16 you see a difference. Why hardly from 60 to 64? Tap one. Then tap the check mark.",
+  "step.i35.why": "From 12 to 16 the size grows by a third, from 60 to 64 only by a fifteenth.",
+  "row": "How was this row of type sizes made? Tap one. Then tap the check mark.",
+  "row.t": "Each size divided by the one before gives the same number.",
+  "row.p": "Each size minus the one before gives the same amount.",
+  "row.n": "Neither the quotients nor the differences stay the same.",
+  "row.w1": "Divide neighbors: 12 ÷ 8 and 18 ÷ 12 give the same number, 1.5.",
+  "row.w2": "Divide neighbors: 24 ÷ 16 and 36 ÷ 24 give the same number, 1.5.",
+  "row.w3": "Divide neighbors: 16 ÷ 8 and 32 ÷ 16 give the same number, 2.",
+  "row.w4": "Divide neighbors: 20 ÷ 16 and 25 ÷ 20 give the same number, 1.25.",
+  "row.w5": "Divide neighbors: 40 ÷ 32 and 50 ÷ 40 give the same number, 1.25.",
+  "row.w6": "Divide neighbors: 11 ÷ 10 and 12.1 ÷ 11 give the same number, 1.1.",
+  "row.w7": "Divide neighbors: 22 ÷ 20 and 24.2 ÷ 22 give the same number, 1.1.",
+  "row.w8": "Divide neighbors: 12 ÷ 9 and 16 ÷ 12 give the same number, about 1.33.",
+  "row.w9": "Divide neighbors: 36 ÷ 27 and 48 ÷ 36 give the same number, about 1.33.",
+  "row.w10": "Divide neighbors: 30 ÷ 25 and 36 ÷ 30 give the same number, 1.2.",
+  "row.w11": "Divide neighbors: 60 ÷ 50 and 72 ÷ 60 give the same number, 1.2.",
+  "row.w12": "Divide neighbors: 14 ÷ 10 and 19.6 ÷ 14 give the same number, 1.4.",
+  "row.w13": "Divide neighbors: 35 ÷ 25 and 49 ÷ 35 give the same number, 1.4.",
+  "row.w14": "Each size is 4 more than the one before. Dividing gives 1.33, then 1.25.",
+  "row.w15": "Each size is 4 more than the one before. Dividing gives 1.4, then 1.29.",
+  "row.w16": "Each size is 8 more than the one before. Dividing gives 1.5, then 1.33.",
+  "row.w17": "Each size is 3 more than the one before. Dividing gives 1.33, then 1.25.",
+  "row.w18": "Each size is 7 more than the one before. Dividing gives 1.5, then 1.33.",
+  "row.w19": "Each size is 10 more than the one before. Dividing gives 1.5, then 1.33.",
+  "row.w20": "Each size is 2 more than the one before. Dividing gives 1.18, then 1.15.",
+  "row.w21": "Each size is 6 more than the one before. Dividing gives 1.33, then 1.25.",
+  "row.w22": "Each size is 8 more than the one before. Dividing gives 2, then 1.5.",
+  "row.w23": "Each size is 12 more than the one before. Dividing gives 2, then 1.5.",
+  "row.w24": "Each size is 1 more than the one before. Dividing gives 1.1, then 1.09.",
+  "row.w25": "Each size is 5 more than the one before. Dividing gives 1.2, then 1.17.",
+  "row.w26": "Each size is 4 more than the one before. Dividing gives 1.25, then 1.2.",
+  "row.w27": "The steps are 2, 7, 3. Dividing gives 1.17, 1.5, 1.14. Neither stays the same.",
+  "row.w28": "The steps are 5, 3, 9. Dividing gives 1.5, 1.2, 1.5. Neither stays the same.",
+  "row.w29": "The steps are 2, 6, 24. Dividing gives 1.13, 1.33, 2. Neither stays the same.",
+  "row.w30": "The steps are 4, 4, 8. Dividing gives 1.5, 1.33, 1.5. Neither stays the same.",
+  "row.w31": "The steps are 2, 8, 4. Dividing gives 1.14, 1.5, 1.17. Neither stays the same.",
+  "row.w32": "The steps are 3, 6, 3. Dividing gives 1.33, 1.5, 1.17. Neither stays the same.",
+  "row.w33": "The steps are 4, 10, 4. Dividing gives 1.25, 1.5, 1.13. Neither stays the same.",
+  "row.w34": "The steps are 10, 5, 25. Dividing gives 2, 1.25, 2. Neither stays the same.",
+  "row.w35": "The steps are 6, 4, 11. Dividing gives 1.5, 1.22, 1.5. Neither stays the same.",
+  "row.w36": "The steps are 1, 4, 16. Dividing gives 1.09, 1.33, 2. Neither stays the same.",
+  "row.w37": "The steps are 4, 12, 4. Dividing gives 1.2, 1.5, 1.11. Neither stays the same.",
+  "row.w38": "The steps are 3, 9, 3. Dividing gives 1.2, 1.5, 1.11. Neither stays the same.",
+  "row.w39": "The steps are 2, 10, 30. Dividing gives 1.11, 1.5, 2. Neither stays the same."
+ }
+}

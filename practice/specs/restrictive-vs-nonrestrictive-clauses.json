@@ -1,0 +1,806 @@
+{
+ "topic": "restrictive-vs-nonrestrictive-clauses",
+ "learner": "self",
+ "understand": {
+  "two": "restrictive: the clause tells which one is meant, no commas; nonrestrictive: the reader knows already, and the clause only adds, commas on both sides",
+  "facts": "often the words alone do not decide: my brother who lives in Quito; it depends on how many brothers there are; the writer has to know the facts",
+  "names": "after a full name or a thing of which there is one, a clause mostly adds: Lake Titicaca, which lies high up",
+  "always": "after anyone, no, the only, all, the first, a clause mostly picks out: anyone who is late",
+  "names2": "the same holds for a noun beside a noun: my friend Kojo; my oldest friend, Kojo,",
+  "test": "lift the clause out: is it still clear who is meant, and is the sentence still true?",
+  "that": "that is not used in clauses that only add; which without commas is good English, though many American school books ask for that"
+ },
+ "can": {
+  "need": {
+   "claim": "explain",
+   "does": "says whether a part picks out, only adds, or cannot be judged without more facts"
+  },
+  "infer": {
+   "claim": "transfer",
+   "does": "uses the commas to see which second sentence cannot stand beside the first"
+  },
+  "world": {
+   "claim": "produce",
+   "does": "writes for a bare sentence the world that wants commas and the world that wants none"
+  },
+  "contract": {
+   "claim": "transfer",
+   "does": "reads an agreement as two parties would and rewrites it"
+  }
+ },
+ "errors": {
+  "marks-off-what-is-needed": {
+   "looks": "sets off a part that picks out",
+   "suggests": "the sentence can be read without it, so it seems extra",
+   "next": "lift it out: is the sentence still true?"
+  },
+  "needs-what-is-extra": {
+   "looks": "takes an extra for a needed part",
+   "suggests": "it is interesting, so it seems important",
+   "next": "do you know who is meant before the clause begins?"
+  },
+  "needs-more-facts": {
+   "looks": "says that one has to know more, though the words decide",
+   "suggests": "may be careful",
+   "next": "can there be more than one of them?"
+  },
+  "decides-without-the-facts": {
+   "looks": "decides though the words leave it open",
+   "suggests": "one picture came first",
+   "next": "how many brothers, dogs, keys may there be? the sentence does not say"
+  },
+  "reads-over-the-commas": {
+   "looks": "reads a clause with commas as if it picked some out",
+   "suggests": "commas are small",
+   "next": "say “by the way” before the clause"
+  },
+  "overlooks-that-commas-are-missing": {
+   "looks": "reads a clause without commas as if it told of all",
+   "suggests": "the clause sounds like an extra",
+   "next": "say “only those” before the clause"
+  },
+  "adds-a-fact": {
+   "looks": "adds something that is not said",
+   "suggests": "it is likely",
+   "next": "which word says so?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "needed-extra-or-ask-first",
+   "can": "need",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "need",
+    "groups": {
+     "n": "It picks out: no commas",
+     "x": "It only adds: commas",
+     "e": "You must know more first"
+    },
+    "items": [
+     {
+      "t": "Anyone WHO ARRIVES AFTER NINE must ring the bell.",
+      "g": "n",
+      "w": "n1",
+      "e": {
+       "x": "marks-off-what-is-needed",
+       "e": "needs-more-facts"
+      }
+     },
+     {
+      "t": "The sun WHOSE LIGHT WARMS US will burn for a long time.",
+      "g": "x",
+      "w": "x1",
+      "e": {
+       "n": "needs-what-is-extra",
+       "e": "needs-more-facts"
+      }
+     },
+     {
+      "t": "My brother WHO LIVES IN QUITO is a potter.",
+      "g": "e",
+      "w": "e1",
+      "e": {
+       "n": "decides-without-the-facts",
+       "x": "decides-without-the-facts"
+      }
+     },
+     {
+      "t": "I have never met a cat THAT LIKED THE VET.",
+      "g": "n",
+      "w": "n2",
+      "e": {
+       "x": "marks-off-what-is-needed",
+       "e": "needs-more-facts"
+      }
+     },
+     {
+      "t": "Lake Titicaca WHICH LIES HIGH IN THE ANDES has islands made of reeds.",
+      "g": "x",
+      "w": "x2",
+      "e": {
+       "n": "needs-what-is-extra",
+       "e": "needs-more-facts"
+      }
+     },
+     {
+      "t": "The dog WHOSE TAIL IS WHITE did not bark.",
+      "g": "e",
+      "w": "e2",
+      "e": {
+       "n": "decides-without-the-facts",
+       "x": "decides-without-the-facts"
+      }
+     },
+     {
+      "t": "The only person WHO KNEW THE CODE was asleep.",
+      "g": "n",
+      "w": "n3",
+      "e": {
+       "x": "marks-off-what-is-needed",
+       "e": "needs-more-facts"
+      }
+     },
+     {
+      "t": "My left thumb WHICH I BROKE ONCE hurts in the cold.",
+      "g": "x",
+      "w": "x3",
+      "e": {
+       "n": "needs-what-is-extra",
+       "e": "needs-more-facts"
+      }
+     },
+     {
+      "t": "Her uncle WHOM SHE VISITED has a mill.",
+      "g": "e",
+      "w": "e3",
+      "e": {
+       "n": "decides-without-the-facts",
+       "x": "decides-without-the-facts"
+      }
+     },
+     {
+      "t": "Nobody WHO HAS SEEN THE PIT goes near it.",
+      "g": "n",
+      "w": "n4",
+      "e": {
+       "x": "marks-off-what-is-needed",
+       "e": "needs-more-facts"
+      }
+     },
+     {
+      "t": "Wangari Maathai WHO PLANTED TREES won a famous prize.",
+      "g": "x",
+      "w": "x4",
+      "e": {
+       "n": "needs-what-is-extra",
+       "e": "needs-more-facts"
+      }
+     },
+     {
+      "t": "The guests WHO CAME BY BOAT were wet.",
+      "g": "e",
+      "w": "e4",
+      "e": {
+       "n": "decides-without-the-facts",
+       "x": "decides-without-the-facts"
+      }
+     },
+     {
+      "t": "Every coin THAT HE FOUND went into the jar.",
+      "g": "n",
+      "w": "n5",
+      "e": {
+       "x": "marks-off-what-is-needed",
+       "e": "needs-more-facts"
+      }
+     },
+     {
+      "t": "The letter A WHICH COMES FIRST has many sounds.",
+      "g": "x",
+      "w": "x5",
+      "e": {
+       "n": "needs-what-is-extra",
+       "e": "needs-more-facts"
+      }
+     },
+     {
+      "t": "Our neighbor WHO PLAYS THE TUBA is moving out.",
+      "g": "e",
+      "w": "e5",
+      "e": {
+       "n": "decides-without-the-facts",
+       "x": "decides-without-the-facts"
+      }
+     },
+     {
+      "t": "He is the kind of man WHO TALKS TO PLANTS.",
+      "g": "n",
+      "w": "n6",
+      "e": {
+       "x": "marks-off-what-is-needed",
+       "e": "needs-more-facts"
+      }
+     },
+     {
+      "t": "Our planet WHOSE NAME IS EARTH is mostly covered by water.",
+      "g": "x",
+      "w": "x6",
+      "e": {
+       "n": "needs-what-is-extra",
+       "e": "needs-more-facts"
+      }
+     },
+     {
+      "t": "The cookies WHOSE EDGES WERE BURNED went to the hens.",
+      "g": "e",
+      "w": "e6",
+      "e": {
+       "n": "decides-without-the-facts",
+       "x": "decides-without-the-facts"
+      }
+     },
+     {
+      "t": "People WHO FEAR HEIGHTS should take the lower path.",
+      "g": "n",
+      "w": "n7",
+      "e": {
+       "x": "marks-off-what-is-needed",
+       "e": "needs-more-facts"
+      }
+     },
+     {
+      "t": "My nose WHOSE TIP IS CROOKED is always cold.",
+      "g": "x",
+      "w": "x7",
+      "e": {
+       "n": "needs-what-is-extra",
+       "e": "needs-more-facts"
+      }
+     },
+     {
+      "t": "The shed WHERE WE HID is gone.",
+      "g": "e",
+      "w": "e7",
+      "e": {
+       "n": "decides-without-the-facts",
+       "x": "decides-without-the-facts"
+      }
+     },
+     {
+      "t": "There is something THAT I FORGOT TO SAY.",
+      "g": "n",
+      "w": "n8",
+      "e": {
+       "x": "marks-off-what-is-needed",
+       "e": "needs-more-facts"
+      }
+     },
+     {
+      "t": "In 1969 WHEN PEOPLE FIRST WALKED ON THE MOON my aunt was nine.",
+      "g": "x",
+      "w": "x8",
+      "e": {
+       "n": "needs-what-is-extra",
+       "e": "needs-more-facts"
+      }
+     },
+     {
+      "t": "The teachers WHO WERE TIRED went home early.",
+      "g": "e",
+      "w": "e8",
+      "e": {
+       "n": "decides-without-the-facts",
+       "x": "decides-without-the-facts"
+      }
+     },
+     {
+      "t": "All THAT GLITTERED in the box was paper.",
+      "g": "n",
+      "w": "n9",
+      "e": {
+       "x": "marks-off-what-is-needed",
+       "e": "needs-more-facts"
+      }
+     },
+     {
+      "t": "Paris WHERE MY PEN PAL LIVES is far from here.",
+      "g": "x",
+      "w": "x9",
+      "e": {
+       "n": "needs-what-is-extra",
+       "e": "needs-more-facts"
+      }
+     },
+     {
+      "t": "His cousin WHO SURFS broke a toe.",
+      "g": "e",
+      "w": "e9",
+      "e": {
+       "n": "decides-without-the-facts",
+       "x": "decides-without-the-facts"
+      }
+     },
+     {
+      "t": "The first bird THAT SINGS in the morning is a robin.",
+      "g": "n",
+      "w": "n10",
+      "e": {
+       "x": "marks-off-what-is-needed",
+       "e": "needs-more-facts"
+      }
+     },
+     {
+      "t": "The human heart WHICH IS A MUSCLE never takes a day off.",
+      "g": "x",
+      "w": "x10",
+      "e": {
+       "n": "needs-what-is-extra",
+       "e": "needs-more-facts"
+      }
+     },
+     {
+      "t": "The rooms WHERE WE SLEPT were cold.",
+      "g": "e",
+      "w": "e10",
+      "e": {
+       "n": "decides-without-the-facts",
+       "x": "decides-without-the-facts"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "can-both-be-true",
+   "can": "infer",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "infer",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The cups, which were cracked, went into the trash.",
+      "a": "Some of these cups were not cracked.",
+      "no": {
+       "The trash bin is full of broken cups.": "adds-a-fact",
+       "We need new cups.": "reads-over-the-commas"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The cups that were cracked went into the trash. Some were whole.",
+      "a": "Every cup went into the trash.",
+      "no": {
+       "A few of the cups are still in the kitchen.": "overlooks-that-commas-are-missing",
+       "There was at least one crack.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "My sisters, who sing in a choir, called.",
+      "a": "One of my sisters has never sung in a choir.",
+      "no": {
+       "I have two sisters.": "adds-a-fact",
+       "My sisters have good voices.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Of my sisters, the one who sings in a choir called.",
+      "a": "I have only one sister.",
+      "no": {
+       "Another sister plays chess.": "overlooks-that-commas-are-missing",
+       "I got a call today.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The hikers, who had no water, turned back.",
+      "a": "One hiker had a full bottle.",
+      "no": {
+       "It was a hot day.": "adds-a-fact",
+       "None of these hikers reached the top.": "reads-over-the-commas"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Only the hikers who had no water turned back.",
+      "a": "All hikers turned back, and most had water.",
+      "no": {
+       "Some hikers went on.": "overlooks-that-commas-are-missing",
+       "Some of the hikers did have water with them.": "overlooks-that-commas-are-missing"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The keys, which hung by the door, are gone.",
+      "a": "Only some of these keys are gone.",
+      "no": {
+       "The hook by the door has no keys on it now.": "reads-over-the-commas",
+       "Somebody took the keys.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Her uncle, whom she has never met, sent a drum.",
+      "a": "She knows her uncle well.",
+      "no": {
+       "She has one uncle.": "reads-over-the-commas",
+       "She owns a drum now.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The songs, which he wrote at school, are short.",
+      "a": "He wrote one of these songs last week, at sixty.",
+      "no": {
+       "He went to school.": "adds-a-fact",
+       "None of the songs from his school days is long.": "reads-over-the-commas"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Of the songs, those that he wrote at school are short.",
+      "a": "He wrote no songs at school.",
+      "no": {
+       "His later songs may be long.": "overlooks-that-commas-are-missing",
+       "He wrote songs after school, too.": "overlooks-that-commas-are-missing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The mayor, who was in Oslo that day, did not sign.",
+      "a": "The mayor was in town that day.",
+      "no": {
+       "The paper has no signature from the mayor.": "adds-a-fact",
+       "The town has a mayor.": "reads-over-the-commas"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The trees, which are over a century old, will stay.",
+      "a": "One of the trees was planted last spring.",
+      "no": {
+       "None of these trees will be cut.": "reads-over-the-commas",
+       "They were there before the road.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Only trees that are over a century old will stay.",
+      "a": "A tree of ten years will stay.",
+      "no": {
+       "Some trees may be cut.": "overlooks-that-commas-are-missing",
+       "Old trees are protected here.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Players who are late sit out the first game. Yan was on time.",
+      "a": "By this rule Yan sits out.",
+      "no": {
+       "Yan plays in the first game.": "overlooks-that-commas-are-missing",
+       "Some of the players may be late.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The players, who were late, sat out the first game.",
+      "a": "Yan, one of the players, was on time.",
+      "no": {
+       "None of these players was in the first game.": "reads-over-the-commas",
+       "The bus had a flat tire.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "My bike, which has no bell, is blue.",
+      "a": "My bike has a loud bell.",
+      "no": {
+       "My bike is not red.": "adds-a-fact",
+       "I own one bike.": "reads-over-the-commas"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The one bike of mine that has no bell is blue.",
+      "a": "None of my bikes lacks a bell.",
+      "no": {
+       "Each of my other bikes has a bell.": "overlooks-that-commas-are-missing",
+       "I have more than one bike.": "overlooks-that-commas-are-missing"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The soup, which my aunt had made, was gone by noon.",
+      "a": "My uncle cooked the soup.",
+      "no": {
+       "People liked the soup.": "adds-a-fact",
+       "At one o’clock there was no soup.": "reads-over-the-commas"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Dr. Mbeki, who speaks Zulu, took my call.",
+      "a": "Dr. Mbeki does not know any Zulu.",
+      "no": {
+       "There is another doctor who speaks Zulu, too.": "adds-a-fact",
+       "I called a doctor.": "reads-over-the-commas"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The rooms that face the harbor are cold. The others are warm.",
+      "a": "All rooms face the harbor.",
+      "no": {
+       "Some rooms face the other way, away from the sea.": "overlooks-that-commas-are-missing",
+       "The harbor is windy.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The twins, who hate onions, ate the pizza.",
+      "a": "One twin loves onions.",
+      "no": {
+       "There may have been no onions on it.": "adds-a-fact",
+       "Both twins ate.": "reads-over-the-commas"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Books that are on the red list may not leave the library.",
+      "a": "A book on the red list may be taken home.",
+      "no": {
+       "Books that are not on the red list may be taken home.": "overlooks-that-commas-are-missing",
+       "The library has a red list.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The captain, a quiet man, said nothing.",
+      "a": "The captain was known for talking all day.",
+      "no": {
+       "The captain was silent.": "reads-over-the-commas",
+       "The crew talked all day long about the captain.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The first train, which leaves at five, is empty.",
+      "a": "The first train leaves at seven.",
+      "no": {
+       "Few people want to travel so early.": "adds-a-fact",
+       "A later train may be full.": "reads-over-the-commas"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-worlds-for-one-sentence",
+   "can": "world",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "“My cousin who raises snails won a prize.”",
+      "a": "one cousin: “My cousin, who raises snails, won a prize.”",
+      "b": "four cousins: “My cousin who raises snails won a prize.”"
+     },
+     {
+      "l": "“The lamps which were green were sold.”",
+      "a": "every lamp was green: “The lamps, which were green, were sold.”",
+      "b": "green ones and white ones: “The lamps which were green were sold.” (or “that were green”)"
+     },
+     {
+      "l": "“The actors who had colds whispered.”",
+      "a": "all had colds: “The actors, who had colds, whispered.”",
+      "b": "two of ten: “The actors who had colds whispered.”"
+     },
+     {
+      "l": "“The island where nobody lives has a school.”",
+      "a": "the story knows one island: “The island, where nobody lives, has a school.”",
+      "b": "one of many islands: “The island where nobody lives has a school.”"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a sentence with no commas: {l}",
+   "ask": "draw two small pictures: one world with one or with all, one world with several | write the sentence under each, with or without commas | compare: {a} and: {b} | read both aloud: some voices drop at the commas, others do not; what else could show it? | tell a friend why nobody could mark your first sentence right or wrong",
+   "watch": [
+    {
+     "see": "you put one comma",
+     "means": "then subject and verb are cut apart",
+     "next": "two or none; at the end of a sentence the period takes the place of the second"
+    },
+    {
+     "see": "both pictures look alike",
+     "means": "the number is missing",
+     "next": "draw all cousins, all lamps"
+    },
+    {
+     "see": "you say “with commas it is more correct”",
+     "means": "each fits its own world",
+     "next": "ask: how many are there?"
+    },
+    {
+     "see": "you use “that” between commas",
+     "means": "after a comma, “who” or “which” does this job",
+     "next": "change the word or take the commas out"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-costly-comma",
+   "can": "contract",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "“The tools, which belong to the club, must be returned.”",
+      "q": "you brought your own saw: must you hand it over?",
+      "f": "“Tools that belong to the club must be returned.”"
+     },
+     {
+      "l": "“Members who live nearby water the plants.”",
+      "q": "you live far away: is it your job?",
+      "f": "“Members who live nearby water the plants. The others have no duty.”"
+     },
+     {
+      "l": "“We pay the helpers, who work on Sunday, ten coins.”",
+      "q": "you worked on Saturday only: do you get coins?",
+      "f": "“We pay ten coins to every helper who works on Sunday.”"
+     },
+     {
+      "l": "“The rooms, which have no lock, may be used by all.”",
+      "q": "your room has a lock: may all walk in?",
+      "f": "“Rooms that have no lock may be used by all.”"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a line from an agreement between friends: {l}",
+   "ask": "who or what is meant, word for word? | a case: {q} | argue for one side, then for the other, only with the words on the paper | rewrite it so that both sides must read it alike; for example: {f} | explain what your repair does besides the commas",
+   "watch": [
+    {
+     "see": "you say: everybody knows what is meant",
+     "means": "then no agreement would need to be written",
+     "next": "play the one who wants to win"
+    },
+    {
+     "see": "your repair hangs on a comma alone",
+     "means": "a comma is easily lost in copying",
+     "next": "use “every … who” or “only those that”"
+    },
+    {
+     "see": "you change what the line grants",
+     "means": "a new agreement",
+     "next": "ask what both wanted at first"
+    },
+    {
+     "see": "both sides can still argue",
+     "means": "good find",
+     "next": "say it with a number or a list"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "one, two or no commas in a given case; which rule and what writers do": "relative-clauses",
+  "which pronoun fits": "relative-pronouns-and-relative-clauses"
+ },
+ "sources": [
+  "https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/relative-pronouns-relative-clauses",
+  "https://en.wikipedia.org/wiki/English_relative_clauses",
+  "https://grammarphobia.com/blog/2010/04/which-hunting.html"
+ ],
+ "lines": {
+  "need": "All commas are left out. What does the part in capitals do?",
+  "need.n": "without it the sentence says something else, or nobody knows who is meant",
+  "need.x": "who or what is meant is clear before the part begins",
+  "need.e": "one or several? the words do not tell, so both ways can be right",
+  "need.n1": "without it, everyone must ring",
+  "need.x1": "we have one sun",
+  "need.e1": "one brother: commas; more than one: none",
+  "need.n2": "without it, you have never met a cat",
+  "need.x2": "the name says which lake",
+  "need.e2": "one dog or several in the story?",
+  "need.n3": "“the only person” needs to be told in what",
+  "need.x3": "there is only one left thumb",
+  "need.e3": "has she one uncle or more?",
+  "need.n4": "without it, nobody at all goes near it",
+  "need.x4": "the name says who",
+  "need.e4": "all came by boat, or some",
+  "need.n5": "not every coin in the world",
+  "need.x5": "there is one letter A",
+  "need.e5": "which one, or the only one?",
+  "need.n6": "“the kind of man” says nothing yet",
+  "need.x6": "we have one",
+  "need.e6": "all of them were burned, or some",
+  "need.n7": "without it, all people should",
+  "need.x7": "one nose",
+  "need.e7": "one shed or several?",
+  "need.n8": "it is told what thing",
+  "need.x8": "the number says which year",
+  "need.e8": "all were tired, or some",
+  "need.n9": "only the shiny things are meant",
+  "need.x9": "the speaker means the one well-known city",
+  "need.e9": "has he one cousin or more?",
+  "need.n10": "first in what? the clause tells",
+  "need.x10": "it is about hearts in general, all of them",
+  "need.e10": "we slept in all of them, or in some",
+  "infer.i1": "Which sentence cannot be true if the first one is?",
+  "infer.i1.why": "the commas say it of all these cups",
+  "infer.i2": "Which sentence cannot be true if the first one is?",
+  "infer.i2.why": "only the cracked ones went",
+  "infer.i3": "Which sentence cannot be true if the first one is?",
+  "infer.i3.why": "The commas say it of all my sisters.",
+  "infer.i4": "Which sentence cannot be true if the first one is?",
+  "infer.i4.why": "the clause picks one out of several",
+  "infer.i5": "Which sentence cannot be true if the first one is?",
+  "infer.i5.why": "the commas say it of all hikers",
+  "infer.i6": "Which sentence cannot be true if the first one is?",
+  "infer.i6.why": "those with water did not turn back",
+  "infer.i7": "Which sentence cannot be true if the first one is?",
+  "infer.i7.why": "all the keys hung by the door, and all are gone",
+  "infer.i8": "Which sentence cannot be true if the first one is?",
+  "infer.i8.why": "an added clause is still a statement: it has to be true",
+  "infer.i9": "Which sentence cannot be true if the first one is?",
+  "infer.i9.why": "all of these songs come from his school days",
+  "infer.i10": "Which sentence cannot be true if the first one is?",
+  "infer.i10.why": "the clause picks out songs from his school days, so there must be some",
+  "infer.i11": "Which sentence cannot be true if the first one is?",
+  "infer.i11.why": "the added clause says where the mayor was",
+  "infer.i12": "Which sentence cannot be true if the first one is?",
+  "infer.i12.why": "the commas say it of all these trees",
+  "infer.i13": "Which sentence cannot be true if the first one is?",
+  "infer.i13.why": "the clause sets a condition; ten years are too few",
+  "infer.i14": "Which sentence cannot be true if the first one is?",
+  "infer.i14.why": "the rule touches only those who are late",
+  "infer.i15": "Which sentence cannot be true if the first one is?",
+  "infer.i15.why": "with commas, all were late",
+  "infer.i16": "Which sentence cannot be true if the first one is?",
+  "infer.i16.why": "the added clause is a statement, too",
+  "infer.i17": "Which sentence cannot be true if the first one is?",
+  "infer.i17.why": "the clause picks out one without a bell",
+  "infer.i18": "Which sentence cannot be true if the first one is?",
+  "infer.i18.why": "the clause says who cooked it",
+  "infer.i19": "Which sentence cannot be true if the first one is?",
+  "infer.i19.why": "lifting the clause out keeps the person, but the clause itself says something",
+  "infer.i20": "Which sentence cannot be true if the first one is?",
+  "infer.i20.why": "there are others, so not all face the harbor",
+  "infer.i21": "Which sentence cannot be true if the first one is?",
+  "infer.i21.why": "the clause says it of both",
+  "infer.i22": "Which sentence cannot be true if the first one is?",
+  "infer.i22.why": "the clause picks out exactly these books",
+  "infer.i23": "Which sentence cannot be true if the first one is?",
+  "infer.i23.why": "a noun between commas adds a statement just as a clause does",
+  "infer.i24": "Which sentence cannot be true if the first one is?",
+  "infer.i24.why": "the clause gives the time of the first train"
+ }
+}

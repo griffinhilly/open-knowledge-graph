@@ -1,0 +1,181 @@
+{
+ "title": "Who does “she” mean?",
+ "intro": "You are learning to spot a pronoun that could point to two, and to mend it.",
+ "errors": {
+  "sees-one-only": {
+   "means": "You found one fitting word where two fit. The first guess can hide the second.",
+   "next": "Try each name in the place of the pronoun."
+  },
+  "sees-two-where-sense-decides": {
+   "means": "You found two where the sense leaves one. You may be going by the form alone.",
+   "next": "Put each name in and see which sentence is absurd."
+  },
+  "misses-that-nothing-is-named": {
+   "means": "You took a word that is only near. The idea is there, but not the noun.",
+   "next": "Point to the very word that the pronoun means."
+  },
+  "overlooks-the-named-one": {
+   "means": "You missed the word that is there. It stands further back or comes later.",
+   "next": "Read the whole text for a noun of the right number."
+  },
+  "names-the-other": {
+   "means": "This sentence is clear, but it is about the other person.",
+   "next": "Compare it with the note and ask who it is."
+  },
+  "still-two": {
+   "means": "This sentence is still open. You know the note, so it can seem clear.",
+   "next": "Cover the note and try both names."
+  }
+ },
+ "tasks": {
+  "how-many-fit": {
+   "title": "How many fit?",
+   "about": "This checks that you can count the people or things a pronoun can point to."
+  },
+  "mend-it-as-meant": {
+   "title": "Mend it as meant",
+   "about": "This checks that you can choose the repair that says what the writer means."
+  },
+  "orders-to-a-robot": {
+   "title": "Orders to a robot",
+   "materials": "the things named, or paper cutouts; paper, pencil",
+   "setup": "Orders for a robot:\n{o}",
+   "say": "Play the robot. Do it once in a wrong way that the words allow. Which pronoun let you? Was it {q} Rewrite the orders so that nothing can go wrong. Put pronouns back where only one thing fits. Is it still safe? Write four orders of your own with one trap. A partner plays the robot. Alone, draw what the robot does.",
+   "safety": "Use empty cups that do not break, or paper.",
+   "watch": [
+    {
+     "see": "If you replace each “it” with a noun:",
+     "means": "That is safe, but heavy.",
+     "next": "Take back the ones where only one thing is left."
+    },
+    {
+     "see": "If you see no wrong way:",
+     "means": "You know what is meant.",
+     "next": "Look only at the words before “it.”"
+    },
+    {
+     "see": "If your robot does something the words forbid:",
+     "means": "Then it is a mistake, not a trap.",
+     "next": "Read the order once more, word by word."
+    },
+    {
+     "see": "If your repair names a new thing, such as “the pair”:",
+     "means": "That is good when both are meant.",
+     "next": "Keep the new name."
+    }
+   ]
+  },
+  "three-people-one-pronoun": {
+   "title": "Three people, one pronoun",
+   "materials": "paper, pencil",
+   "setup": "People: {p}.\nWhat happens: {e}.",
+   "say": "Write eight sentences, and use names as seldom as you can. Give the page to a partner, or put it away for a day. At each pronoun, write above it the name that a stranger would choose. Where two names are possible, choose a repair: the name, exact words or another order. Count how many pronouns could stay.",
+   "watch": [
+    {
+     "see": "If a name stands in every line:",
+     "means": "It is clear, but it sounds like a list.",
+     "next": "Let the pronoun stand while one person acts."
+    },
+    {
+     "see": "If you use “the tall one” or “the other one”:",
+     "means": "That is fine if the reader has seen them.",
+     "next": "Say it once before you use it."
+    },
+    {
+     "see": "If your partner chose another name:",
+     "means": "The words allowed it.",
+     "next": "Thank your partner and mend that place."
+    },
+    {
+     "see": "If each repair is a repeated name:",
+     "means": "That is one way of several.",
+     "next": "Try quotation marks once."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "fit": "How many people or things in the text can the word in capital letters mean? Tap one. Then tap the check mark.",
+  "fit.o": "The form and the sense leave one.",
+  "fit.t": "Put in either name, and both sentences make sense.",
+  "fit.n": "You can guess what is meant, but the word is not there.",
+  "fit.o1": "Only “her sons” is plural.",
+  "fit.t1": "Clara or Ines may have won.",
+  "fit.n1": "No people are named, only a station.",
+  "fit.o2": "The cups would need “they,” so only the tray fits.",
+  "fit.t2": "Bruno or his uncle may have been there.",
+  "fit.n2": "Drumming is not in the text. A drummer is a person.",
+  "fit.o3": "Only the boat can be given back here.",
+  "fit.t3": "The vase or the mirror may have cracked.",
+  "fit.n3": "Nobody is named. “They” means people here.",
+  "fit.o4": "The brothers are plural, and Dad is one.",
+  "fit.t4": "Either the hens or the geese may be noisy.",
+  "fit.n4": "An orchestra is named, but no man.",
+  "fit.o5": "The twins are the only group.",
+  "fit.t5": "It may be the lid or the jar.",
+  "fit.n5": "Nobody but “we” is named.",
+  "fit.o6": "The pronoun points to a name that comes later: Ines.",
+  "fit.t6": "Either of the two men may have left.",
+  "fit.n6": "A radio is named, but no speaker.",
+  "fit.o7": "A sofa does not tick.",
+  "fit.t7": "Either the players or the judges may have given in.",
+  "fit.n7": "Fish as a thing are not named, only the action.",
+  "fit.o8": "The guides are plural.",
+  "fit.t8": "It may be the cake alone, or the plate with it.",
+  "fit.n8": "No cooks are named.",
+  "fit.o9": "Bread does not run down a stove.",
+  "fit.t9": "Lucia or her mother may have made the tea.",
+  "fit.n9": "An office is named, but no man.",
+  "fit.o10": "A van would be “it,” so “they” are the neighbors.",
+  "fit.t10": "The museum or the painting may have been damaged.",
+  "fit.n10": "Swimming is not named, only a swimmer.",
+  "mend.i1": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "mend.i1.why": "The exact words settle it: “you” is Ines.",
+  "mend.i2": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "mend.i2.why": "The trip stands beside Bruno, the subject.",
+  "mend.i3": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "mend.i3.why": "One short clause does it, and no pronoun is needed.",
+  "mend.i4": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "mend.i4.why": "The noun comes back, and that is no fault.",
+  "mend.i5": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "mend.i5.why": "The phrase “before leaving” belongs to the subject.",
+  "mend.i6": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "mend.i6.why": "The adjective stands before the right noun.",
+  "mend.i7": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "mend.i7.why": "The mother is the subject of “made.”",
+  "mend.i8": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "mend.i8.why": "The noun stands where the pronoun was.",
+  "mend.i9": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "mend.i9.why": "The coach is the subject of “laughed.”",
+  "mend.i10": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "mend.i10.why": "One word before the noun does it.",
+  "mend.i11": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "mend.i11.why": "The name comes back.",
+  "mend.i12": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "mend.i12.why": "The adjective stands before “waiter.”",
+  "mend.i13": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "mend.i13.why": "“Grandma’s” names the owner, and “her” has only Grandma to point to.",
+  "mend.i14": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "mend.i14.why": "A new noun names both together.",
+  "mend.i15": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "mend.i15.why": "The exact words settle it, since any pronoun can meet a rival.",
+  "mend.i16": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "mend.i16.why": "The truck is the subject of “stopped.”",
+  "mend.i17": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "mend.i17.why": "“Your” points to the one spoken to.",
+  "mend.i18": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "mend.i18.why": "The noun is named, and nobody has to guess.",
+  "mend.i19": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "mend.i19.why": "The noun stands in the second part.",
+  "mend.i20": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "mend.i20.why": "“Clean the clock” names it, and the picture cannot hang above itself.",
+  "mend.i21": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "mend.i21.why": "Nadia is the subject of “may keep.”",
+  "mend.i22": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "mend.i22.why": "The baker is the subject of “smiled,” and “him” cannot be the mayor.",
+  "mend.i23": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "mend.i23.why": "The word “him” after “Jiho lent” cannot be Jiho.",
+  "mend.i24": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "mend.i24.why": "The cat is the subject, and “it” in the clause cannot be the dog."
+ }
+}

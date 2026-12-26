@@ -1,0 +1,268 @@
+{
+ "title": "Keeping doors open",
+ "intro": "You are learning what it costs to stay free to change a plan, and when a longer tie is the better choice.",
+ "errors": {
+  "dooropenortied-as-o": {
+   "means": "You may be looking at the price, not at a later change.",
+   "next": "Could the person still do otherwise in three months?"
+  },
+  "dooropenortied-as-t": {
+   "means": "You may see a tie where leaving is easy.",
+   "next": "What happens if the person wants out in month three?"
+  },
+  "dooropenortied-as-n": {
+   "means": "You may have missed that something lasts, a promise or a way out later.",
+   "next": "Is anything still owed or promised tomorrow?"
+  },
+  "pays-only-while-used": {
+   "means": "You may think that paying stops when the use stops.",
+   "next": "Does the contract stop too?"
+  },
+  "forgets-the-fee": {
+   "means": "You may have left out the fee.",
+   "next": "What does leaving cost?"
+  },
+  "fee-only": {
+   "means": "You may have given the fee alone.",
+   "next": "The months in use cost, too."
+  },
+  "sees-the-low-price": {
+   "means": "You may have looked at the price for one month only.",
+   "next": "How many months must be paid?"
+  },
+  "adds-the-used-months": {
+   "means": "You may have added the months of use once more.",
+   "next": "The months of use are part of the contract."
+  },
+  "one-month-off": {
+   "means": "You may have counted one month too many or too few.",
+   "next": "Check with ten months first."
+  },
+  "takes-the-fee-off": {
+   "means": "You may have taken the fee off.",
+   "next": "Leaving costs something on top."
+  },
+  "fee-every-month": {
+   "means": "You may have counted the fee each time.",
+   "next": "The fee comes once."
+  },
+  "compares-used-months": {
+   "means": "You may have compared both for the months of use only.",
+   "next": "The long one has to be paid for 12 months."
+  },
+  "gives-a-full-year": {
+   "means": "You may have compared both for a full year.",
+   "next": "The short one ends when it is no longer needed."
+  },
+  "gives-one-price": {
+   "means": "You may have given what one of the two costs.",
+   "next": "Now compare it with the other one."
+  },
+  "fee-twice": {
+   "means": "You may have counted the fee twice.",
+   "next": "The fee comes once."
+  },
+  "tied-is-always-best": {
+   "means": "You may take the cheaper long deal as always better.",
+   "next": "What if the plan changes in month three?"
+  },
+  "sees-no-exit": {
+   "means": "You may think that a tie can never be ended.",
+   "next": "What does the contract say about leaving?"
+  },
+  "all-is-free": {
+   "means": "You may think that open doors cost nothing.",
+   "next": "What is paid for being able to change?"
+  },
+  "open-is-always-best": {
+   "means": "You may take the flexible way as always better.",
+   "next": "How likely is a change, and what does it cost?"
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again. What follows from it?"
+  }
+ },
+ "tasks": {
+  "door-open-or-tied": {
+   "title": "Open or tied?",
+   "about": "This checks that you can tell what keeps a later change easy and what ties."
+  },
+  "tied-or-free-what-does-it-cost": {
+   "title": "What does it cost?",
+   "about": "This checks that you can work out fees, fixed months and the gap between two offers."
+  },
+  "what-is-the-open-door-worth": {
+   "title": "What is the open door worth?",
+   "about": "This checks that you can weigh a lower price against being able to change."
+  },
+  "read-the-exit": {
+   "title": "Read the exit",
+   "materials": "Paper and pencil.",
+   "setup": "Two invented offers for:\n{p}",
+   "say": "1. For each, write the price, how long it runs and what leaving costs.\n2. Work out both for this time:\n{a}\n3. Work out both for this time:\n{b}\n4. Draw a line with the two times at its ends.\n5. Mark where you would change your choice.\n6. Write a sentence for somebody sure to stay, and one for somebody not sure.",
+   "watch": [
+    {
+     "see": "If the same offer wins in both times:",
+     "means": "That can be.",
+     "next": "Make the time shorter until the other one wins."
+    },
+    {
+     "see": "If you forgot the fee for leaving:",
+     "means": "It is easy to miss.",
+     "next": "Read the offer again and look for the word “early”."
+    },
+    {
+     "see": "If you wrote that the open offer is always better:",
+     "means": "For a firm plan it may only cost more.",
+     "next": "Write when its extra price is wasted."
+    },
+    {
+     "see": "If you wrote which offer is right for everybody:",
+     "means": "It depends on how sure the plan is.",
+     "next": "Start the sentence with “If”."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home.",
+   "values": {
+    "a room. A: 400 a month, 12 months fixed. B: 460 a month, may be left any month": "A room.\nA: 400 a month, 12 months fixed.\nB: 460 a month, may be left any month.",
+    "4 months": "4 months.",
+    "12 months": "12 months.",
+    "a music studio. A: 30 a month, 24 months, leaving early costs 100. B: 45 a month, no fixed end": "A music studio.\nA: 30 a month, 24 months, leaving early costs 100.\nB: 45 a month, no fixed end.",
+    "6 months": "6 months.",
+    "24 months": "24 months.",
+    "a bicycle. A: buy for 240, sell later for about 150. B: rent for 20 a month": "A bicycle.\nA: buy for 240, sell later for about 150.\nB: rent for 20 a month.",
+    "3 months": "3 months.",
+    "10 months": "10 months.",
+    "internet. A: 35 a month for a year, leaving early costs 90. B: 50 a month, ends any time": "Internet.\nA: 35 a month for a year, leaving early costs 90.\nB: 50 a month, ends any time.",
+    "5 months": "5 months."
+   }
+  }
+ },
+ "lines": {
+  "dooropenortied": "An invented person may want to change plans in a year. What does this do? Tap one. Then tap the check mark.",
+  "dooropenortied.o": "A later change stays cheap or easy with it.",
+  "dooropenortied.t": "Leaving early costs money or breaks a promise.",
+  "dooropenortied.n": "It is settled the same day and leaves nothing behind.",
+  "tiedorfreewhat.i1": "What does Wen pay in all? Tap one. Then tap the check mark.",
+  "tiedorfreewhat.i1.why": "24 times 10 is 240. The contract runs on, also after it is no longer used.",
+  "tiedorfreewhat.i2": "What did it cost in all? Tap one. Then tap the check mark.",
+  "tiedorfreewhat.i2.why": "5 times 25 is 125.\n125 plus 160 is 285.",
+  "tiedorfreewhat.i3": "How far apart are the two in cost? Tap one. Then tap the check mark.",
+  "tiedorfreewhat.i3.why": "5 times 45 is 225. 12 times 40 is 480. The two are 255 apart.",
+  "tiedorfreewhat.i4": "What is the whole cost? Tap one. Then tap the check mark.",
+  "tiedorfreewhat.i4.why": "12 times 30 is 360. The contract runs on, also after it is no longer used.",
+  "tiedorfreewhat.i5": "How much was paid? Tap one. Then tap the check mark.",
+  "tiedorfreewhat.i5.why": "5 times 65 is 325.\n325 plus 60 is 385.",
+  "tiedorfreewhat.i6": "By how many dollars do the two differ? Tap one. Then tap the check mark.",
+  "tiedorfreewhat.i6.why": "8 times 65 is 520. 12 times 45 is 540. The two are 20 apart.",
+  "tiedorfreewhat.i7": "How much will have been paid at the end? Tap one. Then tap the check mark.",
+  "tiedorfreewhat.i7.why": "12 times 25 is 300. The contract runs on, also after it is no longer used.",
+  "tiedorfreewhat.i8": "What is the sum of all payments? Tap one. Then tap the check mark.",
+  "tiedorfreewhat.i8.why": "3 times 65 is 195.\n195 plus 120 is 315.",
+  "tiedorfreewhat.i9": "What is the difference in all? Tap one. Then tap the check mark.",
+  "tiedorfreewhat.i9.why": "2 times 35 is 70. 12 times 15 is 180. The two are 110 apart.",
+  "tiedorfreewhat.i10": "What does Goran pay in all? Tap one. Then tap the check mark.",
+  "tiedorfreewhat.i10.why": "12 times 25 is 300. The contract runs on, also after it is no longer used.",
+  "tiedorfreewhat.i11": "What did it cost in all? Tap one. Then tap the check mark.",
+  "tiedorfreewhat.i11.why": "5 times 50 is 250.\n250 plus 60 is 310.",
+  "tiedorfreewhat.i12": "How far apart are the two in cost? Tap one. Then tap the check mark.",
+  "tiedorfreewhat.i12.why": "5 times 50 is 250. 12 times 35 is 420. The two are 170 apart.",
+  "tiedorfreewhat.i13": "What is the whole cost? Tap one. Then tap the check mark.",
+  "tiedorfreewhat.i13.why": "24 times 35 is 840. The contract runs on, also after it is no longer used.",
+  "tiedorfreewhat.i14": "How much was paid? Tap one. Then tap the check mark.",
+  "tiedorfreewhat.i14.why": "7 times 20 is 140.\n140 plus 40 is 180.",
+  "tiedorfreewhat.i15": "By how many dollars do the two differ? Tap one. Then tap the check mark.",
+  "tiedorfreewhat.i15.why": "7 times 35 is 245. 12 times 30 is 360. The two are 115 apart.",
+  "tiedorfreewhat.i16": "How much will have been paid at the end? Tap one. Then tap the check mark.",
+  "tiedorfreewhat.i16.why": "24 times 35 is 840. The contract runs on, also after it is no longer used.",
+  "tiedorfreewhat.i17": "What is the sum of all payments? Tap one. Then tap the check mark.",
+  "tiedorfreewhat.i17.why": "7 times 40 is 280.\n280 plus 160 is 440.",
+  "tiedorfreewhat.i18": "What is the difference in all? Tap one. Then tap the check mark.",
+  "tiedorfreewhat.i18.why": "5 times 55 is 275. 12 times 40 is 480. The two are 205 apart.",
+  "tiedorfreewhat.i19": "What does Leo pay in all? Tap one. Then tap the check mark.",
+  "tiedorfreewhat.i19.why": "12 times 15 is 180. The contract runs on, also after it is no longer used.",
+  "tiedorfreewhat.i20": "What did it cost in all? Tap one. Then tap the check mark.",
+  "tiedorfreewhat.i20.why": "3 times 30 is 90.\n90 plus 100 is 190.",
+  "tiedorfreewhat.i21": "How far apart are the two in cost? Tap one. Then tap the check mark.",
+  "tiedorfreewhat.i21.why": "4 times 35 is 140. 12 times 30 is 360. The two are 220 apart.",
+  "tiedorfreewhat.i22": "What is the whole cost? Tap one. Then tap the check mark.",
+  "tiedorfreewhat.i22.why": "24 times 15 is 360. The contract runs on, also after it is no longer used.",
+  "tiedorfreewhat.i23": "How much was paid? Tap one. Then tap the check mark.",
+  "tiedorfreewhat.i23.why": "5 times 60 is 300.\n300 plus 180 is 480.",
+  "tiedorfreewhat.i24": "By how many dollars do the two differ? Tap one. Then tap the check mark.",
+  "tiedorfreewhat.i24.why": "2 times 25 is 50. 12 times 15 is 180. The two are 130 apart.",
+  "tiedorfreewhat.i25": "How much will have been paid at the end? Tap one. Then tap the check mark.",
+  "tiedorfreewhat.i25.why": "24 times 35 is 840. The contract runs on, also after it is no longer used.",
+  "tiedorfreewhat.i26": "What is the sum of all payments? Tap one. Then tap the check mark.",
+  "tiedorfreewhat.i26.why": "7 times 40 is 280.\n280 plus 100 is 380.",
+  "tiedorfreewhat.i27": "What is the difference in all? Tap one. Then tap the check mark.",
+  "tiedorfreewhat.i27.why": "6 times 55 is 330. 12 times 35 is 420. The two are 90 apart.",
+  "tiedorfreewhat.i28": "What does Zoe pay in all? Tap one. Then tap the check mark.",
+  "tiedorfreewhat.i28.why": "24 times 40 is 960. The contract runs on, also after it is no longer used.",
+  "tiedorfreewhat.i29": "What did it cost in all? Tap one. Then tap the check mark.",
+  "tiedorfreewhat.i29.why": "7 times 25 is 175.\n175 plus 180 is 355.",
+  "tiedorfreewhat.i30": "How far apart are the two in cost? Tap one. Then tap the check mark.",
+  "tiedorfreewhat.i30.why": "2 times 65 is 130. 12 times 45 is 540. The two are 410 apart.",
+  "tiedorfreewhat.i31": "What is the whole cost? Tap one. Then tap the check mark.",
+  "tiedorfreewhat.i31.why": "12 times 40 is 480. The contract runs on, also after it is no longer used.",
+  "tiedorfreewhat.i32": "How much was paid? Tap one. Then tap the check mark.",
+  "tiedorfreewhat.i32.why": "4 times 50 is 200.\n200 plus 160 is 360.",
+  "tiedorfreewhat.i33": "By how many dollars do the two differ? Tap one. Then tap the check mark.",
+  "tiedorfreewhat.i33.why": "7 times 35 is 245. 12 times 20 is 240. The two are 5 apart.",
+  "tiedorfreewhat.i34": "How much will have been paid at the end? Tap one. Then tap the check mark.",
+  "tiedorfreewhat.i34.why": "12 times 40 is 480. The contract runs on, also after it is no longer used.",
+  "tiedorfreewhat.i35": "What is the sum of all payments? Tap one. Then tap the check mark.",
+  "tiedorfreewhat.i35.why": "8 times 40 is 320.\n320 plus 140 is 460.",
+  "tiedorfreewhat.i36": "What is the difference in all? Tap one. Then tap the check mark.",
+  "tiedorfreewhat.i36.why": "7 times 60 is 420. 12 times 45 is 540. The two are 120 apart.",
+  "whatistheopend.i1": "What speaks for the long lease? Tap one. Then tap the check mark.",
+  "whatistheopend.i1.why": "Being tied costs little when nothing is likely to change.",
+  "whatistheopend.i2": "What weighs more here? Tap one. Then tap the check mark.",
+  "whatistheopend.i2.why": "If she moves, 200 are lost to save 60.",
+  "whatistheopend.i3": "Who can take it more easily? Tap one. Then tap the check mark.",
+  "whatistheopend.i3.why": "Two months cost 3,800 for one and 2,400 for the other.",
+  "whatistheopend.i4": "What is wrong with this? Tap one. Then tap the check mark.",
+  "whatistheopend.i4.why": "Whoever stays for many years may not need the open door.",
+  "whatistheopend.i5": "What is paid for the open door? Tap one. Then tap the check mark.",
+  "whatistheopend.i5.why": "Flexibility often costs a little each month.",
+  "whatistheopend.i6": "What are the 15 for? Tap one. Then tap the check mark.",
+  "whatistheopend.i6.why": "95 less 80 is 15.",
+  "whatistheopend.i7": "What did the low price hide? Tap one. Then tap the check mark.",
+  "whatistheopend.i7.why": "24 times 10 is 240, used or not.",
+  "whatistheopend.i8": "What is it that ties? Tap one. Then tap the check mark.",
+  "whatistheopend.i8.why": "Leaving early would cost.",
+  "whatistheopend.i9": "What is true? Tap one. Then tap the check mark.",
+  "whatistheopend.i9.why": "Most ties have a price, and it is written down.",
+  "whatistheopend.i10": "What is unfair to say? Tap one. Then tap the check mark.",
+  "whatistheopend.i10.why": "Flexibility often needs money that is there at the start.",
+  "whatistheopend.i11": "Which skill fits more jobs? Tap one. Then tap the check mark.",
+  "whatistheopend.i11.why": "A skill that many need moves with you.",
+  "whatistheopend.i12": "What does the 340 buy? Tap one. Then tap the check mark.",
+  "whatistheopend.i12.why": "The 40 more is the price of deciding later.",
+  "whatistheopend.i13": "How much does it tie her? Tap one. Then tap the check mark.",
+  "whatistheopend.i13.why": "What can be sold again is easy to leave.",
+  "whatistheopend.i14": "What do they pay for the cushion? Tap one. Then tap the check mark.",
+  "whatistheopend.i14.why": "The slower loan costs a little more, and the cushion guards them.",
+  "whatistheopend.i15": "When is this poor advice? Tap one. Then tap the check mark.",
+  "whatistheopend.i15.why": "Being tied is worth it when the plan is firm.",
+  "whatistheopend.i16": "What does the phone really cost? Tap one. Then tap the check mark.",
+  "whatistheopend.i16.why": "45 less 25 is 20.\n24 times 20 is 480.",
+  "whatistheopend.i17": "How much of the raise is still free? Tap one. Then tap the check mark.",
+  "whatistheopend.i17.why": "The raise is tied already.",
+  "whatistheopend.i18": "Why not buy at once? Tap one. Then tap the check mark.",
+  "whatistheopend.i18.why": "Trying it small keeps the way back open.",
+  "whatistheopend.i19": "What can be said? Tap one. Then tap the check mark.",
+  "whatistheopend.i19.why": "When the cost is equal, the open door comes on top.",
+  "whatistheopend.i20": "What does doing nothing mean here? Tap one. Then tap the check mark.",
+  "whatistheopend.i20.why": "Some contracts go on by themselves.",
+  "whatistheopend.i21": "What does he get for it? Tap one. Then tap the check mark.",
+  "whatistheopend.i21.why": "Low set costs make a smaller pay enough.",
+  "whatistheopend.i22": "Who has the open door? Tap one. Then tap the check mark.",
+  "whatistheopend.i22.why": "Look at who may change what, and when.",
+  "whatistheopend.i23": "What did the open door cost so far? Tap one. Then tap the check mark.",
+  "whatistheopend.i23.why": "20 times 5 is 100. It guarded her all the time, though she did not use it.",
+  "whatistheopend.i24": "Which question helps most before signing? Tap one. Then tap the check mark.",
+  "whatistheopend.i24.why": "The price of leaving matters when leaving is likely."
+ }
+}

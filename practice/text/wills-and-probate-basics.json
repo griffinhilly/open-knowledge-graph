@@ -1,0 +1,265 @@
+{
+ "title": "Wills and what comes after",
+ "intro": "You are learning what a signed will decides and what goes another way. People write one so that others have less to worry about.",
+ "errors": {
+  "whichwaydoesit-as-w": {
+   "means": "You may think that the will rules everything, or that a wish counts as a will.",
+   "next": "Is there a signed will, and has this thing no way of its own?"
+  },
+  "whichwaydoesit-as-f": {
+   "means": "You may look for a form where there is none.",
+   "next": "Is a name on a form, or a second owner on the paper?"
+  },
+  "whichwaydoesit-as-l": {
+   "means": "You may have missed a paper that counts.",
+   "next": "Is there a signed will, a form or a second owner?"
+  },
+  "whole-estate": {
+   "means": "You may have counted everything.",
+   "next": "Which things have their own way?"
+  },
+  "one-only": {
+   "means": "You may have taken only one thing off.",
+   "next": "Go through the list once more."
+  },
+  "debts-forgotten": {
+   "means": "You may have shared before the debts were paid.",
+   "next": "Debts come off first."
+  },
+  "one-too-many": {
+   "means": "You may have counted one person too many.",
+   "next": "Who inherits?"
+  },
+  "will-rules-all": {
+   "means": "You may think that the will rules everything.",
+   "next": "Does this thing have a form or a joint owner?"
+  },
+  "other-way": {
+   "means": "You may have given what goes another way.",
+   "next": "Look at the other pile."
+  },
+  "form-only": {
+   "means": "You may have looked at the form only.",
+   "next": "Is there a joint owner, too?"
+  },
+  "shared-too-soon": {
+   "means": "You may have shared although nobody asked.",
+   "next": "What was the question?"
+  },
+  "not-shared": {
+   "means": "You may have given the sum before it is shared.",
+   "next": "How many are there?"
+  },
+  "forgets-the-form": {
+   "means": "You may have counted the will only.",
+   "next": "What else does this person receive?"
+  },
+  "adds-debts": {
+   "means": "You may have added the debts.",
+   "next": "Debts make it less."
+  },
+  "spoken-is-enough": {
+   "means": "You may take a spoken wish for a will.",
+   "next": "What does the law ask for?"
+  },
+  "no-will-no-rule": {
+   "means": "You may think that the law has no rule for this.",
+   "next": "What does the law do then?"
+  },
+  "executor-gets-it": {
+   "means": "You may take the executor for the heir.",
+   "next": "For whom is the work done?"
+  },
+  "too-early": {
+   "means": "You may think that a will is only for the old or the rich.",
+   "next": "Who would have to decide otherwise?"
+  },
+  "once-is-enough": {
+   "means": "You may think that a will never needs a second look.",
+   "next": "What has changed since?"
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again. What follows from it?"
+  }
+ },
+ "tasks": {
+  "which-way-does-it-go": {
+   "title": "What decides?",
+   "about": "This checks that you can tell the will, other papers and the law of the state apart."
+  },
+  "what-does-the-will-decide": {
+   "title": "What does the will rule?",
+   "about": "This checks that you can work out what a will rules and what each heir receives."
+  },
+  "what-was-overlooked": {
+   "title": "What was overlooked?",
+   "about": "This checks that you can find a gap in what a person believes about a will."
+  },
+  "the-lists-of-an-executor": {
+   "title": "The lists of an executor",
+   "materials": "Paper and pencil.",
+   "setup": "An invented person, who lived to be old, leaves:\n{p}",
+   "say": "1. Write each thing on a line.\n2. Beside it, write what decides: the will, a form or joint owner, the law.\n3. What is paid before anybody gets something?\n4. Work out what is left for the will.\n5. Now this turns up:\n{e}\nWhat does it change, and what not?\n6. Write a question for a lawyer or the court.\n7. What sentence could this person have left to help?",
+   "watch": [
+    {
+     "see": "If the will rules everything in your list:",
+     "means": "That is the most common slip.",
+     "next": "Look for forms and second owners."
+    },
+    {
+     "see": "If you gave things out before the debts:",
+     "means": "First the list, then debts, then gifts.",
+     "next": "Move that line down."
+    },
+    {
+     "see": "If a spoken wish decides in your list:",
+     "means": "It is easy to think so.",
+     "next": "Write beside it: does it count?"
+    },
+    {
+     "see": "If someone gets quiet or sad:",
+     "means": "This can touch on something real.",
+     "next": "Stop, and ask if they want to talk or do something else."
+    }
+   ],
+   "safety": "Use invented people only. Nobody has to talk about a death in the family. You may leave this topic for another day. An adult or a school counselor has time to talk.",
+   "values": {
+    "a boat 4,000; an account 3,000 with a name on the form; bills 600; a will for two nieces": "A boat 4,000.\nAn account 3,000 with a name on the form.\nBills 600.\nA will for two nieces.",
+    "a note without signature: “The boat to Jim”": "A note without signature: “The boat to Jim”.",
+    "a house with a joint owner; books; 2,000 in an account of her own; bills 300; a will for the library": "A house with a joint owner.\nBooks.\n2,000 in an account of her own.\nBills 300.\nA will for the library.",
+    "a newer will, signed, for a friend": "A newer will, signed, for a friend.",
+    "a van 5,000; tools 1,000; debts 1,500; no will; a daughter and a son": "A van 5,000.\nTools 1,000.\nDebts 1,500.\nNo will.\nA daughter and a son.",
+    "a letter: “Tools to my neighbor, please”": "A letter: “Tools to my neighbor, please”.",
+    "life insurance 10,000 for a brother; furniture 800; savings 2,200; bills 1,000; a will for a school": "Life insurance 10,000 for a brother.\nFurniture 800.\nSavings 2,200.\nBills 1,000.\nA will for a school.",
+    "a form from last year with another name on it": "A form from last year with another name on it."
+   }
+  }
+ },
+ "lines": {
+  "whichwaydoesit": "Someone in the US has died. What decides who gets this? Tap one. Then tap the check mark.",
+  "whichwaydoesit.w": "It was theirs alone, and the will names someone.",
+  "whichwaydoesit.f": "It has its own way, and the will does not change that.",
+  "whichwaydoesit.l": "There is nothing valid in writing for it.",
+  "whatdoesthewil.i1": "How much goes by the will? Tap one. Then tap the check mark.",
+  "whatdoesthewil.i1.why": "27,500 plus 7,000 is 34,500.\n44,000 less 34,500 is 9,500.",
+  "whatdoesthewil.i2": "What does each child get? Tap one. Then tap the check mark.",
+  "whatdoesthewil.i2.why": "6,540 less 540 is 6,000.\n6,000 shared by 3 is 2,000.",
+  "whatdoesthewil.i3": "How much does Ada get in all? Tap one. Then tap the check mark.",
+  "whatdoesthewil.i3.why": "Half of 16,000 is 8,000. 8,000 plus 8,500 is 16,500. The form goes its own way.",
+  "whatdoesthewil.i4": "What part does the will rule? Tap one. Then tap the check mark.",
+  "whatdoesthewil.i4.why": "27,500 plus 13,000 is 40,500.\n50,500 less 40,500 is 10,000.",
+  "whatdoesthewil.i5": "How large is one part? Tap one. Then tap the check mark.",
+  "whatdoesthewil.i5.why": "14,340 less 540 is 13,800.\n13,800 shared by 3 is 4,600.",
+  "whatdoesthewil.i6": "What does the older one receive in all? Tap one. Then tap the check mark.",
+  "whatdoesthewil.i6.why": "Half of 3,000 is 1,500. 1,500 plus 7,500 is 9,000. The form goes its own way.",
+  "whatdoesthewil.i7": "How much is left for the will? Tap one. Then tap the check mark.",
+  "whatdoesthewil.i7.why": "2,500 plus 3,000 is 5,500.\n22,500 less 5,500 is 17,000.",
+  "whatdoesthewil.i8": "How much is a part? Tap one. Then tap the check mark.",
+  "whatdoesthewil.i8.why": "15,120 less 720 is 14,400.\n14,400 shared by 3 is 4,800.",
+  "whatdoesthewil.i9": "What does Priya receive in all? Tap one. Then tap the check mark.",
+  "whatdoesthewil.i9.why": "Half of 19,000 is 9,500. 9,500 plus 11,000 is 20,500. The form goes its own way.",
+  "whatdoesthewil.i10": "How much goes by the will? Tap one. Then tap the check mark.",
+  "whatdoesthewil.i10.why": "12,500 plus 24,000 is 36,500.\n51,500 less 36,500 is 15,000.",
+  "whatdoesthewil.i11": "What does each child get? Tap one. Then tap the check mark.",
+  "whatdoesthewil.i11.why": "5,340 less 540 is 4,800.\n4,800 shared by 3 is 1,600.",
+  "whatdoesthewil.i12": "How much does Ada get in all? Tap one. Then tap the check mark.",
+  "whatdoesthewil.i12.why": "Half of 8,000 is 4,000. 4,000 plus 2,000 is 6,000. The form goes its own way.",
+  "whatdoesthewil.i13": "What part does the will rule? Tap one. Then tap the check mark.",
+  "whatdoesthewil.i13.why": "4,500 plus 11,000 is 15,500.\n31,500 less 15,500 is 16,000.",
+  "whatdoesthewil.i14": "How large is one part? Tap one. Then tap the check mark.",
+  "whatdoesthewil.i14.why": "2,560 less 960 is 1,600.\n1,600 shared by 2 is 800.",
+  "whatdoesthewil.i15": "What does the older one receive in all? Tap one. Then tap the check mark.",
+  "whatdoesthewil.i15.why": "Half of 12,500 is 6,250. 6,250 plus 7,000 is 13,250. The form goes its own way.",
+  "whatdoesthewil.i16": "How much is left for the will? Tap one. Then tap the check mark.",
+  "whatdoesthewil.i16.why": "10,000 plus 28,500 is 38,500.\n57,000 less 38,500 is 18,500.",
+  "whatdoesthewil.i17": "How much is a part? Tap one. Then tap the check mark.",
+  "whatdoesthewil.i17.why": "15,800 less 1,800 is 14,000.\n14,000 shared by 5 is 2,800.",
+  "whatdoesthewil.i18": "What does Priya receive in all? Tap one. Then tap the check mark.",
+  "whatdoesthewil.i18.why": "Half of 8,500 is 4,250. 4,250 plus 7,000 is 11,250. The form goes its own way.",
+  "whatdoesthewil.i19": "How much goes by the will? Tap one. Then tap the check mark.",
+  "whatdoesthewil.i19.why": "2,000 plus 6,000 is 8,000.\n19,000 less 8,000 is 11,000.",
+  "whatdoesthewil.i20": "What does each child get? Tap one. Then tap the check mark.",
+  "whatdoesthewil.i20.why": "8,200 less 1,200 is 7,000.\n7,000 shared by 5 is 1,400.",
+  "whatdoesthewil.i21": "How much does Ada get in all? Tap one. Then tap the check mark.",
+  "whatdoesthewil.i21.why": "Half of 17,000 is 8,500. 8,500 plus 6,000 is 14,500. The form goes its own way.",
+  "whatdoesthewil.i22": "What part does the will rule? Tap one. Then tap the check mark.",
+  "whatdoesthewil.i22.why": "10,500 plus 15,500 is 26,000.\n31,500 less 26,000 is 5,500.",
+  "whatdoesthewil.i23": "How large is one part? Tap one. Then tap the check mark.",
+  "whatdoesthewil.i23.why": "31,100 less 2,100 is 29,000.\n29,000 shared by 5 is 5,800.",
+  "whatdoesthewil.i24": "What does the older one receive in all? Tap one. Then tap the check mark.",
+  "whatdoesthewil.i24.why": "Half of 13,000 is 6,500. 6,500 plus 5,500 is 12,000. The form goes its own way.",
+  "whatdoesthewil.i25": "How much is left for the will? Tap one. Then tap the check mark.",
+  "whatdoesthewil.i25.why": "16,000 plus 15,000 is 31,000.\n40,500 less 31,000 is 9,500.",
+  "whatdoesthewil.i26": "How much is a part? Tap one. Then tap the check mark.",
+  "whatdoesthewil.i26.why": "17,520 less 720 is 16,800.\n16,800 shared by 4 is 4,200.",
+  "whatdoesthewil.i27": "What does Mateo receive in all? Tap one. Then tap the check mark.",
+  "whatdoesthewil.i27.why": "Half of 6,000 is 3,000. 3,000 plus 18,500 is 21,500. The form goes its own way.",
+  "whatdoesthewil.i28": "How much goes by the will? Tap one. Then tap the check mark.",
+  "whatdoesthewil.i28.why": "9,500 plus 14,000 is 23,500.\n26,500 less 23,500 is 3,000.",
+  "whatdoesthewil.i29": "What does each child get? Tap one. Then tap the check mark.",
+  "whatdoesthewil.i29.why": "11,280 less 1,080 is 10,200.\n10,200 shared by 3 is 3,400.",
+  "whatdoesthewil.i30": "How much does Ada get in all? Tap one. Then tap the check mark.",
+  "whatdoesthewil.i30.why": "Half of 2,000 is 1,000. 1,000 plus 17,000 is 18,000. The form goes its own way.",
+  "whatdoesthewil.i31": "What part does the will rule? Tap one. Then tap the check mark.",
+  "whatdoesthewil.i31.why": "23,000 plus 10,000 is 33,000.\n48,500 less 33,000 is 15,500.",
+  "whatdoesthewil.i32": "How large is one part? Tap one. Then tap the check mark.",
+  "whatdoesthewil.i32.why": "5,440 less 1,440 is 4,000.\n4,000 shared by 4 is 1,000.",
+  "whatdoesthewil.i33": "What does the older one receive in all? Tap one. Then tap the check mark.",
+  "whatdoesthewil.i33.why": "Half of 16,000 is 8,000. 8,000 plus 8,000 is 16,000. The form goes its own way.",
+  "whatdoesthewil.i34": "How much is left for the will? Tap one. Then tap the check mark.",
+  "whatdoesthewil.i34.why": "2,000 plus 5,500 is 7,500.\n15,500 less 7,500 is 8,000.",
+  "whatdoesthewil.i35": "How much is a part? Tap one. Then tap the check mark.",
+  "whatdoesthewil.i35.why": "8,760 less 360 is 8,400.\n8,400 shared by 3 is 2,800.",
+  "whatdoesthewil.i36": "What does Farah receive in all? Tap one. Then tap the check mark.",
+  "whatdoesthewil.i36.why": "Half of 5,500 is 2,750. 2,750 plus 10,000 is 12,750. The form goes its own way.",
+  "whatwasoverloo.i1": "What is missing? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i1.why": "A spoken wish mostly does not count.",
+  "whatwasoverloo.i2": "Who gets the insurance? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i2.why": "The form decides, not the will.",
+  "whatwasoverloo.i3": "What is right? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i3.why": "The will tells the court what the person wanted.",
+  "whatwasoverloo.i4": "What is more exact? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i4.why": "The state takes it only if no relative can be found.",
+  "whatwasoverloo.i5": "What may happen to Lia? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i5.why": "In many states the law looks at marriage and family. Rules differ from state to state.",
+  "whatwasoverloo.i6": "What was mixed up? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i6.why": "An executor carries out the will. Some get a fee for the work.",
+  "whatwasoverloo.i7": "Which question would stay open? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i7.why": "A will can name somebody. A judge has the last word.",
+  "whatwasoverloo.i8": "What is the next step? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i8.why": "The rules after a divorce differ by state and by paper.",
+  "whatwasoverloo.i9": "What is often true in the US? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i9.why": "Many states have a simple form for it.",
+  "whatwasoverloo.i10": "What is the trouble? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i10.why": "States ask for a signature, and mostly for witnesses too. The rules differ from state to state.",
+  "whatwasoverloo.i11": "What is mostly right in the US? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i11.why": "Debts are paid out of what is there. There are exceptions, such as a loan signed together.",
+  "whatwasoverloo.i12": "What else may be the reason? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i12.why": "The law gives creditors time, and somebody has to make lists.",
+  "whatwasoverloo.i13": "What does Ina get? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i13.why": "A will can only give what is still there.",
+  "whatwasoverloo.i14": "What would be kind? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i14.why": "It is a lot of work, and she may say no.",
+  "whatwasoverloo.i15": "What can one say to this kindly? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i15.why": "Talking does not make anything happen. Whoever is afraid may wait for another day.",
+  "whatwasoverloo.i16": "What should be done? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i16.why": "Some states protect a child born later, but clear words are better.",
+  "whatwasoverloo.i17": "Who gets it? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i17.why": "The papers of the house decide.",
+  "whatwasoverloo.i18": "What is the risk? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i18.why": "Somebody should know where the original lies.",
+  "whatwasoverloo.i19": "Who may get it all the same? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i19.why": "In many such plans the husband or wife may need to agree in writing if somebody else is to get it. The plan can tell what holds.",
+  "whatwasoverloo.i20": "What is wrong? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i20.why": "Otherwise nobody knows what was there.",
+  "whatwasoverloo.i21": "What is true? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i21.why": "Some people choose other ways because of it.",
+  "whatwasoverloo.i22": "What is the letter good for? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i22.why": "It can spare hurt feelings. The will makes it count.",
+  "whatwasoverloo.i23": "What could still be worth writing down? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i23.why": "What matters to a person is not always worth money.",
+  "whatwasoverloo.i24": "Which one mostly counts? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i24.why": "A new will mostly takes the place of the old one."
+ }
+}

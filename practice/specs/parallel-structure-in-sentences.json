@@ -1,0 +1,793 @@
+{
+ "topic": "parallel-structure-in-sentences",
+ "learner": "self",
+ "understand": {
+  "join": "“and,” “or” and “but” join things of one rank: two nouns, two actions of one subject, two whole clauses",
+  "find": "look right after the joining word: what stands there? then look back for the partner of the same form",
+  "repair": "a repair makes the forms alike and keeps every fact",
+  "compare": "a comparison joins too: like with like, the noise of the city with the noise of the farm",
+  "repeat": "repeating a small word such as “that” or “to” shows where a new part begins in a long sentence",
+  "limit": "even form does not make things equal or true: a list can be even and still mix sizes; and good writers join unlike forms at times: He is a doctor and proud of it"
+ },
+ "can": {
+  "join": {
+   "claim": "explain",
+   "does": "says what a joining word joins: things, actions or clauses"
+  },
+  "repair": {
+   "claim": "transfer",
+   "does": "chooses a repair that is even and says the same"
+  },
+  "ranks": {
+   "claim": "explain",
+   "does": "looks behind an even list: are the parts of one size and one kind?"
+  },
+  "column": {
+   "claim": "transfer",
+   "does": "tests lists from daily life by writing the parts in a column"
+  }
+ },
+ "errors": {
+  "too-small": {
+   "looks": "takes too small a piece",
+   "suggests": "looks only at the word right after “and”",
+   "next": "read on: is there a verb? is there a new subject?"
+  },
+  "too-large": {
+   "looks": "takes too large a piece",
+   "suggests": "may read a second verb as a new sentence",
+   "next": "does the part after the joining word have its own subject?"
+  },
+  "takes-nouns-for-actions": {
+   "looks": "takes actions for things",
+   "suggests": "the action has a noun in it",
+   "next": "what comes first after the joining word: a verb or a noun?"
+  },
+  "even-but-changed": {
+   "looks": "chooses an even sentence that says something else",
+   "suggests": "looks only at the form",
+   "next": "count the facts before and after"
+  },
+  "still-uneven": {
+   "looks": "chooses a sentence whose parts still differ",
+   "suggests": "looks only at the facts",
+   "next": "write the parts under one another"
+  },
+  "compares-unlike-things": {
+   "looks": "compares a thing with its owner or place",
+   "suggests": "the sense is easy to guess",
+   "next": "what exactly is set beside what?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-and-join",
+   "can": "join",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "join",
+    "groups": {
+     "n": "Things or people: two nouns",
+     "v": "Two actions of the same subject",
+     "c": "Two clauses, each with its own subject"
+    },
+    "items": [
+     {
+      "t": "Fatima packed a rope AND three oranges.",
+      "g": "n",
+      "w": "n1",
+      "e": {
+       "v": "takes-nouns-for-actions",
+       "c": "too-large"
+      }
+     },
+     {
+      "t": "Fatima packed a rope AND climbed onto the wall.",
+      "g": "v",
+      "w": "v1",
+      "e": {
+       "n": "too-small",
+       "c": "too-large"
+      }
+     },
+     {
+      "t": "Fatima packed a rope, AND her brother found a lamp.",
+      "g": "c",
+      "w": "c1",
+      "e": {
+       "n": "too-small",
+       "v": "too-small"
+      }
+     },
+     {
+      "t": "The mayor OR her deputy will cut the ribbon.",
+      "g": "n",
+      "w": "n2",
+      "e": {
+       "v": "takes-nouns-for-actions",
+       "c": "too-large"
+      }
+     },
+     {
+      "t": "The heron stood still AND watched the water.",
+      "g": "v",
+      "w": "v2",
+      "e": {
+       "n": "too-small",
+       "c": "too-large"
+      }
+     },
+     {
+      "t": "The heron stood still, BUT the frogs had seen it.",
+      "g": "c",
+      "w": "c2",
+      "e": {
+       "n": "too-small",
+       "v": "too-small"
+      }
+     },
+     {
+      "t": "He is afraid of wasps AND of thunder.",
+      "g": "n",
+      "w": "n3",
+      "e": {
+       "v": "takes-nouns-for-actions",
+       "c": "too-large"
+      }
+     },
+     {
+      "t": "You can take the stairs OR wait for the elevator.",
+      "g": "v",
+      "w": "v3",
+      "e": {
+       "n": "too-small",
+       "c": "too-large"
+      }
+     },
+     {
+      "t": "We must hurry, OR the ferry leaves without us.",
+      "g": "c",
+      "w": "c3",
+      "e": {
+       "n": "too-small",
+       "v": "too-small"
+      }
+     },
+     {
+      "t": "We need a longer ladder OR a taller friend.",
+      "g": "n",
+      "w": "n4",
+      "e": {
+       "v": "takes-nouns-for-actions",
+       "c": "too-large"
+      }
+     },
+     {
+      "t": "He found the key BUT forgot the door number.",
+      "g": "v",
+      "w": "v4",
+      "e": {
+       "n": "too-small",
+       "c": "too-large"
+      }
+     },
+     {
+      "t": "The oven broke, AND we had cold bread for supper.",
+      "g": "c",
+      "w": "c4",
+      "e": {
+       "n": "too-small",
+       "v": "too-small"
+      }
+     },
+     {
+      "t": "The smell of tar AND the cry of gulls woke her.",
+      "g": "n",
+      "w": "n5",
+      "e": {
+       "v": "takes-nouns-for-actions",
+       "c": "too-large"
+      }
+     },
+     {
+      "t": "The wind tore the poster off AND carried it away.",
+      "g": "v",
+      "w": "v5",
+      "e": {
+       "n": "too-small",
+       "c": "too-large"
+      }
+     },
+     {
+      "t": "I called twice, BUT nobody answered.",
+      "g": "c",
+      "w": "c5",
+      "e": {
+       "n": "too-small",
+       "v": "too-small"
+      }
+     },
+     {
+      "t": "Not the wheel BUT the brake was broken.",
+      "g": "n",
+      "w": "n6",
+      "e": {
+       "v": "takes-nouns-for-actions",
+       "c": "too-large"
+      }
+     },
+     {
+      "t": "She has washed the brushes AND put them away.",
+      "g": "v",
+      "w": "v6",
+      "e": {
+       "n": "too-small",
+       "c": "too-large"
+      }
+     },
+     {
+      "t": "The door is green, AND it squeaks.",
+      "g": "c",
+      "w": "c6",
+      "e": {
+       "n": "too-small",
+       "v": "too-small"
+      }
+     },
+     {
+      "t": "They grow beans, peppers AND a few lemons.",
+      "g": "n",
+      "w": "n7",
+      "e": {
+       "v": "takes-nouns-for-actions",
+       "c": "too-large"
+      }
+     },
+     {
+      "t": "My cousin sings in the shower AND hums at work.",
+      "g": "v",
+      "w": "v7",
+      "e": {
+       "n": "too-small",
+       "c": "too-large"
+      }
+     },
+     {
+      "t": "Do you want soup, OR shall we go out?",
+      "g": "c",
+      "w": "c7",
+      "e": {
+       "n": "too-small",
+       "v": "too-small"
+      }
+     },
+     {
+      "t": "Running shoes AND a raincoat hung by the door.",
+      "g": "n",
+      "w": "n8",
+      "e": {
+       "v": "takes-nouns-for-actions",
+       "c": "too-large"
+      }
+     },
+     {
+      "t": "We must fix the pump OR carry water uphill.",
+      "g": "v",
+      "w": "v8",
+      "e": {
+       "n": "too-small",
+       "c": "too-large"
+      }
+     },
+     {
+      "t": "The snow melted, AND the river rose.",
+      "g": "c",
+      "w": "c8",
+      "e": {
+       "n": "too-small",
+       "v": "too-small"
+      }
+     },
+     {
+      "t": "My neighbor drives a truck AND a school bus.",
+      "g": "n",
+      "w": "n9",
+      "e": {
+       "v": "takes-nouns-for-actions",
+       "c": "too-large"
+      }
+     },
+     {
+      "t": "The clerk stamped my form AND shook her head.",
+      "g": "v",
+      "w": "v9",
+      "e": {
+       "n": "too-small",
+       "c": "too-large"
+      }
+     },
+     {
+      "t": "He plays the drum, BUT he cannot read music.",
+      "g": "c",
+      "w": "c9",
+      "e": {
+       "n": "too-small",
+       "v": "too-small"
+      }
+     },
+     {
+      "t": "You can have the window seat OR my dessert.",
+      "g": "n",
+      "w": "n10",
+      "e": {
+       "v": "takes-nouns-for-actions",
+       "c": "too-large"
+      }
+     },
+     {
+      "t": "They wanted to stay BUT had to leave.",
+      "g": "v",
+      "w": "v10",
+      "e": {
+       "n": "too-small",
+       "c": "too-large"
+      }
+     },
+     {
+      "t": "She paints AND he writes.",
+      "g": "c",
+      "w": "c10",
+      "e": {
+       "n": "too-small",
+       "v": "too-small"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "mend-it-and-lose-nothing",
+   "can": "repair",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "repair",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The new guard is patient, strong and has good manners.",
+      "a": "The new guard is patient, strong and polite.",
+      "no": {
+       "The new guard is patient, strong and old.": "even-but-changed",
+       "The new guard is patient, strong and behaves well.": "still-uneven"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "We came to swim, to rest and for the food.",
+      "a": "We came to swim, to rest and to eat.",
+      "no": {
+       "We came to swim, to rest and to cook.": "even-but-changed",
+       "We came to swim, rest and good food.": "still-uneven"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The streets of Oslo are quieter than Naples.",
+      "a": "The streets of Oslo are quieter than those of Naples.",
+      "no": {
+       "Oslo is quieter than the streets of Naples.": "compares-unlike-things",
+       "The streets of Naples are quieter than those of Oslo.": "even-but-changed"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "He is known for his jokes, for his hats and because he is late.",
+      "a": "He is known for his jokes, his hats and his lateness.",
+      "no": {
+       "He is known for his jokes, his hats and his watch.": "even-but-changed",
+       "He is known for his jokes, his hats and that he is late.": "still-uneven"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The kit has a saw, a file and you also get glue.",
+      "a": "The kit has a saw, a file and a tube of glue.",
+      "no": {
+       "The kit has a saw, a file and gluing.": "still-uneven",
+       "The kit has a saw, a file and a hammer.": "even-but-changed"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "She asked where the train stops and the price.",
+      "a": "She asked where the train stops and what it costs.",
+      "no": {
+       "She asked where the train stops and who drives it.": "even-but-changed",
+       "She asked where the train stops and about the cost.": "still-uneven"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "My bike is older than my brother.",
+      "a": "My bike is older than my brother’s.",
+      "no": {
+       "My bike is as old as my brother’s.": "even-but-changed",
+       "My brother is older than my bike.": "compares-unlike-things"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The job is to sort letters, stamping them and that you carry them out.",
+      "a": "The job is to sort, stamp and carry out the letters.",
+      "no": {
+       "The job is to read, stamp and burn the letters.": "even-but-changed",
+       "The job is sorting letters, stamping them and to carry them out.": "still-uneven"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Ravi likes the smell of rain and to walk in it.",
+      "a": "Ravi likes smelling rain and walking in it.",
+      "no": {
+       "Ravi likes the smell of rain and walks in it.": "even-but-changed",
+       "Ravi likes smelling rain and to walk in it.": "still-uneven"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The dog was hungry, muddy and it had lost its collar.",
+      "a": "The dog was hungry, muddy and without its collar.",
+      "no": {
+       "The dog was hungry, muddy and angry.": "even-but-changed",
+       "The dog was hungry, muddy and its collar had gone.": "still-uneven"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Before you leave, lock the shed, the lamps and feed the hens.",
+      "a": "Before you leave, lock the shed, turn off the lamps and feed the hens.",
+      "no": {
+       "Before you leave, lock the shed, the lamps and the hens.": "even-but-changed",
+       "Before you leave, lock the shed, the lamps off and feed the hens.": "still-uneven"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Her voice was louder than the trumpet player.",
+      "a": "Her voice was louder than the trumpet.",
+      "no": {
+       "She was louder than the sound of the trumpet.": "compares-unlike-things",
+       "Her voice was as loud as the trumpet.": "even-but-changed"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The letter says that the hall is closed and we should come on Friday. Both are in the letter.",
+      "a": "It says that the hall is closed and that we should come on Friday.",
+      "no": {
+       "It says that the hall is closed, and we came on Friday.": "even-but-changed",
+       "It says that the hall is closed and to be coming Friday.": "still-uneven"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Good cooks taste often, waste little and their knives are clean.",
+      "a": "Good cooks taste often, waste little and keep their knives clean.",
+      "no": {
+       "Good cooks taste often, waste little and buy new knives.": "even-but-changed",
+       "Good cooks taste often, waste little and their knives clean.": "still-uneven"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The trip was a joy for the kids and the parents were tired by it.",
+      "a": "The trip was a joy for the kids and a strain for the parents.",
+      "no": {
+       "The trip was a joy for the kids and the parents.": "even-but-changed",
+       "The trip was a joy for the kids and tiring the parents.": "still-uneven"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "I would rather walk than going by bus.",
+      "a": "I would rather walk than take the bus.",
+      "no": {
+       "I would rather take the bus than walk.": "even-but-changed",
+       "I would rather walking than the bus.": "still-uneven"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Our plan is cheap, simple and nobody gets hurt.",
+      "a": "Our plan is cheap, simple and safe.",
+      "no": {
+       "Our plan is cheap, simple and secret.": "even-but-changed",
+       "Our plan is cheap, simple and safety.": "still-uneven"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You can reach us by phone, by mail or you come to the desk.",
+      "a": "You can reach us by phone, by mail or in person.",
+      "no": {
+       "You can reach us by phone, by mail or by radio.": "even-but-changed",
+       "You can reach us by phone, by mail or come here.": "still-uneven"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The winters in Quebec are longer than Texas.",
+      "a": "Winters are longer in Quebec than in Texas.",
+      "no": {
+       "Quebec is longer than the winters in Texas.": "compares-unlike-things",
+       "Winters are as long in Quebec as in Texas.": "even-but-changed"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "She thanked the driver, the nurse and a wave to the crowd.",
+      "a": "She thanked the driver and the nurse and waved to the crowd.",
+      "no": {
+       "She thanked the driver, the nurse and the crowd.": "even-but-changed",
+       "She thanked the driver, the nurse and waving to the crowd.": "still-uneven"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The class wants longer breaks, fewer tests and to eat outside.",
+      "a": "The class wants longer breaks, fewer tests and lunch outside.",
+      "no": {
+       "The class wants longer breaks, fewer tests and new chairs.": "even-but-changed",
+       "The class wants longer breaks, fewer tests and eat outside.": "still-uneven"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Tell me who called and the time of the call.",
+      "a": "Tell me who called and when.",
+      "no": {
+       "Tell me who called and why.": "even-but-changed",
+       "Tell me who called and the time.": "still-uneven"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The boat is light but with a lot of strength.",
+      "a": "The boat is light but strong.",
+      "no": {
+       "The boat is light but slow.": "even-but-changed",
+       "The boat is light but strength.": "still-uneven"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "To forgive is not the same as forgetting.",
+      "a": "Forgiving is not the same as forgetting.",
+      "no": {
+       "To forgive is the same as to forget.": "even-but-changed",
+       "Forgiving is not the same as to forget.": "still-uneven"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "equal-or-only-even",
+   "can": "ranks",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "“We lost the map, the tent and all hope.”",
+      "q": "two things and a feeling",
+      "p": "a joke or a sting: the last part comes from another world"
+     },
+     {
+      "l": "“The report blames the storm, the pilot and the tea.”",
+      "q": "the tea looks as guilty as the storm",
+      "p": "it makes the reader laugh or doubt"
+     },
+     {
+      "l": "“Our town needs schools, streets and a statue of the mayor.”",
+      "q": "the statue rides on the needs before it",
+      "p": "the even form lends it weight"
+     },
+     {
+      "l": "“She speaks French, Wolof and too fast.”",
+      "q": "two languages and a manner",
+      "p": "the break of sense is the joke"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "an even list: {l}",
+   "ask": "write the parts under one another | are they of one kind and one weight? look: {q} | what does the even form make you believe or feel? one view: {p} | write a plain list for the same facts, with all parts of one kind | write a list of your own that is even in form and uneven in sense | write one sentence of advice for a reader who meets such a list in an ad",
+   "watch": [
+    {
+     "see": "you say that the list is wrong",
+     "means": "the form is even, or nearly; the surprise lies in the sense",
+     "next": "ask what the writer may want by it"
+    },
+    {
+     "see": "you see nothing special",
+     "means": "the form does its work without a sound",
+     "next": "read only the last part, alone"
+    },
+    {
+     "see": "your own list is only long",
+     "means": "length is no surprise",
+     "next": "let the last part come from another world"
+    },
+    {
+     "see": "you find that even lists are tricks",
+     "means": "most are honest and help the reader",
+     "next": "ask each time: do these things belong side by side?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "column-test",
+   "can": "column",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "the rules on a game box or in a manual",
+      "e": "“place, draw, passing on”"
+     },
+     {
+      "w": "a list in a school letter or on a notice board",
+      "e": "“bring a lunch, a hat and that you sign the form”"
+     },
+     {
+      "w": "the steps of a recipe",
+      "e": "“chop, stir, then it is left to rest”"
+     },
+     {
+      "w": "a page that you wrote yourself",
+      "e": "“fun, long and we laughed a lot”"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a printed text",
+   "setup": "look at {w}",
+   "ask": "find three places with “and” or “or” | write the joined parts in a column, one under the other | ring the first word of each: one form or several? an uneven one would look like this: {e} | mend one, or, if all are even, spoil one and give it to a partner to mend | say in one sentence what the column shows that the line hides",
+   "watch": [
+    {
+     "see": "you find no uneven list",
+     "means": "printed texts are often checked",
+     "next": "spoil one on purpose"
+    },
+    {
+     "see": "you put “and we” under a noun",
+     "means": "it joins two clauses, not two things",
+     "next": "look for the partner clause before it"
+    },
+    {
+     "see": "your repair drops a fact",
+     "means": "even, but poorer",
+     "next": "count the facts again"
+    },
+    {
+     "see": "a list mixes forms and still reads well",
+     "means": "that happens in good writing",
+     "next": "write why you would leave it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "finishing a row; finding the odd part; the place of pair words": "parallel-structure",
+  "pairs such as either and or": "correlative-conjunctions-pairs",
+  "He is a doctor and proud of it": "said on the page, not scored"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/mechanics/parallel_structure.html"
+ ],
+ "lines": {
+  "join": "What does the word in capitals join?",
+  "join.n": "after the joining word stands a noun, and its partner is a noun too",
+  "join.v": "a verb follows, and the subject is not named again",
+  "join.c": "after the joining word a new subject and its verb begin",
+  "join.n1": "a rope, three oranges",
+  "join.v1": "packed, climbed; both are Fatima’s actions",
+  "join.c1": "“her brother” is the subject of “found”",
+  "join.n2": "the mayor, her deputy; one verb serves both",
+  "join.v2": "stood, watched",
+  "join.c2": "“the frogs” is a new subject",
+  "join.n3": "wasps, thunder; the small “of” comes twice",
+  "join.v3": "take, wait; “can” serves both",
+  "join.c3": "“the ferry” is a new subject",
+  "join.n4": "a longer ladder, a taller friend",
+  "join.v4": "found, forgot",
+  "join.c4": "“we” is a new subject",
+  "join.n5": "the smell of tar, the cry of gulls",
+  "join.v5": "tore, carried",
+  "join.c5": "“nobody” is a new subject",
+  "join.n6": "the wheel, the brake",
+  "join.v6": "washed, put; “has” serves both",
+  "join.c6": "“it” means the door, yet it is a subject of its own",
+  "join.n7": "the last of three things",
+  "join.v7": "sings, hums",
+  "join.c7": "“we” is the subject of “shall go”",
+  "join.n8": "running shoes are a thing here, no action",
+  "join.v8": "fix, carry; “must” serves both",
+  "join.c8": "“the river” is a new subject",
+  "join.n9": "a truck, a school bus",
+  "join.v9": "stamped, shook",
+  "join.c9": "“he” is named again, so a new clause begins",
+  "join.n10": "the window seat, my dessert",
+  "join.v10": "wanted, had to",
+  "join.c10": "two short clauses: “she,” “he”",
+  "repair.i1": "Which repair makes the forms alike and keeps the facts?",
+  "repair.i1.why": "The three descriptions are “patient,” “strong” and “polite.”",
+  "repair.i2": "Which repair makes the forms alike and keeps the facts?",
+  "repair.i2.why": "three times “to” and a verb",
+  "repair.i3": "Which repair makes the forms alike and keeps the facts?",
+  "repair.i3.why": "streets beside streets; “those” means the streets",
+  "repair.i4": "Which repair makes the forms alike and keeps the facts?",
+  "repair.i4.why": "three things that belong to him",
+  "repair.i5": "Which repair makes the forms alike and keeps the facts?",
+  "repair.i5.why": "three things in the box",
+  "repair.i6": "Which repair makes the forms alike and keeps the facts?",
+  "repair.i6.why": "two questions inside the sentence: where, what",
+  "repair.i7": "The writer means two bikes. Which sentence says so?",
+  "repair.i7.why": "bike beside bike; “brother’s” means the brother’s bike",
+  "repair.i8": "Which repair makes the forms alike and keeps the facts?",
+  "repair.i8.why": "one “to” serves three plain verbs",
+  "repair.i9": "Which repair makes the forms alike and keeps the facts?",
+  "repair.i9.why": "two “-ing” forms; in “likes … and walks” he only does walk",
+  "repair.i10": "Which repair makes the forms alike and keeps the facts?",
+  "repair.i10.why": "three things that “was” can carry",
+  "repair.i11": "Which repair makes the forms alike and keeps the facts?",
+  "repair.i11.why": "three orders: lock, turn off, feed",
+  "repair.i12": "The writer compares two sounds. Which sentence says so?",
+  "repair.i12.why": "sound beside sound: voice, trumpet",
+  "repair.i13": "Which version makes it plain?",
+  "repair.i13.why": "the second “that” shows that this, too, stands in the letter",
+  "repair.i14": "Which repair makes the forms alike and keeps the facts?",
+  "repair.i14.why": "three actions of the cooks: taste, waste, keep",
+  "repair.i15": "Which repair makes the forms alike and keeps the facts?",
+  "repair.i15.why": "a joy for these, a strain for those",
+  "repair.i16": "Which repair makes the forms alike and keeps the facts?",
+  "repair.i16.why": "plain verb beside plain verb: walk, take",
+  "repair.i17": "Which repair makes the forms alike and keeps the facts?",
+  "repair.i17.why": "three descriptions, the last with the same sense",
+  "repair.i18": "Which repair makes the forms alike and keeps the facts?",
+  "repair.i18.why": "three ways after “reach us”; “in person” is a phrase like “by phone”",
+  "repair.i19": "Which repair makes the forms alike and keeps the facts?",
+  "repair.i19.why": "place beside place, with “in” before both",
+  "repair.i20": "Which repair makes the forms alike and keeps the facts?",
+  "repair.i20.why": "two actions, thanked and waved; the first has two people",
+  "repair.i21": "Which repair makes the forms alike and keeps the facts?",
+  "repair.i21.why": "three things that the class wants",
+  "repair.i22": "Which repair makes the forms alike and keeps the facts?",
+  "repair.i22.why": "two question words; “when” stands for the whole question",
+  "repair.i23": "Which repair makes the forms alike and keeps the facts?",
+  "repair.i23.why": "Two descriptions stand side by side: “light” and “strong.”",
+  "repair.i24": "Which repair makes the forms alike and keeps the facts?",
+  "repair.i24.why": "the same form on both sides of the comparison"
+ }
+}

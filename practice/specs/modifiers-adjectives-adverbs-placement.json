@@ -1,0 +1,794 @@
+{
+ "topic": "modifiers-adjectives-adverbs-placement",
+ "learner": "self",
+ "understand": {
+  "what": "a modifier is a word or phrase that tells more about another: red, slowly, with a knife, on the roof",
+  "near": "readers first try the nearest word that makes sense; so put the modifier next to its word",
+  "noun": "some phrases tell about a noun (the woman with the drum), some about an action (opened it with a knife)",
+  "both": "if both readings make sense, the sentence is ambiguous; nearness alone may not save it",
+  "repair": "three repairs: move the phrase; make it a clause with who or that; make two sentences",
+  "front": "at the front a phrase mostly tells about the whole action: On Monday she promised to call",
+  "fine": "a modifier far from its word is no mistake when only one reading makes sense: She put the letter in the drawer that Omar had written is odd; I met a man yesterday who sells bees is fine"
+ },
+ "can": {
+  "hang": {
+   "claim": "explain",
+   "does": "decides whether a phrase belongs to a noun, to the action, or could be either"
+  },
+  "place": {
+   "claim": "transfer",
+   "does": "places or rebuilds a modifier so that only the wanted reading is left"
+  },
+  "draw": {
+   "claim": "explain",
+   "does": "draws both readings of a sentence and mends it both ways"
+  },
+  "move": {
+   "claim": "produce",
+   "does": "moves one phrase through a sentence and reports what changes"
+  }
+ },
+ "errors": {
+  "gives-it-to-the-action": {
+   "looks": "gives the phrase to the action",
+   "suggests": "may ask only how it was done",
+   "next": "could the noun have it or be there without the action?"
+  },
+  "gives-it-to-the-noun": {
+   "looks": "gives the phrase to the noun",
+   "suggests": "the noun stands right before it",
+   "next": "ask: did what, and how, where or when?"
+  },
+  "misses-the-second-reading": {
+   "looks": "sees one reading only",
+   "suggests": "the first picture hides the other",
+   "next": "draw it, then try to draw it another way"
+  },
+  "sees-two-where-one-makes-sense": {
+   "looks": "sees two readings where one makes no sense",
+   "suggests": "the grammar allows both",
+   "next": "can the second one really be?"
+  },
+  "says-something-else": {
+   "looks": "chooses a clear sentence with another message",
+   "suggests": "it is clear, so it looks right",
+   "next": "read the note again: who, what, when?"
+  },
+  "leaves-it-open": {
+   "looks": "chooses a sentence that still has two readings",
+   "suggests": "you know what is meant, so it seems clear",
+   "next": "cover the note and read the sentence like a stranger"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-the-phrase-hang-on",
+   "can": "hang",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "hang",
+    "groups": {
+     "n": "About the noun before it",
+     "v": "About the action",
+     "b": "It could be either: two readings"
+    },
+    "items": [
+     {
+      "t": "The woman WITH THE DRUM waved to us.",
+      "g": "n",
+      "w": "n1",
+      "e": {
+       "v": "gives-it-to-the-action",
+       "b": "sees-two-where-one-makes-sense"
+      }
+     },
+     {
+      "t": "He opened the can WITH A SPOON.",
+      "g": "v",
+      "w": "v1",
+      "e": {
+       "n": "gives-it-to-the-noun",
+       "b": "sees-two-where-one-makes-sense"
+      }
+     },
+     {
+      "t": "I waved to the girl WITH THE FLAG.",
+      "g": "b",
+      "w": "b1",
+      "e": {
+       "n": "misses-the-second-reading",
+       "v": "misses-the-second-reading"
+      }
+     },
+     {
+      "t": "He bought a lamp WITH A GREEN SHADE.",
+      "g": "n",
+      "w": "n2",
+      "e": {
+       "v": "gives-it-to-the-action",
+       "b": "sees-two-where-one-makes-sense"
+      }
+     },
+     {
+      "t": "She read the letter WITHOUT A WORD.",
+      "g": "v",
+      "w": "v2",
+      "e": {
+       "n": "gives-it-to-the-noun",
+       "b": "sees-two-where-one-makes-sense"
+      }
+     },
+     {
+      "t": "The clown chased the boy WITH A WET SPONGE.",
+      "g": "b",
+      "w": "b2",
+      "e": {
+       "n": "misses-the-second-reading",
+       "v": "misses-the-second-reading"
+      }
+     },
+     {
+      "t": "The key TO THE CELLAR is lost.",
+      "g": "n",
+      "w": "n3",
+      "e": {
+       "v": "gives-it-to-the-action",
+       "b": "sees-two-where-one-makes-sense"
+      }
+     },
+     {
+      "t": "They painted the fence IN TWO HOURS.",
+      "g": "v",
+      "w": "v3",
+      "e": {
+       "n": "gives-it-to-the-noun",
+       "b": "sees-two-where-one-makes-sense"
+      }
+     },
+     {
+      "t": "She talked to the man ON THE PHONE.",
+      "g": "b",
+      "w": "b3",
+      "e": {
+       "n": "misses-the-second-reading",
+       "v": "misses-the-second-reading"
+      }
+     },
+     {
+      "t": "She dislikes soup WITHOUT SALT.",
+      "g": "n",
+      "w": "n4",
+      "e": {
+       "v": "gives-it-to-the-action",
+       "b": "sees-two-where-one-makes-sense"
+      }
+     },
+     {
+      "t": "IN THE DARK he found the switch.",
+      "g": "v",
+      "w": "v4",
+      "e": {
+       "n": "gives-it-to-the-noun",
+       "b": "sees-two-where-one-makes-sense"
+      }
+     },
+     {
+      "t": "We watched the birds FROM THE NORTH.",
+      "g": "b",
+      "w": "b4",
+      "e": {
+       "n": "misses-the-second-reading",
+       "v": "misses-the-second-reading"
+      }
+     },
+     {
+      "t": "A letter FROM MY LANDLORD lay on the mat.",
+      "g": "n",
+      "w": "n5",
+      "e": {
+       "v": "gives-it-to-the-action",
+       "b": "sees-two-where-one-makes-sense"
+      }
+     },
+     {
+      "t": "Yusuf eats noodles WITH CHOPSTICKS.",
+      "g": "v",
+      "w": "v5",
+      "e": {
+       "n": "gives-it-to-the-noun",
+       "b": "sees-two-where-one-makes-sense"
+      }
+     },
+     {
+      "t": "He drew the queen IN THE GARDEN.",
+      "g": "b",
+      "w": "b5",
+      "e": {
+       "n": "misses-the-second-reading",
+       "v": "misses-the-second-reading"
+      }
+     },
+     {
+      "t": "We need a rope AS THICK AS MY THUMB.",
+      "g": "n",
+      "w": "n6",
+      "e": {
+       "v": "gives-it-to-the-action",
+       "b": "sees-two-where-one-makes-sense"
+      }
+     },
+     {
+      "t": "My aunt fixed the radio BEFORE LUNCH.",
+      "g": "v",
+      "w": "v6",
+      "e": {
+       "n": "gives-it-to-the-noun",
+       "b": "sees-two-where-one-makes-sense"
+      }
+     },
+     {
+      "t": "They discussed the noise AT THE MEETING.",
+      "g": "b",
+      "w": "b6",
+      "e": {
+       "n": "misses-the-second-reading",
+       "v": "misses-the-second-reading"
+      }
+     },
+     {
+      "t": "The boy IN THE YELLOW COAT is my nephew.",
+      "g": "n",
+      "w": "n7",
+      "e": {
+       "v": "gives-it-to-the-action",
+       "b": "sees-two-where-one-makes-sense"
+      }
+     },
+     {
+      "t": "We crossed the lake BY MOONLIGHT.",
+      "g": "v",
+      "w": "v7",
+      "e": {
+       "n": "gives-it-to-the-noun",
+       "b": "sees-two-where-one-makes-sense"
+      }
+     },
+     {
+      "t": "They fed the ducks ON THE BRIDGE.",
+      "g": "b",
+      "w": "b7",
+      "e": {
+       "n": "misses-the-second-reading",
+       "v": "misses-the-second-reading"
+      }
+     },
+     {
+      "t": "I know a shop THAT REPAIRS UMBRELLAS.",
+      "g": "n",
+      "w": "n8",
+      "e": {
+       "v": "gives-it-to-the-action",
+       "b": "sees-two-where-one-makes-sense"
+      }
+     },
+     {
+      "t": "She folded the map WITH GREAT CARE.",
+      "g": "v",
+      "w": "v8",
+      "e": {
+       "n": "gives-it-to-the-noun",
+       "b": "sees-two-where-one-makes-sense"
+      }
+     },
+     {
+      "t": "We wrote to our friends IN PERU.",
+      "g": "b",
+      "w": "b8",
+      "e": {
+       "n": "misses-the-second-reading",
+       "v": "misses-the-second-reading"
+      }
+     },
+     {
+      "t": "The houses NEAR THE RIVER have no cellars.",
+      "g": "n",
+      "w": "n9",
+      "e": {
+       "v": "gives-it-to-the-action",
+       "b": "sees-two-where-one-makes-sense"
+      }
+     },
+     {
+      "t": "He closed the box WITH A BANG.",
+      "g": "v",
+      "w": "v9",
+      "e": {
+       "n": "gives-it-to-the-noun",
+       "b": "sees-two-where-one-makes-sense"
+      }
+     },
+     {
+      "t": "He painted the boat ON THE LAKE.",
+      "g": "b",
+      "w": "b9",
+      "e": {
+       "n": "misses-the-second-reading",
+       "v": "misses-the-second-reading"
+      }
+     },
+     {
+      "t": "They sang a song ABOUT A LOST GOAT.",
+      "g": "n",
+      "w": "n10",
+      "e": {
+       "v": "gives-it-to-the-action",
+       "b": "sees-two-where-one-makes-sense"
+      }
+     },
+     {
+      "t": "The nurse wrapped my hand IN A HURRY.",
+      "g": "v",
+      "w": "v10",
+      "e": {
+       "n": "gives-it-to-the-noun",
+       "b": "sees-two-where-one-makes-sense"
+      }
+     },
+     {
+      "t": "She described the thief IN THE TAXI.",
+      "g": "b",
+      "w": "b10",
+      "e": {
+       "n": "misses-the-second-reading",
+       "v": "misses-the-second-reading"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "say-exactly-this",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "place",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Note: I had the flag. I waved to a girl.",
+      "a": "With my flag I waved to the girl.",
+      "no": {
+       "I waved to the girl with the flag.": "leaves-it-open",
+       "I waved to the girl who had the flag.": "says-something-else"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Note: The promise was made on Tuesday.",
+      "a": "On Tuesday he promised to call.",
+      "no": {
+       "He promised to call on Tuesday.": "leaves-it-open",
+       "He promised that he would call on Tuesday.": "says-something-else"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Note: The man was in the middle of a phone call. She stood beside him.",
+      "a": "She talked to a man who was on the phone.",
+      "no": {
+       "She talked to the man on the phone.": "leaves-it-open",
+       "She talked to the man by phone.": "says-something-else"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Note: The artist sat in the garden. The queen sat in her palace.",
+      "a": "Sitting in the garden, he drew the queen.",
+      "no": {
+       "He drew the queen in the garden.": "leaves-it-open",
+       "He drew the queen, who was in the garden.": "says-something-else"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Note: The boy held the sponge. The clown ran after him.",
+      "a": "The clown chased the boy who held a wet sponge.",
+      "no": {
+       "The clown chased the boy with a wet sponge.": "leaves-it-open",
+       "With a wet sponge, the clown chased the boy.": "says-something-else"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Note: The box is old. The coins in it are new.",
+      "a": "He keeps new coins in an old box.",
+      "no": {
+       "He keeps old coins in a new box.": "says-something-else",
+       "He keeps his coins in a box, old and new.": "leaves-it-open"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Note: Some cats take many naps. These cats are calmer.",
+      "a": "Cats that often nap are calmer.",
+      "no": {
+       "Cats that nap often are calmer.": "leaves-it-open",
+       "Cats that nap are often calmer.": "says-something-else"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Note: Ida had lost a ring. We found it, and it was under the piano.",
+      "a": "Under the piano we found the ring that Ida had lost.",
+      "no": {
+       "We found the ring that Ida had lost under the piano.": "leaves-it-open",
+       "We found the ring that Ida had hidden under the piano.": "says-something-else"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Note: The speech was about hunger in the mountains. It was given in town.",
+      "a": "In town she spoke about hunger in the mountains.",
+      "no": {
+       "She spoke about hunger in the mountains in town.": "leaves-it-open",
+       "In the mountains she spoke about hunger in town.": "says-something-else"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Note: The teacher was happy. She told the class the news.",
+      "a": "The happy teacher told the class the news.",
+      "no": {
+       "The teacher told the happy class the news.": "says-something-else",
+       "The teacher told the class the news about the trip, happy.": "leaves-it-open"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Note: The cousin lives in Accra. The letter was written elsewhere.",
+      "a": "I got a letter from my cousin who lives in Accra.",
+      "no": {
+       "I got a letter from my cousin in Accra.": "leaves-it-open",
+       "In Accra I got a letter from my cousin.": "says-something-else"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Note: The dog wore the red collar. The man did not.",
+      "a": "The man was walking a dog that wore a red collar.",
+      "no": {
+       "The man was walking the dog in a red collar.": "leaves-it-open",
+       "Wearing a red collar, the man was walking the dog.": "says-something-else"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Note: The class met daily. Its subject was rocks.",
+      "a": "Every day there was a class about rocks.",
+      "no": {
+       "There was a class about rocks found every day.": "says-something-else",
+       "There was a class about everyday rocks.": "says-something-else"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Note: They talked at the meeting. The noise was in the street.",
+      "a": "At the meeting they discussed the street noise.",
+      "no": {
+       "They discussed the noise at the meeting.": "leaves-it-open",
+       "In the street they discussed the noise of the meeting.": "says-something-else"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Note: The visitors were quiet. The guards were not.",
+      "a": "The quiet visitors passed the guards.",
+      "no": {
+       "The visitors passed the quiet guards.": "says-something-else",
+       "The visitors passed the guards as quiet as mice.": "leaves-it-open"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Note: He told us today. The shop burned down last year.",
+      "a": "He told us today that the shop had burned down.",
+      "no": {
+       "He told us that the shop had burned down today.": "says-something-else",
+       "He told us the shop had burned down, today.": "leaves-it-open"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Note: The ladder is tall. The tree is not.",
+      "a": "She leaned the tall ladder against the tree.",
+      "no": {
+       "She leaned the ladder against the tall tree.": "says-something-else",
+       "She leaned the ladder against the tree, tall as it was.": "leaves-it-open"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Note: The parents wore masks. The children did not.",
+      "a": "The parents, in masks, led the children in.",
+      "no": {
+       "The parents led the children in masks.": "leaves-it-open",
+       "The parents led in the masked children.": "says-something-else"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Note: The whole coat was made in one evening.",
+      "a": "In one evening she sewed a whole coat.",
+      "no": {
+       "She sewed a coat for one evening.": "says-something-else",
+       "She sewed a coat for one evening in winter.": "says-something-else"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Note: The guide spoke in a whisper. The bears slept.",
+      "a": "In a whisper the guide told us about the bears.",
+      "no": {
+       "The guide told us about bears in a whisper.": "leaves-it-open",
+       "The guide told us about the whispering bears.": "says-something-else"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Note: The film is for people over sixty. It is short.",
+      "a": "It is a short film for people over sixty.",
+      "no": {
+       "It is a film for short people over sixty.": "says-something-else",
+       "It is a film for people over sixty, short and sweet.": "leaves-it-open"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Note: The owner is new. The car is old.",
+      "a": "The new owner of the car is a dentist.",
+      "no": {
+       "The owner of the new car is a dentist.": "says-something-else",
+       "The owner of the car, new in town, is a dentist.": "says-something-else"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Note: I decided quickly. The leaving came a week later.",
+      "a": "I quickly decided to leave a week later.",
+      "no": {
+       "I decided to leave quickly a week later.": "says-something-else",
+       "I decided to leave quickly.": "leaves-it-open"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Note: The farmer was singing. The cow was not.",
+      "a": "Singing loudly, the farmer led the cow home.",
+      "no": {
+       "The farmer led the cow home singing loudly.": "leaves-it-open",
+       "The farmer led the loudly singing cow home.": "says-something-else"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-pictures-one-sentence",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "“The giant hit the wall with the ladder.”",
+      "a": "he hits with a ladder; the wall has a ladder on it",
+      "m": "“With a ladder the giant hit the wall.” “The giant hit the wall that had a ladder on it.”"
+     },
+     {
+      "l": "“We saw the island from the ferry.”",
+      "a": "we stood on the ferry; as a stubborn reader: an island that came from the ferry",
+      "m": "here only one reading makes sense; leave it"
+     },
+     {
+      "l": "“She fed the cat in her slippers.”",
+      "a": "she wears them; the cat sits in them",
+      "m": "“In her slippers she fed the cat.” “She fed the cat that was sitting in her slippers.”"
+     },
+     {
+      "l": "“He showed the guest the photo in the kitchen.”",
+      "a": "he and the guest stand in the kitchen; the photo hangs there, and he is somewhere else, perhaps on the phone; the photo shows a kitchen",
+      "m": "“In the kitchen he showed the guest the photo.” “He showed the guest the photo that hung in the kitchen.”"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a sentence: {l}",
+   "ask": "draw it as you first see it | draw it as a stubborn reader could see it | compare: {a} | write one sentence for each picture that fits only this picture | compare: {m} | who would be misled in real life, and who would only smile?",
+   "watch": [
+    {
+     "see": "you can draw only one picture",
+     "means": "your first idea hides the other",
+     "next": "let the phrase hang on the noun right before it, then on the action"
+    },
+    {
+     "see": "your repair still fits both",
+     "means": "moving is not always enough",
+     "next": "try “who had” or “that lay”"
+    },
+    {
+     "see": "you add “which” with no noun near it",
+     "means": "then a new gap opens",
+     "next": "put the clause right after its noun"
+    },
+    {
+     "see": "you say: everybody knows what is meant",
+     "means": "often true, and then you may leave it",
+     "next": "say what tells the reader"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "phrase-on-the-move",
+   "can": "move",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "“The guard told the visitors to wait.”",
+      "p": "“in the morning”"
+     },
+     {
+      "s": "“My cousin heard that the bridge was closed.”",
+      "p": "“at noon”"
+     },
+     {
+      "s": "“She asked the boy to paint the shed.”",
+      "p": "“with a smile”"
+     },
+     {
+      "s": "“The captain said that we were lost.”",
+      "p": "“without any doubt”"
+     }
+    ]
+   },
+   "materials": "paper, scissors or slips, pencil",
+   "setup": "write each word of the sentence on a slip: {s} and the phrase {p} on one long slip",
+   "ask": "put the phrase at the front, in the middle and at the end | at each place, ask: what does it tell about? | mark the places: one reading, two readings, no English | find the place where it can be read two ways, and write both meanings | make a rule from what you found: when is the front safe, when is the end?",
+   "watch": [
+    {
+     "see": "you find that the front is always safe",
+     "means": "mostly: there it goes with the first verb",
+     "next": "try a sentence where the second verb needs it"
+    },
+    {
+     "see": "you skip the middle",
+     "means": "some places there are fine",
+     "next": "read it aloud with a small stop on both sides"
+    },
+    {
+     "see": "you change the words to make it fit",
+     "means": "then the test is a new one",
+     "next": "move only the long slip"
+    },
+    {
+     "see": "two places say the same",
+     "means": "that happens",
+     "next": "which one is easier to read?"
+    }
+   ],
+   "safety": "scissors with round tips, or tear the paper"
+  }
+ ],
+ "left_out": {
+  "only, almost, even and the like": "adverb-placement-and-scope",
+  "openings that dangle": "dangling-modifier-repair",
+  "order of adjectives": "adjective-order-and-coordination"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/mechanics/sentence_clarity.html"
+ ],
+ "lines": {
+  "hang": "What does the phrase in capitals tell about?",
+  "hang.n": "it says which one or what kind",
+  "hang.v": "it says how, where or when it is done",
+  "hang.b": "both pictures make sense, and nothing in the sentence decides",
+  "hang.n1": "it tells which woman",
+  "hang.v1": "a can has no spoon; it tells how he opened it",
+  "hang.b1": "I may have the flag, or the girl may",
+  "hang.n2": "it tells what kind of lamp",
+  "hang.v2": "she was silent; it tells how she read",
+  "hang.b2": "either of them may hold the sponge",
+  "hang.n3": "it tells which key",
+  "hang.v3": "it tells how long the painting took",
+  "hang.b3": "by phone, or to a man who was on the phone",
+  "hang.n4": "it tells which soup she dislikes",
+  "hang.v4": "at the front it tells how things stood when he found it",
+  "hang.b4": "birds that come from the north, or we stood in the north",
+  "hang.n5": "It tells which letter.",
+  "hang.v5": "it tells how he eats; chopsticks are no part of the dish",
+  "hang.b5": "the queen was there, or he sat there and drew",
+  "hang.n6": "it tells what kind of rope",
+  "hang.v6": "it tells when she fixed it",
+  "hang.b6": "the noise was there, or the talk took place there",
+  "hang.n7": "it tells which boy",
+  "hang.v7": "it tells how it was when we crossed",
+  "hang.b7": "the ducks sat there, or the people stood there",
+  "hang.n8": "it tells what kind of shop",
+  "hang.v8": "the care is hers, not the map’s",
+  "hang.b8": "the friends live there, or we wrote while we were there",
+  "hang.n9": "it tells which houses",
+  "hang.v9": "the closing made the noise",
+  "hang.b9": "the boat was there, or he sat there and painted",
+  "hang.n10": "it tells what the song is about",
+  "hang.v10": "the nurse was in a hurry, not the hand",
+  "hang.b10": "the thief sat in the taxi, or she spoke there",
+  "place.i1": "Which sentence says what the note means, and only that?",
+  "place.i1.why": "“my” and the place at the front give the flag to me",
+  "place.i2": "Which sentence says what the note means, and only that?",
+  "place.i2.why": "at the front, the day belongs to the promise",
+  "place.i3": "Which sentence says what the note means, and only that?",
+  "place.i3.why": "the clause with “who” holds the phone fast to the man",
+  "place.i4": "Which sentence says what the note means, and only that?",
+  "place.i4.why": "the opening tells about the subject, “he”",
+  "place.i5": "Which sentence says what the note means, and only that?",
+  "place.i5.why": "“who held” can only tell about the boy",
+  "place.i6": "Which sentence says what the note means, and only that?",
+  "place.i6.why": "each adjective stands before its own noun",
+  "place.i7": "Which sentence says what the note means, and only that?",
+  "place.i7.why": "“often” stands before “nap,” away from “are”",
+  "place.i8": "Which sentence says what the note means, and only that?",
+  "place.i8.why": "at the front, the place belongs to “found”",
+  "place.i9": "Which sentence says what the note means, and only that?",
+  "place.i9.why": "the two places stand at the two ends, each beside its word",
+  "place.i10": "Which sentence says what the note means, and only that?",
+  "place.i10.why": "the adjective stands right before “teacher”",
+  "place.i11": "Which sentence says what the note means, and only that?",
+  "place.i11.why": "“who lives” ties the city to the cousin",
+  "place.i12": "Which sentence says what the note means, and only that?",
+  "place.i12.why": "“that wore” tells about the dog",
+  "place.i13": "Which sentence says what the note means, and only that?",
+  "place.i13.why": "the time stands at the front, away from the rocks",
+  "place.i14": "Which sentence says what the note means, and only that?",
+  "place.i14.why": "the place at the front, and “street” right before “noise”",
+  "place.i15": "Which sentence says what the note means, and only that?",
+  "place.i15.why": "the adjective stands before its noun",
+  "place.i16": "Which sentence says what the note means, and only that?",
+  "place.i16.why": "“today” stands by “told”",
+  "place.i17": "Which sentence says what the note means, and only that?",
+  "place.i17.why": "the adjective stands before its noun",
+  "place.i18": "Which sentence says what the note means, and only that?",
+  "place.i18.why": "the phrase stands right after “the parents”",
+  "place.i19": "Which sentence says what the note means, and only that?",
+  "place.i19.why": "the time of sewing stands at the front",
+  "place.i20": "Which sentence says what the note means, and only that?",
+  "place.i20.why": "the whisper stands beside the guide",
+  "place.i21": "Which sentence says what the note means, and only that?",
+  "place.i21.why": "“short” stands before “film”",
+  "place.i22": "Which sentence says what the note means, and only that?",
+  "place.i22.why": "“new” stands before “owner”",
+  "place.i23": "Which sentence says what the note means, and only that?",
+  "place.i23.why": "“quickly” before “decided” cannot reach “leave”",
+  "place.i24": "Which sentence says what the note means, and only that?",
+  "place.i24.why": "the opening tells about the subject, the farmer"
+ }
+}

@@ -23,59 +23,86 @@ status: validated
 # Forming Negative Sentences
 
 ## Core Idea
-Negative sentences are formed by adding an auxiliary verb and 'not' (or the contraction n't) after the first auxiliary. In simple sentences, you must add a form of 'do' before adding 'not'. For example: 'She walks' becomes 'She does not walk' and 'They were running' becomes 'They were not running.'
+A negative sentence says that something is not so. Put “not” right after the first helping verb or after a form of “be”: “She has not eaten.” “The soup is not hot.” If there is neither, a form of “do” comes in, and “He left” becomes “He did not leave.” The helper now shows the time, so the main verb goes back to its plain form. Other kinds of English have other rules.
 
 ## How It's Best Learned
-Start with simple present tense and add 'not' with do/does, then move to past tense with 'did not', then to sentences with existing auxiliaries like 'was not' or 'have not'. Practice both full forms (do not) and contractions (don't).
+1. Take a plain statement, such as “Lena likes loud music.”
+2. Look for a helping verb or a form of “be,” and ring it.
+3. If you find one, put “not” right after it.
+4. If you find none, put in “do,” “does” or “did,” then “not.”
+5. Set the main verb back to its plain form, so “likes” becomes “like.”
+6. Check how many words show the time or the -s. It must be one.
+7. Try five statements with “is,” “can,” “has,” a verb with -s and a past verb.
+
+If you are stuck, ask the question first: “Does Lena like it?” The helper you hear is the one you need. Alone, write a statement, wait, then turn it. A partner can say statements for you to turn.
 
 ## Common Misconceptions
-Students often put 'not' directly after the main verb without an auxiliary ('She walks not' instead of 'She does not walk'). They may also confuse where to place the 'n't contraction. Some learners think they need to change the main verb form when adding 'not'.
+- “Put ‘not’ after any verb.” “She walks not” is older English. Today it is “She does not walk.”
+- “‘He did not went’ is how to say it in school.” “Did” shows the past already, so it is “go.”
+- On the idea that every negative needs “do”: a form of “be” and helpers like “can” or “has” carry “not” themselves.
+- “‘Not all came’ means that nobody came.” It means that some stayed away, while others came.
+- “Two negatives always make a yes.” In many dialects “I ain’t never been there” counts once. School English marks it once.
 
 ## Questions
 
 ```yaml
-- question: "Which is the correct way to negate the sentence 'He left early'?"
+- question: "In school English, which sentence is the negative of “He left early”?"
   type: multiple-choice
   options:
-    - "He left not early"
-    - "He not left early"
-    - "He did not leave early"
-    - "He didn't left early"
-  answer: 2
-  explanation: "Option C is correct. 'Left' is a simple past verb with no overt auxiliary, so do-support is required: 'did' carries the past tense and 'leave' reverts to its base form. Option A ('He left not early') is archaic and non-standard. Option B ('He not left early') is ungrammatical — 'not' cannot appear before the main verb. Option D uses the contraction correctly but keeps 'left' in past form instead of reverting to the base form 'leave' — a very common learner error."
+    - "He did not leave early."
+    - "He did not left early."
+    - "He not left early."
+    - "He was not leave early."
+  answer: 0
+  explanation: "“Did” shows the past, and “leave” is plain. “Did not left” shows the past twice, “he not left” has no helper, and “was” does not go with “leave.”"
 
-- question: "In 'She does not walk,' where has the tense information gone compared to the affirmative 'She walks'?"
+- question: "In “She does not walk,” which word shows that it is about now and about “she”?"
   type: multiple-choice
   options:
-    - "The tense is lost — 'walk' has no tense marker in its base form"
-    - "The tense remains on the main verb 'walk'"
-    - "The tense has moved from the main verb to the auxiliary 'does'"
-    - "The tense is expressed jointly by both 'does' and 'walk' together"
-  answer: 2
-  explanation: "The tense moves to the auxiliary 'does,' which carries both the third-person singular agreement and the present tense. The main verb 'walk' reverts to its uninflected base form. This is why do-support feels like the verb 'loses' its tense — it hasn't disappeared; it has relocated. Understanding this transfer is key to forming negatives correctly across all simple tenses."
+    - "walk"
+    - "does"
+    - "not"
+    - "none of the words"
+  answer: 1
+  explanation: "“Does” has the -s that “walks” had. “Walk” is plain, and “not” only denies."
 
-- question: "To negate 'She sings nearly every day,' you should insert 'not' directly after the main verb to get 'She sings not most days.'"
+- question: "“Not all the guests stayed” means that every guest left."
   type: true-false
   answer: false
-  explanation: "This construction is archaic and non-standard in modern English. Modern negation requires an auxiliary before 'not.' Since 'sings' has no auxiliary in the affirmative form, you must use do-support: 'She does not sing every day.' The main verb also reverts to its base form 'sing.' Inserting 'not' directly after the main verb was possible in Early Modern English but sounds unnatural and is avoided in contemporary usage."
+  explanation: "“Not” stands on “all,” so some left, and others may have stayed. For nobody, you say “None of the guests stayed.”"
 
-- question: "When do-support is used to negate a simple past sentence, the auxiliary 'did' absorbs the past tense and the main verb reverts to its base form — so 'He went' becomes 'He did not go,' not 'He did not went.'"
+- question: "“The tea is not hot” needs no form of “do.”"
   type: true-false
   answer: true
-  explanation: "Exactly right. 'Did' carries the past tense, and the main verb returns to its base form: 'He did not go.' Errors like 'He didn't went' are common precisely because learners try to mark tense on both the auxiliary and the main verb. But in English, tense is marked only once — on the first auxiliary. Once 'did' is present, the main verb must be in its uninflected base form."
+  explanation: "“Is” is a form of “be” and carries “not” itself. “Do” comes in only when there is no “be” and no helping verb."
 
-- question: "Why does English require inserting a form of 'do' to negate simple present and simple past sentences, when sentences with existing auxiliaries (like 'She was walking' or 'They have finished') don't need it?"
+- question: "Turn “Lena likes tea” into a negative and say why “likes” changes."
   type: short-answer
-  answer: "English negation works by placing 'not' after the first auxiliary verb. Simple present and simple past sentences have no overt auxiliary in their affirmative forms ('She walks,' 'He left'), so there is no site for 'not' to attach to. 'Do' is inserted as a dummy auxiliary — it carries the tense and agreement so that 'not' has a grammatical position. Sentences with existing auxiliaries already provide that attachment site, so no insertion is needed."
-  explanation: "This is the principle of 'do-support.' It reflects a fundamental feature of English syntax: negation must attach to an auxiliary. When none is present, the language supplies one. The 'do' doesn't add lexical meaning — it is a purely grammatical placeholder carrying tense. Once you see 'do' as a carrier of tense rather than a meaningful verb, the entire negation system becomes predictable and consistent."
+  answer: "Lena does not like tea. There is no helper, so “does” comes in. It takes the -s, and “like” goes back to its plain form."
+  explanation: "The -s is shown only once. “Does not likes” would show it twice."
 ```
 
 ## Explainer
 
-You already know that auxiliary verbs carry meaning about modality, tense, and aspect — things like "can," "will," "have," and "be." Negation in English works by inserting "not" immediately after the first auxiliary in a verb phrase. In "She was running," "was" is the auxiliary, so the negative is "She was not running." In "They have finished," the negative is "They have not finished." The rule is consistent: find the first auxiliary, and place "not" after it.
+A negative sentence says that something is not so. School English has a clear way of building it.
 
-The complication arises with simple present and simple past tenses, which have no overt auxiliary in their affirmative forms. "She walks" contains only a main verb with no helper. To negate it, English requires **do-support**: you insert the appropriate form of "do" as a dummy auxiliary, then place "not" after it. "She walks" becomes "She does not walk" — the "does" carries the tense and agreement, and the main verb reverts to its base form. The same logic applies to simple past: "He left" becomes "He did not leave," with "did" absorbing the past tense and "leave" returning to the base form.
+Try it with this statement: “My aunt brought the drums.”
 
-This is the heart of why negation trips learners up. The main verb seems to "lose" its tense marking when "do" is inserted — "walks" becomes "walk," "left" becomes "leave." But the tense hasn't disappeared; it has moved from the main verb to the auxiliary. **Do-support** is the mechanism English uses to give negation a site to attach to when no other auxiliary is present in the affirmative form. Once you understand that auxiliary verbs are the carriers of tense and negation, and that "do" is inserted as a placeholder when none exists, the pattern becomes predictable.
+1. Is there a form of “be” or a helping verb? No.
+2. “Brought” is in the past, so “did” comes in.
+3. “Not” follows “did.”
+4. “Brought” goes back to “bring.” Now you have: “My aunt did not bring the drums.”
 
-A useful check: identify the first auxiliary and confirm that "not" (or the contraction "n't") follows it — never the main verb directly. "She walks not" is archaic and non-standard; "She not walks" is ungrammatical in modern English. The contracted forms "doesn't" and "didn't" follow the same logic: "n't" attaches to the auxiliary, not to the main verb. Practicing with progressively complex verb phrases — those with modals, perfects, and passives — will make this rule feel automatic.
+Check it: only “did” shows the past.
+
+Compare a sentence with a helper. “My aunt has brought the drums” becomes “My aunt has not brought the drums.” Here “brought” stays, since it belongs to “has.” You can also join n’t to the helper, as in “didn’t” and “hasn’t.”
+
+Try the steps once more with “Lena likes loud music.” There is no helper and no form of “be.” The verb has an -s, so “does” comes in and takes it. Then “likes” goes back to “like”: “Lena does not like loud music.” If you write “does not likes,” the -s shows twice.
+
+Next, watch what “not” stands on. “Not all the cups broke” leaves some broken and some whole. “None of the cups broke” leaves all of them whole. “You must not” forbids, but “you do not have to” leaves you free.
+
+Other kinds of English have rules of their own. In many, “I ain’t never been there” is one negation marked twice. Its speakers follow a rule, and they are not counting wrong. In African American English, “He don’t be in school” means that he is usually not in school.
+
+School English is one kind of English. It is the one that most schools and offices ask for in writing. It is worth knowing beside your own.
+
+When you write for school, find the helper first. Then count the words that show the time. There should be only one.

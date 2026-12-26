@@ -25,60 +25,87 @@ status: validated
 # Progressive and Perfect Verb Aspects
 
 ## Core Idea
-Aspect describes how an action unfolds in time, distinct from tense, which locates it in time. The progressive aspect (be + -ing) presents an action as ongoing or in progress (She is writing; He was running), while the perfect aspect (have + past participle) presents an action as completed with relevance to a later point in time (She has written three chapters; He had already left). These two aspects can combine with any tense and even with each other — the present perfect progressive (has been writing) captures an action that started in the past, continued, and remains relevant now.
+A verb can tell when something is, and how you look at it. The second is called aspect. With the progressive, you stand in the middle: “She was painting.” With the perfect, you look back from a later point: “She has painted the door.” The perfect can also reach up to that point: “She has lived here since May.”
 
 ## How It's Best Learned
-Create timeline diagrams showing when actions start, continue, and end, then match each diagram to the correct aspect form. Practice converting between simple, progressive, and perfect forms of the same verb, noting how each version frames the action differently.
+1. Choose an action, such as painting a door.
+2. Draw a line for time and an eye where the speaker stands.
+3. For a whole act, draw a cross: “She painted the door.”
+4. For the middle, draw a bar round the eye: “She was painting.”
+5. For a look back, put a cross before the eye: “She has painted the door.”
+6. For something from then up to the eye, write “She has been painting since noon.”
+7. Move the eye into the past and use “was” and “had.”
+
+If you are stuck, ask whether you could still have stopped it at that moment. If yes, it is progressive. A partner can point at a drawing, and you say the sentence.
 
 ## Common Misconceptions
-- Confusing tense with aspect: "is writing" and "was writing" are both progressive — they differ in tense (present vs past), not aspect.
-- Assuming the present perfect (has written) is simply another way to say the past tense (wrote); the present perfect emphasizes a connection to the present that the simple past does not.
+- “The perfect means that it is over.” Not in “She has lived here since May,” where she still lives there.
+- “‘Was crossing’ means that he got across.” It puts him in the middle, and the end is not told.
+- On “I have met her yesterday”: a finished time wants the simple past, “I met her yesterday.”
+- “‘Did you eat yet?’ is a mistake.” It is common in America, while many British speakers say “Have you eaten yet?”
+- “‘She be working’ is a wrong ‘is.’” In African American English it means that she usually works.
 
 ## Questions
 
 ```yaml
-- question: "A student writes: 'She has lived in Paris, so she knows it well.' Her teacher suggests changing 'has lived' to 'lived.' How would this change the meaning?"
+- question: "Which sentence tells you that the aunt still works at the zoo?"
   type: multiple-choice
   options:
-    - "It would have no effect — present perfect and simple past are interchangeable for past events"
-    - "It would remove the implication that her Parisian experience is currently relevant to her knowledge of the city"
-    - "It would imply she no longer lives in Paris, while 'has lived' says nothing about her current location"
-    - "It would make the sentence grammatically incorrect because 'lived' requires a specific time reference"
+    - "She worked at the zoo for nine years."
+    - "She has worked at the zoo for nine years."
+    - "She had worked at the zoo for nine years."
+    - "She was working at the zoo that year."
   answer: 1
-  explanation: "The present perfect ('has lived') presents the experience as completed but with a bridge to the present — her past living there is directly relevant now. The simple past ('lived') reports a past event neutrally, without asserting present relevance. Option A is the classic misconception: these two forms are not interchangeable. Option C reverses the relationship — the simple past is actually neutral about current status, while the present perfect emphasizes present relevance."
+  explanation: "“Has worked … for” reaches up to now. “Worked,” “had worked” and “was working” speak of an earlier time and do not tell about now."
 
-- question: "In the sentence 'She was writing when the phone rang,' what does the progressive aspect specifically contribute?"
+- question: "“Omar was crossing the river when the rope broke.” Where was he?"
   type: multiple-choice
   options:
-    - "It signals that the writing was completed before the phone rang"
-    - "It places the writing in the past, just as the simple past would"
-    - "It frames the writing as already in progress at the moment of interruption — the reader is placed inside the ongoing action"
-    - "It indicates that the writing resumed after the call ended"
+    - "on the other side"
+    - "on this side"
+    - "on his way over"
+    - "back at home"
   answer: 2
-  explanation: "The progressive aspect zooms in on the interior of an action — it presents it as ongoing and unfolding. 'Was writing' tells us writing was already underway when the phone rang, creating a sense of duration and incompleteness. Compare 'She wrote a letter' (completed event) vs. 'She was writing a letter' (action in progress, possibly interrupted). Option A describes the perfect aspect, not the progressive."
+  explanation: "The progressive puts him in the middle. How it ended is not told."
 
-- question: "The sentences 'He is writing' and 'He was writing' differ in aspect but share the same tense."
+- question: "“She is painting” and “She was painting” differ in time, not in the way of looking."
+  type: true-false
+  answer: true
+  explanation: "Both put us in the middle, one now and one earlier."
+
+- question: "“We have met yesterday” is usual school English."
   type: true-false
   answer: false
-  explanation: "This is the reverse of the truth. Both sentences use the progressive aspect (be + -ing), which describes the action as ongoing. What differs between them is tense: 'is writing' is present tense and 'was writing' is past tense. Aspect (progressive) and tense (present vs. past) are independent dimensions — you can have any combination of the two."
+  explanation: "“Yesterday” is a finished time, so write “We met yesterday.” The perfect goes with a time that reaches up to now."
 
-- question: "The present perfect tense ('I have eaten') is simply a more formal or polite way to express the simple past ('I ate') and can always be substituted for it without changing meaning."
-  type: true-false
-  answer: false
-  explanation: "The present perfect and simple past convey different aspects. The simple past ('I ate') reports a completed past event as a pure fact — it locates the action in time. The present perfect ('I have eaten') presents the action as completed with relevance to the present moment — 'I am now someone who has eaten, I'm not hungry.' This is why 'Have you ever been to Tokyo?' asks about life experience with present relevance, while 'Did you go to Tokyo last year?' asks about a specific past event. They cannot always be substituted."
-
-- question: "What is the difference between tense and aspect, and why does the distinction matter for choosing the right verb form?"
+- question: "What is the difference between “The snow is melting” and “The snow has melted”?"
   type: short-answer
-  answer: "Tense locates an action in time (past, present, future). Aspect describes the shape or internal structure of the action — whether it is ongoing, completed, or completed-but-still-relevant. They are independent: you can have a past progressive ('was running') combining past tense with progressive aspect, or a present perfect ('has finished') combining present relevance with completed aspect. The distinction matters because choosing the wrong verb form changes what you communicate: 'I ate' (past tense, simple aspect) is a neutral report, while 'I have eaten' (present perfect) signals present relevance, and 'I was eating' (past progressive) presents the action as interrupted or ongoing."
-  explanation: "Many learners conflate tense with aspect because English often expresses them through the same word or phrase. The key test is to ask two separate questions: (1) When does the action occur? (tense) and (2) How is the action shaped in time — ongoing, completed, completed-but-relevant? (aspect). A timeline diagram that marks start, duration, and endpoint for each form makes the distinction concrete."
+  answer: "In the first we are in the middle, and some snow is left. In the second it is done, and we see the result."
+  explanation: "The progressive looks from inside, and the perfect looks back."
 ```
 
 ## Explainer
 
-You already know that **tense** locates an action in time — past, present, or future. **Aspect** is a different dimension: it describes the *shape* of an action in time. Is the action ongoing? Completed? Completed-but-still-relevant? Tense and aspect are independent, which is why you can have a "past progressive" (was running) or a "present perfect" (has finished) — a mix of different tenses and aspects. The key insight is that changing the aspect changes how the reader experiences the action, not when it happened.
+A verb tells two things. Tense tells when something is. Aspect tells how you look at it. You can stand in the middle of an action, or look back on it.
 
-The **progressive aspect** (formed with *be* + the *-ing* participle) frames an action as in progress, unfolding, or ongoing at a reference point. "She is writing" presents the writing as happening right now, in the middle. "She was writing when the phone rang" puts you inside the act of writing — it was already underway when something else happened. The progressive creates a sense of duration and incompleteness. It zooms in on the action's interior. Compare "I read the book" (a completed event, simple past) with "I was reading the book" (an ongoing activity, past progressive) — the second implies something might have interrupted it.
+Try it with a door and the hour of eight. Stop the clock at each sentence.
 
-The **perfect aspect** (formed with *have* + the past participle) presents an action as completed but with a bridge to a later point in time. "She has written three chapters" doesn't just report a past event — it announces its current relevance. The chapters exist *now* as a result. This is why "I have eaten" and "I ate" feel different: the simple past is pure report ("at some point in the past, eating occurred"); the present perfect connects the eating to now ("I am, as of this moment, a person who has eaten — I'm not hungry"). The perfect aspect is relational: it always involves a completed event being measured against a later moment.
+1. “At eight Rosa was painting the door.” She has the brush in her hand, and half the door is done.
+2. “By eight Rosa had painted the door.” It is finished.
+3. “At eight Rosa had been painting for three hours.” She began at five, and the work reaches up to eight.
 
-These aspects can combine freely with tense and with each other. The **past perfect** (had written) establishes a completed event in the past before another past event — "She had already left when he arrived" sequences two past events clearly. The **present perfect progressive** (has been writing) stacks both aspects: the action started in the past, has been ongoing, and is still relevant now — "She has been writing for three hours" conveys sustained continuous effort with present implications. Drawing a timeline with marks for start, duration, and end point for each construction is the fastest way to build reliable intuition about which form to choose.
+Here is how to build the forms. The progressive takes a form of “be” and a verb with “-ing.” The perfect takes a form of “have” and the participle, such as “painted.” You can use both together.
+
+Tense moves the clock: “is painting,” “was painting,” “will be painting.”
+
+The progressive does not tell the end. “He was crossing the river” does not say that he arrived.
+
+A finished time, such as “yesterday” or “last year,” goes with the simple past. Words for states, such as “know” and “own,” are seldom progressive in school English. You say “I know her.”
+
+Now compare two more. “The snow is melting” puts you in the middle, so some snow is still there. “The snow has melted” looks back, so the ground is free of it. You can test any verb this way. Ask whether you could still stop the action at that moment. If you could, you are in the middle of it. If a form of “have” stands there too, as in “has been painting,” you also look back to the start.
+
+Places differ too. Many Americans ask, “Did you eat yet?” Many British speakers ask, “Have you eaten yet?” Both are right.
+
+African American English has “She be working” for a habit. School English needs an extra word for that: “She usually works.”
+
+When you choose a form, ask where your reader should stand.

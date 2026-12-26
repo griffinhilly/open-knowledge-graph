@@ -1,0 +1,808 @@
+{
+ "topic": "progressive-and-perfect-aspects",
+ "learner": "self",
+ "understand": {
+  "two": "two questions to a verb: when is it (tense), and how do we look at it (aspect)",
+  "prog": "progressive, be + -ing: we stand in the middle: At eight Rosa was painting",
+  "perf": "perfect, have + participle: we look back from a later point: By eight Rosa had painted the door",
+  "still": "the perfect can also reach up to that point and go on: She has lived here since May",
+  "both": "both together: She has been painting since noon: began before, up to now, often still going on",
+  "limit": "a finished time, such as yesterday or last year, goes with the simple past: We met yesterday; a state such as know or own is seldom progressive",
+  "dialect": "African American English has a form of its own for habits: She be working means she usually works; school English needs a word such as usually",
+  "region": "with just, already and yet, Americans often use the simple past (Did you eat yet?), many British speakers the perfect; both are right"
+ },
+ "can": {
+  "moment": {
+   "claim": "explain",
+   "does": "says how an action stands at a named moment"
+  },
+  "infer": {
+   "claim": "transfer",
+   "does": "draws from the verb form what is certain and what stays open"
+  },
+  "line": {
+   "claim": "produce",
+   "does": "draws time lines for one action in several forms and lets another person read them"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "chooses aspects for a caption, a diary and a report, and compares with other Englishes"
+  }
+ },
+ "errors": {
+  "middle-as-done": {
+   "looks": "takes an action in progress for a finished one",
+   "suggests": "the past form of “be” sounds like the end",
+   "next": "at that moment: could you still have stopped it?"
+  },
+  "middle-as-since": {
+   "looks": "sees a length that is not told",
+   "suggests": "an action in progress has a beginning, but nobody names it",
+   "next": "is there “since,” “for” or “have”?"
+  },
+  "done-as-middle": {
+   "looks": "takes a finished action for one in progress",
+   "suggests": "both speak of the past",
+   "next": "is there a form of “have” with a participle?"
+  },
+  "done-as-since": {
+   "looks": "takes a finished action for one that goes on",
+   "suggests": "both have a form of “have”",
+   "next": "does it stop before the moment, or reach it?"
+  },
+  "since-as-middle": {
+   "looks": "overlooks the look back",
+   "suggests": "a small word such as “has” or “been” is easy to miss",
+   "next": "find the form of “have”"
+  },
+  "since-as-done": {
+   "looks": "thinks that it is over",
+   "suggests": "the perfect often tells of finished things",
+   "next": "does “since” or “for” reach up to the moment?"
+  },
+  "takes-the-attempt-for-the-end": {
+   "looks": "takes the way for the goal",
+   "suggests": "“was crossing” sounds like “crossed”",
+   "next": "did they arrive? which word says so?"
+  },
+  "closes-an-open-time": {
+   "looks": "ends something that may still go on, or the other way round",
+   "suggests": "the forms look alike",
+   "next": "is the time named over or still running?"
+  },
+  "adds-a-fact": {
+   "looks": "adds something that the form does not tell",
+   "suggests": "it is likely",
+   "next": "which word says so?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "stop-the-clock",
+   "can": "moment",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "moment",
+    "groups": {
+     "m": "In the middle; no word on how long",
+     "d": "Finished before that time",
+     "l": "It began earlier and reaches up to that time"
+    },
+    "items": [
+     {
+      "t": "AT EIGHT Rosa was painting the door.",
+      "g": "m",
+      "w": "m1",
+      "e": {
+       "d": "middle-as-done",
+       "l": "middle-as-since"
+      }
+     },
+     {
+      "t": "BY EIGHT Rosa had painted the door.",
+      "g": "d",
+      "w": "d1",
+      "e": {
+       "m": "done-as-middle",
+       "l": "done-as-since"
+      }
+     },
+     {
+      "t": "NOW Rosa has been painting since noon, and there is more to do.",
+      "g": "l",
+      "w": "l1",
+      "e": {
+       "m": "since-as-middle",
+       "d": "since-as-done"
+      }
+     },
+     {
+      "t": "RIGHT NOW the kettle is boiling.",
+      "g": "m",
+      "w": "m2",
+      "e": {
+       "d": "middle-as-done",
+       "l": "middle-as-since"
+      }
+     },
+     {
+      "t": "NOW I have found my glasses.",
+      "g": "d",
+      "w": "d2",
+      "e": {
+       "m": "done-as-middle",
+       "l": "done-as-since"
+      }
+     },
+     {
+      "t": "TODAY they have lived in this house for ten years.",
+      "g": "l",
+      "w": "l2",
+      "e": {
+       "m": "since-as-middle",
+       "d": "since-as-done"
+      }
+     },
+     {
+      "t": "WHEN THE LIGHTS WENT OUT, we were playing cards.",
+      "g": "m",
+      "w": "m3",
+      "e": {
+       "d": "middle-as-done",
+       "l": "middle-as-since"
+      }
+     },
+     {
+      "t": "WHEN THE FILM BEGAN, we had eaten all the nuts.",
+      "g": "d",
+      "w": "d3",
+      "e": {
+       "m": "done-as-middle",
+       "l": "done-as-since"
+      }
+     },
+     {
+      "t": "AT THAT TIME I had known her for a month.",
+      "g": "l",
+      "w": "l3",
+      "e": {
+       "m": "since-as-middle",
+       "d": "since-as-done"
+      }
+     },
+     {
+      "t": "THIS TIME TOMORROW we will be crossing the lake.",
+      "g": "m",
+      "w": "m4",
+      "e": {
+       "d": "middle-as-done",
+       "l": "middle-as-since"
+      }
+     },
+     {
+      "t": "BY FRIDAY they will have built the stage.",
+      "g": "d",
+      "w": "d4",
+      "e": {
+       "m": "done-as-middle",
+       "l": "done-as-since"
+      }
+     },
+     {
+      "t": "IN JUNE it had been dry since March.",
+      "g": "l",
+      "w": "l4",
+      "e": {
+       "m": "since-as-middle",
+       "d": "since-as-done"
+      }
+     },
+     {
+      "t": "AT MIDNIGHT somebody was singing in the yard.",
+      "g": "m",
+      "w": "m5",
+      "e": {
+       "d": "middle-as-done",
+       "l": "middle-as-since"
+      }
+     },
+     {
+      "t": "BEFORE THE STORM CAME, he had closed the shutters.",
+      "g": "d",
+      "w": "d5",
+      "e": {
+       "m": "done-as-middle",
+       "l": "done-as-since"
+      }
+     },
+     {
+      "t": "NOW he has owned that hat all his life.",
+      "g": "l",
+      "w": "l5",
+      "e": {
+       "m": "since-as-middle",
+       "d": "since-as-done"
+      }
+     },
+     {
+      "t": "AS I CAME IN, the twins were hiding the cake.",
+      "g": "m",
+      "w": "m6",
+      "e": {
+       "d": "middle-as-done",
+       "l": "middle-as-since"
+      }
+     },
+     {
+      "t": "TODAY the letter has arrived at last.",
+      "g": "d",
+      "w": "d6",
+      "e": {
+       "m": "done-as-middle",
+       "l": "done-as-since"
+      }
+     },
+     {
+      "t": "BY THEN we had been waiting for an hour in the rain.",
+      "g": "l",
+      "w": "l6",
+      "e": {
+       "m": "since-as-middle",
+       "d": "since-as-done"
+      }
+     },
+     {
+      "t": "AT NOON the ferry was entering the harbor.",
+      "g": "m",
+      "w": "m7",
+      "e": {
+       "d": "middle-as-done",
+       "l": "middle-as-since"
+      }
+     },
+     {
+      "t": "WHEN I REACHED THE STOP, the bus had gone.",
+      "g": "d",
+      "w": "d7",
+      "e": {
+       "m": "done-as-middle",
+       "l": "done-as-since"
+      }
+     },
+     {
+      "t": "NEXT MAY she will have worked here for thirty years.",
+      "g": "l",
+      "w": "l7",
+      "e": {
+       "m": "since-as-middle",
+       "d": "since-as-done"
+      }
+     },
+     {
+      "t": "WHILE YOU SLEPT, snow was falling.",
+      "g": "m",
+      "w": "m8",
+      "e": {
+       "d": "middle-as-done",
+       "l": "middle-as-since"
+      }
+     },
+     {
+      "t": "BY THE END OF MAY she had read forty books.",
+      "g": "d",
+      "w": "d8",
+      "e": {
+       "m": "done-as-middle",
+       "l": "done-as-since"
+      }
+     },
+     {
+      "t": "TODAY the shop has been closed since Tuesday.",
+      "g": "l",
+      "w": "l8",
+      "e": {
+       "m": "since-as-middle",
+       "d": "since-as-done"
+      }
+     },
+     {
+      "t": "TODAY AT SIX the baker is loading his van.",
+      "g": "m",
+      "w": "m9",
+      "e": {
+       "d": "middle-as-done",
+       "l": "middle-as-since"
+      }
+     },
+     {
+      "t": "NOW the paint has dried.",
+      "g": "d",
+      "w": "d9",
+      "e": {
+       "m": "done-as-middle",
+       "l": "done-as-since"
+      }
+     },
+     {
+      "t": "WHEN WE MET, he had been a widower for years.",
+      "g": "l",
+      "w": "l9",
+      "e": {
+       "m": "since-as-middle",
+       "d": "since-as-done"
+      }
+     },
+     {
+      "t": "WHEN SHE LOOKED UP, the cat was eating her toast.",
+      "g": "m",
+      "w": "m10",
+      "e": {
+       "d": "middle-as-done",
+       "l": "middle-as-since"
+      }
+     },
+     {
+      "t": "WHEN HELP CAME, the goat had freed itself.",
+      "g": "d",
+      "w": "d10",
+      "e": {
+       "m": "done-as-middle",
+       "l": "done-as-since"
+      }
+     },
+     {
+      "t": "NOW the two have been friends since first grade.",
+      "g": "l",
+      "w": "l10",
+      "e": {
+       "m": "since-as-middle",
+       "d": "since-as-done"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-form-give-away",
+   "can": "infer",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "infer",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Omar was crossing the river when the rope broke.",
+      "a": "He was on his way over.",
+      "no": {
+       "He had reached the other side.": "takes-the-attempt-for-the-end",
+       "He never reached the other side.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Omar crossed the river, and then the rope broke.",
+      "a": "He got to the other side.",
+      "no": {
+       "He was in the middle of the river.": "done-as-middle",
+       "He came back the same way.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Lena has gone to Lima.",
+      "a": "She is not here now.",
+      "no": {
+       "She is back from Lima.": "closes-an-open-time",
+       "She will go to Lima.": "closes-an-open-time"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Lena has been to Lima twice.",
+      "a": "She knows the city from two visits.",
+      "no": {
+       "She is in Lima now.": "closes-an-open-time",
+       "She lived there for two years.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "My aunt has worked at the zoo for nine years.",
+      "a": "She still works at the zoo.",
+      "no": {
+       "She left the zoo after nine years.": "closes-an-open-time",
+       "She will work there for nine years.": "closes-an-open-time"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "My aunt worked at the zoo for nine years.",
+      "a": "Those nine years are over.",
+      "no": {
+       "She works there now, in her tenth year.": "closes-an-open-time",
+       "She began nine years ago.": "closes-an-open-time"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "I was writing you a letter yesterday.",
+      "a": "The letter may be unfinished.",
+      "no": {
+       "The letter is in the mail.": "takes-the-attempt-for-the-end",
+       "I did not begin the letter.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "I wrote you a letter yesterday.",
+      "a": "The letter was finished.",
+      "no": {
+       "I am still writing it.": "closes-an-open-time",
+       "You have read the letter.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "When we came in, the band stopped playing.",
+      "a": "They had been playing until we came.",
+      "no": {
+       "They began when we came.": "adds-a-fact",
+       "They had stopped before we came.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "When we came in, the band had stopped playing.",
+      "a": "The music was over before we came.",
+      "no": {
+       "They stopped because of us.": "adds-a-fact",
+       "They were playing as we came.": "done-as-middle"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Pavel is always losing his keys.",
+      "a": "It happens often, and the speaker finds it striking.",
+      "no": {
+       "He is losing them at this moment.": "adds-a-fact",
+       "He has lost them for good.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Mina is being rude today.",
+      "a": "She is not always like that.",
+      "no": {
+       "She is a rude person.": "adds-a-fact",
+       "She was rude yesterday, too.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "We are meeting Dr. Haddad on Friday.",
+      "a": "It has been arranged.",
+      "no": {
+       "We are with Dr. Haddad now.": "closes-an-open-time",
+       "We meet every Friday.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "She had been painting, and her hands were blue.",
+      "a": "The painting explains the hands.",
+      "no": {
+       "She painted after that.": "adds-a-fact",
+       "She painted her hands on purpose.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The snow is melting.",
+      "a": "Some snow is still there.",
+      "no": {
+       "The snow has gone.": "takes-the-attempt-for-the-end",
+       "It will snow again.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The snow has melted.",
+      "a": "The ground is free of it.",
+      "no": {
+       "The snow is getting less.": "done-as-middle",
+       "It melted this morning.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Three people have called this morning. It is ten o’clock.",
+      "a": "More may call before noon.",
+      "no": {
+       "Nobody else will call this morning.": "closes-an-open-time",
+       "Three people are calling now.": "done-as-middle"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Three people called this morning. It is four o’clock.",
+      "a": "The count for the morning is closed.",
+      "no": {
+       "More may call this morning.": "closes-an-open-time",
+       "Three people are on the line.": "done-as-middle"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "In African American English: “She be working on Sundays.”",
+      "a": "She usually works on Sundays.",
+      "no": {
+       "She is at work at this moment.": "adds-a-fact",
+       "She will work next Sunday only.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "By the time you read this, I will have left.",
+      "a": "You will read it after I am gone.",
+      "no": {
+       "I will leave while you read.": "done-as-middle",
+       "I left before I wrote this.": "closes-an-open-time"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "He was opening the can when he heard the cat.",
+      "a": "The sound came during the opening.",
+      "no": {
+       "The sound came after the can was open.": "takes-the-attempt-for-the-end",
+       "The cat came first, then he began.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "He opened the can when he heard the cat.",
+      "a": "He heard the cat, then he opened it.",
+      "no": {
+       "He was half done when he heard it.": "done-as-middle",
+       "The can was open before.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Nobody has solved this riddle.",
+      "a": "It is unsolved up to now.",
+      "no": {
+       "Nobody can ever solve it.": "adds-a-fact",
+       "Somebody solved it last year.": "closes-an-open-time"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "They have been building that bridge for six years.",
+      "a": "The work began six years ago.",
+      "no": {
+       "The bridge was done in six years.": "since-as-done",
+       "The work will take six more years.": "closes-an-open-time"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-verb-five-drawings",
+   "can": "line",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "v": "paint a door",
+      "a": "“She painted the door. She was painting the door. She has painted the door. She had painted the door by noon. She has been painting the door since noon.”"
+     },
+     {
+      "v": "climb a hill",
+      "a": "“They climbed the hill. They were climbing the hill. They have climbed the hill. They had climbed the hill by noon. They have been climbing the hill since noon.”"
+     },
+     {
+      "v": "write a song",
+      "a": "“He wrote a song. He was writing a song. He has written a song. He had written a song by noon. He has been writing a song since noon.”"
+     },
+     {
+      "v": "dig a pond",
+      "a": "“We dug a pond. We were digging a pond. We have dug a pond. We had dug a pond by noon. We have been digging a pond since noon.”"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "an action: {v}",
+   "ask": "write it in five forms: {a} | draw a line for each: an arrow for time, a cross for a whole act, a bar for something that lasts, an eye where the speaker stands | mix the drawings; can a partner, or you tomorrow, match them with the sentences? | which two are easiest to mix up? change the drawing so that it cannot happen | explain in one sentence what the eye shows",
+   "watch": [
+    {
+     "see": "the bar and the cross mean the same to you",
+     "means": "then the two aspects look alike",
+     "next": "cross: seen from outside, whole; bar: seen from inside"
+    },
+    {
+     "see": "the eye always stands at now",
+     "means": "with “had” it stands in the past",
+     "next": "put it at noon"
+    },
+    {
+     "see": "the bar of “was painting” ends at a finished door",
+     "means": "the form does not tell of the end",
+     "next": "let the bar fade out"
+    },
+    {
+     "see": "you draw “has been painting” up to the eye",
+     "means": "that is what it says",
+     "next": "add the start, “noon,” if it is told"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "caption-and-diary",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a photo: a dog in midair over a puddle",
+      "t": "the caption, the owner’s diary that evening, the report of the photographer"
+     },
+     {
+      "p": "a photo: a cook looks at a burned pie",
+      "t": "the caption, the message to the guests, the diary"
+     },
+     {
+      "p": "a photo: two children and a half-built raft",
+      "t": "the caption, the plan for tomorrow, the letter ten years later"
+     },
+     {
+      "p": "a photo: an empty stage and one shoe",
+      "t": "the caption, the report of the cleaner, the diary of the dancer"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "think of {p}",
+   "ask": "write one or two sentences each for: {t} | underline each verb and name what it does: middle, whole act, look back | why do captions often use “is jumping” or “jumps,” though the moment is long gone? | some kinds of English mark more than school English: “She be working” means that she usually works. how do you say that in school English? | if you know another language: how does it tell “I am eating” from “I eat”?",
+   "watch": [
+    {
+     "see": "all three texts have the same form",
+     "means": "the place of the speaker has not changed",
+     "next": "ask: where do I stand, in the photo or long after?"
+    },
+    {
+     "see": "you write “has jumped yesterday”",
+     "means": "a finished time wants the simple past",
+     "next": "write “jumped yesterday”"
+    },
+    {
+     "see": "you call the dialect form a mistake",
+     "means": "it follows a rule and says something exact",
+     "next": "say what it tells that “she is working” does not"
+    },
+    {
+     "see": "your other language has no such form",
+     "means": "many have none",
+     "next": "note which word does the work there: now, just, usually?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "simple tenses; which came first": "verb-tense",
+  "jumps of tense in a story": "tense-consistency",
+  "just, already and yet": "regions differ; not scored"
+ },
+ "sources": [
+  "https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/present-perfect",
+  "https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/present-continuous",
+  "https://ygdp.yale.edu/phenomena/invariant-be"
+ ],
+ "lines": {
+  "moment": "Stop the clock at the time in capitals. How does the action stand?",
+  "moment.m": "a form of “be” and “-ing”: we stand inside the action",
+  "moment.d": "a form of “have” and a participle: we look back on something done",
+  "moment.l": "a form of “have” with “since,” “for” or “all”: it comes from before and is not over",
+  "moment.m1": "she had begun and was not done",
+  "moment.d1": "the door was done",
+  "moment.l1": "from noon up to now",
+  "moment.m2": "it goes on; since when, we do not hear",
+  "moment.d2": "the search is over",
+  "moment.l2": "ten years up to today, and they live there",
+  "moment.m3": "the game was going on",
+  "moment.d3": "the bowl was empty by then",
+  "moment.l3": "we met a month before and still knew each other",
+  "moment.m4": "tomorrow we will be in the middle of it",
+  "moment.d4": "on Friday it will stand",
+  "moment.l4": "from March to June",
+  "moment.m5": "the song was going on",
+  "moment.d5": "they were shut in time",
+  "moment.l5": "he still has it",
+  "moment.m6": "they were at it",
+  "moment.d6": "it is here",
+  "moment.l6": "an hour long, up to then",
+  "moment.m7": "it was on its way in",
+  "moment.d7": "it was away already",
+  "moment.l7": "thirty years up to that May",
+  "moment.m8": "it fell during that time",
+  "moment.d8": "forty were done",
+  "moment.l8": "from Tuesday up to today",
+  "moment.m9": "he is at it",
+  "moment.d9": "it is no longer wet",
+  "moment.l9": "for years up to that day",
+  "moment.m10": "the cat was at it",
+  "moment.d10": "it was free by then",
+  "moment.l10": "from first grade up to now",
+  "infer.i1": "What does this sentence tell you?",
+  "infer.i1.why": "“was crossing” puts him in the middle; how it ended is not told",
+  "infer.i2": "What does this sentence tell you?",
+  "infer.i2.why": "“crossed” tells the whole act",
+  "infer.i3": "What does this sentence tell you?",
+  "infer.i3.why": "“has gone”: she left and is there or on her way",
+  "infer.i4": "What does this sentence tell you?",
+  "infer.i4.why": "“has been to” tells of visits that are over",
+  "infer.i5": "What does this sentence tell you?",
+  "infer.i5.why": "“has worked … for” reaches up to now",
+  "infer.i6": "What does this sentence tell you?",
+  "infer.i6.why": "the simple past closes the time",
+  "infer.i7": "What does this sentence tell you?",
+  "infer.i7.why": "“was writing” does not tell of the end",
+  "infer.i8": "What does this sentence tell you?",
+  "infer.i8.why": "“wrote a letter” tells the whole act",
+  "infer.i9": "What does this sentence tell you?",
+  "infer.i9.why": "“stopped” and “came” happen together",
+  "infer.i10": "What does this sentence tell you?",
+  "infer.i10.why": "“had stopped” lies before “came”",
+  "infer.i11": "What does this sentence tell you?",
+  "infer.i11.why": "“always” with “be” and “-ing” tells of something that happens again and again",
+  "infer.i12": "What does this sentence tell you?",
+  "infer.i12.why": "“is being” shows how she acts for the time being",
+  "infer.i13": "What does this sentence tell you?",
+  "infer.i13.why": "with a time to come, “be” and “-ing” tell of a plan",
+  "infer.i14": "What does this sentence tell you?",
+  "infer.i14.why": "the longer form looks back on what led to the state",
+  "infer.i15": "What does this sentence tell you?",
+  "infer.i15.why": "“is melting”: in the middle, not at the end",
+  "infer.i16": "What does this sentence tell you?",
+  "infer.i16.why": "“has melted”: done, and we see the result; when, it does not say",
+  "infer.i17": "What does this sentence tell you?",
+  "infer.i17.why": "the morning is still running, so the count is open",
+  "infer.i18": "What does this sentence tell you?",
+  "infer.i18.why": "the morning is over",
+  "infer.i19": "What does the speaker mean?",
+  "infer.i19.why": "this “be” is a rule of the dialect: it tells of habits",
+  "infer.i20": "What does this sentence tell you?",
+  "infer.i20.why": "“will have left” lies before the reading",
+  "infer.i21": "What does this sentence tell you?",
+  "infer.i21.why": "the short event falls into the longer one",
+  "infer.i22": "What does this sentence tell you?",
+  "infer.i22.why": "two whole acts in a row",
+  "infer.i23": "What does this sentence tell you?",
+  "infer.i23.why": "the perfect reaches up to now and no further",
+  "infer.i24": "What does this sentence tell you?",
+  "infer.i24.why": "it reaches from then up to now"
+ }
+}

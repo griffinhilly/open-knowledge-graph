@@ -24,53 +24,106 @@ status: validated
 # Expense Baseline and Discretionary Analysis
 
 ## Core Idea
-Expenses separate into fixed (rent, insurance, utilities) and discretionary (entertainment, dining, shopping) categories. Understanding your expense baseline—the minimum you must spend to maintain your lifestyle—reveals how much income is actually available for saving and investing. Analyzing discretionary expenses uncovers opportunities to improve savings rate without sacrificing essential needs.
+Your baseline is the least a month can cost while every need is paid. To find it, add the set bills and a lean amount for food, heat and the way to work. What lies above it is the part you can decide about. That does not make it a waste. Floors differ from person to person.
+
+## How It's Best Learned
+
+1. Invent a person with an income of 2,000 dollars.
+2. Write twelve costs on slips of paper.
+3. Lay them in three rows: set for now, needed, free to choose.
+4. Write a lean amount on each slip in the second row.
+5. Add the first two rows. That is the floor.
+6. Take it from the income. That is the room.
+7. Give the person a child, a car or an illness, and do it again.
+
+If you are stuck, ask: “What happens next week if this is not paid?”
+
+## Common Misconceptions
+
+- “The floor is the sum of all bills with a contract.” Food and heat have none and are needed.
+- “Free to choose means wasted.” It only means that it can change.
+- “Set means forever.” A lease and a loan come to an end.
+- “Everybody has the same floor.” Health, place and family decide.
+- “Cutting wants always makes room.” With a pay below the floor there is nothing to cut.
 
 ## Questions
 
 ```yaml
-- question: "A person earns $5,000/month and spends $4,800/month. They want to save more. Their rent is $1,500, loan payments $400, subscriptions $150, groceries $300, transportation $200, dining out $600, shopping $500, entertainment $300, and miscellaneous $850. Where should they focus first?"
+- question: "Set bills 1,100 dollars. Food and heat: usually 450, in a lean month 350. Fun: 200. What is the baseline?"
   type: multiple-choice
   options:
-    - "Reduce rent — fixed expenses are the largest category and most impactful to cut"
-    - "Find the large discretionary categories where spending may exceed intention, like dining and shopping"
-    - "Cut groceries and transportation since those are variable expenses"
-    - "All categories should be reduced proportionally to reach a savings target"
+    - "1,750 dollars"
+    - "1,450 dollars"
+    - "1,100 dollars"
+    - "1,550 dollars"
   answer: 1
-  explanation: "Fixed expenses like rent are hard to reduce in the short run because they are contractual. The discretionary margin — spending above the minimum baseline needed to sustain your lifestyle — is the primary lever. Dining ($600) and shopping ($500) are fully discretionary and may be funded by habit rather than intention. These are easiest to redirect because no essential lifestyle sacrifice is required. Option A is appealing but moving is expensive, slow, and often impractical; discretionary categories respond immediately to decisions."
+  explanation: "1,100 plus 350 is 1,450. 1,550 takes the usual food, 1,750 counts everything, 1,100 leaves food out."
 
-- question: "What does your 'expense baseline' tell you that total monthly spending does not?"
+- question: "What does the baseline show that the total of a month does not?"
   type: multiple-choice
   options:
-    - "It shows which expenses are tax-deductible"
-    - "It reveals the floor below which your spending cannot fall without lifestyle changes, exposing how much income is truly available for saving"
-    - "It calculates the average of your spending over the past 12 months"
-    - "It identifies which expenses are fixed vs. variable"
-  answer: 1
-  explanation: "The baseline is the minimum monthly outflow required to sustain your current life — non-negotiable fixed costs plus minimum variable needs. Total spending includes everything, including discretionary amounts above that floor. The gap between actual spending and baseline is your discretionary margin — the true measure of your flexibility to save. Total spending alone doesn't reveal this structure; you need the baseline to see which dollars are locked in and which are choices."
+    - "how much of it has to be paid"
+    - "which day the bills are due"
+    - "how much was wasted"
+    - "what the next pay will be"
+  answer: 0
+  explanation: "The total mixes needs and choices. The baseline holds only needs. It says nothing about waste."
 
-- question: "Spending $400/month on dining out is a discretionary expense, so reducing it to $200/month requires no essential lifestyle sacrifice — it is purely a reallocation of intent."
-  type: true-false
-  answer: true
-  explanation: "Discretionary spending by definition is above the baseline — it is not required to sustain essential function. Reducing it doesn't mean eating less (groceries cover food needs); it means redirecting money from a lower-priority use to a higher one. The key insight is that many large discretionary categories persist through habit, not deliberate priority. Cutting from $400 to $200 in dining doesn't reduce your standard of living in any essential sense — it just changes how you spend on something optional."
-
-- question: "Fixed expenses are the best place to start when trying to improve your savings rate because they are the largest and most predictable category."
+- question: "Money spent on something free to choose is wasted money."
   type: true-false
   answer: false
-  explanation: "Fixed expenses are contractual and hard to reduce in the short run — reducing rent requires moving, reducing loan payments requires refinancing or payoff, reducing insurance requires policy changes. While they can be optimized over time, they are not the primary lever for immediate savings improvement. Discretionary expenses respond immediately to decisions and often contain spending that exceeds intention. Most budgets improve most quickly by identifying one or two large discretionary categories where spending is habitual rather than intentional."
+  explanation: "Free to choose means that it could be changed. Its worth is for the person to say."
 
-- question: "Why does separating expenses into 'committed,' 'needed but variable,' and 'discretionary' buckets produce more useful insight than simply listing all expenses by dollar amount?"
+- question: "A person whose pay is lower than the baseline can solve this by giving up wants."
+  type: true-false
+  answer: false
+  explanation: "The baseline holds no wants. More income, a lower rent or help would be needed."
+
+- question: "Two people earn the same. One has a floor of 1,200 dollars, one of 1,700. Give a reason that has nothing to do with care."
   type: short-answer
-  answer: "Sorting by dollar amount shows you what is large, but doesn't tell you which of those large amounts you can actually change. The bucket structure reveals financial structure: committed spending is locked in regardless of behavior, needed-but-variable spending is reducible but not eliminable, and discretionary spending is fully available for redirection. Without this separation, you might waste effort trying to cut necessities, or miss the fact that your largest savings opportunity is a discretionary category you fund out of habit."
-  explanation: "The power of this framework is that it maps expenses to actionability. A $1,500 rent payment and a $600 dining-out habit are both large, but only one can be changed this month with a simple decision. The bucket structure makes your true financial flexibility visible — the discretionary margin — so you can direct effort toward changes that are both high-impact and immediately achievable."
+  answer: "One of them may need medicine, child care, or a car to get to work."
+  explanation: "Needs differ from life to life."
 ```
 
 ## Explainer
 
-From your budget work and expense tracking, you have a record of what you actually spend. The next step is to interpret that record analytically. The most useful distinction is between **fixed expenses** — costs that recur at a set amount regardless of your behavior (rent, loan payments, insurance premiums, subscriptions) — and **variable expenses**, which fluctuate based on choices you make (groceries, gas, dining, entertainment). Fixed expenses are harder to reduce in the short run because they are contractual; variable expenses respond immediately to decisions.
+Tariq fixes elevators and earns 2,400 dollars a month. Next year he wants to go to school in the evenings and work less. How little could a month cost?
 
-Your **expense baseline** is the floor: the minimum monthly outflow required to sustain your current life. To calculate it, take only the non-negotiable fixed expenses and add the minimum variable expenses needed for basic function (food, transportation to work, utilities). Everything above that floor is either discretionary or semi-discretionary — spending you could reduce or eliminate if you chose to. The gap between your actual spending and your baseline is your **discretionary margin**, and it is the primary lever for improving your savings rate.
+Last month he spent 2,250 dollars. Is that the least? No. It holds things he needs and things he chose.
 
-**Discretionary analysis** asks: where is the discretionary margin going, and is each allocation intentional? Dining out is a useful example. You might find you spend $400/month at restaurants — a large number that feels abstract until you track it per-week and realize it is eight meals at $50 each. The question is not whether that spending is bad, but whether it is a deliberate priority. Many people discover large discretionary categories they fund out of habit rather than intention, and those are the easiest to cut because no lifestyle sacrifice is required — just redirecting money from a lower-priority use to a higher one.
+He lays his costs in three rows.
 
-A practical approach is to sort your tracked expenses into three buckets: **committed** (fixed, non-negotiable), **needed but variable** (groceries, gas — reducible but not eliminable), and **discretionary** (everything else). Sum each bucket. This gives you a clear picture of your true financial structure: how much is locked in, how much fluctuates with behavior, and how much is fully available for redirection toward savings and goals. Most budgets improve most quickly not by cutting necessities but by finding one or two large discretionary categories where spending exceeds intention — and those are only visible once you separate them this way.
+The first row is set for now. A contract or a fixed bill holds these.
+Rent 900, car loan 180, phone 40.
+
+900 plus 180 is 1,080.
+
+1,080 plus 40 is 1,120.
+
+The second row is needed, but the amount moves. It was food 420, power 110 and gas 120. Now he looks at his leanest month: food 340, power 90, gas 100.
+
+340 plus 90 is 430.
+
+430 plus 100 is 530.
+
+The third row is free to choose: football tickets, meals out, a game.
+
+Now add the first two rows.
+
+1,120 plus 530 is 1,650.
+
+That is his floor, also called the baseline.
+
+2,400 less 1,650 is 750.
+
+That is the room above it. Now he knows: with less than 1,650 dollars a month, a need would go unpaid.
+
+The room of 750 is not waste. The tickets are the best part of his week, and he alone can say what they are worth.
+
+Set does not mean forever. The loan ends in March. Then the floor falls by 180.
+
+His sister earns the same. Her floor is 1,900, because she pays for child care. That is no question of care.
+
+One month does not show everything. There can be tires, a tooth or a cold winter. So he looks at several months.
+
+What if the pay is lower than the floor? Then no want is left to cut. The question is help or more income. That is not a failure. The floor only shows what is so.

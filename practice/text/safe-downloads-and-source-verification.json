@@ -1,0 +1,186 @@
+{
+ "title": "Safe downloads",
+ "intro": "You are learning three checkpoints for a download: the place, the file and the requests. You also learn what each check can show.",
+ "errors": {
+  "overlooks-the-place": {
+   "means": "The maker’s name may be on the site, but the site is not the maker’s.",
+   "next": "Read the address from the end. Whose is it?"
+  },
+  "overlooks-the-file": {
+   "means": "You may be looking at the place only. Something else came.",
+   "next": "Compare promise and file: ending, size and number."
+  },
+  "overlooks-the-request": {
+   "means": "Many windows get clicked away, so an odd request can slip through.",
+   "next": "Ask whether it needs this to do its job."
+  },
+  "stops-everything": {
+   "means": "An “.exe” or a request can sound dangerous, even when all fits.",
+   "next": "Ask whether this is what you asked for, from the maker."
+  },
+  "concludes-too-much": {
+   "means": "One green tick can feel final.",
+   "next": "Say what this check looked at, and what it did not."
+  },
+  "throws-away-a-check": {
+   "means": "You may think that only certainty counts.",
+   "next": "Ask what you know now that you did not know before."
+  }
+ },
+ "tasks": {
+  "which-checkpoint": {
+   "title": "Which checkpoint?",
+   "about": "This checks that you can say which of the three checkpoints fails."
+  },
+  "what-the-check-shows": {
+   "title": "What the check shows",
+   "about": "This checks that you can say what follows from a check, and what does not."
+  },
+  "from-click-to-open": {
+   "title": "From click to open",
+   "materials": "paper and a pencil; nothing is downloaded",
+   "setup": "You want {w}.\nThe catch: {d}.",
+   "say": "Draw a path with three gates: place, file, requests.\nAt each gate, write the question, what lets you through, and where the path goes if not.\nDraw “stop and ask” as a real station, with the name of a person.\nGo along the path with the catch. At which gate does it hold you up?\nAdd one line for the time after the opening: what if something odd happens?\nGive the chart to a partner with a new wish, or try one yourself. See where the path gets stuck.",
+   "watch": [
+    {
+     "see": "If all your paths end at “do not”:",
+     "means": "Then the chart will not be used.",
+     "next": "Draw one path that leads to a yes."
+    },
+    {
+     "see": "If the scan is your only gate:",
+     "means": "It knows only what is known.",
+     "next": "Put it last, and not alone."
+    },
+    {
+     "see": "If the catch slips through:",
+     "means": "One question is too soft.",
+     "next": "Write down the question that would have caught it."
+    }
+   ],
+   "safety": "If you clicked, typed a password or paid: that happens to careful people too, and it is not your fault.\nTell a grown-up you trust at once. If the first one does not help, tell another.\nThe owner of the account changes the password on the real site and everywhere the same or a similar one was used, and turns on a second step.\nA card or bank number: a grown-up calls the number on the back of the card at once.\nA file was opened: a grown-up updates the security program and lets it search the device."
+  },
+  "a-checksum-by-hand": {
+   "title": "A checksum by hand",
+   "materials": "paper and a pencil",
+   "setup": "Let A be 1, B be 2, and so on to Z as 26.\nWord 1 is what the maker sent: {a}.\nWord 2 and word 3 are what arrived: {b} and {c}.",
+   "say": "Add up each word’s letter numbers.\nCompare the sums. Which change does the sum find, and which one slips through? Check with these:\n{s}.\nWhy? Say what the sum does not look at.\nMend it: take the first letter once, the second twice, the third three times, the fourth four times, and add. Now you should get:\n{t}.\nTry to find two different words with the same new number. It takes longer.\nWhat does even a real checksum not tell you?",
+   "watch": [
+    {
+     "see": "If you say that the sum is useless:",
+     "means": "It did find one of the changes.",
+     "next": "Say which kind it finds."
+    },
+    {
+     "see": "If you think that a matching number proves an honest maker:",
+     "means": "It only says that the file is the same.",
+     "next": "Ask what follows if somebody changed the maker’s page, file and number."
+    },
+    {
+     "see": "If you get another sum:",
+     "means": "A slip in the alphabet is likely.",
+     "next": "Write the alphabet with its numbers first."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "gate": "Nothing here is real; inkwell.example is the maker’s own site. Where does it fail? Tap one. Then tap the check mark.",
+  "gate.pl": "It comes from the wrong place.",
+  "gate.fi": "Something else came.",
+  "gate.as": "It asks for something that the job does not need.",
+  "gate.ok": "Place, file and requests are in order.",
+  "gate.r1": "The name is in the address, but the site is another one.",
+  "gate.r2": "An ad is no place to get a program, whatever it says.",
+  "gate.r3": "You know neither the sender nor where the file has been.",
+  "gate.r4": "The browser gets its new version from its own menu, not from a page.",
+  "gate.r5": "Two ones stand where the two l should be.",
+  "gate.r6": "Somebody has changed the program. Nobody can say what else is in it.",
+  "gate.r7": "Nobody stands behind the site. The town has its own map.",
+  "gate.r8": "The place was paid for, and it is not the maker.",
+  "gate.r9": "The last ending counts: this is a program.",
+  "gate.r10": "A photo does not end in .bat. That is a list of commands.",
+  "gate.r11": "A file that is so much smaller is not what was promised.",
+  "gate.r12": ".msi puts a program on the computer. Songs need none.",
+  "gate.r13": "The two should be the same, sign by sign. This is another file.",
+  "gate.r14": "A sheet to print is no program.",
+  "gate.r15": "For the second one you did not ask. Do not open it.",
+  "gate.r16": "The right site can have a bad day. The warning counts.",
+  "gate.r17": "No good program needs you to put down your shield.",
+  "gate.r18": "Whoever knows about the warning beforehand has a reason to.",
+  "gate.r19": "A game can be played without your mail.",
+  "gate.r20": "Light needs no address book.",
+  "gate.r21": "What is free needs no card. Show it to a grown-up.",
+  "gate.r22": "Macros are small programs. Reading needs none.",
+  "gate.r23": "No real warning has a number to call. Close the page, and tell a grown-up.",
+  "gate.r24": "Neither has to do with drawing. Take out the ticks.",
+  "gate.r25": "Place, file and requests all fit. A program for a printer may well end in .exe.",
+  "gate.r26": "A PDF was promised, and a PDF came.",
+  "gate.r27": "Store, maker and requests fit.",
+  "gate.r28": "That is its own way to a new version.",
+  "gate.r29": "For calls with a picture it needs both.",
+  "gate.r30": "You know from two sides that it comes from her. A scan does no harm either.",
+  "gate.r31": "The file came through unchanged.",
+  "gate.r32": "A map needs your place to show it. You can still say no and look for yourself.",
+  "check.i1": "What follows from this, and no more? Tap one. Then tap the check mark.",
+  "check.i1.why": "New harmful programs are not on its list yet. So place and file still count.",
+  "check.i2": "What follows from this, and no more? Tap one. Then tap the check mark.",
+  "check.i2.why": "It compares two files. It does not judge what is in them.",
+  "check.i3": "What follows from this, and no more? Tap one. Then tap the check mark.",
+  "check.i3.why": "One changed sign in the file changes the whole number.",
+  "check.i4": "What follows from this, and no more? Tap one. Then tap the check mark.",
+  "check.i4.why": "A thief’s site can have it too.",
+  "check.i5": "What follows from this, and no more? Tap one. Then tap the check mark.",
+  "check.i5.why": "Stores check and throw out a lot. Now and then something slips through.",
+  "check.i6": "What follows from this, and no more? Tap one. Then tap the check mark.",
+  "check.i6.why": "Praise can be bought. Read what the three-star people write.",
+  "check.i7": "What follows from this, and no more? Tap one. Then tap the check mark.",
+  "check.i7.why": "Your friend may not know what else is in it.",
+  "check.i8": "What follows from this, and no more? Tap one. Then tap the check mark.",
+  "check.i8.why": "Warnings can be wrong, but then the maker can explain it. You lose nothing by waiting.",
+  "check.i9": "What follows from this, and no more? Tap one. Then tap the check mark.",
+  "check.i9.why": "It may be holiday.jpg.exe. Let the computer show the endings.",
+  "check.i10": "What follows from this, and no more? Tap one. Then tap the check mark.",
+  "check.i10.why": "It shows where it goes. Whether you want to go there, you must judge.",
+  "check.i11": "What follows from this, and no more? Tap one. Then tap the check mark.",
+  "check.i11.why": "A signature tells who, not how good.",
+  "check.i12": "What follows from this, and no more? Tap one. Then tap the check mark.",
+  "check.i12.why": "To be able to look is good. Somebody must also do it.",
+  "check.i13": "What follows from this, and no more? Tap one. Then tap the check mark.",
+  "check.i13.why": "So there is time to look, to ask and to delete. Tell somebody if you are unsure.",
+  "check.i14": "What follows from this, and no more? Tap one. Then tap the check mark.",
+  "check.i14.why": "Harmful programs like to be quiet. Say it soon; it is no shame.",
+  "check.i15": "What follows from this, and no more? Tap one. Then tap the check mark.",
+  "check.i15.why": "It may have read along while it was there.",
+  "check.i16": "What follows from this, and no more? Tap one. Then tap the check mark.",
+  "check.i16.why": "Many makers list several systems. Take the one that you have.",
+  "check.i17": "What follows from this, and no more? Tap one. Then tap the check mark.",
+  "check.i17.why": "Update soon; it is one of the simplest protections.",
+  "check.i18": "What follows from this, and no more? Tap one. Then tap the check mark.",
+  "check.i18.why": "Many good games are free from their makers. A paid one from a stranger is another matter.",
+  "check.i19": "What follows from this, and no more? Tap one. Then tap the check mark.",
+  "check.i19.why": "Looks can be copied in a minute.",
+  "check.i20": "What follows from this, and no more? Tap one. Then tap the check mark.",
+  "check.i20.why": "The paper came with the printer. A scan is still a good habit.",
+  "check.i21": "What follows from this, and no more? Tap one. Then tap the check mark.",
+  "check.i21.why": "A list of what is inside costs nothing.",
+  "check.i22": "What follows from this, and no more? Tap one. Then tap the check mark.",
+  "check.i22.why": "It is an ad in disguise. Close the page. Your own scanner speaks from its own window.",
+  "check.i23": "What follows from this, and no more? Tap one. Then tap the check mark.",
+  "check.i23.why": "Extras often hide behind “quick”.",
+  "check.i24": "What follows from this, and no more? Tap one. Then tap the check mark.",
+  "check.i24.why": "Only the maker’s site, or a checksum from there, can tell.",
+  "check.i25": "What follows from this, and no more? Tap one. Then tap the check mark.",
+  "check.i25.why": "On a borrowed device others decide. Asking is quick.",
+  "check.i26": "What follows from this, and no more? Tap one. Then tap the check mark.",
+  "check.i26.why": "A copy that is not always plugged in is a good net. It stops nobody from getting in.",
+  "check.i27": "What follows from this, and no more? Tap one. Then tap the check mark.",
+  "check.i27.why": "Ask yourself why somebody locks it and hands you the lock.",
+  "check.i28": "What follows from this, and no more? Tap one. Then tap the check mark.",
+  "check.i28.why": "In the US, sites that know a user is under 13 need a parent’s yes before they collect data.",
+  "check.i29": "What follows from this, and no more? Tap one. Then tap the check mark.",
+  "check.i29.why": "A name one can check is worth something.",
+  "check.i30": "What follows from this, and no more? Tap one. Then tap the check mark.",
+  "check.i30.why": "Every program has some problems. See what kind they are."
+ }
+}

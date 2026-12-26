@@ -1,0 +1,280 @@
+{
+ "title": "Building credit",
+ "intro": "You are learning which habits build a credit history over the years. You also learn what they cost and which tales to drop.",
+ "errors": {
+  "whatdoesthehab-as-h": {
+   "means": "You may have counted something that does not help.",
+   "next": "Does it show paying back on time, or low use?"
+  },
+  "whatdoesthehab-as-d": {
+   "means": "You may see harm where nothing is reported, or where all is paid.",
+   "next": "Was something late, very full, or asked for many times?"
+  },
+  "whatdoesthehab-as-n": {
+   "means": "You may have missed that this reaches the credit report.",
+   "next": "Has it to do with borrowing and paying back?"
+  },
+  "year-for-a-month": {
+   "means": "You may have used the rate of a whole year for one month.",
+   "next": "Share the rate by 12 first."
+  },
+  "gives-what-is-owed": {
+   "means": "You may have stopped at what is still owed.",
+   "next": "Now work out the interest on what is owed."
+  },
+  "forgets-what-is-back": {
+   "means": "You may have counted all the payments as the cost.",
+   "next": "Take what is paid out away from the payments."
+  },
+  "cost-of-one-month": {
+   "means": "You may have given the cost of one month only.",
+   "next": "The question is about the whole loan."
+  },
+  "gives-what-is-used": {
+   "means": "You may have given what is used already.",
+   "next": "How much more may be used?"
+  },
+  "taken-off-twice": {
+   "means": "You may have taken off the used amount twice.",
+   "next": "Take off the used amount once only."
+  },
+  "interest-on-the-paid-part": {
+   "means": "You may have worked out interest on the part that was paid.",
+   "next": "Only what is left costs interest."
+  },
+  "one-payment": {
+   "means": "You may have given just one payment.",
+   "next": "How many payments are there?"
+  },
+  "whole-share": {
+   "means": "You may have forgotten what is used already.",
+   "next": "Take off what is owed now."
+  },
+  "share-of-the-rest": {
+   "means": "You may have taken the percent of what is still free.",
+   "next": "Take the percent of the limit."
+  },
+  "interest-on-everything": {
+   "means": "You may have counted interest on the whole bill.",
+   "next": "Only what is still owed costs interest."
+  },
+  "gives-the-room": {
+   "means": "You may have given all the room left under the limit.",
+   "next": "Only the chosen share counts here."
+  },
+  "gives-what-comes-back": {
+   "means": "You may have given the sum that is paid out.",
+   "next": "What was paid in, and what came back?"
+  },
+  "debt-builds": {
+   "means": "You may think that a debt must be left standing.",
+   "next": "What does the report show when all is paid?"
+  },
+  "fast-trick": {
+   "means": "You may be looking for a quick trick.",
+   "next": "Which habit takes time?"
+  },
+  "more-is-better": {
+   "means": "You may think that more accounts are better.",
+   "next": "What do lenders see in five requests in a month?"
+  },
+  "looking-hurts": {
+   "means": "You may think that your own look at a report hurts.",
+   "next": "Who is looking, and why?"
+  },
+  "score-is-worth": {
+   "means": "You may take the score as the worth of a person.",
+   "next": "What does the number not know?"
+  },
+  "someone-elses-risk": {
+   "means": "You may have missed who has to pay.",
+   "next": "Whose name stands on the contract?"
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again. What follows from it?"
+  }
+ },
+ "tasks": {
+  "what-does-the-habit-do": {
+   "title": "Helps, hurts or nothing?",
+   "about": "This checks that you can tell what a habit usually does to a credit history."
+  },
+  "what-does-the-habit-cost": {
+   "title": "What does it cost?",
+   "about": "This checks that you can work out interest, costs and room under a limit."
+  },
+  "true-or-a-tale": {
+   "title": "True, or a tale?",
+   "about": "This checks that you can tell a sound idea about credit from a tale."
+  },
+  "a-plan-for-a-first-year": {
+   "title": "A plan for a first year",
+   "materials": "Paper and pencil.",
+   "setup": "An invented adult in the US with no credit history:\n{p}",
+   "say": "1. Choose one way to begin, and write why.\n2. Write four rules for the year, each as “When ..., then ...”.\n3. Write what each rule costs in money or in care.\n4. In month seven this happens:\n{e}\n5. What does the person do that day, and that week?\n6. Write one sentence on what the score at the end cannot tell.",
+   "watch": [
+    {
+     "see": "If a rule says to leave something unpaid:",
+     "means": "That is a common tale.",
+     "next": "Change it to paying all by the due date."
+    },
+    {
+     "see": "If the plan opens several cards:",
+     "means": "Each request can lower the score a little.",
+     "next": "Begin with one."
+    },
+    {
+     "see": "If your rule for a bad month is only “try harder”:",
+     "means": "A rule needs a step.",
+     "next": "Write whom the person calls before the bill is late."
+    },
+    {
+     "see": "If your last sentence says the score shows who is careful:",
+     "means": "It shows payments, not reasons.",
+     "next": "Name something that the number does not know."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home. Nobody opens an account or asks for credit for this.",
+   "values": {
+    "Bo, 22, with a small steady pay": "Bo, 22, with a small steady pay.",
+    "hours are cut, and the card bill of 90 is due in three days": "Hours are cut, and the card bill of 90 is due in three days.",
+    "Lin, 34, who came from another country and has always paid cash": "Lin, 34, who came from another country and has always paid cash.",
+    "a caller promises a perfect score for 200 dollars": "A caller promises a perfect score for 200 dollars.",
+    "Rae, 19, a student with a weekend job": "Rae, 19, a student with a weekend job.",
+    "a friend asks Rae to sign along for a car loan": "A friend asks Rae to sign along for a car loan.",
+    "Mr. Diaz, 61, who has never had a loan": "Mr. Diaz, 61, who has never had a loan.",
+    "the report shows a card that he never opened": "The report shows a card that he never opened."
+   }
+  }
+ },
+ "lines": {
+  "whatdoesthehab": "An invented adult in the US. What does this usually do to the credit history? Tap one. Then tap the check mark.",
+  "whatdoesthehab.h": "It shows, over time, that what is borrowed is paid back.",
+  "whatdoesthehab.d": "Lenders read it as a sign of trouble with paying.",
+  "whatdoesthehab.n": "It is not reported, or it is not counted.",
+  "whatdoesthehab.h1": "The card may show in their own report, too. That helps only as long as the aunt pays on time.",
+  "whatdoesthehab.d2": "Whoever signs along owes it, too, so it shows in both reports.",
+  "whatdoesthehab.d3": "The same debt now fills a larger share of the limits.",
+  "whatdoesthehab.i1": "About how much interest does the rest cost in one month? Tap one. Then tap the check mark.",
+  "whatdoesthehab.i1.why": "1,000 less 700 is 300.\n12 percent a year is 1 percent a month.\n1% of 300 is 3.",
+  "whatdoesthehab.i2": "What did building credit this way cost? Tap one. Then tap the check mark.",
+  "whatdoesthehab.i2.why": "24 times 54 is 1,296.\n1,296 less 1,224 is 72.",
+  "whatdoesthehab.i3": "How much more can be charged? Tap one. Then tap the check mark.",
+  "whatdoesthehab.i3.why": "30% of 900 is 270.\n270 less 40 is 230.",
+  "whatdoesthehab.i4": "What does one month of the unpaid part cost, simply worked out? Tap one. Then tap the check mark.",
+  "whatdoesthehab.i4.why": "1,700 less 200 is 1,500.\n24 percent a year is 2 percent a month.\n2% of 1,500 is 30.",
+  "whatdoesthehab.i5": "How much was paid for the loan in all, after what came back? Tap one. Then tap the check mark.",
+  "whatdoesthehab.i5.why": "24 times 39 is 936.\n936 less 864 is 72.",
+  "whatdoesthehab.i6": "How far is it to that mark? Tap one. Then tap the check mark.",
+  "whatdoesthehab.i6.why": "10% of 400 is 40.\n40 less 20 is 20.",
+  "whatdoesthehab.i7": "What is the interest for a month on what is left? Tap one. Then tap the check mark.",
+  "whatdoesthehab.i7.why": "1,000 less 700 is 300.\n24 percent a year is 2 percent a month.\n2% of 300 is 6.",
+  "whatdoesthehab.i8": "What is the cost? Tap one. Then tap the check mark.",
+  "whatdoesthehab.i8.why": "10 times 46 is 460.\n460 less 450 is 10.",
+  "whatdoesthehab.i9": "How many dollars are left up to the mark? Tap one. Then tap the check mark.",
+  "whatdoesthehab.i9.why": "20% of 900 is 180.\n180 less 40 is 140.",
+  "whatdoesthehab.i10": "About how much interest does the rest cost in one month? Tap one. Then tap the check mark.",
+  "whatdoesthehab.i10.why": "800 less 200 is 600.\n18 percent a year is 1.5 percent a month.\n1.5% of 600 is 9.",
+  "whatdoesthehab.i11": "What did building credit this way cost? Tap one. Then tap the check mark.",
+  "whatdoesthehab.i11.why": "10 times 24 is 240.\n240 less 210 is 30.",
+  "whatdoesthehab.i12": "How much more can be charged? Tap one. Then tap the check mark.",
+  "whatdoesthehab.i12.why": "30% of 1,600 is 480.\n480 less 430 is 50.",
+  "whatdoesthehab.i13": "What does one month of the unpaid part cost, simply worked out? Tap one. Then tap the check mark.",
+  "whatdoesthehab.i13.why": "600 less 200 is 400.\n36 percent a year is 3 percent a month.\n3% of 400 is 12.",
+  "whatdoesthehab.i14": "How much was paid for the loan in all, after what came back? Tap one. Then tap the check mark.",
+  "whatdoesthehab.i14.why": "12 times 41 is 492.\n492 less 456 is 36.",
+  "whatdoesthehab.i15": "How far is it to that mark? Tap one. Then tap the check mark.",
+  "whatdoesthehab.i15.why": "10% of 1,400 is 140.\n140 less 50 is 90.",
+  "whatdoesthehab.i16": "What is the interest for a month on what is left? Tap one. Then tap the check mark.",
+  "whatdoesthehab.i16.why": "1,600 less 1,200 is 400.\n18 percent a year is 1.5 percent a month.\n1.5% of 400 is 6.",
+  "whatdoesthehab.i17": "What is the cost? Tap one. Then tap the check mark.",
+  "whatdoesthehab.i17.why": "6 times 42 is 252.\n252 less 246 is 6.",
+  "whatdoesthehab.i18": "How many dollars are left up to the mark? Tap one. Then tap the check mark.",
+  "whatdoesthehab.i18.why": "10% of 2,000 is 200.\n200 less 60 is 140.",
+  "whatdoesthehab.i19": "About how much interest does the rest cost in one month? Tap one. Then tap the check mark.",
+  "whatdoesthehab.i19.why": "1,400 less 800 is 600.\n12 percent a year is 1 percent a month.\n1% of 600 is 6.",
+  "whatdoesthehab.i20": "What did building credit this way cost? Tap one. Then tap the check mark.",
+  "whatdoesthehab.i20.why": "12 times 38 is 456.\n456 less 432 is 24.",
+  "whatdoesthehab.i21": "How much more can be charged? Tap one. Then tap the check mark.",
+  "whatdoesthehab.i21.why": "10% of 900 is 90.\n90 less 10 is 80.",
+  "whatdoesthehab.i22": "What does one month of the unpaid part cost, simply worked out? Tap one. Then tap the check mark.",
+  "whatdoesthehab.i22.why": "1,900 less 600 is 1,300.\n24 percent a year is 2 percent a month.\n2% of 1,300 is 26.",
+  "whatdoesthehab.i23": "How much was paid for the loan in all, after what came back? Tap one. Then tap the check mark.",
+  "whatdoesthehab.i23.why": "6 times 58 is 348.\n348 less 342 is 6.",
+  "whatdoesthehab.i24": "How far is it to that mark? Tap one. Then tap the check mark.",
+  "whatdoesthehab.i24.why": "20% of 2,500 is 500.\n500 less 80 is 420.",
+  "whatdoesthehab.i25": "What is the interest for a month on what is left? Tap one. Then tap the check mark.",
+  "whatdoesthehab.i25.why": "1,500 less 100 is 1,400.\n12 percent a year is 1 percent a month.\n1% of 1,400 is 14.",
+  "whatdoesthehab.i26": "What is the cost? Tap one. Then tap the check mark.",
+  "whatdoesthehab.i26.why": "18 times 32 is 576.\n576 less 540 is 36.",
+  "whatdoesthehab.i27": "How many dollars are left up to the mark? Tap one. Then tap the check mark.",
+  "whatdoesthehab.i27.why": "20% of 900 is 180.\n180 less 20 is 160.",
+  "whatdoesthehab.i28": "About how much interest does the rest cost in one month? Tap one. Then tap the check mark.",
+  "whatdoesthehab.i28.why": "1,800 less 400 is 1,400.\n12 percent a year is 1 percent a month.\n1% of 1,400 is 14.",
+  "whatdoesthehab.i29": "What did building credit this way cost? Tap one. Then tap the check mark.",
+  "whatdoesthehab.i29.why": "10 times 24 is 240.\n240 less 220 is 20.",
+  "whatdoesthehab.i30": "How much more can be charged? Tap one. Then tap the check mark.",
+  "whatdoesthehab.i30.why": "20% of 800 is 160.\n160 less 50 is 110.",
+  "whatdoesthehab.i31": "What does one month of the unpaid part cost, simply worked out? Tap one. Then tap the check mark.",
+  "whatdoesthehab.i31.why": "1,400 less 300 is 1,100.\n24 percent a year is 2 percent a month.\n2% of 1,100 is 22.",
+  "whatdoesthehab.i32": "How much was paid for the loan in all, after what came back? Tap one. Then tap the check mark.",
+  "whatdoesthehab.i32.why": "24 times 26 is 624.\n624 less 576 is 48.",
+  "whatdoesthehab.i33": "How far is it to that mark? Tap one. Then tap the check mark.",
+  "whatdoesthehab.i33.why": "20% of 2,500 is 500.\n500 less 90 is 410.",
+  "whatdoesthehab.i34": "What is the interest for a month on what is left? Tap one. Then tap the check mark.",
+  "whatdoesthehab.i34.why": "1,400 less 1,000 is 400.\n24 percent a year is 2 percent a month.\n2% of 400 is 8.",
+  "whatdoesthehab.i35": "What is the cost? Tap one. Then tap the check mark.",
+  "whatdoesthehab.i35.why": "10 times 29 is 290.\n290 less 270 is 20.",
+  "whatdoesthehab.i36": "How many dollars are left up to the mark? Tap one. Then tap the check mark.",
+  "whatdoesthehab.i36.why": "30% of 1,100 is 330.\n330 less 70 is 260.",
+  "trueoratale.i1": "What is right? Tap one. Then tap the check mark.",
+  "trueoratale.i1.why": "Nobody has to carry a balance. The unpaid part only costs interest.",
+  "trueoratale.i2": "What should ring a bell? Tap one. Then tap the check mark.",
+  "trueoratale.i2.why": "True late payments stay for years. False ones can be disputed for free.",
+  "trueoratale.i3": "What do lenders see? Tap one. Then tap the check mark.",
+  "trueoratale.i3.why": "Each request for credit can lower the score a little.",
+  "trueoratale.i4": "What does this say about him? Tap one. Then tap the check mark.",
+  "trueoratale.i4.why": "No history is not a bad history.",
+  "trueoratale.i5": "What happens to Grandpa? Tap one. Then tap the check mark.",
+  "trueoratale.i5.why": "Whoever signs along promises to pay.",
+  "trueoratale.i6": "What speaks for closing it? Tap one. Then tap the check mark.",
+  "trueoratale.i6.why": "The score may fall a little, and 95 dollars a year are saved.",
+  "trueoratale.i7": "What is true? Tap one. Then tap the check mark.",
+  "trueoratale.i7.why": "Only looks by lenders after a request can lower it a little.",
+  "trueoratale.i8": "What can go wrong? Tap one. Then tap the check mark.",
+  "trueoratale.i8.why": "It needs money in the account.",
+  "trueoratale.i9": "What can this do to him? Tap one. Then tap the check mark.",
+  "trueoratale.i9.why": "The card may show in his report as well, with its late marks.",
+  "trueoratale.i10": "What was mixed up? Tap one. Then tap the check mark.",
+  "trueoratale.i10.why": "The number knows nothing of care, illness or kindness.",
+  "trueoratale.i11": "What is likely? Tap one. Then tap the check mark.",
+  "trueoratale.i11.why": "Old marks count less than new ones, and most leave the report after 7 years.",
+  "trueoratale.i12": "Why does the bank ask for the 200? Tap one. Then tap the check mark.",
+  "trueoratale.i12.why": "The deposit guards the bank and comes back when all is paid.",
+  "trueoratale.i13": "What is a sound answer? Tap one. Then tap the check mark.",
+  "trueoratale.i13.why": "A loan costs interest, and the mix counts little.",
+  "trueoratale.i14": "Why might he say no? Tap one. Then tap the check mark.",
+  "trueoratale.i14.why": "New requests count most when they are fresh.",
+  "trueoratale.i15": "Whose report looks safer to a lender? Tap one. Then tap the check mark.",
+  "trueoratale.i15.why": "A nearly full card looks like a tight month, even if it is paid later.",
+  "trueoratale.i16": "What is the secret worth? Tap one. Then tap the check mark.",
+  "trueoratale.i16.why": "On time, low use, few requests: the consumer office writes it for free.",
+  "trueoratale.i17": "What could be the reason? Tap one. Then tap the check mark.",
+  "trueoratale.i17.why": "Only what is reported can count.",
+  "trueoratale.i18": "What is true in the US? Tap one. Then tap the check mark.",
+  "trueoratale.i18.why": "Contracts for credit need an adult. Until then nothing is lost.",
+  "trueoratale.i19": "What does the report show? Tap one. Then tap the check mark.",
+  "trueoratale.i19.why": "The report holds payments, not reasons.",
+  "trueoratale.i20": "What is true? Tap one. Then tap the check mark.",
+  "trueoratale.i20.why": "On time is good for the history. The unpaid part goes on costing interest.",
+  "trueoratale.i21": "What does paying off do? Tap one. Then tap the check mark.",
+  "trueoratale.i21.why": "Accounts that are paid stay in the report for years.",
+  "trueoratale.i22": "What happens to the used share? Tap one. Then tap the check mark.",
+  "trueoratale.i22.why": "The same 500 now stand against a smaller limit.",
+  "trueoratale.i23": "What is the first step? Tap one. Then tap the check mark.",
+  "trueoratale.i23.why": "A wrong mark can be taken out, and it may be a sign of theft.",
+  "trueoratale.i24": "Which answer fits? Tap one. Then tap the check mark.",
+  "trueoratale.i24.why": "Time does the rest."
+ }
+}

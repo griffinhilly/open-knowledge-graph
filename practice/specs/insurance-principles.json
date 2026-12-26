@@ -1,0 +1,1182 @@
+{
+ "topic": "insurance-principles",
+ "learner": "self",
+ "understand": {
+  "pool": "many pay a little, so that the few who are hit get a lot",
+  "price": "the premium has to cover the expected losses, the work of the company, and mostly a profit",
+  "expected": "expected loss: how many of how many are hit, times what it costs",
+  "more": "the greater the chance or the size of a loss, the higher the premium",
+  "deduct": "a higher deductible mostly makes the premium lower; it has to be there when something happens",
+  "large": "it is worth most for rare losses that one could not carry; for small ones it often costs more than it gives",
+  "no-loss": "who never needed it has not lost: the protection was there all the time"
+ },
+ "can": {
+  "move": {
+   "claim": "recognize",
+   "does": "tells what raises or lowers the price of car insurance"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "works out a premium, a break-even time and an expected loss"
+  },
+  "miss": {
+   "claim": "explain",
+   "does": "finds what a sentence about insurance misses"
+  },
+  "play": {
+   "claim": "transfer",
+   "does": "plays a pool and finds a premium that works"
+  }
+ },
+ "errors": {
+  "whatmovesthepr-as-u": {
+   "looks": "puts something else under \"it goes up\"",
+   "suggests": "may have looked at the person and not at the risk",
+   "next": "is a loss now more likely, or more expensive?"
+  },
+  "whatmovesthepr-as-d": {
+   "looks": "puts something else under \"it goes down\"",
+   "suggests": "may have missed that a loss is now more likely, or that more is covered",
+   "next": "does the insurer have to expect to pay more?"
+  },
+  "whatmovesthepr-as-n": {
+   "looks": "puts something else under \"it stays the same\"",
+   "suggests": "may have missed that this changes the risk",
+   "next": "does it change how often or how much is paid?"
+  },
+  "whole-loss-each": {
+   "looks": "lets each one pay a whole loss",
+   "suggests": "then no pool would be needed",
+   "next": "all of them carry it together"
+  },
+  "costs-twice": {
+   "looks": "adds the costs twice",
+   "suggests": "may have done a step again",
+   "next": "once for each person"
+  },
+  "one-off": {
+   "looks": "is off by one year",
+   "suggests": "may have slipped while counting",
+   "next": "check: years times saving"
+  },
+  "chance-only": {
+   "looks": "gives the chance",
+   "suggests": "may have stopped early",
+   "next": "times the size of the loss"
+  },
+  "per-hundred": {
+   "looks": "loses a zero",
+   "suggests": "percent and dollars look alike",
+   "next": "1% first"
+  },
+  "forgets-the-costs": {
+   "looks": "counts the losses only",
+   "suggests": "that would be a pool of friends",
+   "next": "who pays the work?"
+  },
+  "cost-not-shared": {
+   "looks": "gives the sum and not what each one pays",
+   "suggests": "may have stopped early",
+   "next": "how many pay in?"
+  },
+  "premium-alone": {
+   "looks": "takes one premium and not the difference",
+   "suggests": "may have missed a step",
+   "next": "how much is saved in a year?"
+  },
+  "loss-less-part": {
+   "looks": "takes the part off the loss",
+   "suggests": "may have answered another question",
+   "next": "only the part is asked for"
+  },
+  "one-loss-only": {
+   "looks": "counts one loss",
+   "suggests": "may have missed how many are hit",
+   "next": "how many of them?"
+  },
+  "half-the-saving": {
+   "looks": "counts twice as long",
+   "suggests": "may have taken half of the saving",
+   "next": "what is saved in one year?"
+  },
+  "loss-whole": {
+   "looks": "gives the whole loss",
+   "suggests": "it is what one fears",
+   "next": "how often does it happen?"
+  },
+  "deductible-alone": {
+   "looks": "takes one deductible and not the difference",
+   "suggests": "may have missed a step",
+   "next": "how much more is at risk?"
+  },
+  "unused-is-lost": {
+   "looks": "thinks the money was wasted because nothing happened",
+   "suggests": "nothing came back",
+   "next": "what would have been if ...?"
+  },
+  "free-money": {
+   "looks": "thinks the money comes from nowhere",
+   "suggests": "a large firm pays",
+   "next": "who has paid in?"
+  },
+  "needs-nothing": {
+   "looks": "thinks one needs none",
+   "suggests": "it went well so far",
+   "next": "what would the worst case cost?"
+  },
+  "fair-is-equal": {
+   "looks": "thinks that all should pay the same or that a price is a judgment",
+   "suggests": "equal sounds fair",
+   "next": "what does the price follow?"
+  },
+  "insure-everything": {
+   "looks": "would insure everything",
+   "suggests": "one feels safe",
+   "next": "could the person pay this loss?"
+  },
+  "pays-for-all": {
+   "looks": "thinks insurance pays everything",
+   "suggests": "the ad sounds like it",
+   "next": "deductible, limit, what is left out?"
+  },
+  "does-not-fit-the-scene": {
+   "looks": "picks something that sounds possible",
+   "suggests": "may have gone by what sounds right",
+   "next": "read the scene again: what follows from it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-moves-the-premium",
+   "can": "move",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatmovesthepr",
+    "groups": {
+     "u": "it goes up",
+     "d": "it goes down",
+     "n": "it stays the same"
+    },
+    "items": [
+     {
+      "t": "Two accidents last year, both his fault",
+      "g": "u",
+      "e": {
+       "d": "whatmovesthepr-as-d",
+       "n": "whatmovesthepr-as-n"
+      }
+     },
+     {
+      "t": "A sports car in place of a small one",
+      "g": "u",
+      "e": {
+       "d": "whatmovesthepr-as-d",
+       "n": "whatmovesthepr-as-n"
+      }
+     },
+     {
+      "t": "A move to a street where many cars are stolen",
+      "g": "u",
+      "e": {
+       "d": "whatmovesthepr-as-d",
+       "n": "whatmovesthepr-as-n"
+      }
+     },
+     {
+      "t": "A ticket for driving much too fast",
+      "g": "u",
+      "e": {
+       "d": "whatmovesthepr-as-d",
+       "n": "whatmovesthepr-as-n"
+      }
+     },
+     {
+      "t": "A deductible of 250 and no longer 1,000",
+      "g": "u",
+      "e": {
+       "d": "whatmovesthepr-as-d",
+       "n": "whatmovesthepr-as-n"
+      }
+     },
+     {
+      "t": "A new driver of 16 is added",
+      "g": "u",
+      "e": {
+       "d": "whatmovesthepr-as-d",
+       "n": "whatmovesthepr-as-n"
+      }
+     },
+     {
+      "t": "From a quiet village to a city with dense traffic",
+      "g": "u",
+      "e": {
+       "d": "whatmovesthepr-as-d",
+       "n": "whatmovesthepr-as-n"
+      }
+     },
+     {
+      "t": "Theft is now covered, too",
+      "g": "u",
+      "e": {
+       "d": "whatmovesthepr-as-d",
+       "n": "whatmovesthepr-as-n"
+      }
+     },
+     {
+      "t": "The most that is paid rises from 50,000 to 100,000",
+      "g": "u",
+      "e": {
+       "d": "whatmovesthepr-as-d",
+       "n": "whatmovesthepr-as-n"
+      }
+     },
+     {
+      "t": "A move to a place with a lot of hail",
+      "g": "u",
+      "e": {
+       "d": "whatmovesthepr-as-d",
+       "n": "whatmovesthepr-as-n"
+      }
+     },
+     {
+      "t": "A deductible of 1,000 and no longer 250",
+      "g": "d",
+      "e": {
+       "u": "whatmovesthepr-as-u",
+       "n": "whatmovesthepr-as-n"
+      }
+     },
+     {
+      "t": "An alarm against theft is built in",
+      "g": "d",
+      "e": {
+       "u": "whatmovesthepr-as-u",
+       "n": "whatmovesthepr-as-n"
+      }
+     },
+     {
+      "t": "Five years without an accident, after a bad start",
+      "g": "d",
+      "e": {
+       "u": "whatmovesthepr-as-u",
+       "n": "whatmovesthepr-as-n"
+      }
+     },
+     {
+      "t": "Cover for theft is taken out of the contract",
+      "g": "d",
+      "e": {
+       "u": "whatmovesthepr-as-u",
+       "n": "whatmovesthepr-as-n"
+      }
+     },
+     {
+      "t": "From a sports car to a plain small one",
+      "g": "d",
+      "e": {
+       "u": "whatmovesthepr-as-u",
+       "n": "whatmovesthepr-as-n"
+      }
+     },
+     {
+      "t": "A course for young drivers, with a discount",
+      "g": "d",
+      "e": {
+       "u": "whatmovesthepr-as-u",
+       "n": "whatmovesthepr-as-n"
+      }
+     },
+     {
+      "t": "Good grades, with a discount for students",
+      "g": "d",
+      "e": {
+       "u": "whatmovesthepr-as-u",
+       "n": "whatmovesthepr-as-n"
+      }
+     },
+     {
+      "t": "A move to a place with little traffic",
+      "g": "d",
+      "e": {
+       "u": "whatmovesthepr-as-u",
+       "n": "whatmovesthepr-as-n"
+      }
+     },
+     {
+      "t": "The most that is paid falls from 100,000 to 50,000",
+      "g": "d",
+      "e": {
+       "u": "whatmovesthepr-as-u",
+       "n": "whatmovesthepr-as-n"
+      }
+     },
+     {
+      "t": "Brakes that keep the wheels from locking, with a discount",
+      "g": "d",
+      "e": {
+       "u": "whatmovesthepr-as-u",
+       "n": "whatmovesthepr-as-n"
+      }
+     },
+     {
+      "t": "The car is washed each week",
+      "g": "n",
+      "e": {
+       "u": "whatmovesthepr-as-u",
+       "d": "whatmovesthepr-as-d"
+      }
+     },
+     {
+      "t": "A sticker with a dolphin",
+      "g": "n",
+      "e": {
+       "u": "whatmovesthepr-as-u",
+       "d": "whatmovesthepr-as-d"
+      }
+     },
+     {
+      "t": "New floor mats",
+      "g": "n",
+      "e": {
+       "u": "whatmovesthepr-as-u",
+       "d": "whatmovesthepr-as-d"
+      }
+     },
+     {
+      "t": "The driver sings at the wheel",
+      "g": "n",
+      "e": {
+       "u": "whatmovesthepr-as-u",
+       "d": "whatmovesthepr-as-d"
+      }
+     },
+     {
+      "t": "The dog's blanket on the back seat",
+      "g": "n",
+      "e": {
+       "u": "whatmovesthepr-as-u",
+       "d": "whatmovesthepr-as-d"
+      }
+     },
+     {
+      "t": "A new key ring",
+      "g": "n",
+      "e": {
+       "u": "whatmovesthepr-as-u",
+       "d": "whatmovesthepr-as-d"
+      }
+     },
+     {
+      "t": "The radio plays another station",
+      "g": "n",
+      "e": {
+       "u": "whatmovesthepr-as-u",
+       "d": "whatmovesthepr-as-d"
+      }
+     },
+     {
+      "t": "The car gets a pet name",
+      "g": "n",
+      "e": {
+       "u": "whatmovesthepr-as-u",
+       "d": "whatmovesthepr-as-d"
+      }
+     },
+     {
+      "t": "The contract is kept in a red folder",
+      "g": "n",
+      "e": {
+       "u": "whatmovesthepr-as-u",
+       "d": "whatmovesthepr-as-d"
+      }
+     },
+     {
+      "t": "An air freshener in the shape of a tree",
+      "g": "n",
+      "e": {
+       "u": "whatmovesthepr-as-u",
+       "d": "whatmovesthepr-as-d"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-must-the-pool-take",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatmustthepoo",
+    "items": [
+     {
+      "id": "i1",
+      "show": "1,000 people insure a boat each. In a year 5 of the boats sink, $2,000 each. The work costs $10 a person.",
+      "a": "$20",
+      "no": {
+       "$2,000": "whole-loss-each",
+       "$30": "costs-twice"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Plan A: deductible $500, $1,350 a year. Plan B: deductible $1,700, $1,200 a year.",
+      "a": "8 years",
+      "no": {
+       "7 years": "one-off",
+       "9 years": "one-off"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The chance that the old tractor of Leo breaks down this year is 10%. The repair costs $3,900.",
+      "a": "$390",
+      "no": {
+       "$10": "chance-only",
+       "$39": "per-hundred"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A pool: 100 members, 4 losses a year, $17,000 for each loss, and $30 a member for the office.",
+      "a": "$710",
+      "no": {
+       "$680": "forgets-the-costs",
+       "$68,000": "cost-not-shared"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Mateo can raise the deductible from $200 to $1,600. The premium falls from $1,400 to $1,200 a year.",
+      "a": "7 years",
+      "no": {
+       "1 year": "premium-alone",
+       "6 years": "one-off"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "4 of 100 bikes like this are stolen in a year. One costs $2,700.",
+      "a": "$108",
+      "no": {
+       "$1,080": "per-hundred",
+       "$2,592": "loss-less-part"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "5 of 500 barns burn in a year; each costs $6,000. Running the pool costs $30 a barn.",
+      "a": "$90",
+      "no": {
+       "$60": "forgets-the-costs",
+       "$42": "one-loss-only"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Deductible $200 or $950; premium $1,450 or $1,300 a year.",
+      "a": "5 years",
+      "no": {
+       "10 years": "half-the-saving",
+       "6 years": "one-off"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Loss: $200. Chance in a year: 3%.",
+      "a": "$6",
+      "no": {
+       "$3": "chance-only",
+       "$60": "per-hundred"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "200 people insure a boat each. In a year 5 of the boats sink, $16,000 each. The work costs $10 a person.",
+      "a": "$410",
+      "no": {
+       "$90": "one-loss-only",
+       "$420": "costs-twice"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Plan A: deductible $200, $1,050 a year. Plan B: deductible $1,200, $800 a year.",
+      "a": "4 years",
+      "no": {
+       "1 year": "premium-alone",
+       "3 years": "one-off"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The chance that the old tractor of Rosa breaks down this year is 1%. The repair costs $700.",
+      "a": "$7",
+      "no": {
+       "$700": "loss-whole",
+       "$693": "loss-less-part"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A pool: 1,000 members, 5 losses a year, $17,000 for each loss, and $10 a member for the office.",
+      "a": "$95",
+      "no": {
+       "$85": "forgets-the-costs",
+       "$27": "one-loss-only"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Goran can raise the deductible from $100 to $1,700. The premium falls from $1,400 to $1,200 a year.",
+      "a": "8 years",
+      "no": {
+       "16 years": "half-the-saving",
+       "9 years": "one-off"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "4 of 100 bikes like this are stolen in a year. One costs $2,300.",
+      "a": "$92",
+      "no": {
+       "$2,300": "loss-whole",
+       "$4": "chance-only"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "4 of 100 barns burn in a year; each costs $2,000. Running the pool costs $10 a barn.",
+      "a": "$90",
+      "no": {
+       "$8,000": "cost-not-shared",
+       "$2,000": "whole-loss-each"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Deductible $250 or $1,300; premium $800 or $650 a year.",
+      "a": "7 years",
+      "no": {
+       "6 years": "one-off",
+       "8 years": "one-off"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Loss: $500. Chance in a year: 2%.",
+      "a": "$10",
+      "no": {
+       "$2": "chance-only",
+       "$1": "per-hundred"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "1,000 people insure a boat each. In a year 5 of the boats sink, $16,000 each. The work costs $30 a person.",
+      "a": "$110",
+      "no": {
+       "$80": "forgets-the-costs",
+       "$46": "one-loss-only"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Plan A: deductible $200, $700 a year. Plan B: deductible $1,700, $450 a year.",
+      "a": "6 years",
+      "no": {
+       "12 years": "half-the-saving",
+       "7 years": "one-off"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The chance that the old tractor of Rosa breaks down this year is 4%. The repair costs $1,800.",
+      "a": "$72",
+      "no": {
+       "$4": "chance-only",
+       "$720": "per-hundred"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A pool: 200 members, 2 losses a year, $18,000 for each loss, and $20 a member for the office.",
+      "a": "$200",
+      "no": {
+       "$36,000": "cost-not-shared",
+       "$220": "costs-twice"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Diego can raise the deductible from $100 to $600. The premium falls from $1,200 to $950 a year.",
+      "a": "2 years",
+      "no": {
+       "4 years": "half-the-saving",
+       "1 year": "one-off"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "5 of 100 bikes like this are stolen in a year. One costs $1,200.",
+      "a": "$60",
+      "no": {
+       "$5": "chance-only",
+       "$6": "per-hundred"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "3 of 500 barns burn in a year; each costs $6,000. Running the pool costs $10 a barn.",
+      "a": "$46",
+      "no": {
+       "$36": "forgets-the-costs",
+       "$6,000": "whole-loss-each"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Deductible $250 or $1,450; premium $1,150 or $1,000 a year.",
+      "a": "8 years",
+      "no": {
+       "1 year": "premium-alone",
+       "7 years": "one-off"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Loss: $2,800. Chance in a year: 1%.",
+      "a": "$28",
+      "no": {
+       "$2,800": "loss-whole",
+       "$2,772": "loss-less-part"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "200 people insure a boat each. In a year 2 of the boats sink, $14,000 each. The work costs $30 a person.",
+      "a": "$170",
+      "no": {
+       "$14,000": "whole-loss-each",
+       "$200": "costs-twice"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Plan A: deductible $200, $1,700 a year. Plan B: deductible $1,950, $1,450 a year.",
+      "a": "7 years",
+      "no": {
+       "6 years": "one-off",
+       "8 years": "one-off"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The chance that the old tractor of Wen breaks down this year is 10%. The repair costs $3,400.",
+      "a": "$340",
+      "no": {
+       "$10": "chance-only",
+       "$34": "per-hundred"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "A pool: 200 members, 3 losses a year, $3,000 for each loss, and $10 a member for the office.",
+      "a": "$55",
+      "no": {
+       "$25": "one-loss-only",
+       "$65": "costs-twice"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Farah can raise the deductible from $200 to $1,100. The premium falls from $900 to $750 a year.",
+      "a": "6 years",
+      "no": {
+       "1 year": "premium-alone",
+       "5 years": "one-off"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "3 of 100 bikes like this are stolen in a year. One costs $3,300.",
+      "a": "$99",
+      "no": {
+       "$990": "per-hundred",
+       "$3,201": "loss-less-part"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "4 of 100 barns burn in a year; each costs $5,000. Running the pool costs $30 a barn.",
+      "a": "$230",
+      "no": {
+       "$200": "forgets-the-costs",
+       "$80": "one-loss-only"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Deductible $100 or $300; premium $1,350 or $1,250 a year.",
+      "a": "2 years",
+      "no": {
+       "3 years": "deductible-alone",
+       "4 years": "half-the-saving"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Loss: $2,400. Chance in a year: 1%.",
+      "a": "$24",
+      "no": {
+       "$1": "chance-only",
+       "$2,376": "loss-less-part"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-sentence-miss",
+   "can": "miss",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatdoesthesen",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“Ten years of fire insurance, and no fire. All that money for nothing!”",
+      "a": "protection, each day",
+      "no": {
+       "nothing at all": "unused-is-lost",
+       "a savings account with interest": "unused-is-lost"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A pool of 5 people insures 5 houses against fire. Two burn in one year.",
+      "a": "One bad year can empty it.",
+      "no": {
+       "Five people argue more than two.": "does-not-fit-the-scene",
+       "Fires come more often in small groups.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A plan for a 20-dollar lamp costs 9 dollars a year.",
+      "a": "One can pay for a new lamp.",
+      "no": {
+       "Lamps never break.": "does-not-fit-the-scene",
+       "Lamps may not be insured by law.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“I am a good driver. I need no insurance.”",
+      "a": "the mistakes of others, and the law",
+      "no": {
+       "the color of the car": "does-not-fit-the-scene",
+       "nothing, good drivers have no accidents": "needs-nothing"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "All in the village know that the river floods on May 3. A firm sells flood insurance on May 2.",
+      "a": "nearly the whole loss",
+      "no": {
+       "as little as ever": "does-not-fit-the-scene",
+       "nothing, as it is a neighbor": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Two neighbors, equal houses. One pays more: his lies below the river.",
+      "a": "No, it follows the risk.",
+      "no": {
+       "Yes, he must have been rude.": "fair-is-equal",
+       "Yes, his house is dirty.": "fair-is-equal"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Deductible 1,000 dollars, 90 dollars in savings. The premium is wonderfully low.",
+      "a": "At a loss the 1,000 are not there.",
+      "no": {
+       "The premium should be higher, as that is better.": "does-not-fit-the-scene",
+       "There is none.": "pays-for-all"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“The insurance paid 8,000 for the roof. Free money!”",
+      "a": "from all who pay in",
+      "no": {
+       "from the state's printing press": "free-money",
+       "from the roofer": "free-money"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Dora hides that she uses her car for a delivery job.",
+      "a": "The insurance may refuse to pay.",
+      "no": {
+       "It pays double for workers.": "pays-for-all",
+       "Nothing, since it never asks about jobs.": "pays-for-all"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The expected loss is 40 dollars a year, the premium 55.",
+      "a": "to work, reserves and profit",
+      "no": {
+       "back to the members at New Year, always": "does-not-fit-the-scene",
+       "nowhere, it is a mistake": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“Insured” is written on the bike. It is stolen, worth 700. The most that is paid is 400.",
+      "a": "at least 300",
+      "no": {
+       "nothing": "pays-for-all",
+       "400": "pays-for-all"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "An insurance against rain on your birthday.",
+      "a": "Yes, if a chance and a sum can be named.",
+      "no": {
+       "No, rain is free.": "does-not-fit-the-scene",
+       "Yes, and it would cost nothing, as rain is free.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Everybody knows they will need new tires in four years.",
+      "a": "It is certain, so one can save for it.",
+      "no": {
+       "Tires are too round.": "does-not-fit-the-scene",
+       "One should rather insure the tires twice, to be sure.": "insure-everything"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Only people whose house is already burning join the pool.",
+      "a": "It runs out of money.",
+      "no": {
+       "It gets richer with each member.": "free-money",
+       "It pays each one double.": "free-money"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A page: “Take the highest deductible, you save most.”",
+      "a": "whether you could pay it",
+      "no": {
+       "which color you like": "does-not-fit-the-scene",
+       "nothing, it is right for all": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Since he is insured, Ed leaves the bike unlocked.",
+      "a": "More is stolen, and all pay more.",
+      "no": {
+       "Nothing, since he has paid for his bike.": "does-not-fit-the-scene",
+       "It makes bikes cheaper.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The premium rises by 60 a year, though Kim had no loss.",
+      "a": "Repairs have become more expensive for all.",
+      "no": {
+       "Kim is being punished.": "fair-is-equal",
+       "It is always a fraud.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A family has too little for all kinds of insurance. A page calls them careless.",
+      "a": "to see how little there is to choose from",
+      "no": {
+       "to tell them to buy every kind there is": "insure-everything",
+       "to say that they need none": "needs-nothing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "1 of 1,000 houses burns in a year. “So mine will not burn for 1,000 years.”",
+      "a": "It could be mine in any year.",
+      "no": {
+       "It will burn in year 1,000.": "does-not-fit-the-scene",
+       "Houses do not get to be that old.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Two offers: 300 a year and 380 a year.",
+      "a": "what is covered, deductible and limit",
+      "no": {
+       "the names of the two firms": "does-not-fit-the-scene",
+       "the length of the ads": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“The more insurance, the better.” Lou pays for a phone, a kettle, a watch and glasses.",
+      "a": "Could Lou carry this loss alone?",
+      "no": {
+       "Is there one for the socks, too?": "insure-everything",
+       "Why not twice?": "insure-everything"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The insurance paid Ann's hospital bill of 30,000. She had paid in 2,000.",
+      "a": "No, that is what the pool is for.",
+      "no": {
+       "Yes, she should get back 2,000 at most.": "fair-is-equal",
+       "Yes, she took it from them.": "fair-is-equal"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Break-even is five years. In year two there is a loss.",
+      "a": "Less than it cost, this time.",
+      "no": {
+       "It was a mistake from the start.": "does-not-fit-the-scene",
+       "It saved money in each case.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A company insures ten thousand cars, all in one town. A hailstorm comes.",
+      "a": "All of them are hit at once.",
+      "no": {
+       "Ten thousand cars are too few.": "does-not-fit-the-scene",
+       "Hail is never insured.": "does-not-fit-the-scene"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "play-the-pool",
+   "can": "play",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper, pencil, 20 slips in a bowl, play money or beans",
+   "setup": "a village with 20 {p}; a loss costs {x} beans; {h} of the 20 slips have a cross",
+   "ask": "first year without a pool: draw a slip for each house; who is hit pays alone; write down what this means for them | now make a pool: work out how much each must pay in, on average | add one bean each for the office | play five years: in each year draw 20 times, once for each house, and put the slip back each time; every cross is a loss | write what is in the bowl after each year | then this happens: {e} | change premium, deductible or rules, and say who gains and who loses by it | write what the pool is good for, though all together pay in more than they get out",
+   "watch": [
+    {
+     "see": "the pool is empty after two years",
+     "means": "bad luck, or the premium is too low",
+     "next": "count the crosses, then decide on a reserve"
+    },
+    {
+     "see": "somebody wants the money back because nothing happened",
+     "means": "that is the best-known thought about it",
+     "next": "ask what would have been with a cross"
+    },
+    {
+     "see": "everybody wants a deductible of zero",
+     "means": "it feels safest",
+     "next": "work out what it does to the premium"
+    },
+    {
+     "see": "someone tells of a real loss at home",
+     "means": "it may still hurt",
+     "next": "listen, and let them choose whether to go on"
+    }
+   ],
+   "safety": "play money or beans only | nobody has to tell how anybody at home is insured",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "barns",
+      "x": "40",
+      "h": "two",
+      "e": "three families want to join after their barn has burned"
+     },
+     {
+      "p": "boats",
+      "x": "60",
+      "h": "one",
+      "e": "a storm hits all boats at the pier"
+     },
+     {
+      "p": "bikes",
+      "x": "20",
+      "h": "four",
+      "e": "five people stop locking their bikes"
+     },
+     {
+      "p": "beehives",
+      "x": "30",
+      "h": "two",
+      "e": "the ten safest leave, since the price seems too high to them"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "which insurance for whom, what to carry oneself, who pays which part": "assessing-insurance-needs-and-coverage",
+  "names of kinds of insurance": "there, too",
+  "life insurance as an investment": "no product is praised or run down"
+ },
+ "sources": [
+  "https://portal.ct.gov/cid/knowledge-base/articles/what-affects-premiums---auto-insurance?language=en_US",
+  "https://www.healthcare.gov/glossary/deductible/"
+ ],
+ "lines": {
+  "whatmovesthepr": "same car insurance, one thing changes; what mostly happens to the yearly price (US)?",
+  "whatmovesthepr.u": "a loss becomes more likely or larger, or more is covered",
+  "whatmovesthepr.d": "a loss becomes less likely or smaller, or the driver carries more",
+  "whatmovesthepr.n": "it has nothing to do with the risk",
+  "whatmustthepoo.i1": "What must each one pay, without a profit?",
+  "whatmustthepoo.i1.why": "5 times 2,000 is 10,000; 10,000 shared by 1,000 is 10; 10 plus 10 is 20",
+  "whatmustthepoo.i2": "After how many years without a loss has B saved the difference in the deductible?",
+  "whatmustthepoo.i2.why": "1,700 less 500 is 1,200; 1,350 less 1,200 is 150; 1,200 shared by 150 is 8",
+  "whatmustthepoo.i3": "How large is the expected loss for a year?",
+  "whatmustthepoo.i3.why": "10% of 3,900 is 390",
+  "whatmustthepoo.i4": "How much a member?",
+  "whatmustthepoo.i4.why": "4 times 17,000 is 68,000; 68,000 shared by 100 is 680; 680 plus 30 is 710",
+  "whatmustthepoo.i5": "How many years without a loss make up for it?",
+  "whatmustthepoo.i5.why": "1,600 less 200 is 1,400; 1,400 less 1,200 is 200; 1,400 shared by 200 is 7",
+  "whatmustthepoo.i6": "What is the expected loss for each bike in a year?",
+  "whatmustthepoo.i6.why": "4% of 2,700 is 108",
+  "whatmustthepoo.i7": "What is the lowest premium that works?",
+  "whatmustthepoo.i7.why": "5 times 6,000 is 30,000; 30,000 shared by 500 is 60; 60 plus 30 is 90",
+  "whatmustthepoo.i8": "In how many years does the lower premium save the difference?",
+  "whatmustthepoo.i8.why": "950 less 200 is 750; 1,450 less 1,300 is 150; 750 shared by 150 is 5",
+  "whatmustthepoo.i9": "What does it come to a year, on average?",
+  "whatmustthepoo.i9.why": "3% of 200 is 6",
+  "whatmustthepoo.i10": "What must each one pay, without a profit?",
+  "whatmustthepoo.i10.why": "5 times 16,000 is 80,000; 80,000 shared by 200 is 400; 400 plus 10 is 410",
+  "whatmustthepoo.i11": "After how many years without a loss has B saved the difference in the deductible?",
+  "whatmustthepoo.i11.why": "1,200 less 200 is 1,000; 1,050 less 800 is 250; 1,000 shared by 250 is 4",
+  "whatmustthepoo.i12": "How large is the expected loss for a year?",
+  "whatmustthepoo.i12.why": "1% of 700 is 7",
+  "whatmustthepoo.i13": "How much a member?",
+  "whatmustthepoo.i13.why": "5 times 17,000 is 85,000; 85,000 shared by 1,000 is 85; 85 plus 10 is 95",
+  "whatmustthepoo.i14": "How many years without a loss make up for it?",
+  "whatmustthepoo.i14.why": "1,700 less 100 is 1,600; 1,400 less 1,200 is 200; 1,600 shared by 200 is 8",
+  "whatmustthepoo.i15": "What is the expected loss for each bike in a year?",
+  "whatmustthepoo.i15.why": "4% of 2,300 is 92",
+  "whatmustthepoo.i16": "What is the lowest premium that works?",
+  "whatmustthepoo.i16.why": "4 times 2,000 is 8,000; 8,000 shared by 100 is 80; 80 plus 10 is 90",
+  "whatmustthepoo.i17": "In how many years does the lower premium save the difference?",
+  "whatmustthepoo.i17.why": "1,300 less 250 is 1,050; 800 less 650 is 150; 1,050 shared by 150 is 7",
+  "whatmustthepoo.i18": "What does it come to a year, on average?",
+  "whatmustthepoo.i18.why": "2% of 500 is 10",
+  "whatmustthepoo.i19": "What must each one pay, without a profit?",
+  "whatmustthepoo.i19.why": "5 times 16,000 is 80,000; 80,000 shared by 1,000 is 80; 80 plus 30 is 110",
+  "whatmustthepoo.i20": "After how many years without a loss has B saved the difference in the deductible?",
+  "whatmustthepoo.i20.why": "1,700 less 200 is 1,500; 700 less 450 is 250; 1,500 shared by 250 is 6",
+  "whatmustthepoo.i21": "How large is the expected loss for a year?",
+  "whatmustthepoo.i21.why": "4% of 1,800 is 72",
+  "whatmustthepoo.i22": "How much a member?",
+  "whatmustthepoo.i22.why": "2 times 18,000 is 36,000; 36,000 shared by 200 is 180; 180 plus 20 is 200",
+  "whatmustthepoo.i23": "How many years without a loss make up for it?",
+  "whatmustthepoo.i23.why": "600 less 100 is 500; 1,200 less 950 is 250; 500 shared by 250 is 2",
+  "whatmustthepoo.i24": "What is the expected loss for each bike in a year?",
+  "whatmustthepoo.i24.why": "5% of 1,200 is 60",
+  "whatmustthepoo.i25": "What is the lowest premium that works?",
+  "whatmustthepoo.i25.why": "3 times 6,000 is 18,000; 18,000 shared by 500 is 36; 36 plus 10 is 46",
+  "whatmustthepoo.i26": "In how many years does the lower premium save the difference?",
+  "whatmustthepoo.i26.why": "1,450 less 250 is 1,200; 1,150 less 1,000 is 150; 1,200 shared by 150 is 8",
+  "whatmustthepoo.i27": "What does it come to a year, on average?",
+  "whatmustthepoo.i27.why": "1% of 2,800 is 28",
+  "whatmustthepoo.i28": "What must each one pay, without a profit?",
+  "whatmustthepoo.i28.why": "2 times 14,000 is 28,000; 28,000 shared by 200 is 140; 140 plus 30 is 170",
+  "whatmustthepoo.i29": "After how many years without a loss has B saved the difference in the deductible?",
+  "whatmustthepoo.i29.why": "1,950 less 200 is 1,750; 1,700 less 1,450 is 250; 1,750 shared by 250 is 7",
+  "whatmustthepoo.i30": "How large is the expected loss for a year?",
+  "whatmustthepoo.i30.why": "10% of 3,400 is 340",
+  "whatmustthepoo.i31": "How much a member?",
+  "whatmustthepoo.i31.why": "3 times 3,000 is 9,000; 9,000 shared by 200 is 45; 45 plus 10 is 55",
+  "whatmustthepoo.i32": "How many years without a loss make up for it?",
+  "whatmustthepoo.i32.why": "1,100 less 200 is 900; 900 less 750 is 150; 900 shared by 150 is 6",
+  "whatmustthepoo.i33": "What is the expected loss for each bike in a year?",
+  "whatmustthepoo.i33.why": "3% of 3,300 is 99",
+  "whatmustthepoo.i34": "What is the lowest premium that works?",
+  "whatmustthepoo.i34.why": "4 times 5,000 is 20,000; 20,000 shared by 100 is 200; 200 plus 30 is 230",
+  "whatmustthepoo.i35": "In how many years does the lower premium save the difference?",
+  "whatmustthepoo.i35.why": "300 less 100 is 200; 1,350 less 1,250 is 100; 200 shared by 100 is 2",
+  "whatmustthepoo.i36": "What does it come to a year, on average?",
+  "whatmustthepoo.i36.why": "1% of 2,400 is 24",
+  "whatdoesthesen.i1": "What did they have in these years?",
+  "whatdoesthesen.i1.why": "the money helped those who were hit",
+  "whatdoesthesen.i2": "Why is a pool of 5 weak?",
+  "whatdoesthesen.i2.why": "with many members bad and good luck even out",
+  "whatdoesthesen.i3": "What speaks against it?",
+  "whatdoesthesen.i3.why": "insurance is worth most where the loss could not be carried",
+  "whatdoesthesen.i4": "What was left out?",
+  "whatdoesthesen.i4.why": "nearly all US states ask for it, since the other person must be paid",
+  "whatdoesthesen.i5": "What will it ask?",
+  "whatdoesthesen.i5.why": "insurance needs that nobody knows whom it will hit",
+  "whatdoesthesen.i6": "Is the price a judgment about him?",
+  "whatdoesthesen.i6.why": "he may still find it hard, and that is a question for politics, too",
+  "whatdoesthesen.i7": "What is the weak place?",
+  "whatdoesthesen.i7.why": "a high deductible fits only who can pay it",
+  "whatdoesthesen.i8": "Where did it come from?",
+  "whatdoesthesen.i8.why": "that is why each premium holds a part of all roofs",
+  "whatdoesthesen.i9": "What can happen at a loss?",
+  "whatdoesthesen.i9.why": "the price was made for another risk",
+  "whatdoesthesen.i10": "Where do the other 15 go?",
+  "whatdoesthesen.i10.why": "55 less 40 is 15; it is the price for not being alone with it",
+  "whatdoesthesen.i11": "What will be missing?",
+  "whatdoesthesen.i11.why": "700 less 400 is 300, and a deductible may come on top",
+  "whatdoesthesen.i12": "Could it exist?",
+  "whatdoesthesen.i12.why": "festivals really buy something like it",
+  "whatdoesthesen.i13": "Why is there no good insurance for it?",
+  "whatdoesthesen.i13.why": "the pool would pay out what each one paid in, less the costs",
+  "whatdoesthesen.i14": "What happens to the pool?",
+  "whatdoesthesen.i14.why": "that is why one must join before it happens",
+  "whatdoesthesen.i15": "What does it not ask?",
+  "whatdoesthesen.i15.why": "the lower price has another side",
+  "whatdoesthesen.i16": "What does this do to the pool?",
+  "whatdoesthesen.i16.why": "many contracts ask for a lock",
+  "whatdoesthesen.i17": "What could be the reason?",
+  "whatdoesthesen.i17.why": "the price follows the losses of the whole pool; one may ask and compare",
+  "whatdoesthesen.i18": "What would be fairer?",
+  "whatdoesthesen.i18.why": "some help comes from the state; a free counselor may know more",
+  "whatdoesthesen.i19": "What is the slip?",
+  "whatdoesthesen.i19.why": "a chance does not remember",
+  "whatdoesthesen.i20": "What must be alike before one compares the prices?",
+  "whatdoesthesen.i20.why": "a lower price may cover less",
+  "whatdoesthesen.i21": "What could be asked of each one?",
+  "whatdoesthesen.i21.why": "for small things a little in savings may do",
+  "whatdoesthesen.i22": "Is that unfair to the others?",
+  "whatdoesthesen.i22.why": "next time it may be one of them",
+  "whatdoesthesen.i23": "What was the low premium worth in the end?",
+  "whatdoesthesen.i23.why": "nobody knew it before; a choice can be good and still turn out badly",
+  "whatdoesthesen.i24": "Why is that hard for it?",
+  "whatdoesthesen.i24.why": "a pool works when not all are hit on the same day"
+ }
+}

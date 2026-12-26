@@ -26,61 +26,83 @@ status: validated
 # Email Safety & Professional Communication
 
 ## Core Idea
-Email etiquette means being respectful, clear, and appropriate in messages. Email safety involves recognizing suspicious emails, not sharing sensitive information, and being cautious with attachments. Good email habits build trust and protect you from fraud.
+An email to somebody who does not know you should be clear, polite and complete. Keep the facts and leave out the anger, since an email can be kept and passed on. Names, logos and even addresses can be faked, so the look proves nothing. If an email wants a password, a code, money or hurry, stop and check in your own way.
 
 ## How It's Best Learned
-Write a professional email and a casual email to see tone differences. Work with made-up examples: a printed page or a screenshot of an invented message (invented company, invented address), with no real mail opened. Mark the red flags: hurry, strange address, a link, an attachment, a request for a password or a code. For a real suspicious message: do not open links or attachments, do not reply. Under 18: show a parent or teacher. Contact the company through its own site or a number you already know. Then report it as phishing in the mail program and delete it.
+1. Write to an invented museum in six lines. Use subject, greeting, who you are, wish, facts, and thanks with your name.
+2. Read only the subject and the first two lines. Is the wish clear?
+3. Cross out each word that is there only to sting.
+4. Make up a false email on paper, with an invented company and an invented address.
+5. Mark what is a warning, and mark in another way what proves nothing.
+6. Write how you would check it without using anything in it.
+
+A real message that looks wrong: do not click, do not open the file, do not answer. Show it to a parent or teacher. Report it as phishing in the mail program, then delete it.
+
+If you are stuck, ask what a stranger would have to ask you back. You can do this alone or with any partner.
 
 ## Common Misconceptions
-- Email is private, so anything can be said. (Emails can be forwarded and may be monitored; be respectful.)
-- If an email looks official, it's from that company. (Phishing emails are designed to look official.)
-- Urgent emails always need immediate action. (Scammers use urgency to bypass caution; verify separately.)
+- “An email is private.” It can be passed on, printed and read by others.
+- “It looks official, so it is from them.” Looks can be copied.
+- “The address is right, so it is real.” A wrong address shows a fake, but a right one can be forged.
+- “It is urgent, so I must act now.” Hurry is a reason to slow down.
+- “Professional means stiff and long.” It means clear, polite and complete.
+- “Only careless people fall for it.” Everybody can be tired or in a hurry. Telling somebody at once helps.
 
 ## Questions
 
 ```yaml
-- question: "You receive an email from 'PayPal Security Team' with the subject 'URGENT: Your account will be suspended in 24 hours.' The email asks you to click a link and verify your account immediately. What is the best response?"
+- question: "An email says that your account at the shop Inkwell will be closed today. It has a link and a phone number. How do you check it?"
   type: multiple-choice
   options:
-    - "Click the link — the urgency and the official sender name confirm the threat is real"
-    - "Reply to the email requesting more information before clicking"
-    - "Open a new browser tab, navigate directly to PayPal's official website, and log in there to check your account status"
-    - "Forward the email to the contact address given in the message to verify"
-  answer: 2
-  explanation: "Urgency and an official-looking display name are precisely the tools phishing emails use to bypass critical thinking. The correct response is to never click links in suspicious emails. Instead, navigate to the organization's official website yourself — the email's link may lead to a fraudulent site. Replying (option B) gives scammers more information and doesn't verify legitimacy. Forwarding (option D) still uses the email's contact information, which cannot be trusted."
+    - "Call the number in the email"
+    - "Open the shop’s site in your own way"
+    - "Answer and ask whether it is real"
+    - "Click, but do not type anything"
+  answer: 1
+  explanation: "The number, the link and the answer all lead back to whoever wrote it. Your own way does not. A click alone can already do harm."
 
-- question: "Which of the following best explains why professional email tone matters even when writing to someone who already knows you well?"
+- question: "Why write clearly and politely even to somebody who knows you?"
   type: multiple-choice
   options:
-    - "Professional emails are legally required for most workplace communications"
-    - "Formal language is always more respectful than casual language"
-    - "Email is a permanent record that can be forwarded, screenshotted, or read by unintended audiences"
-    - "Casual language is harder to read and may cause miscommunication"
-  answer: 2
-  explanation: "The key reason professional tone matters is that email creates a permanent, forwardable document. Unlike a private conversation, an email you wrote casually to a colleague could be forwarded to a manager, included in a complaint, or read in a context you never anticipated. Professional tone protects you by making your communication clear and appropriate in contexts you cannot fully predict."
+    - "Others may read it later, without knowing you"
+    - "Emails without a greeting are not delivered"
+    - "Long and formal words always show more respect"
+    - "The law asks for it in every email that is sent"
+  answer: 0
+  explanation: "An email can be kept and passed on. A joke between two people can look rude to a third."
 
-- question: "An email that creates a strong feeling of urgency or fear — such as 'Act now or your account will be deleted' — is actually a reason to slow down and verify before responding, not a reason to act immediately."
+- question: "“Act now, or you lose everything!” In an email that you did not expect, this is a reason to slow down."
   type: true-false
   answer: true
-  explanation: "Urgency is one of the three primary psychological levers phishing emails exploit (along with authority and fear). Scammers deliberately manufacture urgency to bypass your critical judgment. Legitimate organizations almost never require you to take immediate action under threat of permanent consequences. Feeling urgency from an unexpected email is a signal to pause and verify through official channels — not a signal to comply."
+  explanation: "Hurry is meant to keep you from checking. If it is real, you can still check it in your own way."
 
-- question: "If an email's sender display name shows 'IRS Tax Support,' you can be confident the email is from the official IRS, because major institutions control what display names appear in their communications."
+- question: "The sender is shown as “Town Hall Milltown”. So the email comes from the town hall."
   type: true-false
   answer: false
-  explanation: "Display names can be set to anything by the sender — they do not verify identity. A phishing email can display 'IRS Tax Support,' 'Your Bank,' or 'Apple Security' regardless of the actual email address it was sent from. The actual email address — shown in the message details at the top; do not click anything inside the message — can show a fake, but a right-looking one proves nothing, since addresses can be faked too. Furthermore, no legitimate government agency, bank, or major service provider will ask for sensitive personal information over email."
+  explanation: "Anybody can type the shown name. The full address can show a fake, but a right-looking one proves nothing, since it can be forged too."
 
-- question: "Why is 'this email looks official' not a reliable indicator that an email is legitimate? What should you check instead, and why is that more trustworthy?"
+- question: "An email looks perfect: logo, name, address, spelling. Why is that not enough, and what do you do?"
   type: short-answer
-  answer: "Phishing emails are specifically designed to look official — they copy logos, color schemes, and language from the institutions they impersonate. Visual appearance can be replicated exactly. Look at the full address in the message details, not just the display name. A wrong address shows a fake; a right-looking one proves nothing, since addresses can be faked too. What you can trust is a way to the organization that you found yourself, because the sender does not control it: open its official website directly and contact them using a number listed there — never a number provided in the suspicious email."
-  explanation: "This tests the most important practical distinction: visual plausibility vs. verifiable identity. An email address like support@paypa1.com (with a '1' instead of 'l') is easy to miss at a glance. A wrong domain shows a fake at once. But the safe step is always the same: do not use the message; open the real site yourself or call a known number."
+  answer: "All of that can be copied or forged. Look for what it wants from you. If it wants a password, a code, money or hurry, do nothing in the email. Open the real site yourself, or call a number you already know."
+  explanation: "The sender controls everything inside the email, but not a way that you found yourself."
 ```
 
 ## Explainer
 
-From composing and sending emails, you know the mechanics: subject line, recipient, body, send. But email operates in two distinct registers simultaneously — it is both a communication tool and a **permanent record**. Unlike a conversation that disappears when it ends, every email you send creates a document that can be forwarded, printed, searched, or screenshotted indefinitely. This changes how you should think about what you write and how you write it.
+Email has two halves: what you write and what you read.
 
-**Professional tone** means writing as if your message might be read by people you haven't met, in contexts you haven't anticipated. Practically: write a clear subject line that states the topic ("Request: Tuesday meeting" rather than "Hey"), open with a brief greeting, state your purpose in the first sentence, use complete sentences with correct spelling, and close with your name. The simplest test: imagine your email being forwarded to someone senior in an organization who has no prior context. Would it read as clear and respectful? Professional tone is not about being stiff or formal — it's about being precise and considerate. Casual language that works perfectly between friends can read as dismissive or careless in a work or official setting, especially to someone who doesn't know you well.
+**Writing** to somebody who does not know you has a simple shape. It has a subject, a greeting, who you are, the wish, the facts, thanks and your name. Put the wish early.
 
-**Email safety** is the second dimension, requiring the same critical evaluation you've practiced when identifying misinformation. **Phishing emails** are fraudulent messages designed to impersonate trusted organizations — banks, tech companies, government agencies, employers — in order to steal login credentials, financial information, or money. The mechanics of phishing exploit three psychological levers: **urgency** ("Your account will be suspended in 24 hours"), **authority** ("This is your bank's fraud prevention team"), and **fear** ("Unauthorized access to your account has been detected"). When an email triggers any of these feelings sharply and unexpectedly, that is a reason to slow down and verify — not to act immediately.
+Say you want to send this: “your website is wrong AGAIN!!” What is the fact? The page says 9 a.m. for Sunday, but the sign says 10. What do you want? To know which is right. What stings? The word “AGAIN” and the two exclamation marks. The new line reads: “Your page says 9 a.m. for Sunday, but the sign says 10. Which is right?”
 
-The practical protocol: do not click links in a suspicious email body. Instead, open a new browser window and navigate to the organization's official website directly, with an address you type yourself or have saved, not through a search ad: those can be fake too. Check the sender's actual email address — not just the display name, which can be set to anything — in the message details at the top; a right-looking address can still be faked. A message displaying "PayPal Security" that was actually sent from a random Gmail address is a phishing attempt. Do not open an attachment or link in any message you did not expect, also not from somebody you know: their account may have been stolen. Ask them another way first. No legitimate bank, government agency, or service provider will ask for your password, credit card number, or social security number over email. When in doubt, call the organization using a number you find on their official website — never a number provided in the suspicious email itself. If you already typed in a password or a card number: change the password on the real site and call the bank at once; IdentityTheft.gov lists the next steps.
+Test it: could a stranger read this without harm? Email can be kept and passed on.
+
+**Reading** an email from somebody unknown starts with what anybody can copy. That means names, logos, your own name, good spelling and https. These prove nothing.
+
+Watch for warnings. It asks for a password or a code. A link leads to another address. A threat comes with a clock. The way to pay has changed. You are told to “tell nobody”.
+
+A wrong address shows a fake. A right one does not prove anything. Check by a way that the email did not give you. If a friend sends a link or file that you did not expect, ask your friend in another way first. The account may be stolen.
+
+If an email threatens you or wants a picture of you, send nothing and pay nothing. Keep it, and tell a grown-up you trust today. In the US you can also use report.cybertip.org or call 1-800-843-5678, day and night.
+
+If you clicked, typed a password or paid, it is not your fault. Tell a grown-up you trust at once. The owner of the account changes the password on the real site and wherever else it was used. For a card number, a grown-up calls the number on the back of the card at once. If a file was opened, a grown-up updates the security program and lets it search the device.

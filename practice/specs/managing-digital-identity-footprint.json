@@ -1,0 +1,901 @@
+{
+ "topic": "managing-digital-identity-footprint",
+ "learner": "self",
+ "understand": {
+  "three": "a footprint has three makers: you, the services while you use them, and other people",
+  "copies": "what was open may have been copied; deleting still helps, since fewer people find it",
+  "forward": "a setting works from now on, not backward",
+  "puzzle": "small facts together can show who and where somebody is, also under a made-up name",
+  "good": "a footprint can be good: work that you like to show, without place, school or number",
+  "others": "what you post about others is part of their footprint: ask first, and take it down if they wish",
+  "right": "you may ask for things to be removed: the person, the site, the search engine; and US sites need a parent’s yes for those under 13",
+  "step": "most useful first: what tells where you are and how one can reach you"
+ },
+ "can": {
+  "maker": {
+   "claim": "recognize",
+   "does": "says who left the trace"
+  },
+  "effect": {
+   "claim": "explain",
+   "does": "says what a step changes and what it does not"
+  },
+  "page": {
+   "claim": "produce",
+   "does": "designs a page that shows work and hides the way to the person"
+  },
+  "others": {
+   "claim": "transfer",
+   "does": "weighs a post about somebody else"
+  }
+ },
+ "errors": {
+  "calls-it-a-post": {
+   "looks": "thinks the person posted it",
+   "suggests": "the trace is about them, so it seems to be by them",
+   "next": "did anybody write or press “send”? who?"
+  },
+  "overlooks-own-part": {
+   "looks": "does not see that the person did it",
+   "suggests": "a heart or a nickname seems like nothing",
+   "next": "would the trace exist if the person had not chosen it?"
+  },
+  "overlooks-the-silent-record": {
+   "looks": "misses that a service took notes",
+   "suggests": "nobody sees it happen",
+   "next": "what does the service know now that it did not know before?"
+  },
+  "overlooks-the-others": {
+   "looks": "misses that somebody else put it there",
+   "suggests": "may think only of the two sides, me and the service",
+   "next": "whose hand was on the button?"
+  },
+  "thinks-gone-is-gone": {
+   "looks": "trusts one step to solve all",
+   "suggests": "the button said “delete”",
+   "next": "where else could it be? who had seen it?"
+  },
+  "gives-up-or-panics": {
+   "looks": "thinks nothing helps, or that all is lost",
+   "suggests": "the word “forever” is often heard",
+   "next": "is it harder to find now than before?"
+  },
+  "makes-light-of-it": {
+   "looks": "takes a risk, or a duty, for smaller than it is",
+   "suggests": "it looks small, or others do it too",
+   "next": "who could see it, save it or join it with other things?"
+  },
+  "overstates": {
+   "looks": "says more than the facts do",
+   "suggests": "one true thing quickly grows into a rule",
+   "next": "what does the step really do, and what have you added?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-left-the-trace",
+   "can": "maker",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "trace",
+    "silent": true,
+    "groups": {
+     "me": "the person, by choice",
+     "do": "a service, on the side",
+     "ot": "somebody else"
+    },
+    "items": [
+     {
+      "t": "Lea writes a comment under a film.",
+      "g": "me",
+      "e": {
+       "do": "overlooks-own-part",
+       "ot": "overlooks-own-part"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Tom puts a photo of his model ship into a forum.",
+      "g": "me",
+      "e": {
+       "do": "overlooks-own-part",
+       "ot": "overlooks-own-part"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Ira fills in the line “about me” in a game.",
+      "g": "me",
+      "e": {
+       "do": "overlooks-own-part",
+       "ot": "overlooks-own-part"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Mo gives a book three stars on a book site.",
+      "g": "me",
+      "e": {
+       "do": "overlooks-own-part",
+       "ot": "overlooks-own-part"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Ana presses the heart under a song, and others can see it.",
+      "g": "me",
+      "e": {
+       "do": "overlooks-own-part",
+       "ot": "overlooks-own-part"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Ben chooses a picture of a fox as his sign in the chat.",
+      "g": "me",
+      "e": {
+       "do": "overlooks-own-part",
+       "ot": "overlooks-own-part"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Eve answers a stranger’s question on how to knit a heel.",
+      "g": "me",
+      "e": {
+       "do": "overlooks-own-part",
+       "ot": "overlooks-own-part"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Raj publishes his list of the ten best chess openings.",
+      "g": "me",
+      "e": {
+       "do": "overlooks-own-part",
+       "ot": "overlooks-own-part"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Kim signs an open letter for a bike path with a first name.",
+      "g": "me",
+      "e": {
+       "do": "overlooks-own-part",
+       "ot": "overlooks-own-part"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Noor joins the group “Friends of Old Trams”; the list of members is open.",
+      "g": "me",
+      "e": {
+       "do": "overlooks-own-part",
+       "ot": "overlooks-own-part"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Jo sends a voice message to a group of thirty.",
+      "g": "me",
+      "e": {
+       "do": "overlooks-own-part",
+       "ot": "overlooks-own-part"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A map app notes where the phone was at noon.",
+      "g": "do",
+      "e": {
+       "me": "calls-it-a-post",
+       "ot": "overlooks-the-silent-record"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A shop’s page remembers which shoes Finn looked at.",
+      "g": "do",
+      "e": {
+       "me": "calls-it-a-post",
+       "ot": "overlooks-the-silent-record"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A film service counts at which minute Mia stopped.",
+      "g": "do",
+      "e": {
+       "me": "calls-it-a-post",
+       "ot": "overlooks-the-silent-record"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The search engine keeps the words that Omar looked for.",
+      "g": "do",
+      "e": {
+       "me": "calls-it-a-post",
+       "ot": "overlooks-the-silent-record"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The place setting of a camera is on. A photo carries the place and the hour in the file.",
+      "g": "do",
+      "e": {
+       "me": "calls-it-a-post",
+       "ot": "overlooks-the-silent-record"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A game measures how long Gus plays each evening.",
+      "g": "do",
+      "e": {
+       "me": "calls-it-a-post",
+       "ot": "overlooks-the-silent-record"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A site sees from which town Zoe’s request comes.",
+      "g": "do",
+      "e": {
+       "me": "calls-it-a-post",
+       "ot": "overlooks-the-silent-record"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A cookie tells a site that the same browser is back.",
+      "g": "do",
+      "e": {
+       "me": "calls-it-a-post",
+       "ot": "overlooks-the-silent-record"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A watch counts steps and sends them to its maker.",
+      "g": "do",
+      "e": {
+       "me": "calls-it-a-post",
+       "ot": "overlooks-the-silent-record"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Two shops with the same ad firm both learn of Ada’s visit.",
+      "g": "do",
+      "e": {
+       "me": "calls-it-a-post",
+       "ot": "overlooks-the-silent-record"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A reading app knows that page 40 took nine minutes.",
+      "g": "do",
+      "e": {
+       "me": "calls-it-a-post",
+       "ot": "overlooks-the-silent-record"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A friend posts the class photo and writes all the names under it.",
+      "g": "ot",
+      "e": {
+       "me": "calls-it-a-post",
+       "do": "overlooks-the-others"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The sports club’s page lists the times of all swimmers.",
+      "g": "ot",
+      "e": {
+       "me": "calls-it-a-post",
+       "do": "overlooks-the-others"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "An aunt tells on her page that Lou has passed the exam.",
+      "g": "ot",
+      "e": {
+       "me": "calls-it-a-post",
+       "do": "overlooks-the-others"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A paper prints: “Third prize: Sam Lind, 12.”",
+      "g": "ot",
+      "e": {
+       "me": "calls-it-a-post",
+       "do": "overlooks-the-others"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A classmate copies Pia’s joke and puts it into another group.",
+      "g": "ot",
+      "e": {
+       "me": "calls-it-a-post",
+       "do": "overlooks-the-others"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The school’s page shows the choir, with Ida in the first row.",
+      "g": "ot",
+      "e": {
+       "me": "calls-it-a-post",
+       "do": "overlooks-the-others"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Dan’s father wrote about Dan’s first steps, eleven years ago.",
+      "g": "ot",
+      "e": {
+       "me": "calls-it-a-post",
+       "do": "overlooks-the-others"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A friend lets an app read all her contacts, Max’s number among them.",
+      "g": "ot",
+      "e": {
+       "me": "calls-it-a-post",
+       "do": "overlooks-the-others"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Somebody marks Rosa’s name in a party photo.",
+      "g": "ot",
+      "e": {
+       "me": "calls-it-a-post",
+       "do": "overlooks-the-others"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "A neighbor’s film of the street shows Emil on his bike.",
+      "g": "ot",
+      "e": {
+       "me": "calls-it-a-post",
+       "do": "overlooks-the-others"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "A group has a list of birthdays; a friend entered Nia’s.",
+      "g": "ot",
+      "e": {
+       "me": "calls-it-a-post",
+       "do": "overlooks-the-others"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-step-change",
+   "can": "effect",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "step",
+    "silent": true,
+    "items": [
+     {
+      "id": "i1",
+      "show": "Lin deletes a photo from her page after a week.",
+      "a": "It is gone there; a copy may be elsewhere",
+      "no": {
+       "Now nobody can have it any more, not even friends": "thinks-gone-is-gone",
+       "Deleting changes nothing at all": "gives-up-or-panics"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Tom changes his page from “all” to “friends”.",
+      "a": "From now on fewer can see it; friends can still copy",
+      "no": {
+       "What strangers have saved before disappears from their phones too": "thinks-gone-is-gone",
+       "Now nobody can see the page": "overstates"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Ana uses a made-up name in a forum. She writes about her school, her street and her horse.",
+      "a": "Small facts together can show who she is",
+      "no": {
+       "With a made-up name one can tell anything": "makes-light-of-it",
+       "The forum can tell her real name to everybody": "overstates"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Ben asks a search engine to take out a picture of himself. He is 14.",
+      "a": "It can leave the results; on the page itself it stays",
+      "no": {
+       "Then the page it stands on deletes it too, on its own": "thinks-gone-is-gone",
+       "Nobody under 18 may ask": "gives-up-or-panics"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Ida opens a “private window” to read.",
+      "a": "This device keeps no list; sites still see the visit",
+      "no": {
+       "Neither the device nor the sites can see the visit": "thinks-gone-is-gone",
+       "It does the same as the normal one": "gives-up-or-panics"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Omar deletes the cookies in his browser.",
+      "a": "Sites do not know this browser again at once",
+      "no": {
+       "Sites forget what he did there, and his accounts are empty": "thinks-gone-is-gone",
+       "Now his accounts are deleted": "overstates"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Zoe closes an old account and does not only delete the app.",
+      "a": "The account goes; read what the site keeps, and how long",
+      "no": {
+       "Deleting only the app would have had the same effect on it": "thinks-gone-is-gone",
+       "It makes no difference: the site keeps it all in any case": "gives-up-or-panics"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Max posts nothing. His friends post much.",
+      "a": "There can still be a lot about him",
+      "no": {
+       "Then there is nothing about him": "makes-light-of-it",
+       "He can only solve it by having no friends": "gives-up-or-panics"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Pia sends a silly picture into a group that deletes after a day.",
+      "a": "Somebody can take a picture of the screen",
+      "no": {
+       "After a day nobody can have the picture any more": "thinks-gone-is-gone",
+       "Sooner or later the whole world sees each picture": "gives-up-or-panics"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Sam switches off the place in the camera.",
+      "a": "New photos carry no place; old ones may still have it",
+      "no": {
+       "The old photos on the phone lose their place as well": "thinks-gone-is-gone",
+       "Nobody can tell from a photo where it was": "overstates"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Eva wrote something unkind two years ago. It is still there.",
+      "a": "She can delete it and say sorry",
+      "no": {
+       "It will ruin her whole life": "gives-up-or-panics",
+       "After two years nobody can read it": "makes-light-of-it"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Raj gives a quiz app his birthday, his pet and his first school.",
+      "a": "Those are answers to common hint questions",
+      "no": {
+       "It is only a game, so the answers are not kept": "makes-light-of-it",
+       "With that, all his accounts are lost": "gives-up-or-panics"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A site asks Mia, 11, for her birthday. In the US it learns that she is under 13.",
+      "a": "It needs a parent’s yes before it collects data",
+      "no": {
+       "It can go on as with anybody else": "makes-light-of-it",
+       "It must delete all that she has ever posted": "overstates"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Kim wants to know what is open about her.",
+      "a": "Look, with a parent, at the pages she uses, logged out",
+      "no": {
+       "Ask strangers to find all they can": "makes-light-of-it",
+       "That cannot be known": "gives-up-or-panics"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Gus’s page shows his drawings. No school, no street, no last name.",
+      "a": "His work can be seen, and he is hard to find",
+      "no": {
+       "Without a last name and a school the page is of no use": "overstates",
+       "Nobody can ever find out who draws them": "thinks-gone-is-gone"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Noor sees a post that lists her phone number.",
+      "a": "Ask for it to be removed, and report it to the site",
+      "no": {
+       "Leave it there: a phone number is no secret": "makes-light-of-it",
+       "Do nothing, for by now it is too late": "gives-up-or-panics"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Finn’s old class page still says that he is afraid of dogs.",
+      "a": "He can ask the school to take it out",
+      "no": {
+       "Schools are never allowed to delete": "gives-up-or-panics",
+       "Everybody in the world has read it": "overstates"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "An ad for boots follows Ada from page to page.",
+      "a": "An ad firm has noted that she looked at boots",
+      "no": {
+       "Somebody has been watching her through the camera": "overstates",
+       "All pages belong to the boot shop": "overstates"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Jo thinks: “I have nothing to hide.”",
+      "a": "One can still choose who knows what",
+      "no": {
+       "Then all settings can be open": "makes-light-of-it",
+       "People who close a door have done wrong": "overstates"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Leo turns off “personal ads” in a service.",
+      "a": "There are still ads, but they go less by his doings",
+      "no": {
+       "There will be no ads, and nothing is noted any more": "thinks-gone-is-gone",
+       "The service deletes his account": "overstates"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Tia posts: “Two weeks at the sea, starting tomorrow!”",
+      "a": "It also tells who will not be at home",
+      "no": {
+       "Only friends ever read such things": "makes-light-of-it",
+       "It is forbidden to post on holidays": "overstates"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A page is gone, but a library of old web pages has kept it.",
+      "a": "One can ask the library as well",
+      "no": {
+       "Nobody can ask a library for such a thing": "gives-up-or-panics",
+       "The library drops it by itself, as the page is gone": "thinks-gone-is-gone"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Mo uses the same nickname in a game, a forum and a shop.",
+      "a": "The three can be put together",
+      "no": {
+       "Nicknames are secret, so that is fine": "makes-light-of-it",
+       "Everybody knows his street and his school now": "overstates"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A teacher shows Rosa’s poem on the school page, with her yes. Now she does not like it any more.",
+      "a": "She can take back her yes and ask",
+      "no": {
+       "Once is forever, and asking is rude": "gives-up-or-panics",
+       "She can only wait until she leaves the school": "gives-up-or-panics"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Ugo tells his friends each day which way he walks home.",
+      "a": "In an open group strangers can learn it too",
+      "no": {
+       "A way home is no fact about a person": "makes-light-of-it",
+       "He may never tell anybody anything": "overstates"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Vera reads the first lines of what an app wants to know. It is a calculator and wants the place.",
+      "a": "Say no; it can work out sums without it",
+      "no": {
+       "It needs that to calculate better": "makes-light-of-it",
+       "She can do nothing but delete the app and buy another": "gives-up-or-panics"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Will’s cousin posts a baby photo of him and thinks it is sweet.",
+      "a": "He can say kindly that he wants it down",
+      "no": {
+       "He has to bear it, since she belongs to the family": "gives-up-or-panics",
+       "It is only a baby photo, so his wish does not count": "makes-light-of-it"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Xenia looks up a boy from the new class and finds a page with his name.",
+      "a": "It may be another person with the same name",
+      "no": {
+       "It can only be he, as the name fits": "overstates",
+       "She may pass it on, since anybody can find it": "makes-light-of-it"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Yann gets a private picture of a classmate from somebody.",
+      "a": "Pass it to nobody, and tell a grown-up",
+      "no": {
+       "Send it to the one friend whom he trusts": "makes-light-of-it",
+       "Keep it as proof in the group": "makes-light-of-it"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Zita worries because she cannot remove everything.",
+      "a": "Start with what tells where she is and how to reach her",
+      "no": {
+       "As some of it will stay, it is not worth beginning at all": "gives-up-or-panics",
+       "She must work on it each evening": "overstates"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-page-that-shows-work",
+   "can": "page",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "somebody who draws comics, 13",
+      "w": "wants others to see them and to write what they think",
+      "r": "a photo in front of the school; full name; “I draw at the cafe on Mill Street every Friday”; twelve comics; an old quarrel in the comments"
+     },
+     {
+      "p": "somebody who repairs bikes, 14",
+      "w": "wants to show before and after",
+      "r": "pictures with the house number behind them; the phone number for questions; a price list; a film with a younger brother in it"
+     },
+     {
+      "p": "somebody who writes about birds, 12",
+      "w": "wants to collect what they saw in a year",
+      "r": "the exact spot of a nest; time and way of each morning walk; good drawings; the name of a friend who comes along"
+     },
+     {
+      "p": "somebody who makes music, 15",
+      "w": "hopes that a band will find the songs",
+      "r": "five songs; birthday with year; a film of the bedroom with a letter on the desk; “message me any time”"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "an invented person: {p}, {w} | on the page now: {r}",
+   "ask": "mark each thing: keep, change, or out, with half a sentence why | put two harmless things together: what could a stranger work out from them? | draw the page anew: a made-up name, what is shown, how one can write something, who reads it first | write the line “about me” in 20 words, without school, place and age | what may stay although it is personal, because it is the point of the page? | what would this person ask a parent before it goes online?",
+   "watch": [
+    {
+     "see": "takes everything out",
+     "means": "then the page shows nobody",
+     "next": "what is the person proud of? keep that"
+    },
+    {
+     "see": "keeps the photo because the face is not in it",
+     "means": "a door or a sign can tell the place",
+     "next": "cover the face and look at the rest"
+    },
+    {
+     "see": "believes that a made-up name is enough",
+     "means": "the small facts are still there",
+     "next": "who lives near and would know at once?"
+    }
+   ],
+   "safety": "a picture, a threat, sexual talk or somebody who wants to meet: it is never your fault, also when you answered, sent something or paid; you may still tell and get help | what you can do alone: send nothing more, pay nothing, do not go to meet them; report the account to the site, then block it; keep your profile and the messages; do not copy the picture or send it on | with an adult you trust: tell one today; if the first one does not help, tell another | in the US report.cybertip.org or 1-800-843-5678, day and night; no adult to turn to: gethelp@ncmec.org | free help to take pictures down without uploading them: takeitdown.ncmec.org | a person is hurting you, at home or elsewhere: call Childhelp, 1-800-422-4453, or text GO to that number; a shared device can show what was looked at | thoughts of dying or of hurting yourself: call or text 988, day or night | 911 if there is danger now"
+  },
+  {
+   "id": "before-you-post-about-them",
+   "can": "others",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "a funny photo from the class trip; Mei is asleep with her mouth open",
+      "g": "she did not choose it, and she cannot know; ask her, or leave it"
+     },
+     {
+      "c": "your team won, and you want to post the list with all names and times",
+      "g": "the last in the list did not ask for it; the result alone is enough"
+     },
+     {
+      "c": "a friend has told you good news about the family and has not told the others",
+      "g": "it is the friend’s to tell; a short question: “May I say it?”"
+     },
+     {
+      "c": "your small brother says something very funny in a film",
+      "g": "he is too young to see what it means; show it to the family, not to the world"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "you have your thumb over “send”: {c}",
+   "ask": "who is in it, and who would see it? | how might the person feel today, and how in five years? | compare: {g} | write the message in which you ask; make it easy to say no | write what you do when the answer is “no”, and when no answer comes | turn it round: somebody has posted this about you; write a friendly line that asks for it to be taken down",
+   "watch": [
+    {
+     "see": "“They won’t mind”",
+     "means": "perhaps, but only they know",
+     "next": "how long does it take to ask?"
+    },
+    {
+     "see": "the question presses: “You don’t mind, do you?”",
+     "means": "then a no is hard",
+     "next": "write “It’s fine if not”"
+    },
+    {
+     "see": "no answer counts as yes",
+     "means": "silence is no yes",
+     "next": "wait, or leave the person out"
+    }
+   ],
+   "safety": "a picture, a threat, sexual talk or somebody who wants to meet: it is never your fault, also when you answered, sent something or paid; you may still tell and get help | what you can do alone: send nothing more, pay nothing, do not go to meet them; report the account to the site, then block it; keep your profile and the messages; do not copy the picture or send it on | with an adult you trust: tell one today; if the first one does not help, tell another | in the US report.cybertip.org or 1-800-843-5678, day and night; no adult to turn to: gethelp@ncmec.org | free help to take pictures down without uploading them: takeitdown.ncmec.org | a person is hurting you, at home or elsewhere: call Childhelp, 1-800-422-4453, or text GO to that number; a shared device can show what was looked at | thoughts of dying or of hurting yourself: call or text 988, day or night | 911 if there is danger now"
+  }
+ ],
+ "left_out": {
+  "first ideas of the footprint, reading an app’s list": "the lessons for ages 7 to 11",
+  "online safety, threats": "keeping-yourself-safe-online",
+  "looking up people": "left out as a task; one row in a game says why",
+  "a job network or fame": "left out: not for this age",
+  "find the error": "the card a-page-that-shows-work"
+ },
+ "sources": [
+  "https://support.google.com/websearch/answer/10949130 (pictures of people under 18: the person or a parent can ask; it does not take them off the page)",
+  "https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions",
+  "https://www.missingkids.org/gethelpnow/cybertipline",
+  "https://takeitdown.ncmec.org",
+  "private window, cookies, place in photo files, libraries of old pages: from memory",
+  "all people are invented",
+  "https://help.archive.org/help/how-do-i-request-to-remove-something-from-archive-org/ (opened: requests by mail, no promise)"
+ ],
+ "lines": {
+  "trace": "who left this trace?",
+  "trace.me": "the person wrote, pressed or chose it",
+  "trace.do": "it was noted while the person did something else",
+  "trace.ot": "another person or group put it there",
+  "trace.r1": "She typed it and sent it off.",
+  "trace.r2": "It was his own choice to show it.",
+  "trace.r3": "Each word there comes from Ira.",
+  "trace.r4": "Stars are a statement too, and he gave them.",
+  "trace.r5": "One press is a small post.",
+  "trace.r6": "He picked it, and it stands beside all that he writes.",
+  "trace.r7": "The answer stays there under the name that she uses.",
+  "trace.r8": "He made it and he put it out.",
+  "trace.r9": "To sign is to post.",
+  "trace.r10": "By joining, Noor put a name on an open list.",
+  "trace.r11": "Jo sent it. Thirty people can pass it on.",
+  "trace.r12": "Nobody typed anything. The app wrote it down on the way.",
+  "trace.r13": "He only looked. The page took notes.",
+  "trace.r14": "Stopping was enough to leave a trace.",
+  "trace.r15": "He wanted an answer. The list came about beside it.",
+  "trace.r16": "The camera wrote both into it by itself.",
+  "trace.r17": "Playing makes the record.",
+  "trace.r18": "That goes along with each visit, roughly at least.",
+  "trace.r19": "The browser carries the small note; the visitor often does not notice.",
+  "trace.r20": "He walked, and the watch reported.",
+  "trace.r21": "The firm stands behind both pages and puts one and one together.",
+  "trace.r22": "Reading alone left this number.",
+  "trace.r23": "Those in the picture did not put it there.",
+  "trace.r24": "The club published it.",
+  "trace.r25": "It is Lou’s news and the aunt’s post.",
+  "trace.r26": "The paper wrote it. Sam only won.",
+  "trace.r27": "Pia told it in one place. Somebody else carried it on.",
+  "trace.r28": "The school took and posted the picture.",
+  "trace.r29": "Dan could not even read then.",
+  "trace.r30": "Max did nothing. His number went along with hers.",
+  "trace.r31": "The tag came from another hand.",
+  "trace.r32": "Emil was only riding by.",
+  "trace.r33": "The friend meant well, but the entry is not Nia’s.",
+  "step.i1": "what is true, or what would be wise?",
+  "step.i1.why": "Fewer people will find it now, and that is worth the trouble.",
+  "step.i2": "what is true, or what would be wise?",
+  "step.i2.why": "It works forward, not back.",
+  "step.i3": "what is true, or what would be wise?",
+  "step.i3.why": "Each fact is small. Three of them often fit only one person.",
+  "step.i4": "what is true, or what would be wise?",
+  "step.i4.why": "For pictures of people under 18, they or a parent can ask one large engine. The page has to be asked too.",
+  "step.i5": "what is true, or what would be wise?",
+  "step.i5.why": "It is useful on a shared computer. It is no cloak.",
+  "step.i6": "what is true, or what would be wise?",
+  "step.i6.why": "He must log in anew. What a site has stored in his account stays.",
+  "step.i7": "what is true, or what would be wise?",
+  "step.i7.why": "The app is only the door. The account lies with the company.",
+  "step.i8": "what is true, or what would be wise?",
+  "step.i8.why": "Tags, lists and photos by others count as well. One can ask for them to be taken down.",
+  "step.i9": "what is true, or what would be wise?",
+  "step.i9.why": "“Gone after a day” is a promise about the app, not about people.",
+  "step.i10": "what is true, or what would be wise?",
+  "step.i10.why": "And a street sign in the picture tells the place without any setting.",
+  "step.i11": "what is true, or what would be wise?",
+  "step.i11.why": "People change, and most know that. A clear sorry shows it.",
+  "step.i12": "what is true, or what would be wise?",
+  "step.i12.why": "What a quiz asks can be what an account asks.",
+  "step.i13": "what is true, or what would be wise?",
+  "step.i13.why": "That is a US law for sites. Other countries have other ages and rules.",
+  "step.i14": "what is true, or what would be wise?",
+  "step.i14.why": "Logged out she sees what a stranger sees.",
+  "step.i15": "what is true, or what would be wise?",
+  "step.i15.why": "A footprint can be a good one. He chose what is in it.",
+  "step.i16": "what is true, or what would be wise?",
+  "step.i16.why": "Most sites have a button to report. A grown-up can help with a new number if need be.",
+  "step.i17": "what is true, or what would be wise?",
+  "step.i17.why": "Many things are open, and few are read. Asking costs one short letter.",
+  "step.i18": "what is true, or what would be wise?",
+  "step.i18.why": "One firm serves many pages. In the settings one can often limit it.",
+  "step.i19": "what is true, or what would be wise?",
+  "step.i19.why": "We shut the bathroom door too, and nobody is up to anything there.",
+  "step.i20": "what is true, or what would be wise?",
+  "step.i20.why": "Read what the switch says. It does one thing, not all.",
+  "step.i21": "what is true, or what would be wise?",
+  "step.i21.why": "Post it afterward. It is just as nice then.",
+  "step.i22": "what is true, or what would be wise?",
+  "step.i22.why": "Two places, two requests. Some say yes.",
+  "step.i23": "what is true, or what would be wise?",
+  "step.i23.why": "For what should stay apart, take different names.",
+  "step.i24": "what is true, or what would be wise?",
+  "step.i24.why": "A yes may change. Copies may be left, but the main place is clear.",
+  "step.i25": "what is true, or what would be wise?",
+  "step.i25.why": "Say it to those who need it, and not in the open.",
+  "step.i26": "what is true, or what would be wise?",
+  "step.i26.why": "Ask what it needs for its job.",
+  "step.i27": "what is true, or what would be wise?",
+  "step.i27.why": "It is his picture too. Most people did not think of it.",
+  "step.i28": "what is true, or what would be wise?",
+  "step.i28.why": "Names are not rare. And what she finds is his to tell.",
+  "step.i29": "what is true, or what would be wise?",
+  "step.i29.why": "Passing it on hurts the person in it again. It is not his fault that it came. A grown-up knows whom to call.",
+  "step.i30": "what is true, or what would be wise?",
+  "step.i30.why": "The most useful bit first. After that it may rest."
+ }
+}

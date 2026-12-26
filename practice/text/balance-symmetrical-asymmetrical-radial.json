@@ -80,7 +80,7 @@
   }
  },
  "lines": {
-  "grid": "Test the pattern of squares. Fold it down the middle; give it a quarter turn. What do you find?",
+  "grid": "Test the pattern of squares. Fold it down the middle; give it a quarter turn. What do you find? Tap one. Then tap the check mark.",
   "grid.m": "Every row reads the same from both ends, so the halves meet. After a quarter turn the picture is another one.",
   "grid.r": "After a quarter turn each dark square lands on a dark one.",
   "grid.n": "At least one row differs when you read it from the other end, and the turn fails as well.",
@@ -111,7 +111,7 @@
   "grid.w38": "The fifth row breaks the mirror: read from the left it is D L L D D, from the right D D L L D. The turn fails as well.",
   "grid.w39": "The first row breaks the mirror: read from the left it is L D D D D, from the right D D D D L. The turn fails as well.",
   "grid.w40": "The fifth row breaks the mirror: read from the left it is L D L D D, from the right D D L D L. The turn fails as well.",
-  "thing": "Go only by the description. If like parts stand all the way around one middle, call it radial, even if it folds too. Which plan is it?",
+  "thing": "Go only by the description. If like parts stand all the way around one middle, call it radial, even if it folds too. Which plan is it? Tap one. Then tap the check mark.",
   "thing.m": "One line divides it, and each part has its twin at the same distance on the other side.",
   "thing.r": "Like parts stand all the way around one middle.",
   "thing.a": "The sides hold different things, and nothing is repeated around a middle.",

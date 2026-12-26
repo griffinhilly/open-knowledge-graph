@@ -1,0 +1,850 @@
+{
+ "topic": "sentence-construction-emphasis",
+ "learner": "self",
+ "understand": {
+  "end": "the end of a sentence carries weight: many writers save the news for it",
+  "short": "a short sentence after long ones stands out, because the pattern breaks",
+  "again": "a word that comes back on purpose is heard; one that comes back by chance only tires",
+  "cleft": "“It was Rosa who …” and “What I need is …” point at one part and set it against others",
+  "aim": "first decide what the reader should keep; then build the sentence for it; no build is best in itself",
+  "limit": "if everything is stressed, nothing is; emphasis is not truth: a loud end does not prove anything"
+ },
+ "can": {
+  "tool": {
+   "claim": "recognize",
+   "does": "names the tool that gives a part its weight"
+  },
+  "end": {
+   "claim": "transfer",
+   "does": "chooses the build that puts the wanted part last"
+  },
+  "aim": {
+   "claim": "produce",
+   "does": "builds one set of facts for three different aims"
+  },
+  "hide": {
+   "claim": "explain",
+   "does": "finds what an emphasis pushes into the shadow"
+  }
+ },
+ "errors": {
+  "mixes-the-tools": {
+   "looks": "names another tool",
+   "suggests": "two of them can stand close together",
+   "next": "point to the words that do it"
+  },
+  "overlooks-the-short-one": {
+   "looks": "does not see the change of length",
+   "suggests": "reads for the sense",
+   "next": "count the words of the last two sentences"
+  },
+  "overlooks-the-return": {
+   "looks": "does not see the word that comes back",
+   "suggests": "may hold it for chance",
+   "next": "underline each word that comes twice or more"
+  },
+  "overlooks-the-pointer": {
+   "looks": "does not see “it was … who” or “what … is”",
+   "suggests": "it looks like a plain sentence",
+   "next": "say it without “it was”: what is lost?"
+  },
+  "hides-it-in-the-middle": {
+   "looks": "puts the wanted part in the middle",
+   "suggests": "the fact is there, so it seems enough",
+   "next": "cover all but the last words: what is left?"
+  },
+  "puts-it-first": {
+   "looks": "puts the wanted part at the front",
+   "suggests": "the front is easy to see, too",
+   "next": "read the task again: which place is asked for?"
+  },
+  "changes-the-facts": {
+   "looks": "chooses a sentence that says something else",
+   "suggests": "the wanted word is there",
+   "next": "compare the facts one by one"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-tool-does-it",
+   "can": "tool",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "tool",
+    "groups": {
+     "e": "A surprise saved for the last word",
+     "s": "A very short sentence after a long one",
+     "r": "A word or phrase that keeps coming back",
+     "p": "A pointer: “it was …” or “what … is”"
+    },
+    "items": [
+     {
+      "t": "Behind the last door of the long hall sat, wide awake, a goat.",
+      "g": "e",
+      "w": "e1",
+      "e": {
+       "s": "mixes-the-tools",
+       "r": "mixes-the-tools",
+       "p": "mixes-the-tools"
+      }
+     },
+     {
+      "t": "We searched the attic, the cellar, the garden shed and every pocket of every coat we owned. Nothing.",
+      "g": "s",
+      "w": "s1",
+      "e": {
+       "e": "overlooks-the-short-one",
+       "r": "overlooks-the-short-one",
+       "p": "overlooks-the-short-one"
+      }
+     },
+     {
+      "t": "Rain on the roof, rain on the road, rain in my shoes.",
+      "g": "r",
+      "w": "r1",
+      "e": {
+       "e": "overlooks-the-return",
+       "s": "overlooks-the-return",
+       "p": "overlooks-the-return"
+      }
+     },
+     {
+      "t": "It was the youngest who found the way out.",
+      "g": "p",
+      "w": "p1",
+      "e": {
+       "e": "overlooks-the-pointer",
+       "s": "overlooks-the-pointer",
+       "r": "overlooks-the-pointer"
+      }
+     },
+     {
+      "t": "The heavy silver box that three thieves had carried for miles held onions.",
+      "g": "e",
+      "w": "e2",
+      "e": {
+       "s": "mixes-the-tools",
+       "r": "mixes-the-tools",
+       "p": "mixes-the-tools"
+      }
+     },
+     {
+      "t": "For years the two brothers had fought over the land, the well, the mule and the name of the mule. Then it rained.",
+      "g": "s",
+      "w": "s2",
+      "e": {
+       "e": "overlooks-the-short-one",
+       "r": "overlooks-the-short-one",
+       "p": "overlooks-the-short-one"
+      }
+     },
+     {
+      "t": "We waited in the hall, we waited in the yard, we waited in the snow.",
+      "g": "r",
+      "w": "r2",
+      "e": {
+       "e": "overlooks-the-return",
+       "s": "overlooks-the-return",
+       "p": "overlooks-the-return"
+      }
+     },
+     {
+      "t": "What the town needs is a doctor, not a statue.",
+      "g": "p",
+      "w": "p2",
+      "e": {
+       "e": "overlooks-the-pointer",
+       "s": "overlooks-the-pointer",
+       "r": "overlooks-the-pointer"
+      }
+     },
+     {
+      "t": "In her will, my great-aunt left the family her debts.",
+      "g": "e",
+      "w": "e3",
+      "e": {
+       "s": "mixes-the-tools",
+       "r": "mixes-the-tools",
+       "p": "mixes-the-tools"
+      }
+     },
+     {
+      "t": "The committee discussed the color of the new benches from noon until long after the lamps were lit. Nobody sat.",
+      "g": "s",
+      "w": "s3",
+      "e": {
+       "e": "overlooks-the-short-one",
+       "r": "overlooks-the-short-one",
+       "p": "overlooks-the-short-one"
+      }
+     },
+     {
+      "t": "No light, no sound, no sign of the boat.",
+      "g": "r",
+      "w": "r3",
+      "e": {
+       "e": "overlooks-the-return",
+       "s": "overlooks-the-return",
+       "p": "overlooks-the-return"
+      }
+     },
+     {
+      "t": "It is the waiting that I cannot stand.",
+      "g": "p",
+      "w": "p3",
+      "e": {
+       "e": "overlooks-the-pointer",
+       "s": "overlooks-the-pointer",
+       "r": "overlooks-the-pointer"
+      }
+     },
+     {
+      "t": "The winner of the city marathon, out of nine hundred runners, was the mailman.",
+      "g": "e",
+      "w": "e4",
+      "e": {
+       "s": "mixes-the-tools",
+       "r": "mixes-the-tools",
+       "p": "mixes-the-tools"
+      }
+     },
+     {
+      "t": "She had written to the mayor, to the newspaper and to a cousin who knew somebody at the bank. No reply.",
+      "g": "s",
+      "w": "s4",
+      "e": {
+       "e": "overlooks-the-short-one",
+       "r": "overlooks-the-short-one",
+       "p": "overlooks-the-short-one"
+      }
+     },
+     {
+      "t": "You can ask the cook, ask the guard, ask the cat.",
+      "g": "r",
+      "w": "r4",
+      "e": {
+       "e": "overlooks-the-return",
+       "s": "overlooks-the-return",
+       "p": "overlooks-the-return"
+      }
+     },
+     {
+      "t": "It was not until May that the letter came.",
+      "g": "p",
+      "w": "p4",
+      "e": {
+       "e": "overlooks-the-pointer",
+       "s": "overlooks-the-pointer",
+       "r": "overlooks-the-pointer"
+      }
+     },
+     {
+      "t": "After a year of training the parrot finally spoke, and it said “taxes.”",
+      "g": "e",
+      "w": "e5",
+      "e": {
+       "s": "mixes-the-tools",
+       "r": "mixes-the-tools",
+       "p": "mixes-the-tools"
+      }
+     },
+     {
+      "t": "He could name every king, every river and every battle, and he told us so at breakfast. We ate.",
+      "g": "s",
+      "w": "s5",
+      "e": {
+       "e": "overlooks-the-short-one",
+       "r": "overlooks-the-short-one",
+       "p": "overlooks-the-short-one"
+      }
+     },
+     {
+      "t": "She sold the house, and with the house the garden, and with the garden the bees.",
+      "g": "r",
+      "w": "r5",
+      "e": {
+       "e": "overlooks-the-return",
+       "s": "overlooks-the-return",
+       "p": "overlooks-the-return"
+      }
+     },
+     {
+      "t": "What broke the silence was a sneeze.",
+      "g": "p",
+      "w": "p5",
+      "e": {
+       "e": "overlooks-the-pointer",
+       "s": "overlooks-the-pointer",
+       "r": "overlooks-the-pointer"
+      }
+     },
+     {
+      "t": "Under the crown, the robe and the gold chain, the king wore slippers.",
+      "g": "e",
+      "w": "e6",
+      "e": {
+       "s": "mixes-the-tools",
+       "r": "mixes-the-tools",
+       "p": "mixes-the-tools"
+      }
+     },
+     {
+      "t": "When the wind took the roof off the barn, the hens looked up, considered the sky and went back to their corn. I did not.",
+      "g": "s",
+      "w": "s6",
+      "e": {
+       "e": "overlooks-the-short-one",
+       "r": "overlooks-the-short-one",
+       "p": "overlooks-the-short-one"
+      }
+     },
+     {
+      "t": "Slow was the river, slow the barge, slow the man who steered it.",
+      "g": "r",
+      "w": "r6",
+      "e": {
+       "e": "overlooks-the-return",
+       "s": "overlooks-the-return",
+       "p": "overlooks-the-return"
+      }
+     },
+     {
+      "t": "It was in this kitchen that my parents met.",
+      "g": "p",
+      "w": "p6",
+      "e": {
+       "e": "overlooks-the-pointer",
+       "s": "overlooks-the-pointer",
+       "r": "overlooks-the-pointer"
+      }
+     },
+     {
+      "t": "The letter that had crossed two oceans to reach me was blank.",
+      "g": "e",
+      "w": "e7",
+      "e": {
+       "s": "mixes-the-tools",
+       "r": "mixes-the-tools",
+       "p": "mixes-the-tools"
+      }
+     },
+     {
+      "t": "They had planned the surprise for weeks, with music, lanterns and forty people behind the sofa. She knew.",
+      "g": "s",
+      "w": "s7",
+      "e": {
+       "e": "overlooks-the-short-one",
+       "r": "overlooks-the-short-one",
+       "p": "overlooks-the-short-one"
+      }
+     },
+     {
+      "t": "He called it art. His mother called it art. The neighbors called it art.",
+      "g": "r",
+      "w": "r7",
+      "e": {
+       "e": "overlooks-the-return",
+       "s": "overlooks-the-return",
+       "p": "overlooks-the-return"
+      }
+     },
+     {
+      "t": "What worries me is the noise upstairs.",
+      "g": "p",
+      "w": "p7",
+      "e": {
+       "e": "overlooks-the-pointer",
+       "s": "overlooks-the-pointer",
+       "r": "overlooks-the-pointer"
+      }
+     },
+     {
+      "t": "What with the drums, the flags and the speeches, everybody had forgotten the bride.",
+      "g": "e",
+      "w": "e8",
+      "e": {
+       "s": "mixes-the-tools",
+       "r": "mixes-the-tools",
+       "p": "mixes-the-tools"
+      }
+     },
+     {
+      "t": "The machine sorted, folded, stamped and sealed four hundred letters an hour without a pause. It broke.",
+      "g": "s",
+      "w": "s8",
+      "e": {
+       "e": "overlooks-the-short-one",
+       "r": "overlooks-the-short-one",
+       "p": "overlooks-the-short-one"
+      }
+     },
+     {
+      "t": "Every spring we clean the pond, every spring the ducks complain, every spring we give up.",
+      "g": "r",
+      "w": "r8",
+      "e": {
+       "e": "overlooks-the-return",
+       "s": "overlooks-the-return",
+       "p": "overlooks-the-return"
+      }
+     },
+     {
+      "t": "It is you, not your brother, that I asked.",
+      "g": "p",
+      "w": "p8",
+      "e": {
+       "e": "overlooks-the-pointer",
+       "s": "overlooks-the-pointer",
+       "r": "overlooks-the-pointer"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "leave-them-with-this",
+   "can": "end",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "end",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The pump works, although it is sixty years old. Note: end with the good news.",
+      "a": "Although it is sixty years old, the pump works.",
+      "no": {
+       "The pump, although it is sixty years old, works badly.": "changes-the-facts",
+       "The pump works, and it is sixty years old.": "hides-it-in-the-middle"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A fox stole the wedding cake in the night. Note: end with the thief.",
+      "a": "In the night the wedding cake was stolen by a fox.",
+      "no": {
+       "It was a fox that stole the cake in the night.": "puts-it-first",
+       "In the night a fox stole the wedding cake.": "hides-it-in-the-middle"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The ticket costs ninety dollars, with a meal. Note: end with the meal.",
+      "a": "For ninety dollars you get a ticket and a meal.",
+      "no": {
+       "A meal and a ticket cost ninety dollars.": "puts-it-first",
+       "The ticket costs ninety dollars, without a meal.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The ticket costs ninety dollars, with a meal. Note: end with the price.",
+      "a": "Ticket and meal together cost ninety dollars.",
+      "no": {
+       "Ninety dollars is the price of ticket and meal.": "puts-it-first",
+       "For ninety dollars you get a ticket and a meal.": "puts-it-first"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Nobody was hurt when the old tower fell. Note: end with the relief.",
+      "a": "When the old tower fell, nobody was hurt.",
+      "no": {
+       "Nobody, when the old tower fell, was in it.": "changes-the-facts",
+       "The old tower fell, and nobody was hurt by the stones.": "hides-it-in-the-middle"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Amina won the race with a broken shoe. Note: end with the shoe.",
+      "a": "Amina won the race with a broken shoe.",
+      "no": {
+       "With a broken shoe, Amina won the race.": "puts-it-first",
+       "Amina broke her shoe after the race.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Amina won the race with a broken shoe. Note: end with the victory.",
+      "a": "With a broken shoe, Amina won the race.",
+      "no": {
+       "Amina won the race, but with a broken shoe.": "puts-it-first",
+       "With a broken shoe, Amina ran the race.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The key was in his own pocket the whole time. Note: end with the place.",
+      "a": "The whole time, the key was in his own pocket.",
+      "no": {
+       "In his own pocket the key was the whole time.": "puts-it-first",
+       "The whole time, he had no key.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The mayor opened the library, and only three people came. Note: end with the number.",
+      "a": "When the mayor opened the library, the crowd numbered three.",
+      "no": {
+       "Three people came when the mayor opened the library.": "puts-it-first",
+       "The mayor opened the library three times.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "My uncle repaired the clock with chewing gum. Note: end with the tool.",
+      "a": "My uncle repaired the clock with chewing gum.",
+      "no": {
+       "Chewing gum is what my uncle repaired the clock with.": "puts-it-first",
+       "With chewing gum my uncle broke the clock.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "She said no, politely, after a long silence. Note: end with the answer.",
+      "a": "After a long silence, politely, she said no.",
+      "no": {
+       "No, she said, politely, after a long silence.": "puts-it-first",
+       "After a long silence she politely said nothing.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The river has been clean since the mill closed. Note: end with the state of the river.",
+      "a": "Since the mill closed, the river has been clean.",
+      "no": {
+       "The river has been clean since the mill closed down.": "puts-it-first",
+       "Since the river has been clean, the mill has closed.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A single vote decided the election in our club. Note: end with the vote.",
+      "a": "The election in our club was decided by a single vote.",
+      "no": {
+       "It was a single vote that decided the election.": "puts-it-first",
+       "In our club there was a single election.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "He had forgotten the ring, so the wedding began late. Note: end with the cause.",
+      "a": "The wedding began late because he had forgotten the ring.",
+      "no": {
+       "Because he had forgotten the ring, the wedding began late.": "puts-it-first",
+       "The wedding began late, and he forgot the ring there.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The soup tasted of soap, though it looked perfect. Note: end with the taste.",
+      "a": "The soup looked perfect but tasted of soap.",
+      "no": {
+       "The soup tasted of soap but looked perfect.": "puts-it-first",
+       "The soup looked like soap but tasted perfect.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The soup tasted of soap, though it looked perfect. Note: end with the look.",
+      "a": "The soup tasted of soap but looked perfect.",
+      "no": {
+       "It looked perfect, but the soup tasted of soap.": "puts-it-first",
+       "The soup both tasted and looked perfect.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Two strangers carried my grandmother down nine floors. Note: end with the distance.",
+      "a": "My grandmother was carried by two strangers down nine floors.",
+      "no": {
+       "Down nine floors two strangers carried my grandmother.": "puts-it-first",
+       "Two strangers carried nine grandmothers down.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Two strangers carried my grandmother down nine floors. Note: end with the helpers.",
+      "a": "My grandmother was carried down nine floors by two strangers.",
+      "no": {
+       "It was two strangers who carried my grandmother down.": "puts-it-first",
+       "My grandmother and two strangers walked down nine floors.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The dog waited at the station every day for years. Note: end with how long.",
+      "a": "Every day the dog waited at the station, for years.",
+      "no": {
+       "For years the dog waited every day at the station.": "puts-it-first",
+       "The dog waited at the station all day.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The show was canceled, which nobody had told us. Note: end with the news.",
+      "a": "What nobody had told us: the show was canceled.",
+      "no": {
+       "The show was canceled, and nobody had told us.": "puts-it-first",
+       "Nobody canceled the show, we were told.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Our team scored one goal in the last second. Note: end with the time.",
+      "a": "Our team scored one goal, in the last second.",
+      "no": {
+       "In the last second our team scored one goal.": "puts-it-first",
+       "Our team scored in every game to the last second.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The bread is free if you sweep the floor. Note: end with the condition.",
+      "a": "The bread is free if you sweep the floor.",
+      "no": {
+       "If you sweep the floor, the bread is free.": "puts-it-first",
+       "The bread is free, and the floor is swept.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The bread is free if you sweep the floor. Note: end with the gift.",
+      "a": "If you sweep the floor, the bread is free.",
+      "no": {
+       "Free is the bread if you sweep the floor.": "puts-it-first",
+       "If you sweep the floor, you may buy bread.": "changes-the-facts"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A nurse named Ada wrote the song in one night. Note: end with the writer.",
+      "a": "The song was written in one night by a nurse named Ada.",
+      "no": {
+       "Ada, a nurse, wrote the song in one night.": "puts-it-first",
+       "In one night Ada the nurse heard a song.": "changes-the-facts"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-fact-three-headlines",
+   "can": "aim",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "an old bakery closes; the baker is 81; the last bread was given away",
+      "a": "sorrow, thanks, a warning to other shops"
+     },
+     {
+      "f": "a storm took the roof of the school; nobody was hurt; lessons are held in the theater",
+      "a": "relief, a call for help, a joke"
+     },
+     {
+      "f": "a girl of twelve repaired the town clock; it had stood still for nine years",
+      "a": "pride, shame of the town, wonder"
+     },
+     {
+      "f": "the bus line ends in June; forty people used it every day",
+      "a": "anger, a plain notice, a farewell"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "facts, all invented: {f}",
+   "ask": "choose three aims, for example: {a} | write two or three sentences for each aim; no new facts | use a different tool each time: a late surprise, a short sentence, a word that returns, or a pointer such as “it was …” | cover all but the last three words: do they carry the aim? | read the three to a partner or to yourself tomorrow: which aim comes across without its name?",
+   "watch": [
+    {
+     "see": "you add “sadly” and “luckily”",
+     "means": "then the word does the work, not the build",
+     "next": "take it out and move the parts"
+    },
+    {
+     "see": "you use all tools at once",
+     "means": "all is loud, and nothing stands out",
+     "next": "keep one"
+    },
+    {
+     "see": "the three differ in their facts",
+     "means": "then the comparison is lost",
+     "next": "go back to the list"
+    },
+    {
+     "see": "the short sentence says nothing new",
+     "means": "it stands out all the same, and disappoints",
+     "next": "give it the fact that counts"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-does-it-hide",
+   "can": "hide",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "“Although two of the brakes failed in tests, the new scooter is a joy to ride.”",
+      "q": "the failed brakes stand in the opening and lose weight"
+     },
+     {
+      "l": "“It was the driver who forgot to look.”",
+      "q": "was nobody else at fault? the pointer shuts the others out"
+     },
+     {
+      "l": "“We answered every letter, every call, every visit. Late.”",
+      "q": "here the short end lights up what others would hide"
+     },
+     {
+      "l": "“The roof is new, the walls are new, the view is new. The price is on page nine.”",
+      "q": "three times “new” drowns the last fact, or makes a careful reader look"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a line, invented: {l}",
+   "ask": "what are you left with after one reading? | write the plain facts in a list, all with the same weight | which fact would you move to the end? why? | one view: {q} | rebuild the line for a reader who has to decide something | is the first version a lie? find a fair word for it",
+   "watch": [
+    {
+     "see": "you say: it is all there, so it is fair",
+     "means": "all facts, unequal light",
+     "next": "ask a hurried reader what they remember"
+    },
+    {
+     "see": "you call it a trick at once",
+     "means": "every order gives weight to something",
+     "next": "say who gains by this one"
+    },
+    {
+     "see": "your version stresses the opposite as strongly",
+     "means": "fair would be to give both room",
+     "next": "try two sentences of equal length"
+    },
+    {
+     "see": "you see no other order",
+     "means": "begin with the last word",
+     "next": "let the list help"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "long wait for the main clause": "periodic-sentence-structure",
+  "variety of openings": "sentence-variety-and-rhythm",
+  "which version is more beautiful": "never scored",
+  "turned order": "word-order-variation-emphasis"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/sentence_variety/index.html",
+  "https://owl.purdue.edu/owl/general_writing/mechanics/sentence_clarity.html"
+ ],
+ "lines": {
+  "tool": "Which tool gives one part its weight here?",
+  "tool.e": "the news waits at the very end of one sentence",
+  "tool.s": "the pattern breaks, and the short one stands out",
+  "tool.r": "the same word returns on purpose",
+  "tool.p": "the build points at one part and sets it apart from others",
+  "tool.e1": "“a goat” is the last word",
+  "tool.s1": "one word after a long line",
+  "tool.r1": "“rain” three times",
+  "tool.p1": "not the others",
+  "tool.e2": "“onions” comes last",
+  "tool.s2": "three words",
+  "tool.r2": "“we waited” three times",
+  "tool.p2": "“what … is” points at the doctor",
+  "tool.e3": "“debts” comes last",
+  "tool.s3": "two words",
+  "tool.r3": "“no” three times",
+  "tool.p3": "not the rest of it",
+  "tool.e4": "“the mailman” comes last",
+  "tool.s4": "two words",
+  "tool.r4": "“ask” three times",
+  "tool.p4": "“it was … that” points at the time",
+  "tool.e5": "“taxes” comes last",
+  "tool.s5": "two words",
+  "tool.r5": "“with the” and each noun come back",
+  "tool.p5": "“what … was” points at the sneeze",
+  "tool.e6": "“slippers” comes last",
+  "tool.s6": "three words after a long line",
+  "tool.r6": "“slow” three times",
+  "tool.p6": "here and nowhere else",
+  "tool.e7": "“blank” comes last",
+  "tool.s7": "two words",
+  "tool.r7": "“Called it art” comes three times.",
+  "tool.p7": "“what … is” points at the noise",
+  "tool.e8": "“the bride” comes last",
+  "tool.s8": "two words",
+  "tool.r8": "“every spring” three times",
+  "tool.p8": "“it is … that” points at “you”",
+  "end.i1": "Which version does what the note asks and keeps the facts?",
+  "end.i1.why": "“works” is the last word",
+  "end.i2": "Which version does what the note asks and keeps the facts?",
+  "end.i2.why": "the passive lets the doer stand last",
+  "end.i3": "Which version does what the note asks and keeps the facts?",
+  "end.i3.why": "“a meal” is last",
+  "end.i4": "Which version does what the note asks and keeps the facts?",
+  "end.i4.why": "the same facts, another end",
+  "end.i5": "Which version does what the note asks and keeps the facts?",
+  "end.i5.why": "“nobody was hurt” closes the sentence",
+  "end.i6": "Which version does what the note asks and keeps the facts?",
+  "end.i6.why": "the first version does it already",
+  "end.i7": "Which version does what the note asks and keeps the facts?",
+  "end.i7.why": "“won the race” is last",
+  "end.i8": "Which version does what the note asks and keeps the facts?",
+  "end.i8.why": "“his own pocket” is last",
+  "end.i9": "Which version does what the note asks and keeps the facts?",
+  "end.i9.why": "“three” is the last word",
+  "end.i10": "Which version does what the note asks and keeps the facts?",
+  "end.i10.why": "nothing has to move",
+  "end.i11": "Which version does what the note asks and keeps the facts?",
+  "end.i11.why": "“no” is the last word",
+  "end.i12": "Which version does what the note asks and keeps the facts?",
+  "end.i12.why": "“clean” is the last word",
+  "end.i13": "Which version does what the note asks and keeps the facts?",
+  "end.i13.why": "“a single vote” is last",
+  "end.i14": "Which version does what the note asks and keeps the facts?",
+  "end.i14.why": "the reason closes the sentence",
+  "end.i15": "Which version does what the note asks and keeps the facts?",
+  "end.i15.why": "“soap” is last",
+  "end.i16": "Which version does what the note asks and keeps the facts?",
+  "end.i16.why": "“looked perfect” is last",
+  "end.i17": "Which version does what the note asks and keeps the facts?",
+  "end.i17.why": "“nine floors” is last",
+  "end.i18": "Which version does what the note asks and keeps the facts?",
+  "end.i18.why": "“two strangers” is last",
+  "end.i19": "Which version does what the note asks and keeps the facts?",
+  "end.i19.why": "“for years” is last",
+  "end.i20": "Which version does what the note asks and keeps the facts?",
+  "end.i20.why": "“canceled” is the last word",
+  "end.i21": "Which version does what the note asks and keeps the facts?",
+  "end.i21.why": "“the last second” is last",
+  "end.i22": "Which version does what the note asks and keeps the facts?",
+  "end.i22.why": "the condition closes it already",
+  "end.i23": "Which version does what the note asks and keeps the facts?",
+  "end.i23.why": "“free” is the last word",
+  "end.i24": "Which version does what the note asks and keeps the facts?",
+  "end.i24.why": "the name is last"
+ }
+}

@@ -31,44 +31,88 @@ status: validated
 # Financial Goal Setting
 
 ## Core Idea
-Financial goal setting is the practice of defining specific monetary targets — short-term (under 1 year, like building an emergency fund), medium-term (1-5 years, like saving for a car or paying off debt), and long-term (5+ years, like retirement or a home down payment) — and creating concrete plans to reach them. Effective financial goals follow the SMART framework: Specific (exact dollar amount), Measurable (trackable progress), Achievable (realistic given your income and expenses), Relevant (aligned with your values and priorities), and Time-bound (clear deadline). Without explicit goals, money tends to be spent reactively rather than directed toward what matters most to you.
+A goal says what the money is for, how much it is and by when. Share what is missing by the months, and you know what each month takes. If that does not fit, change the date, the amount or the budget. A goal that changes with your life is still a goal.
 
 ## How It's Best Learned
-Write down three financial goals (one from each time horizon), calculate the monthly savings required for each, then compare those numbers against your current budget to see what adjustments are needed to make them realistic.
+1. Invent a person who has a wish and a little money left over each month.
+2. Write the wish in one line: what for, how much, by when.
+3. Take off what is there already.
+4. Share the rest by the number of months.
+5. Compare it with what is left over.
+6. If it does not fit, try a later date, then a smaller amount.
+7. Let something go wrong in month three and write the line again.
+
+If you are stuck, ask: “What is the number, and when is the day?”
 
 ## Common Misconceptions
-- You need a high income to set financial goals — goal setting is about allocation and priorities, not income level; even small, consistent contributions compound over time.
-- One big goal is better than several smaller ones — diversifying across time horizons keeps you motivated with short-term wins while still building toward long-term outcomes.
-- Setting a goal means you cannot adjust it — goals should be reviewed and revised as circumstances change; rigidity leads to frustration, while flexibility maintains progress.
+- “Goals are for people with much money.” The sum works for 5 dollars a month too.
+- “A wish is a goal.” A goal needs an amount and a date.
+- “Changing a goal means failing.” The months have changed, so the line does.
+- “A strong will makes any plan work.” The sum has to fit what is left over.
+- “Everybody could save the same.” Some months have nothing left over, and that is no fault.
 
 ## Questions
 
 ```yaml
-- question: "Marisol wants to save $6,000 for a car in 2 years. She earns $2,800 per month and, according to her budget, spends $2,500 per month. Which SMART element is most at risk in her plan?"
+- question: "Marisol wants 600 dollars in 10 months. 120 are there already. What does each month take?"
   type: multiple-choice
-  options: ["Specific — she has not named the exact car model", "Measurable — $6,000 is too vague a target", "Achievable — her current surplus may not cover the required monthly savings", "Time-bound — two years is not a clear deadline"]
-  answer: 2
-  explanation: "Marisol's monthly surplus is $300. Over 24 months, that yields $7,200 — enough for the goal in theory, but only if every dollar of surplus goes to the car fund and nothing unexpected arises. Achievability is the element that requires scrutiny: the math works barely, leaving no buffer. The goal is specific ($6,000), measurable, and time-bound (2 years). Achievability is the one that should trigger a conversation about her other financial priorities."
+  options:
+    - "60 dollars"
+    - "48 dollars"
+    - "72 dollars"
+    - "12 dollars"
+  answer: 1
+  explanation: "600 less 120 is 480. 480 shared by 10 is 48. 60 forgets what is there, 72 adds it."
 
-- question: "Financial goal setting is only useful for people who earn a high income, since low earners do not have enough surplus to meaningfully save."
+- question: "Setting a goal for money makes sense only for people who earn much."
   type: true-false
   answer: false
-  explanation: "Goal setting is about directing the money you have toward what matters most — it is a tool for allocation and priority, not a reward for high earners. Even saving $20 per month toward a specific goal produces more progress than spending it without intention. Small, consistent contributions also compound over time. The constraint of a tight budget makes deliberate goal setting more important, not less."
+  explanation: "What is missing, shared by the months, works with small numbers too. A small income leaves less over, so the date may be later."
 
-- question: "Why is it recommended to set goals across short, medium, and long time horizons rather than focusing on a single large long-term goal?"
+- question: "A goal needs 50 dollars a month. Only 35 are left over. Name two ways to fix the plan."
   type: short-answer
-  answer: "Short-term goals produce visible wins that sustain motivation, medium-term goals address needs within a planning horizon where amounts are concrete, and long-term goals build wealth for major future needs. Focusing only on one horizon means either losing motivation (if long-term only) or neglecting future security (if short-term only)."
-  explanation: "Behavioral research shows that people stay motivated when they experience progress. A 30-year retirement goal provides no near-term feedback signal. By layering goals across time horizons, you maintain motivation through short-term achievements while still making progress on goals that take years to reach. The three-horizon structure also forces you to explicitly prioritize competing needs rather than ignoring the ones furthest away."
+  answer: "Take a later date, or make the amount smaller. Changing another line of the budget is a third way."
+  explanation: "50 less 35 is 15: so much is missing each month."
 ```
 
 ## Explainer
 
-You already know from budgeting how to track where your money goes. Financial goal setting answers the next question: where should it go? A budget tells you the state of your finances right now; goals give your budget a destination. Without explicit goals, surplus income tends to be spent on whatever feels urgent or appealing in the moment — which is fine for enjoyment but rarely builds toward what you actually care about most.
+Amir says, “I want to save for a keyboard.” That is a wish. Nobody can tell if it is going well.
 
-The SMART framework is a checklist that turns a wish into an actionable plan. "I want to save money" is a wish. "I will save $4,800 for an emergency fund by December 31st by setting aside $400 per month from my paycheck" is a SMART goal. The specificity forces you to do the arithmetic: $400 per month for 12 months equals $4,800. If your budget shows you only have $200 of monthly surplus, you immediately see the gap — and can decide whether to increase income, cut expenses, or extend the timeline. The goal made the problem concrete enough to solve.
+Amir makes a line of it: 210 dollars for a used keyboard, by September 1. Now it is March 1, so there are 6 months. There are 30 dollars in a jar.
 
-The three-horizon structure — short (under 1 year), medium (1–5 years), and long (5+ years) — matters because different goals require different mental models. Short-term goals are concrete: you can feel the progress month-to-month and the amounts involved are modest. Long-term goals like retirement are abstract and involve compound growth over decades, which makes them easy to defer. By explicitly writing down goals at all three horizons, you force yourself to engage with the long-term future even when it feels distant, and you give yourself near-term wins (paying off a credit card, completing an emergency fund) that keep motivation alive.
+First, what is missing?
 
-A common error is treating the goal as fixed once written. Your income will change, unexpected expenses will arise, and your priorities will shift. A goal that was achievable in January may become unrealistic by July. The right response is not to abandon the goal but to revise it: extend the timeline, reduce the target amount, or identify what needs to change in the budget. A goal you adjust and keep is far better than one you set and silently stop following.
+210 less 30 is 180.
 
-The deeper purpose of goal setting is to make trade-offs explicit. Every dollar you save toward a car is a dollar you are not spending on restaurants or clothing. Naming a goal does not create money — it forces you to decide what matters more. That decision is yours to make, but the goal makes you make it consciously rather than by default.
+Then share it by the months.
+
+180 shared by 6 is 30.
+
+So it takes 30 dollars each month.
+
+Does it fit? Amir earns 90 dollars a month with small jobs and needs 65 of it.
+
+90 less 65 is 25.
+
+So 25 dollars are left over. Each month 5 dollars are missing.
+
+There are three ways to fix it. One is a later date.
+
+180 shared by 25 is 7.2.
+
+So it takes 8 months. Another way is a smaller amount, for example a keyboard for 180. The third is to change another line in the budget, which is the plan for the money.
+
+Amir takes the later date, November 1.
+
+In May the bicycle needs a repair for 40 dollars. The line does not hold. Amir does the sum again. That is what the line is for.
+
+Amir moves 25 aside on the day the money comes, not on the last day of the month.
+
+A goal can be near, like this one. It can also be many years away, like money for old age. A far goal needs small marks on the way.
+
+Two goals share the same money. Then ask what happens if each one waits.
+
+Some months leave nothing over. Then no plan makes money out of nothing, and that is no fault.
+
+Nobody else can say which goal is worth it. That is for the person who saves. Another person may choose otherwise with the same numbers.

@@ -1,0 +1,806 @@
+{
+ "topic": "relative-pronouns-and-relative-clauses",
+ "learner": "self",
+ "understand": {
+  "what": "who, whom, whose, which and that link a clause to a noun and take the place of a word inside the clause",
+  "who": "who for people, which for things and mostly for animals, that for both: the woman that I met is good English",
+  "job": "inside the clause the pronoun can be the subject (the woman who called), the object (the woman who or that I called), or belong to a preposition (the woman that I spoke to)",
+  "drop": "when it is not the subject, it can be left out: the woman I called; when it is the subject, it stays",
+  "once": "the pronoun already stands for the noun, so in school English no it, him or her comes after it: the boat that we fixed, not that we fixed it",
+  "whose": "whose shows that something belongs to somebody or something: a girl whose brother; a house whose roof",
+  "whom": "whom is formal, for objects and after a preposition; in talk most people say who or nothing",
+  "that": "many American school books: that when it picks out, which with commas; which without commas is good English too"
+ },
+ "can": {
+  "job": {
+   "claim": "explain",
+   "does": "finds the job of the pronoun inside its clause"
+  },
+  "join": {
+   "claim": "produce",
+   "does": "joins two sentences with a relative clause in school English"
+  },
+  "drop": {
+   "claim": "explain",
+   "does": "finds out by trial when a relative pronoun can be left out, and gives the reason"
+  },
+  "research": {
+   "claim": "transfer",
+   "does": "checks a claim about who and that in printed texts"
+  }
+ },
+ "errors": {
+  "subject-as-object": {
+   "looks": "takes the subject for an object",
+   "suggests": "the noun before it is the object of the main clause, and that pulls the eye",
+   "next": "read only the clause: who does it?"
+  },
+  "object-as-subject": {
+   "looks": "takes the object for the subject",
+   "suggests": "it stands first in its clause",
+   "next": "find the verb of the clause; who does that? the next noun?"
+  },
+  "overlooks-the-preposition": {
+   "looks": "overlooks the small word at the end or before the pronoun",
+   "suggests": "it stands far away",
+   "next": "read the clause to its end: is there a to, for, with, of?"
+  },
+  "sees-a-preposition-that-has-its-own": {
+   "looks": "gives the pronoun a preposition that has a noun of its own",
+   "suggests": "there is a small word in the clause",
+   "next": "what follows the small word? if a noun, it is taken"
+  },
+  "names-it-twice": {
+   "looks": "keeps the extra pronoun",
+   "suggests": "many languages do this, and in talk it happens",
+   "next": "which word stands for the noun already?"
+  },
+  "takes-a-pronoun-that-does-not-fit": {
+   "looks": "chooses a pronoun of another kind",
+   "suggests": "may have looked only at the sound",
+   "next": "a person or a thing? and does something belong to it?"
+  },
+  "drops-the-subject": {
+   "looks": "leaves out a pronoun that is the subject",
+   "suggests": "other pronouns can go",
+   "next": "without it, who does the action in the clause?"
+  },
+  "changes-the-sense": {
+   "looks": "ties the clause to the wrong noun or turns the facts",
+   "suggests": "the words are all there",
+   "next": "who did what in the two sentences?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "its-job-in-the-clause",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "job",
+    "groups": {
+     "s": "It is the subject: it does the action or is something",
+     "o": "It is the object: something is done to it",
+     "p": "It belongs to a preposition"
+    },
+    "items": [
+     {
+      "t": "I know the man WHO painted this wall.",
+      "g": "s",
+      "w": "s1",
+      "e": {
+       "o": "subject-as-object",
+       "p": "sees-a-preposition-that-has-its-own"
+      }
+     },
+     {
+      "t": "I know the man WHOM you painted.",
+      "g": "o",
+      "w": "o1",
+      "e": {
+       "s": "object-as-subject",
+       "p": "sees-a-preposition-that-has-its-own"
+      }
+     },
+     {
+      "t": "The man WHO I spoke to was a painter.",
+      "g": "p",
+      "w": "p1",
+      "e": {
+       "s": "object-as-subject",
+       "o": "overlooks-the-preposition"
+      }
+     },
+     {
+      "t": "We need a boat THAT floats.",
+      "g": "s",
+      "w": "s2",
+      "e": {
+       "o": "subject-as-object",
+       "p": "sees-a-preposition-that-has-its-own"
+      }
+     },
+     {
+      "t": "The boat THAT we built floats.",
+      "g": "o",
+      "w": "o2",
+      "e": {
+       "s": "object-as-subject",
+       "p": "sees-a-preposition-that-has-its-own"
+      }
+     },
+     {
+      "t": "This is the boat THAT we slept in.",
+      "g": "p",
+      "w": "p2",
+      "e": {
+       "s": "object-as-subject",
+       "o": "overlooks-the-preposition"
+      }
+     },
+     {
+      "t": "She thanked the driver WHO had waited for her.",
+      "g": "s",
+      "w": "s3",
+      "e": {
+       "o": "subject-as-object",
+       "p": "sees-a-preposition-that-has-its-own"
+      }
+     },
+     {
+      "t": "The driver THAT she thanked had waited.",
+      "g": "o",
+      "w": "o3",
+      "e": {
+       "s": "object-as-subject",
+       "p": "sees-a-preposition-that-has-its-own"
+      }
+     },
+     {
+      "t": "The driver for WHOM she waited never came.",
+      "g": "p",
+      "w": "p3",
+      "e": {
+       "s": "object-as-subject",
+       "o": "overlooks-the-preposition"
+      }
+     },
+     {
+      "t": "The storm THAT came from the east lasted a week.",
+      "g": "s",
+      "w": "s4",
+      "e": {
+       "o": "subject-as-object",
+       "p": "sees-a-preposition-that-has-its-own"
+      }
+     },
+     {
+      "t": "The song WHICH he wrote in bed is famous.",
+      "g": "o",
+      "w": "o4",
+      "e": {
+       "s": "object-as-subject",
+       "p": "sees-a-preposition-that-has-its-own"
+      }
+     },
+     {
+      "t": "The song THAT everybody danced to is old.",
+      "g": "p",
+      "w": "p4",
+      "e": {
+       "s": "object-as-subject",
+       "o": "overlooks-the-preposition"
+      }
+     },
+     {
+      "t": "He feeds a crow WHICH visits him daily.",
+      "g": "s",
+      "w": "s5",
+      "e": {
+       "o": "subject-as-object",
+       "p": "sees-a-preposition-that-has-its-own"
+      }
+     },
+     {
+      "t": "Is this the crow THAT you feed?",
+      "g": "o",
+      "w": "o5",
+      "e": {
+       "s": "object-as-subject",
+       "p": "sees-a-preposition-that-has-its-own"
+      }
+     },
+     {
+      "t": "Here is the crow WHICH I told you about.",
+      "g": "p",
+      "w": "p5",
+      "e": {
+       "s": "object-as-subject",
+       "o": "overlooks-the-preposition"
+      }
+     },
+     {
+      "t": "They called a doctor WHO was asleep.",
+      "g": "s",
+      "w": "s6",
+      "e": {
+       "o": "subject-as-object",
+       "p": "sees-a-preposition-that-has-its-own"
+      }
+     },
+     {
+      "t": "The doctor WHO they called was asleep.",
+      "g": "o",
+      "w": "o6",
+      "e": {
+       "s": "object-as-subject",
+       "p": "sees-a-preposition-that-has-its-own"
+      }
+     },
+     {
+      "t": "The doctor with WHOM he argued was right.",
+      "g": "p",
+      "w": "p6",
+      "e": {
+       "s": "object-as-subject",
+       "o": "overlooks-the-preposition"
+      }
+     },
+     {
+      "t": "I lost the key THAT opens the shed.",
+      "g": "s",
+      "w": "s7",
+      "e": {
+       "o": "subject-as-object",
+       "p": "sees-a-preposition-that-has-its-own"
+      }
+     },
+     {
+      "t": "The key THAT I lost was my aunt’s.",
+      "g": "o",
+      "w": "o7",
+      "e": {
+       "s": "object-as-subject",
+       "p": "sees-a-preposition-that-has-its-own"
+      }
+     },
+     {
+      "t": "The chair THAT you are sitting on is wet.",
+      "g": "p",
+      "w": "p7",
+      "e": {
+       "s": "object-as-subject",
+       "o": "overlooks-the-preposition"
+      }
+     },
+     {
+      "t": "Ask the woman WHO is talking to the baker.",
+      "g": "s",
+      "w": "s8",
+      "e": {
+       "o": "subject-as-object",
+       "p": "sees-a-preposition-that-has-its-own"
+      }
+     },
+     {
+      "t": "He ate everything THAT the cook brought.",
+      "g": "o",
+      "w": "o8",
+      "e": {
+       "s": "object-as-subject",
+       "p": "sees-a-preposition-that-has-its-own"
+      }
+     },
+     {
+      "t": "She has a friend WHO she writes to.",
+      "g": "p",
+      "w": "p8",
+      "e": {
+       "s": "object-as-subject",
+       "o": "overlooks-the-preposition"
+      }
+     },
+     {
+      "t": "The soup THAT was left over fed the dog.",
+      "g": "s",
+      "w": "s9",
+      "e": {
+       "o": "subject-as-object",
+       "p": "sees-a-preposition-that-has-its-own"
+      }
+     },
+     {
+      "t": "The people WHOM we met on the ferry sent a card.",
+      "g": "o",
+      "w": "o9",
+      "e": {
+       "s": "object-as-subject",
+       "p": "sees-a-preposition-that-has-its-own"
+      }
+     },
+     {
+      "t": "The box in WHICH the letters lay was locked.",
+      "g": "p",
+      "w": "p9",
+      "e": {
+       "s": "object-as-subject",
+       "o": "overlooks-the-preposition"
+      }
+     },
+     {
+      "t": "We met two sisters WHO run a circus.",
+      "g": "s",
+      "w": "s10",
+      "e": {
+       "o": "subject-as-object",
+       "p": "sees-a-preposition-that-has-its-own"
+      }
+     },
+     {
+      "t": "Show me the shoes THAT you found under the bed.",
+      "g": "o",
+      "w": "o10",
+      "e": {
+       "s": "object-as-subject",
+       "p": "sees-a-preposition-that-has-its-own"
+      }
+     },
+     {
+      "t": "That is the prize THAT they all hope for.",
+      "g": "p",
+      "w": "p10",
+      "e": {
+       "s": "object-as-subject",
+       "o": "overlooks-the-preposition"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-into-one",
+   "can": "join",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "join",
+    "items": [
+     {
+      "id": "i1",
+      "show": "This is the boat. We repaired it.",
+      "a": "This is the boat that we repaired.",
+      "no": {
+       "This is the boat that we repaired it.": "names-it-twice",
+       "This is the boat who we repaired.": "takes-a-pronoun-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "I met a woman. She speaks six languages.",
+      "a": "I met a woman who speaks six languages.",
+      "no": {
+       "I met a woman speaks six languages.": "drops-the-subject",
+       "I met six women who speak a language.": "changes-the-sense"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The boy won. His kite was the smallest.",
+      "a": "The boy whose kite was the smallest won.",
+      "no": {
+       "The boy who his kite was the smallest won.": "names-it-twice",
+       "The boy which kite was the smallest won.": "takes-a-pronoun-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The bench is broken. We sat on it yesterday.",
+      "a": "The bench we sat on yesterday is broken.",
+      "no": {
+       "The bench that we sat on it yesterday is broken.": "names-it-twice",
+       "The bench that sat on us yesterday is broken.": "changes-the-sense"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The dog is mine. It is barking.",
+      "a": "The dog that is barking is mine.",
+      "no": {
+       "The dog is barking is mine.": "drops-the-subject",
+       "The dog that is mine is barking.": "changes-the-sense"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The house has a red door. Its roof leaks.",
+      "a": "The house whose roof leaks has a red door.",
+      "no": {
+       "The house that its roof leaks has a red door.": "names-it-twice",
+       "The house who’s roof leaks has a red door.": "takes-a-pronoun-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The teacher retired. I learned to read from her.",
+      "a": "The teacher I learned to read from retired.",
+      "no": {
+       "The teacher that I learned to read from her retired.": "names-it-twice",
+       "The teacher retired that learned to read from me.": "changes-the-sense"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Ravi knows a baker. The baker rides a unicycle.",
+      "a": "Ravi knows a baker who rides a unicycle.",
+      "no": {
+       "Ravi knows a baker rides a unicycle.": "drops-the-subject",
+       "Ravi knows a baker and a unicycle.": "changes-the-sense"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The letter was for you. The dog ate it.",
+      "a": "The letter that the dog ate was for you.",
+      "no": {
+       "The letter that ate the dog was for you.": "changes-the-sense",
+       "The letter which the dog ate it was for you.": "names-it-twice"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "He told a joke. Nobody understood it.",
+      "a": "He told a joke that nobody understood.",
+      "no": {
+       "He told a joke who nobody understood.": "takes-a-pronoun-that-does-not-fit",
+       "Nobody told a joke he understood.": "changes-the-sense"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "I have an aunt. You would like her.",
+      "a": "I have an aunt you would like.",
+      "no": {
+       "I have an aunt who would like you.": "changes-the-sense",
+       "I have an aunt who you would like her.": "names-it-twice"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The bridge was built in 1880. It crosses the gorge.",
+      "a": "The bridge that crosses the gorge was built in 1880.",
+      "no": {
+       "The bridge crosses the gorge was built in 1880.": "drops-the-subject",
+       "The bridge who crosses the gorge was built in 1880.": "takes-a-pronoun-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "She missed the bus. This made her laugh.",
+      "a": "She missed the bus, which made her laugh.",
+      "no": {
+       "She missed the bus, which it made her laugh.": "names-it-twice",
+       "She missed the bus, who made her laugh.": "takes-a-pronoun-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The girl is my neighbor. You borrowed her drum.",
+      "a": "The girl whose drum you borrowed is my neighbor.",
+      "no": {
+       "The girl who you borrowed her drum is my neighbor.": "names-it-twice",
+       "The girl who’s drum you borrowed is my neighbor.": "takes-a-pronoun-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "We saw a film. The hero is a potato.",
+      "a": "We saw a film whose hero is a potato.",
+      "no": {
+       "We saw a film that the hero is a potato.": "takes-a-pronoun-that-does-not-fit",
+       "We saw a film which its hero is a potato.": "names-it-twice"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Two men came in. One of them wore a crown.",
+      "a": "Two men came in, one of whom wore a crown.",
+      "no": {
+       "Two men came in, one of which wore a crown.": "takes-a-pronoun-that-does-not-fit",
+       "Two men came in, one of whom he wore a crown.": "names-it-twice"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The soup was cold. The cook was proud of it.",
+      "a": "The soup the cook was proud of was cold.",
+      "no": {
+       "The soup who was proud of the cook was cold.": "changes-the-sense",
+       "The soup that the cook was proud of it was cold.": "names-it-twice"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Somebody left a coat. It has silver buttons.",
+      "a": "Somebody left a coat that has silver buttons.",
+      "no": {
+       "Somebody left a coat has silver buttons.": "drops-the-subject",
+       "Somebody left a coat who has silver buttons.": "takes-a-pronoun-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The hill is steep. The goats climb it each morning.",
+      "a": "The hill the goats climb each morning is steep.",
+      "no": {
+       "The goats that climb the hill each morning are steep.": "changes-the-sense",
+       "The hill which the goats climb it each morning is steep.": "names-it-twice"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A player fell. The referee had warned him.",
+      "a": "A player whom the referee had warned fell.",
+      "no": {
+       "A player who had warned the referee fell.": "changes-the-sense",
+       "The referee who had warned a player fell.": "changes-the-sense"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "There was a knock. It woke the baby.",
+      "a": "There was a knock that woke the baby.",
+      "no": {
+       "There was a knock who woke the baby.": "takes-a-pronoun-that-does-not-fit",
+       "There was a knock woke the baby.": "drops-the-subject"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "I lent you a pen. I need it now.",
+      "a": "Now I need the pen that I lent you.",
+      "no": {
+       "Now I need the pen that I lent it to you.": "names-it-twice",
+       "Now I lent you the pen that I need.": "changes-the-sense"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The clock is wrong. Everybody trusts it.",
+      "a": "The clock that everybody trusts is wrong.",
+      "no": {
+       "The wrong clock trusts everybody.": "changes-the-sense",
+       "The clock who everybody trusts is wrong.": "takes-a-pronoun-that-does-not-fit"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "They hired a clown. The clown was afraid of children.",
+      "a": "They hired a clown who was afraid of children.",
+      "no": {
+       "They hired a clown was afraid of children.": "drops-the-subject",
+       "They hired a clown he was afraid of children.": "takes-a-pronoun-that-does-not-fit"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "may-it-go",
+   "can": "drop",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "“the letter that I wrote” / “the letter that came today”",
+      "r": "in the first you can drop “that”; in the second it is the subject and stays"
+     },
+     {
+      "a": "“the friend who helped me” / “the friend who I helped”",
+      "r": "only the second “who” can go: there “I” is the subject"
+     },
+     {
+      "a": "“the stairs that lead down” / “the stairs that we ran down”",
+      "r": "only the second can go; “down” stays"
+     },
+     {
+      "a": "“the owl that woke us” / “the owl that we woke”",
+      "r": "only the second can go"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "two phrases: {a}",
+   "ask": "cross out “that” or “who” in each; which one is still English? | write six more pairs and test them | find the rule: look for the subject of the clause | compare: {r} | try to break the rule: one phrase where the pronoun is the subject and can still go; why is it so hard to find one? | some dialects do leave it out there: “There’s a man wants to see you.” put school English beside it",
+   "watch": [
+    {
+     "see": "you go by the word: “that can go, who cannot”",
+     "means": "the job counts, not the word",
+     "next": "compare “who I helped”"
+    },
+    {
+     "see": "you drop the small word at the end, too",
+     "means": "“the stairs we ran” is something else",
+     "next": "leave “down” where it is"
+    },
+    {
+     "see": "your rule says “if it is short”",
+     "means": "length does not matter",
+     "next": "try a long clause"
+    },
+    {
+     "see": "it sounds odd, but you are not sure",
+     "means": "read on after it: does the reader stumble at the verb?",
+     "next": "say the whole sentence"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "that-for-people",
+   "can": "research",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "“For people you must use who, never that.”",
+      "l": "“that” after a word for a person, such as “the man that,” “anyone that”"
+     },
+     {
+      "c": "“Whose cannot stand for a thing.”",
+      "l": "“whose” after a word for a thing, such as “a tree whose”"
+     },
+     {
+      "c": "“Which never stands without a comma.”",
+      "l": "“which” with no comma before it, but not “in which” or “of which”"
+     },
+     {
+      "c": "“Nobody writes whom anymore.”",
+      "l": "“whom,” with and without a word such as “to” before it"
+     }
+    ]
+   },
+   "materials": "two or three books or online articles, paper, pencil",
+   "setup": "somebody claims: {c}",
+   "ask": "before you start: what do you expect? write it down | look for: {l} | read at least ten pages; note each find with its sentence, page and author | what do the finds say about the claim? what can ten pages not tell? | write what you would tell the person: what is right in it, where it goes too far | if a teacher or an editor asks for the strict rule, what do you do? their page, their rule",
+   "watch": [
+    {
+     "see": "you find nothing",
+     "means": "the word may be rare, or ten pages too few",
+     "next": "say how much you read; that is a finding, too"
+    },
+    {
+     "see": "you count “that” in “I think that”",
+     "means": "there it follows a verb, not a noun",
+     "next": "take only those after a noun"
+    },
+    {
+     "see": "one find seems to settle it",
+     "means": "it shows that it occurs, not how often",
+     "next": "count both kinds"
+    },
+    {
+     "see": "you call the writers wrong",
+     "means": "you wanted to find out what they do",
+     "next": "write down first, judge later"
+    }
+   ],
+   "safety": "use books or pages you already have; no need to sign up anywhere"
+  }
+ ],
+ "left_out": {
+  "commas": "restrictive-vs-nonrestrictive-clauses",
+  "where, when, why": "relative-adverbs-where-when-why",
+  "that or which without commas; who or whom": "books differ; not scored",
+  "subject or object forms in general": "pronoun-case-usage"
+ },
+ "sources": [
+  "https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/relative-pronouns-relative-clauses",
+  "https://en.wikipedia.org/wiki/English_relative_clauses",
+  "https://grammarphobia.com/blog/2010/04/which-hunting.html"
+ ],
+ "lines": {
+  "job": "What does the word in capitals do inside its own clause?",
+  "job.s": "no other subject stands before the verb of the clause",
+  "job.o": "the clause has another subject, and its verb still lacks an object",
+  "job.p": "a word such as “to,” “for” or “with” is waiting for it",
+  "job.s1": "he painted it",
+  "job.o1": "you painted him",
+  "job.p1": "I spoke to him",
+  "job.s2": "it floats",
+  "job.o2": "we built it",
+  "job.p2": "we slept in it",
+  "job.s3": "the driver had waited; “for” has “her”",
+  "job.o3": "she thanked him or her",
+  "job.p3": "she waited for him or her",
+  "job.s4": "the storm came; “from” has “the east”",
+  "job.o4": "he wrote it; “in” has “bed”",
+  "job.p4": "everybody danced to it",
+  "job.s5": "the crow visits",
+  "job.o5": "you feed it",
+  "job.p5": "I told you about it",
+  "job.s6": "the doctor was asleep",
+  "job.o6": "they called the doctor; formal English also has “whom”",
+  "job.p6": "he argued with the doctor",
+  "job.s7": "the key opens it",
+  "job.o7": "I lost it",
+  "job.p7": "you are sitting on it",
+  "job.s8": "she is talking; “to” has “the baker”",
+  "job.o8": "the cook brought it",
+  "job.p8": "she writes to the friend",
+  "job.s9": "the soup was left over",
+  "job.o9": "we met them; “on” has “the ferry”",
+  "job.p9": "the letters lay in it",
+  "job.s10": "they run it",
+  "job.o10": "you found them; “under” has “the bed”",
+  "job.p10": "they hope for it",
+  "join.i1": "Which sentence joins the two in school English and keeps the facts?",
+  "join.i1.why": "“that” stands for the boat already",
+  "join.i2": "Which sentence joins the two in school English and keeps the facts?",
+  "join.i2.why": "“who” is the subject of “speaks”",
+  "join.i3": "Which sentence joins the two in school English and keeps the facts?",
+  "join.i3.why": "“whose” does the work of “his”",
+  "join.i4": "Which sentence joins the two in school English and keeps the facts?",
+  "join.i4.why": "the pronoun may be left out, since it is not the subject; “on” stays",
+  "join.i5": "Which one picks out the dog by its bark?",
+  "join.i5.why": "“that” is the subject of “is barking” and has to stay",
+  "join.i6": "Which sentence joins the two in school English and keeps the facts?",
+  "join.i6.why": "“whose” is fine for things, too; “who’s” means “who is”",
+  "join.i7": "Which sentence joins the two in school English and keeps the facts?",
+  "join.i7.why": "“from” stays at the end, and no “her” is needed",
+  "join.i8": "Which sentence joins the two in school English and keeps the facts?",
+  "join.i8.why": "“who” is the subject of “rides”",
+  "join.i9": "Which sentence joins the two in school English and keeps the facts?",
+  "join.i9.why": "the dog is the subject of the clause",
+  "join.i10": "Which sentence joins the two in school English and keeps the facts?",
+  "join.i10.why": "a joke is a thing: “that” or “which”",
+  "join.i11": "Which sentence joins the two in school English and keeps the facts?",
+  "join.i11.why": "the pronoun is the object and may be left out",
+  "join.i12": "Which sentence joins the two in school English and keeps the facts?",
+  "join.i12.why": "“that” is the subject of “crosses”",
+  "join.i13": "Which sentence joins the two in school English and keeps the facts?",
+  "join.i13.why": "here “which” stands for the whole event",
+  "join.i14": "Which sentence joins the two in school English and keeps the facts?",
+  "join.i14.why": "“whose drum” is the object of “borrowed”",
+  "join.i15": "Which sentence joins the two in school English and keeps the facts?",
+  "join.i15.why": "the hero belongs to the film: “whose,” also for things",
+  "join.i16": "Which sentence joins the two in school English and keeps the facts?",
+  "join.i16.why": "after “of,” people take “whom”",
+  "join.i17": "Which sentence joins the two in school English and keeps the facts?",
+  "join.i17.why": "“of” stays, and nothing follows it",
+  "join.i18": "Which sentence joins the two in school English and keeps the facts?",
+  "join.i18.why": "a coat is a thing, and “that” is the subject",
+  "join.i19": "Which sentence joins the two in school English and keeps the facts?",
+  "join.i19.why": "object: it may be left out",
+  "join.i20": "Which sentence joins the two in school English and keeps the facts?",
+  "join.i20.why": "the referee does the warning",
+  "join.i21": "Which sentence joins the two in school English and keeps the facts?",
+  "join.i21.why": "“that” is the subject of “woke”",
+  "join.i22": "Which sentence joins the two in school English and keeps the facts?",
+  "join.i22.why": "“that” is the object of “lent”; “now” belongs to “need”",
+  "join.i23": "Which sentence joins the two in school English and keeps the facts?",
+  "join.i23.why": "a clock is a thing",
+  "join.i24": "Which sentence joins the two in school English and keeps the facts?",
+  "join.i24.why": "“who” is the subject of “was afraid”"
+ }
+}

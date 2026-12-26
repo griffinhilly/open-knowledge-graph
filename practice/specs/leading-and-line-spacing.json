@@ -1,0 +1,969 @@
+{
+ "topic": "leading-and-line-spacing",
+ "learner": "self",
+ "understand": {
+  "measure": "leading is measured from one baseline to the next; the extra room is leading minus type size",
+  "write": "16 on 24 means type of 16, baselines 24 apart; that is 150 percent, or a line height of 1.5",
+  "room": "more leading makes a text taller; so do narrower lines, since there are more of them; the height of a text is about lines times leading",
+  "rule": "rule of thumb: 120 to 150 percent; the web standard for easy reading (level AAA) asks for at least 1.5 inside paragraphs",
+  "system": "long lines usually get more leading, since the eye has farther to go back; large titles usually get less in percent",
+  "css": "on web pages half of the extra room goes above the letters and half below; a bare number such as 1.5 grows with the letters, a fixed length does not",
+  "proof": "a study with eight older readers with an eye disease found no gain from wider line spacing; so a rule of thumb is not a law for everyone"
+ },
+ "can": {
+  "work": {
+   "claim": "produce",
+   "does": "works with size, leading, percent and lines, and finds the wrong step"
+  },
+  "tall": {
+   "claim": "transfer",
+   "does": "predicts how line length and leading together change the height of a text"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "plans how much text a page holds, then tests the plan"
+  },
+  "title": {
+   "claim": "transfer",
+   "does": "tries out that large type and small type need different percentages, and says how sure this is"
+  }
+ },
+ "errors": {
+  "takes-the-gap": {
+   "looks": "takes leading for the empty strip between lines",
+   "suggests": "the word spacing sounds like the gap alone",
+   "next": "put your finger on one baseline and then on the next"
+  },
+  "forgets-the-line-count": {
+   "looks": "looks at the leading or the line length alone",
+   "suggests": "two things change at once",
+   "next": "lines times leading, before and after"
+  },
+  "wrong-sum": {
+   "looks": "mixes up type size and leading",
+   "suggests": "both are given in the same unit",
+   "next": "which number belongs to the letters, which to the distance between baselines?"
+  },
+  "one-number-for-all": {
+   "looks": "uses the same leading for every size and line",
+   "suggests": "takes the rule of thumb for a law",
+   "next": "how long is the line, how large the type?"
+  },
+  "guesses-from-the-word": {
+   "looks": "explains the word by what it looks like",
+   "suggests": "it is spelled like \"to lead\"",
+   "next": "what did printers put between the rows?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "baseline-to-baseline",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "work",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Type 16 px, leading 24 px.",
+      "a": "8 px",
+      "no": {
+       "4 px": "wrong-sum",
+       "1 px": "wrong-sum"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Type 12 px, leading 18 px.",
+      "a": "6 px",
+      "no": {
+       "18 px": "takes-the-gap",
+       "30 px": "wrong-sum"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Type 20 px, leading 26 px.",
+      "a": "6 px",
+      "no": {
+       "3 px": "wrong-sum",
+       "26 px": "takes-the-gap"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Type 10 px, leading 13 px.",
+      "a": "3 px",
+      "no": {
+       "1.5 px": "wrong-sum",
+       "1 px": "wrong-sum"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Type 18 px, leading 27 px.",
+      "a": "9 px",
+      "no": {
+       "27 px": "takes-the-gap",
+       "45 px": "wrong-sum"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Type of 20 px. The leading should be 150 percent.",
+      "a": "30 px",
+      "no": {
+       "10 px": "takes-the-gap",
+       "40 px": "one-number-for-all"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Type of 16 px. The leading should be 125 percent.",
+      "a": "20 px",
+      "no": {
+       "4 px": "takes-the-gap",
+       "16 px": "one-number-for-all"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Type of 40 px. The leading should be 110 percent.",
+      "a": "44 px",
+      "no": {
+       "80 px": "one-number-for-all",
+       "91 px": "wrong-sum"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Type of 12 px. The leading should be 150 percent.",
+      "a": "18 px",
+      "no": {
+       "6 px": "takes-the-gap",
+       "24 px": "one-number-for-all"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Type of 30 px. The leading should be 120 percent.",
+      "a": "36 px",
+      "no": {
+       "6 px": "takes-the-gap",
+       "30 px": "one-number-for-all"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Type of 24 px. The leading should be 125 percent.",
+      "a": "30 px",
+      "no": {
+       "48 px": "one-number-for-all",
+       "60.5 px": "wrong-sum"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A page is set 16 on 24.",
+      "a": "150 percent",
+      "no": {
+       "50 percent": "takes-the-gap",
+       "200 percent": "wrong-sum"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A page is set 20 on 24.",
+      "a": "120 percent",
+      "no": {
+       "20 percent": "takes-the-gap",
+       "83 percent": "wrong-sum"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A page is set 10 on 14.",
+      "a": "140 percent",
+      "no": {
+       "190 percent": "wrong-sum",
+       "204 percent": "wrong-sum"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A page is set 40 on 44.",
+      "a": "110 percent",
+      "no": {
+       "10 percent": "takes-the-gap",
+       "160 percent": "wrong-sum"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A column is 240 px high. Type 16 px, leading 24 px.",
+      "a": "10 lines",
+      "no": {
+       "5 lines": "wrong-sum",
+       "7 lines": "wrong-sum"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A column is 360 px high. Type 14 px, leading 20 px.",
+      "a": "18 lines",
+      "no": {
+       "60 lines": "takes-the-gap",
+       "26 lines": "takes-the-gap"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A column is 300 px high. Type 18 px, leading 25 px.",
+      "a": "12 lines",
+      "no": {
+       "6 lines": "wrong-sum",
+       "43 lines": "takes-the-gap"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A column is 420 px high. Type 20 px, leading 30 px.",
+      "a": "14 lines",
+      "no": {
+       "7 lines": "wrong-sum",
+       "11 lines": "wrong-sum"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A column is 180 px high. Type 10 px, leading 15 px.",
+      "a": "12 lines",
+      "no": {
+       "36 lines": "takes-the-gap",
+       "18 lines": "takes-the-gap"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Type 16 px, leading 8 px.",
+      "a": "lines that overlap",
+      "no": {
+       "a gap of 8 px between lines": "takes-the-gap",
+       "very airy lines, half as many": "wrong-sum"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A web page: type 16 px, line height 24 px.",
+      "a": "4 above and 4 below",
+      "no": {
+       "8 below the letters": "takes-the-gap",
+       "8 above the letters": "takes-the-gap"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A box has type of 15 px and a line height fixed at 16.5 px. A title in it grows to 30 px, and the line height stays fixed.",
+      "a": "Its lines overlap.",
+      "no": {
+       "Its lines drift apart.": "wrong-sum",
+       "Nothing; the browser adapts.": "one-number-for-all"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Line height 1.5 is written as a bare number. Text 16 px, title 40 px.",
+      "a": "60 px",
+      "no": {
+       "24 px": "one-number-for-all",
+       "41.5 px": "wrong-sum"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A title of 60 px in two lines, leading 150 percent. The lines look like two separate titles.",
+      "a": "less leading in percent",
+      "no": {
+       "more leading in percent": "wrong-sum",
+       "the same, for rules are rules": "one-number-for-all"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Lines get longer: from 45 to 85 characters. Readers now start the same line twice.",
+      "a": "more leading or shorter lines",
+      "no": {
+       "less leading or even longer lines": "one-number-for-all",
+       "bolder type or a second typeface": "one-number-for-all"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Narrow newspaper columns often have tight leading.",
+      "a": "The way back is short.",
+      "no": {
+       "Narrow columns have fewer lines.": "forgets-the-line-count",
+       "Newspapers use smaller words.": "one-number-for-all"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“120 to 150 percent is right for every text.”",
+      "a": "“Every” is too strong.",
+      "no": {
+       "The numbers are too high.": "one-number-for-all",
+       "Leading has no percent.": "one-number-for-all"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Eight readers with an eye disease read texts with wider and wider line spacing. Their speed did not rise.",
+      "a": "It did not help these eight.",
+      "no": {
+       "Line spacing never matters.": "one-number-for-all",
+       "Tight lines are best for them.": "one-number-for-all"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The word leading rhymes with “sledding”.",
+      "a": "strips of lead between the lines",
+      "no": {
+       "lines that lead the eye along": "guesses-from-the-word",
+       "the leading letter of each line": "guesses-from-the-word"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Letter A has a tall small x, letter B a low one. Both are set 16 on 20.",
+      "a": "A: less white remains between its lines",
+      "no": {
+       "B: its letters are smaller and lost": "one-number-for-all",
+       "neither: 16 on 20 is 16 on 20": "one-number-for-all"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Leah measures from the feet of one line to the tops of the next: 9 px. Type is 16 px.",
+      "a": "no, only a gap",
+      "no": {
+       "yes, 9 px": "takes-the-gap",
+       "yes, 25 px": "wrong-sum"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Student page: 30 lines at 20 px fill the sheet. The teacher asks for 30 px.",
+      "a": "one and a half",
+      "no": {
+       "one, as before": "forgets-the-line-count",
+       "three": "wrong-sum"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "A caption of one single line.",
+      "a": "nothing between lines",
+      "no": {
+       "it makes the letters larger": "takes-the-gap",
+       "it moves the letters apart": "takes-the-gap"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "taller-or-shorter",
+   "can": "tall",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tall",
+    "groups": {
+     "u": "it gets taller",
+     "d": "it gets shorter",
+     "e": "it stays the same"
+    },
+    "items": [
+     {
+      "t": "720 characters.\nBefore: 40 in a line, leading 30 px.\nAfter: 30 in a line, leading 24 px.",
+      "g": "u",
+      "e": {
+       "d": "forgets-the-line-count",
+       "e": "forgets-the-line-count"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "1200 characters.\nBefore: 80 in a line, leading 24 px.\nAfter: 60 in a line, leading 20 px.",
+      "g": "u",
+      "e": {
+       "d": "forgets-the-line-count",
+       "e": "forgets-the-line-count"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "1200 characters.\nBefore: 30 in a line, leading 16 px.\nAfter: 50 in a line, leading 30 px.",
+      "g": "u",
+      "e": {
+       "d": "forgets-the-line-count",
+       "e": "forgets-the-line-count"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "720 characters.\nBefore: 60 in a line, leading 20 px.\nAfter: 72 in a line, leading 27 px.",
+      "g": "u",
+      "e": {
+       "d": "forgets-the-line-count",
+       "e": "forgets-the-line-count"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "1200 characters.\nBefore: 80 in a line, leading 27 px.\nAfter: 30 in a line, leading 20 px.",
+      "g": "u",
+      "e": {
+       "d": "forgets-the-line-count",
+       "e": "forgets-the-line-count"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "600 characters.\nBefore: 60 in a line, leading 24 px.\nAfter: 30 in a line, leading 18 px.",
+      "g": "u",
+      "e": {
+       "d": "forgets-the-line-count",
+       "e": "forgets-the-line-count"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "1200 characters.\nBefore: 60 in a line, leading 30 px.\nAfter: 30 in a line, leading 27 px.",
+      "g": "u",
+      "e": {
+       "d": "forgets-the-line-count",
+       "e": "forgets-the-line-count"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "720 characters.\nBefore: 45 in a line, leading 20 px.\nAfter: 45 in a line, leading 30 px.",
+      "g": "u",
+      "e": {
+       "d": "forgets-the-line-count",
+       "e": "forgets-the-line-count"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "720 characters.\nBefore: 72 in a line, leading 16 px.\nAfter: 40 in a line, leading 16 px.",
+      "g": "u",
+      "e": {
+       "d": "forgets-the-line-count",
+       "e": "forgets-the-line-count"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "720 characters.\nBefore: 80 in a line, leading 18 px.\nAfter: 72 in a line, leading 18 px.",
+      "g": "u",
+      "e": {
+       "d": "forgets-the-line-count",
+       "e": "forgets-the-line-count"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "480 characters.\nBefore: 80 in a line, leading 18 px.\nAfter: 60 in a line, leading 18 px.",
+      "g": "u",
+      "e": {
+       "d": "forgets-the-line-count",
+       "e": "forgets-the-line-count"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "1200 characters.\nBefore: 80 in a line, leading 20 px.\nAfter: 50 in a line, leading 20 px.",
+      "g": "u",
+      "e": {
+       "d": "forgets-the-line-count",
+       "e": "forgets-the-line-count"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "720 characters.\nBefore: 80 in a line, leading 18 px.\nAfter: 60 in a line, leading 18 px.",
+      "g": "u",
+      "e": {
+       "d": "forgets-the-line-count",
+       "e": "forgets-the-line-count"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "720 characters.\nBefore: 45 in a line, leading 24 px.\nAfter: 40 in a line, leading 16 px.",
+      "g": "d",
+      "e": {
+       "u": "forgets-the-line-count",
+       "e": "forgets-the-line-count"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "900 characters.\nBefore: 30 in a line, leading 24 px.\nAfter: 60 in a line, leading 27 px.",
+      "g": "d",
+      "e": {
+       "u": "forgets-the-line-count",
+       "e": "forgets-the-line-count"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "720 characters.\nBefore: 80 in a line, leading 30 px.\nAfter: 60 in a line, leading 20 px.",
+      "g": "d",
+      "e": {
+       "u": "forgets-the-line-count",
+       "e": "forgets-the-line-count"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "600 characters.\nBefore: 50 in a line, leading 27 px.\nAfter: 40 in a line, leading 20 px.",
+      "g": "d",
+      "e": {
+       "u": "forgets-the-line-count",
+       "e": "forgets-the-line-count"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "1200 characters.\nBefore: 30 in a line, leading 18 px.\nAfter: 80 in a line, leading 27 px.",
+      "g": "d",
+      "e": {
+       "u": "forgets-the-line-count",
+       "e": "forgets-the-line-count"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "720 characters.\nBefore: 80 in a line, leading 30 px.\nAfter: 45 in a line, leading 16 px.",
+      "g": "d",
+      "e": {
+       "u": "forgets-the-line-count",
+       "e": "forgets-the-line-count"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "900 characters.\nBefore: 30 in a line, leading 16 px.\nAfter: 50 in a line, leading 24 px.",
+      "g": "d",
+      "e": {
+       "u": "forgets-the-line-count",
+       "e": "forgets-the-line-count"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "600 characters.\nBefore: 30 in a line, leading 20 px.\nAfter: 40 in a line, leading 20 px.",
+      "g": "d",
+      "e": {
+       "u": "forgets-the-line-count",
+       "e": "forgets-the-line-count"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "720 characters.\nBefore: 45 in a line, leading 20 px.\nAfter: 45 in a line, leading 16 px.",
+      "g": "d",
+      "e": {
+       "u": "forgets-the-line-count",
+       "e": "forgets-the-line-count"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "1200 characters.\nBefore: 50 in a line, leading 30 px.\nAfter: 50 in a line, leading 24 px.",
+      "g": "d",
+      "e": {
+       "u": "forgets-the-line-count",
+       "e": "forgets-the-line-count"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "720 characters.\nBefore: 30 in a line, leading 24 px.\nAfter: 30 in a line, leading 16 px.",
+      "g": "d",
+      "e": {
+       "u": "forgets-the-line-count",
+       "e": "forgets-the-line-count"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "600 characters.\nBefore: 50 in a line, leading 20 px.\nAfter: 50 in a line, leading 18 px.",
+      "g": "d",
+      "e": {
+       "u": "forgets-the-line-count",
+       "e": "forgets-the-line-count"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "600 characters.\nBefore: 60 in a line, leading 24 px.\nAfter: 60 in a line, leading 16 px.",
+      "g": "d",
+      "e": {
+       "u": "forgets-the-line-count",
+       "e": "forgets-the-line-count"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "600 characters.\nBefore: 50 in a line, leading 30 px.\nAfter: 40 in a line, leading 24 px.",
+      "g": "e",
+      "e": {
+       "u": "forgets-the-line-count",
+       "d": "forgets-the-line-count"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "1200 characters.\nBefore: 40 in a line, leading 16 px.\nAfter: 60 in a line, leading 24 px.",
+      "g": "e",
+      "e": {
+       "u": "forgets-the-line-count",
+       "d": "forgets-the-line-count"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "1200 characters.\nBefore: 30 in a line, leading 18 px.\nAfter: 40 in a line, leading 24 px.",
+      "g": "e",
+      "e": {
+       "u": "forgets-the-line-count",
+       "d": "forgets-the-line-count"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "600 characters.\nBefore: 30 in a line, leading 18 px.\nAfter: 40 in a line, leading 24 px.",
+      "g": "e",
+      "e": {
+       "u": "forgets-the-line-count",
+       "d": "forgets-the-line-count"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "600 characters.\nBefore: 40 in a line, leading 20 px.\nAfter: 60 in a line, leading 30 px.",
+      "g": "e",
+      "e": {
+       "u": "forgets-the-line-count",
+       "d": "forgets-the-line-count"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "900 characters.\nBefore: 45 in a line, leading 27 px.\nAfter: 30 in a line, leading 18 px.",
+      "g": "e",
+      "e": {
+       "u": "forgets-the-line-count",
+       "d": "forgets-the-line-count"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "480 characters.\nBefore: 40 in a line, leading 20 px.\nAfter: 60 in a line, leading 30 px.",
+      "g": "e",
+      "e": {
+       "u": "forgets-the-line-count",
+       "d": "forgets-the-line-count"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "1200 characters.\nBefore: 30 in a line, leading 18 px.\nAfter: 50 in a line, leading 30 px.",
+      "g": "e",
+      "e": {
+       "u": "forgets-the-line-count",
+       "d": "forgets-the-line-count"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "900 characters.\nBefore: 60 in a line, leading 24 px.\nAfter: 50 in a line, leading 20 px.",
+      "g": "e",
+      "e": {
+       "u": "forgets-the-line-count",
+       "d": "forgets-the-line-count"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "900 characters.\nBefore: 50 in a line, leading 30 px.\nAfter: 30 in a line, leading 18 px.",
+      "g": "e",
+      "e": {
+       "u": "forgets-the-line-count",
+       "d": "forgets-the-line-count"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "900 characters.\nBefore: 45 in a line, leading 18 px.\nAfter: 60 in a line, leading 24 px.",
+      "g": "e",
+      "e": {
+       "u": "forgets-the-line-count",
+       "d": "forgets-the-line-count"
+      },
+      "w": "w37"
+     },
+     {
+      "t": "480 characters.\nBefore: 60 in a line, leading 18 px.\nAfter: 80 in a line, leading 24 px.",
+      "g": "e",
+      "e": {
+       "u": "forgets-the-line-count",
+       "d": "forgets-the-line-count"
+      },
+      "w": "w38"
+     },
+     {
+      "t": "720 characters.\nBefore: 30 in a line, leading 18 px.\nAfter: 40 in a line, leading 24 px.",
+      "g": "e",
+      "e": {
+       "u": "forgets-the-line-count",
+       "d": "forgets-the-line-count"
+      },
+      "w": "w39"
+     }
+    ]
+   }
+  },
+  {
+   "id": "fill-the-page",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "6 millimeters",
+      "b": "9 millimeters"
+     },
+     {
+      "a": "7 millimeters",
+      "b": "10 millimeters"
+     },
+     {
+      "a": "8 millimeters",
+      "b": "12 millimeters"
+     }
+    ]
+   },
+   "materials": "two sheets of paper, ruler, pencil, a book to copy from",
+   "setup": "leading on sheet one: {a} | on sheet two: {b}",
+   "ask": "draw a field 12 centimeters high on each sheet | work out first: how many baselines fit into it? write the number down | rule the baselines | copy the same text into both fields, with letters of the same size | on which line does each one end? | explain in one sentence why the second needs more paper though no word was added",
+   "watch": [
+    {
+     "see": "one line more or fewer than planned",
+     "means": "the first baseline lies below the top edge",
+     "next": "say where you started to count"
+    },
+    {
+     "see": "the letters grew on the second sheet",
+     "means": "wide rows tempt the hand",
+     "next": "draw a light line for the height of the small x"
+    },
+    {
+     "see": "you measured the white strip",
+     "means": "that is the gap, not the leading",
+     "next": "lay the ruler from baseline to baseline"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "big-title-small-text",
+   "can": "title",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "The Night Train to Port Alder"
+     },
+     {
+      "t": "How Bees Find Their Way Home"
+     },
+     {
+      "t": "Nine Bridges and One Boat"
+     }
+    ]
+   },
+   "materials": "paper, pencil, ruler, scissors",
+   "setup": "title: {t}",
+   "ask": "letter the title in two lines, tall letters about 2 centimeters high; cut the two lines apart | lay them under one another: first with baselines 2 letter heights apart, then closer, step by step | stop when they read as one title and nothing touches; measure from baseline to baseline | do the same with two lines of ordinary handwriting | divide each distance by the letter height: are the two numbers equal? | ask someone else to lay the strips too: how far apart are your answers?",
+   "watch": [
+    {
+     "see": "a tail of g or p touches a tall letter",
+     "means": "the words decide too, not only the numbers",
+     "next": "move the lower line a little to the side, or give more room"
+    },
+    {
+     "see": "both numbers are the same",
+     "means": "that happens; the rule of thumb is no law",
+     "next": "try a longer title"
+    },
+    {
+     "see": "two people stop at different places",
+     "means": "part of it is taste",
+     "next": "write down the range and not one number"
+    }
+   ],
+   "safety": "scissors: cut at a table, away from your fingers"
+  }
+ ],
+ "left_out": {
+  "gap between letters": "kerning-and-letter-spacing",
+  "reading one text with three spacings": "whitespace-and-breathing-room (card)",
+  "gaps between groups": "whitespace-and-breathing-room"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Leading",
+  "https://developer.mozilla.org/en-US/docs/Web/CSS/line-height",
+  "https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html",
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC2729069&resultType=core (abstract: Chung and others 2008)"
+ ],
+ "lines": {
+  "work.i1": "How much of the leading is extra room?",
+  "work.i1.why": "Leading runs from baseline to baseline. Take off the type size: 24 − 16 = 8.",
+  "work.i2": "How much of the leading is extra room?",
+  "work.i2.why": "Leading runs from baseline to baseline. Take off the type size: 18 − 12 = 6.",
+  "work.i3": "How much of the leading is extra room?",
+  "work.i3.why": "Leading runs from baseline to baseline. Take off the type size: 26 − 20 = 6.",
+  "work.i4": "How much of the leading is extra room?",
+  "work.i4.why": "Leading runs from baseline to baseline. Take off the type size: 13 − 10 = 3.",
+  "work.i5": "How much of the leading is extra room?",
+  "work.i5.why": "Leading runs from baseline to baseline. Take off the type size: 27 − 18 = 9.",
+  "work.i6": "How far is it from baseline to baseline?",
+  "work.i6.why": "150 percent of 20 is 30. The extra room alone would be 10.",
+  "work.i7": "How far is it from baseline to baseline?",
+  "work.i7.why": "125 percent of 16 is 20. The extra room alone would be 4.",
+  "work.i8": "How far is it from baseline to baseline?",
+  "work.i8.why": "110 percent of 40 is 44. The extra room alone would be 4.",
+  "work.i9": "How far is it from baseline to baseline?",
+  "work.i9.why": "150 percent of 12 is 18. The extra room alone would be 6.",
+  "work.i10": "How far is it from baseline to baseline?",
+  "work.i10.why": "120 percent of 30 is 36. The extra room alone would be 6.",
+  "work.i11": "How far is it from baseline to baseline?",
+  "work.i11.why": "125 percent of 24 is 30. The extra room alone would be 6.",
+  "work.i12": "What is the leading in percent of the type size?",
+  "work.i12.why": "24 ÷ 16 = 1.5, and that is 150 percent.",
+  "work.i13": "What is the leading in percent of the type size?",
+  "work.i13.why": "24 ÷ 20 = 1.2, and that is 120 percent.",
+  "work.i14": "What is the leading in percent of the type size?",
+  "work.i14.why": "14 ÷ 10 = 1.4, and that is 140 percent.",
+  "work.i15": "What is the leading in percent of the type size?",
+  "work.i15.why": "44 ÷ 40 = 1.1, and that is 110 percent.",
+  "work.i16": "About how many lines fit?",
+  "work.i16.why": "Each line takes up 24 px, not 16 and not 8. 240 ÷ 24 = 10.",
+  "work.i17": "About how many lines fit?",
+  "work.i17.why": "Each line takes up 20 px, not 14 and not 6. 360 ÷ 20 = 18.",
+  "work.i18": "About how many lines fit?",
+  "work.i18.why": "Each line takes up 25 px, not 18 and not 7. 300 ÷ 25 = 12.",
+  "work.i19": "About how many lines fit?",
+  "work.i19.why": "Each line takes up 30 px, not 20 and not 10. 420 ÷ 30 = 14.",
+  "work.i20": "About how many lines fit?",
+  "work.i20.why": "Each line takes up 15 px, not 10 and not 5. 180 ÷ 15 = 12.",
+  "work.i21": "What will you see?",
+  "work.i21.why": "The baselines are only 8 px apart, but the letters need 16. Whoever set this took leading for the gap.",
+  "work.i22": "Where does the browser put the extra 8 px?",
+  "work.i22.why": "Web pages split the extra room into two halves.",
+  "work.i23": "What happens to a title of two lines?",
+  "work.i23.why": "Baselines 16.5 px apart are too close for letters of 30 px. A bare number such as 1.1 would grow with the title.",
+  "work.i24": "What is the line height of the title?",
+  "work.i24.why": "A bare number multiplies the size of each part: 40 × 1.5 = 60.",
+  "work.i25": "What do designers usually try?",
+  "work.i25.why": "The extra room is 30 px here. Large type often gets 100 to 120 percent.",
+  "work.i26": "What are two sensible repairs?",
+  "work.i26.why": "The eye has a long way back to the next line. Room or a shorter way can help.",
+  "work.i27": "Why can that work?",
+  "work.i27.why": "With about 30 characters a line, the next line is easy to find. Narrow columns have more lines, not fewer.",
+  "work.i28": "What is the trouble with this sentence?",
+  "work.i28.why": "It is a rule of thumb. Line length, typeface and readers all matter, and the strict web level starts at 150.",
+  "work.i29": "What may you say after this?",
+  "work.i29.why": "A small study speaks for its readers. It neither proves nor breaks a rule for everyone.",
+  "work.i30": "Where does it come from?",
+  "work.i30.why": "Printers with metal type put thin strips of the metal lead between the rows.",
+  "work.i31": "Which one looks more crowded?",
+  "work.i31.why": "Tall small letters fill more of the strip. Types like A often get more leading.",
+  "work.i32": "Did she measure the leading?",
+  "work.i32.why": "Leading goes from baseline to baseline. She measured the white strip between tall letters and the line above.",
+  "work.i33": "How many sheets does the text need now?",
+  "work.i33.why": "30 lines × 20 = 600 px for one sheet. 30 × 30 = 900, and 900 ÷ 600 = 1.5.",
+  "work.i34": "What does its leading do inside the caption?",
+  "work.i34.why": "Leading works between lines. With one line there is no next baseline in the caption.",
+  "tall": "The type size stays the same. What happens to the height of the text?",
+  "tall.u": "Lines times leading is more than before.",
+  "tall.d": "Lines times leading is less than before.",
+  "tall.e": "Lines times leading is the same as before.",
+  "tall.w1": "Before: 18 lines × 30 = 540 px. After: 24 lines × 24 = 576 px.",
+  "tall.w2": "Before: 15 lines × 24 = 360 px. After: 20 lines × 20 = 400 px.",
+  "tall.w3": "Before: 40 lines × 16 = 640 px. After: 24 lines × 30 = 720 px.",
+  "tall.w4": "Before: 12 lines × 20 = 240 px. After: 10 lines × 27 = 270 px.",
+  "tall.w5": "Before: 15 lines × 27 = 405 px. After: 40 lines × 20 = 800 px.",
+  "tall.w6": "Before: 10 lines × 24 = 240 px. After: 20 lines × 18 = 360 px.",
+  "tall.w7": "Before: 20 lines × 30 = 600 px. After: 40 lines × 27 = 1080 px.",
+  "tall.w8": "Before: 16 lines × 20 = 320 px. After: 16 lines × 30 = 480 px.",
+  "tall.w9": "Before: 10 lines × 16 = 160 px. After: 18 lines × 16 = 288 px.",
+  "tall.w10": "Before: 9 lines × 18 = 162 px. After: 10 lines × 18 = 180 px.",
+  "tall.w11": "Before: 6 lines × 18 = 108 px. After: 8 lines × 18 = 144 px.",
+  "tall.w12": "Before: 15 lines × 20 = 300 px. After: 24 lines × 20 = 480 px.",
+  "tall.w13": "Before: 9 lines × 18 = 162 px. After: 12 lines × 18 = 216 px.",
+  "tall.w14": "Before: 16 lines × 24 = 384 px. After: 18 lines × 16 = 288 px.",
+  "tall.w15": "Before: 30 lines × 24 = 720 px. After: 15 lines × 27 = 405 px.",
+  "tall.w16": "Before: 9 lines × 30 = 270 px. After: 12 lines × 20 = 240 px.",
+  "tall.w17": "Before: 12 lines × 27 = 324 px. After: 15 lines × 20 = 300 px.",
+  "tall.w18": "Before: 40 lines × 18 = 720 px. After: 15 lines × 27 = 405 px.",
+  "tall.w19": "Before: 9 lines × 30 = 270 px. After: 16 lines × 16 = 256 px.",
+  "tall.w20": "Before: 30 lines × 16 = 480 px. After: 18 lines × 24 = 432 px.",
+  "tall.w21": "Before: 20 lines × 20 = 400 px. After: 15 lines × 20 = 300 px.",
+  "tall.w22": "Before: 16 lines × 20 = 320 px. After: 16 lines × 16 = 256 px.",
+  "tall.w23": "Before: 24 lines × 30 = 720 px. After: 24 lines × 24 = 576 px.",
+  "tall.w24": "Before: 24 lines × 24 = 576 px. After: 24 lines × 16 = 384 px.",
+  "tall.w25": "Before: 12 lines × 20 = 240 px. After: 12 lines × 18 = 216 px.",
+  "tall.w26": "Before: 10 lines × 24 = 240 px. After: 10 lines × 16 = 160 px.",
+  "tall.w27": "Before: 12 lines × 30 = 360 px. After: 15 lines × 24 = 360 px.",
+  "tall.w28": "Before: 30 lines × 16 = 480 px. After: 20 lines × 24 = 480 px.",
+  "tall.w29": "Before: 40 lines × 18 = 720 px. After: 30 lines × 24 = 720 px.",
+  "tall.w30": "Before: 20 lines × 18 = 360 px. After: 15 lines × 24 = 360 px.",
+  "tall.w31": "Before: 15 lines × 20 = 300 px. After: 10 lines × 30 = 300 px.",
+  "tall.w32": "Before: 20 lines × 27 = 540 px. After: 30 lines × 18 = 540 px.",
+  "tall.w33": "Before: 12 lines × 20 = 240 px. After: 8 lines × 30 = 240 px.",
+  "tall.w34": "Before: 40 lines × 18 = 720 px. After: 24 lines × 30 = 720 px.",
+  "tall.w35": "Before: 15 lines × 24 = 360 px. After: 18 lines × 20 = 360 px.",
+  "tall.w36": "Before: 18 lines × 30 = 540 px. After: 30 lines × 18 = 540 px.",
+  "tall.w37": "Before: 20 lines × 18 = 360 px. After: 15 lines × 24 = 360 px.",
+  "tall.w38": "Before: 8 lines × 18 = 144 px. After: 6 lines × 24 = 144 px.",
+  "tall.w39": "Before: 24 lines × 18 = 432 px. After: 18 lines × 24 = 432 px."
+ }
+}

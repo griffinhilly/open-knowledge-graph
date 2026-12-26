@@ -1,0 +1,936 @@
+{
+ "topic": "bookmark-organization-and-retrieval",
+ "learner": "self",
+ "understand": {
+  "why": "a bookmark is a promise to your later self: the name must tell that person what it is and what for",
+  "name": "names beat folders: the browser’s search finds the words of the name; so put into it the words that you will think of",
+  "one": "a good search word fits the wanted one and no other: take the word that sets it apart, or two together",
+  "bar": "what you need daily on the bar, what a project needs in a folder, everything else in few large folders",
+  "rot": "pages move and die: check, save the new address; for what must last note title, maker and date too",
+  "four": "four repairs: name, place, address, or away with it",
+  "no": "some things need no bookmark: what a search finds in five seconds"
+ },
+ "can": {
+  "word": {
+   "claim": "explain",
+   "does": "finds the words that bring up one bookmark only"
+  },
+  "mend": {
+   "claim": "recognize",
+   "does": "says which repair a bookmark needs"
+  },
+  "race": {
+   "claim": "produce",
+   "does": "measures which way back is the shortest"
+  },
+  "term": {
+   "claim": "transfer",
+   "does": "builds a collection that others can use"
+  }
+ },
+ "errors": {
+  "stops-too-early": {
+   "looks": "takes a word that fits several",
+   "suggests": "it does fit the wanted one",
+   "next": "which other names have this word too?"
+  },
+  "asks-for-another": {
+   "looks": "takes a word that leads to another one",
+   "suggests": "may have read across the list",
+   "next": "find the word in the name that you want"
+  },
+  "mixes-two-names": {
+   "looks": "joins words that stand in two different names",
+   "suggests": "all words are on the list",
+   "next": "both words must be in one name"
+  },
+  "overlooks-the-name": {
+   "looks": "does not see that the name says nothing",
+   "suggests": "the page behind it is good",
+   "next": "read only the name: what is it?"
+  },
+  "overlooks-the-place": {
+   "looks": "does not see that it lies in the wrong place",
+   "suggests": "may look at the name only",
+   "next": "where would you look for it first?"
+  },
+  "overlooks-the-address": {
+   "looks": "does not see that it leads somewhere else",
+   "suggests": "name and folder look right",
+   "next": "what opens when you click?"
+  },
+  "keeps-everything": {
+   "looks": "wants to keep what has done its work",
+   "suggests": "one could need it one day",
+   "next": "when did you open it last?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-words-bring-it-up",
+   "can": "word",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "find",
+    "silent": true,
+    "items": [
+     {
+      "id": "i1",
+      "show": "Your bookmarks:\n- Moss Bridge: photos 1911\n- Moss Bridge: bus times\n- Lake Moss: photos\n- Bus times: airport\nYou want: Moss Bridge: photos 1911",
+      "a": "moss 1911",
+      "no": {
+       "moss bridge": "stops-too-early",
+       "1911 lake": "mixes-two-names"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Your bookmarks:\n- Moss Bridge: photos 1911\n- Moss Bridge: bus times\n- Lake Moss: photos\n- Bus times: airport\nYou want: Moss Bridge: bus times",
+      "a": "moss bus",
+      "no": {
+       "bus times": "stops-too-early",
+       "bridge lake": "mixes-two-names"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Your bookmarks:\n- Moss Bridge: photos 1911\n- Moss Bridge: bus times\n- Lake Moss: photos\n- Bus times: airport\nYou want: Lake Moss: photos",
+      "a": "lake",
+      "no": {
+       "moss": "stops-too-early",
+       "lake bus": "mixes-two-names"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Your bookmarks:\n- Moss Bridge: photos 1911\n- Moss Bridge: bus times\n- Lake Moss: photos\n- Bus times: airport\nYou want: Bus times: airport",
+      "a": "bus airport",
+      "no": {
+       "bus times": "stops-too-early",
+       "airport 1911": "mixes-two-names"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Your bookmarks:\n- Pumpkin soup, quick\n- Pumpkin bread\n- Tomato soup, quick\n- Bread without yeast\nYou want: Pumpkin soup, quick",
+      "a": "pumpkin soup",
+      "no": {
+       "soup quick": "stops-too-early",
+       "pumpkin tomato": "mixes-two-names"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Your bookmarks:\n- Pumpkin soup, quick\n- Pumpkin bread\n- Tomato soup, quick\n- Bread without yeast\nYou want: Pumpkin bread",
+      "a": "pumpkin bread",
+      "no": {
+       "pumpkin": "stops-too-early",
+       "bread soup": "mixes-two-names"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Your bookmarks:\n- Pumpkin soup, quick\n- Pumpkin bread\n- Tomato soup, quick\n- Bread without yeast\nYou want: Tomato soup, quick",
+      "a": "tomato soup",
+      "no": {
+       "soup quick": "stops-too-early",
+       "quick bread": "mixes-two-names"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Your bookmarks:\n- Pumpkin soup, quick\n- Pumpkin bread\n- Tomato soup, quick\n- Bread without yeast\nYou want: Bread without yeast",
+      "a": "bread yeast",
+      "no": {
+       "bread": "stops-too-early",
+       "yeast pumpkin": "mixes-two-names"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Your bookmarks:\n- Math: fractions, game\n- Math: fractions, film\n- Music: rhythm game\n- Math: angles, game\nYou want: Math: fractions, game",
+      "a": "fractions game",
+      "no": {
+       "math fractions": "stops-too-early",
+       "math rhythm": "mixes-two-names"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Your bookmarks:\n- Math: fractions, game\n- Math: fractions, film\n- Music: rhythm game\n- Math: angles, game\nYou want: Math: fractions, film",
+      "a": "math film",
+      "no": {
+       "fractions": "stops-too-early",
+       "film game": "mixes-two-names"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Your bookmarks:\n- Math: fractions, game\n- Math: fractions, film\n- Music: rhythm game\n- Math: angles, game\nYou want: Music: rhythm game",
+      "a": "music rhythm",
+      "no": {
+       "game": "stops-too-early",
+       "music fractions": "mixes-two-names"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Your bookmarks:\n- Math: fractions, game\n- Math: fractions, film\n- Music: rhythm game\n- Math: angles, game\nYou want: Math: angles, game",
+      "a": "angles",
+      "no": {
+       "math": "stops-too-early",
+       "game film": "mixes-two-names"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Your bookmarks:\n- Owl calls to listen to\n- Owl drawings\n- Bat calls to listen to\n- Drawings of bats, easy\nYou want: Owl calls to listen to",
+      "a": "owl calls",
+      "no": {
+       "listen": "stops-too-early",
+       "calls bats": "mixes-two-names"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Your bookmarks:\n- Owl calls to listen to\n- Owl drawings\n- Bat calls to listen to\n- Drawings of bats, easy\nYou want: Owl drawings",
+      "a": "owl drawings",
+      "no": {
+       "drawings": "stops-too-early",
+       "drawings listen": "mixes-two-names"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Your bookmarks:\n- Owl calls to listen to\n- Owl drawings\n- Bat calls to listen to\n- Drawings of bats, easy\nYou want: Bat calls to listen to",
+      "a": "bat calls",
+      "no": {
+       "listen": "stops-too-early",
+       "bat owl": "mixes-two-names"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Your bookmarks:\n- Owl calls to listen to\n- Owl drawings\n- Bat calls to listen to\n- Drawings of bats, easy\nYou want: Drawings of bats, easy",
+      "a": "drawings bats",
+      "no": {
+       "drawings": "stops-too-early",
+       "drawings calls": "mixes-two-names"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Your bookmarks:\n- Chess rules, short\n- Chess club, dates\n- Go rules, short\n- Swim club, dates\nYou want: Chess rules, short",
+      "a": "chess rules",
+      "no": {
+       "rules short": "stops-too-early",
+       "rules dates": "mixes-two-names"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Your bookmarks:\n- Chess rules, short\n- Chess club, dates\n- Go rules, short\n- Swim club, dates\nYou want: Chess club, dates",
+      "a": "chess club",
+      "no": {
+       "club dates": "stops-too-early",
+       "club go": "mixes-two-names"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Your bookmarks:\n- Chess rules, short\n- Chess club, dates\n- Go rules, short\n- Swim club, dates\nYou want: Go rules, short",
+      "a": "go rules",
+      "no": {
+       "rules": "stops-too-early",
+       "go chess": "mixes-two-names"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Your bookmarks:\n- Chess rules, short\n- Chess club, dates\n- Go rules, short\n- Swim club, dates\nYou want: Swim club, dates",
+      "a": "swim club",
+      "no": {
+       "club dates": "stops-too-early",
+       "dates rules": "mixes-two-names"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Your bookmarks:\n- History: mill, letters\n- History: mill, map\n- Biology: mill pond, map\n- History: harbor, letters\nYou want: History: mill, letters",
+      "a": "mill letters",
+      "no": {
+       "history mill": "stops-too-early",
+       "letters map": "mixes-two-names"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Your bookmarks:\n- History: mill, letters\n- History: mill, map\n- Biology: mill pond, map\n- History: harbor, letters\nYou want: History: mill, map",
+      "a": "history map",
+      "no": {
+       "history mill": "stops-too-early",
+       "map letters": "mixes-two-names"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Your bookmarks:\n- History: mill, letters\n- History: mill, map\n- Biology: mill pond, map\n- History: harbor, letters\nYou want: Biology: mill pond, map",
+      "a": "biology mill",
+      "no": {
+       "mill map": "stops-too-early",
+       "biology history": "mixes-two-names"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Your bookmarks:\n- History: mill, letters\n- History: mill, map\n- Biology: mill pond, map\n- History: harbor, letters\nYou want: History: harbor, letters",
+      "a": "harbor",
+      "no": {
+       "history": "stops-too-early",
+       "harbor map": "mixes-two-names"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Your bookmarks:\n- Bike: flat tire\n- Bike: chain\n- Boat: chain and anchor\n- Swing from an old tire\nYou want: Bike: flat tire",
+      "a": "bike flat",
+      "no": {
+       "bike": "stops-too-early",
+       "bike boat": "mixes-two-names"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Your bookmarks:\n- Bike: flat tire\n- Bike: chain\n- Boat: chain and anchor\n- Swing from an old tire\nYou want: Bike: chain",
+      "a": "bike chain",
+      "no": {
+       "chain": "stops-too-early",
+       "bike anchor": "mixes-two-names"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Your bookmarks:\n- Bike: flat tire\n- Bike: chain\n- Boat: chain and anchor\n- Swing from an old tire\nYou want: Boat: chain and anchor",
+      "a": "boat",
+      "no": {
+       "chain": "stops-too-early",
+       "boat old": "mixes-two-names"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Your bookmarks:\n- Bike: flat tire\n- Bike: chain\n- Boat: chain and anchor\n- Swing from an old tire\nYou want: Swing from an old tire",
+      "a": "swing old",
+      "no": {
+       "tire": "stops-too-early",
+       "old chain": "mixes-two-names"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Your bookmarks:\n- Spanish: verbs, table\n- Spanish: songs\n- French: verbs, table\n- French: songs\nYou want: Spanish: verbs, table",
+      "a": "spanish verbs",
+      "no": {
+       "verbs table": "stops-too-early",
+       "spanish french": "mixes-two-names"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Your bookmarks:\n- Spanish: verbs, table\n- Spanish: songs\n- French: verbs, table\n- French: songs\nYou want: Spanish: songs",
+      "a": "spanish songs",
+      "no": {
+       "spanish": "stops-too-early",
+       "songs table": "mixes-two-names"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Your bookmarks:\n- Spanish: verbs, table\n- Spanish: songs\n- French: verbs, table\n- French: songs\nYou want: French: verbs, table",
+      "a": "french verbs",
+      "no": {
+       "verbs table": "stops-too-early",
+       "table songs": "mixes-two-names"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Your bookmarks:\n- Spanish: verbs, table\n- Spanish: songs\n- French: verbs, table\n- French: songs\nYou want: French: songs",
+      "a": "french songs",
+      "no": {
+       "french": "stops-too-early",
+       "french spanish": "mixes-two-names"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "four-repairs",
+   "can": "mend",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "fix",
+    "silent": true,
+    "groups": {
+     "na": "a better name",
+     "mo": "another place",
+     "ad": "look for the right address",
+     "de": "delete it"
+    },
+    "items": [
+     {
+      "t": "Name: “Home”. It leads to the timetable of the lake bus. Folder: Trips.",
+      "g": "na",
+      "e": {
+       "mo": "overlooks-the-name",
+       "ad": "overlooks-the-name",
+       "de": "overlooks-the-name"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Name: “Untitled (3)”. It works and leads to a good film on knots. Folder: Knots.",
+      "g": "na",
+      "e": {
+       "mo": "overlooks-the-name",
+       "ad": "overlooks-the-name",
+       "de": "overlooks-the-name"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Name: “Welcome to our wonderful website, news, tips and more”. It leads to bread recipes. Folder: Recipes.",
+      "g": "na",
+      "e": {
+       "mo": "overlooks-the-name",
+       "ad": "overlooks-the-name",
+       "de": "overlooks-the-name"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Name: “good!!!”. It works and leads to a page on fractions. Folder: Math.",
+      "g": "na",
+      "e": {
+       "mo": "overlooks-the-name",
+       "ad": "overlooks-the-name",
+       "de": "overlooks-the-name"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Three bookmarks in the folder Birds are all called “Birds”. They lead to three good pages.",
+      "g": "na",
+      "e": {
+       "mo": "overlooks-the-name",
+       "ad": "overlooks-the-name",
+       "de": "overlooks-the-name"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Name: “X7-page-2”. It works and leads to the score of a song that you play. Folder: Music.",
+      "g": "na",
+      "e": {
+       "mo": "overlooks-the-name",
+       "ad": "overlooks-the-name",
+       "de": "overlooks-the-name"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Name: “For Thursday”. It leads to the rules of the science fair. Folder: School.",
+      "g": "na",
+      "e": {
+       "mo": "overlooks-the-name",
+       "ad": "overlooks-the-name",
+       "de": "overlooks-the-name"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Name: “Log in”. It leads to the school’s library list. Folder: School.",
+      "g": "na",
+      "e": {
+       "mo": "overlooks-the-name",
+       "ad": "overlooks-the-name",
+       "de": "overlooks-the-name"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Name: “Flat tire, six steps”. It works. Folder: Cooking.",
+      "g": "mo",
+      "e": {
+       "na": "overlooks-the-place",
+       "ad": "overlooks-the-place",
+       "de": "overlooks-the-place"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Name: “Bus times, line 7”. You open it each morning. It lies three folders deep.",
+      "g": "mo",
+      "e": {
+       "na": "overlooks-the-place",
+       "ad": "overlooks-the-place",
+       "de": "overlooks-the-place"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Name: “Pumpkin soup, quick”. It lies loose among 80 others.",
+      "g": "mo",
+      "e": {
+       "na": "overlooks-the-place",
+       "ad": "overlooks-the-place",
+       "de": "overlooks-the-place"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Name: “Fair 2024, plan”. It works, and you want to keep it as a memory. It is on the bar.",
+      "g": "mo",
+      "e": {
+       "na": "overlooks-the-place",
+       "ad": "overlooks-the-place",
+       "de": "overlooks-the-place"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Name: “Spanish verbs, table”. You use it for class. Folder: Holidays in Spain.",
+      "g": "mo",
+      "e": {
+       "na": "overlooks-the-place",
+       "ad": "overlooks-the-place",
+       "de": "overlooks-the-place"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Name: “Piano: first steps”. It works. Folder: “New”, with 140 others.",
+      "g": "mo",
+      "e": {
+       "na": "overlooks-the-place",
+       "ad": "overlooks-the-place",
+       "de": "overlooks-the-place"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Name: “Gift ideas for Mom”. It is on the bar of the family computer.",
+      "g": "mo",
+      "e": {
+       "na": "overlooks-the-place",
+       "ad": "overlooks-the-place",
+       "de": "overlooks-the-place"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Name: “Bee dance, film”. It works, and you want it for the biology talk. Folder: Films.",
+      "g": "mo",
+      "e": {
+       "na": "overlooks-the-place",
+       "ad": "overlooks-the-place",
+       "de": "overlooks-the-place"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Name: “Lake Moss, water level”. The page says: “Not found”. Folder: Lake.",
+      "g": "ad",
+      "e": {
+       "na": "overlooks-the-address",
+       "mo": "overlooks-the-address",
+       "de": "overlooks-the-address"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Name: “Chess club, dates”. It leads to a shop for shoes. Folder: Clubs.",
+      "g": "ad",
+      "e": {
+       "na": "overlooks-the-address",
+       "mo": "overlooks-the-address",
+       "de": "overlooks-the-address"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Name: “School lunch, menu”. It leads to the menu of last year. Folder: School.",
+      "g": "ad",
+      "e": {
+       "na": "overlooks-the-address",
+       "mo": "overlooks-the-address",
+       "de": "overlooks-the-address"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Name: “Knots, all 40”. A note says: “We have moved.” Folder: Knots.",
+      "g": "ad",
+      "e": {
+       "na": "overlooks-the-address",
+       "mo": "overlooks-the-address",
+       "de": "overlooks-the-address"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Name: “Bird calls, list”. It opens the list of bird names, not the one of calls. Folder: Birds.",
+      "g": "ad",
+      "e": {
+       "na": "overlooks-the-address",
+       "mo": "overlooks-the-address",
+       "de": "overlooks-the-address"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Name: “Town map”. It leads to the front page of the town, no longer to the map. Folder: Town.",
+      "g": "ad",
+      "e": {
+       "na": "overlooks-the-address",
+       "mo": "overlooks-the-address",
+       "de": "overlooks-the-address"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Name: “Lamp poem, full text”. It opens only page 9 of a long text. Folder: Poems.",
+      "g": "ad",
+      "e": {
+       "na": "overlooks-the-address",
+       "mo": "overlooks-the-address",
+       "de": "overlooks-the-address"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Name: “Volcano, twelve drawings”. The server does not answer for a week. Folder: Science.",
+      "g": "ad",
+      "e": {
+       "na": "overlooks-the-address",
+       "mo": "overlooks-the-address",
+       "de": "overlooks-the-address"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Name: “Concert, June 4, 2023, tickets”. It is over, and you do not collect tickets. Folder: Music.",
+      "g": "de",
+      "e": {
+       "na": "keeps-everything",
+       "mo": "keeps-everything",
+       "ad": "keeps-everything"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Name: “Bread without yeast”. The same page is saved twice in the folder Recipes, both under this name.",
+      "g": "de",
+      "e": {
+       "na": "keeps-everything",
+       "mo": "keeps-everything",
+       "ad": "keeps-everything"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Name: “How to tie a tie”. It works, and you can do it in your sleep. Folder: How to.",
+      "g": "de",
+      "e": {
+       "na": "keeps-everything",
+       "mo": "keeps-everything",
+       "ad": "keeps-everything"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Name: “Search engine”. The browser searches from the address line anyway. Folder: Tools.",
+      "g": "de",
+      "e": {
+       "na": "keeps-everything",
+       "mo": "keeps-everything",
+       "ad": "keeps-everything"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Name: “Volcano, ten facts”. It works, but you have a better page and never open this one. Folder: Science.",
+      "g": "de",
+      "e": {
+       "na": "keeps-everything",
+       "mo": "keeps-everything",
+       "ad": "keeps-everything"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Name: “Vote for our class poster, until May 5”. It is June. Folder: School.",
+      "g": "de",
+      "e": {
+       "na": "keeps-everything",
+       "mo": "keeps-everything",
+       "ad": "keeps-everything"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Name: “Game, level 3, help”. You stopped playing it two years ago. Folder: Games.",
+      "g": "de",
+      "e": {
+       "na": "keeps-everything",
+       "mo": "keeps-everything",
+       "ad": "keeps-everything"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Name: “Shoes, size 5, blue”. You wear size 8 now. Folder: Wishes.",
+      "g": "de",
+      "e": {
+       "na": "keeps-everything",
+       "mo": "keeps-everything",
+       "ad": "keeps-everything"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "race-back-to-the-page",
+   "can": "race",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "the bus times that you look at every morning",
+      "g": "the bar: one click"
+     },
+     {
+      "p": "a page on the mill of 1820 that you found in the fall and need now",
+      "g": "the search in the bookmarks, if the name has “mill”; the folder, if you know it still"
+     },
+     {
+      "p": "the meaning of a word",
+      "g": "a new search; no bookmark is needed"
+     },
+     {
+      "p": "one of nine pages for a talk that you give in three weeks",
+      "g": "a folder for the talk, opened in one go"
+     }
+    ]
+   },
+   "materials": "paper, a pencil and a watch; a browser with bookmarks if you have one, or slips of paper",
+   "setup": "you want to get back to: {p}",
+   "ask": "four ways: bar, folder, search in the bookmarks, new search | guess the order from quickest to slowest | count for each way the steps: every click and every word is one; or try it and take the time, three times each | was your guess right? one likely winner: {g} | what changes if you have 20 bookmarks, and what if you have 900? | write a rule for yourself: what goes on the bar, what into a folder, what gets only a good name, what needs nothing",
+   "watch": [
+    {
+     "see": "the folder is always slowest",
+     "means": "perhaps it lies too deep",
+     "next": "how many levels? two are mostly enough"
+    },
+    {
+     "see": "the search finds nothing",
+     "means": "the name lacks the word you thought of",
+     "next": "put this word into the name now"
+    },
+    {
+     "see": "times differ a lot",
+     "means": "the first try is practice",
+     "next": "take the middle one of the three"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-shared-shelf",
+   "can": "term",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "four people collect pages on the harbor of 1900",
+      "c": "topic, kind, who found it: ships, photo, Kim",
+      "x": "“Harbor Museum – Collection – Item 2291”"
+     },
+     {
+      "t": "a cooking club collects recipes for a year",
+      "c": "dish, time, without: soup, 20 min, no nuts",
+      "x": "“The BEST soup ever you must try!!!”"
+     },
+     {
+      "t": "a class collects exercises for a language",
+      "c": "topic, level, kind: verbs, 2, game",
+      "x": "“Page 1 of 3”"
+     },
+     {
+      "t": "a band collects scores and films",
+      "c": "song, instrument, kind: Goat Song, drums, film",
+      "x": "“watch?v=8841”"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the job: {t} | a scheme for names: {c} | a name as the page gave it: {x}",
+   "ask": "mend the given name with the scheme; invent what is missing | write six more names, among them two that are nearly alike | with a partner, or a day later: read one wish aloud and find the name; count the wrong tries | improve the scheme: which part never helped, which one is missing? | write three lines for a new member: how we name, where we put it, who throws out | add one sentence on each page that must last: title, who made it, day of your visit",
+   "watch": [
+    {
+     "see": "names have become too long",
+     "means": "only the first words can be seen",
+     "next": "put the word that sets it apart in front"
+    },
+    {
+     "see": "each one names differently",
+     "means": "the scheme leaves too much open",
+     "next": "fix the order and the words for “kind”"
+    },
+    {
+     "see": "nobody throws anything out",
+     "means": "then the shelf fills up",
+     "next": "name a day and a person"
+    }
+   ],
+   "safety": "share only pages that all may see; no logins"
+  }
+ ],
+ "left_out": {
+  "tree of folders": "organizing-files-into-folders",
+  "keeping sources for a report": "only the last step of a-shared-shelf",
+  "a certain browser’s buttons": "left out: they change",
+  "find the error": "the game four-repairs"
+ },
+ "sources": [
+  "https://support.google.com/chrome/answer/188842 (folders, bar, search with @bookmarks, sorting)",
+  "which words bring up which names: worked out by script",
+  "all bookmarks and pages are invented"
+ ],
+ "lines": {
+  "find.i1": "you type words into the search field of your bookmarks. it shows every name that has them all. which words bring up only the one you want?",
+  "find.i1.why": "“moss 1911” fits one name only. “moss bridge” brings up 2, and no name has both words of “1911 lake”.",
+  "find.i2": "you type words into the search field of your bookmarks. it shows every name that has them all. which words bring up only the one you want?",
+  "find.i2.why": "“moss bus” fits one name only. “bus times” brings up 2, and no name has both words of “bridge lake”.",
+  "find.i3": "you type words into the search field of your bookmarks. it shows every name that has them all. which words bring up only the one you want?",
+  "find.i3.why": "“lake” fits one name only. “moss” brings up 3, and no name has both words of “lake bus”.",
+  "find.i4": "you type words into the search field of your bookmarks. it shows every name that has them all. which words bring up only the one you want?",
+  "find.i4.why": "“bus airport” fits one name only. “bus times” brings up 2, and no name has both words of “airport 1911”.",
+  "find.i5": "you type words into the search field of your bookmarks. it shows every name that has them all. which words bring up only the one you want?",
+  "find.i5.why": "“pumpkin soup” fits one name only. “soup quick” brings up 2, and no name has both words of “pumpkin tomato”.",
+  "find.i6": "you type words into the search field of your bookmarks. it shows every name that has them all. which words bring up only the one you want?",
+  "find.i6.why": "“pumpkin bread” fits one name only. “pumpkin” brings up 2, and no name has both words of “bread soup”.",
+  "find.i7": "you type words into the search field of your bookmarks. it shows every name that has them all. which words bring up only the one you want?",
+  "find.i7.why": "“tomato soup” fits one name only. “soup quick” brings up 2, and no name has both words of “quick bread”.",
+  "find.i8": "you type words into the search field of your bookmarks. it shows every name that has them all. which words bring up only the one you want?",
+  "find.i8.why": "“bread yeast” fits one name only. “bread” brings up 2, and no name has both words of “yeast pumpkin”.",
+  "find.i9": "you type words into the search field of your bookmarks. it shows every name that has them all. which words bring up only the one you want?",
+  "find.i9.why": "“fractions game” fits one name only. “math fractions” brings up 2, and no name has both words of “math rhythm”.",
+  "find.i10": "you type words into the search field of your bookmarks. it shows every name that has them all. which words bring up only the one you want?",
+  "find.i10.why": "“math film” fits one name only. “fractions” brings up 2, and no name has both words of “film game”.",
+  "find.i11": "you type words into the search field of your bookmarks. it shows every name that has them all. which words bring up only the one you want?",
+  "find.i11.why": "“music rhythm” fits one name only. “game” brings up 3, and no name has both words of “music fractions”.",
+  "find.i12": "you type words into the search field of your bookmarks. it shows every name that has them all. which words bring up only the one you want?",
+  "find.i12.why": "“angles” fits one name only. “math” brings up 3, and no name has both words of “game film”.",
+  "find.i13": "you type words into the search field of your bookmarks. it shows every name that has them all. which words bring up only the one you want?",
+  "find.i13.why": "“owl calls” fits one name only. “listen” brings up 2, and no name has both words of “calls bats”.",
+  "find.i14": "you type words into the search field of your bookmarks. it shows every name that has them all. which words bring up only the one you want?",
+  "find.i14.why": "“owl drawings” fits one name only. “drawings” brings up 2, and no name has both words of “drawings listen”.",
+  "find.i15": "you type words into the search field of your bookmarks. it shows every name that has them all. which words bring up only the one you want?",
+  "find.i15.why": "“bat calls” fits one name only. “listen” brings up 2, and no name has both words of “bat owl”.",
+  "find.i16": "you type words into the search field of your bookmarks. it shows every name that has them all. which words bring up only the one you want?",
+  "find.i16.why": "“drawings bats” fits one name only. “drawings” brings up 2, and no name has both words of “drawings calls”.",
+  "find.i17": "you type words into the search field of your bookmarks. it shows every name that has them all. which words bring up only the one you want?",
+  "find.i17.why": "“chess rules” fits one name only. “rules short” brings up 2, and no name has both words of “rules dates”.",
+  "find.i18": "you type words into the search field of your bookmarks. it shows every name that has them all. which words bring up only the one you want?",
+  "find.i18.why": "“chess club” fits one name only. “club dates” brings up 2, and no name has both words of “club go”.",
+  "find.i19": "you type words into the search field of your bookmarks. it shows every name that has them all. which words bring up only the one you want?",
+  "find.i19.why": "“go rules” fits one name only. “rules” brings up 2, and no name has both words of “go chess”.",
+  "find.i20": "you type words into the search field of your bookmarks. it shows every name that has them all. which words bring up only the one you want?",
+  "find.i20.why": "“swim club” fits one name only. “club dates” brings up 2, and no name has both words of “dates rules”.",
+  "find.i21": "you type words into the search field of your bookmarks. it shows every name that has them all. which words bring up only the one you want?",
+  "find.i21.why": "“mill letters” fits one name only. “history mill” brings up 2, and no name has both words of “letters map”.",
+  "find.i22": "you type words into the search field of your bookmarks. it shows every name that has them all. which words bring up only the one you want?",
+  "find.i22.why": "“history map” fits one name only. “history mill” brings up 2, and no name has both words of “map letters”.",
+  "find.i23": "you type words into the search field of your bookmarks. it shows every name that has them all. which words bring up only the one you want?",
+  "find.i23.why": "“biology mill” fits one name only. “mill map” brings up 2, and no name has both words of “biology history”.",
+  "find.i24": "you type words into the search field of your bookmarks. it shows every name that has them all. which words bring up only the one you want?",
+  "find.i24.why": "“harbor” fits one name only. “history” brings up 3, and no name has both words of “harbor map”.",
+  "find.i25": "you type words into the search field of your bookmarks. it shows every name that has them all. which words bring up only the one you want?",
+  "find.i25.why": "“bike flat” fits one name only. “bike” brings up 2, and no name has both words of “bike boat”.",
+  "find.i26": "you type words into the search field of your bookmarks. it shows every name that has them all. which words bring up only the one you want?",
+  "find.i26.why": "“bike chain” fits one name only. “chain” brings up 2, and no name has both words of “bike anchor”.",
+  "find.i27": "you type words into the search field of your bookmarks. it shows every name that has them all. which words bring up only the one you want?",
+  "find.i27.why": "“boat” fits one name only. “chain” brings up 2, and no name has both words of “boat old”.",
+  "find.i28": "you type words into the search field of your bookmarks. it shows every name that has them all. which words bring up only the one you want?",
+  "find.i28.why": "“swing old” fits one name only. “tire” brings up 2, and no name has both words of “old chain”.",
+  "find.i29": "you type words into the search field of your bookmarks. it shows every name that has them all. which words bring up only the one you want?",
+  "find.i29.why": "“spanish verbs” fits one name only. “verbs table” brings up 2, and no name has both words of “spanish french”.",
+  "find.i30": "you type words into the search field of your bookmarks. it shows every name that has them all. which words bring up only the one you want?",
+  "find.i30.why": "“spanish songs” fits one name only. “spanish” brings up 2, and no name has both words of “songs table”.",
+  "find.i31": "you type words into the search field of your bookmarks. it shows every name that has them all. which words bring up only the one you want?",
+  "find.i31.why": "“french verbs” fits one name only. “verbs table” brings up 2, and no name has both words of “table songs”.",
+  "find.i32": "you type words into the search field of your bookmarks. it shows every name that has them all. which words bring up only the one you want?",
+  "find.i32.why": "“french songs” fits one name only. “french” brings up 2, and no name has both words of “french spanish”.",
+  "fix": "which repair does this one need most?",
+  "fix.na": "page and place are fine, the name says nothing",
+  "fix.mo": "name and page are fine, it lies wrong",
+  "fix.ad": "name and place are fine, the wrong page or none opens",
+  "fix.de": "it has done its work",
+  "fix.r1": "It works and it lies well. Only the name says nothing.",
+  "fix.r2": "The page gave this name. Give it a better one.",
+  "fix.r3": "So long, and the word “bread” is missing.",
+  "fix.r4": "Good for what? In May nobody will know.",
+  "fix.r5": "They differ, but you cannot see how.",
+  "fix.r6": "Name the song.",
+  "fix.r7": "Thursday is long gone, and the rules are still of use.",
+  "fix.r8": "Half of all pages could be called that.",
+  "fix.r9": "The name is clear. It has landed in the wrong folder.",
+  "fix.r10": "What one needs daily belongs on the bar.",
+  "fix.r11": "There is a folder Recipes, and it is not in it.",
+  "fix.r12": "It is no longer needed daily. An archive is the place for it.",
+  "fix.r13": "It has to do with Spanish but is wanted at school.",
+  "fix.r14": "“New” was only the hall. Now it needs a room.",
+  "fix.r15": "Mom sits there too. Put it where she does not look.",
+  "fix.r16": "You will look for it under the talk.",
+  "fix.r17": "Look for the new address before you give it up.",
+  "fix.r18": "Somebody else has the address now. The club may have a new one.",
+  "fix.r19": "The page exists. This year’s one has its own address.",
+  "fix.r20": "Follow the move and save the new place.",
+  "fix.r21": "The list of calls has an address of its own.",
+  "fix.r22": "The map must be somewhere. Find it and save it anew.",
+  "fix.r23": "The poem begins on page 1. Save that one.",
+  "fix.r24": "Perhaps it comes back, perhaps the drawings now lie elsewhere.",
+  "fix.r25": "There is nothing left to do with it.",
+  "fix.r26": "One of the two is enough.",
+  "fix.r27": "The page has done its work.",
+  "fix.r28": "It saves you no step.",
+  "fix.r29": "What one never opens hides what one needs.",
+  "fix.r30": "The vote is closed.",
+  "fix.r31": "If you ever return, you will find such help again in a minute.",
+  "fix.r32": "It no longer fits, like the shoes."
+ }
+}

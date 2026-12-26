@@ -1,0 +1,194 @@
+{
+ "title": "Value thumbnail sketches",
+ "intro": "You are learning to plan light and dark in a tiny sketch of a few flat tones. The large picture then keeps the same order of tones.",
+ "errors": {
+  "draws-details": {
+   "means": "You may be putting small things into the thumbnail.",
+   "next": "Ask: could you see it from across the room?"
+  },
+  "spreads-all-tones-evenly": {
+   "means": "You may be giving each tone the same share, or using only middle grays.",
+   "next": "Ask which tone should win."
+  },
+  "mixes-up-tone-and-place": {
+   "means": "You may be moving a shape when its gray is wrong, or the other way round.",
+   "next": "Ask: is it in the wrong place, or does it have the wrong gray?"
+  },
+  "miscounts": {
+   "means": "Your number of ways or your share may not fit.",
+   "next": "Write a list, in order."
+  },
+  "takes-one-plan-for-the-rule": {
+   "means": "You may be calling one plan right for all aims.",
+   "next": "Name the aim first."
+  },
+  "thinks-it-is-too-small": {
+   "means": "You may be leaving out something that three grays and a few shapes can show.",
+   "next": "Ask: would a stamp-sized plan look different after this change?"
+  }
+ },
+ "tasks": {
+  "can-the-tone-plan-tell": {
+   "title": "What a tone plan shows",
+   "about": "This checks that you know what a value thumbnail can settle."
+  },
+  "mend-the-tone-plan": {
+   "title": "Mend the tone plan",
+   "about": "This checks that you can find what is wrong with a tone plan and count plans."
+  },
+  "six-plans-from-one": {
+   "title": "Six plans from one drawing",
+   "materials": "Pencil, ruler, paper.",
+   "setup": "Rule six frames, 6 cm wide and 4 cm high. In each, draw the same three shapes with a few lines: {s}.",
+   "say": "1. Write down all six ways to give light, middle and dark to the three shapes. Use an order that shows none is missing.\n2. Fill the frames with flat tones, one minute each, with no details.\n3. Hold the sheet at arm’s length. Below each frame, write what you see first.\n4. Choose the best one for a quiet picture and the best one for an exciting one.\n5. Give a reason for each, with the words light, dark and contrast.\n6. Check: did you list all six, none twice?",
+   "watch": [
+    {
+     "see": "If one way is there twice:",
+     "means": "The list had no order.",
+     "next": "Begin with the first shape light, then list the two ways for the rest."
+    },
+    {
+     "see": "If middle and dark look alike:",
+     "means": "The tones lie too close.",
+     "next": "Press harder for the dark."
+    },
+    {
+     "see": "If you drew windows and leaves:",
+     "means": "The frame has turned into a picture.",
+     "next": "Cover them with the flat tone."
+    },
+    {
+     "see": "If no plan pleases you:",
+     "means": "The shapes may be the trouble.",
+     "next": "Move one shape and try two plans again."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade."
+  },
+  "across-the-room": {
+   "title": "Across the room",
+   "materials": "Pencil, paper, tape, a timer.",
+   "setup": "Your subject is {b}. The main thing is {m}.",
+   "say": "1. Make three plans in three tones, two minutes each. Make them very different: one mostly light, one mostly dark, one mostly middle.\n2. Tape them to a wall. Go five big steps back.\n3. Look for one second at each. Can you find {m} at once?\n4. Alone, look again after ten minutes, or upside down. With a partner, ask what they see first.\n5. Mend the best plan in one place.\n6. Draw it four times as wide. Keep the order of the tones.\n7. Test the large drawing from the same wall, now from farther away.",
+   "watch": [
+    {
+     "see": "If the main thing cannot be found:",
+     "means": "Its tone is too near the tone behind it.",
+     "next": "Change the tone behind it."
+    },
+    {
+     "see": "If something else is seen first:",
+     "means": "It has the stronger contrast.",
+     "next": "Make it quieter."
+    },
+    {
+     "see": "If the large drawing works less well than the plan:",
+     "means": "The tones slid toward the middle.",
+     "next": "Compare the two, then darken or lighten."
+    },
+    {
+     "see": "If all three are mostly middle:",
+     "means": "You were careful.",
+     "next": "Press harder, and leave more paper white."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade.\nTape at a height you reach with both feet on the floor. Clear the way behind you before you step back."
+  }
+ },
+ "lines": {
+  "note": "You have a frame as large as a big stamp, with outlines of a few shapes and three flat grays. What is this remark about? Tap one. Then tap the check mark.",
+  "note.v": "You mend it by changing a gray.",
+  "note.p": "You mend it by moving or resizing a shape.",
+  "note.x": "It waits for the large picture or for another kind of study.",
+  "note.w1": "Both have the same gray.",
+  "note.w2": "The grays are too alike.",
+  "note.w3": "The strongest contrast lies in the corner.",
+  "note.w4": "Grays are being given out.",
+  "note.w5": "This is the share of one tone.",
+  "note.w6": "A stronger contrast is needed.",
+  "note.w7": "The gray of the road changes.",
+  "note.w8": "Light and dark are swapped, the shapes stay.",
+  "note.w9": "Two darks become one.",
+  "note.w10": "The lightest tone is saved for one place.",
+  "note.w11": "A line has to move.",
+  "note.w12": "It needs another place.",
+  "note.w13": "Its size is the trouble.",
+  "note.w14": "A shape moves.",
+  "note.w15": "Move one, so that they overlap or stand apart.",
+  "note.w16": "The form of the frame changes.",
+  "note.w17": "Its direction has to change.",
+  "note.w18": "The frame should be cut closer.",
+  "note.w19": "The size changes.",
+  "note.w20": "The spacing can change.",
+  "note.w21": "Lashes are far too small here.",
+  "note.w22": "Surface does not show at this size.",
+  "note.w23": "There are only grays.",
+  "note.w24": "A button would be a dot.",
+  "note.w25": "Fingers are too small here.",
+  "note.w26": "Panes are details.",
+  "note.w27": "Texture belongs in the large picture.",
+  "note.w28": "Nobody can read them at this size.",
+  "note.w29": "The plan has no color.",
+  "note.w30": "A head is only a spot here.",
+  "plan.i1": "What do you change in the plan? Tap one. Then tap the check mark.",
+  "plan.i1.why": "A gray lamp stands out from a dark wall.",
+  "plan.i2": "What gives it more order? Tap one. Then tap the check mark.",
+  "plan.i2.why": "If one tone rules, the others can stand out.",
+  "plan.i3": "What is wrong? Tap one. Then tap the check mark.",
+  "plan.i3.why": "Make the corner paler, or the dog stand out more.",
+  "plan.i4": "What has it become? Tap one. Then tap the check mark.",
+  "plan.i4.why": "A plan needs a few flat tones and a few minutes.",
+  "plan.i5": "What was not tried? Tap one. Then tap the check mark.",
+  "plan.i5.why": "The grays were the same in all six.",
+  "plan.i6": "What decides? Tap one. Then tap the check mark.",
+  "plan.i6.why": "Try the light one first for this aim, and say why.",
+  "plan.i7": "What do you answer? Tap one. Then tap the check mark.",
+  "plan.i7.why": "Mostly light with one dark spot can work just as well.",
+  "plan.i8": "What happened to the horse? Tap one. Then tap the check mark.",
+  "plan.i8.why": "The plan worked through contrast. Keep the order of the tones when you enlarge.",
+  "plan.i9": "What could stop you? Tap one. Then tap the check mark.",
+  "plan.i9.why": "A broad tip cannot draw small things.",
+  "plan.i10": "How do you get to three? Tap one. Then tap the check mark.",
+  "plan.i10.why": "Half close your eyes: near tones run together.",
+  "plan.i11": "Is that a mistake? Tap one. Then tap the check mark.",
+  "plan.i11.why": "Fog and snow can do without dark. The question is whether you can find the main thing.",
+  "plan.i12": "How can the cat be seen without a line? Tap one. Then tap the check mark.",
+  "plan.i12.why": "You may choose tones for the picture. A plan is no photo.",
+  "plan.i13": "What do you change? Tap one. Then tap the check mark.",
+  "plan.i13.why": "Tone is fine here. A shape has to move.",
+  "plan.i14": "What is the smallest change that helps? Tap one. Then tap the check mark.",
+  "plan.i14.why": "Fewer strong contrasts at the edge, more at the well.",
+  "plan.i15": "What do you learn? Tap one. Then tap the check mark.",
+  "plan.i15.why": "At a glance only the large shape speaks. Change it.",
+  "plan.i16": "What does the turning test? Tap one. Then tap the check mark.",
+  "plan.i16.why": "Upside down you see tones and shapes, not things.",
+  "plan.i17": "What is the most useful sixth? Tap one. Then tap the check mark.",
+  "plan.i17.why": "It tests something new.",
+  "plan.i18": "What belongs there instead? Tap one. Then tap the check mark.",
+  "plan.i18.why": "A tone plan speaks of light and dark.",
+  "plan.i19": "What does that tell you? Tap one. Then tap the check mark.",
+  "plan.i19.why": "Make the next one very different, for example with light and dark swapped.",
+  "plan.i20": "What must its tone plan have above all? Tap one. Then tap the check mark.",
+  "plan.i20.why": "In a second you can take in one clear shape.",
+  "plan.i21": "Why is the door lost? Tap one. Then tap the check mark.",
+  "plan.i21.why": "The dark was saved for the door. Now it is everywhere.",
+  "plan.i22": "Where do people look first? Tap one. Then tap the check mark.",
+  "plan.i22.why": "The only dark spot has the strongest contrast.",
+  "plan.i23": "What is it good for? Tap one. Then tap the check mark.",
+  "plan.i23.why": "Two tones force a clear choice: which shapes join the dark?",
+  "plan.i24": "How many different plans are there? Tap one. Then tap the check mark.",
+  "plan.i24.why": "Three choices for the sky, two for the house, one for the field: 3 × 2 × 1 = 6.",
+  "plan.i25": "How many plans can you make? Tap one. Then tap the check mark.",
+  "plan.i25.why": "Three choices for the wall, then two for the chair: 3 × 2 = 6.",
+  "plan.i26": "How many plans remain? Tap one. Then tap the check mark.",
+  "plan.i26.why": "There are 2 × 2 × 2 = 8 plans. Take away all black and all white.",
+  "plan.i27": "Which share is light? Tap one. Then tap the check mark.",
+  "plan.i27.why": "16 of 24 is two thirds.",
+  "plan.i28": "Which tone rules, and with what share? Tap one. Then tap the check mark.",
+  "plan.i28.why": "10 of 20 is a half.",
+  "plan.i29": "Where is the strongest contrast? Tap one. Then tap the check mark.",
+  "plan.i29.why": "The differences are 5, 3 and 2.",
+  "plan.i30": "Which two shapes are hardest to tell apart? Tap one. Then tap the check mark.",
+  "plan.i30.why": "They differ by only 1."
+ }
+}

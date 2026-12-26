@@ -1,0 +1,201 @@
+{
+ "title": "The history of music notation",
+ "intro": "You are learning how people have written music down. Each way tells the player some things and leaves others out.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Related systems look alike, so you may know the family but not the difference.",
+   "next": "Ask whether it shows notes or fingers."
+  },
+  "does-not-know-it-yet": {
+   "means": "The name may be new to you.",
+   "next": "Read the list of systems on the page once more."
+  },
+  "mixes-up-what-a-sign-tells": {
+   "means": "A sign for height, length or finger place can look like the others.",
+   "next": "Ask one question of it: how high, how long, or where do my hands go?"
+  },
+  "starts-at-the-end": {
+   "means": "You may have read the question the other way round.",
+   "next": "Put the oldest first. BCE years count down."
+  },
+  "swaps-two-steps": {
+   "means": "You may be sure of the ends but not of the middle.",
+   "next": "Take two of them and ask which came first."
+  },
+  "counts-from-the-wrong-note": {
+   "means": "You may have counted from another key.",
+   "next": "Write the scale of this key and number it, starting at 1."
+  },
+  "misreads-the-length": {
+   "means": "Lines, dashes and dots change length in different ways.",
+   "next": "Start from one beat and change it step by step."
+  },
+  "counts-frets-wrong": {
+   "means": "You may have counted the open string as fret 1.",
+   "next": "Call the open string 0. Fret 1 is one half step up."
+  },
+  "confuses-the-octave-dot": {
+   "means": "A dot often changes length in staff notation, so it can look that way here.",
+   "next": "In number notation, read a dot above as an octave up and below as down."
+  }
+ },
+ "lines": {
+  "sys": "Which way of writing music, or which find, is this? Tap one. Then tap the check mark.",
+  "sys.flip": "What is true of this? Tap one. Then tap the check mark.",
+  "sys.why": "Each system was made for certain players and their needs.",
+  "sys.p1": "Early neumes remind you of a tune you have already heard.",
+  "sys.p2": "Lines fix the height of each note, so singers can learn an unknown song faster.",
+  "sys.p3": "Tablature shows the place of the finger, not the name of the note.",
+  "sys.p4": "In number notation 1 is do, whatever the key.",
+  "sys.p5": "Gong and che are two of the note characters.",
+  "sys.p6": "It describes what the hands do; players must work out the rhythm.",
+  "sys.p7": "One of them, a hymn to Nikkal, is the oldest nearly complete written song.",
+  "sys.p8": "It is the oldest song that survives whole, from the 1st or 2nd century.",
+  "sys.p9": "The signs stand in the Pallava-Grantha script.",
+  "sys.p10": "These syllables name the seven notes in Indian music.",
+  "sys.p11": "It uses the cells of braille writing with other meanings, and Louis Braille began it.",
+  "sys.p12": "It was the first in East Asia to show rhythm as well as pitch.",
+  "sys.p13": "The numbers stand for chords of the key, not for single notes.",
+  "sys.p14": "Music had been printed before, but not in several voices from movable type.",
+  "sys.p15": "Some composers of the 20th and 21st centuries use it.",
+  "sys.p16": "This is a method with its own exact training, not a lack of one.",
+  "tells": "What does this sign tell the player above all? Tap one. Then tap the check mark.",
+  "tells.p": "It answers the question: how high?",
+  "tells.l": "It answers the question: how long?",
+  "tells.f": "It answers the question: what do my hands do?",
+  "tells.w1": "Later neumes were set at different heights to show up and down.",
+  "tells.w2": "The figures are steps of the scale.",
+  "tells.w3": "Here a dot over or under a figure shifts it by an octave; it has nothing to do with length.",
+  "tells.w4": "Two dots below move the note two octaves down.",
+  "tells.w5": "Each character names a note.",
+  "tells.w6": "Pa lies a fifth above Sa.",
+  "tells.w7": "It says which line stands for which note.",
+  "tells.w8": "That is a whole note instead of a quarter note.",
+  "tells.w9": "One flag halves the note.",
+  "tells.w10": "Beside the head it adds half the length.",
+  "tells.w11": "That is a tie: the two become one long note.",
+  "tells.w12": "One line under it halves the note.",
+  "tells.w13": "Each dash adds one beat.",
+  "tells.w14": "0 is a silence there.",
+  "tells.w15": "That is a rest of four beats.",
+  "tells.w16": "The boxes are units of time.",
+  "tells.w17": "The 3 says to press the third fret of that string.",
+  "tells.w18": "0 is the open string, so you press nothing.",
+  "tells.w19": "L.H. means left hand.",
+  "tells.w20": "R and L mean right hand and left hand.",
+  "tells.w21": "The letters are frets here, not note names.",
+  "dates": "Put them in order of time, the oldest at the top. Tap them in order. Then tap the check mark.",
+  "dates.why": "Ugarit is about 1400 BCE, Seikilos 1st or 2nd century, the guqin scroll 7th. Neumes start about the 9th century, Guido about 1025, Venice 1501, Braille 19th century.",
+  "read.i1": "Which note is that? Tap one. Then tap the check mark.",
+  "read.i1.why": "The scale is G A B C D E F♯, so number 2 is A.",
+  "read.i2": "Which note is that? Tap one. Then tap the check mark.",
+  "read.i2.why": "The scale is F G A B♭ C D E, so number 3 is A.",
+  "read.i3": "Which note is that? Tap one. Then tap the check mark.",
+  "read.i3.why": "The scale is D E F♯ G A B C♯, so number 7 is C♯.",
+  "read.i4": "Which note is that? Tap one. Then tap the check mark.",
+  "read.i4.why": "The scale is B♭ C D E♭ F G A, so number 2 is C.",
+  "read.i5": "Which note is that? Tap one. Then tap the check mark.",
+  "read.i5.why": "The scale is C D E F G A B, so number 3 is E.",
+  "read.i6": "Which note is that? Tap one. Then tap the check mark.",
+  "read.i6.why": "The scale is G A B C D E F♯, so number 7 is F♯.",
+  "read.i7": "Which note is that? Tap one. Then tap the check mark.",
+  "read.i7.why": "The scale is D E F♯ G A B C♯, so number 5 is A.",
+  "read.i8": "Which note is that? Tap one. Then tap the check mark.",
+  "read.i8.why": "The scale is F G A B♭ C D E, so number 6 is D.",
+  "read.i9": "Which note is that? Tap one. Then tap the check mark.",
+  "read.i9.why": "The scale is B♭ C D E♭ F G A, so number 3 is D.",
+  "read.i10": "Which note is that? Tap one. Then tap the check mark.",
+  "read.i10.why": "The scale is G A B C D E F♯, so number 4 is C.",
+  "read.i11": "Which note is that? Tap one. Then tap the check mark.",
+  "read.i11.why": "The scale is F G A B♭ C D E, so number 5 is C.",
+  "read.i12": "Which note is that? Tap one. Then tap the check mark.",
+  "read.i12.why": "The scale is D E F♯ G A B C♯, so number 3 is F♯.",
+  "read.i13": "Which note sounds? (fret 1 is one half step up). Tap one. Then tap the check mark.",
+  "read.i13.why": "Count 3 half steps above E: F, F♯/G♭, G.",
+  "read.i14": "Which note sounds? (fret 1 is one half step up). Tap one. Then tap the check mark.",
+  "read.i14.why": "Count 2 half steps above A: A♯/B♭, B.",
+  "read.i15": "Which note sounds? (fret 1 is one half step up). Tap one. Then tap the check mark.",
+  "read.i15.why": "Count 4 half steps above D: D♯/E♭, E, F, F♯/G♭.",
+  "read.i16": "Which note sounds? (fret 1 is one half step up). Tap one. Then tap the check mark.",
+  "read.i16.why": "Count 2 half steps above G: G♯/A♭, A.",
+  "read.i17": "Which note sounds? (fret 1 is one half step up). Tap one. Then tap the check mark.",
+  "read.i17.why": "Count 1 half step above B: C.",
+  "read.i18": "Which note sounds? (fret 1 is one half step up). Tap one. Then tap the check mark.",
+  "read.i18.why": "Count 5 half steps above E: F, F♯/G♭, G, G♯/A♭, A.",
+  "read.i19": "Which note sounds? (fret 1 is one half step up). Tap one. Then tap the check mark.",
+  "read.i19.why": "Count 7 half steps above A: A♯/B♭, B, C, C♯/D♭, D, D♯/E♭, E.",
+  "read.i20": "Which note sounds? (fret 1 is one half step up). Tap one. Then tap the check mark.",
+  "read.i20.why": "Count 5 half steps above D: D♯/E♭, E, F, F♯/G♭, G.",
+  "read.i21": "Which note sounds? (fret 1 is one half step up). Tap one. Then tap the check mark.",
+  "read.i21.why": "Count 5 half steps above G: G♯/A♭, A, A♯/B♭, B, C.",
+  "read.i22": "How long does it last? Tap one. Then tap the check mark.",
+  "read.i22.why": "A plain figure lasts one beat.",
+  "read.i23": "How long does it last? Tap one. Then tap the check mark.",
+  "read.i23.why": "One line under it halves the beat.",
+  "read.i24": "How long does it last? Tap one. Then tap the check mark.",
+  "read.i24.why": "Two lines halve it twice.",
+  "read.i25": "How long does it last? Tap one. Then tap the check mark.",
+  "read.i25.why": "One beat and one more for the dash.",
+  "read.i26": "How long does it last? Tap one. Then tap the check mark.",
+  "read.i26.why": "One beat and three more for the dashes.",
+  "read.i27": "How long does it last? Tap one. Then tap the check mark.",
+  "read.i27.why": "A dot at the side adds half the length.",
+  "read.i28": "How long does it last? Tap one. Then tap the check mark.",
+  "read.i28.why": "One beat and two more.",
+  "read.i29": "How does it differ from the plain figure? Tap one. Then tap the check mark.",
+  "read.i29.why": "A dot above lifts the note by an octave.",
+  "read.i30": "How does it differ from the plain figure? Tap one. Then tap the check mark.",
+  "read.i30.why": "A dot below drops the note by an octave.",
+  "read.i31": "How does it differ from the plain figure? Tap one. Then tap the check mark.",
+  "read.i31.why": "Over a figure the dot is not a staccato sign; it lifts the note by an octave.",
+  "read.i32": "How does it differ from the plain figure? Tap one. Then tap the check mark.",
+  "read.i32.why": "Each dot below is one octave down."
+ },
+ "tasks": {
+  "which-system-is-it": {
+   "title": "Which system is it?",
+   "about": "This checks that you can link a way of writing music with what marks it."
+  },
+  "what-does-the-sign-tell": {
+   "title": "What does the sign tell?",
+   "about": "This checks that you can say whether a sign shows height, length or hands."
+  },
+  "which-came-first": {
+   "title": "Which came first?",
+   "about": "This checks that you can put finds and inventions in order of time."
+  },
+  "read-numbers-and-tabs": {
+   "title": "Read numbers and tabs",
+   "about": "This checks that you can read number notation and guitar tablature."
+  },
+  "invent-your-own-signs": {
+   "title": "Invent your own signs",
+   "materials": "paper, pencil",
+   "setup": "Your job: write down {j}. Use no letters, numbers or notes that you know.",
+   "say": "Make up eight to twelve seconds of it.\nWrite it with your own signs. Show {x}.\nDraw a key that says what each sign means.\nGive sheet and key to a partner with no hints, or put them away and read them tomorrow.\nWhat came back, and what was lost?\nChange one sign so that this part survives.\nWhich real system is yours most like, and what does it leave out on purpose?",
+   "watch": [
+    {
+     "see": "If the reader gets the order but not the speed:",
+     "means": "Your signs may show what, not how long.",
+     "next": "Use distance on the paper for time."
+    },
+    {
+     "see": "If the reader asks what a sign means:",
+     "means": "The key has a gap.",
+     "next": "Add it to the key, not by word of mouth."
+    },
+    {
+     "see": "If you need more than eight signs:",
+     "means": "That is hard to read at speed.",
+     "next": "Combine two signs, one for what and one for how."
+    },
+    {
+     "see": "If something is lost that you never wrote:",
+     "means": "Every system leaves things out, and players learn them by ear.",
+     "next": "Decide whether it must be on paper."
+    }
+   ],
+   "safety": "Use light taps only. Keep the volume so low that you can talk over it; headphones low, or none; sing, do not shout. Nothing loud close to an ear."
+  }
+ }
+}

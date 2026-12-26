@@ -56,7 +56,7 @@ If you get stuck, begin at the end: what leaves the exhaust pipe, and where was 
 - question: "Plants once took this carbon out of the air. Why does it matter when we put it back by burning?"
   type: short-answer
   answer: "It was taken out over millions of years and goes back within a few hundred. Plants and seas cannot take it up as fast, so carbon dioxide in the air rises and the Earth warms."
-  explanation: "Since 1750 its share has risen by about half, from about 280 to about 427 parts in a million in 2026. The gas lets sunlight in and holds heat back."
+  explanation: "Since 1750 its share has risen by about half, from about 280 to about 427 parts in a million in 2025. The gas lets sunlight in and holds heat back."
 
 - question: "When an oil field has been pumped empty, a large cave is left."
   type: true-false
@@ -80,7 +80,7 @@ Worked example: follow the carbon.
 5. Each carbon takes on two oxygens: 12 + 32 = 44 grams of carbon dioxide.
 6. So the gas weighs more than the carbon did, and no atom is lost.
 
-The carbon went down over millions of years and comes up within a few hundred. Carbon dioxide is a greenhouse gas, which holds heat back. Since 1750 it has risen from about 280 to about 427 parts in a million in 2026.
+The carbon went down over millions of years and comes up within a few hundred. Carbon dioxide is a greenhouse gas, which holds heat back. Since 1750 it has risen from about 280 to about 427 parts in a million in 2025.
 
 For the same heat, coal gives off nearly twice as much as natural gas, if no gas leaks. These fuels hold much energy in little space and are easy to store. They give about four fifths of the energy in the world. Reserves are the known stores that pay to take out.
 

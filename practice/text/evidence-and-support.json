@@ -1,0 +1,196 @@
+{
+ "title": "Claim, evidence and the step between",
+ "intro": "You are learning to tell a claim from its evidence, and to say the step that leads from one to the other.",
+ "errors": {
+  "claim-as-evidence": {
+   "means": "You took a claim for evidence. It may be said with confidence.",
+   "next": "Ask whether one could check it by looking or counting."
+  },
+  "claim-as-explanation": {
+   "means": "You took a claim for the explanation, perhaps because it follows the evidence.",
+   "next": "Ask whether it names the step, or is what the step leads to."
+  },
+  "evidence-as-claim": {
+   "means": "You took evidence for a claim, perhaps because it stands first.",
+   "next": "Find the sentence that the others support."
+  },
+  "evidence-as-explanation": {
+   "means": "You took evidence for the explanation, perhaps because it stands in the middle.",
+   "next": "Ask whether it brings a new fact or says what a fact shows."
+  },
+  "explanation-as-claim": {
+   "means": "You took the explanation for the claim. It can sound like a result.",
+   "next": "Find the sentence that has to be shown."
+  },
+  "explanation-as-evidence": {
+   "means": "You took the explanation for evidence, since it speaks about the fact.",
+   "next": "Ask whether it adds something that one could check."
+  },
+  "repeats-the-evidence": {
+   "means": "This says the evidence again. It is true and it fits, but it adds nothing.",
+   "next": "Ask what it says that the evidence did not."
+  },
+  "repeats-the-claim": {
+   "means": "This says the claim again. It can sound like a result.",
+   "next": "Ask why the evidence leads there."
+  },
+  "goes-too-far": {
+   "means": "This says more than the evidence can carry, though it makes the case sound stronger.",
+   "next": "Ask which places, times and people the evidence covers."
+  }
+ },
+ "tasks": {
+  "claim-evidence-or-the-step": {
+   "title": "Claim, evidence or step?",
+   "about": "This checks that you can find the job of one sentence in a short text."
+  },
+  "say-the-step": {
+   "title": "Say the step",
+   "about": "This checks that you can choose the sentence that links the evidence to the claim."
+  },
+  "because-and-that-shows": {
+   "title": "Write the step",
+   "materials": "paper, pencil",
+   "setup": "An invented claim:\n{c}\nEvidence:\n{e}",
+   "say": "Write the step in one or two sentences. Begin with “This shows it because …” Cross out what only repeats the claim or the evidence. Another reading is that {o}. What would you need to know to rule it out? Make the claim smaller until the evidence carries it: “perhaps,” “in this week,” “in our class.” Give a partner only the claim and the evidence, or come back tomorrow. Which step do they guess, or do you?",
+   "watch": [
+    {
+     "see": "If your step says the claim in other words:",
+     "means": "It only feels like a result.",
+     "next": "Cover the claim and explain the evidence to somebody from another town."
+    },
+    {
+     "see": "If your step is so plain that it sounds silly:",
+     "means": "Some steps may stay unsaid.",
+     "next": "Ask whether your reader would share it."
+    },
+    {
+     "see": "If the other reading is just as good:",
+     "means": "Then the evidence is thin.",
+     "next": "Think what you could look at or count."
+    },
+    {
+     "see": "If you make the claim larger:",
+     "means": "Then it needs more.",
+     "next": "Go by what was seen: who, where and when."
+    }
+   ]
+  },
+  "good-evidence-wrong-claim": {
+   "title": "How far does it reach?",
+   "materials": "paper, pencil",
+   "setup": "Invented evidence:\n{e}",
+   "say": "Write a claim that it carries well. Write one that goes too far. Write one that sounds related and gets no support at all. Look at the borders:\n{x}\nWhat more evidence would the larger claim need? How could one get it? Compare: what counts as good evidence in a story, in history and in science?",
+   "watch": [
+    {
+     "see": "If your safe claim only repeats the evidence:",
+     "means": "It is very safe, and it says little.",
+     "next": "Go one small step beyond."
+    },
+    {
+     "see": "If you say that one case proves nothing:",
+     "means": "It proves that it happened once.",
+     "next": "Say what it can show."
+    },
+    {
+     "see": "If you trust a number more than a quotation:",
+     "means": "It depends on the question.",
+     "next": "Ask whether a count could tell what a sailor felt."
+    },
+    {
+     "see": "If the larger claim may still be true:",
+     "means": "You are right, since it is only not shown.",
+     "next": "Say “not shown,” not “false.”"
+    }
+   ]
+  }
+ },
+ "lines": {
+  "role": "What does the sentence in capital letters do in this short text? Tap one. Then tap the check mark.",
+  "role.c": "The other sentences support it.",
+  "role.e": "One could look, count or read it up.",
+  "role.x": "It says why such evidence speaks for the claim, and it is no further find.",
+  "role.c1": "The count and the last sentence support it.",
+  "role.e1": "It is a count.",
+  "role.x1": "It says how wet soil leads to the claim.",
+  "role.c2": "Here the claim stands last, after its support.",
+  "role.e2": "One can look it up in the story.",
+  "role.x2": "It says what giving a key shows.",
+  "role.c3": "The count of the stairs is the support.",
+  "role.e3": "One can check it, and here it stands first.",
+  "role.x3": "It says why the numbers bear on the claim.",
+  "role.c4": "The other two sentences lead to it.",
+  "role.e4": "One can try it.",
+  "role.x4": "It says what the price shows.",
+  "role.c5": "The trout are its support.",
+  "role.e5": "It is a find that can be seen.",
+  "role.x5": "It says why the place of the glass matters.",
+  "role.c6": "The lake that never was supports it.",
+  "role.e6": "It gives two counts.",
+  "role.x6": "It says how the ink leads to winter.",
+  "role.c7": "The way of signing leads to it.",
+  "role.e7": "It is a paper that can be read.",
+  "role.x7": "It says what the number means.",
+  "role.c8": "The fall of the bill supports it.",
+  "role.e8": "One can count the word in the poem.",
+  "role.x8": "It says what the habit shows.",
+  "role.c9": "The trial with the beans supports it.",
+  "role.e9": "It tells what was seen in a test.",
+  "role.x9": "It says why the grains matter.",
+  "role.c10": "The diary and the newspaper lead to it.",
+  "role.e10": "It comes from a list of measurements.",
+  "role.x10": "It says how the sound leads to a person.",
+  "step.i1": "Which sentence shows why the evidence speaks for the claim? Tap one. Then tap the check mark.",
+  "step.i1.why": "It names the step from mold to moisture.",
+  "step.i2": "Which sentence shows why the evidence speaks for the claim? Tap one. Then tap the check mark.",
+  "step.i2.why": "From the time of the warm bread, one can count back.",
+  "step.i3": "Which sentence shows why the evidence speaks for the claim? Tap one. Then tap the check mark.",
+  "step.i3.why": "It closes the other ways by which Omar could know the joke.",
+  "step.i4": "Which sentence shows why the evidence speaks for the claim? Tap one. Then tap the check mark.",
+  "step.i4.why": "Only because the path is swept do the prints tell the time.",
+  "step.i5": "Which sentence shows why the evidence speaks for the claim? Tap one. Then tap the check mark.",
+  "step.i5.why": "Without Monday, the clock might just have been set wrong.",
+  "step.i6": "Which sentence shows why the evidence speaks for the claim? Tap one. Then tap the check mark.",
+  "step.i6.why": "It says what the refusal can show.",
+  "step.i7": "Which sentence shows why the evidence speaks for the claim? Tap one. Then tap the check mark.",
+  "step.i7.why": "A rise needs an earlier level beside it.",
+  "step.i8": "Which sentence shows why the evidence speaks for the claim? Tap one. Then tap the check mark.",
+  "step.i8.why": "Sixty is a lot only when one knows out of how many.",
+  "step.i9": "Which sentence shows why the evidence speaks for the claim? Tap one. Then tap the check mark.",
+  "step.i9.why": "The date and the thing do not go together.",
+  "step.i10": "Which sentence shows why the evidence speaks for the claim? Tap one. Then tap the check mark.",
+  "step.i10.why": "Only then does “empty first” tell something.",
+  "step.i11": "Which sentence shows why the evidence speaks for the claim? Tap one. Then tap the check mark.",
+  "step.i11.why": "The place ties the picture to the claim. One picture does not show how many there are.",
+  "step.i12": "Which sentence shows why the evidence speaks for the claim? Tap one. Then tap the check mark.",
+  "step.i12.why": "It says what the word “other” shows. The poet and the speaker are not the same.",
+  "step.i13": "Which sentence shows why the evidence speaks for the claim? Tap one. Then tap the check mark.",
+  "step.i13.why": "It leads from depth to time, and from time to place.",
+  "step.i14": "Which sentence shows why the evidence speaks for the claim? Tap one. Then tap the check mark.",
+  "step.i14.why": "It says why keeping the tool counts as planning.",
+  "step.i15": "Which sentence shows why the evidence speaks for the claim? Tap one. Then tap the check mark.",
+  "step.i15.why": "It says what stone shows.",
+  "step.i16": "Which sentence shows why the evidence speaks for the claim? Tap one. Then tap the check mark.",
+  "step.i16.why": "Only because the total time was the same does the difference point to the pieces.",
+  "step.i17": "Which sentence shows why the evidence speaks for the claim? Tap one. Then tap the check mark.",
+  "step.i17.why": "It says what the hat shows.",
+  "step.i18": "Which sentence shows why the evidence speaks for the claim? Tap one. Then tap the check mark.",
+  "step.i18.why": "The comparison shows that the salt was the reason.",
+  "step.i19": "Which sentence shows why the evidence speaks for the claim? Tap one. Then tap the check mark.",
+  "step.i19.why": "It says how rings become years.",
+  "step.i20": "Which sentence shows why the evidence speaks for the claim? Tap one. Then tap the check mark.",
+  "step.i20.why": "It says what this habit shows.",
+  "step.i21": "Which sentence shows why the evidence speaks for the claim? Tap one. Then tap the check mark.",
+  "step.i21.why": "It shows why the hours are better used later.",
+  "step.i22": "Which sentence shows why the evidence speaks for the claim? Tap one. Then tap the check mark.",
+  "step.i22.why": "It leads from the shells to the sea.",
+  "step.i23": "Which sentence shows why the evidence speaks for the claim? Tap one. Then tap the check mark.",
+  "step.i23.why": "It says why this shows care.",
+  "step.i24": "Which sentence shows why the evidence speaks for the claim? Tap one. Then tap the check mark.",
+  "step.i24.why": "It closes the way out that the bridge fell and was mended."
+ },
+ "words": {
+  "Crows remember faces. IN A TEST THEY SCOLDED THE MASK THAT THEIR CATCHER HAD WORN. So they could tell this face from others.": "Crows remember faces. IN ONE REPORTED TEST THEY SCOLDED THE MASK THAT THEIR CATCHER HAD WORN. So they could tell this face from others.",
+  "Claim: Ravens can plan. Evidence: In a test they kept a tool that they could use only later.": "Claim: Ravens can plan. Evidence: In one reported test they kept a tool that they could use only later."
+ }
+}

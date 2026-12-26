@@ -1,0 +1,161 @@
+{
+ "title": "Syncopation",
+ "intro": "You are learning to find stress that lands where the beat does not lead you to expect it.",
+ "errors": {
+  "takes-any-off-beat-hit": {
+   "means": "Any hit between the beats can look syncopated, even when the next beat is struck too.",
+   "next": "Look at the number after it. Is it silent?"
+  },
+  "picks-a-hit-on-the-beat": {
+   "means": "You may be listening for the loudest or the last hit.",
+   "next": "Numbers are the beats, so look at the & signs."
+  },
+  "counts-the-beats-too": {
+   "means": "You may have counted every hit.",
+   "next": "Cross out each hit on a number, then count."
+  },
+  "counts-the-silences": {
+   "means": "You may have read ○ as a hit.",
+   "next": "Count ● as a hit and ○ as silence."
+  },
+  "counts-the-other-kind": {
+   "means": "You may have mixed up the numbers and the & signs.",
+   "next": "Find the &, which lies between two numbers."
+  },
+  "one-off": {
+   "means": "You may have skipped a sign.",
+   "next": "Put a finger on each sign."
+  },
+  "takes-fast-or-full-for-syncopated": {
+   "means": "Fast, loud or crowded music is exciting, so it can feel syncopated.",
+   "next": "Tap the beat. Do the stresses land with your tap?"
+  },
+  "misses-the-shift": {
+   "means": "A regular pattern can hide a stress off the beat.",
+   "next": "Say the count aloud and mark the stressed place."
+  },
+  "says-more-than-it-can-know": {
+   "means": "The name of a style or a speed can seem to tell enough.",
+   "next": "Ask which place in the bar is stressed."
+  }
+ },
+ "lines": {
+  "spot.i1": "Which hit is syncopated: off the beat, with silence on the beat after it? Tap one. Then tap the check mark.",
+  "spot.i1.why": "The & of 3 is struck, and 4 right after it is silent, so the ear holds on across the beat.",
+  "spot.i2": "Which hit is syncopated: off the beat, with silence on the beat after it? Tap one. Then tap the check mark.",
+  "spot.i2.why": "The & of 1 is struck, and 2 right after it is silent, so the ear holds on across the beat.",
+  "spot.i3": "Which hit is syncopated: off the beat, with silence on the beat after it? Tap one. Then tap the check mark.",
+  "spot.i3.why": "The & of 1 is struck, and 2 right after it is silent, so the ear holds on across the beat.",
+  "spot.i4": "Which hit is syncopated: off the beat, with silence on the beat after it? Tap one. Then tap the check mark.",
+  "spot.i4.why": "The & of 3 is struck, and 4 right after it is silent, so the ear holds on across the beat.",
+  "spot.i5": "Which hit is syncopated: off the beat, with silence on the beat after it? Tap one. Then tap the check mark.",
+  "spot.i5.why": "The & of 1 is struck, and 2 right after it is silent, so the ear holds on across the beat.",
+  "spot.i6": "Which hit is syncopated: off the beat, with silence on the beat after it? Tap one. Then tap the check mark.",
+  "spot.i6.why": "The & of 3 is struck, and 4 right after it is silent, so the ear holds on across the beat.",
+  "spot.i7": "Which hit is syncopated: off the beat, with silence on the beat after it? Tap one. Then tap the check mark.",
+  "spot.i7.why": "The & of 4 is struck, and 1 right after it is silent, so the ear holds on across the beat.",
+  "spot.i8": "Which hit is syncopated: off the beat, with silence on the beat after it? Tap one. Then tap the check mark.",
+  "spot.i8.why": "The & of 3 is struck, and 4 right after it is silent, so the ear holds on across the beat.",
+  "spot.i9": "Which hit is syncopated: off the beat, with silence on the beat after it? Tap one. Then tap the check mark.",
+  "spot.i9.why": "The & of 1 is struck, and 2 right after it is silent, so the ear holds on across the beat.",
+  "spot.i10": "Which hit is syncopated: off the beat, with silence on the beat after it? Tap one. Then tap the check mark.",
+  "spot.i10.why": "The & of 1 is struck, and 2 right after it is silent, so the ear holds on across the beat.",
+  "spot.i11": "Which hit is syncopated: off the beat, with silence on the beat after it? Tap one. Then tap the check mark.",
+  "spot.i11.why": "The & of 4 is struck, and 1 right after it is silent, so the ear holds on across the beat.",
+  "spot.i12": "Which hit is syncopated: off the beat, with silence on the beat after it? Tap one. Then tap the check mark.",
+  "spot.i12.why": "The & of 3 is struck, and 4 right after it is silent, so the ear holds on across the beat.",
+  "spot.i13": "Which hit is syncopated: off the beat, with silence on the beat after it? Tap one. Then tap the check mark.",
+  "spot.i13.why": "The & of 1 is struck, and 2 right after it is silent, so the ear holds on across the beat.",
+  "spot.i14": "Which hit is syncopated: off the beat, with silence on the beat after it? Tap one. Then tap the check mark.",
+  "spot.i14.why": "The & of 1 is struck, and 2 right after it is silent, so the ear holds on across the beat.",
+  "spot.i15": "Which hit is syncopated: off the beat, with silence on the beat after it? Tap one. Then tap the check mark.",
+  "spot.i15.why": "The & of 1 is struck, and 2 right after it is silent, so the ear holds on across the beat.",
+  "spot.i16": "Which hit is syncopated: off the beat, with silence on the beat after it? Tap one. Then tap the check mark.",
+  "spot.i16.why": "The & of 2 is struck, and 3 right after it is silent, so the ear holds on across the beat.",
+  "spot.i17": "How many hits fall between the beats? Tap one. Then tap the check mark.",
+  "spot.i17.why": "The hits between the beats are on the & of 1, the & of 3 and the & of 4.",
+  "spot.i18": "How many hits fall between the beats? Tap one. Then tap the check mark.",
+  "spot.i18.why": "The hits between the beats are on the & of 1, the & of 2 and the & of 4.",
+  "spot.i19": "How many hits fall between the beats? Tap one. Then tap the check mark.",
+  "spot.i19.why": "The only hit between the beats is on the & of 4.",
+  "spot.i20": "How many hits fall between the beats? Tap one. Then tap the check mark.",
+  "spot.i20.why": "The only hit between the beats is on the & of 3.",
+  "spot.i21": "How many hits fall between the beats? Tap one. Then tap the check mark.",
+  "spot.i21.why": "The hits between the beats are on the & of 1 and the & of 4.",
+  "spot.i22": "How many hits fall between the beats? Tap one. Then tap the check mark.",
+  "spot.i22.why": "The hits between the beats are on the & of 1, the & of 2 and the & of 4.",
+  "spot.i23": "How many hits fall between the beats? Tap one. Then tap the check mark.",
+  "spot.i23.why": "The hits between the beats are on the & of 1, the & of 2, the & of 3 and the & of 4.",
+  "spot.i24": "How many hits fall between the beats? Tap one. Then tap the check mark.",
+  "spot.i24.why": "The hits between the beats are on the & of 2, the & of 3 and the & of 4.",
+  "spot.i25": "How many hits fall between the beats? Tap one. Then tap the check mark.",
+  "spot.i25.why": "The hits between the beats are on the & of 1 and the & of 4.",
+  "spot.i26": "How many hits fall between the beats? Tap one. Then tap the check mark.",
+  "spot.i26.why": "The only hit between the beats is on the & of 3.",
+  "spot.i27": "How many hits fall between the beats? Tap one. Then tap the check mark.",
+  "spot.i27.why": "The hits between the beats are on the & of 1 and the & of 3.",
+  "spot.i28": "How many hits fall between the beats? Tap one. Then tap the check mark.",
+  "spot.i28.why": "The hits between the beats are on the & of 2 and the & of 4.",
+  "spot.i29": "How many hits fall between the beats? Tap one. Then tap the check mark.",
+  "spot.i29.why": "The hits between the beats are on the & of 2 and the & of 4.",
+  "spot.i30": "How many hits fall between the beats? Tap one. Then tap the check mark.",
+  "spot.i30.why": "The hits between the beats are on the & of 1 and the & of 3.",
+  "spot.i31": "How many hits fall between the beats? Tap one. Then tap the check mark.",
+  "spot.i31.why": "The hits between the beats are on the & of 1, the & of 2 and the & of 3.",
+  "spot.i32": "How many hits fall between the beats? Tap one. Then tap the check mark.",
+  "spot.i32.why": "The only hit between the beats is on the & of 2.",
+  "syn": "A steady beat runs underneath. Is this syncopated? Tap one. Then tap the check mark.",
+  "syn.s": "A stress between the beats, or a held-back strong beat, is the sign.",
+  "syn.n": "The stresses stay with the beat, whatever else happens.",
+  "syn.c": "To know, you must hear where the stresses fall.",
+  "syn.w1": "Coming in early on purpose shifts the stress.",
+  "syn.w2": "The strong place stays empty.",
+  "syn.w3": "The strong beat has no new note of its own.",
+  "syn.w4": "Three of the five strokes lie off the beat.",
+  "syn.w5": "Groups of two against bars of three pull the stress away.",
+  "syn.w6": "The notes are fast and full, but the stress stays on the beat.",
+  "syn.w7": "Loud is not the same as off the beat.",
+  "syn.w8": "Seven beats may be new to you, but the stresses follow the meter.",
+  "syn.w9": "Jazz is often syncopated, but a date and a label do not show it.",
+  "syn.w10": "A place is not a rhythm, so listen to where the stresses fall."
+ },
+ "tasks": {
+  "find-the-shifted-hit": {
+   "title": "Find the shifted hit",
+   "about": "This checks that you can find the syncopated hit in a written bar."
+  },
+  "syncopated-or-not": {
+   "title": "Syncopated or not?",
+   "about": "This checks that you can decide from a description, or say that it does not tell."
+  },
+  "shift-one-tap": {
+   "title": "Shift one tap",
+   "materials": "a table, paper, pencil",
+   "setup": "● is a tap, ○ is silence.\nStraight:\n{a}\nShifted:\n{b}",
+   "say": "Count aloud, evenly: 1 and 2 and 3 and 4 and.\nTap your foot on the numbers and never stop it.\nTap the straight line with a finger four times, then the shifted line four times.\nWhat changed: {w}.\nWatch your finger: does it fall with your foot or between two steps?\nWrite your own line with one shifted hit. Perform or film it. Can a partner, or you tomorrow, write it down?\nWhy does the shifted line need the foot?",
+   "watch": [
+    {
+     "see": "If your foot moves over to the new taps:",
+     "means": "The beat has moved too, and the shift is gone.",
+     "next": "Go slower and say the numbers louder than the “ands.”"
+    },
+    {
+     "see": "If the shifted line speeds up:",
+     "means": "You may be filling the silence too soon.",
+     "next": "Whisper the silent places."
+    },
+    {
+     "see": "If it feels wrong at first:",
+     "means": "That pull is what you are looking for.",
+     "next": "Repeat it eight times and notice whether it starts to groove."
+    },
+    {
+     "see": "If your own line has every hit on an &:",
+     "means": "With nothing on the numbers, listeners may take the & for the beat.",
+     "next": "Keep at least one hit on a number."
+    }
+   ],
+   "safety": "Use light taps, and stop if a hand or foot hurts. Keep the volume so low that you can talk over it; headphones low, or none; sing, do not shout. Nothing loud close to an ear."
+  }
+ }
+}

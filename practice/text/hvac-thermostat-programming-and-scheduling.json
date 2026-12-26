@@ -1,0 +1,198 @@
+{
+ "title": "Planning a thermostat program",
+ "intro": "You are learning to read and plan a list of times and temperatures. You also learn where the saving comes from.",
+ "errors": {
+  "reads-past-the-case": {
+   "means": "A word or a number in the case was passed over. You may have read fast.",
+   "next": "Read the case again and put a finger on each number, time and place."
+  },
+  "too-careful": {
+   "means": "This stops or hands on something safe and simple. Not every sign in a house is an emergency.",
+   "next": "Write down what was seen and what would really go wrong."
+  },
+  "more-is-better": {
+   "means": "This takes more force, more product or a bigger size. More does not always help.",
+   "next": "Ask where the extra goes."
+  },
+  "does-not-know-it-yet": {
+   "means": "This answer does not fit the case. This fact may be new to you.",
+   "next": "Read the reason, then find the word in the case that points to it."
+  },
+  "treats-the-trace": {
+   "means": "This cleans or covers the sign and leaves the cause. What is out of sight is not mended.",
+   "next": "Ask what made this, and whether it is still there."
+  },
+  "wrong-number": {
+   "means": "This number does not fit. You may have used the wrong size, unit or step.",
+   "next": "Write each number with its unit, then do the sum again."
+  },
+  "old-rule": {
+   "means": "This follows a rule that many people repeat. You may have heard it often and never tested it.",
+   "next": "Ask what would have to be true for this rule to work here."
+  },
+  "sure-too-soon": {
+   "means": "This calls something proved that is only possible. One sign may look like the whole story.",
+   "next": "Name one other cause that would leave the same sign."
+  },
+  "goes-by-price": {
+   "means": "Here the price decided alone. You may be seeing only the number at the bottom.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "goes-by-the-look": {
+   "means": "This goes by how it looks. What matters may not be visible.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "stays-in-danger": {
+   "means": "This step leaves somebody in danger. It may not be clear yet who could get hurt.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  }
+ },
+ "tasks": {
+  "which-setting": {
+   "title": "Program, hold or other?",
+   "about": "This checks that you can tell which setting fits a case, or whether none helps."
+  },
+  "read-the-program": {
+   "title": "Read the program",
+   "about": "This checks that you can say what a program does and why."
+  },
+  "minutes-and-degrees": {
+   "title": "Minutes and degrees",
+   "about": "This checks that you can work out amounts that grow together."
+  },
+  "four-lines": {
+   "title": "Plan four lines",
+   "materials": "Paper, a pencil, a ruler.",
+   "setup": "The household: {home}.\nThe heating: {heat}.",
+   "say": "Draw one line of 24 hours for a weekday and one for Sunday.\nMark: awake at home, away, asleep.\nWrite Wake, Leave, Return and Sleep, each with a time and a temperature.\nMove each warm line forward by the warm-up time.\nTest it: put a finger on 7 a.m., 1 p.m. and 11 p.m.; who is at home, and what is the setting?\nThen compare:\n{key}\nWrite one line for a day when everything is different: what is a hold, what is a change?",
+   "watch": [
+    {
+     "see": "If a warm line starts at the very minute people come home:",
+     "means": "The rooms will still be cool.",
+     "next": "Take away the warm-up time."
+    },
+    {
+     "see": "If Sunday looks just like Monday:",
+     "means": "It may still be right.",
+     "next": "Ask who is at home at 1 p.m. on Sunday."
+    },
+    {
+     "see": "If your temperatures differ from ours:",
+     "means": "Comfort is a choice of the family.",
+     "next": "Check only that nobody freezes, no pet overheats and no pipe is at risk."
+    },
+    {
+     "see": "If the plan has more than six lines:",
+     "means": "It will be hard to keep.",
+     "next": "Keep the two longest savings and strike the rest."
+    }
+   ],
+   "safety": "Paper first; press buttons at home only if the family agrees. Nobody opens a thermostat or touches its wires. In winter an empty home stays at 55 degrees or more. Carbon monoxide alarm: Everyone goes out to fresh air at once, also when nobody feels ill. Then call 911 from outside. Go back only when the responders say so.",
+   "values": {
+    "Wake 6:00, Leave 8:00, Return 3:00, Sleep 10:00. Sunday has no Leave line. For example 68 at home, 60 to 62 away and asleep": "Wake 6:00, Leave 8:00, Return 3:00, Sleep 10:00. Sunday has no Leave line. For example 68 at home, 60 to 62 away and asleep.",
+    "somebody is at home all day, so the Leave line would hit the sleeper. Ask what is wanted for sleep; 8 a.m. to 2 p.m. can be a sleep setting": "Somebody is at home all day, so the Leave line would hit the sleeper. Ask what is wanted for sleep; 8 a.m. to 2 p.m. can be a sleep setting.",
+    "the empty hours may get warmer, but the dog sets the limit; ask the vet’s office. Return line at 4:15": "The empty hours may get warmer, but the dog sets the limit; ask the vet’s office. Return line at 4:15.",
+    "small steps of a few degrees and an early start, or a thermostat made for heat pumps; a jump of 12 degrees can turn on the costly extra heat": "Small steps of a few degrees and an early start, or a thermostat made for heat pumps. A jump of 12 degrees can turn on the costly extra heat."
+   }
+  }
+ },
+ "lines": {
+  "set": "What fits this case? Tap one. Then tap the check mark.",
+  "set.p": "It comes back week after week.",
+  "set.h": "It happens once and is over soon.",
+  "set.v": "The home stands empty for days.",
+  "set.n": "The program is fine, something else is not.",
+  "set.w1": "The wake time moves on every school day.",
+  "set.w2": "Saturday gets an empty period of its own.",
+  "set.w3": "The return line starts too late, day after day.",
+  "set.w4": "The sleep line does not fit the habit any more.",
+  "set.w5": "One day of the week gets its own lines.",
+  "set.w6": "A.m. and p.m. are mixed up in the wake line.",
+  "set.w7": "Sunday needs a warm line before noon.",
+  "set.w8": "The return line moves on Tuesdays.",
+  "set.w9": "A few warmer hours, then the program goes on.",
+  "set.w10": "One unusual day does not change the week.",
+  "set.w11": "The evening setting lasts longer for one night.",
+  "set.w12": "A few hours of warmth, once.",
+  "set.w13": "A lower setting until they have gone.",
+  "set.w14": "One late evening, then all is as before.",
+  "set.w15": "It happens once, so the program stays.",
+  "set.w16": "The extra heat is gone by evening.",
+  "set.w17": "Two weeks with one saving setting and a return date.",
+  "set.w18": "A low setting that still protects the pipes, 55 degrees or more.",
+  "set.w19": "Three empty days need no warm mornings.",
+  "set.w20": "The return date brings the warmth back in time.",
+  "set.w21": "A safe low setting holds until the new people come.",
+  "set.w22": "Low, but at least 55 degrees, so that pipes do not freeze.",
+  "set.w23": "The setting should last until the next visit.",
+  "set.w24": "Five empty days, with a warm home on the day he returns.",
+  "set.w25": "A technician looks at the power supply.",
+  "set.w26": "A shut vent, a draft or a duct may be the cause.",
+  "set.w27": "The heater itself may have failed.",
+  "set.w28": "The lamp warms the sensor, so the lamp moves.",
+  "set.w29": "A grown-up changes the filter with the system off.",
+  "set.w30": "The program does not do that; a technician looks.",
+  "set.w31": "A new bang can mean danger: a grown-up switches the heater off and calls a technician.",
+  "set.w32": "A grown-up switches the cooling off and calls a technician.",
+  "pro.i1": "What is the setting at 9:30 a.m.? Tap one. Then tap the check mark.",
+  "pro.i1.why": "The Leave line started at 8:00 and holds until 4:00.",
+  "pro.i2": "What is the setting at 5:00 a.m.? Tap one. Then tap the check mark.",
+  "pro.i2.why": "The night line holds until 6:00.",
+  "pro.i3": "How many hours is it set to 82? Tap one. Then tap the check mark.",
+  "pro.i3.why": "From 8:30 a.m. to 3:30 p.m. are 7 hours.",
+  "pro.i4": "How many hours does the night line hold? Tap one. Then tap the check mark.",
+  "pro.i4.why": "2 and a half hours to midnight, 6 and a half after it.",
+  "pro.i5": "When should the Return line start? Tap one. Then tap the check mark.",
+  "pro.i5.why": "40 minutes before 3:30 is 2:50.",
+  "pro.i6": "What fits Saturday? Tap one. Then tap the check mark.",
+  "pro.i6.why": "Most programs let each day, or the weekend, have its own lines.",
+  "pro.i7": "Which line has the slip? Tap one. Then tap the check mark.",
+  "pro.i7.why": "8:00 p.m. is evening; the family leaves in the morning.",
+  "pro.i8": "What has to be corrected? Tap one. Then tap the check mark.",
+  "pro.i8.why": "The lines are right, and the clock they follow is wrong.",
+  "pro.i9": "What happened? Tap one. Then tap the check mark.",
+  "pro.i9.why": "A permanent hold wins over all lines until somebody ends it.",
+  "pro.i10": "Which plan loses less heat? Tap one. Then tap the check mark.",
+  "pro.i10.why": "A cooler home loses less all day; people, pets, damp and pipes set the limit, not the warm-up.",
+  "pro.i11": "What do studies of ordinary furnaces say? Tap one. Then tap the check mark.",
+  "pro.i11.why": "The US energy department calls the idea a common misconception.",
+  "pro.i12": "What may happen to the bill? Tap one. Then tap the check mark.",
+  "pro.i12.why": "With a heat pump small steps, or a thermostat made for one, are the better choice.",
+  "pro.i13": "By which share is the difference smaller? Tap one. Then tap the check mark.",
+  "pro.i13.why": "From 40 to 32 degrees, 8 of 40.",
+  "pro.i14": "About how much is that? Tap one. Then tap the check mark.",
+  "pro.i14.why": "A tenth of 900 is 90.",
+  "pro.i15": "How much will the Leave line save? Tap one. Then tap the check mark.",
+  "pro.i15.why": "The home is never empty, and the saving comes from hours in which nobody needs the warmth.",
+  "pro.i16": "Which Leave line saves cooling? Tap one. Then tap the check mark.",
+  "pro.i16.why": "In summer the empty home may get warmer.",
+  "pro.i17": "What is wrong with it? Tap one. Then tap the check mark.",
+  "pro.i17.why": "Living things set the limit before the bill does.",
+  "pro.i18": "What can go wrong? Tap one. Then tap the check mark.",
+  "pro.i18.why": "A home stays at 55 degrees or more while it stands empty in frost.",
+  "pro.i19": "What is a good first check? Tap one. Then tap the check mark.",
+  "pro.i19.why": "A warm spot at the wall fools the sensor.",
+  "pro.i20": "By how much should the line move? Tap one. Then tap the check mark.",
+  "pro.i20.why": "Warm at 6:35, wanted at 6:30.",
+  "pro.i21": "What does it prove about the new program? Tap one. Then tap the check mark.",
+  "pro.i21.why": "The milder weather helped too; a fair test compares days of the same cold.",
+  "pro.i22": "Why write down the weather? Tap one. Then tap the check mark.",
+  "pro.i22.why": "Only the program should differ between the two sides.",
+  "pro.i23": "What would help more? Tap one. Then tap the check mark.",
+  "pro.i23.why": "Long hours at a lower setting do the work.",
+  "pro.i24": "What can a program do here? Tap one. Then tap the check mark.",
+  "pro.i24.why": "A program carries out a decision and does not make it.",
+  "pro.i25": "Why does a higher setting only half help? Tap one. Then tap the check mark.",
+  "pro.i25.why": "The thermostat feels only the place where it hangs.",
+  "pro.i26": "How can you check without staying at home? Tap one. Then tap the check mark.",
+  "pro.i26.why": "A test looks at the very hour that the line is about.",
+  "pro.i27": "What do you do? Tap one. Then tap the check mark.",
+  "pro.i27.why": "The liquid is mercury; it is taken off by a grown-up and goes to a collection point.",
+  "pro.i28": "What will it probably do? Tap one. Then tap the check mark.",
+  "pro.i28.why": "It learns from patterns, and here there is none.",
+  "pro.i29": "What comes first? Tap one. Then tap the check mark.",
+  "pro.i29.why": "Babies cool quickly; the hold lasts as long as the baby is ill.",
+  "pro.i30": "What is the card good for? Tap one. Then tap the check mark.",
+  "pro.i30.why": "A plan that only one person knows breaks when that person is away."
+ }
+}

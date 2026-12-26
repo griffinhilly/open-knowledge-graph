@@ -26,60 +26,87 @@ status: validated
 # Relative Pronouns and Relative Clauses
 
 ## Core Idea
-Relative pronouns ('who', 'whom', 'which', 'that') introduce dependent clauses that modify nouns. 'Who' and 'whom' refer to people, 'which' typically refers to things with a non-restrictive clause, and 'that' typically introduces restrictive clauses. Using the correct relative pronoun ensures clear relationships between ideas.
+A relative pronoun, such as “who,” “which” or “that,” links a clause to a noun. Inside the clause it takes the place of a word: “the boat that we fixed” means we fixed the boat. Use “who” for people, “which” for things, and “that” for both. “Whose” shows that something belongs to it. Since the pronoun stands for the noun, school English adds no “it” or “her” after it.
 
 ## How It's Best Learned
-In sentences with relative clauses, identify the relative pronoun and the noun it modifies. Practice creating relative clauses to provide additional information about nouns.
+1. Write two sentences with one thing in common: “This is the bench. We sat on it.”
+2. Underline the word in the second that repeats the noun. Here it is “it.”
+3. Change it to “that,” “which” or “who.” “His,” “her” or “its” becomes “whose.”
+4. Move the new word to the front of its clause.
+5. Put the clause right after the noun: “the bench that we sat on.”
+6. Check that nothing stands for the noun twice.
+7. If the pronoun is the subject, it stays. If not, you may leave it out: “the bench we sat on.”
+
+If you are stuck, read only the clause and ask who does it, and to what. A partner can give you two sentences for you to join.
 
 ## Common Misconceptions
-- 'That' and 'which' are interchangeable; 'that' introduces essential information and 'which' introduces extra information.
-- The word order of relative clauses is flexible; they must follow the noun they modify.
+- “For people only ‘who’ is right.” “The woman that I met” is good English, though some style books prefer “who.”
+- “‘Whose’ belongs to people alone.” “A house whose roof leaks” is good English.
+- On “the boat that we fixed it”: it names the boat twice. Many languages do so, but school English does not.
+- “The pronoun can always go.” Not when it is the subject, as in “the dog that barks.”
+- “‘Which’ without a comma is wrong.” Many American school books ask for “that.” Writers have used both for centuries, and British books still do.
 
 ## Questions
 
 ```yaml
-- question: "A writer edits 'The report which I submitted last week was approved' to 'The report that I submitted last week was approved.' What is the semantic significance of this change?"
+- question: "Which sentence is in school English?"
   type: multiple-choice
   options:
-    - "None — 'that' and 'which' are interchangeable in standard modern usage"
-    - "The 'that' version signals the clause is essential for identifying which report is meant; the 'which' version (properly set off by commas) would signal supplementary information about an already-identified report"
-    - "'That' is more formal than 'which' and is appropriate for professional writing; the meaning is identical"
-    - "'Which' is reserved for questions, so the 'that' version is simply more grammatical in a statement"
+    - "The bench that we sat on it is broken."
+    - "The bench we sat on is broken."
+    - "The bench who we sat on is broken."
+    - "The bench which we sat it is broken."
   answer: 1
-  explanation: "The choice between 'that' and 'which' encodes whether the clause is restrictive or non-restrictive. 'The report that I submitted last week' uses a restrictive clause — essential for identifying which report among possibly many. A non-restrictive version would be 'The report, which I submitted last week, was approved' — the commas signal the clause is supplementary bonus information about a report already fully identified. The two are not stylistic variants; they make different claims about what information is essential."
+  explanation: "The pronoun is not the subject and may be left out. “On” stays, and no “it” follows."
 
-- question: "A student argues: 'I can use which wherever I want — it sounds more sophisticated than that.' What specific grammatical and semantic problem does this create?"
+- question: "In which one must “that” stay?"
   type: multiple-choice
   options:
-    - "No real problem — major style guides disagree on this distinction, so both choices are defensible"
-    - "Using 'which' without commas where 'that' belongs makes a restrictive clause appear non-restrictive, potentially misleading readers about which noun is being identified"
-    - "'Which' can only be used in interrogative sentences, not in relative clauses, making the sentence ungrammatical"
-    - "The only problem is stylistic — it sounds informal and imprecise but doesn't change meaning"
-  answer: 1
-  explanation: "The commas matter as much as the pronoun choice. If you write 'The car which I rented was damaged' (no commas), you are using 'which' in a restrictive context — signaling essential identification — which is the role of 'that.' Careful readers will note the mismatch. If you add commas, you signal the clause is non-restrictive, but then the sentence implies there is only one car (already identified) — which may not be what you mean. Both the pronoun choice and the comma placement carry real semantic weight."
+    - "the letter that I wrote"
+    - "the letter that you lost"
+    - "the letter that came today"
+    - "the letter that we read"
+  answer: 2
+  explanation: "Here “that” is the subject of “came.” Where “I,” “you” or “we” follows, the clause has its own subject."
 
-- question: "'My laptop, which I bought in 2022, is slow' contains a non-restrictive relative clause because the laptop is already fully identified, and removing the clause doesn't change which laptop is meant."
+- question: "“A house whose roof leaks” is good English, although a house is no person."
   type: true-false
   answer: true
-  explanation: "Correct. 'My laptop' fully identifies the noun — there is (implicitly) only one laptop belonging to the speaker. The 'which I bought in 2022' clause adds supplementary information, but removing it leaves 'My laptop is slow,' which still refers to the same specific laptop. The commas signal this non-restrictive status, and 'which' is the standard pronoun for non-restrictive clauses."
+  explanation: "“Whose” serves people and things. The other way is “a house the roof of which leaks.”"
 
-- question: "'That' and 'which' refer to different types of nouns: 'that' is for animate or human nouns, and 'which' is for inanimate objects."
+- question: "“That” can never stand for a person."
   type: true-false
   answer: false
-  explanation: "The 'animate vs. inanimate' distinction governs 'who/whom' (for people) versus 'which/that' (for things or sometimes groups). The distinction between 'that' and 'which' is entirely different: it is about whether the clause is restrictive (essential — use 'that') or non-restrictive (supplementary — use 'which' with commas). Both 'that' and 'which' refer to things (or animals or groups), not to people."
+  explanation: "“The woman that I met” is good English. Some style books prefer “who.”"
 
-- question: "Explain how using 'which' instead of 'that' in a restrictive clause (without commas) can actually change what a sentence means."
+- question: "Join: “The girl laughed. You borrowed her drum.” Say what happens to “her.”"
   type: short-answer
-  answer: "A restrictive clause with 'that' identifies which specific member of a category is meant — it narrows the noun down. A non-restrictive clause with 'which' (and commas) presupposes the noun is already identified and just adds extra information. If you use 'which' without commas in a context where restriction is needed, you imply the noun is already uniquely identified when it isn't, potentially confusing which entity is being referred to or implying there is only one when there are many."
-  explanation: "Consider: 'The dogs that bit the mail carrier were quarantined' (restrictive — only the biting dogs, not all dogs). 'The dogs, which bit the mail carrier, were quarantined' (non-restrictive — implies all the dogs bit the mail carrier). The pronoun choice and comma usage together do genuine semantic work, not just stylistic work."
+  answer: "The girl whose drum you borrowed laughed. “Whose” takes the place of “her.”"
+  explanation: "The pronoun stands for the word it replaces, so “her” may not stay."
 ```
 
 ## Explainer
 
-You already know from studying relative clauses that they are dependent clauses that modify nouns — answering questions like "which one?" or "what kind?" about the noun they follow. Relative pronouns are the words that introduce those clauses and simultaneously hold a grammatical role inside them. Understanding which pronoun to use requires attention to two things: what the antecedent (the noun being modified) refers to, and what grammatical role the pronoun plays inside the clause.
+A relative pronoun ties a clause to a noun. It also does a job inside that clause.
 
-The first distinction is between **who/whom** (for people) and **which/that** (for things). "The scientist who discovered the cure" — "who" refers to a person. "The tool that fixed the pipe" — "that" refers to a thing. This is the most basic selection rule. A further distinction within the person category separates **who** from **whom**: "who" fills subject roles inside the clause ("the man who called"), while "whom" fills object roles ("the man whom I called"). A quick test — if you can substitute "he" inside the clause and it works, use "who"; if you need "him," use "whom."
+Try it with these two sentences: “This is the bench. We sat on it.”
 
-The second distinction — between **that** and **which** — hinges on whether the clause is **restrictive** or **non-restrictive**. A restrictive clause is essential to identifying which noun is meant; without it, the sentence's meaning changes or becomes unclear. "The car that I bought last year is red" uses a restrictive clause — removing it leaves "the car is red," which fails to identify which car is meant. "That" is standard for restrictive clauses. A non-restrictive clause adds supplementary information about a noun already fully identified. "My car, which I bought last year, is red" — you already know which car; the clause is just bonus detail. "Which" is standard for non-restrictive clauses, and these clauses are set off by commas.
+1. “It” means the bench.
+2. “It” becomes “that.”
+3. “That” moves to the front of its clause: “that we sat on.”
+4. The clause goes behind the noun: “This is the bench that we sat on.”
+5. “It” is gone, and “on” stays.
 
-Putting it together: relative pronouns are not interchangeable, and commas are not optional decoration. The choice of pronoun signals the antecedent type (person vs. thing) and grammatical role inside the clause; the presence or absence of commas signals whether the clause is essential or supplementary. Both distinctions carry real semantic weight — a misused "that/which" or a missing comma can genuinely change what a sentence means, and readers sensitive to these conventions will notice.
+Now ask who does what inside the clause. In “the dog that barks,” “that” is the subject. In “the dog that I feed,” it is the object. In “the dog that I told you about,” it belongs to “about.”
+
+So here is a quick test. Cover the noun and read only the clause. Ask who does the action, and to whom or to what. If the clause has no other subject, the pronoun is the subject. If it has one, such as “I” or “we,” the pronoun has another job.
+
+Try the steps on a second pair: “The boy won. His kite was the smallest.” Here “his” becomes “whose,” and the clause goes right after “the boy.” You get “The boy whose kite was the smallest won.” No “his” is left.
+
+Can you leave it out? “The dog I feed” works. “The dog barks is mine” does not, because the subject has to stay.
+
+“Whose” shows that something belongs: “the boy whose kite won.” It is not “who’s,” which means “who is.”
+
+“Whom” is formal: “the man whom I met.” Right after a preposition, formal writing wants it, as in “to whom.”
+
+Many American school books ask for “that” when the clause picks out, and for “which” after a comma. British and many other writers use both without a comma. Ask what your school wants. Between commas, “that” is not used.

@@ -1,0 +1,824 @@
+{
+ "topic": "design-principles-course-overview",
+ "learner": "self",
+ "understand": {
+  "what": "design principles are names for questions one can ask about any page, poster, room or thing; this course names seven: balance, contrast, emphasis, movement, pattern, proportion, unity",
+  "seven": "balance: how weight is spread; contrast: how different neighbors are; emphasis: what comes first; movement: where the eye goes next; pattern: what comes back; proportion: how sizes relate; unity: whether it reads as one whole",
+  "count": "other books count five, ten or twelve, and use other names; the list is a tool, not a law of nature",
+  "tools": "the principles help each other and pull against each other; what the page is for decides",
+  "diagnose": "“something is off” becomes useful when you name the principle, the place and what happens to a reader",
+  "source": "some of it rests on research into seeing, such as grouping; much is habit and experience",
+  "all": "they also serve readers with low vision or color blindness: contrast in lightness, not only in hue; and an order that can be read aloud"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "tells which principle a remark is about"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "names principle, place and effect, and weighs two against each other"
+  },
+  "tour": {
+   "claim": "transfer",
+   "does": "looks at one thing through seven questions"
+  },
+  "shift": {
+   "claim": "produce",
+   "does": "changes one principle at a time and sees what it does"
+  }
+ },
+ "errors": {
+  "mixes-up-principles": {
+   "looks": "names a neighbor principle",
+   "suggests": "several are at work at once",
+   "next": "is it about weight, order, repeats or sizes?"
+  },
+  "law-not-tool": {
+   "looks": "treats a principle as a law",
+   "suggests": "rules feel safe",
+   "next": "what is the page for?"
+  },
+  "names-no-effect": {
+   "looks": "gives a name and stops",
+   "suggests": "the name sounds like an answer",
+   "next": "what happens to a reader there?"
+  },
+  "counts-wrong": {
+   "looks": "reads the text drawing or the numbers wrongly",
+   "suggests": "spaces are easy to overlook",
+   "next": "count row by row"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-principle-is-meant",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "which",
+    "groups": {
+     "b": "balance: how weight is spread",
+     "m": "movement: where the eye goes",
+     "p": "pattern: what comes back",
+     "s": "proportion: how sizes relate"
+    },
+    "items": [
+     {
+      "t": "Everything dark sits on the left; the page seems to tip.",
+      "g": "b",
+      "e": {
+       "m": "mixes-up-principles",
+       "p": "mixes-up-principles",
+       "s": "mixes-up-principles"
+      }
+     },
+     {
+      "t": "Two small lamps make up for the one big one opposite.",
+      "g": "b",
+      "e": {
+       "m": "mixes-up-principles",
+       "p": "mixes-up-principles",
+       "s": "mixes-up-principles"
+      }
+     },
+     {
+      "t": "Fold it down the middle, and both halves match.",
+      "g": "b",
+      "e": {
+       "m": "mixes-up-principles",
+       "p": "mixes-up-principles",
+       "s": "mixes-up-principles"
+      }
+     },
+     {
+      "t": "The bottom is so empty that the top looks about to fall.",
+      "g": "b",
+      "e": {
+       "m": "mixes-up-principles",
+       "p": "mixes-up-principles",
+       "s": "mixes-up-principles"
+      }
+     },
+     {
+      "t": "A large pale shape holds its own against a tiny black one.",
+      "g": "b",
+      "e": {
+       "m": "mixes-up-principles",
+       "p": "mixes-up-principles",
+       "s": "mixes-up-principles"
+      }
+     },
+     {
+      "t": "The left page feels heavier than the right one.",
+      "g": "b",
+      "e": {
+       "m": "mixes-up-principles",
+       "p": "mixes-up-principles",
+       "s": "mixes-up-principles"
+      }
+     },
+     {
+      "t": "One stone near the edge evens out three in the middle.",
+      "g": "b",
+      "e": {
+       "m": "mixes-up-principles",
+       "p": "mixes-up-principles",
+       "s": "mixes-up-principles"
+      }
+     },
+     {
+      "t": "Take the seal away, and the certificate leans to one side.",
+      "g": "b",
+      "e": {
+       "m": "mixes-up-principles",
+       "p": "mixes-up-principles",
+       "s": "mixes-up-principles"
+      }
+     },
+     {
+      "t": "From the runner’s arm you get to the ball, and from there to the date.",
+      "g": "m",
+      "e": {
+       "b": "mixes-up-principles",
+       "p": "mixes-up-principles",
+       "s": "mixes-up-principles"
+      }
+     },
+     {
+      "t": "I looked at the hat, then the hand, then the letter.",
+      "g": "m",
+      "e": {
+       "b": "mixes-up-principles",
+       "p": "mixes-up-principles",
+       "s": "mixes-up-principles"
+      }
+     },
+     {
+      "t": "The road leads you from the corner up to the castle.",
+      "g": "m",
+      "e": {
+       "b": "mixes-up-principles",
+       "p": "mixes-up-principles",
+       "s": "mixes-up-principles"
+      }
+     },
+     {
+      "t": "She looks to the right, so I look there too.",
+      "g": "m",
+      "e": {
+       "b": "mixes-up-principles",
+       "p": "mixes-up-principles",
+       "s": "mixes-up-principles"
+      }
+     },
+     {
+      "t": "The dots get closer and pull you toward the door.",
+      "g": "m",
+      "e": {
+       "b": "mixes-up-principles",
+       "p": "mixes-up-principles",
+       "s": "mixes-up-principles"
+      }
+     },
+     {
+      "t": "My gaze slides off the page at the bottom and never comes back.",
+      "g": "m",
+      "e": {
+       "b": "mixes-up-principles",
+       "p": "mixes-up-principles",
+       "s": "mixes-up-principles"
+      }
+     },
+     {
+      "t": "The slanting beam takes you to the small name.",
+      "g": "m",
+      "e": {
+       "b": "mixes-up-principles",
+       "p": "mixes-up-principles",
+       "s": "mixes-up-principles"
+      }
+     },
+     {
+      "t": "You enter at the top left and leave at the phone number.",
+      "g": "m",
+      "e": {
+       "b": "mixes-up-principles",
+       "p": "mixes-up-principles",
+       "s": "mixes-up-principles"
+      }
+     },
+     {
+      "t": "Leaf, leaf, berry, all along the border.",
+      "g": "p",
+      "e": {
+       "b": "mixes-up-principles",
+       "m": "mixes-up-principles",
+       "s": "mixes-up-principles"
+      }
+     },
+     {
+      "t": "Each chapter opens with the same small wave.",
+      "g": "p",
+      "e": {
+       "b": "mixes-up-principles",
+       "m": "mixes-up-principles",
+       "s": "mixes-up-principles"
+      }
+     },
+     {
+      "t": "Every third tile is blue.",
+      "g": "p",
+      "e": {
+       "b": "mixes-up-principles",
+       "m": "mixes-up-principles",
+       "s": "mixes-up-principles"
+      }
+     },
+     {
+      "t": "The windows go tall, tall, wide, tall, tall, wide.",
+      "g": "p",
+      "e": {
+       "b": "mixes-up-principles",
+       "m": "mixes-up-principles",
+       "s": "mixes-up-principles"
+      }
+     },
+     {
+      "t": "A star marks every stop on the map.",
+      "g": "p",
+      "e": {
+       "b": "mixes-up-principles",
+       "m": "mixes-up-principles",
+       "s": "mixes-up-principles"
+      }
+     },
+     {
+      "t": "The same three stripes on cup, plate and cloth.",
+      "g": "p",
+      "e": {
+       "b": "mixes-up-principles",
+       "m": "mixes-up-principles",
+       "s": "mixes-up-principles"
+      }
+     },
+     {
+      "t": "Once you know two rows of the rug, you can guess the third.",
+      "g": "p",
+      "e": {
+       "b": "mixes-up-principles",
+       "m": "mixes-up-principles",
+       "s": "mixes-up-principles"
+      }
+     },
+     {
+      "t": "All the headings begin with a black square.",
+      "g": "p",
+      "e": {
+       "b": "mixes-up-principles",
+       "m": "mixes-up-principles",
+       "s": "mixes-up-principles"
+      }
+     },
+     {
+      "t": "The head is a third as tall as the whole figure.",
+      "g": "s",
+      "e": {
+       "b": "mixes-up-principles",
+       "m": "mixes-up-principles",
+       "p": "mixes-up-principles"
+      }
+     },
+     {
+      "t": "Next to that giant title the text looks like dust.",
+      "g": "s",
+      "e": {
+       "b": "mixes-up-principles",
+       "m": "mixes-up-principles",
+       "p": "mixes-up-principles"
+      }
+     },
+     {
+      "t": "The door is lower than the chair beside it.",
+      "g": "s",
+      "e": {
+       "b": "mixes-up-principles",
+       "m": "mixes-up-principles",
+       "p": "mixes-up-principles"
+      }
+     },
+     {
+      "t": "The picture takes two thirds of the page, the words one.",
+      "g": "s",
+      "e": {
+       "b": "mixes-up-principles",
+       "m": "mixes-up-principles",
+       "p": "mixes-up-principles"
+      }
+     },
+     {
+      "t": "His hands are as large as his face; that makes him look strong.",
+      "g": "s",
+      "e": {
+       "b": "mixes-up-principles",
+       "m": "mixes-up-principles",
+       "p": "mixes-up-principles"
+      }
+     },
+     {
+      "t": "The map is so small that the ship covers half the ocean.",
+      "g": "s",
+      "e": {
+       "b": "mixes-up-principles",
+       "m": "mixes-up-principles",
+       "p": "mixes-up-principles"
+      }
+     },
+     {
+      "t": "The handle would fit a cup, not a bucket.",
+      "g": "s",
+      "e": {
+       "b": "mixes-up-principles",
+       "m": "mixes-up-principles",
+       "p": "mixes-up-principles"
+      }
+     },
+     {
+      "t": "Twice as wide as high: that suits a view of the sea.",
+      "g": "s",
+      "e": {
+       "b": "mixes-up-principles",
+       "m": "mixes-up-principles",
+       "p": "mixes-up-principles"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "name-it-and-weigh-it",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "why",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A poster feels odd to four people.",
+      "a": "“The two largest words fight; I did not know where to start.”",
+      "no": {
+       "“It lacks emphasis, contrast, balance, unity and all the rest.”": "names-no-effect",
+       "“Something is a bit off somehow.”": "names-no-effect"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "LOST CAT\nGRAY TAIL\nCALL ANNA\nTHANK YOU\n555-0142\n(all five lines in the same size and thickness)",
+      "a": "emphasis",
+      "no": {
+       "balance": "mixes-up-principles",
+       "pattern": "mixes-up-principles"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "LOST CAT\nGRAY TAIL\nCALL ANNA\nTHANK YOU\n555-0142\n(all five lines in the same size and thickness)",
+      "a": "make “LOST CAT” much larger",
+      "no": {
+       "make all five lines much larger": "law-not-tool",
+       "turn all five lines sideways": "mixes-up-principles"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "■ ■ ■ □ □ □\n■ ■ □ □ □ □\n■ ■ ■ □ □ ■",
+      "a": "on the left",
+      "no": {
+       "on the right": "counts-wrong",
+       "the same on both sides": "counts-wrong"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "■ □ □ □ □ ■\n□ ■ □ □ ■ □\n□ □ ■ ■ □ □",
+      "a": "the same on both sides",
+      "no": {
+       "on the left": "counts-wrong",
+       "on the right": "counts-wrong"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "■ □ □ ■ □ □ ■ □ □ ?",
+      "a": "■",
+      "no": {
+       "□": "counts-wrong",
+       "nobody can tell": "counts-wrong"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A title of 48 points above a text of 12 points.",
+      "a": "4 to 1",
+      "no": {
+       "36 to 1": "counts-wrong",
+       "2 to 1": "counts-wrong"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Six warnings look alike. The sixth is about danger to life.",
+      "a": "pattern and emphasis",
+      "no": {
+       "balance and proportion": "mixes-up-principles",
+       "movement and balance": "mixes-up-principles"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A poster for a play about an earthquake: everything leans to the right and seems about to slide off.",
+      "a": "not if the unease is wanted and the date can be read",
+      "no": {
+       "yes: each page has to be in balance, whatever it is about": "law-not-tool",
+       "no: balance has gone out of use": "law-not-tool"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“Breaks unity. Mark: 2 out of 10.”",
+      "a": "It does not say where, or what it does to a reader.",
+      "no": {
+       "It should have named all seven principles.": "law-not-tool",
+       "It is too short to be fair to the person who made it.": "names-no-effect"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "One book names seven principles, another five, a third twelve.",
+      "a": "none alone: they cut the same field differently",
+      "no": {
+       "the longest, for it leaves out the least": "law-not-tool",
+       "the shortest, for it is easiest to learn": "law-not-tool"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Red words on green, both equally dark.",
+      "a": "It also reaches people who mix up red and green.",
+      "no": {
+       "It is cheaper to print than red and green.": "names-no-effect",
+       "It makes the words look larger than they are.": "mixes-up-principles"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A page shows its main point only by size.",
+      "a": "by putting it first and calling it a heading",
+      "no": {
+       "by reading out the large words in a louder voice": "names-no-effect",
+       "by making it even larger": "law-not-tool"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A sign, a ticket and a cup of one swimming pool. All have a blue wave at the lower edge.",
+      "a": "a shared mark in the same place",
+      "no": {
+       "that all three are the same size": "mixes-up-principles",
+       "that all three have to do with water in some way": "names-no-effect"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You stand before a large painting.",
+      "a": "Where did I look second?",
+      "no": {
+       "What is the heaviest part?": "mixes-up-principles",
+       "Which shape comes back?": "mixes-up-principles"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You look at a page with a photo, a table and a cartoon.",
+      "a": "Would I know that these belong together?",
+      "no": {
+       "How much larger is the photo?": "mixes-up-principles",
+       "Which part do I see first?": "mixes-up-principles"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Use strong contrast for every single word.”",
+      "a": "Nothing stands out any more.",
+      "no": {
+       "Everything stands out twice as much.": "law-not-tool",
+       "The page becomes easy to read.": "law-not-tool"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Before: five boxes with five kinds of frame. After: five boxes with one kind of frame.",
+      "a": "it made the boxes read as a set",
+      "no": {
+       "it gave one of the boxes more weight": "mixes-up-principles",
+       "it led the eye from box to box": "mixes-up-principles"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A bus plan: readers find the line but slip into the wrong row of times.",
+      "a": "rows that look alike and lie too close",
+      "no": {
+       "a title that is rather too dull in color": "names-no-effect",
+       "a map that is not in the middle": "mixes-up-principles"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Where do design principles come from?",
+      "a": "partly from research on seeing, partly from experience",
+      "no": {
+       "from laws that hold for all people in the same way": "law-not-tool",
+       "from the taste of one famous designer": "law-not-tool"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A fire plan. A: the arrow to the exit is as pale as the walls. B: the logo is a bit too far left.",
+      "a": "A, for people must find the way",
+      "no": {
+       "B, for it spoils the balance of the plan": "law-not-tool",
+       "both at once, or neither": "law-not-tool"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“A tall narrow door in a low wide wall.”",
+      "a": "a contrast of form and size",
+      "no": {
+       "a pattern of doors and walls": "mixes-up-principles",
+       "a movement from wall to door": "mixes-up-principles"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Circle, square, circle, square, circle, square.",
+      "a": "one can say what comes next",
+      "no": {
+       "there are six of them": "counts-wrong",
+       "all are the same size": "mixes-up-principles"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Two friends disagree about the first thing one sees on a page.",
+      "a": "show it to others for three seconds, then ask",
+      "no": {
+       "measure which word has the most letters": "counts-wrong",
+       "let the older of the two friends decide the matter": "law-not-tool"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A page uses nine colors, five kinds of type and three kinds of frame.",
+      "a": "take away until few are left",
+      "no": {
+       "add a tenth color that fits them all": "law-not-tool",
+       "make the page twice as large": "names-no-effect"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A plain white cup without a handle.",
+      "a": "pattern",
+      "no": {
+       "proportion": "mixes-up-principles",
+       "balance": "mixes-up-principles"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“This page is balanced, so it is good.”",
+      "a": "One principle does not settle it.",
+      "no": {
+       "Balance can never be seen.": "names-no-effect",
+       "Good pages are never balanced.": "law-not-tool"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You cover half the page, and the other half looks like a page of its own from somewhere else.",
+      "a": "little unity",
+      "no": {
+       "too much pattern": "mixes-up-principles",
+       "strong emphasis": "mixes-up-principles"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Three pupils defend their margin.",
+      "a": "“So a thumb can hold the page and hide no word.”",
+      "no": {
+       "“Because our book says that margins must be wide.”": "law-not-tool",
+       "“Because wide margins are a sign of good design.”": "names-no-effect"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You know the seven names and can match them with remarks.",
+      "a": "what each one can do, and when to break it",
+      "no": {
+       "a list of layouts that are always right": "law-not-tool",
+       "which principle is the best of the seven": "law-not-tool"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-thing-seven-questions",
+   "can": "tour",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "the front page of a newspaper"
+     },
+     {
+      "x": "a ticket or a banknote"
+     },
+     {
+      "x": "the front of a house, from across the street"
+     },
+     {
+      "x": "a game board"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "look at: {x}",
+   "ask": "answer each with one line and one place: what is heavy, and what holds against it? what differs strongly from its neighbor? what comes first? where does the eye go next? what comes back? which two sizes would you compare? what makes it one whole? | mark the one question that told you the most | mark the one that had nothing to say here; that is allowed | choose the weakest point and write: place, principle, what happens to a reader | write what you would change, and what must stay",
+   "watch": [
+    {
+     "see": "the same place answers three questions",
+     "means": "a large title can do that",
+     "next": "Fine; which of the three matters most for the aim?"
+    },
+    {
+     "see": "you wrote names without places",
+     "means": "the names are new and tempting",
+     "next": "Put a finger on the spot."
+    },
+    {
+     "see": "all seven are “good”",
+     "means": "then look again as a reader in a hurry",
+     "next": "Where would that reader get lost?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "change-one-thing-only",
+   "can": "shift",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "Flea market, Sunday, 9 to 1, bring your own table",
+      "p": "emphasis"
+     },
+     {
+      "w": "Lost: green umbrella, call the front desk",
+      "p": "balance"
+     },
+     {
+      "w": "Night of stories, bring a blanket, 7 o’clock",
+      "p": "contrast"
+     },
+     {
+      "w": "Tomatoes to share, take what you need",
+      "p": "proportion"
+     }
+    ]
+   },
+   "materials": "paper in two colors, pencil, scissors with round tips",
+   "setup": "words for a small poster: {w}\nprinciple to change: {p}",
+   "ask": "cut out five or six paper shapes: strips for the words, one larger shape for a picture | lay them on a sheet so that it works for you; draw a quick sketch of it | now change only {p}: as weak as you can; sketch | then as strong as you can; sketch | write under each sketch what a reader would do first | choose one of the three for a real wall, and say why",
+   "watch": [
+    {
+     "see": "other things have changed as well",
+     "means": "they hang together",
+     "next": "Put them back and change only the one."
+    },
+    {
+     "see": "the weak version is the nicest",
+     "means": "it can be, for a quiet message",
+     "next": "Does the news still arrive?"
+    },
+    {
+     "see": "weak and strong look alike",
+     "means": "your change was too small",
+     "next": "Go twice as far."
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "contrast, alignment, repetition and nearness as working tools": "design-principles-foundations",
+  "each principle in depth": "the pages on balance, emphasis, rhythm and proportion"
+ },
+ "sources": [
+  "plain reasoning",
+  "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"
+ ],
+ "lines": {
+  "which": "Which principle is this remark about?",
+  "which.b": "It is about heavy and light parts and where they lie.",
+  "which.m": "It is about the path that the eye takes through the page.",
+  "which.p": "It is about something that is repeated by a rule.",
+  "which.s": "It is about one size compared with another.",
+  "why.i1": "Which remark can the maker use?",
+  "why.i1.why": "It names the place and what happened to a reader. A row of names does not.",
+  "why.i2": "Which principle is weak here?",
+  "why.i2.why": "Nothing comes first. The lines are even and repeat well enough.",
+  "why.i3": "What would help the reader most?",
+  "why.i3.why": "If one line grows, there is a first. If all grow, nothing has changed between them.",
+  "why.i4": "On which side is more weight?",
+  "why.i4.why": "Full squares: 8 in the left half, 1 in the right half.",
+  "why.i5": "On which side is more weight?",
+  "why.i5.why": "Three full squares on each side, and the halves mirror each other.",
+  "why.i6": "What comes next?",
+  "why.i6.why": "One full, two empty, again and again. That is a pattern.",
+  "why.i7": "How do the sizes relate?",
+  "why.i7.why": "48 divided by 12 is 4. Proportion compares by dividing.",
+  "why.i8": "Which two pull against each other?",
+  "why.i8.why": "Pattern wants it like the others, emphasis wants it to stand out. Here safety decides.",
+  "why.i9": "Is that a fault?",
+  "why.i9.why": "To break a principle can say something, if it is done on purpose and the news still arrives.",
+  "why.i10": "What is wrong with this note?",
+  "why.i10.why": "Better: “The third box has another type and color; I took it for an ad.”",
+  "why.i11": "Which list is the right one?",
+  "why.i11.why": "Emphasis in one book may be part of contrast in another. Ask what each name means.",
+  "why.i12": "Why is contrast in lightness safer than in hue?",
+  "why.i12.why": "A difference between light and dark is seen by nearly everyone who sees.",
+  "why.i13": "How does emphasis reach a listener?",
+  "why.i13.why": "A screen reader follows order and headings, not size.",
+  "why.i14": "What unites these three?",
+  "why.i14.why": "The wave comes back, so three things read as one family: pattern in the service of unity.",
+  "why.i15": "Which question belongs to movement?",
+  "why.i15.why": "Second, third, fourth: that is a path. The others ask about balance and pattern.",
+  "why.i16": "Which question belongs to unity?",
+  "why.i16.why": "Unity asks about the whole. The others ask about proportion and emphasis.",
+  "why.i17": "What happens if you follow this advice?",
+  "why.i17.why": "To stand out needs quiet neighbors.",
+  "why.i18": "What did the change do?",
+  "why.i18.why": "One repeated frame ties them together. None is now stronger than the rest.",
+  "why.i19": "What is the cause of the trouble?",
+  "why.i19.why": "Every second row on a pale ground would help: a pattern with a job.",
+  "why.i20": "Which sentence is true?",
+  "why.i20.why": "How we group things has been studied since the early 1900s. Other rules are habits that have worked.",
+  "why.i21": "Which one would you mend first?",
+  "why.i21.why": "The aim of the page decides which principle weighs most.",
+  "why.i22": "What do these words describe?",
+  "why.i22.why": "Tall against low, narrow against wide: differences side by side.",
+  "why.i23": "What makes this a pattern, not just many things?",
+  "why.i23.why": "A pattern has a rule. Six things without a rule are only many.",
+  "why.i24": "Which test shows what comes first?",
+  "why.i24.why": "What comes first happens in readers. So ask readers.",
+  "why.i25": "What is the simplest way to more unity here?",
+  "why.i25.why": "Fewer kinds that come back tie a page together.",
+  "why.i26": "Which principle has the least to say here?",
+  "why.i26.why": "Nothing on it comes back. Its height and width, and whether it stands well, can still be looked at.",
+  "why.i27": "What is the mistake in this reasoning?",
+  "why.i27.why": "It may be balanced, and the date may be missing.",
+  "why.i28": "Which word fits the whole best?",
+  "why.i28.why": "The halves do not belong together. Something shared would help, such as one type.",
+  "why.i29": "Which is a reason and not only a rule?",
+  "why.i29.why": "It tells what the margin does for a reader. The others repeat a rule.",
+  "why.i30": "What do the names alone not tell you yet?",
+  "why.i30.why": "Names are the start. Then each principle is tried out alone and with the others."
+ }
+}

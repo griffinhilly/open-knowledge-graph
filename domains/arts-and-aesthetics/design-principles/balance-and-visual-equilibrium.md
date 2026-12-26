@@ -24,56 +24,81 @@ status: validated
 # Balance and Visual Equilibrium
 
 ## Core Idea
-Visual balance—whether symmetrical, asymmetrical, or radial—creates a sense of equilibrium and stability. Symmetrical balance is formal and calm; asymmetrical balance is dynamic and engaging; radial balance focuses attention to a center. Understanding visual weight and how elements (color, size, complexity, position) contribute to balance enables designers to create compositions that feel intentional rather than accidental.
+A page is balanced if no side seems to pull it down. Think of a seesaw: what stands far from the middle counts more than what stands near. Check two directions, left and right and also above and below. The two sides need not look alike. Level is not always the aim, and a page about a fall may tip.
 
 ## How It's Best Learned
-Sketch three layouts for the same content: one symmetrical, one asymmetrical, one radial. Compare the emotional tone and focus of each. Discuss which balance approach serves the content and audience best.
+Work alone or with any partner. You need squared paper, five coins, two paper strips and a photo.
+
+1. Mark a middle row and column. Lay the five coins on the paper.
+2. Count each coin’s steps left or right of the middle. Are the sums equal?
+3. Count above and below in the same way.
+4. Move one coin to make it level.
+5. Frame part of the photo with the strips. Slide until it seems level to you.
+6. Let somebody else do it, and compare.
+7. Make a page tip on purpose. Say what it tells.
+
+If you are stuck, start with one direction and two coins.
+
+## Common Misconceptions
+
+- “Equal number, equal weight.” The distance from the middle counts too.
+- “Balanced means like a mirror.” One far piece can level two near ones.
+- “Left and right are level, so all is well.” Check above and below as well.
+- “The sum proves it.” The seesaw is a model; people also see detail, tone and meaning.
 
 ## Questions
 
 ```yaml
-- question: "A designer wants to balance a large, light-gray rectangle that dominates the left side of a layout. Which single element placed on the right side would most effectively achieve visual equilibrium?"
+- question: "On a seesaw of nine squares the middle is square 5. Square 2 and square 6 are dark. Which one more dark square makes it level?"
   type: multiple-choice
   options:
-    - "A large, light-gray rectangle of nearly the same size as the left element"
-    - "A small, bright-red, highly detailed icon with ample white space surrounding it"
-    - "A medium-gray rectangle slightly smaller than the left one"
-    - "Several small, light-colored shapes distributed across the right side"
-  answer: 1
-  explanation: "Visual weight is not determined by size alone. A small element can carry substantial visual weight when multiple weight factors compound: warm colors (red) advance and feel heavier than cool or neutral ones; high complexity commands disproportionate attention; isolation within white space gives an element emphasis. Option B combines color warmth, complexity, and isolation to produce significant visual weight in a small package — illustrating the core insight that asymmetrical balance works through unequal elements, not matched ones."
+    - "square 7"
+    - "square 8"
+    - "square 4"
+    - "square 9"
+  answer: 0
+  explanation: "Left: 3 steps. Right: 1 step. The right side lacks 2, so go 2 steps from the middle to square 7."
 
-- question: "A design layout feels like it is 'tipping' to one side, even though the elements on both sides are similar in size. Which factor is most likely causing the imbalance?"
+- question: "Two dark squares are on the left and two on the right, and yet it tips. What is the reason?"
   type: multiple-choice
   options:
-    - "One side uses a sans-serif typeface while the other uses a serif typeface, creating unequal weight"
-    - "The heavier-feeling side likely has darker values, warmer colors, higher texture complexity, or elements positioned near the frame edge — any of which add visual weight beyond raw size"
-    - "Visual weight is always proportional to physical size; if sizes are equal, the design cannot feel imbalanced"
-    - "The problem is color quantity — the side with more colors always feels heavier regardless of their characteristics"
-  answer: 1
-  explanation: "Visual weight depends on a cluster of factors beyond size: darker values carry more weight than lighter ones; warm colors advance and feel heavier than cool colors at the same value; high texture or complexity increases weight; isolation amplifies weight; and elements near the edges or corners feel heavier than centered ones because they create tension against the frame. A layout with similar-sized elements can still be significantly imbalanced if these other variables are unequal."
+    - "The distances differ."
+    - "The number is even."
+    - "The squares are dark."
+    - "The middle is empty."
+  answer: 0
+  explanation: "A square far out counts more than one near the middle. Two against two is level only if the sums of steps agree."
 
-- question: "Asymmetrical balance achieves visual equilibrium without placing equal visual weights on both sides of a central axis."
+- question: "A page can be balanced although its two halves look different."
   type: true-false
   answer: true
-  explanation: "This is the defining characteristic of asymmetrical balance. Like a seesaw where a heavy person sits closer to the center and a lighter person sits farther out, asymmetrical composition balances through the interaction of unequal elements — different sizes, colors, complexities, and positions. The equilibrium is there, but the viewer must actively discover it rather than recognizing it instantly, which is why asymmetrical balance feels dynamic rather than static."
+  explanation: "One dark piece four steps out levels two pieces with one and three steps."
 
-- question: "A perfectly balanced composition always communicates more effectively than one with deliberate visual tension or imbalance."
+- question: "A page that tips always has a fault."
   type: true-false
   answer: false
-  explanation: "Balance is a design tool, not a universal rule. Sometimes the goal is tension, unease, dramatic emphasis, or urgency — effects that equilibrium actually undermines. Horror film posters, avant-garde editorial layouts, and designs meant to unsettle the viewer deliberately break balance to produce a specific emotional response. The key skill is knowing what equilibrium feels like so that when you break it, you break it intentionally and purposefully. Mechanical balance-following is no substitute for understanding what a composition is supposed to communicate."
+  explanation: "A poster about falling rocks may look as if it falls. It is a fault only if you did not want it."
 
-- question: "Why might a small, warm-colored element in a corner feel visually 'heavier' than its physical size suggests, even when surrounded by much larger neutral elements?"
+- question: "A page is level from left to right, but all its dark parts are at the bottom. What have you not checked, and what could you do?"
   type: short-answer
-  answer: "Multiple visual weight factors compound simultaneously: warm colors advance and feel heavier than cool or neutral ones; corner placement creates tension against the frame; isolation within open space amplifies an element's presence. When these factors stack — warm color + corner position + isolation — a small element can command more visual attention than its size implies, pulling the composition toward that corner and creating an imbalance that cannot be solved simply by making the element smaller."
-  explanation: "This illustrates why diagnosing balance problems requires examining all weight variables, not just comparing sizes. A beginner's instinct is to resize elements to achieve balance, but the actual fix might be a color shift, a position adjustment, or adding counterweight elements elsewhere. Understanding the full roster of visual weight factors — value, temperature, complexity, texture, isolation, position — is what allows designers to diagnose why a layout 'feels off' and choose the right correction."
+  answer: "I have not checked above against below. I could move one dark part up, or leave it if a heavy bottom fits the purpose."
+  explanation: "A page can tip in two directions. After each move check both again."
 ```
 
 ## Explainer
 
-You already understand the three fundamental types of balance — symmetrical, asymmetrical, and radial — and you have worked with the concept of visual weight. Now the question becomes: how do you use these tools to create compositions that feel *resolved*? **Visual equilibrium** is the state where no part of a design feels like it is pulling the viewer's attention involuntarily or making the composition feel like it might "tip over." This is not about making everything static — it is about ensuring that whatever dynamism exists in your design is intentional rather than accidental.
+Think of a seesaw. A light person far out can lift a heavy one who sits near the middle. A page can be read in a similar way.
 
-Think of a composition as a seesaw. In **symmetrical balance**, you place equal weight on both sides of a central axis — the result is stable, formal, and calm. Wedding invitations, government buildings, and memorial monuments use symmetrical balance because it communicates permanence and authority. But equal weight on both sides can also feel predictable and lifeless. **Asymmetrical balance** achieves equilibrium with unequal elements — a large, light-colored area on one side can balance a small, dark, visually complex element on the other, just as a heavy child sitting close to the fulcrum balances a lighter child sitting farther away. Asymmetrical balance feels dynamic and modern precisely because the viewer's eye must actively discover the equilibrium rather than recognizing it instantly.
+Try it on squared paper. Each dark square counts its steps from the middle line. Add the steps on one side, then on the other.
 
-The factors that determine **visual weight** are more varied than most beginners expect. Size and color value are obvious — larger elements and darker elements carry more weight. But texture, complexity, isolation, and position all matter. A small, highly detailed element surrounded by white space commands attention disproportionate to its size. Elements near the edges or corners of a composition feel heavier than elements near the center, because they create tension against the frame. Warm colors advance and feel heavier than cool colors at the same value. Understanding these variables lets you diagnose why a layout "feels off" — usually one area is accumulating too much visual weight while another area feels empty and inert.
+Here is an example on a field five by five. Three squares are dark: row 1 column 2, row 3 column 5, and row 5 column 2. The middle column is column 3. On the left, two squares are one step out each: 1 + 1 = 2. On the right, one square is two steps out: 2. So left and right are level. Now the rows. The square in row 1 is two steps above the middle row, and the square in row 5 is two steps below. Above is 2 and below is 2, so that is level too. Yet the two halves are no mirror images.
 
-**Radial balance** organizes elements around a central point, creating compositions that naturally draw the eye inward. Rose windows in Gothic cathedrals, mandala designs, and dashboard interfaces all use radial balance to focus attention. The important design principle across all three types is that balance is not a rule to follow mechanically but a perceptual phenomenon to manage deliberately. A perfectly balanced composition might be exactly wrong for your purpose — sometimes you want tension, unease, or dramatic emphasis, and controlled *imbalance* achieves that. The skill is knowing what equilibrium feels like so that when you break it, you break it on purpose and for a reason the viewer can feel.
+Now move the square from row 5 to row 4. Above is still 2, but below is 1. The top is now heavier, so the field tips toward the top. Left and right are still equal, so always check both directions.
+
+Balance can also be round. Think of petals around a center, where each petal has a partner opposite.
+
+The sum is only a model. Real pages have large and small things, dark and pale ones, faces and words. People weigh these differently. Slide a paper frame over a picture and compare your level place with other people’s.
+
+Level is not always what you want. An invitation may be calm, while a page about a storm may tip. Decide what the page should tell.
+
+Balance also does not say what is important. That is the job of rank, the order that shows what to look at first.

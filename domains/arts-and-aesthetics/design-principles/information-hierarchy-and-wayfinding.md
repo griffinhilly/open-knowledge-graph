@@ -27,60 +27,82 @@ status: validated
 # Information Hierarchy and Wayfinding
 
 ## Core Idea
-Information hierarchy and wayfinding address how users orient themselves and navigate complex information environments — whether physical spaces, websites, or document systems. Wayfinding design draws on visual hierarchy, typography, color coding, and spatial cues to help users answer four questions: Where am I? Where can I go? How do I get there? How do I know I've arrived? Effective information architecture organizes content into predictable structures (taxonomies, breadcrumbs, progressive disclosure) so that users can locate what they need without memorizing the system. Signage systems in airports, hospitals, and campuses apply the same principles at architectural scale, relying on consistent placement, legible typography, and redundant coding (icon + text + color) to guide diverse audiences under time pressure.
+On the way to a place you need four answers. Where am I, where can I go, which way is it, and have I arrived? Good signs stand where you have to choose, and say only what that choice needs. The name of your goal must stay the same on every sign until you get there. A word with a symbol and a color reaches more people than one of them alone.
 
 ## How It's Best Learned
-Audit a real wayfinding system (a building, a website, or a complex application) by mapping the decision points users encounter and evaluating whether the visual cues at each point answer the four wayfinding questions. Redesign one weak point.
+Work alone or with any partner. You need paper and a pencil.
+
+1. Choose a way you know, from the school gate to one room. Walk it in your mind.
+2. Write down each place where you must choose.
+3. Beside each, write which of the four questions is open there.
+4. Write which sign answers it now, or “none”.
+5. Follow one goal. Does its name stay the same up to the door?
+6. Write one new sign, five words at most, with an arrow or a symbol.
+7. Draw a plan and test the sign with somebody who does not know the way.
+
+If you are stuck, imagine a visitor who cannot read your language. What is left?
 
 ## Common Misconceptions
-- Wayfinding is not just about signs and labels — spatial layout, lighting, sightlines, and landmarks all function as navigational cues.
-- More information does not improve wayfinding; selective emphasis and progressive disclosure reduce cognitive load far more than comprehensive labeling.
+- “More names on a sign help more people.” At a fork a short sign is quicker; the full list belongs at the entrance.
+- “Color lines are enough.” Some people cannot tell the colors apart, so add a word, a number or a symbol.
+- “Only signs show the way.” Light, sounds, floors and open views guide people too.
+- “If the arrow was right, all is well.” At the end something must confirm that this is the place.
 
 ## Questions
 
 ```yaml
-- question: "A hospital replaces its single hallway sign reading 'Cardiology →' with a comprehensive floor directory listing all 200 departments alphabetically. How does this change affect wayfinding?"
+- question: "At a fork in a clinic a small arrow sign is replaced by a list of all 200 rooms from A to Z. What happens to most visitors?"
   type: multiple-choice
   options:
-    - "It improves wayfinding because visitors can now find any department without asking for help"
-    - "It worsens wayfinding by overwhelming users with irrelevant information at a decision point, creating cognitive overload"
-    - "It has no significant effect — users will simply scan for the department they need"
-    - "It improves wayfinding only for first-time visitors who don't know the layout"
-  answer: 1
-  explanation: "This is the cardinal error in wayfinding: substituting comprehensive information for selective emphasis. A 200-item alphabetical list forces the user to do the cognitive work of filtering, scanning, and locating — work the sign should have done for them. Good wayfinding provides only the information relevant to the current decision. At a single corridor, 'Cardiology →' answers the wayfinding question; the full directory is reference material, not guidance."
+    - "They choose faster than before."
+    - "They no longer need the entrance hall."
+    - "They must search the list at the fork."
+    - "They learn all the rooms by heart."
+  answer: 2
+  explanation: "At the fork they only have to choose a direction. The full list is useful where people look something up in peace."
 
-- question: "A website shows only top-level navigation categories (Home, Products, About, Contact) and reveals subcategories only after a category is selected. What design principle does this illustrate?"
+- question: "You follow signs to “Radiology”. After two corners the sign says “X-ray” and nothing else. What broke?"
   type: multiple-choice
   options:
-    - "Redundant coding — the same information is conveyed through multiple visual channels"
-    - "Progressive disclosure — information is revealed at the resolution of the current decision"
-    - "Visual hierarchy — the most important items are made visually largest"
-    - "Spatial mapping — navigation items are arranged to mirror physical layout"
-  answer: 1
-  explanation: "Progressive disclosure presents only the information relevant to the current decision, hiding downstream details until they are needed. Showing all subcategories on load would present dozens of options when the user has only decided to explore the site — cognitive overload before a single decision has been made. Matching the depth of information to the depth of the current decision is how wayfinding prevents overwhelm at each step."
+    - "the chain of names"
+    - "the color of the signs"
+    - "the size of the arrows"
+    - "the order of the floors"
+  answer: 0
+  explanation: "It is the same place under another name. A visitor cannot know that, so one place needs one name."
 
-- question: "An effective wayfinding system should provide comprehensive information at every decision point so users never need to ask for help."
+- question: "A good sign system names every room at every corner."
   type: true-false
   answer: false
-  explanation: "Comprehensive information at every decision point produces cognitive overload, which is the primary failure mode of wayfinding design. Effective systems are selective: they provide only what is needed for the current decision and use progressive disclosure to surface additional information as users move forward. The goal is not to inform exhaustively but to orient efficiently — answering the four wayfinding questions (Where am I? Where can I go? How do I get there? Have I arrived?) without burdening the user with everything else."
+  explanation: "Each corner needs only what must be decided there. Too many names hide the one you need."
 
-- question: "Redundant coding — conveying the same wayfinding information through icons, text, and color simultaneously — improves navigation by ensuring the message reaches users regardless of their ability, language, or attention level."
+- question: "A stop sign can be known even by someone who cannot read the word on it."
   type: true-false
   answer: true
-  explanation: "Redundant coding is a core wayfinding principle precisely because any single channel can fail: a colorblind user may miss color coding alone; a non-native speaker may miss text-only signs; an inattentive user may skip small icons. Combining multiple channels (the red octagonal stop sign works through shape + color + text simultaneously) ensures the message survives any single channel failure. This is especially important in high-stakes environments like hospitals, airports, and emergency egress routes."
+  explanation: "Its form and its color say the same as the word. For people who cannot see it, a sound or a mark on the ground is needed."
 
-- question: "List the four questions an effective wayfinding system must answer at every decision point, and explain why the absence of any one of them causes problems."
+- question: "Think of a parking garage with four gray decks that look the same. Which of the four questions stays open when people come back? Give two repairs."
   type: short-answer
-  answer: "The four questions are: (1) Where am I? (orientation), (2) Where can I go? (options), (3) How do I get there? (direction), and (4) How do I know I've arrived? (confirmation). If any one is missing, users experience anxiety or make errors. Without orientation, users don't know their starting point. Without options, they can't plan a route. Without direction, they can't execute. Without confirmation, they can't be sure they succeeded — and may keep searching even after arriving."
-  explanation: "This framework is the practical test for any wayfinding system: stand at each decision point and ask whether all four questions are answered by what's visible. Airport wayfinding typically succeeds by systematically answering all four at each fork, terminal entrance, and gate. Hospital wayfinding frequently fails at confirmation — visitors reach a department but can't tell whether they've found the right wing or floor."
+  answer: "Where am I? For example: each deck gets a large letter and a color of its own; each deck gets an animal picture on every pillar."
+  explanation: "The other questions may be answered well. But without a mark on the deck, nobody can tell one from another."
 ```
 
 ## Explainer
 
-You already understand visual hierarchy — how size, contrast, color, and position direct a viewer's attention through a composition in a deliberate order. And from Gestalt principles, you know how the brain groups, separates, and organizes visual elements into meaningful patterns. **Information hierarchy and wayfinding** apply these perceptual foundations to a specific, practical problem: helping people navigate complex environments without getting lost, confused, or overwhelmed. Whether the environment is a hospital corridor, an airport terminal, a government website, or a dense reference document, the design challenge is the same: guide a person who does not know the system through a series of decisions that lead to their goal.
+Somebody who does not know a place has to get somewhere in it. Helping with that is called wayfinding.
 
-Effective wayfinding systems answer four questions at every decision point: **Where am I?** (orientation), **Where can I go?** (options), **How do I get there?** (direction), and **How do I know I've arrived?** (confirmation). Think about navigating an unfamiliar airport. Color-coded terminal signs answer "where am I" (Terminal B is blue). Overhead directional signs listing gates answer "where can I go" and "how do I get there." The gate number displayed at your destination answers "how do I know I've arrived." When any of these four questions goes unanswered at a decision point — an intersection, a landing page, a fork in a hallway — users experience anxiety and make errors. The designer's job is to ensure that at every point where a user must choose, the information needed to choose correctly is immediately visible and unambiguous.
+Such a person asks four questions, and each can have a sign. “Where am I?” is answered by a red dot on a map. “Where can I go?” is answered by a list in the lobby. “Which way is it?” is answered by an arrow. “Have I arrived?” is answered by a name or number on the door.
 
-The toolkit for building wayfinding systems draws directly on hierarchy and Gestalt. **Redundant coding** — combining icon, text, and color to convey the same information through multiple channels — ensures that the message reaches users regardless of their abilities, language, or attention level. The red octagonal stop sign works because shape, color, and text all say "stop" simultaneously. **Progressive disclosure** presents only the information relevant to the current decision, hiding downstream details until they become useful. A website's navigation shows top-level categories; subcategories appear only after selection. An airport's first sign says "Gates 1–30 →" rather than listing all thirty gates. This prevents information overload — the cardinal sin of wayfinding design — by matching the resolution of information to the resolution of the decision.
+Here is an example. You visit your aunt in room 214 of a clinic. At the entrance a list says “200 to 299: floor 2”. That tells you where you can go. An arrow leads to the elevator, so you know the way. On floor 2 a large 2 on the wall tells you where you are.
 
-The most common wayfinding failure is not too little information but too much. A building directory that lists every room on every floor in alphabetical order technically contains all the information a visitor needs, but it fails as wayfinding because it demands that the user do the cognitive work of filtering, orienting, and sequencing. Good wayfinding design does that work for the user. It chunks information into manageable groups, uses spatial position to mirror physical or logical layout, and maintains absolute consistency in its visual language so that once a user learns the system's conventions (blue means Terminal B, arrows point toward destinations, breadcrumbs show your path), they can navigate confidently without conscious effort. The goal is not to inform but to orient — to give users the continuous, effortless sense of knowing where they are and what to do next.
+At the fork a sign says “201 to 220 left, 221 to 240 right”. The number 214 lies between 201 and 220, so you go left. Then a door says 214. You have arrived.
+
+Now change one thing. At the fork the sign says “Ward B” instead. Nobody told you that room 214 is in ward B. The chain is broken there.
+
+Put signs where people must choose, and keep them short there. Give one place one name. Say things in more than one way: with a word, a number, a symbol and a color.
+
+Signs are not the only guides. Light, a view through a hall or a line on the floor can lead you too.
+
+Websites work in a similar way. The page title says where you are, and the menu says where you can go. Showing groups first and details later is called progressive disclosure.
+
+To test a way, let somebody go who does not know it. Note every doubt.

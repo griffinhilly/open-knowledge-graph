@@ -25,60 +25,80 @@ status: validated
 # Transitions and Textual Cohesion
 
 ## Core Idea
-Cohesion is the quality of a text that allows readers to follow the thread of thought from sentence to sentence and paragraph to paragraph without losing the connection to the central argument. Transitions achieve cohesion both locally (transitional words and phrases between sentences) and globally (bridge sentences between paragraphs that link the ending idea of one section to the opening of the next). The most powerful transitions are conceptual, not merely additive — showing contrast, causation, concession, or elaboration rather than just signaling 'another point follows.'
+Sentences hold together in two ways. A link word names a relation, as “nevertheless,” “otherwise” and “that is why” do. Or a word points back: “a trunk … the trunk … it … this find.” The relation has to be there first, and no link word can make one.
 
 ## How It's Best Learned
-Read only the last sentence of one paragraph and the first sentence of the next across a full essay, asking: is the conceptual bridge clear? If not, write a transition that makes the logical relationship explicit before trying to hide it in smoother prose.
+1. Write your sentences without any link word.
+2. Between each two, ask what the second has to do with the first.
+3. If it is clear, leave it.
+4. If your reader could go the wrong way, put in the word that names the relation.
+5. Test the word by saying it in plain words. “Nevertheless” means “in spite of that,” and “otherwise” means “if not.”
+6. If two sentences have nothing to do with each other, change the order, add the missing step or cut.
+7. Check the beginnings. Does the sentence begin with something that you know?
+
+If you are stuck, read the last words of one sentence and begin the next with them. Then smooth it. Cut a text apart and let a partner put it in order. Where they fail, a tie is missing.
 
 ## Common Misconceptions
-- Transition words like 'furthermore' and 'in addition' create cohesion; they only label a relationship the prose must already establish through content.
-- Cohesion is just a stylistic nicety; texts that lack it cause readers to lose track of the argument and disengage.
+- “More link words make a text clearer.” One wrong or useless link misleads.
+- “Link words are the only ties.” Nouns, pronouns and order do most of the work.
+- On “however” and “therefore” as nice openings: each one says something definite.
+- “A link word can join any two sentences.” Not when they share nothing.
+- “‘However’ is better than ‘but.’” They name the same relation, and one is more formal.
 
 ## Questions
 
 ```yaml
-- question: "A student writes: 'The experiment required careful temperature control. Furthermore, the cafeteria serves good pizza.' What does this example demonstrate about transition words?"
+- question: "“It had not rained for months. ___ the well was dry.” Which word names the relation?"
   type: multiple-choice
   options:
-    - "That 'furthermore' should be replaced with a stronger transitional phrase to make the connection clear"
-    - "That transitional words cannot create logical connections that don't already exist in the content"
-    - "That the two sentences address unrelated topics and should appear in different paragraphs"
-    - "That the student needs to add a third sentence between them to build the bridge"
-  answer: 1
-  explanation: "'Furthermore' is a label for a relationship — it tells the reader 'the next thing also supports the previous point.' But if there is no actual logical relationship between the two claims, the word creates nothing. The problem here is not the wrong transition word; it is the absence of any conceptual connection. Adding a different transition word ('however,' 'therefore') would fare no better. The fix is to establish content-level connection, not to swap labels."
-
-- question: "Which of the following best tests whether two paragraphs in an essay are cohesively connected?"
-  type: multiple-choice
-  options:
-    - "Checking that the first sentence of the second paragraph contains a transition word"
-    - "Verifying that both paragraphs address the same general topic as the thesis"
-    - "Reading the last sentence of the first and the first sentence of the second, then naming the exact logical relationship between them"
-    - "Confirming that each paragraph is approximately the same length to maintain structural balance"
+    - "However,"
+    - "For example,"
+    - "So"
+    - "Instead,"
   answer: 2
-  explanation: "The diagnostic question is: can you name, in your own words, the precise logical relationship between the ending idea of one paragraph and the opening idea of the next? If you can articulate it, the connection exists and can be expressed. If you cannot name the relationship, no transition word will supply one. This test forces the writer to think about content-level logic rather than surface-level labeling."
+  explanation: "No rain is the cause, and the dry well is the result."
 
-- question: "A well-chosen transition word like 'however' can create a contrast relationship between two sentences that do not otherwise contrast each other."
-  type: true-false
-  answer: false
-  explanation: "This is the primary misconception. 'However' labels a contrast — it tells the reader 'what follows qualifies what came before.' But the contrast must be present in the content; 'however' cannot manufacture one. Placing 'however' between two sentences that make compatible, non-contrasting claims confuses the reader rather than connecting them. Transition words are surface signals for conceptual relationships the prose must already establish."
+- question: "“Chess is an old game. However, our stairs creak.” What would help?"
+  type: multiple-choice
+  options:
+    - "“Therefore” in place of “however”"
+    - "no link word at all can mend it"
+    - "“Moreover” in place of “however”"
+    - "a comma taken out after it"
+  answer: 1
+  explanation: "The two sentences share nothing. Cut one or add what is missing."
 
-- question: "Cohesion can be achieved without any explicit transition words if the content of successive sentences picks up and advances an idea from the previous one."
+- question: "Two sentences can be tied together without any link word."
   type: true-false
   answer: true
-  explanation: "The Explainer makes exactly this point: once you can name the logical relationship, 'you can write it — and often you can write it without a transition word at all, because the relationship is embedded in the content itself.' Skilled writers frequently achieve cohesion through lexical repetition, pronoun reference, or structural continuation without any explicit transition markers. Transition words are one tool for signaling relationships, not a substitute for establishing them through content."
+  explanation: "“In the square stands an old well. The well has been dry since 1950.” The noun does it."
 
-- question: "Why should transitions be the last thing added to a draft rather than the first fix a writer reaches for when a paragraph feels disconnected?"
+- question: "“Otherwise” means “at the same time.”"
+  type: true-false
+  answer: false
+  explanation: "It means “if not”: “Shut the gate. Otherwise, the goats will be in the beans.”"
+
+- question: "Go on after “My grandmother left me a box of letters” with a sentence that begins with something known and ends with something new."
   type: short-answer
-  answer: "Transitions only signal logical relationships — they cannot create them. If a paragraph feels disconnected, the underlying problem is a missing conceptual link: the writer hasn't established what the second idea adds to, contrasts with, or follows from the first. Reaching for a transition word first papers over this gap with a label that promises a connection the content doesn't deliver. The fix must happen at the level of content — identifying what the logical relationship actually is (causation? contrast? elaboration?), then building that relationship into the sentences. Only after the conceptual bridge exists does it make sense to decide whether a transition word is needed to signal it."
-  explanation: "This sequence — content first, transitions last — is the practical takeaway. Transitions are the final polish, not the foundation. When writers add them first, they often discover they've labeled relationships they don't actually understand, and the writing becomes vague despite being heavily signposted."
+  answer: "For example: These letters tell of a shipwreck."
+  explanation: "“These letters” points back, and the shipwreck is new."
 ```
 
 ## Explainer
 
-You already know from topic sentences and unity that each paragraph should have a clear central claim. But a collection of unified paragraphs is not automatically a unified essay — it is a sequence of discrete claims that may or may not add up to an argument. **Cohesion** is what makes that addition visible. It is the quality of forward pull: the feeling, as a reader, that each sentence was the inevitable preparation for the next. Without it, even a well-organized essay feels like a series of separate assertions rather than a developing thought.
+Good sentences hold on to each other. Some do it with a link word such as “therefore.” Others do it with a word that points back, such as “it” or “this plan.”
 
-Think of cohesion at two levels. **Local cohesion** operates between sentences: each sentence should pick up something from the end of the previous one and carry it forward. This can happen through repetition of a key term, through a pronoun that refers back, or through a transition that names the logical relationship ("however," "therefore," "by contrast"). The classic problem is what some teachers call "the gap" — two sentences that are individually clear but that sit next to each other without any connection, forcing the reader to supply the logic themselves. When readers have to fill too many gaps, they lose the thread. **Global cohesion** operates between paragraphs: the last sentence of one paragraph and the first sentence of the next should share a conceptual bridge. This is often the hardest to see because writers assume their structural logic is obvious, but readers experience a paragraph break as a small discontinuity that needs to be bridged.
+Try this text:
 
-The misconception about transition words is worth dwelling on. "Furthermore," "in addition," and "however" are labels for logical relationships — they tell the reader what type of connection is coming. But they cannot create the connection if it doesn't exist in the content. "The sky is blue. Furthermore, the economy is struggling." Adding "furthermore" here is absurd, not because "furthermore" is a bad word, but because there is no logical relationship between those claims for it to label. The real test of a transition is this: can you name, in your own words, the exact logical relationship between the two sentences or paragraphs? If you can name it, you can write it — and often you can write it without a transition word at all, because the relationship is embedded in the content itself.
+“The village has a well. Therefore, it is deep. Moreover, a goat fell in. However, the goat could climb. Furthermore, it came out.”
 
-The practical skill is learning to read your own writing from a stranger's position. A useful technique: read only the final sentence of each paragraph in sequence. Does the progression tell a coherent story about your argument? If there are gaps or non sequiturs in that spine, those are your cohesion problems. Transitions are the last thing to add, not the first fix to reach for — they are surface signals for conceptual relationships you first need to establish through the content itself.
+1. Strike the links: “The village has a well. It is deep. A goat fell in. The goat could climb. It came out.”
+2. Find the relations. “Deep” is just one more fact, so join it: “The village has a deep well.” The fall is a new event: “One day.” The climbing is why it came out.
+3. Rebuild: “The village has a deep well. One day a goat fell in. But goats can climb, and this one was out again before anybody had found a rope.”
+4. See what ties it now: “a goat … goats … this one,” one “but” and one “and.”
+
+Now ask why this works. “A goat” brings in something new. “Goats” and “this one” then point back to it, so your reader never loses the animal. “But” stays because there is a turn: you might expect the goat to stay down there. The other links said nothing that the order did not say already.
+
+Link words name relations. “Even so” means in spite of it. “Otherwise” means if not. “Instead” means in place of it. “Meanwhile” means at the same time. “Moreover” adds one more thing of the same kind. “That is why” brings the result of a cause just named, and “for instance” gives a case.
+
+Many readers find it easy when a sentence begins with what they know. A link word cannot take the place of a good order. Some writers put links in at the end, and others while they write. Both work.

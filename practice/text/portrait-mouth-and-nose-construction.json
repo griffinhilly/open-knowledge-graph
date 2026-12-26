@@ -1,0 +1,206 @@
+{
+ "title": "Nose and mouth from blocks",
+ "intro": "You are learning to build the nose as a wedge and the mouth as a band on a tube. Then you shade the planes by the lamp and draw this person.",
+ "errors": {
+  "expects-light-from-above": {
+   "means": "You may be answering as if the lamp always stood overhead.",
+   "next": "Point at the lamp first, then at the plane."
+  },
+  "keeps-the-front-view": {
+   "means": "You may be drawing both sides alike in a turned head.",
+   "next": "Turn a paper wedge and look."
+  },
+  "mixes-up-the-tilts": {
+   "means": "You may be mixing up head up and head down.",
+   "next": "Tip a paper wedge before you answer."
+  },
+  "draws-a-line-for-a-turn": {
+   "means": "You may be putting an outline where a surface turns.",
+   "next": "Lay a tone on one side and rub the line out."
+  },
+  "builds-a-flat-mouth": {
+   "means": "You may be treating the mouth as flat.",
+   "next": "Put a paper strip round a cup."
+  },
+  "one-shape-for-all": {
+   "means": "You may be mending a nose or mouth that only differs from a model shape.",
+   "next": "Let the person decide, since the block is only a start."
+  },
+  "dark-side-as-light": {
+   "means": "You may be calling a place light because it is light in most pictures.",
+   "next": "Point from the place to the lamp. Does anything of the form lie between?"
+  },
+  "light-side-as-dark": {
+   "means": "You may be calling a place dark because it is dark under a ceiling lamp.",
+   "next": "Say first where the lamp stands this time."
+  },
+  "clear-side-as-between": {
+   "means": "You may be choosing the middle although the place looks right at the lamp or right away from it.",
+   "next": "Ask: which way does the place look, and where is the lamp?"
+  }
+ },
+ "tasks": {
+  "light-side-or-dark-side": {
+   "title": "Light side or dark side",
+   "about": "This checks that you can say how much light a plane gets."
+  },
+  "turn-tip-and-build": {
+   "title": "Turn, tip and build",
+   "about": "This checks that you can predict what shows when the head turns or tips, and find mistakes."
+  },
+  "a-wedge-and-a-cup": {
+   "title": "A wedge and a cup",
+   "materials": "Stiff white paper, blunt scissors, tape, a paper cup, pencil, a flashlight.",
+   "setup": "Fold a wedge: a triangle 8 cm high and 6 cm wide, folded down the middle. Add a small triangle as the underside. Tape it to a sheet. Tape a paper strip with two lips on it round the cup.",
+   "say": "1. Before you switch on, bet which planes will be dark. Mark them with a cross on a sketch.\n2. Light the wedge {l}, and look.\n3. Compare: {r}.\n4. Draw the wedge with tones only: light, middle, dark, no outline.\n5. Turn the cup a little. Which half of the mouth gets shorter? Draw both views.\n6. Write: “A plane is dark when …”",
+   "watch": [
+    {
+     "see": "If all planes look equally light:",
+     "means": "Other lamps help, or your light stands right in front.",
+     "next": "Switch the others off and move the light to one side."
+    },
+    {
+     "see": "If you drew an outline all the same:",
+     "means": "The hand knows it that way.",
+     "next": "Rub it out and see which edges are still there."
+    },
+    {
+     "see": "If the dark side has a faint glow:",
+     "means": "The table sends light back.",
+     "next": "Leave it a little lighter, but darker than the lit side."
+    },
+    {
+     "see": "If the mouth on the cup looks equally long on both sides:",
+     "means": "The cup still faces you.",
+     "next": "Turn it farther."
+    }
+   ],
+   "safety": "Use a flashlight or a cool LED lamp, never into eyes. Use no candle and no bulb that gets hot. Lay no cloth or paper over a lamp. Clear the floor before you darken the room, and put the cord where nobody trips.\nCut with blunt scissors, sitting down.\nDo not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade."
+  },
+  "one-block-three-people": {
+   "title": "One block, three people",
+   "materials": "Pencil, paper.",
+   "setup": "Three times, draw a light tube for the mouth and a wedge above it, turned {v}.",
+   "say": "1. First person: keep the blocks and only round their edges.\n2. Second person: {a}.\n3. Third person: {b}.\n4. Put the lamp for all three at the upper left, and shade the planes that look away.\n5. Check: is the far half of each mouth shorter than the near half?\n6. Is the far side plane narrower?\n7. Does the shadow of each nose fall to the lower right?\n8. Give each a skin tone you choose, light to very dark. Keep the order of the tones.",
+   "watch": [
+    {
+     "see": "If the three look like one person:",
+     "means": "The blocks were not changed enough.",
+     "next": "Change the width or length by a third."
+    },
+    {
+     "see": "If the mouth looks glued on:",
+     "means": "Both halves are equally long.",
+     "next": "Shorten the far half."
+    },
+    {
+     "see": "When one of them seems wrong to somebody:",
+     "means": "It differs from what they expect. Noses and mouths have many forms.",
+     "next": "Keep it."
+    },
+    {
+     "see": "If the dark skin tone lost its light side:",
+     "means": "All tones were pushed down alike.",
+     "next": "Keep the lit planes a step or two lighter."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade.\nUse made-up faces and people only. Nobody’s real face or body is judged, copied, measured or photographed."
+  }
+ },
+ "lines": {
+  "plane": "A wooden head stands upright and faces you. Left and right are the sides of the picture. There is one lamp and a dark room. How does this place look? Tap one. Then tap the check mark.",
+  "plane.h": "The plane looks toward the lamp.",
+  "plane.d": "The plane looks away from the lamp.",
+  "plane.m": "The lamp sends its light along the plane or at a slant.",
+  "plane.w1": "The underside looks down, away from the lamp.",
+  "plane.w2": "Now the underside looks at the lamp.",
+  "plane.w3": "This side looks left, toward the lamp.",
+  "plane.w4": "The wedge keeps the light off this side.",
+  "plane.w5": "The side turned away gets none.",
+  "plane.w6": "It looks right, where the lamp stands.",
+  "plane.w7": "It looks straight at you and at the lamp.",
+  "plane.w8": "It faces the lamp nearly squarely.",
+  "plane.w9": "The light runs down along this plane.",
+  "plane.w10": "It looks to the side, not up and not down.",
+  "plane.w11": "It looks to the side and only a little to you.",
+  "plane.w12": "The light meets it at a slant.",
+  "plane.w13": "It looks down and a little toward you.",
+  "plane.w14": "It looks down, like the slope under a roof edge.",
+  "plane.w15": "Its top looks at the lamp.",
+  "plane.w16": "With light from below the slope is lit.",
+  "plane.w17": "It looks up, away from this lamp.",
+  "plane.w18": "The hollow looks up, and the light comes from below.",
+  "plane.w19": "The bottom of the chin looks at the ground.",
+  "plane.w20": "It looks at the ground.",
+  "plane.w21": "It looks up at the lamp.",
+  "plane.w22": "The nose stands between window and wing.",
+  "plane.w23": "It looks at the window.",
+  "plane.w24": "The light sweeps across it from the side.",
+  "plane.w25": "The front looks at you, the light comes from the side.",
+  "plane.w26": "It looks at you, not at the window.",
+  "plane.w27": "The light runs down along the front.",
+  "plane.w28": "This plane looks to the side.",
+  "plane.w29": "The head keeps the light off its own front.",
+  "plane.w30": "The light comes along the front, not at it.",
+  "turn.i1": "What do you see more of? Tap one. Then tap the check mark.",
+  "turn.i1.why": "With the head back, the wedge shows its bottom, and the bridge looks short.",
+  "turn.i2": "What is hidden now? Tap one. Then tap the check mark.",
+  "turn.i2.why": "The underside turns away from you, and the tip hangs over the mouth.",
+  "turn.i3": "Which side plane gets wide? Tap one. Then tap the check mark.",
+  "turn.i3.why": "The side that turned toward you shows more. The far side gets narrow.",
+  "turn.i4": "What needs a change? Tap one. Then tap the check mark.",
+  "turn.i4.why": "The ball of the nose covers the far wing in part.",
+  "turn.i5": "Which half gets shorter? Tap one. Then tap the check mark.",
+  "turn.i5.why": "The band runs round a tube. The far half turns away.",
+  "turn.i6": "What do its ends do? Tap one. Then tap the check mark.",
+  "turn.i6.why": "Corners of the mouth lie farther back than its middle, like the ends of the strip.",
+  "turn.i7": "Where does the far corner go? Tap one. Then tap the check mark.",
+  "turn.i7.why": "Everything on a round form turns away with it.",
+  "turn.i8": "What is wrong? Tap one. Then tap the check mark.",
+  "turn.i8.why": "The lamp lights the side that looks at it.",
+  "turn.i9": "What do you see? Tap one. Then tap the check mark.",
+  "turn.i9.why": "A light plane beside a dark one shows an edge without a line.",
+  "turn.i10": "What could replace them? Tap one. Then tap the check mark.",
+  "turn.i10.why": "A turn is shown by a change of tone.",
+  "turn.i11": "Why does this look strange? Tap one. Then tap the check mark.",
+  "turn.i11.why": "Sun, sky and ceiling lamps stand high. So we are used to dark undersides.",
+  "turn.i12": "Where does the light seem to come from now? Tap one. Then tap the check mark.",
+  "turn.i12.why": "The bright planes now look toward the lower edge.",
+  "turn.i13": "When is this wrong? Tap one. Then tap the check mark.",
+  "turn.i13.why": "Tone follows the light. The upper lip looks down, so light from below hits it.",
+  "turn.i14": "What do you do with the wedge? Tap one. Then tap the check mark.",
+  "turn.i14.why": "A block is a starting shape. Its sides can have any width.",
+  "turn.i15": "How does the wedge help? Tap one. Then tap the check mark.",
+  "turn.i15.why": "The block follows the person, not the other way round.",
+  "turn.i16": "What goes wrong with A? Tap one. Then tap the check mark.",
+  "turn.i16.why": "From large to small. Nostrils sit in the underside, and that must be there first.",
+  "turn.i17": "What would help you? Tap one. Then tap the check mark.",
+  "turn.i17.why": "Light from your side fills all planes nearly alike. Light from one side makes them differ.",
+  "turn.i18": "Where does the nose throw its shadow? Tap one. Then tap the check mark.",
+  "turn.i18.why": "A shadow lies opposite the lamp.",
+  "turn.i19": "What is alike in both? Tap one. Then tap the check mark.",
+  "turn.i19.why": "The order from light to dark follows the planes. The tones themselves start from the material.",
+  "turn.i20": "How much of the lip line do you see, compared with the front? Tap one. Then tap the check mark.",
+  "turn.i20.why": "One half of the tube is turned away.",
+  "turn.i21": "What makes it softer and rounder? Tap one. Then tap the check mark.",
+  "turn.i21.why": "The lips press together more in some places than in others, so the shadow changes.",
+  "turn.i22": "What comes into sight? Tap one. Then tap the check mark.",
+  "turn.i22.why": "From below you look at the bottom of things.",
+  "turn.i23": "How does the nose look? Tap one. Then tap the check mark.",
+  "turn.i23.why": "From above, the tip covers the space below it, and the underside is hidden.",
+  "turn.i24": "What does this L show? Tap one. Then tap the check mark.",
+  "turn.i24.why": "It is a quick sign for a nose. Planes and light are not in it.",
+  "turn.i25": "Where does the spot belong? Tap one. Then tap the check mark.",
+  "turn.i25.why": "The spot lies where the curve faces the lamp.",
+  "turn.i26": "What do you do with the scar? Tap one. Then tap the check mark.",
+  "turn.i26.why": "It belongs to this face. Ask if you are not sure what the person wants to see.",
+  "turn.i27": "What do you draw next to it? Tap one. Then tap the check mark.",
+  "turn.i27.why": "The nose stands in front of the far cheek and hides it.",
+  "turn.i28": "What changes in the tones? Tap one. Then tap the check mark.",
+  "turn.i28.why": "Sharp folds make sharp steps, round forms make soft ones.",
+  "turn.i29": "What is the next step? Tap one. Then tap the check mark.",
+  "turn.i29.why": "Blocks hold the places and the light. After that you look at this person.",
+  "turn.i30": "Which planes swap their tones? Tap one. Then tap the check mark.",
+  "turn.i30.why": "Left and right change places. The underside stays away from a high lamp."
+ }
+}

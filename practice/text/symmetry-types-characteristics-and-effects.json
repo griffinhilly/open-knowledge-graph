@@ -93,7 +93,7 @@
   }
  },
  "lines": {
-  "motion": "The field is 6 squares wide. How was the right half made from the left half?",
+  "motion": "The field is 6 squares wide. How was the right half made from the left half? Tap one. Then tap the check mark.",
   "motion.m": "Each row of the right half is the row of the left half, read backward. No row changed its height.",
   "motion.t": "The top row of the left half, read backward, is the bottom row of the right half.",
   "motion.s": "Each row of the right half reads exactly like the row beside it.",
@@ -108,7 +108,7 @@
   "motion.w32": "It is nearly the turned piece, but one square in the second row of the right half is different.",
   "motion.w36": "It is nearly the slid piece, but one square in the first row of the right half is different.",
   "motion.w40": "It is nearly the turned piece, but one square in the third row of the right half is different.",
-  "signs": "Take the letters as plain printed capitals. Which motion leaves the sign or thing unchanged? A turn may be a half turn or a smaller one.",
+  "signs": "Take the letters as plain printed capitals. Which motion leaves the sign or thing unchanged? A turn may be a half turn or a smaller one. Tap one. Then tap the check mark.",
   "signs.f": "It has a mirror line. Upside down it looks different.",
   "signs.t": "Turned part of the way around it looks the same. No line gives mirror halves.",
   "signs.b": "It has a mirror line, and it also looks the same after part of a turn.",

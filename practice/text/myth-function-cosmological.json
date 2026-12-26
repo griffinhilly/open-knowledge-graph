@@ -84,7 +84,7 @@
   }
  },
  "lines": {
-  "lens": "Which work of the story is this speaker talking about?",
+  "lens": "Which work of the story is this speaker talking about? Tap one. Then tap the check mark.",
   "lens.w": "How things came to be and how they are ordered.",
   "lens.s": "Rules, rights, ranks and belonging.",
   "lens.i": "Fear, comfort, courage, growing up.",
@@ -121,7 +121,7 @@
   "lens.w31": "Shame grows smaller.",
   "lens.w32": "The reader’s age changes it.",
   "lens.w33": "The picture helps with fear.",
-  "check": "Where would you have to look first to check this claim?",
+  "check": "Where would you have to look first to check this claim? Tap one. Then tap the check mark.",
   "check.t": "It is about what is told.",
   "check.p": "It is about customs, laws, feasts, rulers.",
   "check.l": "It is about what somebody feels or thinks.",

@@ -23,56 +23,93 @@ status: validated
 # Consumption Patterns and Financial Identity
 
 ## Core Idea
-Spending reflects identity and values more than rational calculation. Understanding your consumption patterns—what you spend on, why, and how it connects to self-image—reveals opportunities for meaningful optimization. Some people can painlessly cut spending in areas they don't value deeply; others overspend on status signals without conscious awareness. Financial growth requires aligning spending with actual values.
+We buy things for what they do, and also for what they say about us. Other people, habits and feelings have a part in it, often without our noticing. To know your reasons does not mean that a wish is wrong. What someone owns does not tell what that person is worth.
 
 ## How It's Best Learned
-Analyze three months of spending in detail. For discretionary categories, ask: Does this spending align with my stated values? Am I buying things to impress others or because I genuinely value them?
+1. Take an invented person who buys a jacket with a famous name.
+2. Write four reasons: use, others, habit, feeling.
+3. Give each reason some of ten beans: how strong is it?
+4. Look at an ad and write what it promises without saying it.
+5. Work out how much of the price is for the name.
+6. Ask: what did the person hope for, and was it there after a month?
+7. Turn it around: when would you call the same purchase a good one?
+
+If you are stuck, ask: “Would the person buy it if nobody ever saw it?”
+
+Speak about invented people, not about what others in your group have.
+
+## Common Misconceptions
+
+- “I buy only for the use.” Feelings and other people are nearly always there, too.
+- “Buying for the look is wrong.” It is fine to know it and choose it.
+- “A higher price means better.” Part of it can be for the name.
+- “The joy of a new thing stays as it is.” Mostly we get used to it.
+- “One can see from somebody's things who they are.” One sees only the things.
 
 ## Questions
 
 ```yaml
-- question: "Marcus earns $90,000 per year — significantly more than when he earned $50,000 — yet still feels financially stretched and saves very little. Which concept best explains this pattern?"
+- question: "Rob earned more and more for years. Still nothing is left at the end of the month. What is a likely reason?"
   type: multiple-choice
   options:
-    - "Loss aversion — Marcus fears losing his higher standard of living more than he values savings"
-    - "Hedonic adaptation — his baseline level of satisfaction reset to his new spending level, making it feel necessary"
-    - "Status spending — Marcus consciously spends to impress his coworkers"
-    - "Availability bias — recent high-income purchases feel more salient than earlier frugal habits"
-  answer: 1
-  explanation: "Hedonic adaptation describes how people rapidly normalize new circumstances — including higher income — returning to a baseline sense of 'normal.' The lifestyle expands to absorb new income, so what was once discretionary becomes felt as necessary. This ratchet effect (easy to add spending, hard to cut) explains why income increases alone rarely solve financial strain. Loss aversion (option A) is related but explains the difficulty of cutting once normalized, not the normalization itself."
+    - "His costs grew along with his pay."
+    - "He was never paid."
+    - "He does not know what he earns."
+    - "Money becomes less if one looks at it."
+  answer: 0
+  explanation: "What was special becomes usual. This is called getting used to it."
 
-- question: "A woman buys coffee from an expensive boutique café every morning even though a cheaper coffee would taste nearly identical to her. She tells herself it's because she 'values quality.' A values audit might reveal this is actually:"
+- question: "A plain bag costs 15 dollars. The same bag with a famous sign costs 60. How much is paid for the sign?"
   type: multiple-choice
   options:
-    - "Rational optimization — paying for quality is always justified if you enjoy the product"
-    - "Status spending — the premium is for signaling taste and identity, not the coffee itself"
-    - "Hedonic adaptation — she has adapted to the taste and now requires it"
-    - "A revealed preference mismatch — she actually values saving money but forgets when tired in the morning"
-  answer: 1
-  explanation: "The scenario describes status spending: paying a significant premium not for meaningfully different quality but for the identity signal the brand or setting provides ('I'm someone who values craft coffee'). This isn't automatically wrong, but the values audit asks: is the premium earning genuine satisfaction, or is it maintaining a self-image? Option A is exactly the rationalization status spending produces. The key diagnostic question is whether she'd feel meaningfully worse with equally-tasting cheaper coffee — if not, the premium is identity, not quality."
+    - "15 dollars"
+    - "60 dollars"
+    - "45 dollars"
+    - "75 dollars"
+  answer: 2
+  explanation: "60 less 15 is 45."
 
-- question: "A person who consciously wants to save more money should expect that cutting spending in categories they genuinely value will feel just as painless as cutting categories they don't care about."
+- question: "It is just as hard to give up things you do not care about as things you love."
   type: true-false
   answer: false
-  explanation: "The insight from consumption-identity analysis is the opposite: spending aligned with genuine values is difficult and often psychologically costly to cut, which is fine — those cuts shouldn't be the target. The productive place to look is spending that doesn't align with stated values, where cuts rarely feel like sacrifice. The misconception is that financial discipline requires uniform willpower across all categories; the reality is that identity-aligned spending is stickier and deserves to stay."
+  explanation: "What one hardly cares about is easier to leave."
 
-- question: "Status spending tends to provide diminishing satisfaction over time because of hedonic adaptation, but it remains difficult to reduce because it is tied to identity and self-image."
+- question: "People often get used to a new thing, and the first joy gets smaller."
   type: true-false
   answer: true
-  explanation: "This is the core tension that makes consumption patterns financially harmful. Status spending delivers an initial satisfaction boost (the new car, the luxury brand), but adaptation rapidly erodes it. Yet cutting the spending feels threatening because it means revising one's self-image or losing social signals. The spending persists not because it keeps generating value but because stopping it feels like loss of identity — a form of loss aversion applied to self-concept."
+  explanation: "This is common, and nobody’s fault."
 
-- question: "What is a values audit, and why is comparing stated preferences to revealed preferences useful for someone trying to improve their financial situation?"
+- question: "A friend saves for shoes that “all” have. Which question could you ask without judging?"
   type: short-answer
-  answer: "A values audit compares what you say you value (stated preferences) to where you actually spend money (revealed preferences). Discrepancies — like saying you value travel but spending ten times more on restaurants — show where spending is being driven by habit, convenience, or identity signaling rather than genuine satisfaction. This matters because cuts in areas you don't deeply value rarely feel like sacrifice, making them the easiest place to reallocate money toward goals you actually care about."
-  explanation: "The audit makes the unconscious patterns visible without moral judgment. The goal isn't frugality as a virtue — it's intentional alignment. Revealed preferences are what your spending says you value; stated preferences are what you believe you value. Gaps between them are diagnostic. Spending heavily on status goods while underfunding stated priorities (travel, family, security) suggests the spending is serving identity needs that could be met more cheaply — once the driver is recognized."
+  answer: "For example: What do you like about them? Or: Would you want them if nobody saw them?"
+  explanation: "The question helps to think, and leaves the choice to the friend."
 ```
 
 ## Explainer
 
-From behavioral finance, you already know that spending decisions are rarely purely rational. Cognitive biases — availability bias, social proof, loss aversion — predictably distort how people allocate money. Consumption patterns take this further: they ask not just *what* distorts individual decisions, but *why* certain spending categories feel impossible to cut even when you rationally want to. The answer usually involves identity.
+Kaya is thirteen and has saved 80 dollars. In the store there are two sweaters. They look alike and feel alike. One costs 30 dollars. The other has a small bird on the chest and costs 75.
 
-Every purchase is partly a statement about who you are or who you want to be. This is not cynical — it is simply how humans use material goods as social signals. Expensive coffee shops signal values around craft and experience. Premium gym memberships signal a commitment to health. High-end tools signal seriousness. Brand-name clothing signals taste or status. None of these purchases are automatically bad, but the pattern becomes financially destructive when the identity signal matters more than the underlying good — when you're paying a 3x premium for the logo rather than the product. **Status spending** refers specifically to consumption driven by the desire to be perceived a certain way by others, and it tends to be both expensive and difficult to acknowledge directly.
+75 less 30 is 45.
 
-**Hedonic adaptation** compounds the problem. You already know from behavioral finance that people rapidly return to a baseline level of satisfaction after major events. The same effect applies to purchases: the new car that felt thrilling in month one feels ordinary by month six, and the spending level it required has been absorbed into your baseline. This ratchet effect — spending increases are easy to normalize, spending decreases feel like deprivation — explains why people earning twice as much as they need can still feel financially stretched. The lifestyle expanded to absorb the income.
+So 45 dollars are for the bird. That is more than half of the price.
 
-The practical intervention is a **values audit**: comparing your actual spending categories to your stated priorities without judgment. If you say you value travel but spend ten times more on dining out than saving for trips, your spending pattern reveals a mismatch between stated and revealed preferences. This is not necessarily wrong — maybe you genuinely value the social experience of dining — but making the mismatch explicit gives you the choice. The goal is not minimalism or frugality as virtues in themselves, but intentional alignment between what you spend on and what actually generates satisfaction. Cutting spending in categories you don't genuinely value rarely feels like sacrifice; overspending on status signals rarely generates lasting satisfaction. The categories you can cut without regret are the most valuable place to look first.
+Why would anybody pay for a bird? Because the bird talks. It says, “I belong to you.” Two girls in Kaya's class have it. That is a real reason. To belong is important to nearly everyone.
+
+Kaya makes a list of her reasons.
+
+Use: both sweaters are warm.
+Others: only the bird is seen.
+Habit: none.
+Feeling: she had a bad day, and the store is bright.
+
+Does the list tell her what to buy? No. It only shows what the 45 dollars are for. Now she can ask, “Will I still be glad about the bird in two months?”
+
+People get used to things. The first joy is strong, then it gets smaller. That is so with sweaters, phones and cars. The price stays paid.
+
+Ads know all this. They seldom say, “This sweater is warm.” They show laughing friends. They sell the friends along with the sweater, but the friends are not in the bag.
+
+When people earn more, they often get used to that, too. A larger apartment or better food feels normal after a year. Then again nothing is left. That is no weakness of character. It happens to many.
+
+Kaya takes the plain one this time. Her cousin takes the bird and wears it for three years. Both can be right.
+
+The list cannot tell one thing: who somebody is. An old coat may mean too little money, or a memory that matters, or nothing at all. So it is better to ask than to guess, and best not to make remarks.

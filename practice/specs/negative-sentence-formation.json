@@ -1,0 +1,836 @@
+{
+ "topic": "negative-sentence-formation",
+ "learner": "self",
+ "understand": {
+  "place": "in school English “not” goes right after the first helping verb: She has not eaten; or after a form of “be”: The soup is not hot",
+  "do": "with no helping verb and no “be,” a form of “do” comes in: He left; He did not leave",
+  "once": "the time and the -s are shown once, on the helper; the main verb goes back to its plain form: did not leave, does not walk",
+  "short": "n’t is “not” joined to the helper: does not, doesn’t; it never joins the main verb",
+  "scope": "what the negative word stands on matters: Not all the cups broke; None of the cups broke",
+  "kinds": "dialects have rules of their own: in many kinds of English “I ain’t never seen it” is one negation, marked twice; school English marks it once"
+ },
+ "can": {
+  "mark": {
+   "claim": "explain",
+   "does": "tells a sound negative from one with a missing helper or a double mark"
+  },
+  "scope": {
+   "claim": "explain",
+   "does": "says what a negative sentence rules out and what it leaves open"
+  },
+  "dialect": {
+   "claim": "transfer",
+   "does": "works out the rule behind the negatives of another kind of English"
+  },
+  "turn": {
+   "claim": "produce",
+   "does": "writes a rule with and without a negative and compares what it leaves open"
+  }
+ },
+ "errors": {
+  "ok-as-twice": {
+   "looks": "calls a sound negative doubly marked",
+   "suggests": "may take the plain verb for a missing ending",
+   "next": "which word shows the time? is it only one?"
+  },
+  "ok-as-missing": {
+   "looks": "looks for a helper that is there already",
+   "suggests": "a form of “be” or a short form may be easy to overlook",
+   "next": "point to the word right before “not” or n’t"
+  },
+  "twice-as-ok": {
+   "looks": "does not see that the time or the -s is shown twice",
+   "suggests": "the sense is clear, so the second mark is easy to miss",
+   "next": "after do, does or did: is the verb in its plain form?"
+  },
+  "twice-as-missing": {
+   "looks": "says that the helper is missing",
+   "suggests": "may feel that something is off, but not what",
+   "next": "is there a do, does or did? then look at the main verb"
+  },
+  "missing-as-ok": {
+   "looks": "accepts a negative with no helper",
+   "suggests": "other languages, old books and some dialects build it so",
+   "next": "name the helper; if you find none, one is missing"
+  },
+  "missing-as-twice": {
+   "looks": "says that the time is shown twice",
+   "suggests": "may have looked at the main verb only",
+   "next": "is there any helping verb at all?"
+  },
+  "too-strong": {
+   "looks": "reads “not all” as “none”",
+   "suggests": "may hear only the no",
+   "next": "could one or two still be left?"
+  },
+  "too-weak": {
+   "looks": "leaves a door open that the sentence shuts",
+   "suggests": "may expect an exception",
+   "next": "is one single case still allowed?"
+  },
+  "moves-the-not": {
+   "looks": "lets “not” work on another part",
+   "suggests": "the word can stand far from what it denies",
+   "next": "which part does it deny? say the sentence with that part changed"
+  },
+  "adds-a-fact": {
+   "looks": "adds something that the sentence does not say",
+   "suggests": "it is likely, so it feels said",
+   "next": "which word says so?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-mark-is-enough",
+   "can": "mark",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mark",
+    "groups": {
+     "k": "It works: one helper, one mark of time",
+     "t": "The time or the -s is marked twice",
+     "m": "A helping verb is missing"
+    },
+    "items": [
+     {
+      "t": "The baker did not sell any bread on Monday.",
+      "g": "k",
+      "w": "k1",
+      "e": {
+       "t": "ok-as-twice",
+       "m": "ok-as-missing"
+      }
+     },
+     {
+      "t": "The bus did not stopped at our corner.",
+      "g": "t",
+      "w": "t1",
+      "e": {
+       "k": "twice-as-ok",
+       "m": "twice-as-missing"
+      }
+     },
+     {
+      "t": "I not understand the last question.",
+      "g": "m",
+      "w": "m1",
+      "e": {
+       "k": "missing-as-ok",
+       "t": "missing-as-twice"
+      }
+     },
+     {
+      "t": "My phone isn’t in my jacket.",
+      "g": "k",
+      "w": "k2",
+      "e": {
+       "t": "ok-as-twice",
+       "m": "ok-as-missing"
+      }
+     },
+     {
+      "t": "Yusuf doesn’t likes loud music.",
+      "g": "t",
+      "w": "t2",
+      "e": {
+       "k": "twice-as-ok",
+       "m": "twice-as-missing"
+      }
+     },
+     {
+      "t": "The lift not working today.",
+      "g": "m",
+      "w": "m2",
+      "e": {
+       "k": "missing-as-ok",
+       "t": "missing-as-twice"
+      }
+     },
+     {
+      "t": "We have not met your cousin yet.",
+      "g": "k",
+      "w": "k3",
+      "e": {
+       "t": "ok-as-twice",
+       "m": "ok-as-missing"
+      }
+     },
+     {
+      "t": "We didn’t saw the rainbow.",
+      "g": "t",
+      "w": "t3",
+      "e": {
+       "k": "twice-as-ok",
+       "m": "twice-as-missing"
+      }
+     },
+     {
+      "t": "She not finished her soup yet.",
+      "g": "m",
+      "w": "m3",
+      "e": {
+       "k": "missing-as-ok",
+       "t": "missing-as-twice"
+      }
+     },
+     {
+      "t": "Amir doesn’t do the dishes on Fridays.",
+      "g": "k",
+      "w": "k4",
+      "e": {
+       "t": "ok-as-twice",
+       "m": "ok-as-missing"
+      }
+     },
+     {
+      "t": "The key does not fits the lock.",
+      "g": "t",
+      "w": "t4",
+      "e": {
+       "k": "twice-as-ok",
+       "m": "twice-as-missing"
+      }
+     },
+     {
+      "t": "We not went to the lake on Sunday.",
+      "g": "m",
+      "w": "m4",
+      "e": {
+       "k": "missing-as-ok",
+       "t": "missing-as-twice"
+      }
+     },
+     {
+      "t": "The twins were not asleep at ten.",
+      "g": "k",
+      "w": "k5",
+      "e": {
+       "t": "ok-as-twice",
+       "m": "ok-as-missing"
+      }
+     },
+     {
+      "t": "My aunt didn’t brought the drums.",
+      "g": "t",
+      "w": "t5",
+      "e": {
+       "k": "twice-as-ok",
+       "m": "twice-as-missing"
+      }
+     },
+     {
+      "t": "My brother not tall for his age.",
+      "g": "m",
+      "w": "m5",
+      "e": {
+       "k": "missing-as-ok",
+       "t": "missing-as-twice"
+      }
+     },
+     {
+      "t": "You should not feed the pigeons.",
+      "g": "k",
+      "w": "k6",
+      "e": {
+       "t": "ok-as-twice",
+       "m": "ok-as-missing"
+      }
+     },
+     {
+      "t": "The river did not froze last winter.",
+      "g": "t",
+      "w": "t6",
+      "e": {
+       "k": "twice-as-ok",
+       "m": "twice-as-missing"
+      }
+     },
+     {
+      "t": "The shop not open before nine.",
+      "g": "m",
+      "w": "m6",
+      "e": {
+       "k": "missing-as-ok",
+       "t": "missing-as-twice"
+      }
+     },
+     {
+      "t": "It did not hurt at all.",
+      "g": "k",
+      "w": "k7",
+      "e": {
+       "t": "ok-as-twice",
+       "m": "ok-as-missing"
+      }
+     },
+     {
+      "t": "Lena doesn’t has a middle name.",
+      "g": "t",
+      "w": "t7",
+      "e": {
+       "k": "twice-as-ok",
+       "m": "twice-as-missing"
+      }
+     },
+     {
+      "t": "They not going to believe this.",
+      "g": "m",
+      "w": "m7",
+      "e": {
+       "k": "missing-as-ok",
+       "t": "missing-as-twice"
+      }
+     },
+     {
+      "t": "Nadia hasn’t been waiting long.",
+      "g": "k",
+      "w": "k8",
+      "e": {
+       "t": "ok-as-twice",
+       "m": "ok-as-missing"
+      }
+     },
+     {
+      "t": "Nobody told us, so we didn’t knew.",
+      "g": "t",
+      "w": "t8",
+      "e": {
+       "k": "twice-as-ok",
+       "m": "twice-as-missing"
+      }
+     },
+     {
+      "t": "Our cat not eats fish.",
+      "g": "m",
+      "w": "m8",
+      "e": {
+       "k": "missing-as-ok",
+       "t": "missing-as-twice"
+      }
+     },
+     {
+      "t": "They don’t have a garden.",
+      "g": "k",
+      "w": "k9",
+      "e": {
+       "t": "ok-as-twice",
+       "m": "ok-as-missing"
+      }
+     },
+     {
+      "t": "This window does not opens in winter.",
+      "g": "t",
+      "w": "t9",
+      "e": {
+       "k": "twice-as-ok",
+       "m": "twice-as-missing"
+      }
+     },
+     {
+      "t": "He not been to the new library.",
+      "g": "m",
+      "w": "m9",
+      "e": {
+       "k": "missing-as-ok",
+       "t": "missing-as-twice"
+      }
+     },
+     {
+      "t": "I would not have noticed the crack.",
+      "g": "k",
+      "w": "k10",
+      "e": {
+       "t": "ok-as-twice",
+       "m": "ok-as-missing"
+      }
+     },
+     {
+      "t": "They didn’t took the short way.",
+      "g": "t",
+      "w": "t10",
+      "e": {
+       "k": "twice-as-ok",
+       "m": "twice-as-missing"
+      }
+     },
+     {
+      "t": "You not need a ticket for the park.",
+      "g": "m",
+      "w": "m10",
+      "e": {
+       "k": "missing-as-ok",
+       "t": "missing-as-twice"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-left-open",
+   "can": "scope",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "scope",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Not all the cups broke.",
+      "a": "At least one cup is whole.",
+      "no": {
+       "Every cup is whole.": "too-strong",
+       "All the cups broke.": "moves-the-not"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "None of the cups broke.",
+      "a": "Every cup is still whole.",
+      "no": {
+       "One or two may have broken.": "too-weak",
+       "A few of the cups broke.": "moves-the-not"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "You don’t have to bring food.",
+      "a": "You may bring food or not.",
+      "no": {
+       "Food is forbidden.": "too-strong",
+       "You must bring food.": "moves-the-not"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Guests must not bring food.",
+      "a": "Food is not allowed.",
+      "no": {
+       "Food is welcome but not needed.": "too-weak",
+       "They need not bring it, but they may.": "too-weak"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "We all went to the show, but not Omar.",
+      "a": "Omar stayed away.",
+      "no": {
+       "Omar went without us.": "moves-the-not",
+       "None of us went.": "too-strong"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "I don’t think it will rain.",
+      "a": "I expect a dry day.",
+      "no": {
+       "I have no idea about the weather.": "moves-the-not",
+       "I know for sure that it stays dry.": "too-strong"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Kim did not call on Monday but on Tuesday.",
+      "a": "Kim did call.",
+      "no": {
+       "Kim never called.": "too-strong",
+       "Kim called on both days.": "too-weak"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Hardly anybody saw the eclipse.",
+      "a": "Only a few saw it.",
+      "no": {
+       "Most people saw it.": "moves-the-not",
+       "No one saw it.": "too-strong"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The soup is not unpleasant.",
+      "a": "It is quite all right.",
+      "no": {
+       "It tastes bad.": "moves-the-not",
+       "It is the best soup ever.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "No dogs may enter except guide dogs.",
+      "a": "Guide dogs may enter.",
+      "no": {
+       "No dog at all may enter.": "too-strong",
+       "Quiet dogs may enter.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "She never goes there without her sister.",
+      "a": "If she goes there, her sister goes too.",
+      "no": {
+       "She never goes there.": "moves-the-not",
+       "Her sister never goes there.": "moves-the-not"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Neither road leads to the lake.",
+      "a": "Both roads lead somewhere else.",
+      "no": {
+       "One of the roads leads there.": "too-weak",
+       "There is no way to the lake.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Pavel hasn’t finished the book yet.",
+      "a": "He still has some pages to read.",
+      "no": {
+       "He has given the book up.": "adds-a-fact",
+       "He has read it to the end.": "moves-the-not"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Pavel no longer plays the tuba.",
+      "a": "He used to play it.",
+      "no": {
+       "He never played it.": "too-strong",
+       "He plays it now and then.": "too-weak"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Not a single seat was free.",
+      "a": "The place was full.",
+      "no": {
+       "One seat was free.": "moves-the-not",
+       "Two or three seats were free.": "too-weak"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The painter did not leave because of the noise; the light was bad.",
+      "a": "The painter left.",
+      "no": {
+       "The painter stayed.": "moves-the-not",
+       "The noise drove the painter out.": "too-weak"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "We did not see anyone we knew.",
+      "a": "We may have seen strangers.",
+      "no": {
+       "We saw nobody at all.": "too-strong",
+       "We met an old friend.": "too-weak"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Aisha couldn’t have been happier.",
+      "a": "She was as happy as can be.",
+      "no": {
+       "She was rather unhappy.": "moves-the-not",
+       "She could have been happier.": "moves-the-not"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "It is not the price that worries me.",
+      "a": "Something else worries me.",
+      "no": {
+       "Nothing worries me.": "too-strong",
+       "The price worries me a little.": "too-weak"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The museum is open, but not only on Mondays.",
+      "a": "It is open on other days too.",
+      "no": {
+       "It is shut on Mondays.": "moves-the-not",
+       "It is open on Mondays and no other day.": "moves-the-not"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A singer from a dialect area says: “I ain’t never been late.”",
+      "a": "The singer has always been on time.",
+      "no": {
+       "The singer has been late at least once.": "moves-the-not",
+       "The singer is late now and then.": "too-weak"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "In a kind of Southern speech: “Nobody couldn’t lift it.”",
+      "a": "It was too heavy for everybody.",
+      "no": {
+       "Everybody could lift it.": "moves-the-not",
+       "One person could lift it.": "too-weak"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "I didn’t say that he took it.",
+      "a": "I made no such claim.",
+      "no": {
+       "I said that he did not take it.": "moves-the-not",
+       "He did not take it.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "I said that he didn’t take it.",
+      "a": "I told somebody that he did not take it.",
+      "no": {
+       "I kept quiet about it.": "moves-the-not",
+       "I said nothing about him.": "moves-the-not"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-the-rule-of-a-dialect",
+   "can": "dialect",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "African American English, about habits",
+      "a": "“He don’t be in school.”",
+      "b": "“They don’t be home before six.”",
+      "c": "“I don’t be with them all the time.”",
+      "r": "“don’t be” tells what is usually not so; “don’t” stays the same with every subject"
+     },
+     {
+      "w": "many kinds of English, in Alabama and elsewhere",
+      "a": "“I ain’t never been there.”",
+      "b": "“She didn’t say nothing.”",
+      "c": "“We don’t have no milk.”",
+      "r": "the helper is negative, and words like “ever,” “anything” and “any” turn negative with it; it still counts once"
+     },
+     {
+      "w": "a play by Shakespeare, written in the 1590s",
+      "a": "“You know not what you do.”",
+      "b": "“He heareth not, he stirreth not.” (heareth = hears)",
+      "c": "“By my heel, I care not.”",
+      "r": "“not” follows the main verb itself; no “do” is needed"
+     },
+     {
+      "w": "Scots and Scottish English",
+      "a": "“They dinnae smoke.” (They do not smoke.)",
+      "b": "“They cannae leave.”",
+      "c": "“He willnae smoke.”",
+      "r": "“-nae” joins the helper just as n’t does"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "three sentences from {w}: {a} {b} {c}",
+   "ask": "before you read on, act like a language researcher: what do the three have in common? | say each one in school English | write the rule in one sentence | compare it with this one: {r} | test your rule: make a fourth sentence | which rule of school English is different? name the place, not a winner",
+   "watch": [
+    {
+     "see": "you write that the speakers make mistakes",
+     "means": "three sentences built alike are a pattern, and a pattern is a rule",
+     "next": "say what the pattern is"
+    },
+    {
+     "see": "your rule only says that it is a negative",
+     "means": "true for all four",
+     "next": "say where the negative word stands and what it does to the words near it"
+    },
+    {
+     "see": "you count two negatives as a yes",
+     "means": "that is a rule of sums, not of these dialects",
+     "next": "ask what the speaker wants to say"
+    },
+    {
+     "see": "your fourth sentence has the same words with a new name",
+     "means": "it is a start",
+     "next": "change the verb as well"
+    }
+   ],
+   "safety": "use the examples on paper; do not imitate a person’s way of speaking to their face"
+  },
+  {
+   "id": "say-it-without-not",
+   "can": "turn",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a library",
+      "n": "“Do not talk loudly.”",
+      "y": "“Please whisper.”",
+      "g": "whether you may talk in a normal voice"
+     },
+     {
+      "p": "a pool",
+      "n": "“No running.”",
+      "y": "“Walk.”",
+      "g": "whether you may hop"
+     },
+     {
+      "p": "a train",
+      "n": "“Do not block the doors.”",
+      "y": "“Move into the car.”",
+      "g": "where you should stand"
+     },
+     {
+      "p": "a garden",
+      "n": "“Don’t step on the beds.”",
+      "y": "“Stay on the path.”",
+      "g": "whether the grass is allowed"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a sign for {p}: {n}",
+   "ask": "write what it wants without any negative word | one way: {y} | what did the negative sign leave open? for example: {g} | does the other sign forbid more than the first? | write three rules for a place you make up, each in both ways | when is the negative one better? find one case",
+   "watch": [
+    {
+     "see": "you only take out “not”: “Do talk loudly”",
+     "means": "that turns the rule round",
+     "next": "ask what people should do instead"
+    },
+    {
+     "see": "the new sign still has “avoid” or “without”",
+     "means": "those words are negative too",
+     "next": "name what is left when the bad thing is gone"
+    },
+    {
+     "see": "you find that one of them is always better",
+     "means": "they do different work",
+     "next": "think of a danger: what must be shut out at once?"
+    },
+    {
+     "see": "both signs allow the same",
+     "means": "then you have found an exact pair",
+     "next": "look for a stubborn visitor who could still find a gap"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the history of the rule against two negatives": "double-negatives-standard-usage",
+  "negative words at the front (Never have I)": "subject-auxiliary-inversion",
+  "ain’t and other dialect forms as errors": "never scored",
+  "Have you not / hasn’t a car": "differs between countries"
+ },
+ "sources": [
+  "https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/questions-and-negatives",
+  "https://ygdp.yale.edu/phenomena/negative-concord",
+  "https://ygdp.yale.edu/phenomena/invariant-be",
+  "https://www.gutenberg.org/cache/epub/1513/pg1513.txt (Romeo and Juliet, opened)",
+  "https://abdn.ac.uk/media/site/llmvc/documents/Weir-Syntax-of-imperatives-in-Scots.pdf (opened)",
+  "https://eprints.whiterose.ac.uk/206522/1/ThomsEtAlL2023EnglishContractedNegationRevisited.pdf (opened)"
+ ],
+ "lines": {
+  "mark": "By the rules of school English, how is this negative built?",
+  "mark.k": "one helper or form of “be,” then “not,” then the plain verb or the rest",
+  "mark.t": "the helper shows the time already, so the main verb goes back to its plain form",
+  "mark.m": "“not” needs a helping verb or a form of “be” to stand on",
+  "mark.k1": "“did” shows the past, and “sell” is plain",
+  "mark.t1": "“did” shows the past; so it is “stop”",
+  "mark.m1": "a form of “do” comes in: I do not understand",
+  "mark.k2": "“is” can carry “not” itself; here n’t is joined to it",
+  "mark.t2": "“does” has the -s already; so it is “like”",
+  "mark.m2": "a form of “be” comes in: is not working",
+  "mark.k3": "“have” is the helper, and “met” belongs to it: have met",
+  "mark.t3": "“did” shows the past; so it is “see”",
+  "mark.m3": "“has” comes in: she has not finished",
+  "mark.k4": "“does” is the helper, and the plain “do” is the main verb",
+  "mark.t4": "“does” has the -s already; so it is “fit”",
+  "mark.m4": "“did” comes in: we did not go",
+  "mark.k5": "“were” is a form of “be” and carries “not”",
+  "mark.t5": "“did” shows the past; so it is “bring”",
+  "mark.m5": "a form of “be” comes in: is not tall",
+  "mark.k6": "“should” is the helper, and “feed” is plain",
+  "mark.t6": "“did” shows the past; so it is “freeze”",
+  "mark.m6": "“does” comes in, or “is”: does not open, is not open",
+  "mark.k7": "“hurt” looks the same in the past; after “did” it is the plain form",
+  "mark.t7": "“does” has the -s already; so it is “have”",
+  "mark.m7": "a form of “be” comes in: are not going",
+  "mark.k8": "“has” is the first helper, and n’t joins it",
+  "mark.t8": "“did” shows the past; so it is “know”",
+  "mark.m8": "“does” comes in: does not eat",
+  "mark.k9": "“do” is the helper, and “have” is the main verb",
+  "mark.t9": "“does” has the -s already; so it is “open”",
+  "mark.m9": "“has” comes in: he has not been",
+  "mark.k10": "“would” is the first of two helpers; “not” follows the first",
+  "mark.t10": "“did” shows the past; so it is “take”",
+  "mark.m10": "“do” comes in: you do not need",
+  "scope.i1": "What does this sentence tell you?",
+  "scope.i1.why": "“not” stands on “all”: some did not break",
+  "scope.i2": "What does this sentence tell you?",
+  "scope.i2.why": "“none” leaves no cup out",
+  "scope.i3": "What does this sentence tell you?",
+  "scope.i3.why": "“not” takes away the duty; it does not forbid",
+  "scope.i4": "What does this sentence tell you?",
+  "scope.i4.why": "here “must not” forbids",
+  "scope.i5": "What does this sentence tell you?",
+  "scope.i5.why": "“not Omar” is short for: Omar did not go",
+  "scope.i6": "What does this sentence tell you?",
+  "scope.i6.why": "“not” stands by “think” but works on the rain",
+  "scope.i7": "What does this sentence tell you?",
+  "scope.i7.why": "“not … but” swaps the day; the call took place",
+  "scope.i8": "What does this sentence tell you?",
+  "scope.i8.why": "“hardly” is a negative word: almost nobody",
+  "scope.i9": "What does this sentence tell you?",
+  "scope.i9.why": "two negatives on two different words: not bad, but no great praise",
+  "scope.i10": "What does this sentence tell you?",
+  "scope.i10.why": "“except” opens the rule for one group",
+  "scope.i11": "What does this sentence tell you?",
+  "scope.i11.why": "“never” and “without” together: always with her",
+  "scope.i12": "What does this sentence tell you?",
+  "scope.i12.why": "“neither” rules out the two, not a third road",
+  "scope.i13": "What does this sentence tell you?",
+  "scope.i13.why": "“not yet” says: up to now, no",
+  "scope.i14": "What does this sentence tell you?",
+  "scope.i14.why": "“no longer” says that it was so before",
+  "scope.i15": "What does this sentence tell you?",
+  "scope.i15.why": "“not a single” means zero",
+  "scope.i16": "What does this sentence tell you?",
+  "scope.i16.why": "“not” denies the reason, and the second part gives the true one",
+  "scope.i17": "What does this sentence tell you?",
+  "scope.i17.why": "only people we knew are ruled out",
+  "scope.i18": "What does this sentence tell you?",
+  "scope.i18.why": "no happier state was possible",
+  "scope.i19": "What does this sentence tell you?",
+  "scope.i19.why": "“not” stands on “the price,” not on the worry",
+  "scope.i20": "What does this sentence tell you?",
+  "scope.i20.why": "“not” works on “only”: Mondays and more",
+  "scope.i21": "What does the singer mean?",
+  "scope.i21.why": "in this dialect the negative is marked twice and counts once",
+  "scope.i22": "What does the speaker mean?",
+  "scope.i22.why": "two marks, one negation: this is a rule of the dialect",
+  "scope.i23": "What does this sentence tell you?",
+  "scope.i23.why": "“not” stands on “say”; what he did stays open",
+  "scope.i24": "What does this sentence tell you?",
+  "scope.i24.why": "“not” stands on “take”; the saying took place"
+ }
+}

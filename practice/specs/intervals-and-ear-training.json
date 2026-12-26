@@ -1,0 +1,1248 @@
+{
+ "topic": "intervals-and-ear-training",
+ "learner": "self",
+ "understand": {
+  "terms": "school terms: interval, half step (semitone), major, minor, perfect, inversion, consonant, relative pitch, quarter tone",
+  "number": "the number comes from the letters, both ends counted: C to G is C D E F G, a fifth",
+  "kind": "the kind comes from the half steps: a third has 3 (minor) or 4 (major)",
+  "turn": "turn an interval over (put the lower note on top): the two numbers make 9, the half steps make 12, major becomes minor, perfect stays perfect",
+  "anchor": "an anchor is a tune you know that opens with the interval; check the first two different notes, not just the title",
+  "train": "ear training is practice in small doses; naming intervals needs no perfect pitch",
+  "smaller": "there are smaller steps than the half step: quarter tones are used in writing down much Arabic music",
+  "eye": "who does not hear can work out every interval from letters, a keyboard or frets"
+ },
+ "can": {
+  "hear": {
+   "claim": "recognize",
+   "does": "hears which of two notes a quarter tone apart is higher"
+  },
+  "name": {
+   "claim": "produce",
+   "does": "names an interval from two notes"
+  },
+  "turn": {
+   "claim": "explain",
+   "does": "turns intervals over and says why it works"
+  },
+  "anchor": {
+   "claim": "transfer",
+   "does": "checks anchor tunes and finds the wrong one"
+  },
+  "grid": {
+   "claim": "transfer",
+   "does": "trains with own anchors"
+  }
+ },
+ "errors": {
+  "mixed-up": {
+   "looks": "taps the other sound",
+   "suggests": "a quarter tone is a very small step; or the words were swapped",
+   "next": "use the games with letters; they train the same thing by eye"
+  },
+  "picks-higher-always": {
+   "looks": "always taps the higher sound",
+   "suggests": "may listen for one word only",
+   "next": "read the question again before you tap"
+  },
+  "picks-lower-always": {
+   "looks": "always taps the lower sound",
+   "suggests": "may listen for one word only",
+   "next": "read the question again before you tap"
+  },
+  "right-number-wrong-kind": {
+   "looks": "has the right number, but major for minor or the other way round",
+   "suggests": "the half steps are one off",
+   "next": "count the half steps on a keyboard or a fretboard"
+  },
+  "counts-the-letters-wrong": {
+   "looks": "is one number off",
+   "suggests": "may have left out the first or the last letter",
+   "next": "say all letters aloud, both ends too"
+  },
+  "adds-to-eight": {
+   "looks": "makes the two numbers add up to 8",
+   "suggests": "the note that turns is counted twice, so it is 9",
+   "next": "try it with a third: C–E and E–C"
+  },
+  "keeps-the-kind": {
+   "looks": "leaves major major after turning",
+   "suggests": "what is wide becomes narrow",
+   "next": "count the half steps: 4 and 8"
+  },
+  "miscounts-half-steps": {
+   "looks": "is one or two half steps off",
+   "suggests": "may have counted keys and not moves",
+   "next": "the first move is one"
+  },
+  "goes-by-the-title": {
+   "looks": "trusts the title and looks at other notes",
+   "suggests": "many tunes repeat the first note",
+   "next": "write out the first notes and find the first change"
+  }
+ },
+ "tasks": [
+  {
+   "id": "hear-a-quarter-tone",
+   "can": "hear",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "soundPair",
+   "items": 8,
+   "params": {
+    "by": "pitch",
+    "semitones": 0.5
+   }
+  },
+  {
+   "id": "name-the-interval",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "int",
+    "items": [
+     {
+      "id": "i1",
+      "a": "major third",
+      "no": {
+       "minor third": "right-number-wrong-kind",
+       "perfect fourth": "counts-the-letters-wrong"
+      },
+      "show": "G♭ up to the next B♭"
+     },
+     {
+      "id": "i2",
+      "a": "minor third",
+      "no": {
+       "major third": "right-number-wrong-kind",
+       "major second": "counts-the-letters-wrong"
+      },
+      "show": "A flute plays E, then the G above it."
+     },
+     {
+      "id": "i3",
+      "a": "perfect fifth",
+      "no": {
+       "major sixth": "counts-the-letters-wrong",
+       "perfect fourth": "counts-the-letters-wrong"
+      },
+      "show": "On paper stand C♯ and, above it, G♯."
+     },
+     {
+      "id": "i4",
+      "a": "perfect fourth",
+      "no": {
+       "minor third": "counts-the-letters-wrong",
+       "perfect fifth": "counts-the-letters-wrong"
+      },
+      "show": "Two bells: the low one gives A♭, the high one the next D♭."
+     },
+     {
+      "id": "i5",
+      "a": "major sixth",
+      "no": {
+       "minor sixth": "right-number-wrong-kind",
+       "perfect fifth": "counts-the-letters-wrong"
+      },
+      "show": "The left finger is on G♭, the right one on the E♭ above."
+     },
+     {
+      "id": "i6",
+      "a": "minor sixth",
+      "no": {
+       "major sixth": "right-number-wrong-kind",
+       "minor seventh": "counts-the-letters-wrong"
+      },
+      "show": "A tune jumps from B up to G."
+     },
+     {
+      "id": "i7",
+      "a": "major second",
+      "no": {
+       "minor second": "right-number-wrong-kind",
+       "minor third": "counts-the-letters-wrong"
+      },
+      "show": "A tuner shows G♯ for the first singer and A♯, higher, for the second."
+     },
+     {
+      "id": "i8",
+      "a": "minor second",
+      "no": {
+       "major second": "right-number-wrong-kind",
+       "major third": "counts-the-letters-wrong"
+      },
+      "show": "Guitar: open string B, then the C above it on the same string."
+     },
+     {
+      "id": "i9",
+      "a": "minor seventh",
+      "no": {
+       "major seventh": "right-number-wrong-kind",
+       "major sixth": "counts-the-letters-wrong"
+      },
+      "show": "D up to the next C"
+     },
+     {
+      "id": "i10",
+      "a": "major seventh",
+      "no": {
+       "minor seventh": "right-number-wrong-kind",
+       "minor sixth": "counts-the-letters-wrong"
+      },
+      "show": "A flute plays B, then the A♯ above it."
+     },
+     {
+      "id": "i11",
+      "a": "major third",
+      "no": {
+       "minor third": "right-number-wrong-kind",
+       "major second": "counts-the-letters-wrong"
+      },
+      "show": "On paper stand F and, above it, A."
+     },
+     {
+      "id": "i12",
+      "a": "minor third",
+      "no": {
+       "major third": "right-number-wrong-kind",
+       "minor second": "counts-the-letters-wrong"
+      },
+      "show": "Two bells: the low one gives E♭, the high one the next G♭."
+     },
+     {
+      "id": "i13",
+      "a": "perfect fifth",
+      "no": {
+       "minor sixth": "counts-the-letters-wrong",
+       "major sixth": "counts-the-letters-wrong"
+      },
+      "show": "The left finger is on E♭, the right one on the B♭ above."
+     },
+     {
+      "id": "i14",
+      "a": "perfect fourth",
+      "no": {
+       "minor third": "counts-the-letters-wrong",
+       "perfect fifth": "counts-the-letters-wrong"
+      },
+      "show": "A tune jumps from F up to B♭."
+     },
+     {
+      "id": "i15",
+      "a": "major sixth",
+      "no": {
+       "minor sixth": "right-number-wrong-kind",
+       "perfect fifth": "counts-the-letters-wrong"
+      },
+      "show": "A tuner shows E for the first singer and C♯, higher, for the second."
+     },
+     {
+      "id": "i16",
+      "a": "minor sixth",
+      "no": {
+       "major sixth": "right-number-wrong-kind",
+       "minor seventh": "counts-the-letters-wrong"
+      },
+      "show": "Guitar: open string A, then the F above it on the same string."
+     },
+     {
+      "id": "i17",
+      "a": "major second",
+      "no": {
+       "minor second": "right-number-wrong-kind",
+       "minor third": "counts-the-letters-wrong"
+      },
+      "show": "B♭ up to the next C"
+     },
+     {
+      "id": "i18",
+      "a": "minor second",
+      "no": {
+       "major second": "right-number-wrong-kind",
+       "major third": "counts-the-letters-wrong"
+      },
+      "show": "A flute plays C♯, then the D above it."
+     },
+     {
+      "id": "i19",
+      "a": "minor seventh",
+      "no": {
+       "major seventh": "right-number-wrong-kind",
+       "minor sixth": "counts-the-letters-wrong"
+      },
+      "show": "On paper stand B and, above it, A."
+     },
+     {
+      "id": "i20",
+      "a": "major seventh",
+      "no": {
+       "minor seventh": "right-number-wrong-kind",
+       "minor sixth": "counts-the-letters-wrong"
+      },
+      "show": "Two bells: the low one gives F, the high one the next E."
+     },
+     {
+      "id": "i21",
+      "a": "major third",
+      "no": {
+       "minor third": "right-number-wrong-kind",
+       "major second": "counts-the-letters-wrong"
+      },
+      "show": "The left finger is on E♭, the right one on the G above."
+     },
+     {
+      "id": "i22",
+      "a": "minor third",
+      "no": {
+       "major third": "right-number-wrong-kind",
+       "perfect fourth": "counts-the-letters-wrong"
+      },
+      "show": "A tune jumps from G up to B♭."
+     },
+     {
+      "id": "i23",
+      "a": "perfect fifth",
+      "no": {
+       "minor sixth": "counts-the-letters-wrong",
+       "major sixth": "counts-the-letters-wrong"
+      },
+      "show": "A tuner shows F for the first singer and C, higher, for the second."
+     },
+     {
+      "id": "i24",
+      "a": "perfect fourth",
+      "no": {
+       "minor third": "counts-the-letters-wrong",
+       "major third": "counts-the-letters-wrong"
+      },
+      "show": "Guitar: open string D, then the G above it on the same string."
+     },
+     {
+      "id": "i25",
+      "a": "major sixth",
+      "no": {
+       "minor sixth": "right-number-wrong-kind",
+       "major seventh": "counts-the-letters-wrong"
+      },
+      "show": "D♭ up to the next B♭"
+     },
+     {
+      "id": "i26",
+      "a": "minor sixth",
+      "no": {
+       "major sixth": "right-number-wrong-kind",
+       "perfect fifth": "counts-the-letters-wrong"
+      },
+      "show": "A flute plays C♯, then the A above it."
+     },
+     {
+      "id": "i27",
+      "a": "major second",
+      "no": {
+       "minor second": "right-number-wrong-kind",
+       "major third": "counts-the-letters-wrong"
+      },
+      "show": "On paper stand C and, above it, D."
+     },
+     {
+      "id": "i28",
+      "a": "minor second",
+      "no": {
+       "major second": "right-number-wrong-kind",
+       "minor third": "counts-the-letters-wrong"
+      },
+      "show": "Two bells: the low one gives G♯, the high one the next A."
+     },
+     {
+      "id": "i29",
+      "a": "minor seventh",
+      "no": {
+       "major seventh": "right-number-wrong-kind",
+       "minor sixth": "counts-the-letters-wrong"
+      },
+      "show": "The left finger is on C, the right one on the B♭ above."
+     },
+     {
+      "id": "i30",
+      "a": "major seventh",
+      "no": {
+       "minor seventh": "right-number-wrong-kind",
+       "minor sixth": "counts-the-letters-wrong"
+      },
+      "show": "A tune jumps from C up to B."
+     },
+     {
+      "id": "i31",
+      "a": "major third",
+      "no": {
+       "minor third": "right-number-wrong-kind",
+       "perfect fourth": "counts-the-letters-wrong"
+      },
+      "show": "A tuner shows A♭ for the first singer and C, higher, for the second."
+     },
+     {
+      "id": "i32",
+      "a": "minor third",
+      "no": {
+       "major third": "right-number-wrong-kind",
+       "minor second": "counts-the-letters-wrong"
+      },
+      "show": "Guitar: open string D, then the F above it on the same string."
+     }
+    ]
+   }
+  },
+  {
+   "id": "turn-it-over",
+   "can": "turn",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "turn",
+    "items": [
+     {
+      "id": "i1",
+      "a": "minor sixth",
+      "no": {
+       "major sixth": "keeps-the-kind",
+       "perfect fifth": "adds-to-eight"
+      },
+      "show": "C to E is a major third. Now the C moves up an octave, above the E."
+     },
+     {
+      "id": "i2",
+      "a": "perfect fourth",
+      "no": {
+       "minor third": "adds-to-eight",
+       "major third": "adds-to-eight"
+      },
+      "show": "A singer has D, the other A above it: a perfect fifth. They swap places; the A is now below."
+     },
+     {
+      "id": "i3",
+      "a": "major sixth",
+      "no": {
+       "minor sixth": "keeps-the-kind",
+       "perfect fifth": "adds-to-eight"
+      },
+      "show": "Turn over a minor third: the lower note goes on top."
+     },
+     {
+      "id": "i4",
+      "a": "minor third",
+      "no": {
+       "major third": "keeps-the-kind",
+       "minor second": "adds-to-eight"
+      },
+      "show": "In bar 1 the flute is a major sixth above the violin. In bar 2 the violin plays its note an octave higher and lands above the flute."
+     },
+     {
+      "id": "i5",
+      "a": "perfect fifth",
+      "no": {
+       "perfect fourth": "adds-to-eight",
+       "minor sixth": "adds-to-eight"
+      },
+      "show": "G to C is a perfect fourth. Now the G moves up an octave, above the C."
+     },
+     {
+      "id": "i6",
+      "a": "major second",
+      "no": {
+       "minor second": "keeps-the-kind",
+       "minor third": "adds-to-eight"
+      },
+      "show": "A singer has A, the other G above it: a minor seventh. They swap places; the G is now below."
+     },
+     {
+      "id": "i7",
+      "a": "minor seventh",
+      "no": {
+       "major seventh": "keeps-the-kind",
+       "minor sixth": "adds-to-eight"
+      },
+      "show": "Turn over a major second: the lower note goes on top."
+     },
+     {
+      "id": "i8",
+      "a": "major seventh",
+      "no": {
+       "minor seventh": "keeps-the-kind",
+       "minor sixth": "adds-to-eight"
+      },
+      "show": "In bar 1 the flute is a minor second above the violin. In bar 2 the violin plays its note an octave higher and lands above the flute."
+     },
+     {
+      "id": "i9",
+      "a": "major sixth",
+      "no": {
+       "minor sixth": "keeps-the-kind",
+       "perfect fifth": "adds-to-eight"
+      },
+      "show": "D to F is a minor third. Now the D moves up an octave, above the F."
+     },
+     {
+      "id": "i10",
+      "a": "minor second",
+      "no": {
+       "major second": "keeps-the-kind",
+       "minor third": "adds-to-eight"
+      },
+      "show": "A singer has G, the other F♯ above it: a major seventh. They swap places; the F♯ is now below."
+     },
+     {
+      "id": "i11",
+      "a": "minor third",
+      "no": {
+       "major third": "keeps-the-kind",
+       "minor second": "adds-to-eight"
+      },
+      "show": "Turn over a major sixth: the lower note goes on top."
+     },
+     {
+      "id": "i12",
+      "a": "major third",
+      "no": {
+       "minor third": "keeps-the-kind",
+       "minor second": "adds-to-eight"
+      },
+      "show": "In bar 1 the flute is a minor sixth above the violin. In bar 2 the violin plays its note an octave higher and lands above the flute."
+     },
+     {
+      "id": "i13",
+      "a": "11",
+      "no": {
+       "12": "miscounts-half-steps",
+       "13": "miscounts-half-steps"
+      },
+      "show": "An interval has 1 half steps."
+     },
+     {
+      "id": "i14",
+      "a": "9",
+      "no": {
+       "8": "miscounts-half-steps",
+       "10": "miscounts-half-steps"
+      },
+      "show": "From the low note to the high note you count 3 frets on one string."
+     },
+     {
+      "id": "i15",
+      "a": "8",
+      "no": {
+       "7": "miscounts-half-steps",
+       "5": "adds-to-eight"
+      },
+      "show": "A synthesizer adds 4 half steps to your note."
+     },
+     {
+      "id": "i16",
+      "a": "7",
+      "no": {
+       "8": "miscounts-half-steps",
+       "9": "miscounts-half-steps"
+      },
+      "show": "An interval has 5 half steps."
+     },
+     {
+      "id": "i17",
+      "a": "4",
+      "no": {
+       "3": "miscounts-half-steps",
+       "5": "miscounts-half-steps"
+      },
+      "show": "From the low note to the high note you count 8 frets on one string."
+     },
+     {
+      "id": "i18",
+      "a": "3",
+      "no": {
+       "2": "miscounts-half-steps",
+       "1": "miscounts-half-steps"
+      },
+      "show": "A synthesizer adds 9 half steps to your note."
+     },
+     {
+      "id": "i19",
+      "a": "2",
+      "no": {
+       "3": "miscounts-half-steps",
+       "4": "miscounts-half-steps"
+      },
+      "show": "An interval has 10 half steps."
+     },
+     {
+      "id": "i20",
+      "a": "1",
+      "no": {
+       "2": "miscounts-half-steps",
+       "3": "miscounts-half-steps"
+      },
+      "show": "From the low note to the high note you count 11 frets on one string."
+     },
+     {
+      "id": "i21",
+      "a": "10",
+      "no": {
+       "9": "miscounts-half-steps",
+       "7": "adds-to-eight"
+      },
+      "show": "A synthesizer adds 2 half steps to your note."
+     },
+     {
+      "id": "i22",
+      "a": "the two numbers must make 9",
+      "no": {
+       "they must make 10": "adds-to-eight",
+       "nothing, it is a second": "miscounts-half-steps"
+      },
+      "show": "Someone writes: “A sixth turned over is a second, for 6 + 2 = 8.”"
+     },
+     {
+      "id": "i23",
+      "a": "it must be a minor sixth",
+      "no": {
+       "it must be a major fifth": "miscounts-half-steps",
+       "nothing at all": "keeps-the-kind"
+      },
+      "show": "Someone writes: “A major third turned over is a major sixth.”"
+     },
+     {
+      "id": "i24",
+      "a": "the one with 6 half steps",
+      "no": {
+       "the one with 5 half steps": "miscounts-half-steps",
+       "the one with 7 half steps": "miscounts-half-steps"
+      },
+      "show": "Which interval keeps its half steps when it is turned over?"
+     },
+     {
+      "id": "i25",
+      "a": "a perfect fourth",
+      "no": {
+       "a perfect fifth": "miscounts-half-steps",
+       "a minor seventh": "miscounts-half-steps"
+      },
+      "show": "A perfect fourth is turned over, and then once more."
+     },
+     {
+      "id": "i26",
+      "a": "one note is counted twice",
+      "no": {
+       "the octave has 9 notes": "adds-to-eight",
+       "half steps are counted too": "miscounts-half-steps"
+      },
+      "show": "“Why 9 and not 8?” asks Tom."
+     },
+     {
+      "id": "i27",
+      "a": "wide plus narrow fills the octave",
+      "no": {
+       "minor always sounds sadder": "miscounts-half-steps",
+       "major lies higher than minor": "keeps-the-kind"
+      },
+      "show": "Major turns into minor, says the rule."
+     },
+     {
+      "id": "i28",
+      "a": "a perfect fourth",
+      "no": {
+       "a perfect fifth": "miscounts-half-steps",
+       "a major second": "miscounts-half-steps"
+      },
+      "show": "A fifth from C up is G. You go down from C to a G instead."
+     },
+     {
+      "id": "i29",
+      "a": "an octave",
+      "no": {
+       "a ninth": "miscounts-half-steps",
+       "a seventh": "miscounts-half-steps"
+      },
+      "show": "A piano tuner goes up a fifth and then up a fourth."
+     },
+     {
+      "id": "i30",
+      "a": "at fret 5",
+      "no": {
+       "at fret 4": "miscounts-half-steps",
+       "at fret 7": "miscounts-half-steps"
+      },
+      "show": "Two strings are a fourth apart: 5 half steps."
+     }
+    ]
+   }
+  },
+  {
+   "id": "check-the-anchors",
+   "can": "anchor",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "anch",
+    "items": [
+     {
+      "id": "i1",
+      "a": "perfect fifth",
+      "no": {
+       "perfect fourth": "goes-by-the-title",
+       "minor sixth": "goes-by-the-title"
+      },
+      "show": "Anchor list: “Twinkle, Twinkle, Little Star” starts C C G G A A G."
+     },
+     {
+      "id": "i2",
+      "a": "major second",
+      "no": {
+       "minor third": "goes-by-the-title",
+       "minor second": "goes-by-the-title"
+      },
+      "show": "You look for an anchor in “Mary Had a Little Lamb”. Its notes: E D C D, and the first move goes down."
+     },
+     {
+      "id": "i3",
+      "a": "major second",
+      "no": {
+       "minor second": "right-number-wrong-kind",
+       "minor third": "goes-by-the-title"
+      },
+      "show": "A friend uses “Frère Jacques” for ear training. It begins C D E C."
+     },
+     {
+      "id": "i4",
+      "a": "major third",
+      "no": {
+       "minor third": "right-number-wrong-kind",
+       "minor second": "goes-by-the-title"
+      },
+      "show": "Anchor list: “When the Saints Go Marching In” starts C E F G."
+     },
+     {
+      "id": "i5",
+      "a": "minor second",
+      "no": {
+       "major second": "right-number-wrong-kind",
+       "minor third": "goes-by-the-title"
+      },
+      "show": "You look for an anchor in “Ode to Joy”. Its notes: E E F G."
+     },
+     {
+      "id": "i6",
+      "a": "minor third",
+      "no": {
+       "major third": "right-number-wrong-kind",
+       "minor second": "goes-by-the-title"
+      },
+      "show": "A friend uses “The Star-Spangled Banner” for ear training. It begins G E C, going down."
+     },
+     {
+      "id": "i7",
+      "a": "major sixth",
+      "no": {
+       "minor sixth": "right-number-wrong-kind",
+       "perfect fifth": "goes-by-the-title"
+      },
+      "show": "Anchor list: “My Bonnie Lies Over the Ocean” starts G E D C, with a jump up to the E."
+     },
+     {
+      "id": "i8",
+      "a": "perfect fourth",
+      "no": {
+       "minor third": "goes-by-the-title",
+       "major third": "goes-by-the-title"
+      },
+      "show": "You look for an anchor in “Amazing Grace”. Its notes: G C E C E."
+     },
+     {
+      "id": "i9",
+      "a": "minor third",
+      "no": {
+       "major third": "right-number-wrong-kind",
+       "minor second": "goes-by-the-title"
+      },
+      "show": "A friend uses “Greensleeves” for ear training. It begins A C D E."
+     },
+     {
+      "id": "i10",
+      "a": "perfect fourth",
+      "no": {
+       "minor third": "goes-by-the-title",
+       "major third": "goes-by-the-title"
+      },
+      "show": "Anchor list: “Auld Lang Syne” starts C F F F A."
+     },
+     {
+      "id": "i11",
+      "a": "minor third",
+      "no": {
+       "major third": "right-number-wrong-kind",
+       "minor second": "goes-by-the-title"
+      },
+      "show": "You look for an anchor in “Brahms’ Lullaby”. Its notes: E E G."
+     },
+     {
+      "id": "i12",
+      "a": "major third",
+      "no": {
+       "minor third": "right-number-wrong-kind",
+       "minor second": "goes-by-the-title"
+      },
+      "show": "A friend uses “Swing Low, Sweet Chariot” for ear training. It begins A F A F, and the first move goes down."
+     },
+     {
+      "id": "i13",
+      "a": "“Amazing Grace”",
+      "no": {
+       "“Greensleeves”": "goes-by-the-title",
+       "“Auld Lang Syne”": "goes-by-the-title"
+      },
+      "show": "From an old handout, first change of note:\n“Amazing Grace”, G C E C E: minor third\n“Greensleeves”, A C D E: minor third\n“Auld Lang Syne”, C F F F A: perfect fourth"
+     },
+     {
+      "id": "i14",
+      "a": "“Amazing Grace”",
+      "no": {
+       "“Greensleeves”": "goes-by-the-title",
+       "“Auld Lang Syne”": "goes-by-the-title"
+      },
+      "show": "A quiz app shows:\n“Greensleeves”, A C D E: minor third\n“Amazing Grace”, G C E C E: major third\n“Auld Lang Syne”, C F F F A: perfect fourth"
+     },
+     {
+      "id": "i15",
+      "a": "“When the Saints”",
+      "no": {
+       "“Ode to Joy”": "goes-by-the-title",
+       "“Auld Lang Syne”": "goes-by-the-title"
+      },
+      "show": "Three tips from a cousin:\n“Ode to Joy”, E E F G: minor second\n“Auld Lang Syne”, C F F F A: perfect fourth\n“When the Saints”, C E F G: minor third"
+     },
+     {
+      "id": "i16",
+      "a": "“Greensleeves”",
+      "no": {
+       "“Brahms’ Lullaby”": "goes-by-the-title",
+       "“Auld Lang Syne”": "goes-by-the-title"
+      },
+      "show": "A list on a classroom wall:\n“Greensleeves”, A C D E: major second\n“Brahms’ Lullaby”, E E G: minor third\n“Auld Lang Syne”, C F F F A: perfect fourth"
+     },
+     {
+      "id": "i17",
+      "a": "“Frère Jacques”",
+      "no": {
+       "“Twinkle, Twinkle”": "goes-by-the-title",
+       "“Swing Low”": "goes-by-the-title"
+      },
+      "show": "Someone’s ear-training notes:\n“Twinkle, Twinkle”, C C G G A A G: perfect fifth\n“Frère Jacques”, C D E C: major third\n“Swing Low”, A F A F: falling major third"
+     },
+     {
+      "id": "i18",
+      "a": "“Twinkle, Twinkle”",
+      "no": {
+       "“Amazing Grace”": "goes-by-the-title",
+       "“Brahms’ Lullaby”": "goes-by-the-title"
+      },
+      "show": "From an old handout, first change of note:\n“Amazing Grace”, G C E C E: perfect fourth\n“Brahms’ Lullaby”, E E G: minor third\n“Twinkle, Twinkle”, C C G G A A G: minor sixth"
+     },
+     {
+      "id": "i19",
+      "a": "“Auld Lang Syne”",
+      "no": {
+       "“Frère Jacques”": "goes-by-the-title",
+       "“When the Saints”": "goes-by-the-title"
+      },
+      "show": "A quiz app shows:\n“Auld Lang Syne”, C F F F A: perfect fifth\n“Frère Jacques”, C D E C: major second\n“When the Saints”, C E F G: major third"
+     },
+     {
+      "id": "i20",
+      "a": "“Auld Lang Syne”",
+      "no": {
+       "“The Star-Spangled Banner”": "goes-by-the-title",
+       "“Ode to Joy”": "goes-by-the-title"
+      },
+      "show": "Three tips from a cousin:\n“The Star-Spangled Banner”, G E C E G C: falling minor third\n“Auld Lang Syne”, C F F F A: major third\n“Ode to Joy”, E E F G: minor second"
+     },
+     {
+      "id": "i21",
+      "a": "“Greensleeves”",
+      "no": {
+       "“Swing Low”": "goes-by-the-title",
+       "“Amazing Grace”": "goes-by-the-title"
+      },
+      "show": "A list on a classroom wall:\n“Swing Low”, A F A F: falling major third\n“Amazing Grace”, G C E C E: perfect fourth\n“Greensleeves”, A C D E: major third"
+     },
+     {
+      "id": "i22",
+      "a": "“Frère Jacques”",
+      "no": {
+       "“Brahms’ Lullaby”": "goes-by-the-title",
+       "“The Star-Spangled Banner”": "goes-by-the-title"
+      },
+      "show": "Someone’s ear-training notes:\n“Frère Jacques”, C D E C: major third\n“Brahms’ Lullaby”, E E G: minor third\n“The Star-Spangled Banner”, G E C E G C: falling minor third"
+     },
+     {
+      "id": "i23",
+      "a": "“Auld Lang Syne”",
+      "no": {
+       "“Twinkle, Twinkle”": "goes-by-the-title",
+       "“Greensleeves”": "goes-by-the-title"
+      },
+      "show": "From an old handout, first change of note:\n“Twinkle, Twinkle”, C C G G A A G: perfect fifth\n“Auld Lang Syne”, C F F F A: perfect fifth\n“Greensleeves”, A C D E: minor third"
+     },
+     {
+      "id": "i24",
+      "a": "“Ode to Joy”",
+      "no": {
+       "“The Star-Spangled Banner”": "goes-by-the-title",
+       "“Amazing Grace”": "goes-by-the-title"
+      },
+      "show": "A quiz app shows:\n“The Star-Spangled Banner”, G E C E G C: falling minor third\n“Amazing Grace”, G C E C E: perfect fourth\n“Ode to Joy”, E E F G: major third"
+     },
+     {
+      "id": "i25",
+      "a": "“Auld Lang Syne”",
+      "no": {
+       "“Ode to Joy”": "goes-by-the-title",
+       "“When the Saints”": "goes-by-the-title"
+      },
+      "show": "Three tips from a cousin:\n“Auld Lang Syne”, C F F F A: perfect fifth\n“Ode to Joy”, E E F G: minor second\n“When the Saints”, C E F G: major third"
+     },
+     {
+      "id": "i26",
+      "a": "“Ode to Joy”",
+      "no": {
+       "“Swing Low”": "goes-by-the-title",
+       "“The Star-Spangled Banner”": "goes-by-the-title"
+      },
+      "show": "A list on a classroom wall:\n“Swing Low”, A F A F: falling major third\n“Ode to Joy”, E E F G: major second\n“The Star-Spangled Banner”, G E C E G C: falling minor third"
+     },
+     {
+      "id": "i27",
+      "a": "“Auld Lang Syne”",
+      "no": {
+       "“Brahms’ Lullaby”": "goes-by-the-title",
+       "“Greensleeves”": "goes-by-the-title"
+      },
+      "show": "Someone’s ear-training notes:\n“Brahms’ Lullaby”, E E G: minor third\n“Greensleeves”, A C D E: minor third\n“Auld Lang Syne”, C F F F A: perfect fifth"
+     },
+     {
+      "id": "i28",
+      "a": "“Auld Lang Syne”",
+      "no": {
+       "“Ode to Joy”": "goes-by-the-title",
+       "“Greensleeves”": "goes-by-the-title"
+      },
+      "show": "From an old handout, first change of note:\n“Auld Lang Syne”, C F F F A: major third\n“Ode to Joy”, E E F G: minor second\n“Greensleeves”, A C D E: minor third"
+     },
+     {
+      "id": "i29",
+      "a": "“Brahms’ Lullaby”",
+      "no": {
+       "“Auld Lang Syne”": "goes-by-the-title",
+       "“Twinkle, Twinkle”": "goes-by-the-title"
+      },
+      "show": "A quiz app shows:\n“Auld Lang Syne”, C F F F A: perfect fourth\n“Brahms’ Lullaby”, E E G: minor second\n“Twinkle, Twinkle”, C C G G A A G: perfect fifth"
+     },
+     {
+      "id": "i30",
+      "a": "“Swing Low”",
+      "no": {
+       "“When the Saints”": "goes-by-the-title",
+       "“Ode to Joy”": "goes-by-the-title"
+      },
+      "show": "Three tips from a cousin:\n“When the Saints”, C E F G: major third\n“Ode to Joy”, E E F G: minor second\n“Swing Low”, A F A F: falling minor second"
+     },
+     {
+      "id": "i31",
+      "a": "“Ode to Joy”",
+      "no": {
+       "“Auld Lang Syne”": "goes-by-the-title",
+       "“Amazing Grace”": "goes-by-the-title"
+      },
+      "show": "A list on a classroom wall:\n“Ode to Joy”, E E F G: major third\n“Auld Lang Syne”, C F F F A: perfect fourth\n“Amazing Grace”, G C E C E: perfect fourth"
+     },
+     {
+      "id": "i32",
+      "a": "“Amazing Grace”",
+      "no": {
+       "“Twinkle, Twinkle”": "goes-by-the-title",
+       "“When the Saints”": "goes-by-the-title"
+      },
+      "show": "Someone’s ear-training notes:\n“Twinkle, Twinkle”, C C G G A A G: perfect fifth\n“Amazing Grace”, G C E C E: perfect fifth\n“When the Saints”, C E F G: major third"
+     }
+    ]
+   }
+  },
+  {
+   "id": "your-own-anchors",
+   "can": "grid",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a major second and a perfect fifth",
+      "c": "2 and 7"
+     },
+     {
+      "a": "a perfect fourth and an octave",
+      "c": "5 and 12"
+     },
+     {
+      "a": "a minor third and a major sixth",
+      "c": "3 and 9"
+     },
+     {
+      "a": "a major third and a perfect fourth",
+      "c": "4 and 5"
+     }
+    ]
+   },
+   "materials": "paper, pencil; an instrument, a free keyboard app, or a drawn keyboard",
+   "setup": "today’s pair: {a}\nHalf steps: {c}",
+   "ask": "find a tune you know, from any music you grew up with, that opens with each of the two | check it: play or draw the first notes and count the half steps | then twelve rounds: a coin decides which of the two you play, always from another start note | a partner plays, or record twelve in mixed order today and answer tomorrow | no naming at first: say near or far; then the name | write a list of hits; how many would guessing give? (about six of twelve) | by eye: do the same with two frets or two keys that somebody covers after one second",
+   "watch": [
+    {
+     "see": "you get eight of twelve",
+     "means": "that can still be luck",
+     "next": "do another twelve before you trust it"
+    },
+    {
+     "see": "a tune helps only from its usual start note",
+     "means": "you may know the notes, not the gap",
+     "next": "sing or finger the opening from a new note"
+    },
+    {
+     "see": "you mix up fourth and fifth",
+     "means": "many people do",
+     "next": "fill the gap with steps and count them on your fingers"
+    },
+    {
+     "see": "your tune opens with a repeated note",
+     "means": "the first change is what counts",
+     "next": "write the letters down and look for it"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over; headphones low, or none"
+  }
+ ],
+ "left_out": {
+  "naming an interval by ear on the screen": "the engine can only ask which of two notes is higher; a game that plays two notes and asks for the interval is missing",
+  "songs still under copyright as anchors": "use your own at home",
+  "chords": "major and minor mood covers them"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Interval_(music)",
+  "https://en.wikipedia.org/wiki/Arabic_maqam"
+ ],
+ "lines": {
+  "int.i1": "which interval is it?",
+  "int.i1.why": "letters G A B: a third; 4 half steps: major",
+  "int.i2": "which interval is it?",
+  "int.i2.why": "letters E F G: a third; 3 half steps: minor",
+  "int.i3": "which interval is it?",
+  "int.i3.why": "letters C D E F G: a fifth; 7 half steps: perfect",
+  "int.i4": "which interval is it?",
+  "int.i4.why": "letters A B C D: a fourth; 5 half steps: perfect",
+  "int.i5": "which interval is it?",
+  "int.i5.why": "letters G A B C D E: a sixth; 9 half steps: major",
+  "int.i6": "which interval is it?",
+  "int.i6.why": "letters B C D E F G: a sixth; 8 half steps: minor",
+  "int.i7": "which interval is it?",
+  "int.i7.why": "letters G A: a second; 2 half steps: major",
+  "int.i8": "which interval is it?",
+  "int.i8.why": "letters B C: a second; 1 half step: minor",
+  "int.i9": "which interval is it?",
+  "int.i9.why": "letters D E F G A B C: a seventh; 10 half steps: minor",
+  "int.i10": "which interval is it?",
+  "int.i10.why": "letters B C D E F G A: a seventh; 11 half steps: major",
+  "int.i11": "which interval is it?",
+  "int.i11.why": "letters F G A: a third; 4 half steps: major",
+  "int.i12": "which interval is it?",
+  "int.i12.why": "letters E F G: a third; 3 half steps: minor",
+  "int.i13": "which interval is it?",
+  "int.i13.why": "letters E F G A B: a fifth; 7 half steps: perfect",
+  "int.i14": "which interval is it?",
+  "int.i14.why": "letters F G A B: a fourth; 5 half steps: perfect",
+  "int.i15": "which interval is it?",
+  "int.i15.why": "letters E F G A B C: a sixth; 9 half steps: major",
+  "int.i16": "which interval is it?",
+  "int.i16.why": "letters A B C D E F: a sixth; 8 half steps: minor",
+  "int.i17": "which interval is it?",
+  "int.i17.why": "letters B C: a second; 2 half steps: major",
+  "int.i18": "which interval is it?",
+  "int.i18.why": "letters C D: a second; 1 half step: minor",
+  "int.i19": "which interval is it?",
+  "int.i19.why": "letters B C D E F G A: a seventh; 10 half steps: minor",
+  "int.i20": "which interval is it?",
+  "int.i20.why": "letters F G A B C D E: a seventh; 11 half steps: major",
+  "int.i21": "which interval is it?",
+  "int.i21.why": "letters E F G: a third; 4 half steps: major",
+  "int.i22": "which interval is it?",
+  "int.i22.why": "letters G A B: a third; 3 half steps: minor",
+  "int.i23": "which interval is it?",
+  "int.i23.why": "letters F G A B C: a fifth; 7 half steps: perfect",
+  "int.i24": "which interval is it?",
+  "int.i24.why": "letters D E F G: a fourth; 5 half steps: perfect",
+  "int.i25": "which interval is it?",
+  "int.i25.why": "letters D E F G A B: a sixth; 9 half steps: major",
+  "int.i26": "which interval is it?",
+  "int.i26.why": "letters C D E F G A: a sixth; 8 half steps: minor",
+  "int.i27": "which interval is it?",
+  "int.i27.why": "letters C D: a second; 2 half steps: major",
+  "int.i28": "which interval is it?",
+  "int.i28.why": "letters G A: a second; 1 half step: minor",
+  "int.i29": "which interval is it?",
+  "int.i29.why": "letters C D E F G A B: a seventh; 10 half steps: minor",
+  "int.i30": "which interval is it?",
+  "int.i30.why": "letters C D E F G A B: a seventh; 11 half steps: major",
+  "int.i31": "which interval is it?",
+  "int.i31.why": "letters A B C: a third; 4 half steps: major",
+  "int.i32": "which interval is it?",
+  "int.i32.why": "letters D E F: a third; 3 half steps: minor",
+  "turn.i1": "which interval is it now?",
+  "turn.i1.why": "3 and 6 make 9, 4 and 8 half steps make 12",
+  "turn.i2": "which interval is it now?",
+  "turn.i2.why": "5 and 4 make 9, 7 and 5 half steps make 12",
+  "turn.i3": "which interval is it now?",
+  "turn.i3.why": "3 and 6 make 9, 3 and 9 half steps make 12",
+  "turn.i4": "which interval is it now?",
+  "turn.i4.why": "6 and 3 make 9, 9 and 3 half steps make 12",
+  "turn.i5": "which interval is it now?",
+  "turn.i5.why": "4 and 5 make 9, 5 and 7 half steps make 12",
+  "turn.i6": "which interval is it now?",
+  "turn.i6.why": "7 and 2 make 9, 10 and 2 half steps make 12",
+  "turn.i7": "which interval is it now?",
+  "turn.i7.why": "2 and 7 make 9, 2 and 10 half steps make 12",
+  "turn.i8": "which interval is it now?",
+  "turn.i8.why": "2 and 7 make 9, 1 and 11 half steps make 12",
+  "turn.i9": "which interval is it now?",
+  "turn.i9.why": "3 and 6 make 9, 3 and 9 half steps make 12",
+  "turn.i10": "which interval is it now?",
+  "turn.i10.why": "7 and 2 make 9, 11 and 1 half steps make 12",
+  "turn.i11": "which interval is it now?",
+  "turn.i11.why": "6 and 3 make 9, 9 and 3 half steps make 12",
+  "turn.i12": "which interval is it now?",
+  "turn.i12.why": "6 and 3 make 9, 8 and 4 half steps make 12",
+  "turn.i13": "how many half steps has it when it is turned over?",
+  "turn.i13.why": "both together fill an octave: 1 + 11 = 12",
+  "turn.i14": "how many half steps has it when it is turned over?",
+  "turn.i14.why": "both together fill an octave: 3 + 9 = 12",
+  "turn.i15": "how many half steps has it when it is turned over?",
+  "turn.i15.why": "both together fill an octave: 4 + 8 = 12",
+  "turn.i16": "how many half steps has it when it is turned over?",
+  "turn.i16.why": "both together fill an octave: 5 + 7 = 12",
+  "turn.i17": "how many half steps has it when it is turned over?",
+  "turn.i17.why": "both together fill an octave: 8 + 4 = 12",
+  "turn.i18": "how many half steps has it when it is turned over?",
+  "turn.i18.why": "both together fill an octave: 9 + 3 = 12",
+  "turn.i19": "how many half steps has it when it is turned over?",
+  "turn.i19.why": "both together fill an octave: 10 + 2 = 12",
+  "turn.i20": "how many half steps has it when it is turned over?",
+  "turn.i20.why": "both together fill an octave: 11 + 1 = 12",
+  "turn.i21": "how many half steps has it when it is turned over?",
+  "turn.i21.why": "both together fill an octave: 2 + 10 = 12",
+  "turn.i22": "what is wrong?",
+  "turn.i22.why": "the note that turns is counted in both: 6 + 3 = 9",
+  "turn.i23": "what is wrong?",
+  "turn.i23.why": "4 and 8 half steps; 8 is the minor sixth",
+  "turn.i24": "which one?",
+  "turn.i24.why": "6 + 6 = 12: this one is called the tritone",
+  "turn.i25": "what do you have at the end?",
+  "turn.i25.why": "turning twice brings the notes back into their old order",
+  "turn.i26": "what is the reason?",
+  "turn.i26.why": "C to E is 3 letters, E to C is 6; E is in both",
+  "turn.i27": "what is the reason?",
+  "turn.i27.why": "if one part is a half step wider, the other is a half step narrower",
+  "turn.i28": "which interval is that?",
+  "turn.i28.why": "down to G is the rest of the octave: 5 half steps",
+  "turn.i29": "how far is it in all?",
+  "turn.i29.why": "7 + 5 = 12 half steps",
+  "turn.i30": "at which fret of the low string is the high string’s note?",
+  "turn.i30.why": "one fret is one half step; “fourth” counts letters",
+  "anch.i1": "which interval is the first change of note?",
+  "anch.i1.why": "the first change is C to G: 7 half steps",
+  "anch.i2": "which interval is the first change of note?",
+  "anch.i2.why": "The first change is E to D downward, which is 2 half steps.",
+  "anch.i3": "which interval is the first change of note?",
+  "anch.i3.why": "the first change is C to D: 2 half steps",
+  "anch.i4": "which interval is the first change of note?",
+  "anch.i4.why": "the first change is C to E: 4 half steps",
+  "anch.i5": "which interval is the first change of note?",
+  "anch.i5.why": "the first change is E to F: 1 half steps",
+  "anch.i6": "which interval is the first change of note?",
+  "anch.i6.why": "the first change is G to E downward: 3 half steps",
+  "anch.i7": "which interval is the first change of note?",
+  "anch.i7.why": "the first change is G to E: 9 half steps",
+  "anch.i8": "which interval is the first change of note?",
+  "anch.i8.why": "the first change is G to C: 5 half steps",
+  "anch.i9": "which interval is the first change of note?",
+  "anch.i9.why": "the first change is A to C: 3 half steps",
+  "anch.i10": "which interval is the first change of note?",
+  "anch.i10.why": "the first change is C to F: 5 half steps",
+  "anch.i11": "which interval is the first change of note?",
+  "anch.i11.why": "the first change is E to G: 3 half steps",
+  "anch.i12": "which interval is the first change of note?",
+  "anch.i12.why": "the first change is A to F downward: 4 half steps",
+  "anch.i13": "which anchor is wrong?",
+  "anch.i13.why": "first change G to C: a perfect fourth, not a minor third",
+  "anch.i14": "which anchor is wrong?",
+  "anch.i14.why": "first change G to C: a perfect fourth, not a major third",
+  "anch.i15": "which anchor is wrong?",
+  "anch.i15.why": "first change C to E: a major third, not a minor third",
+  "anch.i16": "which anchor is wrong?",
+  "anch.i16.why": "first change A to C: a minor third, not a major second",
+  "anch.i17": "which anchor is wrong?",
+  "anch.i17.why": "first change C to D: a major second, not a major third",
+  "anch.i18": "which anchor is wrong?",
+  "anch.i18.why": "first change C to G: a perfect fifth, not a minor sixth",
+  "anch.i19": "which anchor is wrong?",
+  "anch.i19.why": "first change C to F: a perfect fourth, not a perfect fifth",
+  "anch.i20": "which anchor is wrong?",
+  "anch.i20.why": "first change C to F: a perfect fourth, not a major third",
+  "anch.i21": "which anchor is wrong?",
+  "anch.i21.why": "first change A to C: a minor third, not a major third",
+  "anch.i22": "which anchor is wrong?",
+  "anch.i22.why": "first change C to D: a major second, not a major third",
+  "anch.i23": "which anchor is wrong?",
+  "anch.i23.why": "first change C to F: a perfect fourth, not a perfect fifth",
+  "anch.i24": "which anchor is wrong?",
+  "anch.i24.why": "first change E to F: a minor second, not a major third",
+  "anch.i25": "which anchor is wrong?",
+  "anch.i25.why": "first change C to F: a perfect fourth, not a perfect fifth",
+  "anch.i26": "which anchor is wrong?",
+  "anch.i26.why": "first change E to F: a minor second, not a major second",
+  "anch.i27": "which anchor is wrong?",
+  "anch.i27.why": "first change C to F: a perfect fourth, not a perfect fifth",
+  "anch.i28": "which anchor is wrong?",
+  "anch.i28.why": "first change C to F: a perfect fourth, not a major third",
+  "anch.i29": "which anchor is wrong?",
+  "anch.i29.why": "first change E to G: a minor third, not a minor second",
+  "anch.i30": "which anchor is wrong?",
+  "anch.i30.why": "first change A to F: a falling major third, not a minor second",
+  "anch.i31": "which anchor is wrong?",
+  "anch.i31.why": "first change E to F: a minor second, not a major third",
+  "anch.i32": "which anchor is wrong?",
+  "anch.i32.why": "first change G to C: a perfect fourth, not a perfect fifth"
+ }
+}

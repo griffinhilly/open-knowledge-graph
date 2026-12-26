@@ -1,0 +1,809 @@
+{
+ "topic": "antithesis-chiasmus-balance",
+ "learner": "self",
+ "understand": {
+  "anti": "antithesis: two opposites in the same form: He came with a smile and left with a sigh",
+  "chi": "chiasmus: the second half turns the order of the first round, A B B A: She worked to live; she did not live to work",
+  "name": "books differ on the names: some call it chiasmus only when the words change and antimetabole when the same words return; here both are called a turned line",
+  "both": "a line can be both: opposites and turned order",
+  "test": "write A and B over the main words",
+  "truth": "a turned line sounds true; check it: say it plainly and ask whether both halves hold",
+  "where": "both occur in speeches, but also in proverbs, songs, ads and jokes"
+ },
+ "can": {
+  "kind": {
+   "claim": "explain",
+   "does": "tells antithesis, a turned line and plain parallel form apart"
+  },
+  "finish": {
+   "claim": "produce",
+   "does": "finishes a line with opposites or with a turn that makes sense"
+  },
+  "truth": {
+   "claim": "transfer",
+   "does": "says a turned line plainly and tests both halves"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes an antithesis and a turned line on one subject"
+  }
+ },
+ "errors": {
+  "antithesis-as-turned": {
+   "looks": "sees a turn where the order stays",
+   "suggests": "the opposites jump out",
+   "next": "write A and B over the words: A B A B or A B B A?"
+  },
+  "antithesis-as-plain": {
+   "looks": "does not see the opposites",
+   "suggests": "the form is even, and that is easy to see",
+   "next": "is there a pair such as early and late?"
+  },
+  "turned-as-antithesis": {
+   "looks": "looks for opposites and overlooks the turn",
+   "suggests": "both halves look alike",
+   "next": "in which order do the two main words come back?"
+  },
+  "turned-as-plain": {
+   "looks": "does not see the turn",
+   "suggests": "the same words return, so it seems a repeat",
+   "next": "which word stands last in the first half, and which first in the second?"
+  },
+  "plain-as-antithesis": {
+   "looks": "sees opposites where there are none",
+   "suggests": "two halves in one form feel like a contrast",
+   "next": "name the two opposites"
+  },
+  "plain-as-turned": {
+   "looks": "sees a turn where there is none",
+   "suggests": "a word comes back",
+   "next": "does the order change?"
+  },
+  "keeps-the-order": {
+   "looks": "repeats the order instead of turning it",
+   "suggests": "it is even, too",
+   "next": "let the second half begin with the last word of the first"
+  },
+  "turns-into-nonsense": {
+   "looks": "turns the words, but the sense breaks",
+   "suggests": "any two words can be swapped",
+   "next": "say it plainly: what does the second half claim?"
+  },
+  "no-opposite": {
+   "looks": "gives an even line without opposites",
+   "suggests": "the form is right",
+   "next": "name the pair of opposites"
+  }
+ },
+ "tasks": [
+  {
+   "id": "straight-turned-or-only-even",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "a": "Opposites in the same order (antithesis)",
+     "c": "The order is turned: A B B A (chiasmus)",
+     "p": "Same form, no opposites, no turn"
+    },
+    "items": [
+     {
+      "t": "“It was the best of times, it was the worst of times” (Charles Dickens, 1859)",
+      "g": "a",
+      "w": "a1",
+      "e": {
+       "c": "antithesis-as-turned",
+       "p": "antithesis-as-plain"
+      }
+     },
+     {
+      "t": "“Fair is foul, and foul is fair” (Shakespeare, Macbeth)",
+      "g": "c",
+      "w": "c1",
+      "e": {
+       "a": "turned-as-antithesis",
+       "p": "turned-as-plain"
+      }
+     },
+     {
+      "t": "The kettle sang, the cat purred.",
+      "g": "p",
+      "w": "p1",
+      "e": {
+       "a": "plain-as-antithesis",
+       "c": "plain-as-turned"
+      }
+     },
+     {
+      "t": "He came with a smile and left with a sigh.",
+      "g": "a",
+      "w": "a2",
+      "e": {
+       "c": "antithesis-as-turned",
+       "p": "antithesis-as-plain"
+      }
+     },
+     {
+      "t": "“You have seen how a man was made a slave; you shall see how a slave was made a man.” (Frederick Douglass, 1845)",
+      "g": "c",
+      "w": "c2",
+      "e": {
+       "a": "turned-as-antithesis",
+       "p": "turned-as-plain"
+      }
+     },
+     {
+      "t": "She mended the net and painted the boat.",
+      "g": "p",
+      "w": "p2",
+      "e": {
+       "a": "plain-as-antithesis",
+       "c": "plain-as-turned"
+      }
+     },
+     {
+      "t": "The rich man counts his coins; the poor man counts his days.",
+      "g": "a",
+      "w": "a3",
+      "e": {
+       "c": "antithesis-as-turned",
+       "p": "antithesis-as-plain"
+      }
+     },
+     {
+      "t": "She worked to live; she did not live to work.",
+      "g": "c",
+      "w": "c3",
+      "e": {
+       "a": "turned-as-antithesis",
+       "p": "turned-as-plain"
+      }
+     },
+     {
+      "t": "We came by train, we stayed for tea.",
+      "g": "p",
+      "w": "p3",
+      "e": {
+       "a": "plain-as-antithesis",
+       "c": "plain-as-turned"
+      }
+     },
+     {
+      "t": "Speak softly in anger, loudly in joy.",
+      "g": "a",
+      "w": "a4",
+      "e": {
+       "c": "antithesis-as-turned",
+       "p": "antithesis-as-plain"
+      }
+     },
+     {
+      "t": "The sailors feared the captain, and the captain feared the sailors.",
+      "g": "c",
+      "w": "c4",
+      "e": {
+       "a": "turned-as-antithesis",
+       "p": "turned-as-plain"
+      }
+     },
+     {
+      "t": "The bread was warm, the butter was soft.",
+      "g": "p",
+      "w": "p4",
+      "e": {
+       "a": "plain-as-antithesis",
+       "c": "plain-as-turned"
+      }
+     },
+     {
+      "t": "The door is narrow, but the welcome is wide.",
+      "g": "a",
+      "w": "a5",
+      "e": {
+       "c": "antithesis-as-turned",
+       "p": "antithesis-as-plain"
+      }
+     },
+     {
+      "t": "If the plan does not fit the people, the people will not fit the plan.",
+      "g": "c",
+      "w": "c5",
+      "e": {
+       "a": "turned-as-antithesis",
+       "p": "turned-as-plain"
+      }
+     },
+     {
+      "t": "He knew the names of the stars and the names of the stones.",
+      "g": "p",
+      "w": "p5",
+      "e": {
+       "a": "plain-as-antithesis",
+       "c": "plain-as-turned"
+      }
+     },
+     {
+      "t": "She forgets every insult and remembers every kindness.",
+      "g": "a",
+      "w": "a6",
+      "e": {
+       "c": "antithesis-as-turned",
+       "p": "antithesis-as-plain"
+      }
+     },
+     {
+      "t": "Do you own the phone, or does the phone own you?",
+      "g": "c",
+      "w": "c6",
+      "e": {
+       "a": "turned-as-antithesis",
+       "p": "turned-as-plain"
+      }
+     },
+     {
+      "t": "Where there are frogs, there are herons.",
+      "g": "p",
+      "w": "p6",
+      "e": {
+       "a": "plain-as-antithesis",
+       "c": "plain-as-turned"
+      }
+     },
+     {
+      "t": "Too early for supper, too late for lunch.",
+      "g": "a",
+      "w": "a7",
+      "e": {
+       "c": "antithesis-as-turned",
+       "p": "antithesis-as-plain"
+      }
+     },
+     {
+      "t": "He left his heart in the city, and in the village he left his hat.",
+      "g": "c",
+      "w": "c7",
+      "e": {
+       "a": "turned-as-antithesis",
+       "p": "turned-as-plain"
+      }
+     },
+     {
+      "t": "The walls are clay, the roof is straw.",
+      "g": "p",
+      "w": "p7",
+      "e": {
+       "a": "plain-as-antithesis",
+       "c": "plain-as-turned"
+      }
+     },
+     {
+      "t": "What the summer gave, the winter took.",
+      "g": "a",
+      "w": "a8",
+      "e": {
+       "c": "antithesis-as-turned",
+       "p": "antithesis-as-plain"
+      }
+     },
+     {
+      "t": "Some read to forget; others forget to read.",
+      "g": "c",
+      "w": "c8",
+      "e": {
+       "a": "turned-as-antithesis",
+       "p": "turned-as-plain"
+      }
+     },
+     {
+      "t": "I like the smell of tar; I like the taste of salt.",
+      "g": "p",
+      "w": "p8",
+      "e": {
+       "a": "plain-as-antithesis",
+       "c": "plain-as-turned"
+      }
+     },
+     {
+      "t": "The beginning was noise; the end was silence.",
+      "g": "a",
+      "w": "a9",
+      "e": {
+       "c": "antithesis-as-turned",
+       "p": "antithesis-as-plain"
+      }
+     },
+     {
+      "t": "We made the garden, and the garden made us.",
+      "g": "c",
+      "w": "c9",
+      "e": {
+       "a": "turned-as-antithesis",
+       "p": "turned-as-plain"
+      }
+     },
+     {
+      "t": "My aunt repairs violins, my uncle repairs shoes.",
+      "g": "p",
+      "w": "p9",
+      "e": {
+       "a": "plain-as-antithesis",
+       "c": "plain-as-turned"
+      }
+     },
+     {
+      "t": "Small hands built it; large hands broke it.",
+      "g": "a",
+      "w": "a10",
+      "e": {
+       "c": "antithesis-as-turned",
+       "p": "antithesis-as-plain"
+      }
+     },
+     {
+      "t": "A guest who brings a song deserves a song that brings a guest.",
+      "g": "c",
+      "w": "c10",
+      "e": {
+       "a": "turned-as-antithesis",
+       "p": "turned-as-plain"
+      }
+     },
+     {
+      "t": "Rain filled the barrels, rain filled the boots.",
+      "g": "p",
+      "w": "p10",
+      "e": {
+       "a": "plain-as-antithesis",
+       "c": "plain-as-turned"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "finish-the-line",
+   "can": "finish",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "finish",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“The river shaped the town, and ___” Turn the order, and keep good sense.",
+      "a": "the town shaped the river.",
+      "no": {
+       "the river shaped the bridge.": "keeps-the-order",
+       "the shape towned the river.": "turns-into-nonsense"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“Her words were soft, but ___” End with an opposite.",
+      "a": "her eyes were hard.",
+      "no": {
+       "her hands were small.": "no-opposite",
+       "soft were her words.": "turns-into-nonsense"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“You can take the boat out of the water, but ___” Turn the two nouns.",
+      "a": "not the water out of the boat.",
+      "no": {
+       "not the boat out of the harbor.": "keeps-the-order",
+       "the water boats you out.": "turns-into-nonsense"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“By day he sold maps; ___” End with opposites.",
+      "a": "by night he bought dreams.",
+      "no": {
+       "by noon he sold globes.": "no-opposite",
+       "maps he sold by day.": "turns-into-nonsense"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“The teachers learn from the pupils, and ___” Turn the order.",
+      "a": "the pupils learn from the teachers.",
+      "no": {
+       "the teachers learn from the books.": "keeps-the-order",
+       "learning pupils the teachers.": "turns-into-nonsense"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“Many begin; ___” End with opposites.",
+      "a": "few finish.",
+      "no": {
+       "many begin again.": "no-opposite",
+       "begin many.": "turns-into-nonsense"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“She does not write because she is alone; ___” Turn it.",
+      "a": "she is alone because she writes.",
+      "no": {
+       "she does not write because she is tired.": "keeps-the-order",
+       "because alone writes she.": "turns-into-nonsense"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“The young run out of money; ___” End with an opposite.",
+      "a": "the old run out of time.",
+      "no": {
+       "the young run out of socks.": "no-opposite",
+       "money runs out of the young.": "turns-into-nonsense"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“When the going gets quiet, ___” Turn the two words.",
+      "a": "the quiet get going.",
+      "no": {
+       "the going gets quieter.": "keeps-the-order",
+       "the get quiets going.": "turns-into-nonsense"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“The first bell means hurry; ___” End with opposites.",
+      "a": "the last bell means rest.",
+      "no": {
+       "the second bell means hurry, too.": "no-opposite",
+       "hurry means the bell first.": "turns-into-nonsense"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“A good host makes a guest feel at home; ___” Turn host and guest.",
+      "a": "a good guest makes a host feel at ease.",
+      "no": {
+       "a good host makes a cake, too.": "keeps-the-order",
+       "a home feels good at the guest’s host.": "turns-into-nonsense"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“In town he missed the woods; ___” Turn the two places.",
+      "a": "in the woods he missed the town.",
+      "no": {
+       "in town he missed the lake.": "keeps-the-order",
+       "the woods in him missed town.": "turns-into-nonsense"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“The map is small; ___” End with an opposite.",
+      "a": "the land is huge.",
+      "no": {
+       "the map is blue.": "no-opposite",
+       "small is the map.": "turns-into-nonsense"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“First we feed the fire, then ___” Turn it.",
+      "a": "the fire feeds us.",
+      "no": {
+       "we feed the dog.": "keeps-the-order",
+       "fire the feed we.": "turns-into-nonsense"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“Yesterday’s news was a shout; ___” End with opposites.",
+      "a": "today’s news is a whisper.",
+      "no": {
+       "yesterday’s weather was fine.": "no-opposite",
+       "a shout was new yesterday.": "turns-into-nonsense"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“I would rather have questions without answers than ___” Turn it.",
+      "a": "answers without questions.",
+      "no": {
+       "questions without a mark.": "keeps-the-order",
+       "without questions answer have.": "turns-into-nonsense"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“The proud man looks down; ___” End with opposites.",
+      "a": "the humble man looks up.",
+      "no": {
+       "the proud man looks away.": "no-opposite",
+       "down looks the proud man.": "turns-into-nonsense"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“The dog trains the boy as much as ___” Turn it.",
+      "a": "the boy trains the dog.",
+      "no": {
+       "the dog trains the cat.": "keeps-the-order",
+       "the train dogs the boy.": "turns-into-nonsense"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“To the cat the box is a castle; ___” End with an opposite.",
+      "a": "to the owner it is trash.",
+      "no": {
+       "to the cat the bag is a tent.": "no-opposite",
+       "a castle is the cat to the box.": "turns-into-nonsense"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“He had a face for every town, but ___” Turn it.",
+      "a": "no town had a face for him.",
+      "no": {
+       "he had no hat for any town.": "keeps-the-order",
+       "every face towned him.": "turns-into-nonsense"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“The storm united the neighbors; ___” End with opposites.",
+      "a": "the sunshine divided them.",
+      "no": {
+       "the storm wet the neighbors.": "no-opposite",
+       "the neighbors were storming unity.": "turns-into-nonsense"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“Not everyone who sings is happy, and ___” Turn it.",
+      "a": "not everyone who is happy sings.",
+      "no": {
+       "not everyone who sings is loud.": "keeps-the-order",
+       "everyone sings not happy who.": "turns-into-nonsense"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“The ladder goes up for some; ___” End with opposites.",
+      "a": "it goes down for others.",
+      "no": {
+       "it is made of ash.": "no-opposite",
+       "some go up the for ladder.": "turns-into-nonsense"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“He did not hide because he was afraid; ___” Turn it.",
+      "a": "he was afraid because he hid.",
+      "no": {
+       "he did not hide because he was cold.": "keeps-the-order",
+       "because afraid was hidden he.": "turns-into-nonsense"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "is-the-turned-half-true",
+   "can": "truth",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "“If you cannot pay the price, the price will pay you.”",
+      "q": "what could “the price will pay you” mean at all?"
+     },
+     {
+      "l": "“Those who shout are not right; those who are right do not shout.”",
+      "q": "can somebody be right and shout?"
+     },
+     {
+      "l": "“We do not own the land; the land owns us.”",
+      "q": "in which sense does land own anybody?"
+     },
+     {
+      "l": "“Ask not what your country can do for you--ask what you can do for your country.” (John F. Kennedy, 1961)",
+      "q": "may one ask both? what speaks for the line, what against it?"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a line: {l}",
+   "ask": "write A and B over the main words: where is the turn? | write each half in plain words | test each half alone: does it hold always, sometimes, or does it only sound good? | think of: {q} | write a fair, less brilliant sentence that says what is true in it | when would you still use the first one?",
+   "watch": [
+    {
+     "see": "you say: it sounds right",
+     "means": "the form helps it to sound right",
+     "next": "say it plainly and ask again"
+    },
+    {
+     "see": "you call the line false because it is polished",
+     "means": "polish proves nothing, in either direction",
+     "next": "test the halves"
+    },
+    {
+     "see": "you cannot say the second half plainly",
+     "means": "perhaps it says little",
+     "next": "write what the listener is to feel"
+    },
+    {
+     "see": "you agree with the speaker, or not",
+     "means": "that is a further step",
+     "next": "first describe what the turn does"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "write-one-turn",
+   "can": "write",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a friend who is always late",
+      "w": "early, late, wait, hurry"
+     },
+     {
+      "t": "a town and its river",
+      "w": "give, take, high, low"
+     },
+     {
+      "t": "learning an instrument",
+      "w": "play, work, first, last"
+     },
+     {
+      "t": "a cat and the people it lives with",
+      "w": "own, serve, sleep, wake"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "subject: {t}",
+   "ask": "collect opposites; for example: {w} | write three lines with opposites in the same places | choose two words and write a turned line: A B, B A | does the second half say something new and true? if not, try two other words | put your best line at the end of three plain sentences | read it aloud, or sign or tap it: where is the turn?",
+   "watch": [
+    {
+     "see": "the turn is only a swap: “cats like boxes, boxes like cats”",
+     "means": "a joke at best",
+     "next": "look for a verb that works in both directions: make, need, find"
+    },
+    {
+     "see": "your line has opposites, but the halves differ in form",
+     "means": "then the contrast is hard to hear",
+     "next": "let both begin with the same kind of word"
+    },
+    {
+     "see": "you have one in each sentence",
+     "means": "the reader gets tired",
+     "next": "keep one"
+    },
+    {
+     "see": "you know the line from somewhere",
+     "means": "that happens",
+     "next": "say where it comes from, or change it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "even form as such": "parallel-structure and parallel-structure-in-sentences",
+  "whether a speaker was right": "not scored",
+  "which line is best": "never scored"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Chiasmus",
+  "https://avalon.law.yale.edu/20th_century/kennedy.asp",
+  "https://www.gutenberg.org/files/23/23-h/23-h.htm",
+  "https://www.gutenberg.org/files/98/98-h/98-h.htm",
+  "https://www.gutenberg.org/files/1533/1533-h/1533-h.htm"
+ ],
+ "lines": {
+  "kind": "How are the two halves built?",
+  "kind.a": "two opposites stand in the same places",
+  "kind.c": "what comes last in the first half comes first in the second",
+  "kind.p": "the halves match in form and add to one another",
+  "kind.a1": "best and worst, in the same place",
+  "kind.c1": "fair, foul; foul, fair",
+  "kind.p1": "two sounds of one kind",
+  "kind.a2": "came and left, smile and sigh",
+  "kind.c2": "man, slave; slave, man",
+  "kind.p2": "two jobs",
+  "kind.a3": "rich and poor",
+  "kind.c3": "work, live; live, work",
+  "kind.p3": "one act after the other",
+  "kind.a4": "softly and loudly, anger and joy",
+  "kind.c4": "sailors, captain; captain, sailors",
+  "kind.p4": "both are good things",
+  "kind.a5": "narrow and wide",
+  "kind.c5": "plan, people; people, plan",
+  "kind.p5": "“the names” returns, but in the same order; stars and stones are no opposites",
+  "kind.a6": "forgets and remembers, insult and kindness",
+  "kind.c6": "you, phone; phone, you",
+  "kind.p6": "two kinds of animal that go together",
+  "kind.a7": "early and late",
+  "kind.c7": "heart, city; village, hat: thing, place; place, thing",
+  "kind.p7": "two materials",
+  "kind.a8": "summer and winter, gave and took",
+  "kind.c8": "read, forget; forget, read",
+  "kind.p8": "“I like” returns in the same place",
+  "kind.a9": "beginning and end, noise and silence",
+  "kind.c9": "we, garden; garden, us",
+  "kind.p9": "two people, two jobs; the order is the same",
+  "kind.a10": "small and large, built and broke",
+  "kind.c10": "guest, song; song, guest",
+  "kind.p10": "“rain filled” returns in the same place",
+  "finish.i1": "Which ending does what is asked?",
+  "finish.i1.why": "river, town; town, river",
+  "finish.i2": "Which ending does what is asked?",
+  "finish.i2.why": "soft and hard",
+  "finish.i3": "Which ending does what is asked?",
+  "finish.i3.why": "boat, water; water, boat",
+  "finish.i4": "Which ending does what is asked?",
+  "finish.i4.why": "day and night, sold and bought",
+  "finish.i5": "Which ending does what is asked?",
+  "finish.i5.why": "teachers, pupils; pupils, teachers",
+  "finish.i6": "Which ending does what is asked?",
+  "finish.i6.why": "many and few, begin and finish",
+  "finish.i7": "Which ending does what is asked?",
+  "finish.i7.why": "write, alone; alone, write; now the reason runs the other way",
+  "finish.i8": "Which ending does what is asked?",
+  "finish.i8.why": "young and old in the same place",
+  "finish.i9": "Which ending does what is asked?",
+  "finish.i9.why": "going, quiet; quiet, going",
+  "finish.i10": "Which ending does what is asked?",
+  "finish.i10.why": "first and last, hurry and rest",
+  "finish.i11": "Which ending does what is asked?",
+  "finish.i11.why": "host, guest; guest, host",
+  "finish.i12": "Which ending does what is asked?",
+  "finish.i12.why": "town, woods; woods, town",
+  "finish.i13": "Which ending does what is asked?",
+  "finish.i13.why": "small and huge in the same place",
+  "finish.i14": "Which ending does what is asked?",
+  "finish.i14.why": "we, fire; fire, us; “feeds” now means cooking",
+  "finish.i15": "Which ending does what is asked?",
+  "finish.i15.why": "yesterday and today, shout and whisper",
+  "finish.i16": "Which ending does what is asked?",
+  "finish.i16.why": "questions, answers; answers, questions",
+  "finish.i17": "Which ending does what is asked?",
+  "finish.i17.why": "proud and humble, down and up",
+  "finish.i18": "Which ending does what is asked?",
+  "finish.i18.why": "dog, boy; boy, dog",
+  "finish.i19": "Which ending does what is asked?",
+  "finish.i19.why": "castle and trash in the same place",
+  "finish.i20": "Which ending does what is asked?",
+  "finish.i20.why": "face, town; town, face",
+  "finish.i21": "Which ending does what is asked?",
+  "finish.i21.why": "storm and sunshine, united and divided",
+  "finish.i22": "Which ending does what is asked?",
+  "finish.i22.why": "sings, happy; happy, sings",
+  "finish.i23": "Which ending does what is asked?",
+  "finish.i23.why": "up and down, some and others",
+  "finish.i24": "Which ending does what is asked?",
+  "finish.i24.why": "hide, afraid; afraid, hide"
+ }
+}

@@ -1,0 +1,198 @@
+{
+ "title": "The figure turned halfway",
+ "intro": "You are learning how a figure looks when it turns between front view and side view. Widths change, and heights mostly stay.",
+ "errors": {
+  "moves-the-line-to-the-near-side": {
+   "means": "You may be putting the center line toward the near side.",
+   "next": "Remember that the near part is wider, so the line has moved away from it."
+  },
+  "keeps-the-front-view": {
+   "means": "You may be drawing both halves alike because you know they are equal.",
+   "next": "Turn a mug and watch its picture."
+  },
+  "shrinks-everything": {
+   "means": "You may be drawing the far side as a small copy, as if it were farther off.",
+   "next": "Compare heights: do they really change?"
+  },
+  "overshoots-into-side-view": {
+   "means": "You may be taking a part turn for a full one.",
+   "next": "Remember that in a side view one half of the front is gone."
+  },
+  "looks-at-extras": {
+   "means": "You may be mending clothes or shading before the turn is right.",
+   "next": "Find the center line first."
+  },
+  "takes-a-side-view-for-a-turn": {
+   "means": "You may be calling it turned halfway although one half of the front is gone.",
+   "next": "Count the halves of the front that you can see."
+  },
+  "sees-a-turn-that-is-not-there": {
+   "means": "You may be expecting a turn although left and right match.",
+   "next": "Compare the left part with the right part."
+  }
+ },
+ "tasks": {
+  "front-between-or-side": {
+   "title": "Front, between or side",
+   "about": "This checks that you can tell from words how far a figure is turned."
+  },
+  "where-is-the-middle": {
+   "title": "Where is the middle",
+   "about": "This checks that you can find the center line, the far side and mistakes."
+  },
+  "a-tube-with-a-zipper": {
+   "title": "A tube with a zipper",
+   "materials": "A cardboard tube, or a can with a sheet of paper round it, tape, ruler, pencil.",
+   "setup": "Draw a zipper down the paper, two pockets at equal distances from it, and a belt round the tube.",
+   "say": "1. Stand it at eye level, an arm’s length away, zipper in the middle. Draw it: width, zipper, pockets.\n2. You will turn it {g} {s}. Bet where the zipper will be, and mark the place on paper first.\n3. Turn it and draw it again, just as wide and just as high.\n4. In both drawings, measure from the zipper to the two outlines.\n5. Which part got narrower? Which pocket got slimmer?\n6. Write a rule in one sentence that is true for both sides.",
+   "watch": [
+    {
+     "see": "If the zipper is still in the middle of your second drawing:",
+     "means": "You may have drawn what you know.",
+     "next": "Shut one eye and hold the pencil upright over the tube."
+    },
+    {
+     "see": "If the second tube is shorter:",
+     "means": "The turn changed only the widths.",
+     "next": "Measure the real tube."
+    },
+    {
+     "see": "If the zipper went to the other side:",
+     "means": "Left and right got mixed up.",
+     "next": "The zipper goes where the front turns to."
+    },
+    {
+     "see": "If the zipper is gone:",
+     "means": "The turn was more than a quarter.",
+     "next": "Turn it back until you see both parts."
+    }
+   ],
+   "safety": "Use no glass. Take a can without a sharp rim.\nDo not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade."
+  },
+  "one-coat-three-turns": {
+   "title": "One coat, three turns",
+   "materials": "Paper, ruler, pencil.",
+   "setup": "Make up {w}. Draw this figure three times side by side, each 12 cm tall.",
+   "say": "1. Rule light level lines through all three: top of the head, shoulders, belt, knees, ground.\n2. First figure: front view, center line in the middle.\n3. Second: turned halfway. Put the center line toward one outline, the far half narrow. The near arm covers part of the trunk.\n4. Third: side view. The front is the outline itself.\n5. Check: do shoulders, belt and knees lie on the same lines in all three?\n6. Measure the two halves of the coat front: equal, unequal, one gone.\n7. Under each figure, write which way it looks.",
+   "watch": [
+    {
+     "see": "If the middle figure looks flat:",
+     "means": "Nothing covers anything.",
+     "next": "Let the near arm lie over the coat."
+    },
+    {
+     "see": "If the far half is as wide as the near one:",
+     "means": "That is still a front view.",
+     "next": "Move the buttons toward the far outline."
+    },
+    {
+     "see": "If the second figure is smaller than the first:",
+     "means": "Turning was taken for walking away.",
+     "next": "Go back to the level lines."
+    },
+    {
+     "see": "If face and coat look different ways:",
+     "means": "That can be meant.",
+     "next": "Write it down: it looks over its shoulder."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade.\nUse made-up faces and people only. Nobody’s real face or body is judged, copied, measured or photographed."
+  }
+ },
+ "lines": {
+  "view": "A clothed figure stands upright and looks straight ahead of itself. How do you see it? Tap one. Then tap the check mark.",
+  "view.f": "Left and right match.",
+  "view.t": "One half is wide, the other narrow, and both can be seen.",
+  "view.s": "One half of the front is hidden.",
+  "view.w1": "Equal parts left and right.",
+  "view.w2": "A turn would hide one ear or make it narrow.",
+  "view.w3": "The halves match.",
+  "view.w4": "A turn would push it toward one outline.",
+  "view.w5": "Equal parts, no turn.",
+  "view.w6": "None is turned away.",
+  "view.w7": "Folded paper makes equal halves.",
+  "view.w8": "The shoes point at you.",
+  "view.w9": "With equal distances there is no turn.",
+  "view.w10": "Left and right match.",
+  "view.w11": "The center line has moved, but both parts are there.",
+  "view.w12": "Unequal parts, but both can be seen.",
+  "view.w13": "Both eyes show, one is nearly turned away.",
+  "view.w14": "The narrow one is turned away.",
+  "view.w15": "More than a side view, less than a front view.",
+  "view.w16": "The far half is turned away, but not hidden.",
+  "view.w17": "The shoes point between you and the side.",
+  "view.w18": "Both show, in unequal widths.",
+  "view.w19": "Nearer means turned, both ends mean not from the side.",
+  "view.w20": "Not in the middle, not at the edge.",
+  "view.w21": "The front has become a line.",
+  "view.w22": "The other half of the face is hidden.",
+  "view.w23": "The far arm is behind the body.",
+  "view.w24": "The front points away to the side.",
+  "view.w25": "One strap covers the other.",
+  "view.w26": "One half of the front is gone.",
+  "view.w27": "The shoes lie one behind the other.",
+  "view.w28": "The front is seen edge-on.",
+  "view.w29": "The ear sits on the side, and the side faces you.",
+  "view.w30": "The line from shoulder to shoulder points at you.",
+  "line.i1": "To which side has the row of buttons moved? Tap one. Then tap the check mark.",
+  "line.i1.why": "The center line goes with the chest, toward the side the person faces.",
+  "line.i2": "What does the figure do? Tap one. Then tap the check mark.",
+  "line.i2.why": "Chest and head may turn different ways. Then the neck is twisted.",
+  "line.i3": "Which way is the person turned? Tap one. Then tap the check mark.",
+  "line.i3.why": "The wide part is the near part. The person faces the narrow side.",
+  "line.i4": "What is wrong? Tap one. Then tap the check mark.",
+  "line.i4.why": "A turn does not make the arm shorter. From some way off, both elbows lie at about one level.",
+  "line.i5": "What would add depth? Tap one. Then tap the check mark.",
+  "line.i5.why": "What is nearer covers what lies behind it.",
+  "line.i6": "How do you show that the chest is round? Tap one. Then tap the check mark.",
+  "line.i6.why": "A line on a round thing bends with it when it is seen from the side or from above.",
+  "line.i7": "How do the stripes run? Tap one. Then tap the check mark.",
+  "line.i7.why": "Seen from above, rings round a tube dip toward you in front.",
+  "line.i8": "Which foot is drawn lower on the page? Tap one. Then tap the check mark.",
+  "line.i8.why": "On a floor below your eyes, nearer things stand lower in the picture.",
+  "line.i9": "What happens to the far half of your jacket front? Tap one. Then tap the check mark.",
+  "line.i9.why": "It turns away until only its edge would show.",
+  "line.i10": "Can that be one figure? Tap one. Then tap the check mark.",
+  "line.i10.why": "When a person is turned halfway, the far ear is often hidden, while both halves of the front still show.",
+  "line.i11": "Why is B safer? Tap one. Then tap the check mark.",
+  "line.i11.why": "Collar, belt and pockets are placed by this line.",
+  "line.i12": "What did the pupil forget? Tap one. Then tap the check mark.",
+  "line.i12.why": "The middle of collar, belt and hem lies on the center line, not in the middle of the shape.",
+  "line.i13": "What is this mug a model for? Tap one. Then tap the check mark.",
+  "line.i13.why": "The handle moves like the row of buttons.",
+  "line.i14": "Which is the far side? Tap one. Then tap the check mark.",
+  "line.i14.why": "The narrow part is turned away from you.",
+  "line.i15": "What does it mean? Tap one. Then tap the check mark.",
+  "line.i15.why": "The name speaks of the turn of the body.",
+  "line.i16": "How is a trunk turned if you think of it as this box? Tap one. Then tap the check mark.",
+  "line.i16.why": "Two equal sides mean a turn halfway between front and side view.",
+  "line.i17": "Which way does the person look? Tap one. Then tap the check mark.",
+  "line.i17.why": "The back has turned to the left, so the front points to the right.",
+  "line.i18": "Which line do you check from neck to belt? Tap one. Then tap the check mark.",
+  "line.i18.why": "It should run through as one line, unless the figure twists on purpose.",
+  "line.i19": "What does the lower far shoulder tell you? Tap one. Then tap the check mark.",
+  "line.i19.why": "Turning makes the far part narrow, not low. A height that changes comes from a tilt.",
+  "line.i20": "What do you draw? Tap one. Then tap the check mark.",
+  "line.i20.why": "Head and chest have a center line each.",
+  "line.i21": "Where are its buttons in the mirror? Tap one. Then tap the check mark.",
+  "line.i21.why": "A mirror swaps left and right, so the turn goes the other way.",
+  "line.i22": "What does the scarf do in the picture? Tap one. Then tap the check mark.",
+  "line.i22.why": "It hangs on the center line and goes with it.",
+  "line.i23": "How wide are the two parts? Tap one. Then tap the check mark.",
+  "line.i23.why": "Half the width is 4. Take 2 away on the far side and add 2 on the near side.",
+  "line.i24": "How wide are the two parts? Tap one. Then tap the check mark.",
+  "line.i24.why": "Half the width is 6. Take 3 away on the far side and add 3 on the near side.",
+  "line.i25": "How wide are the two parts? Tap one. Then tap the check mark.",
+  "line.i25.why": "Half the width is 5. Take 4 away on the far side and add 4 on the near side.",
+  "line.i26": "In which order was it turned farther and farther? Tap one. Then tap the check mark.",
+  "line.i26.why": "Equal parts mean no turn. The smaller the far part, the farther the turn.",
+  "line.i27": "Which one is the side view? Tap one. Then tap the check mark.",
+  "line.i27.why": "In a side view the far half of the front is gone: 0.",
+  "line.i28": "Where is the belt now? Tap one. Then tap the check mark.",
+  "line.i28.why": "Turning changes widths. The belt stays as high as before.",
+  "line.i29": "How high do you draw it? Tap one. Then tap the check mark.",
+  "line.i29.why": "The height stays. Only the width changed.",
+  "line.i30": "In which sketch is the person turned farther? Tap one. Then tap the check mark.",
+  "line.i30.why": "The more unequal the halves, the farther the turn."
+ }
+}

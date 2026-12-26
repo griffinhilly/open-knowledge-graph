@@ -88,7 +88,7 @@
   }
  },
  "lines": {
-  "way": "How does something come to be here?",
+  "way": "How does something come to be here? Tap one. Then tap the check mark.",
   "way.w": "It is said or thought, and it is there.",
   "way.b": "A being’s body becomes parts of the world.",
   "way.e": "Something hatches or a shell breaks.",
@@ -125,7 +125,7 @@
   "way.w30": "The desert is their son.",
   "way.w31": "The coasts are a family.",
   "way.w32": "Rain is a daughter.",
-  "count": "Four accounts: Genesis 1, Enuma Elish, Hesiod’s Theogony, the Norse account. For how many is this true?",
+  "count": "Four accounts: Genesis 1, Enuma Elish, Hesiod’s Theogony, the Norse account. For how many is this true? Tap one. Then tap the check mark.",
   "count.a": "Each of the four has it.",
   "count.s": "One, two or three have it.",
   "count.n": "It is in none of the four.",

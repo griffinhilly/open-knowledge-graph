@@ -1,0 +1,863 @@
+{
+ "topic": "relative-adverbs-where-when-why",
+ "learner": "self",
+ "understand": {
+  "job": "where, when and why can follow a noun and begin a clause that tells more about it: the house where I was born, the year when we moved, the reason why she left",
+  "gap": "inside its clause the word fills the place of there, then or for that reason: I was born there",
+  "which": "if the clause lacks a thing and not a place or a time, it is “which” or “that”: the house that my aunt built",
+  "prep": "you can put a preposition and “which” instead: the shelf where the cups stand, the shelf on which the cups stand; this is more formal",
+  "free": "“the day we met” and “the reason she left” are fine too: when and why can be left out",
+  "other": "not every where or when does this job: Where are you? Call me when you land",
+  "style": "“the reason why” is good English; “a situation where” is common, and some editors prefer “in which”"
+ },
+ "can": {
+  "gap": {
+   "claim": "explain",
+   "does": "looks into the clause to choose where, when, why or which"
+  },
+  "prep": {
+   "claim": "transfer",
+   "does": "turns where, when or why into a preposition and “which”"
+  },
+  "map": {
+   "claim": "produce",
+   "does": "draws a map and labels it with where and when clauses"
+  },
+  "jobs": {
+   "claim": "explain",
+   "does": "finds the job of where or when and defends it"
+  }
+ },
+ "errors": {
+  "place-word-so-where": {
+   "looks": "chooses “where” because the noun is a place",
+   "suggests": "looks at the noun, not at the clause",
+   "next": "read the clause alone: does it lack “there” or “it”?"
+  },
+  "time-word-so-when": {
+   "looks": "chooses “when” because the noun is a time",
+   "suggests": "looks at the noun, not at the clause",
+   "next": "read the clause alone: does it lack “then” or “it”?"
+  },
+  "reason-so-why": {
+   "looks": "chooses “why” because the noun is “reason”",
+   "suggests": "looks at the noun, not at the clause",
+   "next": "read the clause alone: does it lack “for it” or “it”?"
+  },
+  "which-in-an-adverb-gap": {
+   "looks": "chooses “which,” though nothing is missing for it",
+   "suggests": "“which” sounds formal",
+   "next": "try “there,” “then” or “for that reason” at the end of the clause"
+  },
+  "mixes-the-three": {
+   "looks": "mixes up where, when and why",
+   "suggests": "may have read too fast",
+   "next": "is the noun a place, a time or a reason?"
+  },
+  "another-preposition": {
+   "looks": "chooses a preposition that does not fit",
+   "suggests": "each noun and verb has its own",
+   "next": "make a full sentence of the clause: the cups stand ... the shelf"
+  }
+ },
+ "tasks": [
+  {
+   "id": "there-then-or-it",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "gap",
+    "groups": {
+     "w": "where",
+     "t": "when",
+     "y": "why",
+     "c": "which"
+    },
+    "items": [
+     {
+      "t": "The village ___ my grandmother was born has no road.",
+      "g": "w",
+      "w": "w1",
+      "e": {
+       "t": "mixes-the-three",
+       "y": "mixes-the-three",
+       "c": "which-in-an-adverb-gap"
+      }
+     },
+     {
+      "t": "I still think of the summer ___ we lived on a boat.",
+      "g": "t",
+      "w": "t1",
+      "e": {
+       "w": "mixes-the-three",
+       "y": "mixes-the-three",
+       "c": "which-in-an-adverb-gap"
+      }
+     },
+     {
+      "t": "Nobody told us the reason ___ the show was canceled.",
+      "g": "y",
+      "w": "y1",
+      "e": {
+       "w": "mixes-the-three",
+       "t": "mixes-the-three",
+       "c": "which-in-an-adverb-gap"
+      }
+     },
+     {
+      "t": "The village ___ we visited on Monday has no road.",
+      "g": "c",
+      "w": "c1",
+      "e": {
+       "w": "place-word-so-where",
+       "t": "mixes-the-three",
+       "y": "mixes-the-three"
+      }
+     },
+     {
+      "t": "We found a cave ___ bats sleep all day.",
+      "g": "w",
+      "w": "w2",
+      "e": {
+       "t": "mixes-the-three",
+       "y": "mixes-the-three",
+       "c": "which-in-an-adverb-gap"
+      }
+     },
+     {
+      "t": "The hour ___ the owls wake is my favorite.",
+      "g": "t",
+      "w": "t2",
+      "e": {
+       "w": "mixes-the-three",
+       "y": "mixes-the-three",
+       "c": "which-in-an-adverb-gap"
+      }
+     },
+     {
+      "t": "Give me one good reason ___ I should wait.",
+      "g": "y",
+      "w": "y2",
+      "e": {
+       "w": "mixes-the-three",
+       "t": "mixes-the-three",
+       "c": "which-in-an-adverb-gap"
+      }
+     },
+     {
+      "t": "She lives in a house ___ her sister designed.",
+      "g": "c",
+      "w": "c2",
+      "e": {
+       "w": "place-word-so-where",
+       "t": "mixes-the-three",
+       "y": "mixes-the-three"
+      }
+     },
+     {
+      "t": "This is the corner ___ the accident happened.",
+      "g": "w",
+      "w": "w3",
+      "e": {
+       "t": "mixes-the-three",
+       "y": "mixes-the-three",
+       "c": "which-in-an-adverb-gap"
+      }
+     },
+     {
+      "t": "He was born in a year ___ the harvest failed.",
+      "g": "t",
+      "w": "t3",
+      "e": {
+       "w": "mixes-the-three",
+       "y": "mixes-the-three",
+       "c": "which-in-an-adverb-gap"
+      }
+     },
+     {
+      "t": "The reason ___ cats purr is not fully known.",
+      "g": "y",
+      "w": "y3",
+      "e": {
+       "w": "mixes-the-three",
+       "t": "mixes-the-three",
+       "c": "which-in-an-adverb-gap"
+      }
+     },
+     {
+      "t": "That was a year ___ changed everything.",
+      "g": "c",
+      "w": "c3",
+      "e": {
+       "w": "mixes-the-three",
+       "t": "time-word-so-when",
+       "y": "mixes-the-three"
+      }
+     },
+     {
+      "t": "Take me to a place ___ nobody knows us.",
+      "g": "w",
+      "w": "w4",
+      "e": {
+       "t": "mixes-the-three",
+       "y": "mixes-the-three",
+       "c": "which-in-an-adverb-gap"
+      }
+     },
+     {
+      "t": "There are mornings ___ even the dog stays in bed.",
+      "g": "t",
+      "w": "t4",
+      "e": {
+       "w": "mixes-the-three",
+       "y": "mixes-the-three",
+       "c": "which-in-an-adverb-gap"
+      }
+     },
+     {
+      "t": "There are two reasons ___ I chose the drum.",
+      "g": "y",
+      "w": "y4",
+      "e": {
+       "w": "mixes-the-three",
+       "t": "mixes-the-three",
+       "c": "which-in-an-adverb-gap"
+      }
+     },
+     {
+      "t": "He gave a reason ___ nobody believed.",
+      "g": "c",
+      "w": "c4",
+      "e": {
+       "w": "mixes-the-three",
+       "t": "mixes-the-three",
+       "y": "reason-so-why"
+      }
+     },
+     {
+      "t": "The drawer ___ we keep the string is stuck.",
+      "g": "w",
+      "w": "w5",
+      "e": {
+       "t": "mixes-the-three",
+       "y": "mixes-the-three",
+       "c": "which-in-an-adverb-gap"
+      }
+     },
+     {
+      "t": "Do you know the date ___ the bridge opened?",
+      "g": "t",
+      "w": "t5",
+      "e": {
+       "w": "mixes-the-three",
+       "y": "mixes-the-three",
+       "c": "which-in-an-adverb-gap"
+      }
+     },
+     {
+      "t": "Is there any reason ___ the light is still on?",
+      "g": "y",
+      "w": "y5",
+      "e": {
+       "w": "mixes-the-three",
+       "t": "mixes-the-three",
+       "c": "which-in-an-adverb-gap"
+      }
+     },
+     {
+      "t": "The park ___ the city wants to sell is tiny.",
+      "g": "c",
+      "w": "c5",
+      "e": {
+       "w": "place-word-so-where",
+       "t": "mixes-the-three",
+       "y": "mixes-the-three"
+      }
+     },
+     {
+      "t": "She photographs streets ___ trams once ran.",
+      "g": "w",
+      "w": "w6",
+      "e": {
+       "t": "mixes-the-three",
+       "y": "mixes-the-three",
+       "c": "which-in-an-adverb-gap"
+      }
+     },
+     {
+      "t": "It was a time ___ letters took weeks.",
+      "g": "t",
+      "w": "t6",
+      "e": {
+       "w": "mixes-the-three",
+       "y": "mixes-the-three",
+       "c": "which-in-an-adverb-gap"
+      }
+     },
+     {
+      "t": "She explained the reason ___ bread rises.",
+      "g": "y",
+      "w": "y6",
+      "e": {
+       "w": "mixes-the-three",
+       "t": "mixes-the-three",
+       "c": "which-in-an-adverb-gap"
+      }
+     },
+     {
+      "t": "We have only one hour, ___ is not enough.",
+      "g": "c",
+      "w": "c6",
+      "e": {
+       "w": "mixes-the-three",
+       "t": "time-word-so-when",
+       "y": "mixes-the-three"
+      }
+     },
+     {
+      "t": "Is there a shop near here ___ I can buy stamps?",
+      "g": "w",
+      "w": "w7",
+      "e": {
+       "t": "mixes-the-three",
+       "y": "mixes-the-three",
+       "c": "which-in-an-adverb-gap"
+      }
+     },
+     {
+      "t": "Sunday is the one day ___ my father cooks.",
+      "g": "t",
+      "w": "t7",
+      "e": {
+       "w": "mixes-the-three",
+       "y": "mixes-the-three",
+       "c": "which-in-an-adverb-gap"
+      }
+     },
+     {
+      "t": "I forgot the reason ___ we came in here.",
+      "g": "y",
+      "w": "y7",
+      "e": {
+       "w": "mixes-the-three",
+       "t": "mixes-the-three",
+       "c": "which-in-an-adverb-gap"
+      }
+     },
+     {
+      "t": "The station, ___ burned down in May, was old.",
+      "g": "c",
+      "w": "c7",
+      "e": {
+       "w": "place-word-so-where",
+       "t": "mixes-the-three",
+       "y": "mixes-the-three"
+      }
+     },
+     {
+      "t": "The table ___ they play chess stands by the pond.",
+      "g": "w",
+      "w": "w8",
+      "e": {
+       "t": "mixes-the-three",
+       "y": "mixes-the-three",
+       "c": "which-in-an-adverb-gap"
+      }
+     },
+     {
+      "t": "That was the moment ___ I understood the joke.",
+      "g": "t",
+      "w": "t8",
+      "e": {
+       "w": "mixes-the-three",
+       "y": "mixes-the-three",
+       "c": "which-in-an-adverb-gap"
+      }
+     },
+     {
+      "t": "One reason ___ the plan failed was the wind.",
+      "g": "y",
+      "w": "y8",
+      "e": {
+       "w": "mixes-the-three",
+       "t": "mixes-the-three",
+       "c": "which-in-an-adverb-gap"
+      }
+     },
+     {
+      "t": "Her reason, ___ surprised me, was love of snow.",
+      "g": "c",
+      "w": "c8",
+      "e": {
+       "w": "mixes-the-three",
+       "t": "mixes-the-three",
+       "y": "reason-so-why"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "say-it-with-which",
+   "can": "prep",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "prep",
+    "items": [
+     {
+      "id": "i1",
+      "show": "the shelf WHERE the cups stand",
+      "a": "the shelf on which the cups stand",
+      "no": {
+       "the shelf in which the cups stand": "another-preposition",
+       "the shelf for which the cups stand": "another-preposition"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "the box WHERE she hides her letters",
+      "a": "the box in which she hides her letters",
+      "no": {
+       "the box on which she hides her letters": "another-preposition",
+       "the box at which she hides her letters": "another-preposition"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "the morning WHEN the ship sank",
+      "a": "the morning on which the ship sank",
+      "no": {
+       "the morning for which the ship sank": "another-preposition",
+       "the morning at which the ship sank": "another-preposition"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "the year WHEN they married",
+      "a": "the year in which they married",
+      "no": {
+       "the year on which they married": "another-preposition",
+       "the year at which they married": "another-preposition"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "the reason WHY the lake is red",
+      "a": "the reason for which the lake is red",
+      "no": {
+       "the reason at which the lake is red": "another-preposition",
+       "the reason on which the lake is red": "another-preposition"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "the hour WHEN the baker gets up",
+      "a": "the hour at which the baker gets up",
+      "no": {
+       "the hour on which the baker gets up": "another-preposition",
+       "the hour for which the baker gets up": "another-preposition"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "the wall WHERE the map hangs",
+      "a": "the wall on which the map hangs",
+      "no": {
+       "the wall for which the map hangs": "another-preposition",
+       "the wall at which the map hangs": "another-preposition"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "the century WHEN the tower was built",
+      "a": "the century in which the tower was built",
+      "no": {
+       "the century at which the tower was built": "another-preposition",
+       "the century on which the tower was built": "another-preposition"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "the door WHERE he knocked first",
+      "a": "the door at which he knocked first",
+      "no": {
+       "the door for which he knocked first": "another-preposition",
+       "the door in which he knocked first": "another-preposition"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "the day WHEN the schools close",
+      "a": "the day on which the schools close",
+      "no": {
+       "the day at which the schools close": "another-preposition",
+       "the day into which the schools close": "another-preposition"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "the bridge WHERE the two rivers meet",
+      "a": "the bridge under which the two rivers meet",
+      "no": {
+       "the bridge on which the two rivers meet": "another-preposition",
+       "the bridge for which the two rivers meet": "another-preposition"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "the reason WHY she learned to sail",
+      "a": "the reason for which she learned to sail",
+      "no": {
+       "the reason in which she learned to sail": "another-preposition",
+       "the reason at which she learned to sail": "another-preposition"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "the city WHERE he feels at home",
+      "a": "the city in which he feels at home",
+      "no": {
+       "the city on which he feels at home": "another-preposition",
+       "the city for which he feels at home": "another-preposition"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "the island WHERE the goats live",
+      "a": "the island on which the goats live",
+      "no": {
+       "the island into which the goats live": "another-preposition",
+       "the island for which the goats live": "another-preposition"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "the moment WHEN the lights went out",
+      "a": "the moment at which the lights went out",
+      "no": {
+       "the moment on which the lights went out": "another-preposition",
+       "the moment for which the lights went out": "another-preposition"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "the week WHEN nothing went right",
+      "a": "the week in which nothing went right",
+      "no": {
+       "the week at which nothing went right": "another-preposition",
+       "the week on which nothing went right": "another-preposition"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "the tree WHERE we parked the bikes",
+      "a": "the tree against which we parked the bikes",
+      "no": {
+       "the tree for which we parked the bikes": "another-preposition",
+       "the tree in which we parked the bikes": "another-preposition"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "the reason WHY the trains stopped",
+      "a": "the reason for which the trains stopped",
+      "no": {
+       "the reason on which the trains stopped": "another-preposition",
+       "the reason in which the trains stopped": "another-preposition"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "the table WHERE the cat sleeps",
+      "a": "the table under which the cat sleeps",
+      "no": {
+       "the table for which the cat sleeps": "another-preposition",
+       "the table into which the cat sleeps": "another-preposition"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "the evening WHEN the choir sang",
+      "a": "the evening on which the choir sang",
+      "no": {
+       "the evening into which the choir sang": "another-preposition",
+       "the evening for which the choir sang": "another-preposition"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "the forest WHERE the path leads",
+      "a": "the forest into which the path leads",
+      "no": {
+       "the forest on which the path leads": "another-preposition",
+       "the forest at which the path leads": "another-preposition"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "the decade WHEN the town doubled",
+      "a": "the decade in which the town doubled",
+      "no": {
+       "the decade on which the town doubled": "another-preposition",
+       "the decade at which the town doubled": "another-preposition"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "the bench WHERE my aunt reads",
+      "a": "the bench on which my aunt reads",
+      "no": {
+       "the bench for which my aunt reads": "another-preposition",
+       "the bench into which my aunt reads": "another-preposition"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "the reason WHY owls fly silently",
+      "a": "the reason for which owls fly silently",
+      "no": {
+       "the reason into which owls fly silently": "another-preposition",
+       "the reason at which owls fly silently": "another-preposition"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-map-in-sentences",
+   "can": "map",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "an island that does not exist",
+      "x": "“the bay where nobody has ever slept”",
+      "n": "two names of places and one time"
+     },
+     {
+      "p": "your way through a house, real or made up",
+      "x": "“the step where everyone trips”",
+      "n": "a place, a time and a reason"
+     },
+     {
+      "p": "a town in the year 2200",
+      "x": "“the hour when the streets fold up”",
+      "n": "two times and one place"
+     },
+     {
+      "p": "a school for animals",
+      "x": "“the reason why the snake sits in front”",
+      "n": "one of each"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "draw a simple map of {p}",
+   "ask": "write six labels, each a noun and a clause, for example: {x} | use where, when and why; also: {n} with “which” or “that” | test each label: put “there,” “then” or “for that reason” into the clause; does it stand? then “where,” “when” or “why” is right | if you had to put in “it,” change to “that” or “which” | turn one label into a sentence that a visitor could read on a sign",
+   "watch": [
+    {
+     "see": "you write “the bay where we discovered”",
+     "means": "“discover” needs a thing: we discovered it",
+     "next": "change to “the bay that we discovered,” or add what you found there"
+    },
+    {
+     "see": "all labels are whole sentences",
+     "means": "the noun is missing",
+     "next": "begin with the noun: “the cave where …”"
+    },
+    {
+     "see": "you leave out “when”: “the day it snowed”",
+     "means": "that is good English",
+     "next": "keep it; put “when” in once to compare"
+    },
+    {
+     "see": "“why” follows a place or a time",
+     "means": "“why” goes with “reason”",
+     "next": "write “the reason why …”"
+    }
+   ],
+   "safety": "if you draw your own home, leave out names and address"
+  },
+  {
+   "id": "one-word-four-jobs",
+   "can": "jobs",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "“Where is the key?”",
+      "b": "“the hook where the key hangs”",
+      "c": "“Sit where you can see.”",
+      "d": "“I know where it is.”",
+      "n": "question; relative adverb after a noun; tells about “sit”; a question inside a statement"
+     },
+     {
+      "a": "“When do we eat?”",
+      "b": "“the time when we eat”",
+      "c": "“Wash up when we have eaten.”",
+      "d": "“Tell me when we eat.”",
+      "n": "question; relative adverb after a noun; tells the time for “wash up”; a question inside an order"
+     },
+     {
+      "a": "“Why did it stop?”",
+      "b": "“the reason why it stopped”",
+      "c": "“That is why it stopped.”",
+      "d": "“Nobody knows why it stopped.”",
+      "n": "question; relative adverb after a noun; no noun before it: “why” means “the reason why”; a question inside a statement"
+     },
+     {
+      "a": "“Where do gulls sleep?”",
+      "b": "“the rocks where gulls sleep”",
+      "c": "“We camp where gulls sleep.”",
+      "d": "“Ask her where gulls sleep.”",
+      "n": "question; relative adverb after a noun; tells the place for “camp”; a question inside an order"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "one word in four sentences: {a} {b} {c} {d}",
+   "ask": "in which one does it hang on a noun right before it? | name the job in the others in your own words | compare, in the same order: {n} | somebody claims: “where always tells about a place noun.” which of the four breaks the claim? | write four of your own with another word",
+   "watch": [
+    {
+     "see": "you go by the word alone",
+     "means": "the word looks the same in all four",
+     "next": "ask: which word stands right before it, and does the clause tell about that word?"
+    },
+    {
+     "see": "you cannot name the third one",
+     "means": "its clause tells about the verb",
+     "next": "ask: do what, and where or when?"
+    },
+    {
+     "see": "you call the last one a question",
+     "means": "a question is inside it, but the sentence tells or orders",
+     "next": "look at the end mark"
+    },
+    {
+     "see": "your own sentence has two jobs at once",
+     "means": "that can happen: “I remember when we met”",
+     "next": "put “the time” before it; does it still say the same?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the use of who, whom, that": "relative-pronouns-and-relative-clauses",
+  "“situation where”": "editors differ; named, not scored",
+  "commas": "restrictive-vs-nonrestrictive-clauses"
+ },
+ "sources": [
+  "https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/relative-pronouns-relative-clauses",
+  "https://en.wikipedia.org/wiki/English_relative_clauses"
+ ],
+ "lines": {
+  "gap": "Which word fits the gap in school English?",
+  "gap.w": "put “there” into the clause: it is complete",
+  "gap.t": "put “then” into the clause: it is complete",
+  "gap.y": "put “for this reason” into the clause: it is complete",
+  "gap.c": "the clause lacks a thing, so put “it” into it",
+  "gap.w1": "she was born there",
+  "gap.t1": "we lived on a boat then",
+  "gap.y1": "it was canceled for this reason",
+  "gap.c1": "we visited it; “visit” needs a thing",
+  "gap.w2": "bats sleep there",
+  "gap.t2": "the owls wake then",
+  "gap.y2": "I should wait for this reason",
+  "gap.c2": "her sister designed it",
+  "gap.w3": "it happened there",
+  "gap.t3": "the harvest failed then",
+  "gap.y3": "cats purr for this reason",
+  "gap.c3": "the year itself did the changing",
+  "gap.w4": "nobody knows us there",
+  "gap.t4": "the dog stays in bed then",
+  "gap.y4": "I chose it for these reasons",
+  "gap.c4": "nobody believed it",
+  "gap.w5": "we keep it there",
+  "gap.t5": "the bridge opened then",
+  "gap.y5": "it is on for some reason",
+  "gap.c5": "the city wants to sell it",
+  "gap.w6": "trams ran there",
+  "gap.t6": "letters took weeks then",
+  "gap.y6": "bread rises for this reason",
+  "gap.c6": "the hour itself is not enough",
+  "gap.w7": "I can buy stamps there",
+  "gap.t7": "he cooks then",
+  "gap.y7": "we came for this reason",
+  "gap.c7": "the station itself burned down",
+  "gap.w8": "they play chess there",
+  "gap.t8": "I understood it then",
+  "gap.y8": "it failed for this reason",
+  "gap.c8": "the reason itself surprised me",
+  "prep.i1": "Which formal version says the same as the words in capitals?",
+  "prep.i1.why": "the cups stand on the shelf",
+  "prep.i2": "Which formal version says the same as the words in capitals?",
+  "prep.i2.why": "she hides them in the box",
+  "prep.i3": "Which formal version says the same as the words in capitals?",
+  "prep.i3.why": "a certain morning: it sank on that morning",
+  "prep.i4": "Which formal version says the same as the words in capitals?",
+  "prep.i4.why": "they married in that year",
+  "prep.i5": "Which formal version says the same as the words in capitals?",
+  "prep.i5.why": "it is red for this reason",
+  "prep.i6": "Which formal version says the same as the words in capitals?",
+  "prep.i6.why": "he gets up at that hour",
+  "prep.i7": "Which formal version says the same as the words in capitals?",
+  "prep.i7.why": "the map hangs on the wall",
+  "prep.i8": "Which formal version says the same as the words in capitals?",
+  "prep.i8.why": "it was built in that century",
+  "prep.i9": "Which formal version says the same as the words in capitals?",
+  "prep.i9.why": "he knocked at the door",
+  "prep.i10": "Which formal version says the same as the words in capitals?",
+  "prep.i10.why": "they close on that day",
+  "prep.i11": "Which formal version says the same as the words in capitals?",
+  "prep.i11.why": "the rivers meet under the bridge",
+  "prep.i12": "Which formal version says the same as the words in capitals?",
+  "prep.i12.why": "she learned it for this reason",
+  "prep.i13": "Which formal version says the same as the words in capitals?",
+  "prep.i13.why": "he feels at home in the city",
+  "prep.i14": "Which formal version says the same as the words in capitals?",
+  "prep.i14.why": "the goats live on the island",
+  "prep.i15": "Which formal version says the same as the words in capitals?",
+  "prep.i15.why": "they went out at that moment",
+  "prep.i16": "Which formal version says the same as the words in capitals?",
+  "prep.i16.why": "nothing went right in that week",
+  "prep.i17": "Which formal version says the same as the words in capitals?",
+  "prep.i17.why": "the bikes leaned against the tree",
+  "prep.i18": "Which formal version says the same as the words in capitals?",
+  "prep.i18.why": "they stopped for this reason",
+  "prep.i19": "Which formal version says the same as the words in capitals?",
+  "prep.i19.why": "cats sleep under or on a table; only “under” is offered",
+  "prep.i20": "Which formal version says the same as the words in capitals?",
+  "prep.i20.why": "it sang on that evening",
+  "prep.i21": "Which formal version says the same as the words in capitals?",
+  "prep.i21.why": "the path leads into the forest",
+  "prep.i22": "Which formal version says the same as the words in capitals?",
+  "prep.i22.why": "it doubled in that decade",
+  "prep.i23": "Which formal version says the same as the words in capitals?",
+  "prep.i23.why": "she reads on the bench",
+  "prep.i24": "Which formal version says the same as the words in capitals?",
+  "prep.i24.why": "they fly silently for this reason"
+ }
+}

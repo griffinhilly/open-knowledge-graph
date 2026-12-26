@@ -25,59 +25,95 @@ status: validated
 # Mouth and Nose Structure
 
 ## Core Idea
-The mouth and nose are distinct anatomical forms with proportional relationships to the face and each other. The nose is a pyramid sitting on the skull; the mouth involves the upper and lower lips, their forms and relationship to the underlying teeth and jaw. Grasping this structure—not just surface contours—allows you to render these features with anatomical conviction and feeling.
+Nose and mouth are drawn together, with the space between them. The nose has a bridge, a ball and two soft wings. The mouth begins with the lip line, where the lips meet. The edge of the lips is a change of tone, not an outline. Every nose and mouth is different, and you draw the one in front of you.
 
 ## How It's Best Learned
-Study anatomy plates and draw noses and mouths from life references at multiple angles. Pay attention to the underlying bone and muscle, not just the surface silhouette. Notice how light and shadow reveal form.
+Work alone or with any partner. Use made-up faces, statues or paintings.
+
+1. Draw a light center line and mark the bottom of the nose and the chin.
+2. Mark the lip line about a third of the way down, or measure a statue.
+3. Set small width marks for the wings and the corners of the mouth.
+4. Draw the bridge and ball as simple shapes, then the groove above the lips.
+5. Draw the lip line, then the lips round it with tones.
+6. Put in the darkest places last: the nostrils and the corners.
+
+Turn the sheet upside down to check.
+
+If you get stuck, cover one part and look only at the space between nose and mouth.
 
 ## Common Misconceptions
-The nose is not just a surface bump—it has volume and projects from the face. Lips have internal structure (vermilion border, philtrum) that should be observed, not guessed. Shadows in the mouth should not obliterate inner form.
+- “The outline of the lips is the most important line.” The line where the lips meet says more.
+- “Nostrils are two black circles.” In a level head you mostly see narrow slits.
+- “The lower lip is always fuller.” Often it is. Look at this person.
+- “The mouth lies halfway between nose and chin.” The guide says about a third of the way down, and people differ.
+- “Lips are always redder than the skin.” In dark skin there may be little difference.
 
 ## Questions
 
 ```yaml
-- question: "An artist draws a nose by carefully outlining its silhouette and darkening the nostril openings. The result looks flat and unconvincing. What is the most likely core error?"
+- question: "A drawn mouth has an even black line round it. What makes it look softer?"
   type: multiple-choice
   options:
-    - "The proportions are probably inaccurate for the subject"
-    - "The artist drew the outline rather than the planes — treating the nose as a flat surface shape rather than a projecting volume"
-    - "The shading is too heavy in the nostril area"
-    - "Nostrils should not be visible from a front-facing view"
+    - "the same line in red"
+    - "tones, and a lighter line"
+    - "a wider mouth"
+    - "a second line outside it"
   answer: 1
-  explanation: "The nose is a wedge projecting from the face with distinct planes: bridge, side planes, and underside. Drawing only the silhouette and dark nostril holes treats it as a flat graphic shape. Rendering the planes — highlights on the bridge, halftones on the lateral walls, shadow under the nose — creates the illusion of projection. Outlining the nostrils as dark shapes is the most visible symptom of this fundamental misunderstanding."
+  explanation: "Lip and skin meet in a change of tone. A line all round looks like a sticker, in any color."
 
-- question: "A portraiture student asks whether to draw a hard outline around the vermilion border (the colored edge of the lips). The best advice is:"
+- question: "You draw a closed mouth. Which line do you set first?"
   type: multiple-choice
   options:
-    - "Yes — a clean outline clearly defines the lips and reads as precise craftsmanship"
-    - "Suggest the border with subtle value shifts rather than drawing it — a hard outline makes lips look artificial"
-    - "Only outline the lip in shadow; leave the highlighted side undefined"
-    - "Outline the upper lip but not the lower, following classical convention"
-  answer: 1
-  explanation: "A harsh outline around the lips is one of the fastest ways to make a portrait look artificial, because it flattens soft, mobile tissue into a graphic shape. The vermilion border is a subtle transition from colored lip tissue to surrounding skin — best suggested through a slight value or color shift rather than drawn as a hard edge. This applies the same plane-thinking as the nose: render the transition, not the outline."
+    - "the line where the lips meet"
+    - "the border of the upper lip"
+    - "the border of the lower lip"
+    - "the fold beside the mouth"
+  answer: 0
+  explanation: "The lip line gives place and bend of the mouth. The lips grow round it. If you begin with a border, the lip line may have no room."
 
-- question: "The cast shadow beneath the nose is one of the most structurally important marks in a portrait because it communicates the angle of the light source and anchors the nose in three-dimensional space."
-  type: true-false
-  answer: true
-  explanation: "True. The shape and direction of the cast shadow under the nose immediately reveal where the light source is and how far the nose projects from the face. Getting this shadow right is often more important than accurately outlining the nose itself — it's what tells the viewer how the form sits in space."
-
-- question: "When drawing the mouth, the most important line to establish first is the outer contour of each lip."
+- question: "By the guide, the lip line lies halfway between the bottom of the nose and the chin."
   type: true-false
   answer: false
-  explanation: "False. The lip line — where the upper and lower lips meet — is the most important line. It defines expression far more than the outer contours, curves in a specific way (dipping at center, rising toward corners), and communicates the character of the mouth. Over-attention to outer lip contours at the expense of the lip line is a common error that produces stiff, unconvincing mouths."
+  explanation: "About a third of the way down. If a statue shows something else, draw what you measured."
 
-- question: "Why is it important to understand the nose as a three-dimensional pyramid or wedge rather than as a surface outline?"
+- question: "If two parts are well drawn, the face can still look odd because the space between them is wrong."
+  type: true-false
+  answer: true
+  explanation: "The space between nose and mouth is a length like any other. Measure it too."
+
+- question: "In your drawing it is 12 centimeters from the bottom of the nose to the chin. Where do you put the lip line by the guide, and what do you do if the statue shows 5 centimeters?"
   type: short-answer
-  answer: "Because understanding the nose as a projecting geometric volume reveals what planes exist (bridge, lateral sides, underside), how light will fall on each plane, and how the form will appear at any angle — information that a silhouette outline alone cannot provide."
-  explanation: "An artist who thinks in volumes can render the nose convincingly from any angle and in any lighting by understanding which planes face the light source, which are in halftone, and which fall in shadow. An artist who thinks only in outlines can copy a specific view but has no structural knowledge to draw on when the angle or lighting changes. The pyramid is a mental model for the three-dimensional form underneath the surface."
+  answer: "By the guide at 4 centimeters below the nose. If the statue shows 5, I draw 5."
+  explanation: "A guide gives a start. What you measured wins."
 ```
 
 ## Explainer
 
-With your foundation in facial proportions and observational drawing, you know how to place features on the head and how to study a subject carefully. Now you need to understand the **three-dimensional structure** underneath the mouth and nose — because drawing these features convincingly means drawing forms, not just outlines. Both the nose and mouth are projecting structures with distinct planes, and learning to see them as geometric volumes is the key to rendering them at any angle and in any lighting.
+The nose and mouth have only a few parts, and each has a name.
 
-The **nose** is best understood as a wedge or pyramid projecting from the face. It has a bridge (the top plane, running from the brow to the tip), two side planes (the lateral walls), a bottom plane (visible when looking up at the face), and the ball of the nose at the tip. The nostrils are openings flanked by the **alar cartilages** — the wing-like structures on either side. When you draw a nose, resist the temptation to outline the nostrils as dark holes and call it done. Instead, observe the planes: the bridge catches a highlight along its length, the side planes turn into halftone, and the underside of the nose and nostrils fall into shadow. The cast shadow beneath the nose is one of the most defining features on any face — its shape and direction immediately communicate the lighting angle. A common error is making the nose too narrow or too flat because the artist draws the silhouette edge rather than the volume. If you can render a pyramid convincingly, you can render a nose — the underlying geometry is the same.
+The nose has a bridge. Its upper part is bone, and below it is cartilage, a bendy stuff. Then come the round tip, called the ball, and two soft wings round the nostrils.
 
-The **mouth** is more complex because it involves soft, mobile tissue over a curved dental arch. The upper lip has three distinct forms: two raised lobes flanking the **philtrum** (the vertical groove running from nose to lip). The lower lip is typically a single, fuller rounded form. The line where the lips meet — the **lip line** — is the most important line to get right, because it defines the mouth's expression far more than the outer contours of the lips. That lip line is not a straight horizontal; it curves and undulates, dipping at the center and rising toward the corners. The **vermilion border** — the edge where the colored lip tissue meets the surrounding skin — should generally be suggested rather than drawn as a hard outline. A harsh outline around the lips is one of the fastest ways to make a portrait look artificial.
+Between nose and mouth runs a groove, the philtrum (say: FIL-trum).
 
-When rendering both features together, pay attention to the **spatial relationship** between them. The base of the nose and the top of the upper lip are connected by the philtrum, and the distance between them is a critical proportional measurement that varies significantly between individuals. The nose casts a shadow onto the upper lip, and the lower lip casts a shadow onto the chin — these cast shadows are structural landmarks that help anchor both features in three-dimensional space. Work from the large planes first: the overall wedge of the nose, the general mass of the lips against the dental arch. Then refine with specific anatomical details — the nostril wings, the lip line, the philtrum. This large-to-small approach, consistent with your observational drawing training, prevents the common trap of over-rendering one feature while losing its relationship to the face as a whole.
+On the mouth, the lip line is where the lips meet. The border is where the lip color meets the skin. The upper lip often has a dip in the middle, and the lower lip is often fuller. The ends are the corners.
+
+Here is one example from start to end. From the bottom of the nose to the chin you have 9 cm.
+
+1. Draw a light center line.
+2. Mark the lip line 3 cm below the nose.
+3. Mark the wings 3.5 cm apart and the corners of the mouth 5 cm apart.
+4. Draw the bridge and ball lightly.
+5. Draw the lip line with a small dip.
+6. Draw the lips round it, and shade the upper one.
+7. Make the nostrils and corners darkest.
+8. Rub the border lighter on the lit side.
+
+Why does the lip line come first? It holds the bend of the mouth.
+
+Why draw no outline? The border is only a change of tone or color. In dark skin the two tones may be nearly alike. Then a light ridge or a shine shows the edge.
+
+People differ. A bridge may be long or short, with or without a hump. Wings may be wide or narrow. The mouth may sit near the nose or farther off, with full or thin lips. None of these is the right one.
+
+With light from above, the nose shades the groove and the lower lip shades the chin.
+
+Planes and turned heads are told on another page.

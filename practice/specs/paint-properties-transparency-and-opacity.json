@@ -1,0 +1,855 @@
+{
+ "topic": "paint-properties-transparency-and-opacity",
+ "learner": "self",
+ "understand": {
+  "two": "see-through (transparent) paint lets light pass to the layer below and back; covering (opaque) paint hides it; many paints lie between",
+  "why": "it depends on the pigment, on how much of it there is, on how thick the layer is and on what the pigment is mixed with; not on whether the color is light or dark",
+  "test": "black stripe test: paint one even layer over a black stripe and white paper; the more alike both parts look, the better the paint covers",
+  "use": "see-through: thin layers, color over tone, deeper shadows; covering: light over dark, mending, clean flat shapes",
+  "label": "some labels show a small square or a word: empty for transparent, full for opaque, half for between; signs differ, so test",
+  "white": "titanium white covers best among the usual whites; zinc white covers less; mixing in a covering white makes a see-through color cover more, and paler"
+ },
+ "can": {
+  "need": {
+   "claim": "recognize",
+   "does": "says whether a job needs see-through or covering paint"
+  },
+  "read": {
+   "claim": "explain",
+   "does": "reads the stripe test and finds reasons and mistakes"
+  },
+  "stripe": {
+   "claim": "produce",
+   "does": "tests own colors on a black stripe"
+  },
+  "layers": {
+   "claim": "transfer",
+   "does": "plans the order of layers for a small picture"
+  }
+ },
+ "errors": {
+  "goes-by-light-or-dark": {
+   "looks": "thinks that light colors cover, or dark ones",
+   "suggests": "it is true for some paints",
+   "next": "test: the color does not tell"
+  },
+  "forgets-the-thickness": {
+   "looks": "thinks that one paint always acts the same",
+   "suggests": "the label has only one sign",
+   "next": "thin it with water and test again"
+  },
+  "picks-the-wrong-kind": {
+   "looks": "takes covering paint for a glow, or see-through paint for hiding",
+   "suggests": "the job was not named",
+   "next": "ask: should the layer below be seen?"
+  },
+  "mistakes-the-test": {
+   "looks": "reads the stripe test the wrong way",
+   "suggests": "a strong color on white looks like covering",
+   "next": "look at the black part, not at the white"
+  },
+  "trusts-the-label-alone": {
+   "looks": "takes sign or name for the whole truth",
+   "suggests": "labels look exact",
+   "next": "your paper, your water, your test"
+  },
+  "expects-something-below": {
+   "looks": "may be looking for a layer below that matters, although there is none here",
+   "suggests": "You may be looking for a layer below that matters, although there is none here",
+   "next": "Ask: what lies under the paint, and would you see a difference?"
+  },
+  "overlooks-the-layer-below": {
+   "looks": "may be overlooking that the job says something about the layer below",
+   "suggests": "You may be overlooking that the job says something about the layer below",
+   "next": "Ask: must it show, or must it vanish?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "see-through-or-covering",
+   "can": "need",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "need",
+    "groups": {
+     "t": "see-through paint",
+     "o": "covering paint",
+     "e": "either kind will do"
+    },
+    "items": [
+     {
+      "t": "A gray drawing should stay visible under a layer of blue.",
+      "g": "t",
+      "e": {
+       "o": "picks-the-wrong-kind",
+       "e": "overlooks-the-layer-below"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Yellow below, red on top, and together they should look orange.",
+      "g": "t",
+      "e": {
+       "o": "picks-the-wrong-kind",
+       "e": "overlooks-the-layer-below"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The painted wood grain should be seen through a brown layer.",
+      "g": "t",
+      "e": {
+       "o": "picks-the-wrong-kind",
+       "e": "overlooks-the-layer-below"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A white sheet should shine through a pale pink.",
+      "g": "t",
+      "e": {
+       "o": "picks-the-wrong-kind",
+       "e": "overlooks-the-layer-below"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Shadows on a painted wall should get deeper, but the bricks must not vanish.",
+      "g": "t",
+      "e": {
+       "o": "picks-the-wrong-kind",
+       "e": "overlooks-the-layer-below"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Colored glass: behind the red pane you should see the painted tree.",
+      "g": "t",
+      "e": {
+       "o": "picks-the-wrong-kind",
+       "e": "overlooks-the-layer-below"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Three layers of one blue should look darker step by step.",
+      "g": "t",
+      "e": {
+       "o": "picks-the-wrong-kind",
+       "e": "overlooks-the-layer-below"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "You painted a face in grays. Now it gets skin color, and the grays keep the form.",
+      "g": "t",
+      "e": {
+       "o": "picks-the-wrong-kind",
+       "e": "overlooks-the-layer-below"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Thin fog-like veil: the hills behind the lake should still be there.",
+      "g": "t",
+      "e": {
+       "o": "picks-the-wrong-kind",
+       "e": "overlooks-the-layer-below"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A pencil note on the sheet should still be read after painting.",
+      "g": "t",
+      "e": {
+       "o": "picks-the-wrong-kind",
+       "e": "overlooks-the-layer-below"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A white star on a black night sky.",
+      "g": "o",
+      "e": {
+       "t": "picks-the-wrong-kind",
+       "e": "overlooks-the-layer-below"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A blot in the middle of a yellow field should vanish.",
+      "g": "o",
+      "e": {
+       "t": "picks-the-wrong-kind",
+       "e": "overlooks-the-layer-below"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "You want light yellow lamps on a dark blue house.",
+      "g": "o",
+      "e": {
+       "t": "picks-the-wrong-kind",
+       "e": "overlooks-the-layer-below"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Paint a flat green shape over a striped ground, with no stripe to be seen.",
+      "g": "o",
+      "e": {
+       "t": "picks-the-wrong-kind",
+       "e": "overlooks-the-layer-below"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "A mistake in ink should not be seen any more.",
+      "g": "o",
+      "e": {
+       "t": "picks-the-wrong-kind",
+       "e": "overlooks-the-layer-below"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Snowflakes on brown paper.",
+      "g": "o",
+      "e": {
+       "t": "picks-the-wrong-kind",
+       "e": "overlooks-the-layer-below"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The letters on an old carton have to go before you paint a picture on it.",
+      "g": "o",
+      "e": {
+       "t": "picks-the-wrong-kind",
+       "e": "overlooks-the-layer-below"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A pale moon goes over a finished dark forest.",
+      "g": "o",
+      "e": {
+       "t": "picks-the-wrong-kind",
+       "e": "overlooks-the-layer-below"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "One arm was painted in the wrong place on a red wall. The wall gets back its red in one layer.",
+      "g": "o",
+      "e": {
+       "t": "picks-the-wrong-kind",
+       "e": "overlooks-the-layer-below"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "White whiskers on a black cat, painted last.",
+      "g": "o",
+      "e": {
+       "t": "picks-the-wrong-kind",
+       "e": "overlooks-the-layer-below"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A blue square on white paper. Nothing lies under it, and any blue is fine.",
+      "g": "e",
+      "e": {
+       "t": "expects-something-below",
+       "o": "expects-something-below"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Try out how a brush makes thick and thin lines, on scrap paper.",
+      "g": "e",
+      "e": {
+       "t": "expects-something-below",
+       "o": "expects-something-below"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Fill a black shape with black once more.",
+      "g": "e",
+      "e": {
+       "t": "expects-something-below",
+       "o": "expects-something-below"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Paint dots for a game board on a clean white card.",
+      "g": "e",
+      "e": {
+       "t": "expects-something-below",
+       "o": "expects-something-below"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Mix two colors in a dish, only to see which green you get.",
+      "g": "e",
+      "e": {
+       "t": "expects-something-below",
+       "o": "expects-something-below"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A dark brown trunk on bare paper, with any look you like.",
+      "g": "e",
+      "e": {
+       "t": "expects-something-below",
+       "o": "expects-something-below"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Paint a row of five dots to count with.",
+      "g": "e",
+      "e": {
+       "t": "expects-something-below",
+       "o": "expects-something-below"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A red layer goes over a red of just the same tone.",
+      "g": "e",
+      "e": {
+       "t": "expects-something-below",
+       "o": "expects-something-below"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "You paint the back of a card that nobody will see.",
+      "g": "e",
+      "e": {
+       "t": "expects-something-below",
+       "o": "expects-something-below"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A first layer on clean paper, and the plan says only “something dark”.",
+      "g": "e",
+      "e": {
+       "t": "expects-something-below",
+       "o": "expects-something-below"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-the-stripe",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "read",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A paint looks strong and bright on white paper. Over the black stripe you hardly see it.",
+      "a": "see-through",
+      "no": {
+       "covering": "mistakes-the-test",
+       "You cannot tell.": "mistakes-the-test"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "You paint pale yellow over a dark blue wall. After three coats blue still shows.",
+      "a": "a covering paint",
+      "no": {
+       "a fourth thin coat": "picks-the-wrong-kind",
+       "a paler yellow of the same kind": "goes-by-light-or-dark"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Red over dry yellow looks like glowing orange.",
+      "a": "below, at the yellow",
+      "no": {
+       "at the top of the red, at once": "picks-the-wrong-kind",
+       "nowhere, the paint itself glows": "picks-the-wrong-kind"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The same blue tube: thick from the brush it hides a pencil line, thinned with water it does not.",
+      "a": "how much pigment lies there",
+      "no": {
+       "the kind of pigment": "forgets-the-thickness",
+       "the color of the line": "forgets-the-thickness"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A pupil claims, “White paint always covers.”",
+      "a": "Some whites cover less.",
+      "no": {
+       "Right, white is the lightest.": "goes-by-light-or-dark",
+       "Wrong, no white can cover.": "goes-by-light-or-dark"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A see-through red gets a little covering white.",
+      "a": "It gets paler and hides more.",
+      "no": {
+       "It gets paler and hides less.": "goes-by-light-or-dark",
+       "It gets darker and hides more.": "goes-by-light-or-dark"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A label shows a small empty square.",
+      "a": "see-through",
+      "no": {
+       "covering": "trusts-the-label-alone",
+       "not to be mixed": "trusts-the-label-alone"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The label says “opaque”, that is, covering. You add a lot of water, and the black stripe shows.",
+      "a": "both of them",
+      "no": {
+       "only the label; look again": "trusts-the-label-alone",
+       "only the test; the label lied": "trusts-the-label-alone"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "You test one color thick and another one thin and compare.",
+      "a": "The layers are not alike.",
+      "no": {
+       "The colors are not alike.": "mistakes-the-test",
+       "The stripe is black.": "mistakes-the-test"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Two paints have the same name, “sky blue”, but come from two makers. One covers, one does not.",
+      "a": "They can hold other pigments.",
+      "no": {
+       "One of them must be spoiled.": "trusts-the-label-alone",
+       "One of them was painted at night.": "mistakes-the-test"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A black stripe has been painted with gray by mistake.",
+      "a": "less good, as the contrast is small",
+      "no": {
+       "better, since gray is softer": "mistakes-the-test",
+       "just the same as black": "mistakes-the-test"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You want to darken a shadow and still see the pattern of the cloth.",
+      "a": "a thin see-through dark",
+      "no": {
+       "a thick covering black": "picks-the-wrong-kind",
+       "a covering gray": "picks-the-wrong-kind"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A thin layer of covering white lies over a dark picture. It looks milky.",
+      "a": "Some light is thrown back, some gets through.",
+      "no": {
+       "White turns to milk when dry.": "forgets-the-thickness",
+       "See-through white always looks so.": "goes-by-light-or-dark"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "In a paint box, dark violet is see-through, light orange covers.",
+      "a": "Light or dark does not tell.",
+      "no": {
+       "The box is mixed up.": "goes-by-light-or-dark",
+       "Violet should be lighter.": "goes-by-light-or-dark"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You need white lines on black. Your white is see-through.",
+      "a": "leave the paper white",
+      "no": {
+       "paint the lines ten times with water": "forgets-the-thickness",
+       "press the brush down hard": "forgets-the-thickness"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Wet layer on wet layer: red and yellow run together.",
+      "a": "No, they mixed.",
+      "no": {
+       "Yes, orange proves it.": "mistakes-the-test",
+       "Yes, both are thin.": "forgets-the-thickness"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A watercolor on white paper looks bright, on gray paper dull.",
+      "a": "The paper sends light back through it.",
+      "no": {
+       "Gray paper soaks up all pigment.": "forgets-the-thickness",
+       "White paper adds white pigment.": "forgets-the-thickness"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A mural painter covers old signs with one coat.",
+      "a": "“high hiding”",
+      "no": {
+       "“glaze”": "picks-the-wrong-kind",
+       "“light color”": "goes-by-light-or-dark"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You see a painted glass of water in a picture. The table edge shows through it.",
+      "a": "No, one can paint what one sees.",
+      "no": {
+       "Yes, for glass is see-through.": "picks-the-wrong-kind",
+       "Yes, or the glass is empty.": "picks-the-wrong-kind"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You have only covering colors and want a glow of red over yellow.",
+      "a": "a very thin layer",
+      "no": {
+       "a second thick coat": "picks-the-wrong-kind",
+       "more white in the red": "goes-by-light-or-dark"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A friend tests on white paper only and writes “covers well” beside each color.",
+      "a": "something dark below",
+      "no": {
+       "a thicker brush": "forgets-the-thickness",
+       "a name for each color": "trusts-the-label-alone"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Coffee with milk in it hides the bottom of the cup. Tea does not.",
+      "a": "the coffee with milk",
+      "no": {
+       "the tea": "mistakes-the-test",
+       "neither, for they are drinks": "mistakes-the-test"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A tube has no sign and no word for covering.",
+      "a": "one coat over a black stripe",
+      "no": {
+       "by the color of the cap": "trusts-the-label-alone",
+       "by the price": "trusts-the-label-alone"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You plan a picture: glow in the sky, white boat on dark water.",
+      "a": "thin sky first, white last",
+      "no": {
+       "covering white first, thin black over it": "picks-the-wrong-kind",
+       "everything in one thick coat": "picks-the-wrong-kind"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "One layer over white and over black. Tones, 1 white to 9 black: paint P: 3 and 8; paint Q: 5 and 6.",
+      "a": "Q",
+      "no": {
+       "P": "mistakes-the-test",
+       "both alike": "mistakes-the-test"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Stripe test: K shows 4 on the white and 4 on the black part, L shows 2 and 7.",
+      "a": "K",
+      "no": {
+       "L": "mistakes-the-test",
+       "both alike": "mistakes-the-test"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Three paints on a stripe card, tone over white and over black: R 2 and 8, S 3 and 3, T 4 and 6.",
+      "a": "S, T, R",
+      "no": {
+       "R, T, S": "mistakes-the-test",
+       "T, R, S": "mistakes-the-test"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "One paint, tested twice. Thick: 4 over white, 5 over black. Thinned with water: 3 over white, 8 over black.",
+      "a": "It made the layer see-through.",
+      "no": {
+       "It made the layer cover more.": "mistakes-the-test",
+       "It changed only the hue.": "forgets-the-thickness"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A light yellow: 2 over white, 7 over black. A dark blue: 7 over white, 8 over black.",
+      "a": "the dark blue",
+      "no": {
+       "the light yellow": "goes-by-light-or-dark",
+       "both alike": "mistakes-the-test"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A light yellow: 2 over white, 3 over black. A dark red: 6 over white, 9 over black.",
+      "a": "the light yellow",
+      "no": {
+       "the dark red": "goes-by-light-or-dark",
+       "both alike": "mistakes-the-test"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "black-stripe-test",
+   "can": "stripe",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "four colors from your paint box",
+      "c": "the color"
+     },
+     {
+      "m": "one color in four strengths, with more and more water",
+      "c": "the water"
+     },
+     {
+      "m": "colored pencil, crayon, marker and paint in about the same red",
+      "c": "the material"
+     }
+    ]
+   },
+   "materials": "white paper, a black marker for paper with the AP seal and no strong smell, ruler; what you test: {m}; brush and water if you use paint",
+   "setup": "draw a black stripe 1 cm wide across the sheet and let it dry; test: {m}",
+   "ask": "bet first: which one hides the stripe best? write the order down | lay each one over white and black in one even stroke; change only {c} | let it dry | compare the part on black with the part on white: alike, a little different, very different | write the order from covering to see-through | compare with your bet; and with the label, if it has a sign | write: ... hides more, because ...",
+   "watch": [
+    {
+     "see": "the black bleeds into the color",
+     "means": "the marker dissolves in water",
+     "next": "use another marker or black colored pencil and note it"
+    },
+    {
+     "see": "all of them let the stripe show",
+     "means": "your materials are all see-through",
+     "next": "that is a finding; sort them all the same"
+    },
+    {
+     "see": "the dark colors seem to win",
+     "means": "on black, dark shows badly either way",
+     "next": "tilt the sheet to the light and compare the hue"
+    },
+    {
+     "see": "a second coat hides more",
+     "means": "the layer got thicker",
+     "next": "note the number of coats"
+    }
+   ],
+   "safety": "open window; caps back on the markers; no sniffing | paint only with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first | brush never in the mouth, never shape its tip with the lips | paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after | wash hands with soap and water, never with thinner | no solvent or thinner at all, also none that is “odorless”; no powder pigments; no spray | real oil paint, also the kind that mixes with water, is not used on this card: only after sixth grade, with a grown-up beside you, the AP seal and no warning on the label, and no solvent"
+  },
+  {
+   "id": "layers-in-order",
+   "can": "layers",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "evening sky, dark hills, a small bright window"
+     },
+     {
+      "p": "yellow leaf with veins that show through green, a light drop on it"
+     },
+     {
+      "p": "gray stone wall, a thin shadow across it, white writing"
+     }
+    ]
+   },
+   "materials": "paper, water-based paint, brush, water; or colored pencils for see-through and paper or white pencil for the light places",
+   "setup": "a small picture, 10 by 10 cm: {p}",
+   "ask": "list the things in the picture and write behind each: must something show through? must something be hidden? | write the order of the layers, from the bottom to the top | test the two layers that worry you on a strip | paint, and let each layer dry | check: what should show through, does it? what should be hidden, is it? | write one change for next time",
+   "watch": [
+    {
+     "see": "light paint sinks into the dark",
+     "means": "it is see-through or too thin",
+     "next": "leave the paper white there, or use a covering paint"
+    },
+    {
+     "see": "the glow turned muddy",
+     "means": "the layers mixed while wet",
+     "next": "wait longer"
+    },
+    {
+     "see": "the shadow hides the wall",
+     "means": "it was too thick",
+     "next": "thin it with water and test"
+    },
+    {
+     "see": "you have no covering white",
+     "means": "many paint boxes have none",
+     "next": "plan the light places as bare paper"
+    }
+   ],
+   "safety": "paint only with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first | brush never in the mouth, never shape its tip with the lips | paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after | wash hands with soap and water, never with thinner | no solvent or thinner at all, also none that is “odorless”; no powder pigments; no spray | real oil paint, also the kind that mixes with water, is not used on this card: only after sixth grade, with a grown-up beside you, the AP seal and no warning on the label, and no solvent"
+  }
+ ],
+ "left_out": {
+  "glazing step by step": "glazing-and-layering-in-painting",
+  "light and pigment": "color-light-and-pigment",
+  "pigments with a warning": "not used"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Hiding_power (opened: hiding comes from scattering and absorbing; dark pigments hide by absorbing)",
+  "https://en.wikipedia.org/wiki/Titanium_white (opened)",
+  "https://en.wikipedia.org/wiki/Zinc_white (opened: less hiding than lead white)",
+  "Golden, label explainer PDF (opened: four signs from opaque to transparent, hand-painted swatch over black lines)",
+  "stripe numbers in the game: difference on a 1 to 9 scale, our own simple measure"
+ ],
+ "lines": {
+  "need": "the lower layer is dry. which kind of paint does this job need?",
+  "need.t": "the layer below should still be seen",
+  "need.o": "the layer below should not be seen",
+  "need.e": "nothing below matters here, or both give a good result",
+  "need.w1": "the gray has to show",
+  "need.w2": "light has to reach the yellow and come back",
+  "need.w3": "the grain lies below",
+  "need.w4": "the paper itself gives the light",
+  "need.w5": "the bricks lie below the shadow color",
+  "need.w6": "the tree has to show",
+  "need.w7": "each layer must let the one below count",
+  "need.w8": "the grays must go on working",
+  "need.w9": "a veil hides only a little",
+  "need.w10": "the writing lies below",
+  "need.w11": "the black must not come through",
+  "need.w12": "the blot has to be hidden",
+  "need.w13": "light over dark needs covering paint",
+  "need.w14": "the stripes must be hidden",
+  "need.w15": "the ink lies below",
+  "need.w16": "the brown must not shine through",
+  "need.w17": "print must be hidden",
+  "need.w18": "the forest would show through",
+  "need.w19": "the arm has to go",
+  "need.w20": "thin light lines on a dark ground",
+  "need.w21": "nothing has to show or to hide",
+  "need.w22": "only the line counts",
+  "need.w23": "black on black looks the same",
+  "need.w24": "the ground is white and empty",
+  "need.w25": "nothing lies below but the dish",
+  "need.w26": "both kinds give a trunk",
+  "need.w27": "it does not matter what kind of dots",
+  "need.w28": "above and below look alike",
+  "need.w29": "how it looks does not matter",
+  "need.w30": "nothing lies below yet",
+  "read.i1": "What kind is it?",
+  "read.i1.why": "On white every color looks good. The black stripe shows how much it hides.",
+  "read.i2": "What do you try?",
+  "read.i2.why": "This yellow lets light through to the blue. Thin coats hide little.",
+  "read.i3": "Where does the light turn back?",
+  "read.i3.why": "In a see-through layer you see both colors at once.",
+  "read.i4": "What changed?",
+  "read.i4.why": "The tube is the same. A thin layer has less to block the light.",
+  "read.i5": "What do you answer?",
+  "read.i5.why": "Titanium white covers well. Zinc white lets more show through.",
+  "read.i6": "What happens?",
+  "read.i6.why": "The white grains throw light back, so less of it reaches the layer below.",
+  "read.i7": "What does that sign often mean?",
+  "read.i7.why": "Empty for see-through, full for covering. Makers differ, so look at their list or test.",
+  "read.i8": "Who is right?",
+  "read.i8.why": "The sign speaks of the paint as it comes from the tube, in a normal layer.",
+  "read.i9": "What is unfair?",
+  "read.i9.why": "Change one thing only: the paint, not the thickness.",
+  "read.i10": "How can that be?",
+  "read.i10.why": "A color name says little. Pigment and amount decide.",
+  "read.i11": "Is it still good for the test?",
+  "read.i11.why": "The larger the difference between stripe and paper, the more you see.",
+  "read.i12": "What do you use?",
+  "read.i12.why": "The pattern lies below and has to show.",
+  "read.i13": "Why?",
+  "read.i13.why": "A covering paint in a very thin layer hides only partly.",
+  "read.i14": "What does this show?",
+  "read.i14.why": "Both kinds are found among light and dark colors.",
+  "read.i15": "What else can you do?",
+  "read.i15.why": "If the paint cannot cover, plan the light places from the start.",
+  "read.i16": "Is this a see-through layer?",
+  "read.i16.why": "Two layers need a dry one below. Here the pigments lie side by side in one layer.",
+  "read.i17": "Why?",
+  "read.i17.why": "In thin see-through color the ground helps to make the color.",
+  "read.i18": "Which note on the can helps most?",
+  "read.i18.why": "Hiding is another word for covering.",
+  "read.i19": "Must the paint be see-through?",
+  "read.i19.why": "A picture of a clear thing can be made with any paint, tone by tone.",
+  "read.i20": "What could you try?",
+  "read.i20.why": "Thin layers let more light through. How well it works depends on the paint, so test.",
+  "read.i21": "What is missing?",
+  "read.i21.why": "On white you cannot see whether anything is hidden.",
+  "read.i22": "Which one is like covering paint?",
+  "read.i22.why": "Tiny drops in the milk throw light back, like pigment grains.",
+  "read.i23": "How do you find out?",
+  "read.i23.why": "The test takes a minute and works for every paint.",
+  "read.i24": "Which order fits?",
+  "read.i24.why": "See-through layers need a light ground. The boat has to hide the dark water.",
+  "read.i25": "Which paint covers better?",
+  "read.i25.why": "Its two parts differ by 1, those of the other by 5. The smaller the difference, the better it covers.",
+  "read.i26": "Which paint covers better?",
+  "read.i26.why": "Its two parts differ by 0, those of the other by 5. The smaller the difference, the better it covers.",
+  "read.i27": "What is the order, from most covering to most see-through?",
+  "read.i27.why": "The differences are 0, 2 and 6.",
+  "read.i28": "What did the water do?",
+  "read.i28.why": "The difference grew from 1 to 5, so the black shows through.",
+  "read.i29": "Which one covers better in this test?",
+  "read.i29.why": "Differences: 5 and 1. This holds for these two tubes, not for all yellows and blues.",
+  "read.i30": "Which one covers better in this test?",
+  "read.i30.why": "Differences: 1 and 3. Light or dark does not decide it."
+ }
+}

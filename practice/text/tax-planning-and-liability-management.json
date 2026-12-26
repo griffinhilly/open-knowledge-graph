@@ -1,0 +1,269 @@
+{
+ "title": "Looking ahead at taxes",
+ "intro": "You are learning to work out what a year of tax may bring and set it aside. You also learn what the law allows and what it forbids.",
+ "errors": {
+  "allowedornot-as-a": {
+   "means": "You may think that each saving is lawful, or look for the lowest number.",
+   "next": "Would it be written down just as it happened?"
+  },
+  "allowedornot-as-x": {
+   "means": "You may think that paying less is always cheating.",
+   "next": "Is anything on the form untrue?"
+  },
+  "allowedornot-as-n": {
+   "means": "You may have missed that it changes the form.",
+   "next": "Is there a line for it?"
+  },
+  "gives-the-year": {
+   "means": "You may have stopped one step early.",
+   "next": "Share it by the months or paydays that are left."
+  },
+  "gives-paid": {
+   "means": "You may have given what was paid already.",
+   "next": "What is still missing?"
+  },
+  "gives-the-rate": {
+   "means": "You may have given the rate instead of an amount.",
+   "next": "Percent of what?"
+  },
+  "cost-not-saving": {
+   "means": "You may have given what it costs in the end.",
+   "next": "What is saved in tax?"
+  },
+  "thinks-nothing-is-saved": {
+   "means": "You may have missed that the tax gets smaller.",
+   "next": "What does the tax office not get now?"
+  },
+  "saving-not-cost": {
+   "means": "You may have given the saving.",
+   "next": "Take the saving away from the price."
+  },
+  "shares-by-all": {
+   "means": "You may have shared by the whole year.",
+   "next": "Only the months or paydays that are left can carry it."
+  },
+  "point-slipped": {
+   "means": "You may have moved the decimal point one place.",
+   "next": "Find 10% first."
+  },
+  "adds-the-saving": {
+   "means": "You may have added the saving.",
+   "next": "Less tax makes it cheaper."
+  },
+  "percent-as-dollars": {
+   "means": "You may have taken the percent for dollars.",
+   "next": "Work out the percent of the amount first."
+  },
+  "takes-the-sum-for-the-saving": {
+   "means": "You may have taken the whole deduction as the saving.",
+   "next": "The rate decides how much of it is saved."
+  },
+  "spends-to-save": {
+   "means": "You may think that spending to save leaves you richer.",
+   "next": "How much is left in the pocket?"
+  },
+  "set-once": {
+   "means": "You may think that it is set once and done.",
+   "next": "What has changed since?"
+  },
+  "hiding-is-planning": {
+   "means": "You may take hiding for planning.",
+   "next": "Would it stand on the form as it is?"
+  },
+  "planning-is-cheating": {
+   "means": "You may take a lawful rule for a trick.",
+   "next": "Does the law offer it?"
+  },
+  "one-taste-for-all": {
+   "means": "You may take your own taste for the rule.",
+   "next": "What does the other person need?"
+  },
+  "sure-of-the-future": {
+   "means": "You may be sure of a rate that nobody knows.",
+   "next": "What if it turns out the other way?"
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again. What follows from it?"
+  }
+ },
+ "tasks": {
+  "allowed-or-not": {
+   "title": "Allowed or not?",
+   "about": "This checks that you can tell lawful steps, crimes and things with no tax effect apart."
+  },
+  "plan-the-year": {
+   "title": "Plan the year",
+   "about": "This checks that you can work out monthly amounts, savings and real costs."
+  },
+  "does-the-plan-think-far-enough": {
+   "title": "Far enough ahead?",
+   "about": "This checks that you can find what a tax plan leaves out."
+  },
+  "a-year-looked-at-in-june": {
+   "title": "A year looked at in June",
+   "materials": "Paper and pencil.",
+   "setup": "An invented worker on June 30:\n{p}",
+   "say": "1. Write the tax expected for the year, what is paid and what is missing.\n2. Share what is missing by the paydays or months left.\n3. Compare it with what is taken off now.\n4. Then this happens:\n{e}\n5. Which of the three numbers changes, and which way?\n6. Write one step that is allowed and one that is not.\n7. More each month, or a refund? Say why both are fair.",
+   "watch": [
+    {
+     "see": "If you shared the whole tax by the paydays left:",
+     "means": "A part is paid already.",
+     "next": "Take it off first."
+    },
+    {
+     "see": "If your step that is not allowed is only unusual:",
+     "means": "Unusual is not unlawful.",
+     "next": "What on the form would be untrue?"
+    },
+    {
+     "see": "If you wrote that a refund is best, or worst:",
+     "means": "People differ.",
+     "next": "Name a life in which the other one fits."
+    },
+    {
+     "see": "If you changed all three numbers:",
+     "means": "Most events touch one or two.",
+     "next": "Ask which one it touches first."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home.",
+   "values": {
+    "Ola: tax expected 1,800, paid 700, 11 paydays left, 80 taken off each time": "Ola: tax expected 1,800, paid 700, 11 paydays left, 80 taken off each time.",
+    "she gets a second job for the weekends": "She gets a second job for the weekends.",
+    "Per: tax expected 2,400, paid 1,500, 6 paydays left, 250 taken off each time": "Per: tax expected 2,400, paid 1,500, 6 paydays left, 250 taken off each time.",
+    "he works half of the hours from August on": "He works half of the hours from August on.",
+    "Quin: tax expected 900, nothing taken off, works for herself, has paid 300, 6 months left": "Quin: tax expected 900, nothing taken off, works for herself, has paid 300, 6 months left.",
+    "a large order comes in": "A large order comes in.",
+    "Ray: tax expected 1,300, paid 800, 10 paydays left, 50 taken off each time": "Ray: tax expected 1,300, paid 800, 10 paydays left, 50 taken off each time.",
+    "a child is born in September": "A child is born in September."
+   }
+  }
+ },
+ "lines": {
+  "allowedornot": "An invented person in the US wants to pay less tax. What is this? Tap one. Then tap the check mark.",
+  "allowedornot.a": "The rule stands in the law, and the form has a line for it.",
+  "allowedornot.x": "It hides something or makes something up.",
+  "allowedornot.n": "The income tax does not ask about it.",
+  "plantheyear.i1": "How much must each month that is left bring? Tap one. Then tap the check mark.",
+  "plantheyear.i1.why": "660 less 180 is 480.\n480 shared by 6 is 80.",
+  "plantheyear.i2": "How much tax is saved? Tap one. Then tap the check mark.",
+  "plantheyear.i2.why": "22% of 1,650 is 363.",
+  "plantheyear.i3": "How much less is in the pocket now, tax saved counted? Tap one. Then tap the check mark.",
+  "plantheyear.i3.why": "10% of 1,550 is 155.\n1,550 less 155 is 1,395.",
+  "plantheyear.i4": "How large is one part? Tap one. Then tap the check mark.",
+  "plantheyear.i4.why": "740 less 380 is 360.\n360 shared by 6 is 60.",
+  "plantheyear.i5": "By how much does the tax fall? Tap one. Then tap the check mark.",
+  "plantheyear.i5.why": "20% of 450 is 90.",
+  "plantheyear.i6": "What does it really cost Sam? Tap one. Then tap the check mark.",
+  "plantheyear.i6.why": "20% of 350 is 70.\n350 less 70 is 280.",
+  "plantheyear.i7": "What has to be set aside each month? Tap one. Then tap the check mark.",
+  "plantheyear.i7.why": "540 less 300 is 240.\n240 shared by 4 is 60.",
+  "plantheyear.i8": "What is the saving in tax? Tap one. Then tap the check mark.",
+  "plantheyear.i8.why": "10% of 200 is 20.",
+  "plantheyear.i9": "What is the cost after the saving? Tap one. Then tap the check mark.",
+  "plantheyear.i9.why": "12% of 950 is 114.\n950 less 114 is 836.",
+  "plantheyear.i10": "How much must each month that is left bring? Tap one. Then tap the check mark.",
+  "plantheyear.i10.why": "1,300 less 400 is 900.\n900 shared by 9 is 100.",
+  "plantheyear.i11": "How much tax is saved? Tap one. Then tap the check mark.",
+  "plantheyear.i11.why": "20% of 650 is 130.",
+  "plantheyear.i12": "How much less is in the pocket now, tax saved counted? Tap one. Then tap the check mark.",
+  "plantheyear.i12.why": "12% of 750 is 90.\n750 less 90 is 660.",
+  "plantheyear.i13": "How large is one part? Tap one. Then tap the check mark.",
+  "plantheyear.i13.why": "380 less 80 is 300.\n300 shared by 3 is 100.",
+  "plantheyear.i14": "By how much does the tax fall? Tap one. Then tap the check mark.",
+  "plantheyear.i14.why": "22% of 800 is 176.",
+  "plantheyear.i15": "What does it really cost Uma? Tap one. Then tap the check mark.",
+  "plantheyear.i15.why": "12% of 400 is 48.\n400 less 48 is 352.",
+  "plantheyear.i16": "What has to be set aside each month? Tap one. Then tap the check mark.",
+  "plantheyear.i16.why": "1,620 less 500 is 1,120.\n1,120 shared by 8 is 140.",
+  "plantheyear.i17": "What is the saving in tax? Tap one. Then tap the check mark.",
+  "plantheyear.i17.why": "20% of 350 is 70.",
+  "plantheyear.i18": "What is the cost after the saving? Tap one. Then tap the check mark.",
+  "plantheyear.i18.why": "20% of 900 is 180.\n900 less 180 is 720.",
+  "plantheyear.i19": "How much must each month that is left bring? Tap one. Then tap the check mark.",
+  "plantheyear.i19.why": "1,500 less 240 is 1,260.\n1,260 shared by 9 is 140.",
+  "plantheyear.i20": "How much tax is saved? Tap one. Then tap the check mark.",
+  "plantheyear.i20.why": "22% of 200 is 44.",
+  "plantheyear.i21": "How much less is in the pocket now, tax saved counted? Tap one. Then tap the check mark.",
+  "plantheyear.i21.why": "10% of 1,100 is 110.\n1,100 less 110 is 990.",
+  "plantheyear.i22": "How large is one part? Tap one. Then tap the check mark.",
+  "plantheyear.i22.why": "880 less 400 is 480.\n480 shared by 6 is 80.",
+  "plantheyear.i23": "By how much does the tax fall? Tap one. Then tap the check mark.",
+  "plantheyear.i23.why": "22% of 300 is 66.",
+  "plantheyear.i24": "What does it really cost Chloe? Tap one. Then tap the check mark.",
+  "plantheyear.i24.why": "20% of 1,850 is 370.\n1,850 less 370 is 1,480.",
+  "plantheyear.i25": "What has to be set aside each month? Tap one. Then tap the check mark.",
+  "plantheyear.i25.why": "560 less 320 is 240.\n240 shared by 6 is 40.",
+  "plantheyear.i26": "What is the saving in tax? Tap one. Then tap the check mark.",
+  "plantheyear.i26.why": "20% of 900 is 180.",
+  "plantheyear.i27": "What is the cost after the saving? Tap one. Then tap the check mark.",
+  "plantheyear.i27.why": "22% of 350 is 77.\n350 less 77 is 273.",
+  "plantheyear.i28": "How much must each month that is left bring? Tap one. Then tap the check mark.",
+  "plantheyear.i28.why": "1,830 less 480 is 1,350.\n1,350 shared by 9 is 150.",
+  "plantheyear.i29": "How much tax is saved? Tap one. Then tap the check mark.",
+  "plantheyear.i29.why": "10% of 1,850 is 185.",
+  "plantheyear.i30": "How much less is in the pocket now, tax saved counted? Tap one. Then tap the check mark.",
+  "plantheyear.i30.why": "12% of 1,950 is 234.\n1,950 less 234 is 1,716.",
+  "plantheyear.i31": "How large is one part? Tap one. Then tap the check mark.",
+  "plantheyear.i31.why": "1,020 less 420 is 600.\n600 shared by 10 is 60.",
+  "plantheyear.i32": "By how much does the tax fall? Tap one. Then tap the check mark.",
+  "plantheyear.i32.why": "10% of 500 is 50.",
+  "plantheyear.i33": "What does it really cost Kira? Tap one. Then tap the check mark.",
+  "plantheyear.i33.why": "20% of 1,400 is 280.\n1,400 less 280 is 1,120.",
+  "plantheyear.i34": "What has to be set aside each month? Tap one. Then tap the check mark.",
+  "plantheyear.i34.why": "720 less 240 is 480.\n480 shared by 3 is 160.",
+  "plantheyear.i35": "What is the saving in tax? Tap one. Then tap the check mark.",
+  "plantheyear.i35.why": "20% of 1,100 is 220.",
+  "plantheyear.i36": "What is the cost after the saving? Tap one. Then tap the check mark.",
+  "plantheyear.i36.why": "10% of 450 is 45.\n450 less 45 is 405.",
+  "doestheplanthi.i1": "What is wrong? Tap one. Then tap the check mark.",
+  "doestheplanthi.i1.why": "20% of 1,000 is 200. The other 800 are gone.",
+  "doestheplanthi.i2": "What should she look at? Tap one. Then tap the check mark.",
+  "doestheplanthi.i2.why": "A child can change the tax, so the amount taken off should follow.",
+  "doestheplanthi.i3": "What is missing? Tap one. Then tap the check mark.",
+  "doestheplanthi.i3.why": "The law itself offers deductions and credits.",
+  "doestheplanthi.i4": "Who plans in the right way? Tap one. Then tap the check mark.",
+  "doestheplanthi.i4.why": "200 times 12 is 2,400. It is the same money at another time.",
+  "doestheplanthi.i5": "What decides which costs less tax? Tap one. Then tap the check mark.",
+  "doestheplanthi.i5.why": "If both rates are equal, both come to the same.",
+  "doestheplanthi.i6": "What is the weak place? Tap one. Then tap the check mark.",
+  "doestheplanthi.i6.why": "Laws and lives change. It is a guess.",
+  "doestheplanthi.i7": "What could happen? Tap one. Then tap the check mark.",
+  "doestheplanthi.i7.why": "Both pays together may reach a higher rate.",
+  "doestheplanthi.i8": "What is this? Tap one. Then tap the check mark.",
+  "doestheplanthi.i8.why": "Something on the form would be untrue.",
+  "doestheplanthi.i9": "What does the plan show? Tap one. Then tap the check mark.",
+  "doestheplanthi.i9.why": "100 times 12 is 1,200.\n1,500 less 1,200 is 300.",
+  "doestheplanthi.i10": "What is left in the end? Tap one. Then tap the check mark.",
+  "doestheplanthi.i10.why": "22% of 1,000 is 220.\n1,000 less 220 is 780.",
+  "doestheplanthi.i11": "What must be checked? Tap one. Then tap the check mark.",
+  "doestheplanthi.i11.why": "Many rules ask for a child, a school or a kind of work.",
+  "doestheplanthi.i12": "What is right? Tap one. Then tap the check mark.",
+  "doestheplanthi.i12.why": "Only what the business needs is a cost of the business.",
+  "doestheplanthi.i13": "What can she do now? Tap one. Then tap the check mark.",
+  "doestheplanthi.i13.why": "The form can be changed during the year. The rest comes back with the return.",
+  "doestheplanthi.i14": "What is different? Tap one. Then tap the check mark.",
+  "doestheplanthi.i14.why": "10% of 500 is 50.\n24% of 500 is 120.",
+  "doestheplanthi.i15": "What speaks against it? Tap one. Then tap the check mark.",
+  "doestheplanthi.i15.why": "In the US some of the larger credits are made for low pay.",
+  "doestheplanthi.i16": "What is likely? Tap one. Then tap the check mark.",
+  "doestheplanthi.i16.why": "Less pay means less tax.",
+  "doestheplanthi.i17": "What does this ask for? Tap one. Then tap the check mark.",
+  "doestheplanthi.i17.why": "In summer there is still time to fix it.",
+  "doestheplanthi.i18": "What should be added up as well? Tap one. Then tap the check mark.",
+  "doestheplanthi.i18.why": "States without income tax raise money in other ways.",
+  "doestheplanthi.i19": "What is a fair guess? Tap one. Then tap the check mark.",
+  "doestheplanthi.i19.why": "The rules are printed for everybody.",
+  "doestheplanthi.i20": "What is the envelope for? Tap one. Then tap the check mark.",
+  "doestheplanthi.i20.why": "Without a boss nobody sets it aside for you.",
+  "doestheplanthi.i21": "What does waiting do? Tap one. Then tap the check mark.",
+  "doestheplanthi.i21.why": "12% of 600 is 72 in either year.",
+  "doestheplanthi.i22": "What is a good first question? Tap one. Then tap the check mark.",
+  "doestheplanthi.i22.why": "The US has a credit for such care, with limits.",
+  "doestheplanthi.i23": "What is likely? Tap one. Then tap the check mark.",
+  "doestheplanthi.i23.why": "A plan is as good as the list of income in it.",
+  "doestheplanthi.i24": "What does this teach? Tap one. Then tap the check mark.",
+  "doestheplanthi.i24.why": "Amounts are set anew every year."
+ }
+}

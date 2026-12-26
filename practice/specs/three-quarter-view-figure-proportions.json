@@ -1,0 +1,852 @@
+{
+ "topic": "three-quarter-view-figure-proportions",
+ "learner": "self",
+ "understand": {
+  "view": "three-quarter view: the person is turned about halfway between front view and side view; you see the front and one side",
+  "line": "the center line of the chest (row of buttons, zipper) moves toward the far side, the side the person faces, and bends round the body; the far part looks narrower, the near part wider",
+  "tube": "on a tube turned 30 degrees the far part is 1 and the near part 3; the farther the turn, the narrower the far part; in side view it is gone",
+  "height": "heights stay: turning makes things narrower, not shorter; shoulder, elbow, belt and knee keep their levels when your eye is at a middle height and you stand some way off",
+  "overlap": "near parts cover far parts: near arm over trunk, near leg over far leg",
+  "feet": "near foot stands a little lower on the page than the far foot when you look down on the floor"
+ },
+ "can": {
+  "view": {
+   "claim": "recognize",
+   "does": "tells from words how far a figure is turned"
+  },
+  "line": {
+   "claim": "explain",
+   "does": "finds the center line, the far side and the mistake in a turned figure"
+  },
+  "tube": {
+   "claim": "transfer",
+   "does": "reads the turn off a paper tube"
+  },
+  "figure": {
+   "claim": "produce",
+   "does": "draws one clothed figure in three turns"
+  }
+ },
+ "errors": {
+  "moves-the-line-to-the-near-side": {
+   "looks": "puts the center line toward the near side",
+   "suggests": "may think that near means more of everything",
+   "next": "the near part is wider, so the line has moved away from it"
+  },
+  "keeps-the-front-view": {
+   "looks": "draws both halves alike",
+   "suggests": "may know that they are equal and draws that",
+   "next": "turn a mug and watch its picture"
+  },
+  "shrinks-everything": {
+   "looks": "makes the far side a small copy",
+   "suggests": "takes turning for distance",
+   "next": "compare heights: do they really change?"
+  },
+  "overshoots-into-side-view": {
+   "looks": "takes a part turn for a full one",
+   "suggests": "may not have checked what can still be seen",
+   "next": "in a side view one half of the front is gone"
+  },
+  "looks-at-extras": {
+   "looks": "mends clothes or shading",
+   "suggests": "the big turn was not checked",
+   "next": "find the center line first"
+  },
+  "takes-a-side-view-for-a-turn": {
+   "looks": "may be calling it turned halfway although one half of the front is gone",
+   "suggests": "You may be calling it turned halfway although one half of the front is gone",
+   "next": "Count the halves of the front that you can see"
+  },
+  "sees-a-turn-that-is-not-there": {
+   "looks": "may be expecting a turn although left and right match",
+   "suggests": "You may be expecting a turn although left and right match",
+   "next": "Compare the left part with the right part"
+  }
+ },
+ "tasks": [
+  {
+   "id": "front-between-or-side",
+   "can": "view",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "view",
+    "groups": {
+     "f": "from the front",
+     "t": "turned about halfway",
+     "s": "from the side"
+    },
+    "items": [
+     {
+      "t": "The row of buttons runs down the middle of the coat.",
+      "g": "f",
+      "e": {
+       "t": "sees-a-turn-that-is-not-there",
+       "s": "sees-a-turn-that-is-not-there"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "You see both ears, equally wide.",
+      "g": "f",
+      "e": {
+       "t": "sees-a-turn-that-is-not-there",
+       "s": "sees-a-turn-that-is-not-there"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Fold the sheet along the zipper: the edges of the jacket meet.",
+      "g": "f",
+      "e": {
+       "t": "sees-a-turn-that-is-not-there",
+       "s": "sees-a-turn-that-is-not-there"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The tip of the nose stands midway between the two outlines of the face.",
+      "g": "f",
+      "e": {
+       "t": "sees-a-turn-that-is-not-there",
+       "s": "sees-a-turn-that-is-not-there"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "From zipper to left armhole 4 cm, to the right one 4 cm.",
+      "g": "f",
+      "e": {
+       "t": "sees-a-turn-that-is-not-there",
+       "s": "sees-a-turn-that-is-not-there"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Each hip pocket shows the same width.",
+      "g": "f",
+      "e": {
+       "t": "sees-a-turn-that-is-not-there",
+       "s": "sees-a-turn-that-is-not-there"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The figure could be cut from folded paper like a paper doll.",
+      "g": "f",
+      "e": {
+       "t": "sees-a-turn-that-is-not-there",
+       "s": "sees-a-turn-that-is-not-there"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The toes of both shoes point down at the lower edge of the sheet.",
+      "g": "f",
+      "e": {
+       "t": "sees-a-turn-that-is-not-there",
+       "s": "sees-a-turn-that-is-not-there"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Neither shoulder is nearer to you.",
+      "g": "f",
+      "e": {
+       "t": "sees-a-turn-that-is-not-there",
+       "s": "sees-a-turn-that-is-not-there"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The straps of the overalls lie the same distance from the outlines.",
+      "g": "f",
+      "e": {
+       "t": "sees-a-turn-that-is-not-there",
+       "s": "sees-a-turn-that-is-not-there"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The buttons lie closer to one outline of the coat, and buttonholes can be seen on both sides of them.",
+      "g": "t",
+      "e": {
+       "f": "keeps-the-front-view",
+       "s": "overshoots-into-side-view"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "From zipper to left armhole 5 cm, to the right one 2 cm.",
+      "g": "t",
+      "e": {
+       "f": "keeps-the-front-view",
+       "s": "overshoots-into-side-view"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "You see two eyes. The far one touches the outline of the face.",
+      "g": "t",
+      "e": {
+       "f": "keeps-the-front-view",
+       "s": "overshoots-into-side-view"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "One hip pocket is wide, the other a narrow slit.",
+      "g": "t",
+      "e": {
+       "f": "keeps-the-front-view",
+       "s": "overshoots-into-side-view"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "One ear, two eyes, and the nose crosses the line of the far cheek.",
+      "g": "t",
+      "e": {
+       "f": "keeps-the-front-view",
+       "s": "overshoots-into-side-view"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The print on the shirt is squeezed on one half, though you can read the whole word.",
+      "g": "t",
+      "e": {
+       "f": "keeps-the-front-view",
+       "s": "overshoots-into-side-view"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "One shoe points down and to the left, the other the same way. Both laces show.",
+      "g": "t",
+      "e": {
+       "f": "keeps-the-front-view",
+       "s": "overshoots-into-side-view"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The collar tips: a wide one near you, a slim one behind it.",
+      "g": "t",
+      "e": {
+       "f": "keeps-the-front-view",
+       "s": "overshoots-into-side-view"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "One shoulder is nearer to you, and you still see both ends of the collar.",
+      "g": "t",
+      "e": {
+       "f": "keeps-the-front-view",
+       "s": "overshoots-into-side-view"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The belt buckle sits two thirds of the way across the belt.",
+      "g": "t",
+      "e": {
+       "f": "keeps-the-front-view",
+       "s": "overshoots-into-side-view"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The outline of the coat itself is the button edge.",
+      "g": "s",
+      "e": {
+       "f": "keeps-the-front-view",
+       "t": "takes-a-side-view-for-a-turn"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "You see one eye, and the nose stands out against the wall.",
+      "g": "s",
+      "e": {
+       "f": "keeps-the-front-view",
+       "t": "takes-a-side-view-for-a-turn"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "One arm covers the middle of the trunk, the other cannot be seen.",
+      "g": "s",
+      "e": {
+       "f": "keeps-the-front-view",
+       "t": "takes-a-side-view-for-a-turn"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The buckle can be seen only as a bump at the edge of the belt.",
+      "g": "s",
+      "e": {
+       "f": "keeps-the-front-view",
+       "t": "takes-a-side-view-for-a-turn"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A backpack is seen in its full depth, and its straps make one line.",
+      "g": "s",
+      "e": {
+       "f": "keeps-the-front-view",
+       "t": "takes-a-side-view-for-a-turn"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "From zipper to left armhole 3 cm. On the other side of the zipper there is no cloth, only background.",
+      "g": "s",
+      "e": {
+       "f": "keeps-the-front-view",
+       "t": "takes-a-side-view-for-a-turn"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Both shoes point to the left edge of the sheet, one hides the other.",
+      "g": "s",
+      "e": {
+       "f": "keeps-the-front-view",
+       "t": "takes-a-side-view-for-a-turn"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The word on the shirt cannot be read. You only see that something is printed at the edge.",
+      "g": "s",
+      "e": {
+       "f": "keeps-the-front-view",
+       "t": "takes-a-side-view-for-a-turn"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "One ear lies about in the middle of the head shape.",
+      "g": "s",
+      "e": {
+       "f": "keeps-the-front-view",
+       "t": "takes-a-side-view-for-a-turn"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The two shoulders lie one behind the other.",
+      "g": "s",
+      "e": {
+       "f": "keeps-the-front-view",
+       "t": "takes-a-side-view-for-a-turn"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-is-the-middle",
+   "can": "line",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "line",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The person is turned and looks toward the left edge of the sheet.",
+      "a": "to the left",
+      "no": {
+       "to the right": "moves-the-line-to-the-near-side",
+       "It has stayed in the middle.": "keeps-the-front-view"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "In your drawing the buttons moved to the left, but the nose points to the right.",
+      "a": "It looks back over one shoulder.",
+      "no": {
+       "It walks backward.": "looks-at-extras",
+       "It stands in front view.": "keeps-the-front-view"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "You see more of the right side of the coat front, measured on the paper.",
+      "a": "to the left of the sheet",
+      "no": {
+       "to the right of the sheet": "moves-the-line-to-the-near-side",
+       "not at all": "keeps-the-front-view"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A pupil draws the far arm like the near arm, only a third smaller in all directions.",
+      "a": "It is too short.",
+      "no": {
+       "It is too narrow.": "looks-at-extras",
+       "It is on the wrong side.": "moves-the-line-to-the-near-side"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The figure is turned halfway. Both sleeves are drawn whole, with no part hidden.",
+      "a": "Let the near arm cover some of the trunk.",
+      "no": {
+       "Let the far arm cover the near one.": "moves-the-line-to-the-near-side",
+       "Draw a dark line round both arms.": "looks-at-extras"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "You draw the center line as a straight stroke down a round barrel of a chest. The belt is a straight stroke too.",
+      "a": "let both lines bend round it",
+      "no": {
+       "make both lines thicker": "looks-at-extras",
+       "move both lines to the middle": "keeps-the-front-view"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A sweater has three wide stripes round it. You look slightly down on the figure.",
+      "a": "They bend down in front.",
+      "no": {
+       "They run straight across.": "keeps-the-front-view",
+       "They stop at the center line.": "looks-at-extras"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A turned figure stands on the floor. You look down a little.",
+      "a": "the near one",
+      "no": {
+       "the far one": "moves-the-line-to-the-near-side",
+       "both at one level": "keeps-the-front-view"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "You turn slowly on the spot from front view to side view. A friend draws you every second.",
+      "a": "It gets narrower and vanishes.",
+      "no": {
+       "It stays and gets paler.": "keeps-the-front-view",
+       "It gets wider at the end.": "moves-the-line-to-the-near-side"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You see both sides of a zipper, and the person’s far ear is hidden.",
+      "a": "Yes, a turn halfway can look like that.",
+      "no": {
+       "No, the ears belong to the front view.": "keeps-the-front-view",
+       "No, a zipper shows only from the front.": "keeps-the-front-view"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Plan A: outline, then center line. Plan B: center line, then outline. You draw a turned figure from imagination.",
+      "a": "The line fixes the turn for all the rest.",
+      "no": {
+       "The line is easier to rub out.": "looks-at-extras",
+       "The outline is the same in each view.": "keeps-the-front-view"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The center line sits right. Yet the collar, belt and hem all have their middle in the middle of the body shape.",
+      "a": "to hang them on the center line",
+      "no": {
+       "to make them darker than the coat": "looks-at-extras",
+       "to draw them in side view": "overshoots-into-side-view"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A round mug has its handle toward you, in the middle. You turn it until you see the handle at the right edge.",
+      "a": "a chest that turns sideways",
+      "no": {
+       "an arm that gets longer": "shrinks-everything",
+       "a person who walks away": "shrinks-everything"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A figure is turned to the right of the sheet. On the paper you measure from the center line 6 cm to the left and 2 cm to the right.",
+      "a": "the side with 2 cm",
+      "no": {
+       "the side with 6 cm": "moves-the-line-to-the-near-side",
+       "neither, both are equally far": "keeps-the-front-view"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Someone says, “Three-quarter view means that you draw three quarters of the person.”",
+      "a": "a turn between front and side",
+      "no": {
+       "a figure without its lower legs": "shrinks-everything",
+       "a drawing of three persons": "looks-at-extras"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A square box is turned so that you see two sides, both equally wide.",
+      "a": "front and side show equally",
+      "no": {
+       "only the front shows": "keeps-the-front-view",
+       "only the side shows": "overshoots-into-side-view"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You see the back of a coat, and the seam down its middle lies near the left edge.",
+      "a": "away from us, to the right",
+      "no": {
+       "away from us, to the left": "moves-the-line-to-the-near-side",
+       "straight at us": "keeps-the-front-view"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Your turned figure looks as if chest and hips belong to two people.",
+      "a": "the center line",
+      "no": {
+       "the line of the shoes": "looks-at-extras",
+       "the outline of the hair": "looks-at-extras"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A drawing shows the near shoulder 5 cm and the far one 2 cm from the center line. The far shoulder is also 3 cm lower.",
+      "a": "The shoulders tilt as well.",
+      "no": {
+       "The figure is turned farther.": "overshoots-into-side-view",
+       "The far side always hangs lower.": "shrinks-everything"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A photo of a statue: face from the front, chest halfway to the right.",
+      "a": "buttons off to the right, nose not",
+      "no": {
+       "nose and buttons in the middle": "keeps-the-front-view",
+       "nose and buttons off to the right": "overshoots-into-side-view"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You sit beside a friend’s drawing of a figure turned to the left. In a mirror you see it again.",
+      "a": "off to the right",
+      "no": {
+       "off to the left": "moves-the-line-to-the-near-side",
+       "in the middle": "keeps-the-front-view"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A long scarf hangs down the front, exactly on the center line. The wind is still. The person turns halfway.",
+      "a": "It moves toward the far outline.",
+      "no": {
+       "It gets shorter by a half.": "shrinks-everything",
+       "It moves toward the near outline.": "moves-the-line-to-the-near-side"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A paper tube, 8 cm wide, has a line down its front. You turn it 30 degrees to the right. The line moves 2 cm to the right.",
+      "a": "far part 2 cm, near part 6 cm",
+      "no": {
+       "far part 6 cm, near part 2 cm": "moves-the-line-to-the-near-side",
+       "far part 4 cm, near part 4 cm": "keeps-the-front-view"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A round tower, 12 cm wide in the drawing. Its door was in the middle and has turned 3 cm to the left.",
+      "a": "far part 3 cm, near part 9 cm",
+      "no": {
+       "far part 9 cm, near part 3 cm": "moves-the-line-to-the-near-side",
+       "far part 6 cm, near part 6 cm": "keeps-the-front-view"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A trunk is drawn as a tube 10 cm wide. The zipper has moved 4 cm to the left of the middle.",
+      "a": "far part 1 cm, near part 9 cm",
+      "no": {
+       "far part 9 cm, near part 1 cm": "moves-the-line-to-the-near-side",
+       "far part 5 cm, near part 5 cm": "keeps-the-front-view"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Three drawings of one tube. Far part and near part: A 3 and 5, B 4 and 4, C 1 and 7.",
+      "a": "B, A, C",
+      "no": {
+       "C, A, B": "overshoots-into-side-view",
+       "A, B, C": "keeps-the-front-view"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Four drawings of one jacket, far part and near part: P 2 and 6, Q 0 and 5, R 3.5 and 4.5, S 4 and 4.",
+      "a": "Q",
+      "no": {
+       "P": "overshoots-into-side-view",
+       "S": "keeps-the-front-view"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Front view: shoulders 30 cm up, belt 20 cm, knees 9 cm. Now the figure turns halfway. You look at it from some way off.",
+      "a": "at 20 cm",
+      "no": {
+       "at 14 cm": "shrinks-everything",
+       "at 17 cm": "shrinks-everything"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "In the front view the trunk is 10 cm wide and 16 cm high. The person turns halfway, and now it is 8 cm wide.",
+      "a": "16 cm",
+      "no": {
+       "12.8 cm": "shrinks-everything",
+       "14 cm": "shrinks-everything"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Two sketches of a turned coat. Far half and near half of the front: sketch 1 has 2 cm and 5 cm, sketch 2 has 3 cm and 4 cm.",
+      "a": "in sketch 1",
+      "no": {
+       "in sketch 2": "keeps-the-front-view",
+       "in both alike": "keeps-the-front-view"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-tube-with-a-zipper",
+   "can": "tube",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "one eighth of a full turn",
+      "s": "to the right"
+     },
+     {
+      "g": "a small bit, about the width of your thumb at the edge",
+      "s": "to the left"
+     },
+     {
+      "g": "nearly a quarter of a full turn",
+      "s": "to the right"
+     }
+    ]
+   },
+   "materials": "a cardboard tube or a can with a sheet of paper round it, tape, ruler, pencil",
+   "setup": "draw a zipper down the paper, two pockets at equal distances from it, and a belt round the tube",
+   "ask": "stand it at eye level, an arm’s length away, zipper in the middle; draw it: width, zipper, pockets | bet: turn it {g} {s}; where will the zipper be? mark the place on the paper first | turn it and draw it again, just as wide and just as high | measure in both drawings from the zipper to the two outlines | which part got narrower? which pocket got slimmer? | write a rule in one sentence that is true for both sides",
+   "watch": [
+    {
+     "see": "the zipper is still in the middle of your second drawing",
+     "means": "you may have drawn what you know",
+     "next": "shut one eye and hold the pencil upright over the tube"
+    },
+    {
+     "see": "the second tube is shorter",
+     "means": "the turn changed only the widths",
+     "next": "measure the real tube"
+    },
+    {
+     "see": "the zipper went to the other side",
+     "means": "left and right got mixed up",
+     "next": "the zipper goes where the front turns to"
+    },
+    {
+     "see": "the zipper is gone",
+     "means": "the turn was more than a quarter",
+     "next": "turn it back until you see both parts"
+    }
+   ],
+   "safety": "no glass; a can without a sharp rim | do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade"
+  },
+  {
+   "id": "one-coat-three-turns",
+   "can": "figure",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "a person in a coat with buttons"
+     },
+     {
+      "w": "a robot with a belt and a round chest"
+     },
+     {
+      "w": "a guard in a long jacket with two pockets"
+     }
+    ]
+   },
+   "materials": "paper, ruler, pencil",
+   "setup": "draw {w}, made up, three times side by side, each 12 cm tall",
+   "ask": "rule light level lines through all three: top of the head, shoulders, belt, knees, ground | first figure: front view, center line in the middle | second: turned halfway; center line toward one outline, far half narrow; near arm covers part of the trunk | third: side view; the front is the outline itself | check 1: do shoulders, belt and knees lie on the same lines in all three? | check 2: measure the two halves of the coat front: equal, unequal, one gone | write under each figure which way it looks",
+   "watch": [
+    {
+     "see": "the middle figure looks flat",
+     "means": "nothing covers anything",
+     "next": "let the near arm lie over the coat"
+    },
+    {
+     "see": "the far half is as wide as the near one",
+     "means": "that is still a front view",
+     "next": "move the buttons toward the far outline"
+    },
+    {
+     "see": "the second figure is smaller than the first",
+     "means": "turning was taken for walking away",
+     "next": "go back to the level lines"
+    },
+    {
+     "see": "face and coat look different ways",
+     "means": "that can be meant",
+     "next": "write it down: it looks over its shoulder"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade | made-up faces and people only; nobody’s real face or body is judged, copied, measured or photographed"
+  }
+ ],
+ "left_out": {
+  "the turned face": "portrait-mouth-and-nose-construction",
+  "heights in heads": "figure-anatomy-and-proportions-for-drawing",
+  "limbs that point at the viewer": "figure-anatomy-skeletal-structure"
+ },
+ "sources": [
+  "own calculation: center line of a tube of radius R turned by an angle a lies R x sin(a) from the middle, toward the side the person faces",
+  "plain reasoning and a trial with a paper tube for overlaps and heights"
+ ],
+ "lines": {
+  "view": "a clothed figure stands upright and looks straight ahead of itself. how do you see it?",
+  "view.f": "left and right match",
+  "view.t": "one half is wide, the other narrow, and both can be seen",
+  "view.s": "one half of the front is hidden",
+  "view.w1": "equal parts left and right",
+  "view.w2": "a turn would hide one ear or make it narrow",
+  "view.w3": "the halves match",
+  "view.w4": "a turn would push it toward one outline",
+  "view.w5": "equal parts, no turn",
+  "view.w6": "none is turned away",
+  "view.w7": "folded paper makes equal halves",
+  "view.w8": "the shoes point at you",
+  "view.w9": "with equal distances there is no turn",
+  "view.w10": "left and right match",
+  "view.w11": "the center line has moved, but both parts are there",
+  "view.w12": "unequal parts, but both can be seen",
+  "view.w13": "both eyes show, one is nearly turned away",
+  "view.w14": "the narrow one is turned away",
+  "view.w15": "more than a side view, less than a front view",
+  "view.w16": "the far half is turned away, but not hidden",
+  "view.w17": "the shoes point between you and the side",
+  "view.w18": "both show, in unequal widths",
+  "view.w19": "nearer means turned, both ends mean not from the side",
+  "view.w20": "not in the middle, not at the edge",
+  "view.w21": "the front has become a line",
+  "view.w22": "the other half of the face is hidden",
+  "view.w23": "the far arm is behind the body",
+  "view.w24": "the front points away to the side",
+  "view.w25": "one strap covers the other",
+  "view.w26": "one half of the front is gone",
+  "view.w27": "the shoes lie one behind the other",
+  "view.w28": "the front is seen edge-on",
+  "view.w29": "the ear sits on the side, and the side faces you",
+  "view.w30": "the line from shoulder to shoulder points at you",
+  "line.i1": "To which side has the row of buttons moved?",
+  "line.i1.why": "The center line goes with the chest, toward the side the person faces.",
+  "line.i2": "What does the figure do?",
+  "line.i2.why": "Chest and head may turn different ways. Then the neck is twisted.",
+  "line.i3": "Which way is the person turned?",
+  "line.i3.why": "The wide part is the near part. The person faces the narrow side.",
+  "line.i4": "What is wrong?",
+  "line.i4.why": "A turn does not make the arm shorter. From some way off, both elbows lie at about one level.",
+  "line.i5": "What would add depth?",
+  "line.i5.why": "What is nearer covers what lies behind it.",
+  "line.i6": "How do you show that the chest is round?",
+  "line.i6.why": "A line on a round thing bends with it when it is seen from the side or from above.",
+  "line.i7": "How do the stripes run?",
+  "line.i7.why": "Seen from above, rings round a tube dip toward you in front.",
+  "line.i8": "Which foot is drawn lower on the page?",
+  "line.i8.why": "On a floor below your eyes, nearer things stand lower in the picture.",
+  "line.i9": "What happens to the far half of your jacket front?",
+  "line.i9.why": "It turns away until only its edge would show.",
+  "line.i10": "Can that be one figure?",
+  "line.i10.why": "When a person is turned halfway, the far ear is often hidden, while both halves of the front still show.",
+  "line.i11": "Why is B safer?",
+  "line.i11.why": "Collar, belt and pockets are placed by this line.",
+  "line.i12": "What did the pupil forget?",
+  "line.i12.why": "The middle of collar, belt and hem lies on the center line, not in the middle of the shape.",
+  "line.i13": "What is this mug a model for?",
+  "line.i13.why": "The handle moves like the row of buttons.",
+  "line.i14": "Which is the far side?",
+  "line.i14.why": "The narrow part is turned away from you.",
+  "line.i15": "What does it mean?",
+  "line.i15.why": "The name speaks of the turn of the body.",
+  "line.i16": "How is a trunk turned if you think of it as this box?",
+  "line.i16.why": "Two equal sides mean a turn halfway between front and side view.",
+  "line.i17": "Which way does the person look?",
+  "line.i17.why": "The back has turned to the left, so the front points to the right.",
+  "line.i18": "Which line do you check from neck to belt?",
+  "line.i18.why": "It should run through as one line, unless the figure twists on purpose.",
+  "line.i19": "What does the lower far shoulder tell you?",
+  "line.i19.why": "Turning makes the far part narrow, not low. A height that changes comes from a tilt.",
+  "line.i20": "What do you draw?",
+  "line.i20.why": "Head and chest have a center line each.",
+  "line.i21": "Where are its buttons in the mirror?",
+  "line.i21.why": "A mirror swaps left and right, so the turn goes the other way.",
+  "line.i22": "What does the scarf do in the picture?",
+  "line.i22.why": "It hangs on the center line and goes with it.",
+  "line.i23": "How wide are the two parts?",
+  "line.i23.why": "Half the width is 4. Take 2 away on the far side and add 2 on the near side.",
+  "line.i24": "How wide are the two parts?",
+  "line.i24.why": "Half the width is 6. Take 3 away on the far side and add 3 on the near side.",
+  "line.i25": "How wide are the two parts?",
+  "line.i25.why": "Half the width is 5. Take 4 away on the far side and add 4 on the near side.",
+  "line.i26": "In which order was it turned farther and farther?",
+  "line.i26.why": "Equal parts mean no turn. The smaller the far part, the farther the turn.",
+  "line.i27": "Which one is the side view?",
+  "line.i27.why": "In a side view the far half of the front is gone: 0.",
+  "line.i28": "Where is the belt now?",
+  "line.i28.why": "Turning changes widths. The belt stays as high as before.",
+  "line.i29": "How high do you draw it?",
+  "line.i29.why": "The height stays. Only the width changed.",
+  "line.i30": "In which sketch is the person turned farther?",
+  "line.i30.why": "The more unequal the halves, the farther the turn."
+ }
+}

@@ -1,0 +1,189 @@
+{
+ "title": "Who, which, that and whose",
+ "intro": "You are learning to join two sentences with a word such as “who,” “which” or “that.”",
+ "errors": {
+  "subject-as-object": {
+   "means": "You took the subject for an object. The noun before it can pull the eye.",
+   "next": "Read only the clause and ask who does it."
+  },
+  "object-as-subject": {
+   "means": "You took the object for the subject. It stands first in its clause.",
+   "next": "Find the verb of the clause and ask who does that."
+  },
+  "overlooks-the-preposition": {
+   "means": "You missed a small word at the end or before the pronoun. It can stand far away.",
+   "next": "Read the clause to its end and look for “to,” “for,” “with” or “of.”"
+  },
+  "sees-a-preposition-that-has-its-own": {
+   "means": "You tied the pronoun to a small word such as “to” or “for.” There is none here, or it has a noun of its own.",
+   "next": "Check what follows the small word. If it is a noun, the word is taken."
+  },
+  "names-it-twice": {
+   "means": "You kept an extra pronoun. Many languages do this, and it happens in talk.",
+   "next": "Find the word that stands for the noun already."
+  },
+  "takes-a-pronoun-that-does-not-fit": {
+   "means": "You chose a pronoun of another kind. You may have looked only at the sound.",
+   "next": "Ask whether it is a person or a thing, and whether something belongs to it."
+  },
+  "drops-the-subject": {
+   "means": "You left out a pronoun that is the subject. Other pronouns can go.",
+   "next": "Without it, ask who does the action in the clause."
+  },
+  "changes-the-sense": {
+   "means": "This ties the clause to the wrong noun or turns the facts. All the words are there.",
+   "next": "Check who did what in the two sentences."
+  }
+ },
+ "tasks": {
+  "its-job-in-the-clause": {
+   "title": "Its job in the clause",
+   "about": "This checks that you can find what a pronoun does inside its clause."
+  },
+  "two-into-one": {
+   "title": "Two into one",
+   "about": "This checks that you can join two sentences with a relative clause."
+  },
+  "may-it-go": {
+   "title": "May it go?",
+   "materials": "paper, pencil",
+   "setup": "Two phrases:\n{a}",
+   "say": "Cross out “that” or “who” in each. Which one is still English? Write six more pairs and test them. Find the rule by looking for the subject of the clause. Compare:\n{r}\nTry to find a phrase where the pronoun is the subject and can still go. Why is it so hard? Some dialects do leave it out: “There’s a man wants to see you.” Put school English beside it.",
+   "watch": [
+    {
+     "see": "If you go by the word, as in “that can go, who cannot”:",
+     "means": "The job counts, not the word.",
+     "next": "Compare “who I helped.”"
+    },
+    {
+     "see": "If you drop the small word at the end too:",
+     "means": "“The stairs we ran” is something else.",
+     "next": "Leave “down” where it is."
+    },
+    {
+     "see": "If your rule says “if it is short”:",
+     "means": "Length does not matter.",
+     "next": "Try a long clause."
+    },
+    {
+     "see": "If it sounds odd, but you are not sure:",
+     "means": "A reader may stumble at the verb.",
+     "next": "Say the whole sentence, and read on after it."
+    }
+   ]
+  },
+  "that-for-people": {
+   "title": "Is “that” for people?",
+   "materials": "two or three books or online articles, paper, pencil",
+   "setup": "Somebody claims:\n{c}",
+   "say": "Write down what you expect. Then look for {l}. Read at least ten pages. Note each find with its sentence, page and author. What do the finds say about the claim? What can ten pages not tell? Write what you would tell the person. Say what is right and where it goes too far. If a teacher or editor asks for the strict rule, follow it on their page.",
+   "safety": "Use books or pages you already have, with no need to sign up anywhere.",
+   "watch": [
+    {
+     "see": "If you find nothing:",
+     "means": "The word may be rare, or ten pages too few.",
+     "next": "Say how much you read, since that is a finding too."
+    },
+    {
+     "see": "If you count “that” in “I think that”:",
+     "means": "There it follows a verb, not a noun.",
+     "next": "Take only the ones after a noun."
+    },
+    {
+     "see": "If one find seems to settle it:",
+     "means": "It shows that the form occurs, not how often.",
+     "next": "Count both kinds."
+    },
+    {
+     "see": "If you call the writers wrong:",
+     "means": "You wanted to find out what they do.",
+     "next": "Write it down first and judge later."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "job": "What does the word in capital letters do inside its own clause? Tap one. Then tap the check mark.",
+  "job.s": "No other subject stands before the verb of the clause.",
+  "job.o": "The clause has another subject, and its verb still lacks an object.",
+  "job.p": "A word such as “to,” “for” or “with” is waiting for it.",
+  "job.s1": "He painted it.",
+  "job.o1": "You painted him.",
+  "job.p1": "I spoke to him.",
+  "job.s2": "It floats.",
+  "job.o2": "We built it.",
+  "job.p2": "We slept in it.",
+  "job.s3": "The driver had waited, and “for” has its own word, “her.”",
+  "job.o3": "She thanked the driver.",
+  "job.p3": "She waited for him or her.",
+  "job.s4": "The storm came, and “from” has its own noun, “the east.”",
+  "job.o4": "He wrote it, and “in” has its own noun, “bed.”",
+  "job.p4": "Everybody danced to it.",
+  "job.s5": "The crow visits.",
+  "job.o5": "You feed it.",
+  "job.p5": "I told you about it.",
+  "job.s6": "The doctor was asleep.",
+  "job.o6": "They called the doctor. Formal English also has “whom” here.",
+  "job.p6": "He argued with the doctor.",
+  "job.s7": "The key opens the shed.",
+  "job.o7": "I lost it.",
+  "job.p7": "You are sitting on it.",
+  "job.s8": "She is talking, and “to” has its own noun, “the baker.”",
+  "job.o8": "The cook brought it.",
+  "job.p8": "She writes to the friend.",
+  "job.s9": "The soup was left over.",
+  "job.o9": "We met them, and “on” has its own noun, “the ferry.”",
+  "job.p9": "The letters lay in it.",
+  "job.s10": "They run the circus.",
+  "job.o10": "You found them, and “under” has its own noun, “the bed.”",
+  "job.p10": "They hope for it.",
+  "join.i1": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i1.why": "“That” stands for the boat already.",
+  "join.i2": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i2.why": "“Who” is the subject of “speaks.”",
+  "join.i3": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i3.why": "“Whose” does the work of “his.”",
+  "join.i4": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i4.why": "The pronoun may be left out, since it is not the subject. “On” stays.",
+  "join.i5": "Which one picks out the dog by its bark? Tap one. Then tap the check mark.",
+  "join.i5.why": "“That” is the subject of “is barking” and has to stay.",
+  "join.i6": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i6.why": "“Whose” is fine for things too, while “who’s” means “who is.”",
+  "join.i7": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i7.why": "“From” stays at the end, and no “her” is needed.",
+  "join.i8": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i8.why": "“Who” is the subject of “rides.”",
+  "join.i9": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i9.why": "The dog is the subject of the clause.",
+  "join.i10": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i10.why": "A joke is a thing, so it takes “that” or “which.”",
+  "join.i11": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i11.why": "The pronoun is the object and may be left out.",
+  "join.i12": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i12.why": "“That” is the subject of “crosses.”",
+  "join.i13": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i13.why": "Here “which” stands for the whole event.",
+  "join.i14": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i14.why": "“Whose drum” is the object of “borrowed.”",
+  "join.i15": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i15.why": "The hero belongs to the film, and “whose” works for things too.",
+  "join.i16": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i16.why": "After “of,” this form takes “whom.”",
+  "join.i17": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i17.why": "“Of” stays, and nothing follows it.",
+  "join.i18": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i18.why": "A coat is a thing, and “that” is the subject.",
+  "join.i19": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i19.why": "The pronoun is the object, so it may be left out.",
+  "join.i20": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i20.why": "The referee does the warning.",
+  "join.i21": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i21.why": "“That” is the subject of “woke.”",
+  "join.i22": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i22.why": "“That” is the object of “lent,” and “now” belongs to “need.”",
+  "join.i23": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i23.why": "A clock is a thing.",
+  "join.i24": "Which sentence joins the two in school English and keeps the facts? Tap one. Then tap the check mark.",
+  "join.i24.why": "“Who” is the subject of “was afraid.”"
+ }
+}

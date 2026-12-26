@@ -1,0 +1,906 @@
+{
+ "topic": "minimalism-and-clarity",
+ "learner": "self",
+ "understand": {
+  "test": "the test for each part: take it away; does somebody lose something they need? then put it back",
+  "reader": "what is needed depends on the reader and the task, not on the taste of the maker",
+  "few": "few parts do not make a page clear by themselves: if a needed part is gone, the page is empty and not clear",
+  "twice": "things said twice can often go; but a sign that is repeated for safety or for the ear has a job",
+  "joy": "a part may also stay because it sets the mood or because you want it; then say so",
+  "study": "in one study with 165 people, busier pictures made searching slower and memory for them worse; that is one kind of picture, not all pages"
+ },
+ "can": {
+  "line": {
+   "claim": "transfer",
+   "does": "finds the line that has no job for a given reader, and defends the needed ones"
+  },
+  "edit": {
+   "claim": "recognize",
+   "does": "decides whether to cut, to keep, or to add"
+  },
+  "round": {
+   "claim": "transfer",
+   "does": "cuts one part per round until a task fails, and puts the last one back"
+  },
+  "words": {
+   "claim": "produce",
+   "does": "shortens a notice and proves that nothing needed is lost"
+  }
+ },
+ "errors": {
+  "adds-by-reflex": {
+   "looks": "wants to add where nothing is missing",
+   "suggests": "adding feels like helping",
+   "next": "which question of the reader is still open?"
+  },
+  "cuts-what-is-needed": {
+   "looks": "takes away something that readers need",
+   "suggests": "less looks cleaner",
+   "next": "which question can nobody answer now?"
+  },
+  "keeps-out-of-habit": {
+   "looks": "keeps a part without a job",
+   "suggests": "it was always there, or it took work",
+   "next": "who would miss it?"
+  },
+  "misses-the-gap": {
+   "looks": "does not notice that something needed is missing",
+   "suggests": "one sees only what is there",
+   "next": "play the reader: who, what, where, when, how much?"
+  },
+  "less-is-always-more": {
+   "looks": "takes fewer for better in every case",
+   "suggests": "it is a well-known saying",
+   "next": "can the task still be done?"
+  },
+  "style-is-clarity": {
+   "looks": "takes a certain look, such as white and gray, for clarity",
+   "suggests": "many tidy pages look like that",
+   "next": "cover the look: what can readers do?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-line-can-go",
+   "can": "line",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "line",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Reader: wants to come to the bake sale.\n1. We had this idea in the spring\n2. School yard\n3. If it rains: gym\n4. Cakes from 50 cents",
+      "a": "We had this idea in the spring",
+      "no": {
+       "School yard": "cuts-what-is-needed",
+       "If it rains: gym": "cuts-what-is-needed"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Reader: wants to come to the bake sale.\n1. On Saturday afternoon\n2. Saturday, 2 p.m.\n3. School yard\n4. Cakes from 50 cents",
+      "a": "On Saturday afternoon",
+      "no": {
+       "School yard": "cuts-what-is-needed",
+       "Cakes from 50 cents": "cuts-what-is-needed"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Reader: wants to come to the bake sale.\n1. Cakes from 50 cents\n2. The class got flour\n3. School yard\n4. Saturday, 2 p.m.",
+      "a": "The class got flour",
+      "no": {
+       "Saturday, 2 p.m.": "cuts-what-is-needed",
+       "Cakes from 50 cents": "cuts-what-is-needed"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Reader: found a cat and sees this notice.\n1. Missing since May 2\n2. She is shy: do not chase her\n3. Cats like to sleep a lot during the day\n4. Gray cat, white paw",
+      "a": "Cats like to sleep a lot during the day",
+      "no": {
+       "Missing since May 2": "cuts-what-is-needed",
+       "Gray cat, white paw": "cuts-what-is-needed"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Reader: found a cat and sees this notice.\n1. Gray cat, white paw\n2. Call 555-0142\n3. The cat is gray\n4. She is shy: do not chase her",
+      "a": "The cat is gray",
+      "no": {
+       "Call 555-0142": "cuts-what-is-needed",
+       "She is shy: do not chase her": "cuts-what-is-needed"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Reader: found a cat and sees this notice.\n1. Call 555-0142\n2. Gray cat, white paw\n3. Missing since May 2\n4. We printed 40 of these",
+      "a": "We printed 40 of these",
+      "no": {
+       "Gray cat, white paw": "cuts-what-is-needed",
+       "Missing since May 2": "cuts-what-is-needed"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Reader: wants to borrow a book and is here for the first time.\n1. Open Monday to Friday, 1 to 5\n2. Three weeks per book\n3. Bring your student card\n4. Our shelves are oak",
+      "a": "Our shelves are oak",
+      "no": {
+       "Three weeks per book": "cuts-what-is-needed",
+       "Bring your student card": "cuts-what-is-needed"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Reader: wants to borrow a book and is here for the first time.\n1. We are open on weekdays\n2. Three weeks per book\n3. Open Monday to Friday, 1 to 5\n4. Bring your student card",
+      "a": "We are open on weekdays",
+      "no": {
+       "Three weeks per book": "cuts-what-is-needed",
+       "Open Monday to Friday, 1 to 5": "cuts-what-is-needed"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Reader: wants to borrow a book and is here for the first time.\n1. Open Monday to Friday, 1 to 5\n2. Reading is an old art\n3. Bring your student card\n4. Ask at the desk by the door",
+      "a": "Reading is an old art",
+      "no": {
+       "Ask at the desk by the door": "cuts-what-is-needed",
+       "Open Monday to Friday, 1 to 5": "cuts-what-is-needed"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Reader: puts up a tent for the first time.\n1. Lay the sheet flat\n2. Pull the ropes tight\n3. Tents were used long ago\n4. Peg down the four corners",
+      "a": "Tents were used long ago",
+      "no": {
+       "Lay the sheet flat": "cuts-what-is-needed",
+       "Pull the ropes tight": "cuts-what-is-needed"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Reader: puts up a tent for the first time.\n1. There are four corners\n2. Peg down the four corners\n3. Lay the sheet flat\n4. Pull the ropes tight",
+      "a": "There are four corners",
+      "no": {
+       "Lay the sheet flat": "cuts-what-is-needed",
+       "Peg down the four corners": "cuts-what-is-needed"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Reader: puts up a tent for the first time.\n1. Peg down the four corners\n2. Lay the sheet flat\n3. The color may differ\n4. Push both poles through",
+      "a": "The color may differ",
+      "no": {
+       "Push both poles through": "cuts-what-is-needed",
+       "Peg down the four corners": "cuts-what-is-needed"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Reader: wants to go to the swimming pool by bus.\n1. Every 20 minutes\n2. Bus 12, stop Pool\n3. Last bus back: 7:40 p.m.\n4. The driver wears blue",
+      "a": "The driver wears blue",
+      "no": {
+       "Every 20 minutes": "cuts-what-is-needed",
+       "Bus 12, stop Pool": "cuts-what-is-needed"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Reader: wants to go to the swimming pool by bus.\n1. Bus 12, stop Pool\n2. Three buses an hour\n3. Every 20 minutes\n4. Last bus back: 7:40 p.m.",
+      "a": "Three buses an hour",
+      "no": {
+       "Bus 12, stop Pool": "cuts-what-is-needed",
+       "Last bus back: 7:40 p.m.": "cuts-what-is-needed"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Reader: wants to go to the swimming pool by bus.\n1. The stop is behind the school\n2. Buses have many seats\n3. Every 20 minutes\n4. Bus 12, stop Pool",
+      "a": "Buses have many seats",
+      "no": {
+       "Bus 12, stop Pool": "cuts-what-is-needed",
+       "The stop is behind the school": "cuts-what-is-needed"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Reader: joins the chess club, never played before.\n1. Beginners welcome\n2. Tuesdays, 3 to 4\n3. Boards are here; bring nothing\n4. Chess has 64 squares",
+      "a": "Chess has 64 squares",
+      "no": {
+       "Tuesdays, 3 to 4": "cuts-what-is-needed",
+       "Beginners welcome": "cuts-what-is-needed"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Reader: joins the chess club, never played before.\n1. Beginners welcome\n2. Boards are here; bring nothing\n3. Tuesdays, 3 to 4\n4. New players may come too",
+      "a": "New players may come too",
+      "no": {
+       "Tuesdays, 3 to 4": "cuts-what-is-needed",
+       "Boards are here; bring nothing": "cuts-what-is-needed"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Reader: joins the chess club, never played before.\n1. Tuesdays, 3 to 4\n2. The club has a new shelf\n3. Room 8\n4. Boards are here; bring nothing",
+      "a": "The club has a new shelf",
+      "no": {
+       "Tuesdays, 3 to 4": "cuts-what-is-needed",
+       "Boards are here; bring nothing": "cuts-what-is-needed"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Reader: looks after your plants for a week.\n1. The cactus was a present\n2. Fern: water every day\n3. Watering can under the sink\n4. Cactus: do not water",
+      "a": "The cactus was a present",
+      "no": {
+       "Cactus: do not water": "cuts-what-is-needed",
+       "Fern: water every day": "cuts-what-is-needed"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Reader: looks after your plants for a week.\n1. The fern needs water daily\n2. Fern: water every day\n3. Cactus: do not water\n4. Watering can under the sink",
+      "a": "The fern needs water daily",
+      "no": {
+       "Cactus: do not water": "cuts-what-is-needed",
+       "Watering can under the sink": "cuts-what-is-needed"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Reader: looks after your plants for a week.\n1. Cactus: do not water\n2. Questions: 555-0178\n3. Watering can under the sink\n4. Plants are living things, like you and me",
+      "a": "Plants are living things, like you and me",
+      "no": {
+       "Cactus: do not water": "cuts-what-is-needed",
+       "Watering can under the sink": "cuts-what-is-needed"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Reader: must leave the hall quickly.\n1. Doors made nearby\n2. Way out: this door\n3. Leave bags here\n4. Do not use the elevator",
+      "a": "Doors made nearby",
+      "no": {
+       "Leave bags here": "cuts-what-is-needed",
+       "Way out: this door": "cuts-what-is-needed"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Reader: must leave the hall quickly.\n1. The tree is an oak\n2. Meet at the big tree\n3. Do not use the elevator\n4. Leave bags here",
+      "a": "The tree is an oak",
+      "no": {
+       "Leave bags here": "cuts-what-is-needed",
+       "Do not use the elevator": "cuts-what-is-needed"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Reader: must leave the hall quickly.\n1. Leave bags here\n2. Thanks for reading\n3. Way out: this door\n4. Meet at the big tree",
+      "a": "Thanks for reading",
+      "no": {
+       "Way out: this door": "cuts-what-is-needed",
+       "Meet at the big tree": "cuts-what-is-needed"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Reader: wants to send a poem to the contest.\n1. One poem, at most 20 lines\n2. Poems can rhyme\n3. Send to the box in room 5\n4. Write your name on the back",
+      "a": "Poems can rhyme",
+      "no": {
+       "Send to the box in room 5": "cuts-what-is-needed",
+       "One poem, at most 20 lines": "cuts-what-is-needed"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Reader: wants to send a poem to the contest.\n1. One poem, at most 20 lines\n2. By March 3\n3. No more than 20 lines\n4. Send to the box in room 5",
+      "a": "No more than 20 lines",
+      "no": {
+       "By March 3": "cuts-what-is-needed",
+       "One poem, at most 20 lines": "cuts-what-is-needed"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Reader: wants to send a poem to the contest.\n1. By March 3\n2. Send to the box in room 5\n3. The box is green and square\n4. One poem, at most 20 lines",
+      "a": "The box is green and square",
+      "no": {
+       "Send to the box in room 5": "cuts-what-is-needed",
+       "One poem, at most 20 lines": "cuts-what-is-needed"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A door sign had an arrow, a word and a picture. Only the picture is left: a wavy line.",
+      "a": "The word had a job.",
+      "no": {
+       "The picture is too colorful.": "style-is-clarity",
+       "The sign should be empty.": "less-is-always-more"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "On large screens a menu is hidden behind three lines. In a test people used it much less than a visible one.",
+      "a": "Hiding has a price.",
+      "no": {
+       "Menus are never needed.": "less-is-always-more",
+       "Three lines are too many.": "style-is-clarity"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“My page is white with gray letters. So it is clear.”",
+      "a": "Can people do what they came for?",
+      "no": {
+       "White alone makes it clear.": "style-is-clarity",
+       "Take the gray letters away too.": "less-is-always-more"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "A border is erased. Now two notices run into each other.",
+      "a": "It kept the two apart.",
+      "no": {
+       "It was only there for looks.": "cuts-what-is-needed",
+       "It made the letters larger.": "style-is-clarity"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "In a study with 165 people, busier web pages slowed down searching and were remembered less well.",
+      "a": "Try it with fewer things and compare.",
+      "no": {
+       "It works best with nothing on it.": "less-is-always-more",
+       "It is proven that it will be forgotten.": "style-is-clarity"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "A recipe card shows a small drawing of a spoon. You like it, and it does not disturb anybody.",
+      "a": "yes, if you want the mood it gives",
+      "no": {
+       "no, since it gives no information": "less-is-always-more",
+       "yes, since all cards have drawings": "keeps-out-of-habit"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "“Stop” is written on the sign, and the sign is also red and has eight corners.",
+      "a": "none: each helps when another fails",
+      "no": {
+       "the word: the color is enough": "cuts-what-is-needed",
+       "the form: the word is enough": "cuts-what-is-needed"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Two versions of a form: A has 5 boxes, B has 14. Nine of the 14 are never used by the office.",
+      "a": "take them out",
+      "no": {
+       "make them smaller": "keeps-out-of-habit",
+       "keep them, they may be of use": "keeps-out-of-habit"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "You removed the date from a poster because it “looked cleaner”. Forty people ask when it is.",
+      "a": "A cut is good if nobody needs the part.",
+      "no": {
+       "A cut is good if the page is whiter.": "style-is-clarity",
+       "A cut is good if it was hard to do.": "keeps-out-of-habit"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "Quiz sheet: every question has a joke beside it. In tests players read the jokes and miss the time.",
+      "a": "put them after the last question",
+      "no": {
+       "print them larger and in color": "keeps-out-of-habit",
+       "give them a white, empty frame": "style-is-clarity"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "away-keep-or-missing",
+   "can": "edit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "edit",
+    "groups": {
+     "a": "take this away",
+     "k": "keep this",
+     "m": "add something"
+    },
+    "items": [
+     {
+      "t": "A bus timetable has a spinning star beside each time.",
+      "g": "a",
+      "e": {
+       "k": "keeps-out-of-habit",
+       "m": "adds-by-reflex"
+      }
+     },
+     {
+      "t": "The word “Welcome” covers half of the opening hours.",
+      "g": "a",
+      "e": {
+       "k": "keeps-out-of-habit",
+       "m": "adds-by-reflex"
+      }
+     },
+     {
+      "t": "A map for hikers has a photo of the printer in one corner.",
+      "g": "a",
+      "e": {
+       "k": "keeps-out-of-habit",
+       "m": "adds-by-reflex"
+      }
+     },
+     {
+      "t": "The same phone number stands twice, one line under the other.",
+      "g": "a",
+      "e": {
+       "k": "keeps-out-of-habit",
+       "m": "adds-by-reflex"
+      }
+     },
+     {
+      "t": "A form asks for your favorite color to lend you a ball.",
+      "g": "a",
+      "e": {
+       "k": "keeps-out-of-habit",
+       "m": "adds-by-reflex"
+      }
+     },
+     {
+      "t": "Behind the text of a recipe there is a strong pattern of carrots.",
+      "g": "a",
+      "e": {
+       "k": "keeps-out-of-habit",
+       "m": "adds-by-reflex"
+      }
+     },
+     {
+      "t": "Five frames lie around one short sentence.",
+      "g": "a",
+      "e": {
+       "k": "keeps-out-of-habit",
+       "m": "adds-by-reflex"
+      }
+     },
+     {
+      "t": "A notice from last year still hangs in the middle of the board.",
+      "g": "a",
+      "e": {
+       "k": "keeps-out-of-habit",
+       "m": "adds-by-reflex"
+      }
+     },
+     {
+      "t": "A video starts by itself while you read the rules of a game.",
+      "g": "a",
+      "e": {
+       "k": "keeps-out-of-habit",
+       "m": "adds-by-reflex"
+      }
+     },
+     {
+      "t": "Each line of a shopping list ends with “please note”.",
+      "g": "a",
+      "e": {
+       "k": "keeps-out-of-habit",
+       "m": "adds-by-reflex"
+      }
+     },
+     {
+      "t": "A clock face has a second row of numbers that shows nothing.",
+      "g": "a",
+      "e": {
+       "k": "keeps-out-of-habit",
+       "m": "adds-by-reflex"
+      }
+     },
+     {
+      "t": "The instructions begin with a page about the instructions.",
+      "g": "a",
+      "e": {
+       "k": "keeps-out-of-habit",
+       "m": "adds-by-reflex"
+      }
+     },
+     {
+      "t": "Without the thin line, two columns of numbers would run together.",
+      "g": "k",
+      "e": {
+       "a": "cuts-what-is-needed",
+       "m": "adds-by-reflex"
+      }
+     },
+     {
+      "t": "A medicine box tells the dose twice: in numbers and in raised dots.",
+      "g": "k",
+      "e": {
+       "a": "cuts-what-is-needed",
+       "m": "adds-by-reflex"
+      }
+     },
+     {
+      "t": "The recipe repeats “oven off” at the end.",
+      "g": "k",
+      "e": {
+       "a": "cuts-what-is-needed",
+       "m": "adds-by-reflex"
+      }
+     },
+     {
+      "t": "The empty line between two addresses shows where one ends.",
+      "g": "k",
+      "e": {
+       "a": "cuts-what-is-needed",
+       "m": "adds-by-reflex"
+      }
+     },
+     {
+      "t": "The key of a map explains what the blue dots mean.",
+      "g": "k",
+      "e": {
+       "a": "cuts-what-is-needed",
+       "m": "adds-by-reflex"
+      }
+     },
+     {
+      "t": "A birthday card has a drawing of balloons; the family loves it.",
+      "g": "k",
+      "e": {
+       "a": "cuts-what-is-needed",
+       "m": "adds-by-reflex"
+      }
+     },
+     {
+      "t": "A door has the word “Pull” beside its handle, and no other sign.",
+      "g": "k",
+      "e": {
+       "a": "cuts-what-is-needed",
+       "m": "adds-by-reflex"
+      }
+     },
+     {
+      "t": "The page number stands small at the foot of each page.",
+      "g": "k",
+      "e": {
+       "a": "cuts-what-is-needed",
+       "m": "adds-by-reflex"
+      }
+     },
+     {
+      "t": "Under each picture in the atlas there is its scale.",
+      "g": "k",
+      "e": {
+       "a": "cuts-what-is-needed",
+       "m": "adds-by-reflex"
+      }
+     },
+     {
+      "t": "A small arrow shows that the story goes on overleaf.",
+      "g": "k",
+      "e": {
+       "a": "cuts-what-is-needed",
+       "m": "adds-by-reflex"
+      }
+     },
+     {
+      "t": "The label names nuts among the ingredients.",
+      "g": "k",
+      "e": {
+       "a": "cuts-what-is-needed",
+       "m": "adds-by-reflex"
+      }
+     },
+     {
+      "t": "The museum plan has a dot with the words “You are here”.",
+      "g": "k",
+      "e": {
+       "a": "cuts-what-is-needed",
+       "m": "adds-by-reflex"
+      }
+     },
+     {
+      "t": "A poster says only “Concert!” in lovely letters.",
+      "g": "m",
+      "e": {
+       "a": "less-is-always-more",
+       "k": "misses-the-gap"
+      }
+     },
+     {
+      "t": "A map leaves out the names and where north is.",
+      "g": "m",
+      "e": {
+       "a": "less-is-always-more",
+       "k": "misses-the-gap"
+      }
+     },
+     {
+      "t": "A sign at a fork reads “This way”, without an arrow.",
+      "g": "m",
+      "e": {
+       "a": "less-is-always-more",
+       "k": "misses-the-gap"
+      }
+     },
+     {
+      "t": "A chart has three lines and nothing that names them.",
+      "g": "m",
+      "e": {
+       "a": "less-is-always-more",
+       "k": "misses-the-gap"
+      }
+     },
+     {
+      "t": "The ticket gives row and seat, but not the day.",
+      "g": "m",
+      "e": {
+       "a": "less-is-always-more",
+       "k": "misses-the-gap"
+      }
+     },
+     {
+      "t": "A button shows only a plain gray circle.",
+      "g": "m",
+      "e": {
+       "a": "less-is-always-more",
+       "k": "misses-the-gap"
+      }
+     },
+     {
+      "t": "The recipe lists what goes in, but not how long it bakes.",
+      "g": "m",
+      "e": {
+       "a": "less-is-always-more",
+       "k": "misses-the-gap"
+      }
+     },
+     {
+      "t": "A lost-and-found notice tells what was lost, but not whom to call.",
+      "g": "m",
+      "e": {
+       "a": "less-is-always-more",
+       "k": "misses-the-gap"
+      }
+     },
+     {
+      "t": "The tidy menu names twelve dishes without a price.",
+      "g": "m",
+      "e": {
+       "a": "less-is-always-more",
+       "k": "misses-the-gap"
+      }
+     },
+     {
+      "t": "The form ends after the last box; there is no way to send it.",
+      "g": "m",
+      "e": {
+       "a": "less-is-always-more",
+       "k": "misses-the-gap"
+      }
+     },
+     {
+      "t": "A timetable lists the times without saying from which stop.",
+      "g": "m",
+      "e": {
+       "a": "less-is-always-more",
+       "k": "misses-the-gap"
+      }
+     },
+     {
+      "t": "An invitation says “Come at five” and nothing about where.",
+      "g": "m",
+      "e": {
+       "a": "less-is-always-more",
+       "k": "misses-the-gap"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-away-each-round",
+   "can": "round",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a game rule sheet",
+      "t": "say what you do on your first turn"
+     },
+     {
+      "p": "a recipe",
+      "t": "say what you need to buy and how long it takes"
+     },
+     {
+      "p": "a leaflet for an event",
+      "t": "say when, where and how much"
+     }
+    ]
+   },
+   "materials": "the page, slips of paper to cover parts, pencil",
+   "setup": "page: {p}; task: {t}",
+   "ask": "do the task once with the whole page | cover one part that you think has no job | do the task again, or let somebody do it who has not seen the page | still possible? cover the next part | when the task fails, uncover the last part | write a list: went without loss / had a job, namely ... | is there a part that you put back only because you like it? mark it with a heart",
+   "watch": [
+    {
+     "see": "almost all could be covered",
+     "means": "you know the page by heart",
+     "next": "let somebody new do the task"
+    },
+    {
+     "see": "the first cut already fails",
+     "means": "you chose a part with a job",
+     "next": "say which question it answered"
+    },
+    {
+     "see": "another reader needs something else",
+     "means": "need depends on the task",
+     "next": "write for whom the page is"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "fewer-words-same-job",
+   "can": "words",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "what, when, where, how much",
+      "n": "a plant swap"
+     },
+     {
+      "q": "what to do, in which order, what not to do",
+      "n": "the key to the music room"
+     },
+     {
+      "q": "who may come, what to bring, whom to ask",
+      "n": "a drawing club"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "notice about: {n}",
+   "ask": "write a long notice of about 60 words | list the questions of a reader: {q} | underline the words that answer them | cross out one group of words after another; after each cut check the list | stop when the next cut would lose an answer | count the words: before and after | give the short one to somebody and ask the questions | which cut did you take back?",
+   "watch": [
+    {
+     "see": "all questions are answered, but it sounds rude",
+     "means": "tone is a job too",
+     "next": "put one friendly word back"
+    },
+    {
+     "see": "it is short, and one question stays open",
+     "means": "too much was cut",
+     "next": "compare with the underlined words"
+    },
+    {
+     "see": "nothing could be cut",
+     "means": "perhaps it is short already",
+     "next": "look for things said twice"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "empty space as a tool": "whitespace-and-breathing-room, space-positive-and-negative",
+  "quieting things down": "visual-hierarchy-in-design",
+  "minimal art and firms": "no brands"
+ },
+ "sources": [
+  "https://par.nsf.gov/biblio/10156432 (abstract; 165 participants)",
+  "https://www.nngroup.com/articles/aesthetic-minimalist-design/",
+  "https://www.nngroup.com/articles/hamburger-menus/"
+ ],
+ "lines": {
+  "line.i1": "Which line can go?",
+  "line.i1.why": "When the idea came up helps nobody to come.",
+  "line.i2": "Which line would this reader miss least?",
+  "line.i2.why": "The day and time are there already. This says it again, less exactly.",
+  "line.i3": "One line has no job for this reader. Which?",
+  "line.i3.why": "Buyers do not need to know who bought the flour.",
+  "line.i4": "Which line would this reader miss least?",
+  "line.i4.why": "It is true of all cats and does not help to find this one.",
+  "line.i5": "One line has no job for this reader. Which?",
+  "line.i5.why": "The first line says it already.",
+  "line.i6": "Which line can go?",
+  "line.i6.why": "The number of notices does not help the finder.",
+  "line.i7": "One line has no job for this reader. Which?",
+  "line.i7.why": "The wood of the shelves is not needed to borrow a book.",
+  "line.i8": "Which line can go?",
+  "line.i8.why": "Monday to Friday says the same and adds the hours.",
+  "line.i9": "Which line would this reader miss least?",
+  "line.i9.why": "It may be a nice thought, but no question is answered by it.",
+  "line.i10": "Which line can go?",
+  "line.i10.why": "History can wait until the tent stands.",
+  "line.i11": "Which line would this reader miss least?",
+  "line.i11.why": "The step with the pegs says it already.",
+  "line.i12": "One line has no job for this reader. Which?",
+  "line.i12.why": "The color changes nothing in the steps.",
+  "line.i13": "Which line would this reader miss least?",
+  "line.i13.why": "You find the bus by its number and not by a shirt.",
+  "line.i14": "One line has no job for this reader. Which?",
+  "line.i14.why": "Every 20 minutes is the same.",
+  "line.i15": "Which line can go?",
+  "line.i15.why": "It helps nobody to choose or find the bus.",
+  "line.i16": "One line has no job for this reader. Which?",
+  "line.i16.why": "You will see that on the first day.",
+  "line.i17": "Which line can go?",
+  "line.i17.why": "“Beginners welcome” says it already.",
+  "line.i18": "Which line would this reader miss least?",
+  "line.i18.why": "A shelf does not help anybody to join.",
+  "line.i19": "Which line can go?",
+  "line.i19.why": "Where it came from changes nothing in the care.",
+  "line.i20": "Which line would this reader miss least?",
+  "line.i20.why": "“Fern: water every day” says it already.",
+  "line.i21": "One line has no job for this reader. Which?",
+  "line.i21.why": "It is true, but it does not say what to do.",
+  "line.i22": "Which line would this reader miss least?",
+  "line.i22.why": "Who made the doors is of no use in a hurry.",
+  "line.i23": "One line has no job for this reader. Which?",
+  "line.i23.why": "“The big tree” is enough to find it.",
+  "line.i24": "Which line can go?",
+  "line.i24.why": "Friendly, but it costs time that people do not have here.",
+  "line.i25": "One line has no job for this reader. Which?",
+  "line.i25.why": "It sets no rule for this contest.",
+  "line.i26": "Which line can go?",
+  "line.i26.why": "The first line says it already.",
+  "line.i27": "Which line would this reader miss least?",
+  "line.i27.why": "There is one box in room 5. Its form does not matter.",
+  "line.i28": "Visitors ask: “Pool or soup?” What went wrong?",
+  "line.i28.why": "A sign that needs guessing is short, but it is not clear. Put the word back.",
+  "line.i29": "What does this show?",
+  "line.i29.why": "The page looks emptier, but people do not find what they do not see.",
+  "line.i30": "What is the best reply?",
+  "line.i30.why": "A look is not a proof. Watch somebody use the page.",
+  "line.i31": "What did the border do?",
+  "line.i31.why": "You notice its job when it is gone. Put it back, or part the two with a wide gap.",
+  "line.i32": "What may you say about your poster?",
+  "line.i32.why": "The study gives a good reason to try. Your poster is another case, so test it.",
+  "line.i33": "May it stay in a tidy design?",
+  "line.i33.why": "A mood can be a purpose. Know that you keep it for that, and check that it hides nothing.",
+  "line.i34": "The same is said three times. Which should go?",
+  "line.i34.why": "At dusk the color fades. From behind, only the form is seen. Saying it twice can be a job.",
+  "line.i35": "What do you do with the nine?",
+  "line.i35.why": "They cost each person time and help nobody. If a need turns up, a box can be added.",
+  "line.i36": "What is the rule behind this?",
+  "line.i36.why": "Forty questions show that the date had a job.",
+  "line.i37": "What can you do besides removing all jokes?",
+  "line.i37.why": "The jokes are fun, but in the wrong place. Order can solve what cutting would spoil.",
+  "edit": "What does the page need?",
+  "edit.a": "No reader needs it, and it gets in the way.",
+  "edit.k": "Without it readers would lose something.",
+  "edit.m": "A question that readers have is left open."
+ }
+}

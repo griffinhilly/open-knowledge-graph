@@ -1,0 +1,150 @@
+{
+ "title": "Descent rules",
+ "intro": "You are learning how a descent rule says to which group of kin a person belongs. You also learn what the rule does not tell you.",
+ "errors": {
+  "other-side-vanishes": {
+   "means": "You may be thinking the other parent’s kin are no relatives.",
+   "next": "Ask: who brings gifts, tells stories and helps?"
+  },
+  "line-is-power": {
+   "means": "You may be reading descent through mothers as rule by women.",
+   "next": "Ask: who in fact holds the office?"
+  },
+  "mixes-up-the-rules": {
+   "means": "You may be mixing up the rules.",
+   "next": "Ask: through whom does the child belong?"
+  },
+  "lineage-is-clan": {
+   "means": "You may be mixing up lineage and clan.",
+   "next": "Ask: can the members name every link?"
+  },
+  "rule-without-exception": {
+   "means": "You may be thinking the rule never bends.",
+   "next": "Ask: what about adoption, choice or a new law?"
+  }
+ },
+ "tasks": {
+  "which-rule-is-at-work": {
+   "title": "Which rule is at work?",
+   "about": "This checks that you can tell from a case which descent rule is at work."
+  },
+  "follow-the-line": {
+   "title": "Follow the line",
+   "about": "This checks that you can follow a rule through generations and say what it does not tell."
+  },
+  "one-tree-four-rules": {
+   "title": "One tree, four rules",
+   "materials": "paper, pencil, four colors or four signs",
+   "setup": "Invented family:\n{f}",
+   "say": "Draw the tree: a line down for each birth, a double line for each couple. Give the four people in the two oldest couples a clan each: Sun, Rain, Stone, Reed. Color everyone by the rule through the mother and write each clan. On a new sheet, go through the father. On a third, count both sides and circle the relatives of the youngest person. On a fourth, each person chooses; invent a reason for two. Who changes group most often? Write what each rule makes easy and hard.",
+   "watch": [
+    {
+     "see": "If a child on the first sheet has a clan other than the mother’s:",
+     "means": "The rule through the mother hands on her own clan, not her husband’s.",
+     "next": "Go back one step and find the mother’s clan."
+    },
+    {
+     "see": "If a mother changed her clan by marrying on your sheet:",
+     "means": "In many places a person keeps their own clan for life.",
+     "next": "Write her own clan beside her name."
+    },
+    {
+     "see": "If you do not know what to do with someone.",
+     "means": "Adoption and choice are open points.",
+     "next": "Decide, and write down your rule."
+    }
+   ],
+   "safety": "Use the invented family only. Nobody needs to draw or tell about their own."
+  },
+  "the-field-by-the-river": {
+   "title": "The field by the river",
+   "materials": "pencil and paper",
+   "setup": "The case: {c}",
+   "say": "Draw the people in the case. Take the rule through the mother: who belongs with the one who died? Now take the rule through the father: who then? In two sentences each, say what each side would say for itself. Who is hurt by each answer? Now the village has a law under which all children inherit alike. What changes? Find a way all could live with, and write it as the village council would say it.",
+   "watch": [
+    {
+     "see": "If you chose at once by feeling.",
+     "means": "That is a start; now try it by the rule.",
+     "next": "Ask what the rule looks at."
+    },
+    {
+     "see": "If both rules give the same answer.",
+     "means": "That can happen.",
+     "next": "Swap a sister for a brother in the case."
+    },
+    {
+     "see": "If your council helps only one side.",
+     "means": "Rules often do that.",
+     "next": "Find something the other side could get instead."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "which": "Which descent rule fits this case best? Tap one. Then tap the check mark.",
+  "which.f": "Belonging, name or land follows the line of fathers.",
+  "which.m": "Belonging, name or land follows the line of mothers.",
+  "which.a": "A tie through either parent is enough, and people pick or shift.",
+  "which.b": "Relatives on both sides count in the same way, and there is no group with a sharp edge.",
+  "trace.i1": "How many great-grandparents does each person have, if none is counted twice? Tap one. Then tap the check mark.",
+  "trace.i1.why": "It doubles with each step back: 2, 4, 8.",
+  "trace.i2": "How many of the 8 great-grandparents stand on the line through mothers only? Tap one. Then tap the check mark.",
+  "trace.i2.why": "Each step picks one of two parents. One path of three steps leads to one person.",
+  "trace.i3": "What are the other seven? Tap one. Then tap the check mark.",
+  "trace.i3.why": "The rule sorts who belongs to a group. It does not cut the ties of blood, love or duty.",
+  "trace.i4": "To which group does Efua belong? Tap one. Then tap the check mark.",
+  "trace.i4.why": "The rule looks at the mother only. The Crow people are still her father’s kin.",
+  "trace.i5": "To which group do Kwame’s children belong? Tap one. Then tap the check mark.",
+  "trace.i5.why": "They follow their mother, his wife. A man does not hand on his group under this rule.",
+  "trace.i6": "Who is of the same group as Kwame? Tap one. Then tap the check mark.",
+  "trace.i6.why": "His sister has the same mother, and she hands it on. He and his brother do not.",
+  "trace.i7": "And who, if the rule goes through the father? Tap one. Then tap the check mark.",
+  "trace.i7.why": "He and his brother hand on their father’s group. His sister belongs to it but does not hand it on.",
+  "trace.i8": "What does this case show? Tap one. Then tap the check mark.",
+  "trace.i8.why": "Matrilineal says who belongs. Who leads must be looked up in each case. Queen mothers have a say there too.",
+  "trace.i9": "What would you have to look at to know who has the say? Tap one. Then tap the check mark.",
+  "trace.i9.why": "The line answers another question.",
+  "trace.i10": "Is this group a lineage or a clan? Tap one. Then tap the check mark.",
+  "trace.i10.why": "The links are known, one by one. In a clan they are said to exist but cannot all be named.",
+  "trace.i11": "And this one? Tap one. Then tap the check mark.",
+  "trace.i11.why": "The shared ancestor is told, not traced. The tie can be strong all the same.",
+  "trace.i12": "What is a moiety? Tap one. Then tap the check mark.",
+  "trace.i12.why": "The word comes from the French for half.",
+  "trace.i13": "Which rule can give sharp groups for land? Tap one. Then tap the check mark.",
+  "trace.i13.why": "If both sides count, each person stands in many circles that overlap. One line gives each a single place.",
+  "trace.i14": "Why does the circle have no sharp edge? Tap one. Then tap the check mark.",
+  "trace.i14.why": "Leo’s other parent brings in people who are no kin of Ana.",
+  "trace.i15": "What holds for the Afikpo of Nigeria? Tap one. Then tap the check mark.",
+  "trace.i15.why": "This is called double descent. So “father or mother” is not the only question.",
+  "trace.i16": "What do Samoan families show? Tap one. Then tap the check mark.",
+  "trace.i16.why": "One needs a tie, on whichever side, and then one takes part. The term is ambilineal.",
+  "trace.i17": "What happens to the line? Tap one. Then tap the check mark.",
+  "trace.i17.why": "People have ways to keep a line going. Some have also let a daughter carry it on.",
+  "trace.i18": "What does the adoption show? Tap one. Then tap the check mark.",
+  "trace.i18.why": "People decide what counts as birth into a group. She now hands the clan on like her sisters.",
+  "trace.i19": "What is unsure about this ancestor? Tap one. Then tap the check mark.",
+  "trace.i19.why": "Such stories also say: we have a claim. That is worth knowing, but it is not proof of birth.",
+  "trace.i20": "Which statement goes too far? Tap one. Then tap the check mark.",
+  "trace.i20.why": "A mother’s brother is often a dear helper there, just because he is of another group.",
+  "trace.i21": "What did the new law change? Tap one. Then tap the check mark.",
+  "trace.i21.why": "Ask for the law, for the custom, and for what families do in fact.",
+  "trace.i22": "Whose claim is stronger under which rule? Tap one. Then tap the check mark.",
+  "trace.i22.why": "Through the mother, Mensah and Kojo are of one group. Through the father, Mensah and Yaw are.",
+  "trace.i23": "What is a family name in many countries a trace of? Tap one. Then tap the check mark.",
+  "trace.i23.why": "One thing may follow one line, while another follows both sides. Today many parents choose.",
+  "trace.i24": "How many ancestors lie five steps back, if none is counted twice? Tap one. Then tap the check mark.",
+  "trace.i24.why": "2 × 2 × 2 × 2 × 2 = 32. A line rule names one of them.",
+  "trace.i25": "Why is it hard to say that one rule belongs to one way of life? Tap one. Then tap the check mark.",
+  "trace.i25.why": "There are tendencies: herders are more often patrilineal. But a tendency is no law.",
+  "trace.i26": "Which one is a tendency and not a law? Tap one. Then tap the check mark.",
+  "trace.i26.why": "“More often” can be counted. “Always” and “ever” break on one case.",
+  "trace.i27": "What is the mother’s brother here? Tap one. Then tap the check mark.",
+  "trace.i27.why": "So he may have a say in her schooling or her inheritance. Her father loves and helps her as father.",
+  "trace.i28": "What does the word “unilineal” tell you? Tap one. Then tap the check mark.",
+  "trace.i28.why": "Either the one through fathers or the one through mothers.",
+  "trace.i29": "What should you ask before you draw the tree? Tap one. Then tap the check mark.",
+  "trace.i29.why": "Rules shift with laws, towns and faith. Write “in the 1930s” or find a newer source.",
+  "trace.i30": "What stays the same under all the rules? Tap one. Then tap the check mark.",
+  "trace.i30.why": "The births are the same. The rule decides what people make of them."
+ }
+}

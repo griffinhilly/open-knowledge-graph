@@ -1,0 +1,225 @@
+{
+ "title": "Scales and key signatures",
+ "intro": "You are learning how scales are built and what the signs at the start of a line mean.",
+ "errors": {
+  "one-key-too-far": {
+   "means": "You may be off by one step in the row of keys.",
+   "next": "Count seven half steps from C for each sharp."
+  },
+  "mixes-up-sharps-and-flats": {
+   "means": "Both rows start near C, so they are easy to swap.",
+   "next": "For sharps go up seven half steps, and for flats go down seven."
+  },
+  "takes-major-for-minor": {
+   "means": "A major and a minor key share one signature, so either can look right.",
+   "next": "Ask where the home note is."
+  },
+  "gets-the-order-wrong": {
+   "means": "You may have mixed up the order of the signs.",
+   "next": "Say F C G D A E B, and go backward for flats."
+  },
+  "blames-the-wrong-note": {
+   "means": "You may have checked the first note only.",
+   "next": "Check every note with a sharp or flat against the signature."
+  },
+  "asks-too-much-of-the-signature": {
+   "means": "A signature is often linked with a mood or a speed, but it only lists notes.",
+   "next": "Ask whether another piece with this signature could differ here."
+  },
+  "overlooks-what-it-tells": {
+   "means": "You may be more careful than needed.",
+   "next": "A sign holds for its letter in every octave."
+  },
+  "believes-a-false-rule": {
+   "means": "This is a common belief, so it can sound true.",
+   "next": "Test it on C major and G major."
+  }
+ },
+ "lines": {
+  "sig.i1": "Which key is it? Tap one. Then tap the check mark.",
+  "sig.i1.why": "2 sharps mean D major or B minor. The home note here is D.",
+  "sig.i2": "Which key is it? Tap one. Then tap the check mark.",
+  "sig.i2.why": "2 flats mean B♭ major or G minor. The home note here is G.",
+  "sig.i3": "Which key is it? Tap one. Then tap the check mark.",
+  "sig.i3.why": "3 sharps mean A major or F♯ minor. The home note here is A.",
+  "sig.i4": "Which key is it? Tap one. Then tap the check mark.",
+  "sig.i4.why": "1 flat means F major or D minor. The home note here is F.",
+  "sig.i5": "Which key is it? Tap one. Then tap the check mark.",
+  "sig.i5.why": "4 sharps mean E major or C♯ minor. The home note here is C♯.",
+  "sig.i6": "Which key is it? Tap one. Then tap the check mark.",
+  "sig.i6.why": "3 flats mean E♭ major or C minor. The home note here is E♭.",
+  "sig.i7": "Which key is it? Tap one. Then tap the check mark.",
+  "sig.i7.why": "1 sharp means G major or E minor. The home note here is G.",
+  "sig.i8": "Which key is it? Tap one. Then tap the check mark.",
+  "sig.i8.why": "4 flats mean A♭ major or F minor. The home note here is F.",
+  "sig.i9": "Which key is it? Tap one. Then tap the check mark.",
+  "sig.i9.why": "5 sharps mean B major or G♯ minor. The home note here is B.",
+  "sig.i10": "Which signature does it need? Tap one. Then tap the check mark.",
+  "sig.i10.why": "The scale is A B C♯ D E F♯ G♯.",
+  "sig.i11": "Which signature does it need? Tap one. Then tap the check mark.",
+  "sig.i11.why": "The scale is B♭ C D E♭ F G A.",
+  "sig.i12": "Which signature does it need? Tap one. Then tap the check mark.",
+  "sig.i12.why": "The scale is B C♯ D E F♯ G A.",
+  "sig.i13": "Which signature does it need? Tap one. Then tap the check mark.",
+  "sig.i13.why": "The scale is A♭ B♭ C D♭ E♭ F G.",
+  "sig.i14": "Which signature does it need? Tap one. Then tap the check mark.",
+  "sig.i14.why": "The scale is E F♯ G A B C D.",
+  "sig.i15": "Which signature does it need? Tap one. Then tap the check mark.",
+  "sig.i15.why": "The scale is C D E♭ F G A♭ B♭.",
+  "sig.i16": "Which signature does it need? Tap one. Then tap the check mark.",
+  "sig.i16.why": "The scale is E F♯ G♯ A B C♯ D♯.",
+  "sig.i17": "Which signature does it need? Tap one. Then tap the check mark.",
+  "sig.i17.why": "The scale is D E F G A B♭ C.",
+  "sig.i18": "Which signature does it need? Tap one. Then tap the check mark.",
+  "sig.i18.why": "The scale is B C♯ D♯ E F♯ G♯ A♯.",
+  "sig.i19": "Which one is it? Tap one. Then tap the check mark.",
+  "sig.i19.why": "The order of sharps starts F♯ C♯ G♯ D♯ A♯.",
+  "sig.i20": "Which sign stands last in the row? Tap one. Then tap the check mark.",
+  "sig.i20.why": "The order of sharps starts F♯ C♯ G♯ D♯ A♯.",
+  "sig.i21": "Which sign stands last in the row? Tap one. Then tap the check mark.",
+  "sig.i21.why": "The order of sharps starts F♯ C♯ G♯ D♯ A♯.",
+  "sig.i22": "Which sign stands last in the row? Tap one. Then tap the check mark.",
+  "sig.i22.why": "The order is F♯ C♯ G♯ D♯ A♯, so count along it.",
+  "sig.i23": "Which one is it? Tap one. Then tap the check mark.",
+  "sig.i23.why": "The order of flats starts B♭ E♭ A♭ D♭ G♭.",
+  "sig.i24": "Which sign stands last in the row? Tap one. Then tap the check mark.",
+  "sig.i24.why": "The order of flats starts B♭ E♭ A♭ D♭ G♭.",
+  "sig.i25": "Which sign stands last in the row? Tap one. Then tap the check mark.",
+  "sig.i25.why": "The order of flats starts B♭ E♭ A♭ D♭ G♭.",
+  "sig.i26": "Which sign stands last in the row? Tap one. Then tap the check mark.",
+  "sig.i26.why": "The order of flats starts B♭ E♭ A♭ D♭ G♭.",
+  "sig.i27": "How does the signature change? Tap one. Then tap the check mark.",
+  "sig.i27.why": "C major has no sharps or flats. G major has 1 sharp.",
+  "sig.i28": "How does the signature change? Tap one. Then tap the check mark.",
+  "sig.i28.why": "G major has 1 sharp. D major has 2 sharps.",
+  "sig.i29": "How does the signature change? Tap one. Then tap the check mark.",
+  "sig.i29.why": "D major has 2 sharps. A major has 3 sharps.",
+  "sig.i30": "How does the signature change? Tap one. Then tap the check mark.",
+  "sig.i30.why": "F major has 1 flat. C major has no sharps or flats.",
+  "sig.i31": "How does the signature change? Tap one. Then tap the check mark.",
+  "sig.i31.why": "B♭ major has 2 flats. F major has 1 flat.",
+  "sig.i32": "How does the signature change? Tap one. Then tap the check mark.",
+  "sig.i32.why": "E♭ major has 3 flats. B♭ major has 2 flats.",
+  "key.i1": "Which key fits? Tap one. Then tap the check mark.",
+  "key.i1.why": "1 sharp means G major or E minor. The home note G decides.",
+  "key.i2": "Which key fits? Tap one. Then tap the check mark.",
+  "key.i2.why": "1 sharp means G major or E minor. The home note E decides.",
+  "key.i3": "Which key fits? Tap one. Then tap the check mark.",
+  "key.i3.why": "2 sharps mean D major or B minor. The home note D decides.",
+  "key.i4": "Which key fits? Tap one. Then tap the check mark.",
+  "key.i4.why": "2 sharps mean D major or B minor. The home note B decides.",
+  "key.i5": "Which key fits? Tap one. Then tap the check mark.",
+  "key.i5.why": "3 sharps mean A major or F♯ minor. The home note A decides.",
+  "key.i6": "Which key fits? Tap one. Then tap the check mark.",
+  "key.i6.why": "3 sharps mean A major or F♯ minor. The home note F♯ decides.",
+  "key.i7": "Which key fits? Tap one. Then tap the check mark.",
+  "key.i7.why": "4 sharps mean E major or C♯ minor. The home note E decides.",
+  "key.i8": "Which key fits? Tap one. Then tap the check mark.",
+  "key.i8.why": "4 sharps mean E major or C♯ minor. The home note C♯ decides.",
+  "key.i9": "Which key fits? Tap one. Then tap the check mark.",
+  "key.i9.why": "1 flat means F major or D minor. The home note F decides.",
+  "key.i10": "Which key fits? Tap one. Then tap the check mark.",
+  "key.i10.why": "1 flat means F major or D minor. The home note D decides.",
+  "key.i11": "Which key fits? Tap one. Then tap the check mark.",
+  "key.i11.why": "2 flats mean B♭ major or G minor. The home note B♭ decides.",
+  "key.i12": "Which key fits? Tap one. Then tap the check mark.",
+  "key.i12.why": "2 flats mean B♭ major or G minor. The home note G decides.",
+  "key.i13": "Which key fits? Tap one. Then tap the check mark.",
+  "key.i13.why": "3 flats mean E♭ major or C minor. The home note E♭ decides.",
+  "key.i14": "Which key fits? Tap one. Then tap the check mark.",
+  "key.i14.why": "3 flats mean E♭ major or C minor. The home note C decides.",
+  "key.i15": "Which key fits? Tap one. Then tap the check mark.",
+  "key.i15.why": "4 flats mean A♭ major or F minor. The home note A♭ decides.",
+  "key.i16": "Which key fits? Tap one. Then tap the check mark.",
+  "key.i16.why": "4 flats mean A♭ major or F minor. The home note F decides.",
+  "key.i17": "Which key fits? Tap one. Then tap the check mark.",
+  "key.i17.why": "5 sharps mean B major or G♯ minor. The home note B decides.",
+  "key.i18": "Which key fits? Tap one. Then tap the check mark.",
+  "key.i18.why": "5 sharps mean B major or G♯ minor. The home note G♯ decides.",
+  "key.i19": "Which key fits? Tap one. Then tap the check mark.",
+  "key.i19.why": "No sharps or flats mean C major or A minor. The home note C decides.",
+  "key.i20": "Which key fits? Tap one. Then tap the check mark.",
+  "key.i20.why": "No sharps or flats mean C major or A minor. The home note A decides.",
+  "key.i21": "Which key fits? Tap one. Then tap the check mark.",
+  "key.i21.why": "5 flats mean D♭ major or B♭ minor. The home note D♭ decides.",
+  "key.i22": "Which key fits? Tap one. Then tap the check mark.",
+  "key.i22.why": "5 flats mean D♭ major or B♭ minor. The home note B♭ decides.",
+  "key.i23": "What is right? Tap one. Then tap the check mark.",
+  "key.i23.why": "The signature holds for every F.",
+  "key.i24": "What is right? Tap one. Then tap the check mark.",
+  "key.i24.why": "The signature holds in every octave.",
+  "key.i25": "What is right? Tap one. Then tap the check mark.",
+  "key.i25.why": "An accidental ends with its bar, and the signature is back.",
+  "key.i26": "What is right? Tap one. Then tap the check mark.",
+  "key.i26.why": "The signature only saves writing; the notes are the same.",
+  "key.i27": "What is right? Tap one. Then tap the check mark.",
+  "key.i27.why": "One flat is F major or D minor; one sharp is G major or E minor.",
+  "key.i28": "What is right? Tap one. Then tap the check mark.",
+  "key.i28.why": "The order of sharps is F C G D.",
+  "key.i29": "What is right? Tap one. Then tap the check mark.",
+  "key.i29.why": "A third flat leads away from C: B♭ major has two, E♭ three and F only one.",
+  "key.i30": "What is right? Tap one. Then tap the check mark.",
+  "key.i30.why": "One signature has two possible home notes.",
+  "tell": "You see only the key signature. What about this statement? Tap one. Then tap the check mark.",
+  "tell.y": "It follows from the signs and holds for every piece that has them.",
+  "tell.m": "Two pieces with one signature can differ in this.",
+  "tell.f": "There is a case that shows it is false.",
+  "tell.w1": "The order of flats never changes in this system.",
+  "tell.w2": "It could be E minor, or something else.",
+  "tell.w3": "Sharps or flats do not set the mood.",
+  "tell.w4": "A piece may move to another key for some bars without a new signature.",
+  "tell.w5": "The signs hold in every octave.",
+  "tell.w6": "F major has one flat, E minor one sharp.",
+  "tell.w7": "The five steps of slendro on Java, or maqams with quarter tones, do not fit them.",
+  "tell.w8": "Accidentals can bring in any note.",
+  "tell.w9": "A tune keeps its pattern in both, and listeners who hear a color do not agree on it.",
+  "tell.w10": "It holds to the end of the bar."
+ },
+ "tasks": {
+  "read-the-signature": {
+   "title": "Read the signature",
+   "about": "This checks that you can read and name key signatures."
+  },
+  "which-key-fits": {
+   "title": "Which key fits?",
+   "about": "This checks that you can find the key that fits a set of notes."
+  },
+  "what-does-it-tell": {
+   "title": "What does it tell?",
+   "about": "This checks that you know what a signature shows and what it does not."
+  },
+  "build-the-circle": {
+   "title": "Build the circle",
+   "materials": "paper, pencil, scissors with blunt tips or careful tearing",
+   "setup": "Write these twelve notes in a row, twice:\nC, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B",
+   "say": "Start on C and count {d}. Write the note you reach. Do this five times.\nCheck: {f}.\nBuild each major scale: whole, whole, half, whole, whole, whole, half. Use each letter once.\nCount the signs. You should find {w}.\nWhich single note differs between neighbors?\nHave a partner or a coin pick a start, and name its signature.\nPlay or compare one tune in two neighboring keys.",
+   "watch": [
+    {
+     "see": "If you count the starting note as 1:",
+     "means": "You then land one short.",
+     "next": "Count the first move as number 1."
+    },
+    {
+     "see": "If a scale has one letter twice, such as A and A♯:",
+     "means": "Each letter is used only once.",
+     "next": "Call the second one by its other name."
+    },
+    {
+     "see": "If your counts are right but you see no pattern:",
+     "means": "A picture may help.",
+     "next": "Write the notes in a circle like a clock."
+    },
+    {
+     "see": "If you already know the row by heart:",
+     "means": "The next job is to explain it.",
+     "next": "Say why seven half steps up changes only one note."
+    }
+   ],
+   "safety": "Scissors stay on the table while you use them. Keep the volume so low that you can talk over it; headphones low, or none; sing, do not shout. Nothing loud close to an ear.",
+   "values": {
+    "up 7 half steps": "up 7 half steps",
+    "down 7 half steps": "down 7 half steps"
+   }
+  }
+ }
+}

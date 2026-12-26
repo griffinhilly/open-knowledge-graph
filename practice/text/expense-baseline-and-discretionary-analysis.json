@@ -1,0 +1,269 @@
+{
+ "title": "The floor of a month",
+ "intro": "You are learning to find the least a month can cost while every need is paid. Then you see what is left to decide about.",
+ "errors": {
+  "setleanorfree-as-s": {
+   "means": "You may take a usual cost for a fixed one.",
+   "next": "Which contract holds the amount?"
+  },
+  "setleanorfree-as-l": {
+   "means": "You may see a need, or room to move, where there is none.",
+   "next": "What happens at zero, and what at a little less?"
+  },
+  "setleanorfree-as-f": {
+   "means": "You may take a need or a contract for a free choice.",
+   "next": "Would a need go unmet without it?"
+  },
+  "counts-all-costs": {
+   "means": "You may have added up everything that was spent.",
+   "next": "Leave out what is free to choose."
+  },
+  "usual-not-lean": {
+   "means": "You may have taken the usual amount instead of the lean one.",
+   "next": "Which amount is the least that will do?"
+  },
+  "room-from-set": {
+   "means": "You may have taken off the set bills only.",
+   "next": "Food and heat belong to the floor."
+  },
+  "gives-the-wants": {
+   "means": "You may have given what the free part costs.",
+   "next": "What stays when it is gone?"
+  },
+  "cuts-it-out": {
+   "means": "You may have taken off the whole amount, not half.",
+   "next": "Half of it goes on."
+  },
+  "gives-the-cut": {
+   "means": "You may have given what is saved.",
+   "next": "Take it off the total."
+  },
+  "set-costs-only": {
+   "means": "You may have counted the set bills only.",
+   "next": "What is needed besides?"
+  },
+  "takes-all-for-room": {
+   "means": "You may have taken all the costs off the income.",
+   "next": "Only the baseline comes off."
+  },
+  "counts-one-cut": {
+   "means": "You may have counted one of the two changes only.",
+   "next": "Both changes make the month cheaper."
+  },
+  "lean-part-only": {
+   "means": "You may have given the lean needs alone.",
+   "next": "The set bills belong to the floor too."
+  },
+  "gives-the-floor": {
+   "means": "You may have stopped at the baseline.",
+   "next": "Take this number away from the income."
+  },
+  "the-wrong-way": {
+   "means": "You may have added what is saved.",
+   "next": "A cheaper month costs less."
+  },
+  "free-means-waste": {
+   "means": "You may take free to choose as wasteful.",
+   "next": "Who decides what a joy is worth?"
+  },
+  "set-means-forever": {
+   "means": "You may think that a set cost can never change.",
+   "next": "What about in a year?"
+  },
+  "zero-for-needs": {
+   "means": "You may have put a need at zero.",
+   "next": "What happens next week without it?"
+  },
+  "same-floor-for-all": {
+   "means": "You may think that one floor fits everybody.",
+   "next": "What does this person need that others do not?"
+  },
+  "trusts-one-month": {
+   "means": "You may take one month as a picture of all months.",
+   "next": "Is there a cost that this month did not show?"
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again. What follows from it?"
+  }
+ },
+ "tasks": {
+  "set-lean-or-free": {
+   "title": "Set, lean or free?",
+   "about": "This checks that you can tell set bills, needs and free choices apart."
+  },
+  "find-the-floor": {
+   "title": "Find the floor",
+   "about": "This checks that you can work out the baseline, the room above it or a new total."
+  },
+  "is-that-the-floor": {
+   "title": "Is that the floor?",
+   "about": "This checks that you can find the slip in a claim about a baseline."
+  },
+  "a-floor-for-two-lives": {
+   "title": "A floor for two lives",
+   "materials": "Paper and pencil.",
+   "setup": "Two invented people, each with an income of 2,000:\n{p}",
+   "say": "1. Make three rows for each: set for now, needed (lean amount), free to choose.\n2. Invent the costs. Set and needed rows must stay under 2,000.\n3. Add the first two rows. That is the floor.\n4. Work out the room above it.\n5. Explain why the floors differ, without calling anybody careless.\n6. Then change one thing:\n{e}\n7. Work out the new floor.",
+   "watch": [
+    {
+     "see": "If both floors are the same number:",
+     "means": "That can happen, but look again.",
+     "next": "Which need does only one of them have?"
+    },
+    {
+     "see": "If a need has the amount zero:",
+     "means": "Lean is not nothing.",
+     "next": "Ask what happens after a week without it."
+    },
+    {
+     "see": "If your reason says one of them is bad with money:",
+     "means": "The floor comes from needs.",
+     "next": "Name the need that makes the difference."
+    },
+    {
+     "see": "If the room is below zero:",
+     "means": "Then no want is left to cut.",
+     "next": "Write where help or more income could come from."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home.",
+   "values": {
+    "Nia, who walks to work, and Omar, who drives 30 miles": "Nia, who walks to work, and Omar, who drives 30 miles.",
+    "Omar finds a ride with a neighbor and pays half of the gas": "Omar finds a ride with a neighbor and pays half of the gas.",
+    "Eve, who lives alone, and Raj, who has two small children": "Eve, who lives alone, and Raj, who has two small children.",
+    "the older child starts school, and child care costs less": "The older of the children starts school, and day care costs less.",
+    "Ito, who is healthy, and Bea, who needs medicine every day": "Ito, who is healthy, and Bea, who needs medicine every day.",
+    "a cheaper form of the same medicine comes, and her doctor agrees": "A cheaper form of the same medicine comes, and her doctor agrees.",
+    "Sol, who rents a room, and Kim, who has a lease for a whole house": "Sol, who rents a room, and Kim, who has a lease for a whole house.",
+    "the lease ends, and Kim shares the house with a friend": "The lease ends, and Kim shares the house with a friend."
+   }
+  }
+ },
+ "lines": {
+  "setleanorfree": "An invented household must live on less from next week. What is this cost for that week? Tap one. Then tap the check mark.",
+  "setleanorfree.s": "A contract or a fixed bill holds it, whatever is done this week.",
+  "setleanorfree.l": "It cannot be zero, yet there is a leaner way.",
+  "setleanorfree.f": "Nothing that is needed stops without it.",
+  "findthefloor.i1": "What is the baseline? Tap one. Then tap the check mark.",
+  "findthefloor.i1.why": "600 plus 250 is 850. The free part does not belong to the floor, and the lean amount counts.",
+  "findthefloor.i2": "How much room is there above the baseline? Tap one. Then tap the check mark.",
+  "findthefloor.i2.why": "750 plus 150 is 900.\n1,250 less 900 is 350.",
+  "findthefloor.i3": "What does the month cost now? Tap one. Then tap the check mark.",
+  "findthefloor.i3.why": "160 less 80 is 80.\n80 plus 30 is 110.\n2,900 less 110 is 2,790.",
+  "findthefloor.i4": "What is the least this month can cost with all needs paid? Tap one. Then tap the check mark.",
+  "findthefloor.i4.why": "1,300 plus 300 is 1,600. The free part does not belong to the floor, and the lean amount counts.",
+  "findthefloor.i5": "How much of the income is not tied to the floor? Tap one. Then tap the check mark.",
+  "findthefloor.i5.why": "750 plus 300 is 1,050.\n1,600 less 1,050 is 550.",
+  "findthefloor.i6": "What is the new total? Tap one. Then tap the check mark.",
+  "findthefloor.i6.why": "120 less 60 is 60.\n60 plus 30 is 90.\n2,600 less 90 is 2,510.",
+  "findthefloor.i7": "How low is the floor? Tap one. Then tap the check mark.",
+  "findthefloor.i7.why": "600 plus 350 is 950. The free part does not belong to the floor, and the lean amount counts.",
+  "findthefloor.i8": "How large is the part that can be decided freely? Tap one. Then tap the check mark.",
+  "findthefloor.i8.why": "1,450 plus 250 is 1,700.\n2,100 less 1,700 is 400.",
+  "findthefloor.i9": "What will a month cost? Tap one. Then tap the check mark.",
+  "findthefloor.i9.why": "80 less 40 is 40.\n40 plus 60 is 100.\n2,550 less 100 is 2,450.",
+  "findthefloor.i10": "What is the baseline? Tap one. Then tap the check mark.",
+  "findthefloor.i10.why": "1,000 plus 200 is 1,200. The free part does not belong to the floor, and the lean amount counts.",
+  "findthefloor.i11": "How much room is there above the baseline? Tap one. Then tap the check mark.",
+  "findthefloor.i11.why": "1,200 plus 150 is 1,350.\n1,800 less 1,350 is 450.",
+  "findthefloor.i12": "What does the month cost now? Tap one. Then tap the check mark.",
+  "findthefloor.i12.why": "240 less 120 is 120.\n120 plus 60 is 180.\n1,750 less 180 is 1,570.",
+  "findthefloor.i13": "What is the least this month can cost with all needs paid? Tap one. Then tap the check mark.",
+  "findthefloor.i13.why": "1,350 plus 350 is 1,700. The free part does not belong to the floor, and the lean amount counts.",
+  "findthefloor.i14": "How much of the income is not tied to the floor? Tap one. Then tap the check mark.",
+  "findthefloor.i14.why": "1,350 plus 300 is 1,650.\n2,000 less 1,650 is 350.",
+  "findthefloor.i15": "What is the new total? Tap one. Then tap the check mark.",
+  "findthefloor.i15.why": "280 less 140 is 140.\n140 plus 30 is 170.\n1,500 less 170 is 1,330.",
+  "findthefloor.i16": "How low is the floor? Tap one. Then tap the check mark.",
+  "findthefloor.i16.why": "700 plus 150 is 850. The free part does not belong to the floor, and the lean amount counts.",
+  "findthefloor.i17": "How large is the part that can be decided freely? Tap one. Then tap the check mark.",
+  "findthefloor.i17.why": "1,250 plus 200 is 1,450.\n1,850 less 1,450 is 400.",
+  "findthefloor.i18": "What will a month cost? Tap one. Then tap the check mark.",
+  "findthefloor.i18.why": "280 less 140 is 140.\n140 plus 90 is 230.\n1,700 less 230 is 1,470.",
+  "findthefloor.i19": "What is the baseline? Tap one. Then tap the check mark.",
+  "findthefloor.i19.why": "1,000 plus 150 is 1,150. The free part does not belong to the floor, and the lean amount counts.",
+  "findthefloor.i20": "How much room is there above the baseline? Tap one. Then tap the check mark.",
+  "findthefloor.i20.why": "650 plus 200 is 850.\n1,400 less 850 is 550.",
+  "findthefloor.i21": "What does the month cost now? Tap one. Then tap the check mark.",
+  "findthefloor.i21.why": "80 less 40 is 40.\n40 plus 150 is 190.\n2,800 less 190 is 2,610.",
+  "findthefloor.i22": "What is the least this month can cost with all needs paid? Tap one. Then tap the check mark.",
+  "findthefloor.i22.why": "1,100 plus 250 is 1,350. The free part does not belong to the floor, and the lean amount counts.",
+  "findthefloor.i23": "How much of the income is not tied to the floor? Tap one. Then tap the check mark.",
+  "findthefloor.i23.why": "1,250 plus 300 is 1,550.\n1,950 less 1,550 is 400.",
+  "findthefloor.i24": "What is the new total? Tap one. Then tap the check mark.",
+  "findthefloor.i24.why": "280 less 140 is 140.\n140 plus 60 is 200.\n2,300 less 200 is 2,100.",
+  "findthefloor.i25": "How low is the floor? Tap one. Then tap the check mark.",
+  "findthefloor.i25.why": "1,150 plus 150 is 1,300. The free part does not belong to the floor, and the lean amount counts.",
+  "findthefloor.i26": "How large is the part that can be decided freely? Tap one. Then tap the check mark.",
+  "findthefloor.i26.why": "650 plus 250 is 900.\n1,100 less 900 is 200.",
+  "findthefloor.i27": "What will a month cost? Tap one. Then tap the check mark.",
+  "findthefloor.i27.why": "80 less 40 is 40.\n40 plus 150 is 190.\n2,650 less 190 is 2,460.",
+  "findthefloor.i28": "What is the baseline? Tap one. Then tap the check mark.",
+  "findthefloor.i28.why": "1,200 plus 300 is 1,500. The free part does not belong to the floor, and the lean amount counts.",
+  "findthefloor.i29": "How much room is there above the baseline? Tap one. Then tap the check mark.",
+  "findthefloor.i29.why": "900 plus 300 is 1,200.\n1,550 less 1,200 is 350.",
+  "findthefloor.i30": "What does the month cost now? Tap one. Then tap the check mark.",
+  "findthefloor.i30.why": "240 less 120 is 120.\n120 plus 120 is 240.\n2,200 less 240 is 1,960.",
+  "findthefloor.i31": "What is the least this month can cost with all needs paid? Tap one. Then tap the check mark.",
+  "findthefloor.i31.why": "1,250 plus 350 is 1,600. The free part does not belong to the floor, and the lean amount counts.",
+  "findthefloor.i32": "How much of the income is not tied to the floor? Tap one. Then tap the check mark.",
+  "findthefloor.i32.why": "850 plus 150 is 1,000.\n1,400 less 1,000 is 400.",
+  "findthefloor.i33": "What is the new total? Tap one. Then tap the check mark.",
+  "findthefloor.i33.why": "240 less 120 is 120.\n120 plus 30 is 150.\n1,800 less 150 is 1,650.",
+  "findthefloor.i34": "How low is the floor? Tap one. Then tap the check mark.",
+  "findthefloor.i34.why": "700 plus 300 is 1,000. The free part does not belong to the floor, and the lean amount counts.",
+  "findthefloor.i35": "How large is the part that can be decided freely? Tap one. Then tap the check mark.",
+  "findthefloor.i35.why": "1,250 plus 300 is 1,550.\n1,800 less 1,550 is 250.",
+  "findthefloor.i36": "What will a month cost? Tap one. Then tap the check mark.",
+  "findthefloor.i36.why": "280 less 140 is 140.\n140 plus 90 is 230.\n1,550 less 230 is 1,320.",
+  "isthatthefloor.i1": "What is missing? Tap one. Then tap the check mark.",
+  "isthatthefloor.i1.why": "Needs without a contract belong to the floor, too.",
+  "isthatthefloor.i2": "What is the slip? Tap one. Then tap the check mark.",
+  "isthatthefloor.i2.why": "Lean means less, not none.",
+  "isthatthefloor.i3": "What is right? Tap one. Then tap the check mark.",
+  "isthatthefloor.i3.why": "What is needed depends on the person. Medicine is taken as the doctor says.",
+  "isthatthefloor.i4": "What was mixed up? Tap one. Then tap the check mark.",
+  "isthatthefloor.i4.why": "The group says that it can be changed, not that it is wrong.",
+  "isthatthefloor.i5": "What is true? Tap one. Then tap the check mark.",
+  "isthatthefloor.i5.why": "Set for now is not set forever.",
+  "isthatthefloor.i6": "What can the first one save by giving up wants? Tap one. Then tap the check mark.",
+  "isthatthefloor.i6.why": "1,450 less 1,400 is 50.",
+  "isthatthefloor.i7": "What should she do? Tap one. Then tap the check mark.",
+  "isthatthefloor.i7.why": "One month does not show all needs.",
+  "isthatthefloor.i8": "What would be unfair advice? Tap one. Then tap the check mark.",
+  "isthatthefloor.i8.why": "Below the floor there is no want left to cut.",
+  "isthatthefloor.i9": "Where does his gas belong? Tap one. Then tap the check mark.",
+  "isthatthefloor.i9.why": "Without it the pay stops. The amount can move a little.",
+  "isthatthefloor.i10": "What would hold longer? Tap one. Then tap the check mark.",
+  "isthatthefloor.i10.why": "A plan has to be one a person can live with.",
+  "isthatthefloor.i11": "How much of the 420 lies above the floor? Tap one. Then tap the check mark.",
+  "isthatthefloor.i11.why": "420 less 330 is 90.",
+  "isthatthefloor.i12": "Is that right for now? Tap one. Then tap the check mark.",
+  "isthatthefloor.i12.why": "The contract holds. When it ends, it becomes a choice.",
+  "isthatthefloor.i13": "Which group? Tap one. Then tap the check mark.",
+  "isthatthefloor.i13.why": "No contract holds them, and no need goes unmet.",
+  "isthatthefloor.i14": "What is different? Tap one. Then tap the check mark.",
+  "isthatthefloor.i14.why": "The same bill can stand in two groups for two people.",
+  "isthatthefloor.i15": "What does the difference of 700 tell? Tap one. Then tap the check mark.",
+  "isthatthefloor.i15.why": "2,200 less 1,500 is 700.",
+  "isthatthefloor.i16": "What stands in the way? Tap one. Then tap the check mark.",
+  "isthatthefloor.i16.why": "Large does not mean quick to change.",
+  "isthatthefloor.i17": "What is a fair reading? Tap one. Then tap the check mark.",
+  "isthatthefloor.i17.why": "A floor belongs to a life, and lives change.",
+  "isthatthefloor.i18": "What did the floor leave out? Tap one. Then tap the check mark.",
+  "isthatthefloor.i18.why": "A floor for one month does not hold what comes once a year.",
+  "isthatthefloor.i19": "How should 140 be split? Tap one. Then tap the check mark.",
+  "isthatthefloor.i19.why": "140 less 30 is 110. The need is met by the first 30.",
+  "isthatthefloor.i20": "What does the sum say? Tap one. Then tap the check mark.",
+  "isthatthefloor.i20.why": "100 less 96 is 4.",
+  "isthatthefloor.i21": "Which way gives 60 and keeps the club? Tap one. Then tap the check mark.",
+  "isthatthefloor.i21.why": "25 plus 35 is 60.",
+  "isthatthefloor.i22": "What was mixed up? Tap one. Then tap the check mark.",
+  "isthatthefloor.i22.why": "What is spent now holds choices, too.",
+  "isthatthefloor.i23": "What happens to his floor? Tap one. Then tap the check mark.",
+  "isthatthefloor.i23.why": "He still pays for it, as part of a set bill.",
+  "isthatthefloor.i24": "What did he learn about his floor? Tap one. Then tap the check mark.",
+  "isthatthefloor.i24.why": "A hard month shows the least that will do, for him."
+ }
+}

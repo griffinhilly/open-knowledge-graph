@@ -101,7 +101,7 @@
   }
  },
  "lines": {
-  "field": "Each sign is one brush stroke. What order do you find?",
+  "field": "Each sign is one brush stroke. What order do you find? Tap one. Then tap the check mark.",
   "field.o": "All strokes run the same way.",
   "field.z": "Each zone keeps one direction, and there is a border.",
   "field.t": "Each stroke or pair of strokes turns a little further than the last.",
@@ -146,7 +146,7 @@
   "field.w38": "Left all flat, right all leaning left, with a clear border.",
   "field.w39": "From left to right the stroke turns a little further each time: leaning right, flat, leaning left, upright.",
   "field.w40": "No direction holds, and no row repeats another.",
-  "trace": "A trace on paper. Which of the three best explains it?",
+  "trace": "A trace on paper. Which of the three best explains it? Tap one. Then tap the check mark.",
   "trace.p": "A soft tip spreads when you press and closes when you lift, so the width changes.",
   "trace.a": "The width of the tool stays; what changes is how fully the paint covers.",
   "trace.d": "The line takes another course.",

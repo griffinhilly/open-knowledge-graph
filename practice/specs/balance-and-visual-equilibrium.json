@@ -1,0 +1,983 @@
+{
+ "topic": "balance-and-visual-equilibrium",
+ "learner": "self",
+ "understand": {
+  "two": "a page can tip in two directions: to the left or right, and up or down; check both",
+  "lever": "model: each dark square counts one, times its distance from the middle; if both sides give the same sum, the seesaw is level",
+  "far": "a square far from the middle counts more than one near it",
+  "model": "the seesaw is a picture for thinking; real visual weight also depends on size, tone, detail and meaning, and people judge it differently",
+  "purpose": "level is not always the aim: a page about falling may tip; first the purpose, then the balance",
+  "round": "balance around a middle point (a wheel) is level in every direction if equal parts have equal steps"
+ },
+ "can": {
+  "tip": {
+   "claim": "recognize",
+   "does": "checks a pattern of squares for balance in two directions"
+  },
+  "seesaw": {
+   "claim": "explain",
+   "does": "levels a seesaw by distance and says what the model cannot tell"
+  },
+  "frame": {
+   "claim": "transfer",
+   "does": "finds by moving a frame where a picture seems level"
+  },
+  "turns": {
+   "claim": "produce",
+   "does": "keeps a pattern level in two directions, one piece at a time"
+  }
+ },
+ "errors": {
+  "counts-without-distance": {
+   "looks": "counts squares and forgets their distance",
+   "suggests": "equal number feels equal",
+   "next": "how far is each from the middle?"
+  },
+  "checks-one-direction": {
+   "looks": "checks only left and right, or only up and down",
+   "suggests": "a seesaw has only two sides",
+   "next": "turn the page and check again"
+  },
+  "mirror-only": {
+   "looks": "looks for likeness and not for equal sums",
+   "suggests": "mirror images are the best-known kind of balance",
+   "next": "compare the two sums, not the shapes"
+  },
+  "model-is-truth": {
+   "looks": "takes the sum for a proof of how people see",
+   "suggests": "numbers look certain",
+   "next": "whom could you ask?"
+  },
+  "level-is-always-best": {
+   "looks": "takes level for good in every case",
+   "suggests": "balance has a good name",
+   "next": "what should the page tell?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "tips-which-way",
+   "can": "tip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tip",
+    "groups": {
+     "b": "level in both directions",
+     "x": "tips to one side only",
+     "y": "tips up or down only",
+     "z": "tips both ways"
+    },
+    "items": [
+     {
+      "t": "⬜⬜⬜⬜⬜\n⬜⬜⬜⬜⬜\n⬛⬜⬜⬜⬜\n⬜⬜⬜⬜⬜\n⬜⬛⬜⬛⬜\nDark squares: row 3: 1; row 5: 2, 4.",
+      "g": "z",
+      "e": {
+       "b": "counts-without-distance",
+       "x": "checks-one-direction",
+       "y": "checks-one-direction"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "⬛⬜⬛⬜⬛\n⬛⬜⬜⬜⬜\n⬜⬜⬜⬜⬜\n⬜⬜⬜⬜⬜\n⬜⬜⬜⬜⬜\nDark squares: row 1: 1, 3, 5; row 2: 1.",
+      "g": "z",
+      "e": {
+       "b": "counts-without-distance",
+       "x": "checks-one-direction",
+       "y": "checks-one-direction"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "⬜⬜⬜⬜⬜\n⬛⬜⬜⬜⬜\n⬜⬜⬜⬛⬜\n⬛⬜⬜⬛⬜\n⬜⬛⬜⬜⬜\nDark squares: row 2: 1; row 3: 4; row 4: 1, 4; row 5: 2.",
+      "g": "z",
+      "e": {
+       "b": "counts-without-distance",
+       "x": "checks-one-direction",
+       "y": "checks-one-direction"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "⬜⬛⬛⬜⬜\n⬜⬜⬜⬜⬜\n⬜⬜⬜⬜⬜\n⬜⬛⬜⬜⬜\n⬜⬜⬜⬜⬜\nDark squares: row 1: 2, 3; row 4: 2.",
+      "g": "z",
+      "e": {
+       "b": "counts-without-distance",
+       "x": "checks-one-direction",
+       "y": "checks-one-direction"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "⬜⬜⬜⬜⬛\n⬜⬜⬜⬜⬛\n⬜⬛⬛⬜⬜\n⬜⬜⬜⬜⬜\n⬜⬜⬜⬜⬜\nDark squares: row 1: 5; row 2: 5; row 3: 2, 3.",
+      "g": "z",
+      "e": {
+       "b": "counts-without-distance",
+       "x": "checks-one-direction",
+       "y": "checks-one-direction"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "⬛⬜⬜⬜⬜\n⬜⬜⬛⬜⬜\n⬛⬜⬜⬜⬜\n⬜⬜⬛⬜⬜\n⬜⬜⬜⬜⬜\nDark squares: row 1: 1; row 2: 3; row 3: 1; row 4: 3.",
+      "g": "z",
+      "e": {
+       "b": "counts-without-distance",
+       "x": "checks-one-direction",
+       "y": "checks-one-direction"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "⬜⬛⬜⬜⬛\n⬜⬜⬜⬜⬛\n⬜⬜⬜⬛⬜\n⬜⬜⬜⬜⬜\n⬜⬜⬜⬜⬜\nDark squares: row 1: 2, 5; row 2: 5; row 3: 4.",
+      "g": "z",
+      "e": {
+       "b": "counts-without-distance",
+       "x": "checks-one-direction",
+       "y": "checks-one-direction"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "⬜⬜⬛⬜⬜\n⬜⬜⬜⬜⬜\n⬜⬜⬜⬜⬜\n⬜⬜⬜⬜⬜\n⬜⬜⬛⬜⬛\nDark squares: row 1: 3; row 5: 3, 5.",
+      "g": "z",
+      "e": {
+       "b": "counts-without-distance",
+       "x": "checks-one-direction",
+       "y": "checks-one-direction"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "⬛⬜⬜⬜⬜\n⬜⬜⬜⬜⬜\n⬜⬜⬜⬜⬜\n⬛⬜⬜⬜⬜\n⬜⬛⬛⬜⬜\nDark squares: row 1: 1; row 4: 1; row 5: 2, 3.",
+      "g": "z",
+      "e": {
+       "b": "counts-without-distance",
+       "x": "checks-one-direction",
+       "y": "checks-one-direction"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "⬛⬜⬜⬜⬜\n⬜⬜⬜⬜⬜\n⬛⬜⬜⬜⬜\n⬜⬜⬛⬜⬛\n⬜⬜⬜⬜⬜\nDark squares: row 1: 1; row 3: 1; row 4: 3, 5.",
+      "g": "x",
+      "e": {
+       "b": "counts-without-distance",
+       "y": "checks-one-direction",
+       "z": "mirror-only"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "⬜⬜⬜⬜⬛\n⬜⬜⬛⬜⬜\n⬜⬜⬜⬜⬜\n⬜⬛⬜⬜⬜\n⬜⬜⬜⬛⬜\nDark squares: row 1: 5; row 2: 3; row 4: 2; row 5: 4.",
+      "g": "x",
+      "e": {
+       "b": "counts-without-distance",
+       "y": "checks-one-direction",
+       "z": "mirror-only"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "⬜⬛⬜⬛⬜\n⬜⬜⬛⬛⬜\n⬜⬜⬜⬜⬜\n⬜⬜⬜⬜⬜\n⬜⬜⬜⬜⬛\nDark squares: row 1: 2, 4; row 2: 3, 4; row 5: 5.",
+      "g": "z",
+      "e": {
+       "b": "counts-without-distance",
+       "x": "checks-one-direction",
+       "y": "checks-one-direction"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "⬜⬜⬜⬜⬜\n⬛⬜⬜⬜⬜\n⬜⬜⬜⬜⬜\n⬜⬜⬜⬜⬜\n⬜⬜⬛⬜⬛\nDark squares: row 2: 1; row 5: 3, 5.",
+      "g": "y",
+      "e": {
+       "b": "counts-without-distance",
+       "x": "checks-one-direction",
+       "z": "mirror-only"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "⬜⬜⬜⬜⬜\n⬛⬜⬜⬜⬜\n⬛⬜⬛⬛⬜\n⬜⬛⬜⬜⬜\n⬜⬜⬜⬜⬜\nDark squares: row 2: 1; row 3: 1, 3, 4; row 4: 2.",
+      "g": "x",
+      "e": {
+       "b": "counts-without-distance",
+       "y": "checks-one-direction",
+       "z": "mirror-only"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "⬜⬜⬜⬜⬜\n⬜⬜⬜⬜⬜\n⬜⬜⬛⬜⬜\n⬜⬛⬜⬜⬜\n⬜⬛⬜⬜⬛\nDark squares: row 3: 3; row 4: 2; row 5: 2, 5.",
+      "g": "y",
+      "e": {
+       "b": "counts-without-distance",
+       "x": "checks-one-direction",
+       "z": "mirror-only"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "⬜⬜⬜⬜⬜\n⬜⬛⬜⬛⬜\n⬜⬜⬜⬜⬜\n⬛⬜⬜⬜⬛\n⬜⬜⬜⬜⬜\nDark squares: row 2: 2, 4; row 4: 1, 5.",
+      "g": "b",
+      "e": {
+       "x": "mirror-only",
+       "y": "mirror-only",
+       "z": "mirror-only"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "⬜⬛⬜⬜⬜\n⬜⬜⬜⬛⬜\n⬛⬜⬜⬜⬜\n⬜⬜⬜⬛⬜\n⬜⬛⬜⬜⬜\nDark squares: row 1: 2; row 2: 4; row 3: 1; row 4: 4; row 5: 2.",
+      "g": "x",
+      "e": {
+       "b": "counts-without-distance",
+       "y": "checks-one-direction",
+       "z": "mirror-only"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "⬜⬛⬜⬜⬜\n⬜⬜⬜⬜⬛\n⬜⬛⬜⬜⬜\n⬜⬜⬜⬜⬜\n⬜⬜⬜⬜⬜\nDark squares: row 1: 2; row 2: 5; row 3: 2.",
+      "g": "y",
+      "e": {
+       "b": "counts-without-distance",
+       "x": "checks-one-direction",
+       "z": "mirror-only"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "⬜⬜⬜⬜⬜\n⬜⬛⬜⬜⬜\n⬜⬛⬜⬜⬜\n⬛⬜⬜⬜⬜\n⬜⬜⬜⬜⬜\nDark squares: row 2: 2; row 3: 2; row 4: 1.",
+      "g": "x",
+      "e": {
+       "b": "counts-without-distance",
+       "y": "checks-one-direction",
+       "z": "mirror-only"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "⬜⬜⬜⬜⬜\n⬜⬜⬜⬛⬜\n⬛⬜⬜⬜⬜\n⬜⬜⬜⬛⬜\n⬜⬜⬜⬜⬜\nDark squares: row 2: 4; row 3: 1; row 4: 4.",
+      "g": "b",
+      "e": {
+       "x": "mirror-only",
+       "y": "mirror-only",
+       "z": "mirror-only"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "⬜⬜⬜⬜⬜\n⬜⬜⬜⬜⬜\n⬜⬜⬜⬜⬜\n⬜⬛⬜⬛⬛\n⬛⬜⬜⬜⬜\nDark squares: row 4: 2, 4, 5; row 5: 1.",
+      "g": "y",
+      "e": {
+       "b": "counts-without-distance",
+       "x": "checks-one-direction",
+       "z": "mirror-only"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "⬛⬜⬜⬜⬜\n⬜⬛⬜⬜⬜\n⬛⬜⬜⬜⬜\n⬛⬜⬜⬜⬜\n⬜⬜⬜⬜⬛\nDark squares: row 1: 1; row 2: 2; row 3: 1; row 4: 1; row 5: 5.",
+      "g": "x",
+      "e": {
+       "b": "counts-without-distance",
+       "y": "checks-one-direction",
+       "z": "mirror-only"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "⬛⬜⬜⬜⬜\n⬜⬜⬜⬛⬛\n⬜⬜⬜⬜⬜\n⬜⬛⬜⬜⬜\n⬜⬜⬜⬜⬜\nDark squares: row 1: 1; row 2: 4, 5; row 4: 2.",
+      "g": "y",
+      "e": {
+       "b": "counts-without-distance",
+       "x": "checks-one-direction",
+       "z": "mirror-only"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "⬜⬜⬜⬜⬜\n⬛⬛⬜⬜⬜\n⬜⬜⬜⬜⬜\n⬜⬜⬛⬜⬛\n⬜⬜⬜⬛⬜\nDark squares: row 2: 1, 2; row 4: 3, 5; row 5: 4.",
+      "g": "y",
+      "e": {
+       "b": "counts-without-distance",
+       "x": "checks-one-direction",
+       "z": "mirror-only"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "⬛⬛⬛⬛⬜\n⬜⬜⬜⬜⬜\n⬜⬜⬜⬜⬛\n⬜⬜⬜⬜⬜\n⬜⬜⬜⬜⬜\nDark squares: row 1: 1, 2, 3, 4; row 3: 5.",
+      "g": "y",
+      "e": {
+       "b": "counts-without-distance",
+       "x": "checks-one-direction",
+       "z": "mirror-only"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "⬜⬜⬜⬜⬜\n⬜⬜⬛⬜⬜\n⬜⬜⬜⬛⬛\n⬜⬜⬜⬜⬛\n⬜⬜⬜⬜⬜\nDark squares: row 2: 3; row 3: 4, 5; row 4: 5.",
+      "g": "x",
+      "e": {
+       "b": "counts-without-distance",
+       "y": "checks-one-direction",
+       "z": "mirror-only"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "⬜⬛⬜⬛⬜\n⬜⬜⬜⬜⬜\n⬛⬜⬜⬜⬜\n⬜⬜⬛⬜⬛\n⬜⬜⬜⬜⬜\nDark squares: row 1: 2, 4; row 3: 1; row 4: 3, 5.",
+      "g": "y",
+      "e": {
+       "b": "counts-without-distance",
+       "x": "checks-one-direction",
+       "z": "mirror-only"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "⬜⬜⬜⬜⬜\n⬜⬜⬜⬜⬜\n⬜⬜⬛⬜⬜\n⬜⬛⬜⬜⬜\n⬜⬜⬜⬛⬜\nDark squares: row 3: 3; row 4: 2; row 5: 4.",
+      "g": "y",
+      "e": {
+       "b": "counts-without-distance",
+       "x": "checks-one-direction",
+       "z": "mirror-only"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "⬜⬜⬜⬜⬛\n⬜⬜⬛⬜⬜\n⬜⬜⬜⬛⬜\n⬜⬜⬜⬛⬜\n⬜⬛⬜⬜⬜\nDark squares: row 1: 5; row 2: 3; row 3: 4; row 4: 4; row 5: 2.",
+      "g": "x",
+      "e": {
+       "b": "counts-without-distance",
+       "y": "checks-one-direction",
+       "z": "mirror-only"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "⬜⬜⬜⬛⬜\n⬜⬜⬜⬛⬜\n⬜⬜⬜⬜⬜\n⬜⬜⬜⬛⬜\n⬛⬛⬜⬜⬜\nDark squares: row 1: 4; row 2: 4; row 4: 4; row 5: 1, 2.",
+      "g": "y",
+      "e": {
+       "b": "counts-without-distance",
+       "x": "checks-one-direction",
+       "z": "mirror-only"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "⬜⬜⬜⬜⬛\n⬜⬜⬜⬜⬜\n⬜⬜⬛⬜⬜\n⬜⬜⬜⬜⬜\n⬜⬜⬛⬜⬜\nDark squares: row 1: 5; row 3: 3; row 5: 3.",
+      "g": "x",
+      "e": {
+       "b": "counts-without-distance",
+       "y": "checks-one-direction",
+       "z": "mirror-only"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "⬛⬜⬜⬜⬜\n⬜⬜⬜⬜⬜\n⬜⬛⬜⬜⬜\n⬜⬜⬜⬜⬜\n⬜⬜⬜⬛⬜\nDark squares: row 1: 1; row 3: 2; row 5: 4.",
+      "g": "x",
+      "e": {
+       "b": "counts-without-distance",
+       "y": "checks-one-direction",
+       "z": "mirror-only"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "⬛⬜⬜⬛⬜\n⬜⬜⬜⬜⬜\n⬜⬜⬛⬜⬜\n⬜⬜⬜⬜⬜\n⬜⬛⬜⬜⬛\nDark squares: row 1: 1, 4; row 3: 3; row 5: 2, 5.",
+      "g": "b",
+      "e": {
+       "x": "mirror-only",
+       "y": "mirror-only",
+       "z": "mirror-only"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "⬜⬜⬜⬜⬜\n⬛⬜⬜⬜⬜\n⬜⬜⬜⬛⬜\n⬜⬜⬜⬛⬜\n⬜⬜⬜⬜⬜\nDark squares: row 2: 1; row 3: 4; row 4: 4.",
+      "g": "b",
+      "e": {
+       "x": "mirror-only",
+       "y": "mirror-only",
+       "z": "mirror-only"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "⬜⬜⬜⬛⬜\n⬜⬜⬜⬜⬜\n⬜⬜⬜⬜⬜\n⬛⬜⬜⬛⬜\n⬜⬜⬜⬜⬜\nDark squares: row 1: 4; row 4: 1, 4.",
+      "g": "b",
+      "e": {
+       "x": "mirror-only",
+       "y": "mirror-only",
+       "z": "mirror-only"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "⬜⬛⬜⬜⬜\n⬜⬜⬜⬛⬜\n⬜⬜⬜⬜⬜\n⬜⬛⬛⬛⬜\n⬜⬜⬜⬜⬜\nDark squares: row 1: 2; row 2: 4; row 4: 2, 3, 4.",
+      "g": "b",
+      "e": {
+       "x": "mirror-only",
+       "y": "mirror-only",
+       "z": "mirror-only"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "⬜⬜⬜⬜⬜\n⬜⬛⬛⬜⬜\n⬜⬜⬜⬜⬛\n⬜⬜⬜⬜⬜\n⬜⬛⬜⬜⬜\nDark squares: row 2: 2, 3; row 3: 5; row 5: 2.",
+      "g": "b",
+      "e": {
+       "x": "mirror-only",
+       "y": "mirror-only",
+       "z": "mirror-only"
+      },
+      "w": "w37"
+     },
+     {
+      "t": "⬛⬜⬜⬜⬜\n⬜⬜⬜⬜⬜\n⬜⬜⬜⬜⬜\n⬜⬜⬛⬜⬛\n⬜⬜⬜⬜⬜\nDark squares: row 1: 1; row 4: 3, 5.",
+      "g": "b",
+      "e": {
+       "x": "mirror-only",
+       "y": "mirror-only",
+       "z": "mirror-only"
+      },
+      "w": "w38"
+     },
+     {
+      "t": "⬜⬜⬜⬜⬜\n⬜⬛⬜⬜⬜\n⬜⬜⬛⬛⬜\n⬜⬜⬛⬜⬜\n⬜⬜⬜⬜⬜\nDark squares: row 2: 2; row 3: 3, 4; row 4: 3.",
+      "g": "b",
+      "e": {
+       "x": "mirror-only",
+       "y": "mirror-only",
+       "z": "mirror-only"
+      },
+      "w": "w39"
+     },
+     {
+      "t": "⬜⬜⬜⬜⬛\n⬛⬜⬜⬜⬜\n⬜⬜⬛⬜⬜\n⬛⬜⬜⬜⬜\n⬜⬜⬜⬜⬛\nDark squares: row 1: 5; row 2: 1; row 3: 3; row 4: 1; row 5: 5.",
+      "g": "b",
+      "e": {
+       "x": "mirror-only",
+       "y": "mirror-only",
+       "z": "mirror-only"
+      },
+      "w": "w40"
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-square-levels-it",
+   "can": "seesaw",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "seesaw",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A seesaw of nine squares; square 5 is the middle.\n⬜⬜⬛⬜⬜⬜⬜⬛⬜\nDark: 3, 8",
+      "a": "square 4",
+      "no": {
+       "square 7": "mirror-only",
+       "square 5": "counts-without-distance"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A seesaw of nine squares; square 5 is the middle.\n⬛⬜⬜⬜⬜⬛⬜⬜⬜\nDark: 1, 6",
+      "a": "square 8",
+      "no": {
+       "square 4": "mirror-only",
+       "square 9": "mirror-only"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A seesaw of nine squares; square 5 is the middle.\n⬜⬛⬜⬜⬜⬛⬜⬜⬜\nDark: 2, 6",
+      "a": "square 7",
+      "no": {
+       "square 4": "mirror-only",
+       "square 5": "counts-without-distance"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A seesaw of nine squares; square 5 is the middle.\n⬜⬜⬜⬜⬜⬛⬛⬜⬜\nDark: 6, 7",
+      "a": "square 2",
+      "no": {
+       "square 4": "mirror-only",
+       "square 3": "mirror-only"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A seesaw of nine squares; square 5 is the middle.\n⬛⬜⬜⬛⬜⬜⬛⬜⬜\nDark: 1, 4, 7",
+      "a": "square 8",
+      "no": {
+       "square 3": "mirror-only",
+       "square 9": "mirror-only"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A seesaw of nine squares; square 5 is the middle.\n⬜⬜⬜⬛⬜⬛⬛⬜⬜\nDark: 4, 6, 7",
+      "a": "square 3",
+      "no": {
+       "square 2": "counts-without-distance",
+       "square 1": "counts-without-distance"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A seesaw of nine squares; square 5 is the middle.\n⬜⬛⬜⬜⬜⬜⬛⬛⬜\nDark: 2, 7, 8",
+      "a": "square 3",
+      "no": {
+       "square 4": "counts-without-distance",
+       "square 5": "counts-without-distance"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A seesaw of nine squares; square 5 is the middle.\n⬜⬜⬛⬜⬜⬛⬜⬜⬛\nDark: 3, 6, 9",
+      "a": "square 2",
+      "no": {
+       "square 1": "mirror-only",
+       "square 7": "mirror-only"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A seesaw of nine squares; square 5 is the middle.\n⬜⬛⬜⬛⬜⬜⬜⬜⬜\nDark: 2, 4",
+      "a": "square 9",
+      "no": {
+       "square 8": "mirror-only",
+       "square 6": "mirror-only"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A seesaw of nine squares; square 5 is the middle.\n⬜⬜⬜⬛⬜⬜⬛⬛⬜\nDark: 4, 7, 8",
+      "a": "square 1",
+      "no": {
+       "square 6": "mirror-only",
+       "square 2": "mirror-only"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A seesaw of nine squares; square 5 is the middle.\n⬜⬜⬛⬛⬜⬛⬜⬜⬜\nDark: 3, 4, 6",
+      "a": "square 7",
+      "no": {
+       "square 5": "counts-without-distance",
+       "square 8": "counts-without-distance"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A seesaw of nine squares; square 5 is the middle.\n⬛⬜⬜⬛⬜⬛⬜⬜⬜\nDark: 1, 4, 6",
+      "a": "square 9",
+      "no": {
+       "square 8": "counts-without-distance",
+       "square 7": "counts-without-distance"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A seesaw of nine squares; square 5 is the middle.\n⬛⬜⬜⬜⬜⬜⬛⬛⬜\nDark: 1, 7, 8",
+      "a": "square 4",
+      "no": {
+       "square 9": "mirror-only",
+       "square 5": "counts-without-distance"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A seesaw of nine squares; square 5 is the middle.\n⬜⬜⬛⬜⬜⬛⬛⬜⬜\nDark: 3, 6, 7",
+      "a": "square 4",
+      "no": {
+       "square 2": "counts-without-distance",
+       "square 5": "counts-without-distance"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A seesaw of nine squares; square 5 is the middle.\n⬛⬜⬜⬜⬜⬜⬜⬛⬜\nDark: 1, 8",
+      "a": "square 6",
+      "no": {
+       "square 2": "mirror-only",
+       "square 5": "counts-without-distance"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A poster warns of falling rocks. All dark forms crowd in the upper right corner.",
+      "a": "Is it meant to tip?",
+      "no": {
+       "How many forms are there?": "counts-without-distance",
+       "Where is the mirror line?": "mirror-only"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "By the sum a layout is level. Four of five viewers say that it leans to the left.",
+      "a": "the viewers",
+      "no": {
+       "the sum, as it is exact": "model-is-truth",
+       "the one viewer who agrees": "model-is-truth"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Left: one large dark block near the middle. Right: one small dark block at the edge.",
+      "a": "yes: less, but farther out",
+      "no": {
+       "no: the halves are not alike": "mirror-only",
+       "no: large always wins": "counts-without-distance"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Left and right are level. All the dark parts are in the lowest third.",
+      "a": "above against below",
+      "no": {
+       "left against right": "checks-one-direction",
+       "the number of colors": "model-is-truth"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Eight equal petals stand around a center, all equally far away, with equal angles.",
+      "a": "Each petal has a partner opposite.",
+      "no": {
+       "Eight is a large number.": "counts-without-distance",
+       "All petals have the same color.": "model-is-truth"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Seven of eight equal petals are left; the top one fell off.",
+      "a": "down",
+      "no": {
+       "up": "counts-without-distance",
+       "not at all": "checks-one-direction"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A page tips to the right. You may change one thing and must not remove any words.",
+      "a": "move the photo toward the left",
+      "no": {
+       "move the photo to the right edge": "counts-without-distance",
+       "turn the photo upside down": "checks-one-direction"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“Mirror pages are calm, uneven ones are exciting. That is proven.”",
+      "a": "show both kinds, ask for one word each",
+      "no": {
+       "work out the sums of both kinds": "model-is-truth",
+       "look for the line of the mirror": "mirror-only"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "An invitation for a quiet evening; a flyer for a dance battle.",
+      "a": "No, each has its own purpose.",
+      "no": {
+       "Yes, level is always better.": "level-is-always-best",
+       "Yes, or nobody can read it.": "level-is-always-best"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Two dark squares stand on the left, two on the right. It still tips.",
+      "a": "Their distances differ.",
+      "no": {
+       "It cannot; two equals two.": "counts-without-distance",
+       "Their number is even.": "counts-without-distance"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A page is level, and nobody finds the date.",
+      "a": "an order of importance",
+      "no": {
+       "two sides with equal sums": "model-is-truth",
+       "a place for the middle": "checks-one-direction"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Lin turns a layout upside down, looks at it, and only then judges.",
+      "a": "You see forms before words.",
+      "no": {
+       "The sums become larger.": "counts-without-distance",
+       "Level pages look level only then.": "level-is-always-best"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A photo stands in the exact middle of a page, with nothing else. Its left half is dark, its right half is white.",
+      "a": "no, the left side counts more",
+      "no": {
+       "yes, for the photo is in the middle": "mirror-only",
+       "yes, for one thing cannot tip": "counts-without-distance"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You level a page by adding a gray star that means nothing.",
+      "a": "Could I move something instead?",
+      "no": {
+       "Is the star exactly a mirror?": "mirror-only",
+       "Is the sum now exact enough?": "model-is-truth"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A page of a story about a storm tips strongly. The next page, after the storm, is level.",
+      "a": "It tells the calm after the storm.",
+      "no": {
+       "It corrects the fault of the first.": "level-is-always-best",
+       "It hides that something is missing.": "model-is-truth"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Someone moves a dark square from 7 to 9 on the seesaw with the middle at 5.",
+      "a": "twice as much",
+      "no": {
+       "just as much": "counts-without-distance",
+       "three times as much": "counts-without-distance"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "move-the-frame",
+   "can": "frame",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a photo with one dark thing at the side"
+     },
+     {
+      "p": "a newspaper page with one picture"
+     },
+     {
+      "p": "five buttons or stones laid on paper"
+     }
+    ]
+   },
+   "materials": "two L-shaped strips of paper as a frame, pencil",
+   "setup": "picture: {p}",
+   "ask": "lay the two strips so that they form a window | slide the window until the picture seems level from left to right; mark the place | now up and down | turn everything upside down: do you still agree with your marks? | now slide it until it tips strongly: which story would fit this? | let somebody else find their level place without seeing your marks | compare: how far apart are you?",
+   "watch": [
+    {
+     "see": "your marks differ from another person’s",
+     "means": "visual weight is judged, not measured",
+     "next": "talk about what each of you counted as heavy"
+    },
+    {
+     "see": "you always put the thing in the middle",
+     "means": "that is one way",
+     "next": "try with the thing at the side and something small far out on the other"
+    },
+    {
+     "see": "upside down it tips",
+     "means": "the meaning of the picture had helped before",
+     "next": "say what you had read into it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "level-by-turns",
+   "can": "turns",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "five by five"
+     },
+     {
+      "n": "seven by seven"
+     },
+     {
+      "n": "seven by seven, and no two pieces may be mirror partners"
+     }
+    ]
+   },
+   "materials": "squared paper, ten equal small pieces such as beans or coins",
+   "setup": "field: {n}",
+   "ask": "draw the field and mark the middle row and the middle column | put down one piece anywhere but in the middle | the next move must bring the sums closer: count steps left and right, above and below | go on by turns, alone or with a partner, until both pairs of sums are equal | write down how many pieces you needed | can you do it with three pieces, none on a middle line? | now level it without any mirror image",
+   "watch": [
+    {
+     "see": "left and right are equal, but it tips down",
+     "means": "only one direction was checked",
+     "next": "count above and below as well"
+    },
+    {
+     "see": "every piece is put opposite the last",
+     "means": "that always works",
+     "next": "try one piece against two smaller distances"
+    },
+    {
+     "see": "three pieces seem impossible",
+     "means": "they are possible",
+     "next": "one piece two steps out can level two that are one step out"
+    }
+   ],
+   "safety": "keep small pieces away from very small children and pets"
+  }
+ ],
+ "left_out": {
+  "mirror pictures": "the pages on symmetry",
+  "which half tips": "visual-weight-distribution",
+  "red is heavier than blue": "studies and guides differ; not scored",
+  "low is heavier than high": "disputed; not scored"
+ },
+ "sources": [
+  "the lever rule, computed by script; a model and not a law of seeing",
+  "https://en.wikipedia.org/wiki/Composition_(visual_arts) (opened for an earlier batch)"
+ ],
+ "lines": {
+  "tip": "Row 3 and column 3 are the middle lines. Each dark square counts its steps from the line. Does the page tip?",
+  "tip.b": "Both pairs of sums are equal.",
+  "tip.x": "Left and right differ, above and below are equal.",
+  "tip.y": "Above and below differ, left and right are equal.",
+  "tip.z": "Both pairs of sums differ.",
+  "tip.w1": "Left 3, right 1. Above 0, below 4.",
+  "tip.w2": "Left 4, right 2. Above 7, below 0.",
+  "tip.w3": "Left 5, right 2. Above 1, below 4.",
+  "tip.w4": "Left 2, right 0. Above 4, below 1.",
+  "tip.w5": "Left 1, right 4. Above 3, below 0.",
+  "tip.w6": "Left 4, right 0. Above 3, below 1.",
+  "tip.w7": "Left 1, right 5. Above 5, below 0.",
+  "tip.w8": "Left 0, right 2. Above 2, below 4.",
+  "tip.w9": "Left 5, right 0. Above 2, below 5.",
+  "tip.w10": "Left 4, right 2. Above 2, below 2.",
+  "tip.w11": "Left 1, right 3. Above 3, below 3.",
+  "tip.w12": "Left 1, right 4. Above 6, below 2.",
+  "tip.w13": "Left 2, right 2. Above 1, below 4.",
+  "tip.w14": "Left 5, right 1. Above 1, below 1.",
+  "tip.w15": "Left 2, right 2. Above 0, below 5.",
+  "tip.w16": "Left 3, right 3. Above 2, below 2.",
+  "tip.w17": "Left 4, right 2. Above 3, below 3.",
+  "tip.w18": "Left 2, right 2. Above 3, below 0.",
+  "tip.w19": "Left 4, right 0. Above 1, below 1.",
+  "tip.w20": "Left 2, right 2. Above 1, below 1.",
+  "tip.w21": "Left 3, right 3. Above 0, below 5.",
+  "tip.w22": "Left 7, right 2. Above 3, below 3.",
+  "tip.w23": "Left 3, right 3. Above 4, below 1.",
+  "tip.w24": "Left 3, right 3. Above 2, below 4.",
+  "tip.w25": "Left 3, right 3. Above 8, below 0.",
+  "tip.w26": "Left 0, right 5. Above 1, below 1.",
+  "tip.w27": "Left 3, right 3. Above 4, below 2.",
+  "tip.w28": "Left 1, right 1. Above 0, below 3.",
+  "tip.w29": "Left 1, right 4. Above 3, below 3.",
+  "tip.w30": "Left 3, right 3. Above 3, below 5.",
+  "tip.w31": "Left 0, right 2. Above 2, below 2.",
+  "tip.w32": "Left 3, right 1. Above 2, below 2.",
+  "tip.w33": "Left 3, right 3. Above 4, below 4.",
+  "tip.w34": "Left 2, right 2. Above 1, below 1.",
+  "tip.w35": "Left 2, right 2. Above 2, below 2.",
+  "tip.w36": "Left 2, right 2. Above 3, below 3.",
+  "tip.w37": "Left 2, right 2. Above 2, below 2.",
+  "tip.w38": "Left 2, right 2. Above 2, below 2.",
+  "tip.w39": "Left 1, right 1. Above 1, below 1.",
+  "tip.w40": "Left 4, right 4. Above 3, below 3.",
+  "seesaw.i1": "Where must one more dark square go to make it level?",
+  "seesaw.i1.why": "Left 2, right 3. The left lacks 1, so go 1 step from the middle: square 4.",
+  "seesaw.i2": "You may darken one more square. Which one levels it?",
+  "seesaw.i2.why": "Left 4, right 1. The right lacks 3, so go 3 steps from the middle: square 8.",
+  "seesaw.i3": "Which square brings both sums together?",
+  "seesaw.i3.why": "Left 3, right 1. The right lacks 2, so go 2 steps from the middle: square 7.",
+  "seesaw.i4": "Where must one more dark square go to make it level?",
+  "seesaw.i4.why": "Left 0, right 3. The left lacks 3, so go 3 steps from the middle: square 2.",
+  "seesaw.i5": "You may darken one more square. Which one levels it?",
+  "seesaw.i5.why": "Left 5, right 2. The right lacks 3, so go 3 steps from the middle: square 8.",
+  "seesaw.i6": "Which square brings both sums together?",
+  "seesaw.i6.why": "Left 1, right 3. The left lacks 2, so go 2 steps from the middle: square 3.",
+  "seesaw.i7": "Where must one more dark square go to make it level?",
+  "seesaw.i7.why": "Left 3, right 5. The left lacks 2, so go 2 steps from the middle: square 3.",
+  "seesaw.i8": "You may darken one more square. Which one levels it?",
+  "seesaw.i8.why": "Left 2, right 5. The left lacks 3, so go 3 steps from the middle: square 2.",
+  "seesaw.i9": "Which square brings both sums together?",
+  "seesaw.i9.why": "Left 4, right 0. The right lacks 4, so go 4 steps from the middle: square 9.",
+  "seesaw.i10": "Where must one more dark square go to make it level?",
+  "seesaw.i10.why": "Left 1, right 5. The left lacks 4, so go 4 steps from the middle: square 1.",
+  "seesaw.i11": "You may darken one more square. Which one levels it?",
+  "seesaw.i11.why": "Left 3, right 1. The right lacks 2, so go 2 steps from the middle: square 7.",
+  "seesaw.i12": "Which square brings both sums together?",
+  "seesaw.i12.why": "Left 5, right 1. The right lacks 4, so go 4 steps from the middle: square 9.",
+  "seesaw.i13": "Where must one more dark square go to make it level?",
+  "seesaw.i13.why": "Left 4, right 5. The left lacks 1, so go 1 step from the middle: square 4.",
+  "seesaw.i14": "You may darken one more square. Which one levels it?",
+  "seesaw.i14.why": "Left 2, right 3. The left lacks 1, so go 1 step from the middle: square 4.",
+  "seesaw.i15": "Which square brings both sums together?",
+  "seesaw.i15.why": "Left 4, right 3. The right lacks 1, so go 1 step from the middle: square 6.",
+  "seesaw.i16": "A friend says: “It tips. Mend it.” What do you ask first?",
+  "seesaw.i16.why": "A page about falling may well look as if it falls. The purpose decides whether tipping is a fault.",
+  "seesaw.i17": "What do you trust more?",
+  "seesaw.i17.why": "The sum is a simple model. It leaves out detail, tone and meaning, and the page is made for viewers.",
+  "seesaw.i18": "Can this be level?",
+  "seesaw.i18.why": "On a seesaw a light person can lift a heavy one by sitting farther out.",
+  "seesaw.i19": "What has not been checked?",
+  "seesaw.i19.why": "A page has two directions. Turn it by a quarter and do the same check again.",
+  "seesaw.i20": "How do you know it is level without a sum?",
+  "seesaw.i20.why": "Partners on opposite sides, equally far out, cancel each other in every direction.",
+  "seesaw.i21": "Which way does the flower tip now?",
+  "seesaw.i21.why": "The lowest petal has lost its partner. All other pairs still cancel out.",
+  "seesaw.i22": "Which change can level it?",
+  "seesaw.i22.why": "Shifting weight changes the distances. At the right edge it would count even more.",
+  "seesaw.i23": "How would you test it?",
+  "seesaw.i23.why": "It is a claim about what viewers feel. A sum tells nothing about feelings.",
+  "seesaw.i24": "Must both be level?",
+  "seesaw.i24.why": "Balance is a tool. Decide what the page should tell, then choose.",
+  "seesaw.i25": "How can this be?",
+  "seesaw.i25.why": "For example 1 and 2 against 6 and 7: on the left 4 + 3 steps, on the right 1 + 2.",
+  "seesaw.i26": "What does balance not provide?",
+  "seesaw.i26.why": "Balance spreads weight. Which line comes first is another question.",
+  "seesaw.i27": "Why may this help?",
+  "seesaw.i27.why": "Upside down you read less. So you notice where the dark parts gather.",
+  "seesaw.i28": "Are left and right level by the sums?",
+  "seesaw.i28.why": "The frame is in the middle, but only its left half is dark. So all the dark weight lies on the left.",
+  "seesaw.i29": "Which question should you ask?",
+  "seesaw.i29.why": "A thing without a job gives readers one more thing to look at. Moving costs nothing.",
+  "seesaw.i30": "What does the change do?",
+  "seesaw.i30.why": "Level looks calmer when tipping came before. Both pages serve the story.",
+  "seesaw.i31": "How much more does it count now?",
+  "seesaw.i31.why": "Its distance grows from 2 steps to 4."
+ }
+}

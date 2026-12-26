@@ -84,7 +84,7 @@
   }
  },
  "lines": {
-  "whose": "In which printed “Cinderella” does this stand?",
+  "whose": "In which printed “Cinderella” does this stand? Tap one. Then tap the check mark.",
   "whose.p": "It is his: the godmother, the glass, the court.",
   "whose.g": "It is theirs: the tree on the grave, the pigeons, the gold.",
   "whose.b": "The two tales share the plot.",
@@ -118,7 +118,7 @@
   "whose.w28": "The slipper is the heart of the plot.",
   "whose.w29": "The test is shared.",
   "whose.w30": "In 1697 it was a pumpkin, in 1812 it just stands there.",
-  "prove": "You have only Perrault’s book of 1697 in front of you. What about this statement?",
+  "prove": "You have only Perrault’s book of 1697 in front of you. What about this statement? Tap one. Then tap the check mark.",
   "prove.y": "You can put your finger on the page.",
   "prove.n": "The page says the opposite.",
   "prove.o": "The book says nothing about it.",

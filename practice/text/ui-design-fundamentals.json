@@ -1,0 +1,154 @@
+{
+ "title": "Screens that answer",
+ "intro": "You are learning how a screen shows its states and answers you. You also check a layout against hard cases.",
+ "errors": {
+  "mixes-up-two-states": {
+   "means": "You may be taking one state for another.",
+   "next": "Ask: can the person act now, or has the machine to finish?"
+  },
+  "draws-the-best-case-only": {
+   "means": "You may be planning for short names, fast lines and good eyes only.",
+   "next": "Ask: what happens with the longest name?"
+  },
+  "forgets-the-answer": {
+   "means": "You may be leaving the user without a sign that something happened.",
+   "next": "Ask: how would you know, with your eyes on this screen only?"
+  },
+  "takes-pretty-for-usable": {
+   "means": "You may be going by the look.",
+   "next": "Ask: what did the person want to get done?"
+  },
+  "slips-in-the-sum": {
+   "means": "You may have added wrongly or forgotten the gaps.",
+   "next": "Write widths and gaps in one row."
+  }
+ },
+ "tasks": {
+  "which-state-is-it": {
+   "title": "Which state is it?",
+   "about": "This checks that you can tell which state of a button a user has met."
+  },
+  "find-the-weak-spot": {
+   "title": "Find the weak spot",
+   "about": "This checks that you can find the weak spot of a small screen."
+  },
+  "one-button-six-times": {
+   "title": "One button, six times",
+   "materials": "paper, pencil, scissors with round tips",
+   "setup": "Button: {x}",
+   "say": "Draw the button six times: at rest, chosen by the keyboard, pressed, working, not available and after an error. Use no color; change the frame, the words, a sign or the thickness. Under each, write what a screen reader should say. Cut the six apart and mix them. Can a partner, or you tomorrow, name each state? Redraw the two that were mixed up.",
+   "watch": [
+    {
+     "see": "If two drawings look nearly the same.",
+     "means": "This is often “at rest” and “not available”.",
+     "next": "Write into the pale one what is missing."
+    },
+    {
+     "see": "If “working” has no end.",
+     "means": "The user could wait forever.",
+     "next": "Add how far it is, or what comes next."
+    },
+    {
+     "see": "If your error says only “Error”.",
+     "means": "The maker knows more than the user.",
+     "next": "Write what went wrong and what to do."
+    },
+    {
+     "see": "If someone names all six.",
+     "means": "Your signs work without color.",
+     "next": "Try it at the smallest size you would use."
+    }
+   ]
+  },
+  "three-screens-and-a-very-long-name": {
+   "title": "Three screens, one hard case",
+   "materials": "pencil and paper",
+   "setup": "Task: {t}\nHard case: {h}",
+   "say": "Write the steps of the task as short lines before you draw. Draw three screens, each about as large as a phone. Point at a spot, say what happens and draw an arrow to the next screen. Now put the hard case into your screens as it is. Change the layout until it bears both the hard case and the easy one. Mark where the user gets an answer.",
+   "watch": [
+    {
+     "see": "If you began with colors and frames.",
+     "means": "Drawing can be more fun than listing steps.",
+     "next": "Say the task in four short lines."
+    },
+    {
+     "see": "If the hard case spoils only one screen.",
+     "means": "That is the spot to mend.",
+     "next": "Let the box grow, or break the line."
+    },
+    {
+     "see": "If a screen has no way on or back.",
+     "means": "This is easy to miss on paper.",
+     "next": "Point with a finger and ask where you would press now."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "state": "Which state of a button does this person meet? Tap one. Then tap the check mark.",
+  "state.r": "The button could be used, and nobody has reached it yet.",
+  "state.f": "The button is chosen but not yet pressed; it has the focus.",
+  "state.w": "The press has arrived, and the machine is still busy with it.",
+  "state.n": "The button cannot be used yet, and it should say why.",
+  "weak.i1": "Do they fit side by side? Tap one. Then tap the check mark.",
+  "weak.i1.why": "3 × 90 = 270. There are two gaps: 2 × 15 = 30. Together 300.",
+  "weak.i2": "Do they fit side by side? Tap one. Then tap the check mark.",
+  "weak.i2.why": "3 × 100 = 300, and two gaps of 20 make 40. 340 is too wide.",
+  "weak.i3": "How much room is left? Tap one. Then tap the check mark.",
+  "weak.i3.why": "4 × 70 = 280, three gaps make 30, together 310.",
+  "weak.i4": "What will go wrong with this row? Tap one. Then tap the check mark.",
+  "weak.i4.why": "Maximiliane has 11 letters, and 11 − 8 = 3. Try the longest real name, not only the handy ones.",
+  "weak.i5": "What does the page need after the press? Tap one. Then tap the check mark.",
+  "weak.i5.why": "It is too fast for a progress bar, but without any change nobody knows that it worked.",
+  "weak.i6": "What should the screen show meanwhile? Tap one. Then tap the check mark.",
+  "weak.i6.why": "After about 10 seconds people drift off, by Nielsen’s limits. They want to know how long it will last.",
+  "weak.i7": "Why do some people order twice? Tap one. Then tap the check mark.",
+  "weak.i7.why": "No answer looks the same as no press. The button should change at once.",
+  "weak.i8": "Who is shut out? Tap one. Then tap the check mark.",
+  "weak.i8.why": "Without the frame they cannot see where they are. The frame can be redrawn; it must not vanish.",
+  "weak.i9": "What is the fault? Tap one. Then tap the check mark.",
+  "weak.i9.why": "Color alone does not reach everyone. A word such as “Year missing” does.",
+  "weak.i10": "Which sentence belongs beside the pale button? Tap one. Then tap the check mark.",
+  "weak.i10.why": "It says what to do. The others leave the user searching.",
+  "weak.i11": "What would you trust more? Tap one. Then tap the check mark.",
+  "weak.i11.why": "A pleasing look makes people forgive. What they did shows how it works.",
+  "weak.i12": "What did the study show? Tap one. Then tap the check mark.",
+  "weak.i12.why": "The ratings followed the looks more closely than the real ease of use.",
+  "weak.i13": "Where do you start? Tap one. Then tap the check mark.",
+  "weak.i13.why": "Ask, find, agree, fetch, bring back: the screens follow from the steps.",
+  "weak.i14": "Which screen is missing? Tap one. Then tap the check mark.",
+  "weak.i14.why": "After an action the user wants an answer, and to know what comes next.",
+  "weak.i15": "What is forgotten in this drawing? Tap one. Then tap the check mark.",
+  "weak.i15.why": "On the first day the list is empty. A blank page looks broken; a line such as “No messages yet” helps.",
+  "weak.i16": "What happens to the page? Tap one. Then tap the check mark.",
+  "weak.i16.why": "Twice as wide, so half as many. A good layout lets the box grow downward.",
+  "weak.i17": "Where do you put “Delete my page”? Tap one. Then tap the check mark.",
+  "weak.i17.why": "A step with great harm should not lie where the finger goes by habit.",
+  "weak.i18": "What will a screen reader say? Tap one. Then tap the check mark.",
+  "weak.i18.why": "It reads the name that was written in. So write “Next page” there.",
+  "weak.i19": "Which order should Tab follow? Tap one. Then tap the check mark.",
+  "weak.i19.why": "People expect the order in which they read.",
+  "weak.i20": "What is odd about this pair? Tap one. Then tap the check mark.",
+  "weak.i20.why": "“Leave” and “Stay” would say what they do by themselves.",
+  "weak.i21": "What does the maker want, and what should you do? Tap one. Then tap the check mark.",
+  "weak.i21.why": "Hiding the choice they do not like is a known trick, called visual interference.",
+  "weak.i22": "Which test finds the fault? Tap one. Then tap the check mark.",
+  "weak.i22.why": "Test where and how others will use it.",
+  "weak.i23": "How far must the thumb travel? Tap one. Then tap the check mark.",
+  "weak.i23.why": "A button that jumps breaks the rhythm, and on page 10 people press the wrong spot.",
+  "weak.i24": "Which of these is feedback? Tap one. Then tap the check mark.",
+  "weak.i24.why": "Feedback comes after the action and says that it has worked.",
+  "weak.i25": "What is the problem for this user? Tap one. Then tap the check mark.",
+  "weak.i25.why": "Two voices speak at once. Let people start the sound themselves.",
+  "weak.i26": "What did the maker forget? Tap one. Then tap the check mark.",
+  "weak.i26.why": "An answer that cannot be read in time is no answer.",
+  "weak.i27": "Which claim is wrong? Tap one. Then tap the check mark.",
+  "weak.i27.why": "Its task is done. Looks may be improved, as long as the hours stay easy to find.",
+  "weak.i28": "What is the least that has to change? Tap one. Then tap the check mark.",
+  "weak.i28.why": "A visible answer within about a tenth of a second feels immediate.",
+  "weak.i29": "How many drawings does the team owe? Tap one. Then tap the check mark.",
+  "weak.i29.why": "5 states × 2 versions = 10. If a rule covers them, nobody has to draw each one afresh.",
+  "weak.i30": "What makes this message useful? Tap one. Then tap the check mark.",
+  "weak.i30.why": "Politeness is fine, but the user needs the cause and the next step."
+ }
+}

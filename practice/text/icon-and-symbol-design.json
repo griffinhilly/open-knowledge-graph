@@ -1,0 +1,154 @@
+{
+ "title": "Icons and symbols",
+ "intro": "You are learning how small drawings stand for things and actions. You judge them at small size and by other people’s eyes.",
+ "errors": {
+  "adds-more-detail": {
+   "means": "You may be mending an unclear icon with more lines.",
+   "next": "Ask: what is left at the size of a pea?"
+  },
+  "trusts-own-eye": {
+   "means": "You may be thinking that others see what you, the maker, see.",
+   "next": "Ask: who has seen it without the word?"
+  },
+  "mixes-up-two-faults": {
+   "means": "You may be taking one fault for another.",
+   "next": "Ask: is it unclear alone, or only beside its neighbor?"
+  },
+  "forgets-the-other-reader": {
+   "means": "You may be leaving out people who do not see it, or see it otherwise.",
+   "next": "Ask: what does the program say aloud?"
+  },
+  "slips-with-the-scale": {
+   "means": "You may be taking away instead of dividing.",
+   "next": "Ask: how many times smaller is it?"
+  }
+ },
+ "tasks": {
+  "what-is-wrong-with-it": {
+   "title": "What is wrong with it?",
+   "about": "This checks that you can name what is wrong with an icon."
+  },
+  "small-size-and-other-eyes": {
+   "title": "Small sizes, other eyes",
+   "about": "This checks that you can decide with numbers, small text pictures and test notes."
+  },
+  "four-icons-one-family": {
+   "title": "Four icons, one family",
+   "materials": "pencil and paper",
+   "setup": "A set for {x}: {f}",
+   "say": "First write the rules of the set. Choose a line thickness, round or sharp corners, open or filled. Say how much of the square you use. Draw four squares, each two fingers wide, with one icon in each. Draw them again as small as a fingernail and take away what runs together. Which two could be mixed up? Change one. Write the word for each and the name a screen reader should say. Show the small ones without words to a partner, or look again tomorrow. Ask only: what do you think this does?",
+   "watch": [
+    {
+     "see": "If one cannot be guessed.",
+     "means": "Some jobs cannot be shown; “ask for advice” is one.",
+     "next": "Take something linked with it, and keep the word."
+    },
+    {
+     "see": "If you explain while your partner guesses.",
+     "means": "It is hard to wait.",
+     "next": "Say nothing, and write down the first word."
+    },
+    {
+     "see": "If the small ones are gray spots.",
+     "means": "The lines are too thin or too many.",
+     "next": "Halve the number of lines."
+    },
+    {
+     "see": "If they look as if four people had drawn them.",
+     "means": "The rules were not kept.",
+     "next": "Find the rule that is broken most often."
+    }
+   ]
+  },
+  "twenty-five-squares": {
+   "title": "Twenty-five squares",
+   "materials": "squared paper, a pencil",
+   "setup": "Thing: {x}",
+   "say": "Draw a grid of 5 by 5 squares. Fill whole squares only, with no half ones and no colors. Make the thing so that it can be known. Then make it again with three squares fewer. In a second grid, try it from another side, or show only one part of it. Read your drawing out row by row, saying # for full and a dot for empty. Could someone draw it from your words? Which squares can never be missing?",
+   "watch": [
+    {
+     "see": "If nothing can be made out.",
+     "means": "25 squares are very few.",
+     "next": "Look at the outline only and leave out the inside."
+    },
+    {
+     "see": "If it might be two things.",
+     "means": "A cup and a bucket have one outline.",
+     "next": "Add the one part that only this thing has."
+    },
+    {
+     "see": "If taking away three squares did no harm.",
+     "means": "Those squares were ornament.",
+     "next": "Try taking away three more."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "fault": "What is the main fault of this icon? Tap one. Then tap the check mark.",
+  "fault.d": "Parts are so fine that they run together when it is small.",
+  "fault.n": "Each is clear alone, but side by side they are taken for each other.",
+  "fault.s": "It breaks the shared style, so it seems to matter more or to come from elsewhere.",
+  "fault.l": "Nothing in it hints at the job; without a word, a newcomer has to guess.",
+  "small.i1": "How wide is the gap on the small one? Tap one. Then tap the check mark.",
+  "small.i1.why": "16 is a third of 48. A third of 2 is about 0.67, less than one dot on the screen.",
+  "small.i2": "How thick is the line on the small one? Tap one. Then tap the check mark.",
+  "small.i2.why": "16 is a third of 48, and a third of 6 is 2. That can be seen.",
+  "small.i3": "How thick must the line be on the large drawing? Tap one. Then tap the check mark.",
+  "small.i3.why": "At half the size each part is halved. So start with twice the thickness.",
+  "small.i4": "How many squares tell these two apart? Tap one. Then tap the check mark.",
+  "small.i4.why": "The middle row is the same in both. The two squares above and the two below make the difference.",
+  "small.i5": "What would you take away first at a tiny size? Tap one. Then tap the check mark.",
+  "small.i5.why": "Roof and walls make it a house. The curtains only fill in and turn gray.",
+  "small.i6": "What does this icon become in a mirror? Tap one. Then tap the check mark.",
+  "small.i6.why": "Each row reads the same from both ends.",
+  "small.i7": "What happens to its meaning in a mirror? Tap one. Then tap the check mark.",
+  "small.i7.why": "In an app for a language that is read from right to left, “forward” often points to the left. So plan for both.",
+  "small.i8": "What would help most here? Tap one. Then tap the check mark.",
+  "small.i8.why": "They know that it holds something. One telling part is missing, not forty more lines.",
+  "small.i9": "What does this result tell you? Tap one. Then tap the check mark.",
+  "small.i9.why": "Ask “What do you think this does?” and wait.",
+  "small.i10": "Which of them would you change? Tap one. Then tap the check mark.",
+  "small.i10.why": "Six of ten did not know the shield. A visible word may be all it needs.",
+  "small.i11": "What is the simplest repair? Tap one. Then tap the check mark.",
+  "small.i11.why": "The sign rests on habit. The word brings in those who have not learned it.",
+  "small.i12": "What will a listener hear? Tap one. Then tap the check mark.",
+  "small.i12.why": "A screen reader cannot guess. Write the name “Delete” into the program.",
+  "small.i13": "What should the hidden name say? Tap one. Then tap the check mark.",
+  "small.i13.why": "A listener needs the job of the button, not its drawing.",
+  "small.i14": "Who cannot tell these apart? Tap one. Then tap the check mark.",
+  "small.i14.why": "Give them two shapes as well, such as a filled dot and an empty ring.",
+  "small.i15": "Why does one of them jump out? Tap one. Then tap the check mark.",
+  "small.i15.why": "A filled shape weighs more to the eye. If nothing is meant by it, draw it like the others.",
+  "small.i16": "When is that a good idea? Tap one. Then tap the check mark.",
+  "small.i16.why": "Then the difference has a job: “you are here”.",
+  "small.i17": "What is the trouble with the plan? Tap one. Then tap the check mark.",
+  "small.i17.why": "Use one thing that differs in outline for each, such as the whole calf beside its mother.",
+  "small.i18": "Which rule for a set is missing? Tap one. Then tap the check mark.",
+  "small.i18.why": "Without it the icons seem near and far. A frame drawn inside the square helps.",
+  "small.i19": "What makes “power” hard to draw? Tap one. Then tap the check mark.",
+  "small.i19.why": "So the designer takes something linked with it: a bolt or a plug.",
+  "small.i20": "Which way does this icon work? Tap one. Then tap the check mark.",
+  "small.i20.why": "No sand runs in the computer. The picture only hints at time that passes.",
+  "small.i21": "Which one needs a word most? Tap one. Then tap the check mark.",
+  "small.i21.why": "Dots show nothing by themselves, and here a wrong guess costs time.",
+  "small.i22": "What is wrong with this claim? Tap one. Then tap the check mark.",
+  "small.i22.why": "That it is a house is easy. That it means “start page” is a habit of screens.",
+  "small.i23": "What did they learn from the second test? Tap one. Then tap the check mark.",
+  "small.i23.why": "To be guessed at once and to be remembered later are two tests.",
+  "small.i24": "Which drawing keeps the most of a fish? Tap one. Then tap the check mark.",
+  "small.i24.why": "Outline and tail make the fish. Scales alone could be roof tiles.",
+  "small.i25": "What speaks against this step? Tap one. Then tap the check mark.",
+  "small.i25.why": "Size helps when it cannot be seen. It does not help when it cannot be guessed.",
+  "small.i26": "What was the real fault? Tap one. Then tap the check mark.",
+  "small.i26.why": "Test icons beside their neighbors, not only one at a time.",
+  "small.i27": "Which test is fair? Tap one. Then tap the check mark.",
+  "small.i27.why": "The others give the answer away or ask for taste.",
+  "small.i28": "How many words does the set need? Tap one. Then tap the check mark.",
+  "small.i28.why": "The advice is a word beside each. If room is short, the 3 come first, and even then all 12 need a name for listeners.",
+  "small.i29": "Why not use this picture for “message to the teacher”? Tap one. Then tap the check mark.",
+  "small.i29.why": "What seems clear to you may be a custom of one country or one time.",
+  "small.i30": "What would you keep? Tap one. Then tap the check mark.",
+  "small.i30.why": "Squint: what you still see is what makes it a cactus."
+ }
+}

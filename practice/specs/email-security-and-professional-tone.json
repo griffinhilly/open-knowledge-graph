@@ -1,0 +1,883 @@
+{
+ "topic": "email-security-and-professional-tone",
+ "learner": "self",
+ "understand": {
+  "job": "an email to somebody who does not know you has two jobs: be understood, and be easy to answer",
+  "tone": "professional tone: clear, polite, complete; the facts stay in, the sting goes out; it is not stiff and not long",
+  "copy": "name, logo, your own name, good spelling, https: all this can be copied or typed by anybody; it proves nothing for or against",
+  "warn": "warnings: a password or a code is asked for, the address behind a link is another one, a threat with a clock, a changed way to pay, secrecy",
+  "one": "a wrong address shows a fake; a right-looking one proves nothing, since it can be forged",
+  "way": "check by a way that the message did not give you: the site you open yourself, a number you know, the person face to face",
+  "kept": "an email can be kept and passed on: write so that a stranger may read it"
+ },
+ "can": {
+  "prove": {
+   "claim": "explain",
+   "does": "says what a detail of an email shows and what it does not show"
+  },
+  "tone": {
+   "claim": "produce",
+   "does": "picks the line that keeps the facts and drops the sting"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes a complete email to somebody unknown"
+  },
+  "reason": {
+   "claim": "transfer",
+   "does": "finds the wrong step in somebody’s reasoning about an email"
+  }
+ },
+ "errors": {
+  "trusts-the-surface": {
+   "looks": "calls a warning harmless",
+   "suggests": "may go by the friendly or official look",
+   "next": "ask: what would the sender gain if I did it?"
+  },
+  "takes-it-for-a-proof": {
+   "looks": "takes something that anybody can copy as a warning",
+   "suggests": "may think that every detail must show something",
+   "next": "ask: could an honest sender and a cheat both have it?"
+  },
+  "loses-a-fact": {
+   "looks": "picks a polite line that leaves out the point",
+   "suggests": "may listen to the tone only",
+   "next": "read it as the stranger: what would you have to ask back?"
+  },
+  "keeps-the-sting": {
+   "looks": "picks a line that has all facts and a blow",
+   "suggests": "may think that being right allows it",
+   "next": "cross out what is about the reader and not about the matter"
+  }
+ },
+ "tasks": [
+  {
+   "id": "warning-or-nothing",
+   "can": "prove",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "mail",
+    "silent": true,
+    "groups": {
+     "w": "a warning: stop and check your own way",
+     "n": "proves nothing, for or against"
+    },
+    "items": [
+     {
+      "t": "It asks you to answer with your password.",
+      "g": "w",
+      "e": {
+       "n": "trusts-the-surface"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "After the @ stands milltown-library.help-desk.example.",
+      "g": "w",
+      "e": {
+       "n": "trusts-the-surface"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "It wants the six-digit code that has just come to your phone.",
+      "g": "w",
+      "e": {
+       "n": "trusts-the-surface"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The preview of the link shows win-now.example, though the text says milltown-library.example.",
+      "g": "w",
+      "e": {
+       "n": "trusts-the-surface"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "“Please do not mention this message at the desk.”",
+      "g": "w",
+      "e": {
+       "n": "trusts-the-surface"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The fine should be paid with the numbers of a gift card.",
+      "g": "w",
+      "e": {
+       "n": "trusts-the-surface"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "“Your card will be closed in one hour unless you sign in here.”",
+      "g": "w",
+      "e": {
+       "n": "trusts-the-surface"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The attached letter is called notice.pdf.exe.",
+      "g": "w",
+      "e": {
+       "n": "trusts-the-surface"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Before you open the file, you should switch off the virus protection.",
+      "g": "w",
+      "e": {
+       "n": "trusts-the-surface"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A photo of your student card is wanted, “to keep the account”.",
+      "g": "w",
+      "e": {
+       "n": "trusts-the-surface"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "You have won a prize in a contest that you never entered.",
+      "g": "w",
+      "e": {
+       "n": "trusts-the-surface"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "“We have a new bank account. Pay your fees only there from today.”",
+      "g": "w",
+      "e": {
+       "n": "trusts-the-surface"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "It is about a book that you never borrowed; the “proof” is in the attachment.",
+      "g": "w",
+      "e": {
+       "n": "trusts-the-surface"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "“Our phone is broken, so reach us only by this email.”",
+      "g": "w",
+      "e": {
+       "n": "trusts-the-surface"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The librarian you know writes that she is stuck abroad and needs money today.",
+      "g": "w",
+      "e": {
+       "n": "trusts-the-surface"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "To see the message you must type your email password into a page.",
+      "g": "w",
+      "e": {
+       "n": "trusts-the-surface"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "The name of the sender is shown as “Milltown Library”.",
+      "g": "n",
+      "e": {
+       "w": "takes-it-for-a-proof"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The logo of the library is there, sharp and in the right colors.",
+      "g": "n",
+      "e": {
+       "w": "takes-it-for-a-proof"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "It begins with your full first and last name.",
+      "g": "n",
+      "e": {
+       "w": "takes-it-for-a-proof"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "There is not one spelling mistake in it.",
+      "g": "n",
+      "e": {
+       "w": "takes-it-for-a-proof"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The real street address of the library stands at the bottom.",
+      "g": "n",
+      "e": {
+       "w": "takes-it-for-a-proof"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "It was sent on a Tuesday morning, while the library was open.",
+      "g": "n",
+      "e": {
+       "w": "takes-it-for-a-proof"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "It names a librarian who really works there.",
+      "g": "n",
+      "e": {
+       "w": "takes-it-for-a-proof"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "“This email has been checked for viruses.”",
+      "g": "n",
+      "e": {
+       "w": "takes-it-for-a-proof"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The tone is warm and patient.",
+      "g": "n",
+      "e": {
+       "w": "takes-it-for-a-proof"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "It ends with a picture of a handwritten name.",
+      "g": "n",
+      "e": {
+       "w": "takes-it-for-a-proof"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "There are two small typing mistakes in it.",
+      "g": "n",
+      "e": {
+       "w": "takes-it-for-a-proof"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "It is only two lines long.",
+      "g": "n",
+      "e": {
+       "w": "takes-it-for-a-proof"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Three friends of yours got the same email.",
+      "g": "n",
+      "e": {
+       "w": "takes-it-for-a-proof"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "The word “official” stands in the subject line, twice.",
+      "g": "n",
+      "e": {
+       "w": "takes-it-for-a-proof"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "The link begins with https.",
+      "g": "n",
+      "e": {
+       "w": "takes-it-for-a-proof"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "After the @ stands exactly milltown-library.example.",
+      "g": "n",
+      "e": {
+       "w": "takes-it-for-a-proof"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "It asks you to bring your book back by Friday.",
+      "g": "n",
+      "e": {
+       "w": "takes-it-for-a-proof"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "The library’s opening hours in it are all correct.",
+      "g": "n",
+      "e": {
+       "w": "takes-it-for-a-proof"
+      },
+      "w": "r34"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-line-that-works",
+   "can": "tone",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "line",
+    "silent": true,
+    "items": [
+     {
+      "id": "i1",
+      "show": "To the museum: “i need the slip by friday” You mean the permission slip.",
+      "a": "Could you send me the permission slip by Friday?",
+      "no": {
+       "Could you please send me what I need as soon as you can?": "loses-a-fact",
+       "I need that slip by Friday, so please see to it this time.": "keeps-the-sting"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "To the pool office: “your website is wrong AGAIN about sunday”",
+      "a": "Your page says 9 a.m. for Sunday, but the sign says 10. Which is right?",
+      "no": {
+       "Something on your page about the opening hours at the weekend does not seem to be quite right.": "loses-a-fact",
+       "Your page is wrong again. Does nobody ever check it?": "keeps-the-sting"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "To a coach: “cant come”. You are ill and miss Tuesday’s training.",
+      "a": "I am ill and cannot come on Tuesday. I hope to be back on Thursday.",
+      "no": {
+       "I am sorry to say that I will not be able to make it this time, but I hope to be back soon.": "loses-a-fact",
+       "I can’t come on Tuesday. You would not let me play anyway.": "keeps-the-sting"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "To a shop: “where is my order???” It is order 4471, from March 2.",
+      "a": "My order 4471 of March 2 has not come. When will it arrive?",
+      "no": {
+       "I ordered something a while ago, and I wonder where it could be.": "loses-a-fact",
+       "Order 4471 of March 2 is late. Is that how you treat people?": "keeps-the-sting"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "To a teacher: “the thing doesnt open”. It is the file homework3.pdf.",
+      "a": "The file homework3.pdf does not open for me. Could you send it again?",
+      "no": {
+       "I have a problem with the homework that you sent us. Could you help me with it, please?": "loses-a-fact",
+       "You sent homework3.pdf, and it is broken. Now I can’t do it.": "keeps-the-sting"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "To the town: “fix the light!!” The lamp at Mill Street 5 has been dark for a week.",
+      "a": "The street lamp at Mill Street 5 has been dark for a week. Could it be repaired?",
+      "no": {
+       "There is a street lamp near us that has not worked for a while. Could something be done about it?": "loses-a-fact",
+       "The lamp at Mill Street 5 has been out for a week. Wake up, please!": "keeps-the-sting"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "To a club: “can i join”. You play chess and are 12.",
+      "a": "I am 12, I play chess, and I would like to join. How does that work?",
+      "no": {
+       "I am interested in your club and would like to know more about it.": "loses-a-fact",
+       "I’m 12 and good at chess, so you should take me.": "keeps-the-sting"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "To the bus company: “i lost my hat”. Line 7, Monday, 4 p.m., green.",
+      "a": "On Monday at 4 p.m. I left a green hat on line 7. Has it been found?",
+      "no": {
+       "I left my hat on one of your buses. Has anybody handed it in?": "loses-a-fact",
+       "My green hat was on line 7 on Monday at 4. Your driver must have seen it.": "keeps-the-sting"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "To a neighbor: “stop the noise”. The drums start at 10 p.m.",
+      "a": "I can hear the drums after 10 p.m. Could you play a little earlier?",
+      "no": {
+       "It is sometimes rather loud here. Could you please keep it in mind?": "loses-a-fact",
+       "Your drums start at 10 p.m. Do you ever think of others?": "keeps-the-sting"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "To a writer: “love ur book, send me one”",
+      "a": "I liked your book about owls. Where can I find your other books?",
+      "no": {
+       "Your writing is wonderful, and I am one of your greatest readers.": "loses-a-fact",
+       "I liked your owl book, so the least you can do is send me one.": "keeps-the-sting"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "To the library: “i already gave it back!!” The book is Moss and Stone.",
+      "a": "I brought back Moss and Stone on May 3. Could you look on the shelf?",
+      "no": {
+       "I am quite sure that I brought the book back some time ago. Could you check again?": "loses-a-fact",
+       "I brought back Moss and Stone on May 3. Learn to count your books.": "keeps-the-sting"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "To a group leader: “ur plan is bad”. Two people cannot come before 5.",
+      "a": "Two of us cannot come before 5. Could we start then?",
+      "no": {
+       "I think the plan has some problems that we should talk about.": "loses-a-fact",
+       "Two of us can’t come before 5, as you should have known.": "keeps-the-sting"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "To the school office: “need new card”. You lost your lunch card today.",
+      "a": "I lost my lunch card today. What do I have to do to get a new one?",
+      "no": {
+       "I have a question about my card. Could you please get back to me?": "loses-a-fact",
+       "My lunch card is gone. Make me a new one today.": "keeps-the-sting"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "To a band: “play at our party for free”. June 14, school yard.",
+      "a": "Would you play at our school party on June 14? We cannot pay you.",
+      "no": {
+       "Would you like to play at a party of ours in the summer? It would be great fun.": "loses-a-fact",
+       "Play at our party on June 14. It’s free advertising for you.": "keeps-the-sting"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "To a repair shop: “how much”. The screen of a tablet is cracked.",
+      "a": "The screen of our tablet is cracked. What would a repair cost?",
+      "no": {
+       "How much do you usually ask for a repair? Thank you in advance.": "loses-a-fact",
+       "Our tablet’s screen is cracked. Don’t try to overcharge us.": "keeps-the-sting"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "To a partner: “u did nothing”. The part about rivers is missing; it is due Monday.",
+      "a": "The part about rivers is still missing, and we hand in on Monday. Can you do it by Sunday?",
+      "no": {
+       "I am a little worried about our project. How is it going for you?": "loses-a-fact",
+       "The rivers are still missing, and it’s due on Monday, thanks to you.": "keeps-the-sting"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "To the camp: “i cant eat that”. You are allergic to nuts.",
+      "a": "I am allergic to nuts. Which of the camp’s meals contain them?",
+      "no": {
+       "There are things that I cannot eat. I hope that this will not be a problem.": "loses-a-fact",
+       "I’m allergic to nuts, and you had better get it right.": "keeps-the-sting"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "To a zoo: “do u have jobs”. You are 14 and want to help for a day.",
+      "a": "I am 14. May I spend a day helping at the zoo, and whom do I ask?",
+      "no": {
+       "I love animals and would do anything at all to work with you.": "loses-a-fact",
+       "I’m 14 and want a day at the zoo. When can I start?": "keeps-the-sting"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "To a judge of a contest: “not fair”. Your drawing got no points for color.",
+      "a": "My drawing got no points for color. Could you tell me the reason?",
+      "no": {
+       "I do not quite understand how the points in this contest are given.": "loses-a-fact",
+       "No points for color? Did you look at my drawing at all?": "keeps-the-sting"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "To a guide: “we r late”. Eleven people, 20 minutes, tour at 2.",
+      "a": "We are 11 people and will be 20 minutes late for the tour at 2.",
+      "no": {
+       "We are very sorry, but some of us will be a little late for your tour.": "loses-a-fact",
+       "Our group of 11 comes at 2:20. You will just have to wait.": "keeps-the-sting"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "To the music school: “change my lesson”. From Tuesday to Thursday.",
+      "a": "Could my lesson move from Tuesday to Thursday?",
+      "no": {
+       "Could my lesson perhaps be on some other day of the week?": "loses-a-fact",
+       "Tuesday is a stupid day. Put me on Thursday.": "keeps-the-sting"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "To a cousin’s company: “thx for letting me visit”. You saw the printing machine.",
+      "a": "Thank you for the visit. The printing machine was the best part.",
+      "no": {
+       "Thank you very much for everything and all the best to all of you.": "loses-a-fact",
+       "Thanks for the visit. The talk was dull, but the machine was good.": "keeps-the-sting"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "To the sports hall: “its cold in there”. Hall 2, Wednesday evening.",
+      "a": "It was very cold in hall 2 on Wednesday evening. Is the heating working?",
+      "no": {
+       "It is often not very comfortable in the hall. Could you look into it?": "loses-a-fact",
+       "Hall 2 was freezing on Wednesday. Are you saving money on us?": "keeps-the-sting"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "To a stranger who found your key: “give it back”. Can fetch it after 3.",
+      "a": "Thank you for finding my key! May I fetch it from the office after 3?",
+      "no": {
+       "I have heard that you have my key. It would be nice to get it back.": "loses-a-fact",
+       "You have my key. Leave it at the office by 3.": "keeps-the-sting"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "To the newspaper: “u wrote my name wrong”. It is Noor, not Nora.",
+      "a": "In your report on the race I am called Nora. My name is Noor.",
+      "no": {
+       "There is a mistake in your report on the race. Please correct it.": "loses-a-fact",
+       "My name is Noor, not Nora. How hard can that be?": "keeps-the-sting"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "To a trainer: “what do i bring”. First climbing lesson, Saturday.",
+      "a": "What should I bring to the first climbing lesson on Saturday?",
+      "no": {
+       "Is there anything that I should know before I come to you?": "loses-a-fact",
+       "You forgot to say what to bring on Saturday.": "keeps-the-sting"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "To the landlord’s office: “doorbell”. It has been silent since Monday. Flat 3.",
+      "a": "The doorbell of flat 3 has not worked since Monday. Who can repair it?",
+      "no": {
+       "Our doorbell seems to have a problem. Could somebody come some day?": "loses-a-fact",
+       "The bell of flat 3 is broken since Monday, like everything here.": "keeps-the-sting"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "To an expert: “tell me all about volcanoes”. You want to know why lava has different colors.",
+      "a": "Why does lava have different colors? I read two books and found no answer.",
+      "no": {
+       "I am very interested in volcanoes. Could you tell me something about lava and such?": "loses-a-fact",
+       "My books can’t say why lava has different colors. You must know it.": "keeps-the-sting"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "To the theater: “2 tickets”. June 3, two seats, one person in a wheelchair.",
+      "a": "We would like two seats on June 3, one of them for a wheelchair.",
+      "no": {
+       "We would like to have two good seats for one of your next shows.": "loses-a-fact",
+       "Two seats on June 3, one for a wheelchair, and no excuses.": "keeps-the-sting"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "To a friend’s mother: “tell him to call me”. It is about the tent.",
+      "a": "Could you ask Ben to call me about the tent?",
+      "no": {
+       "Could you please tell Ben that I have written to you?": "loses-a-fact",
+       "Tell Ben to call me about the tent. He never answers.": "keeps-the-sting"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "To the organizers: “great but too long”. The talks ran 40 minutes over.",
+      "a": "I enjoyed the evening. The talks ran 40 minutes over; could they be shorter next time?",
+      "no": {
+       "I enjoyed the evening, though there is always something to improve.": "loses-a-fact",
+       "The talks ran 40 minutes over. People were asleep.": "keeps-the-sting"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "To a teacher: “why did i get a c”. You want to know what to work on.",
+      "a": "What should I work on so that my next report is better?",
+      "no": {
+       "I was a little surprised by my grade on the last report.": "loses-a-fact",
+       "Why did I get a C when others did less than I did?": "keeps-the-sting"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-email-to-a-stranger",
+   "can": "write",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "the office of a swimming pool",
+      "x": "you would like to celebrate a birthday there with nine guests",
+      "q": "which day, how many people, what it costs"
+     },
+     {
+      "w": "a museum guide",
+      "x": "your class would like to see the old ship on a Thursday",
+      "q": "how many, which grade, how long, who comes along"
+     },
+     {
+      "w": "a man who builds violins",
+      "x": "you want to know for a report why the wood must be old",
+      "q": "one exact question, what you have read already, by when"
+     },
+     {
+      "w": "the head of a chess club",
+      "x": "your little brother of nine would like to try it out",
+      "q": "which day, whether he can just watch, what to bring"
+     }
+    ]
+   },
+   "materials": "paper and a pencil, or a blank document",
+   "setup": "you write to {w}, who has never heard of you: {x} | this is practice: nothing is sent",
+   "ask": "write it in six parts, each on a line of its own: subject, greeting, who you are, the wish, what the reader needs to know, thanks and your name | the reader will ask: {q}; is it in? | cover everything except the subject and the first two lines: can one already guess the wish? | imagine that it is printed and pinned to a wall: which word would you change? | cut every sentence that nobody would miss | a partner answers it as the reader, or you do; every question they must ask shows a gap",
+   "watch": [
+    {
+     "see": "it is polite and very long",
+     "means": "politeness does not need many words",
+     "next": "keep one greeting and one thank-you; cut the rest"
+    },
+    {
+     "see": "the wish stands in the last line",
+     "means": "many people begin with the story",
+     "next": "move it up, right after who you are"
+    },
+    {
+     "see": "it sounds like a law book",
+     "means": "formal words are not the aim",
+     "next": "read it aloud; write what you would say to a friendly stranger"
+    },
+    {
+     "see": "it tells more about you than the reader needs",
+     "means": "your school, your street or your age may not be needed",
+     "next": "ask for each fact: does the answer depend on it?"
+    }
+   ],
+   "safety": "use made-up names and addresses on this sheet | if you ever want to send such an email for real, show it to a grown-up first when the reader is somebody you do not know"
+  },
+  {
+   "id": "where-does-the-reasoning-break",
+   "can": "reason",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "“1 The name says my bank. 2 The logo is right. 3 The address looks right. 4 So it is from my bank. 5 I open the file.”",
+      "b": "step 4: all three can be copied or forged; three weak signs do not add up to a proof",
+      "g": "open the bank’s own site or call the number on the card, and ask"
+     },
+     {
+      "r": "“1 It has spelling mistakes. 2 Only cheats make mistakes. 3 So my aunt’s email is fake. 4 I delete it.”",
+      "b": "step 2: honest people make mistakes too",
+      "g": "call your aunt"
+     },
+     {
+      "r": "“1 I did not expect this link. 2 It comes from my friend’s account. 3 My friend is honest. 4 So the link is safe.”",
+      "b": "step 4: the friend is honest, but somebody else may be using the account",
+      "g": "ask the friend face to face or by phone"
+     },
+     {
+      "r": "“1 It looks odd. 2 I want to be sure. 3 So I answer and ask whether it is real. 4 They say yes. 5 So it is real.”",
+      "b": "step 3: a cheat says yes as well, and now knows that somebody reads this address",
+      "g": "ask by a way that the email did not give you"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "somebody made up this train of thought:\n{r}",
+   "ask": "put a line under the first step that does not follow, and say why | compare: {b} | write the train again from there, so that it ends well; for example: {g} | what would have been worse: a real email checked for nothing, or a false one trusted? | write the rule behind your mended step in ten words or fewer",
+   "watch": [
+    {
+     "see": "marks the last step only",
+     "means": "the harm shows there, but the mistake is earlier",
+     "next": "go up one step at a time: does it follow from the lines above?"
+    },
+    {
+     "see": "says: just delete everything",
+     "means": "then real messages get lost too",
+     "next": "which check takes one minute?"
+    },
+    {
+     "see": "something like it has happened to you",
+     "means": "it happens to careful people too",
+     "next": "read the safety lines below and tell a grown-up today"
+    }
+   ],
+   "safety": "a real message that looks wrong: do not click, do not open the file, do not answer; show it to a grown-up, report it in the mail program, then delete it | if you clicked, typed a password or paid: that happens to careful people too, and it is not your fault | tell a grown-up you trust at once; if the first one does not help, tell another | the owner of the account changes the password on the real site and everywhere the same or a similar one was used, and turns on a second step | a card or bank number: a grown-up calls the number on the back of the card at once | a file was opened: a grown-up updates the security program and lets it search the device"
+  }
+ ],
+ "left_out": {
+  "pulls such as fear or gifts": "phishing-and-scams",
+  "reply, reply all, forward": "email-composition-and-sending",
+  "one line in several voices": "email-etiquette",
+  "which greeting is right": "customs differ; not scored",
+  "find the error": "the card where-does-the-reasoning-break"
+ },
+ "sources": [
+  "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams",
+  "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing",
+  "https://support.google.com/mail/answer/8253",
+  "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed",
+  "what makes a request easy to answer: plain reasoning; the Purdue page on email for students opened without its advice"
+ ],
+ "lines": {
+  "mail": "an email says it is from Milltown Library; the real address is milltown-library.example. what does this detail tell you?",
+  "mail.w": "an honest office would not ask for this or hide this",
+  "mail.n": "both an honest sender and a cheat can have it",
+  "mail.r1": "No honest office needs your password. The people who run the system can help you without it.",
+  "mail.r2": "The owner of an address stands at its end. This one belongs to help-desk.example, not to the library.",
+  "mail.r3": "The code is the second lock. Somebody who asks for it is trying to get in as you.",
+  "mail.r4": "The text of a link can say anything. The address behind it goes somewhere else.",
+  "mail.r5": "An honest office does not mind if you ask its own people. Secrecy protects the sender, not you.",
+  "mail.r6": "Whoever has the numbers has the money, and it is hard to get back. No library collects fines this way.",
+  "mail.r7": "A threat with a clock is meant to stop you from thinking. A real deadline can be checked at the desk.",
+  "mail.r8": "The last ending counts. This file is a program, not a letter.",
+  "mail.r9": "The guard is sent away because it would find something.",
+  "mail.r10": "The card shows name, school and face. The library knows its members already.",
+  "mail.r11": "Nobody wins what they did not enter. The prize is the bait.",
+  "mail.r12": "A changed way to pay is a well-known trick. Ask at the desk before anybody pays.",
+  "mail.r13": "It makes you curious or cross so that you open the file.",
+  "mail.r14": "It closes the one way by which you could check.",
+  "mail.r15": "An account can be stolen and a name can be borrowed. Ask her in another way first.",
+  "mail.r16": "You have the message open already. The page only collects passwords.",
+  "mail.r17": "Anybody can type any name into that field.",
+  "mail.r18": "A logo can be copied from the real site in a moment.",
+  "mail.r19": "Names stand in many lists, and some lists are stolen. A right name does not show who writes.",
+  "mail.r20": "Cheats can write well too, or let a program write for them.",
+  "mail.r21": "It is printed on the library’s own page, where anybody can copy it.",
+  "mail.r22": "Anybody can send an email on a Tuesday morning.",
+  "mail.r23": "Her name stands on the site and on the door. Others can use it.",
+  "mail.r24": "It is only a sentence. Whoever writes the email can write that as well.",
+  "mail.r25": "A kind tone costs nothing and shows nothing about the sender.",
+  "mail.r26": "A picture of a name can be copied like any other picture.",
+  "mail.r27": "Busy, honest people make them too. Mistakes alone show neither.",
+  "mail.r28": "Real and false messages can both be short.",
+  "mail.r29": "Offices write to many people, and so do cheats.",
+  "mail.r30": "Writing the word does not make it so.",
+  "mail.r31": "The s means that others cannot read along on the way. A false site can have it as well.",
+  "mail.r32": "A wrong address shows a fake, but a right one can be forged. It does not settle the matter.",
+  "mail.r33": "That is an ordinary request. Look into your own account, opened in your own way, and you will know.",
+  "mail.r34": "They are public. Everybody can look them up.",
+  "line.i1": "which line would you send?",
+  "line.i1.why": "It names the thing and the day, and it asks.",
+  "line.i2": "which line would you send?",
+  "line.i2.why": "It says what differs and where, so somebody can mend it.",
+  "line.i3": "which line would you send?",
+  "line.i3.why": "The coach knows the day, the reason and when to expect you.",
+  "line.i4": "which line would you send?",
+  "line.i4.why": "With the number and the date the shop can look it up at once.",
+  "line.i5": "which line would you send?",
+  "line.i5.why": "It names the file, the trouble and the help you want.",
+  "line.i6": "which line would you send?",
+  "line.i6.why": "Place, trouble and time are there, without a push.",
+  "line.i7": "which line would you send?",
+  "line.i7.why": "The club learns who asks and what you want to know.",
+  "line.i8": "which line would you send?",
+  "line.i8.why": "Line, day, hour and color let somebody look for it.",
+  "line.i9": "which line would you send?",
+  "line.i9.why": "It says what you hear, when, and one thing that would help.",
+  "line.i10": "which line would you send?",
+  "line.i10.why": "It gives a reason for writing and asks something one can answer.",
+  "line.i11": "which line would you send?",
+  "line.i11.why": "Title and day help to find the book, and nobody is blamed.",
+  "line.i12": "which line would you send?",
+  "line.i12.why": "It gives the reason and offers a way out.",
+  "line.i13": "which line would you send?",
+  "line.i13.why": "The office knows what happened and what you ask.",
+  "line.i14": "which line would you send?",
+  "line.i14.why": "The band learns the day, the place and, honestly, that there is no money.",
+  "line.i15": "which line would you send?",
+  "line.i15.why": "A shop can name a price only if it knows the damage.",
+  "line.i16": "which line would you send?",
+  "line.i16.why": "It names the gap and the day and asks for one thing.",
+  "line.i17": "which line would you send?",
+  "line.i17.why": "The word nuts must be there: the kitchen has to know exactly.",
+  "line.i18": "which line would you send?",
+  "line.i18.why": "Age and wish are clear, and it is still a question.",
+  "line.i19": "which line would you send?",
+  "line.i19.why": "It asks about one point, and that can be answered.",
+  "line.i20": "which line would you send?",
+  "line.i20.why": "The guide can plan with the number and the time.",
+  "line.i21": "which line would you send?",
+  "line.i21.why": "Old day, new day, and a question mark.",
+  "line.i22": "which line would you send?",
+  "line.i22.why": "A thank-you that names one thing sounds meant.",
+  "line.i23": "which line would you send?",
+  "line.i23.why": "Hall and evening are named, and the question helps to find the cause.",
+  "line.i24": "which line would you send?",
+  "line.i24.why": "It thanks first, then gives place and time.",
+  "line.i25": "which line would you send?",
+  "line.i25.why": "The paper sees what is wrong and what is right.",
+  "line.i26": "which line would you send?",
+  "line.i26.why": "It asks one thing and says for which lesson.",
+  "line.i27": "which line would you send?",
+  "line.i27.why": "Flat, trouble and day are there; no word is wasted on anger.",
+  "line.i28": "which line would you send?",
+  "line.i28.why": "One exact question can be answered in a few lines.",
+  "line.i29": "which line would you send?",
+  "line.i29.why": "The theater can keep the right places free.",
+  "line.i30": "which line would you send?",
+  "line.i30.why": "She knows whom, what and why.",
+  "line.i31": "which line would you send?",
+  "line.i31.why": "It praises honestly, names one point and says what would help.",
+  "line.i32": "which line would you send?",
+  "line.i32.why": "It asks for something that the teacher can really give you."
+ }
+}

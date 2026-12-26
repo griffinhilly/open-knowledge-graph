@@ -24,59 +24,91 @@ status: validated
 # Monochromatic Underpainting and Value Studies
 
 ## Core Idea
-Monochromatic underpainting establishes value structure in a single neutral color before adding color layers. This approach separates the problems of value from color, allowing artists to perfect form and light independently. The underpainting creates a cohesive tonal foundation that unifies the final work.
+You can solve two problems one after the other: first light and dark, then color. An underlayer is a picture in one gray or brown, with large shapes and few tones. Thin color goes on top, and the tones show through. It helps when color distracts you. It is one way of working, not a duty.
 
 ## How It's Best Learned
-Paint or draw a complete value study in grayscale or raw umber, establishing all shadows and highlights before any color application.
+Work alone or with any partner. Pencils are enough. With paint: use only paint with the AP seal, the words “conforms to ASTM D4236” and no warning on the label. Paint is not for eating. Cover cuts first. Never put the brush in your mouth or shape its tip with your lips. Put paint water in a wide, marked jar that nobody drinks from. Use water-based paint and water, never a thinner.
+
+1. Choose one simple thing, with light from one side.
+2. Write down the lightest and the darkest place.
+3. Draw it with three grays, in large shapes with no details. Keep the lightest place free.
+4. Half close your eyes and check.
+5. Tip off the gray dust onto newspaper, or let the paint dry.
+6. Lay thin color over it. Do not press to make the shadows.
+7. Set the last small marks on top.
+
+If you get stuck, test gray and color on a strip of paper first.
 
 ## Common Misconceptions
-Making the underpainting too detailed, which can constrain later color work. Keep the monochromatic layer simplified and focused on light direction.
+- “The underlayer must be finished like a picture.” It needs large shapes and a few tones. Small marks come last.
+- “Strong color makes form.” Light and dark make form. Color comes on top.
+- “The tones stay as they are.” Each see-through layer makes them darker.
+- “Any paint over it will do.” A thick covering layer hides the underlayer.
+- “Without an underlayer a painting fails.” Many painters begin with color.
 
 ## Questions
 
 ```yaml
-- question: "An artist paints a portrait with rich, vibrant colors but skips the underpainting stage. The finished portrait looks flat and unconvincing despite the lively colors. What is the most likely explanation?"
+- question: "A picture has strong colors, but the ball in it looks flat. In a gray photo all its parts look alike. What is missing?"
   type: multiple-choice
   options:
-    - "The colors were too saturated — portraits require desaturated, muted tones"
-    - "The canvas was not properly primed before painting"
-    - "The value structure — the distribution of light and dark across the form — was not established correctly before color was applied"
-    - "The artist should have used cooler colors in the shadows to create depth"
-  answer: 2
-  explanation: "Value creates the illusion of light and form. Without a correct value structure, a painting looks flat regardless of how beautiful the colors are. A painting with accurate values and mediocre color will still read as convincing three-dimensional form; a painting with beautiful color and wrong values will not. This is the core reason for the underpainting technique: solving the value problem first."
+    - "a few more bright colors"
+    - "a difference of tone"
+    - "a dark outline"
+    - "thicker paint"
+  answer: 1
+  explanation: "The ball needs a light side and a dark side. Different colors with the same tone do not make it round."
 
-- question: "When beginning a traditional raw umber underpainting, the correct first step is to:"
+- question: "What do you put into the underlayer first?"
   type: multiple-choice
   options:
-    - "Render fine details like texture and edges before establishing the large value masses"
-    - "Apply full-strength undiluted paint to establish the darkest darks immediately"
-    - "Block in shadow shapes as simplified, flat masses to establish the large value relationships"
-    - "Complete a color sketch as reference before switching to monochromatic paint"
+    - "the pattern of the cloth"
+    - "the lashes and leaves"
+    - "the large dark shapes"
+    - "your name"
   answer: 2
-  explanation: "The underpainting's purpose is to establish large value relationships — where is lightest, where is darkest, how do midtones transition. Detail work comes after. Starting with simplified shadow masses forces the artist to think in terms of big value structure rather than surface specifics. Squinting at the subject helps: it collapses detail and reveals the underlying value pattern."
+  explanation: "Large shapes of light and dark carry the picture. Patterns and small marks would be covered by the next layer."
 
-- question: "A painting with accurate values and mediocre color will look more convincing than a painting with beautiful color and inaccurate values."
+- question: "A red and a green can have the same tone."
   type: true-false
   answer: true
-  explanation: "Value is what creates the illusion of light and three-dimensional form. The brain reads value relationships as spatial structure — highlights advance, shadows recede. Color enhances this reading but cannot substitute for it. Inaccurate values flatten form regardless of color quality, while correct values create convincing form even in grayscale."
+  explanation: "Tone means how light or dark a color is. In a gray photo such a red and green look the same."
 
-- question: "The monochromatic underpainting should be rendered as completely and precisely as possible — including fine details — so that the final color layers have an accurate guide to follow."
+- question: "The underlayer should show every small detail."
   type: true-false
   answer: false
-  explanation: "This reverses the purpose of the technique. The underpainting should be simplified and broad — focused on large value masses, not details. Highly rendered underpaintings create two problems: the artist becomes reluctant to paint over detailed work, and the goal (a loose, confident value foundation) is undermined. The key discipline is to keep the underpainting simplified so it acts as a foundation, not a finished image."
+  explanation: "Details below get covered, or you do not dare to cover them. Keep it large and simple."
 
-- question: "Why does the brain struggle to evaluate color and value simultaneously, and how does the monochromatic underpainting technique solve this problem?"
+- question: "You want a shadow of tone 7, on a scale from 1, white, to 9, black. Two thin layers of color come on top, and each makes it one step darker. Which gray do you put below, and what do you do before you start?"
   type: short-answer
-  answer: "Color and value are two separate dimensions of visual information, and the brain's attention tends to be captured by color at the expense of accurate value reading. A red apple and a green leaf may look dramatically different in color but have nearly identical values — and that value similarity is easy to miss when color dominates perception. By working exclusively in one color first, the artist eliminates the color dimension entirely, making value relationships the only thing to evaluate. Once values are correct, color can be applied on top without the two problems competing for attention."
-  explanation: "This separation of problems is the practical genius of the technique. Painting color and value simultaneously is harder because fixing a value error may require repainting areas of carefully mixed color, and vice versa. The underpainting commits the value structure to paint first, so the color stage can focus entirely on hue and temperature decisions."
+  answer: "Gray 5. Before I start, I test my colors on a strip, because real layers darken more or less than one step."
+  explanation: "7 minus 2 is 5. Layers add up."
 ```
 
 ## Explainer
 
-Your prerequisite knowledge of light and shadow gives you the vocabulary of values — highlight, halftone, core shadow, reflected light, cast shadow. Your work with value, tone, and contrast taught you to see and reproduce the full range from white to black. A **monochromatic underpainting** is the practical technique that puts both skills to work: you paint the entire subject in a single color (or grayscale) before introducing any color at all. The purpose is to solve the hardest problem in representational painting — getting the values right — without the distraction of color.
+Painting color and tone at the same time is hard. So you can do one after the other.
 
-Color and value are two separate dimensions of what you see, and the brain struggles to evaluate both simultaneously. A red apple next to a green leaf may look dramatically different in color, but their values — how light or dark they are — might be nearly identical. If you try to paint both color and value at the same time, you will almost certainly get the color relationships interesting but the value structure wrong, and **value is what creates the illusion of light and form**. A painting with accurate values and mediocre color will still look convincing. A painting with beautiful color and inaccurate values will look flat and unconvincing. The underpainting separates these problems so you can solve them one at a time.
+Tone is how light or dark something is. Color is red, blue or yellow. A red apple and a green leaf can have the same tone.
 
-The traditional approach uses a single warm neutral — **raw umber** or **burnt sienna** are common choices — thinned with medium to create a range of transparent tones from near-white (where the canvas shows through) to dark brown. Begin by blocking in the shadow shapes as flat, simplified masses. Do not render details; focus entirely on the large value relationships. Where is the lightest area? Where is the darkest? How do the midtones transition between them? Squinting at your subject helps collapse detail and reveals the underlying value structure. Once the big shapes are established, you can refine the transitions — softening edges where forms turn gradually, sharpening edges where one value meets another abruptly. The result should look like a complete, convincing image in one color, with every form reading clearly through light and shadow alone.
+An underlayer is a simple picture in one gray or brown, and the color goes over it. An old name for a picture in grays is grisaille (say: gree-ZYE).
 
-When the underpainting is dry, you paint color over it. Because the value structure is already solved, you can focus entirely on hue and temperature — is this shadow warm or cool? Is this highlight yellow or pink? The underpainting shows through the color layers (especially if you use semi-transparent paint or glazes), unifying the entire painting with a consistent tonal foundation. This is why the technique has been used for centuries: it makes the final painting more cohesive than painting color and value simultaneously. The key discipline is to keep the underpainting **simple and broad**. If you render every eyelash and leaf vein in the monochromatic stage, you will be reluctant to paint over it, and the purpose — a loose, confident value foundation — is lost.
+Here is one example from start to end. You draw a blue cup, with light from the left. On your scale, 1 is white and 9 is black.
+
+1. Plan what you want in the end: lit side 3, dark side 6, cast shadow 7.
+2. Try one thin layer of blue on a test strip. Say it darkens by about one step.
+3. So below, use gray 2 on the lit side, 5 on the dark side and 6 for the cast shadow.
+4. Keep the highlight, the brightest spot, as bare paper.
+5. Let the gray dry, or tip off the dust onto newspaper.
+6. Lay thin blue over the cup.
+7. Half close your eyes. Are light and dark still in place?
+
+Thin, see-through color lets the grays do their work. Thick, covering paint hides them.
+
+Keep the underlayer simple, with three to five tones and large shapes. Details go on top.
+
+With water paint, let the gray dry and go over it once. Rubbing loosens it.
+
+Colored pencil over gray pencil works too. Loose gray dust makes the color look dirty, so tip it off first. You need no solvent, no thinner and no oil.
+
+This is not a law. If you watch the tone while you use color, you can leave the gray out.

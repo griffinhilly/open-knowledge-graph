@@ -1,0 +1,906 @@
+{
+ "topic": "compositional-thumbnails-and-quick-studies",
+ "learner": "self",
+ "understand": {
+  "kinds": "four quick studies, one question each: placement (where, how large, which frame), tone (light and dark), gesture (how a body or thing moves or leans), color (which colors together)",
+  "one": "a study answers one question; choose it by what you do not know yet",
+  "frame": "a thumbnail frame has the same form as the large sheet: divide both sides by the same number",
+  "many": "several different ones, a few minutes each, before you choose; the first idea may win, but now you know why",
+  "choose": "choose with the aim in mind and give reasons that can be seen",
+  "habit": "many artists use them, not all and not always"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "picks the quick study that answers a question"
+  },
+  "frame": {
+   "claim": "explain",
+   "does": "finds frame sizes, time plans and mistakes"
+  },
+  "four": {
+   "claim": "produce",
+   "does": "makes four very different thumbnails"
+  },
+  "decide": {
+   "claim": "transfer",
+   "does": "uses two studies for one picture and decides with reasons"
+  }
+ },
+ "errors": {
+  "takes-the-wrong-study": {
+   "looks": "uses a study that answers another question",
+   "suggests": "all are small and quick",
+   "next": "finish the sentence: I do not know yet whether ..."
+  },
+  "changes-the-frame": {
+   "looks": "the frame has another form than the sheet",
+   "suggests": "small is small, one may think",
+   "next": "divide both sides by one number"
+  },
+  "finishes-the-study": {
+   "looks": "draws the study fine and slowly",
+   "suggests": "it is nice when it looks good",
+   "next": "set a timer; is the question answered?"
+  },
+  "tries-the-same-again": {
+   "looks": "the tries hardly differ",
+   "suggests": "the first idea is still in the head",
+   "next": "change something big"
+  },
+  "chooses-without-reason": {
+   "looks": "takes the first or the prettiest, with no reason",
+   "suggests": "choosing is hard",
+   "next": "write: this one, because ..."
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-quick-study",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "study",
+    "groups": {
+     "p": "placement: a few lines in a frame",
+     "v": "tone: three flat grays",
+     "g": "gesture: quick lines of a pose",
+     "c": "color: patches side by side"
+    },
+    "items": [
+     {
+      "t": "Should the lighthouse stand at the left or at the right?",
+      "g": "p",
+      "e": {
+       "v": "takes-the-wrong-study",
+       "g": "takes-the-wrong-study",
+       "c": "takes-the-wrong-study"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Is an upright sheet better than a wide one for the waterfall?",
+      "g": "p",
+      "e": {
+       "v": "takes-the-wrong-study",
+       "g": "takes-the-wrong-study",
+       "c": "takes-the-wrong-study"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "How high do I set the horizon?",
+      "g": "p",
+      "e": {
+       "v": "takes-the-wrong-study",
+       "g": "takes-the-wrong-study",
+       "c": "takes-the-wrong-study"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Does the bowl get too small if I show the whole table?",
+      "g": "p",
+      "e": {
+       "v": "takes-the-wrong-study",
+       "g": "takes-the-wrong-study",
+       "c": "takes-the-wrong-study"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Do the three boats overlap, or do they stand apart?",
+      "g": "p",
+      "e": {
+       "v": "takes-the-wrong-study",
+       "g": "takes-the-wrong-study",
+       "c": "takes-the-wrong-study"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "How much of the tree can be cut off by the edge?",
+      "g": "p",
+      "e": {
+       "v": "takes-the-wrong-study",
+       "g": "takes-the-wrong-study",
+       "c": "takes-the-wrong-study"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Is there room for the title at the top of the poster?",
+      "g": "p",
+      "e": {
+       "v": "takes-the-wrong-study",
+       "g": "takes-the-wrong-study",
+       "c": "takes-the-wrong-study"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Two people or three on the bench, and at which end?",
+      "g": "p",
+      "e": {
+       "v": "takes-the-wrong-study",
+       "g": "takes-the-wrong-study",
+       "c": "takes-the-wrong-study"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Will the gray cat be seen against the gray stairs?",
+      "g": "v",
+      "e": {
+       "p": "takes-the-wrong-study",
+       "g": "takes-the-wrong-study",
+       "c": "takes-the-wrong-study"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Should the scene be night with one lamp, or bright day?",
+      "g": "v",
+      "e": {
+       "p": "takes-the-wrong-study",
+       "g": "takes-the-wrong-study",
+       "c": "takes-the-wrong-study"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Where shall the darkest spot lie?",
+      "g": "v",
+      "e": {
+       "p": "takes-the-wrong-study",
+       "g": "takes-the-wrong-study",
+       "c": "takes-the-wrong-study"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Does the shadow side of the barn join the dark trees?",
+      "g": "v",
+      "e": {
+       "p": "takes-the-wrong-study",
+       "g": "takes-the-wrong-study",
+       "c": "takes-the-wrong-study"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Is the picture mostly pale or mostly deep?",
+      "g": "v",
+      "e": {
+       "p": "takes-the-wrong-study",
+       "g": "takes-the-wrong-study",
+       "c": "takes-the-wrong-study"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Will the face stand out if the coat is black?",
+      "g": "v",
+      "e": {
+       "p": "takes-the-wrong-study",
+       "g": "takes-the-wrong-study",
+       "c": "takes-the-wrong-study"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Can I leave the paper white for the snow only?",
+      "g": "v",
+      "e": {
+       "p": "takes-the-wrong-study",
+       "g": "takes-the-wrong-study",
+       "c": "takes-the-wrong-study"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Does the photo still work if I take it down to three grays?",
+      "g": "v",
+      "e": {
+       "p": "takes-the-wrong-study",
+       "g": "takes-the-wrong-study",
+       "c": "takes-the-wrong-study"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "How does the dancer’s back bend?",
+      "g": "g",
+      "e": {
+       "p": "takes-the-wrong-study",
+       "v": "takes-the-wrong-study",
+       "c": "takes-the-wrong-study"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Which way does the old tree lean in the storm?",
+      "g": "g",
+      "e": {
+       "p": "takes-the-wrong-study",
+       "v": "takes-the-wrong-study",
+       "c": "takes-the-wrong-study"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "How do the arms swing when somebody throws a ball?",
+      "g": "g",
+      "e": {
+       "p": "takes-the-wrong-study",
+       "v": "takes-the-wrong-study",
+       "c": "takes-the-wrong-study"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Does the dog in my idea run or creep?",
+      "g": "g",
+      "e": {
+       "p": "takes-the-wrong-study",
+       "v": "takes-the-wrong-study",
+       "c": "takes-the-wrong-study"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "How does a tired person sit?",
+      "g": "g",
+      "e": {
+       "p": "takes-the-wrong-study",
+       "v": "takes-the-wrong-study",
+       "c": "takes-the-wrong-study"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Where does the weight lie when someone carries a bucket?",
+      "g": "g",
+      "e": {
+       "p": "takes-the-wrong-study",
+       "v": "takes-the-wrong-study",
+       "c": "takes-the-wrong-study"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "How does the horse’s neck stretch when it eats?",
+      "g": "g",
+      "e": {
+       "p": "takes-the-wrong-study",
+       "v": "takes-the-wrong-study",
+       "c": "takes-the-wrong-study"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "What is the main sweep from the fist to the back foot of the fencer?",
+      "g": "g",
+      "e": {
+       "p": "takes-the-wrong-study",
+       "v": "takes-the-wrong-study",
+       "c": "takes-the-wrong-study"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Does the orange boat go with a violet sea?",
+      "g": "c",
+      "e": {
+       "p": "takes-the-wrong-study",
+       "v": "takes-the-wrong-study",
+       "g": "takes-the-wrong-study"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Should the evening be pink or yellow?",
+      "g": "c",
+      "e": {
+       "p": "takes-the-wrong-study",
+       "v": "takes-the-wrong-study",
+       "g": "takes-the-wrong-study"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Which green fits the brown of the roof?",
+      "g": "c",
+      "e": {
+       "p": "takes-the-wrong-study",
+       "v": "takes-the-wrong-study",
+       "g": "takes-the-wrong-study"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Is the red scarf too loud beside the red door?",
+      "g": "c",
+      "e": {
+       "p": "takes-the-wrong-study",
+       "v": "takes-the-wrong-study",
+       "g": "takes-the-wrong-study"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Are three crayons enough for this sunset, or do I need five?",
+      "g": "c",
+      "e": {
+       "p": "takes-the-wrong-study",
+       "v": "takes-the-wrong-study",
+       "g": "takes-the-wrong-study"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Would a bluish shadow look better than a brown one?",
+      "g": "c",
+      "e": {
+       "p": "takes-the-wrong-study",
+       "v": "takes-the-wrong-study",
+       "g": "takes-the-wrong-study"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "How does the yellow look when it lies next to gray?",
+      "g": "c",
+      "e": {
+       "p": "takes-the-wrong-study",
+       "v": "takes-the-wrong-study",
+       "g": "takes-the-wrong-study"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Which paper color suits my chalks?",
+      "g": "c",
+      "e": {
+       "p": "takes-the-wrong-study",
+       "v": "takes-the-wrong-study",
+       "g": "takes-the-wrong-study"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "plan-with-studies",
+   "can": "frame",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "study",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Four thumbnails of a bridge. In each one the bridge stands a finger’s width farther to the right.",
+      "a": "a view from below",
+      "no": {
+       "one more step to the right": "tries-the-same-again",
+       "the third one, drawn neatly": "finishes-the-study"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The first thumbnail took 25 minutes. It has a fine face in it.",
+      "a": "set a short timer",
+      "no": {
+       "sharpen the pencil more": "finishes-the-study",
+       "copy the face into all others": "tries-the-same-again"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "You know the place of all things. You are not sure whether the hero stands boldly or shyly.",
+      "a": "fast pose lines",
+      "no": {
+       "patches of color": "takes-the-wrong-study",
+       "three flat grays": "takes-the-wrong-study"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "All your thumbnails are wide, but the sheet on the easel is upright.",
+      "a": "The plan will not fit the sheet.",
+      "no": {
+       "The sheet is too large.": "changes-the-frame",
+       "Upright sheets need no plan.": "changes-the-frame"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "You choose number 3. A friend asks why.",
+      "a": "“The path leads to the door.”",
+      "no": {
+       "“It is the nicest.”": "chooses-without-reason",
+       "“It was the last one.”": "chooses-without-reason"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Halfway through a large drawing you notice that the main thing is lost at the edge.",
+      "a": "test other edges for it",
+      "no": {
+       "nothing; such a drawing is lost": "chooses-without-reason",
+       "replace the drawing": "finishes-the-study"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“Real artists always make thumbnails.”",
+      "a": "Many do, some do not.",
+      "no": {
+       "Yes, or they are not artists.": "chooses-without-reason",
+       "No, only beginners do.": "chooses-without-reason"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "You are drawing for fun in the park, five minutes for a duck.",
+      "a": "No, this is a study already.",
+      "no": {
+       "Yes, at least eight.": "chooses-without-reason",
+       "Yes, one for each feather.": "finishes-the-study"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A color study shows six tiny landscapes, with leaves and roof tiles. The question was: which sky color?",
+      "a": "leaves and tiles",
+      "no": {
+       "the six tries": "tries-the-same-again",
+       "the patches of sky": "takes-the-wrong-study"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Eight thumbnails lie on the table. Two are good for different reasons.",
+      "a": "join both in a ninth",
+      "no": {
+       "throw all of them away": "chooses-without-reason",
+       "draw both on one sheet, one over the other": "tries-the-same-again"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You planned the picture in lines only. In the large drawing the gray hat melts into the gray wall.",
+      "a": "the one in grays",
+      "no": {
+       "the one with quick poses": "takes-the-wrong-study",
+       "the one with frames": "takes-the-wrong-study"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Colors were tried with crayons, and the picture is painted with watercolor.",
+      "a": "The colors look different.",
+      "no": {
+       "The places will be wrong.": "takes-the-wrong-study",
+       "The poses get stiff.": "takes-the-wrong-study"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "You ask five friends which thumbnail they like. Three say A. Your aim was loneliness, and A looks cheerful.",
+      "a": "ask which one looks lonely",
+      "no": {
+       "take A, for three is most": "chooses-without-reason",
+       "take the one that nobody chose": "chooses-without-reason"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "All thumbnails were drawn from the same chair.",
+      "a": "stand up and look from elsewhere",
+      "no": {
+       "draw the same view darker": "tries-the-same-again",
+       "rub out the best one": "chooses-without-reason"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The thumbnail had air on the right. On the large sheet you moved everything to the middle.",
+      "a": "by marking places with light dots",
+      "no": {
+       "by drawing the details first": "finishes-the-study",
+       "by using a thicker pencil": "takes-the-wrong-study"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Studies 1 to 5 took ten minutes, and each is bad in its own way.",
+      "a": "No, you learned from them.",
+      "no": {
+       "Yes, only good ones count.": "chooses-without-reason",
+       "Yes, begin the large one now.": "chooses-without-reason"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You want to know if the poster can be read from afar.",
+      "a": "a tiny version, seen from two meters",
+      "no": {
+       "a full-size one with all the small print": "finishes-the-study",
+       "a list of its colors": "takes-the-wrong-study"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The model, a cat, will not sit still.",
+      "a": "many quick lines of its poses",
+      "no": {
+       "one slow outline": "finishes-the-study",
+       "patches of its fur colors": "takes-the-wrong-study"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You wrote below each thumbnail one word: calm, wild, funny, sad.",
+      "a": "choosing by aim",
+      "no": {
+       "saving time while drawing": "finishes-the-study",
+       "keeping the frame in form": "changes-the-frame"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“My first idea was the best, so the seven others were useless.”",
+      "a": "Now you know that it is the best.",
+      "no": {
+       "Right, stop after one next time.": "chooses-without-reason",
+       "Then the first was drawn best.": "chooses-without-reason"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A page says, “Two by two inches.” Your sheet is 12 by 18 inches.",
+      "a": "take 2 by 3 inches",
+      "no": {
+       "keep 2 by 2 inches": "changes-the-frame",
+       "cut the sheet to a square": "changes-the-frame"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Someone draws the best study in full detail, twice, and then has no wish to make the large one.",
+      "a": "stop much earlier",
+      "no": {
+       "draw the study three times": "finishes-the-study",
+       "leave out all studies": "chooses-without-reason"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The large sheet is 40 cm wide and 30 cm high. Your thumbnail is 8 cm wide.",
+      "a": "6 cm",
+      "no": {
+       "8 cm": "changes-the-frame",
+       "5 cm": "changes-the-frame"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Sheet: 30 by 45 cm, upright. The thumbnail is 6 cm wide.",
+      "a": "9 cm",
+      "no": {
+       "6 cm": "changes-the-frame",
+       "8 cm": "changes-the-frame"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A long picture for a wall, 60 cm by 20 cm. Thumbnail width 6 cm.",
+      "a": "2 cm",
+      "no": {
+       "3 cm": "changes-the-frame",
+       "4 cm": "changes-the-frame"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Picture: 24 cm wide, 18 cm high. Frames: A 8 by 6 cm, B 8 by 8 cm, C 6 by 8 cm, width first.",
+      "a": "A",
+      "no": {
+       "C": "changes-the-frame",
+       "B": "changes-the-frame"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A square picture is planned. Your frames measure 6 by 4 cm.",
+      "a": "use 4 by 4 cm",
+      "no": {
+       "use 4 by 6 cm": "changes-the-frame",
+       "keep them, small is small": "changes-the-frame"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You have 30 minutes before the large drawing. Each thumbnail takes 3 minutes, and choosing takes 6.",
+      "a": "8",
+      "no": {
+       "12": "chooses-without-reason",
+       "10": "chooses-without-reason"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "One hour in all. The large drawing needs 45 minutes. Six studies are planned.",
+      "a": "2.5 minutes",
+      "no": {
+       "6 minutes": "finishes-the-study",
+       "10 minutes": "finishes-the-study"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "In your thumbnail, 8 cm wide, the tree stands 2 cm from the left edge. The large sheet is 40 cm wide.",
+      "a": "10 cm from the edge",
+      "no": {
+       "8 cm from the edge": "changes-the-frame",
+       "2 cm from the edge": "changes-the-frame"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "four-frames-far-apart",
+   "can": "four",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a chair by a window",
+      "w": "20 by 15 cm",
+      "f": "8 by 6 cm"
+     },
+     {
+      "s": "a bike against a wall",
+      "w": "27 by 18 cm",
+      "f": "9 by 6 cm"
+     },
+     {
+      "s": "a cake on a table",
+      "w": "20 by 20 cm",
+      "f": "6 by 6 cm"
+     }
+    ]
+   },
+   "materials": "pencil, ruler, paper, timer",
+   "setup": "subject: {s}; the large picture will be {w}; frames {f}",
+   "ask": "check first: did both sides shrink by the same number? | four frames, two minutes each; each must differ in something big | 1: whole thing, small, much room | 2: so near that the edges cut it off | 3: from above or from below | 4: an idea of your own | write a word for the mood below each | choose one for this aim: somebody has just left | finish the sentence: I take number ..., because in it one can see ...",
+   "watch": [
+    {
+     "see": "two frames look alike",
+     "means": "the change was small",
+     "next": "double the size, or change the point of view"
+    },
+    {
+     "see": "the timer rang and it is not finished",
+     "means": "it need not be",
+     "next": "is the idea clear? then go on"
+    },
+    {
+     "see": "you cannot choose",
+     "means": "the aim is not in your mind",
+     "next": "read the aim aloud and cross out two"
+    },
+    {
+     "see": "the frame has another form",
+     "means": "only one side was divided",
+     "next": "divide both sides by the same number"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade"
+  },
+  {
+   "id": "two-questions-two-studies",
+   "can": "decide",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a goalkeeper jumps for the ball",
+      "a": "gesture",
+      "b": "placement"
+     },
+     {
+      "p": "a small boat on an evening sea",
+      "a": "color",
+      "b": "tone"
+     },
+     {
+      "p": "a crowded market with one quiet person",
+      "a": "placement",
+      "b": "tone"
+     }
+    ]
+   },
+   "materials": "pencil, a few colored pencils, paper, timer",
+   "setup": "planned picture: {p}",
+   "ask": "write two things you do not know yet: one for a {a} study, one for a {b} study, each as a question | make three tries for each question, one or two minutes a try | answer both questions in one sentence each | join the two answers in one frame: does it still work? | wait ten minutes or show it: what is seen first? | say which question you would ask next, and with which study",
+   "watch": [
+    {
+     "see": "the study answers something else",
+     "means": "the question was too wide",
+     "next": "write it as: whether ... or ..."
+    },
+    {
+     "see": "the tries got better and better drawn",
+     "means": "then they are drawings, not studies",
+     "next": "set the timer shorter"
+    },
+    {
+     "see": "the two answers do not fit each other",
+     "means": "that happens",
+     "next": "change the weaker one and try again"
+    },
+    {
+     "see": "no question comes to mind",
+     "means": "think of what went wrong last time",
+     "next": "begin with: what should be seen first?"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade"
+  }
+ ],
+ "left_out": {
+  "tone plans in depth": "compositional-value-thumbnail-sketches",
+  "gesture drawing itself": "gesture-and-visual-flow",
+  "enlarging a sketch by a grid": "grid-enlargement or compositional-sketching"
+ },
+ "sources": [
+  "https://conceptartempire.com/thumbnail-sketching/ (opened: a few minutes each, many ideas, few tones)",
+  "own reasoning; ratios by script",
+  "https://www.creativebloq.com (ImagineFX, summary only: same proportions as the final)"
+ ],
+ "lines": {
+  "study": "somebody plans a picture and does not know something yet. which quick study gives the answer?",
+  "study.p": "the question is where, how large, or which frame",
+  "study.v": "the question is light or dark",
+  "study.g": "the question is how a body leans, turns or moves",
+  "study.c": "the question is which colors go together",
+  "study.w1": "this is about place",
+  "study.w2": "the form of the frame is open",
+  "study.w3": "a line needs its place",
+  "study.w4": "this is about size in the frame",
+  "study.w5": "this is about spacing",
+  "study.w6": "the frame decides",
+  "study.w7": "space has to be shared out",
+  "study.w8": "number and place",
+  "study.w9": "two grays may be too alike",
+  "study.w10": "light and dark are open",
+  "study.w11": "dark is shared out",
+  "study.w12": "dark shapes may melt together",
+  "study.w13": "one tone will rule",
+  "study.w14": "contrast is the question",
+  "study.w15": "the lightest tone is being saved",
+  "study.w16": "tones get joined",
+  "study.w17": "the line of a movement",
+  "study.w18": "the line of a movement",
+  "study.w19": "a movement is caught in a few lines",
+  "study.w20": "the pose tells",
+  "study.w21": "the pose of the whole body",
+  "study.w22": "the lean of the body shows it",
+  "study.w23": "the main line of the animal",
+  "study.w24": "one line through the body",
+  "study.w25": "two hues are tried side by side",
+  "study.w26": "hue is open",
+  "study.w27": "hues are compared",
+  "study.w28": "two reds are set side by side",
+  "study.w29": "the palette is chosen",
+  "study.w30": "the hue of a shadow",
+  "study.w31": "neighbors change how a color looks",
+  "study.w32": "the ground is a color too",
+  "study.i1": "What do you try next?",
+  "study.i1.why": "Close neighbors teach little. A big change shows something new.",
+  "study.i2": "What would you do from now on?",
+  "study.i2.why": "The study should answer a question, not be finished.",
+  "study.i3": "Which study helps?",
+  "study.i3.why": "The question is about the body, so draw the body, fast.",
+  "study.i4": "What is the trouble?",
+  "study.i4.why": "Things that fit side by side in a wide frame get squeezed in an upright one.",
+  "study.i5": "Which answer helps most?",
+  "study.i5.why": "This reason can be seen and tested.",
+  "study.i6": "What can a quick thumbnail still do now?",
+  "study.i6.why": "A few small frames show whether another edge would save it.",
+  "study.i7": "What do you answer?",
+  "study.i7.why": "It is a tool. Use it where a large mistake would cost much.",
+  "study.i8": "Do you need thumbnails first?",
+  "study.i8.why": "A plan pays off when the picture takes long.",
+  "study.i9": "What was too much?",
+  "study.i9.why": "Patches of roof, field and sky would have answered it.",
+  "study.i10": "What can you do besides choosing one?",
+  "study.i10.why": "Tries can be combined. Test whether the two good things go together.",
+  "study.i11": "Which study was missing?",
+  "study.i11.why": "Lines do not show whether two tones are alike.",
+  "study.i12": "What may go wrong?",
+  "study.i12.why": "Try the colors with the material you will use.",
+  "study.i13": "What do you do?",
+  "study.i13.why": "The question must fit the aim.",
+  "study.i14": "What is an easy way to a new idea?",
+  "study.i14.why": "Another place gives other overlaps and sizes.",
+  "study.i15": "How could you have noticed sooner?",
+  "study.i15.why": "Carry the places over, then draw.",
+  "study.i16": "Was the time lost?",
+  "study.i16.why": "Mistakes cost two minutes here, and hours on the large sheet.",
+  "study.i17": "Which quick test fits?",
+  "study.i17.why": "A small picture seen from close by looks like a large one from afar.",
+  "study.i18": "What do you draw?",
+  "study.i18.why": "Thirty seconds are enough for the main line of a pose.",
+  "study.i19": "What is that good for?",
+  "study.i19.why": "You can compare the word with what you want the picture to say.",
+  "study.i20": "What is a fair answer?",
+  "study.i20.why": "Without the others you would have nothing to compare it with.",
+  "study.i21": "How do you change the advice?",
+  "study.i21.why": "12 and 18, each divided by 6, are 2 and 3.",
+  "study.i22": "What could they do next time?",
+  "study.i22.why": "A study may stay rough. Keep the joy for the large picture.",
+  "study.i23": "How high must it be?",
+  "study.i23.why": "Both sides are divided by 5: 30 ÷ 5 = 6.",
+  "study.i24": "How high must it be?",
+  "study.i24.why": "Both sides are divided by 5: 45 ÷ 5 = 9.",
+  "study.i25": "How high must it be?",
+  "study.i25.why": "Both sides are divided by 10: 20 ÷ 10 = 2.",
+  "study.i26": "Which frame fits?",
+  "study.i26.why": "24 ÷ 3 = 8 and 18 ÷ 3 = 6.",
+  "study.i27": "What do you change?",
+  "study.i27.why": "A square needs a square frame.",
+  "study.i28": "How many thumbnails can you make?",
+  "study.i28.why": "30 − 6 = 24, and 24 ÷ 3 = 8.",
+  "study.i29": "How long may each study take at most?",
+  "study.i29.why": "60 − 45 = 15 minutes for six studies.",
+  "study.i30": "Where does the tree stand there?",
+  "study.i30.why": "The sheet is 5 times as wide, so 2 cm become 10 cm."
+ }
+}

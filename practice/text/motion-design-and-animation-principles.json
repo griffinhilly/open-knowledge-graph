@@ -1,0 +1,154 @@
+{
+ "title": "Motion on screens",
+ "intro": "You are learning what motion on a screen is for. You read times and places, and you use the rules that protect people.",
+ "errors": {
+  "moves-for-show": {
+   "means": "You may be adding motion without a job.",
+   "next": "Ask: what would the user miss without it?"
+  },
+  "faster-is-always-better": {
+   "means": "You may be thinking that short is always good.",
+   "next": "Ask: could the eye still follow it?"
+  },
+  "misreads-the-steps": {
+   "means": "You may be mixing up places and steps.",
+   "next": "Ask: how far does it go in each tenth?"
+  },
+  "forgets-who-is-harmed": {
+   "means": "You may be leaving out people whom flashing or motion harms.",
+   "next": "Ask: who cannot look at this, and can they stop it?"
+  },
+  "slips-with-the-times": {
+   "means": "You may be mixing up units or counts per second.",
+   "next": "Ask: how many fit into one second?"
+  },
+  "mixes-up-the-jobs": {
+   "means": "You may be mixing up the jobs of motion.",
+   "next": "Ask: does it show a place, answer you or lead your eye?"
+  }
+ },
+ "tasks": {
+  "what-is-this-motion-for": {
+   "title": "What is the motion for?",
+   "about": "This checks that you can tell what a motion is for."
+  },
+  "read-times-and-rules": {
+   "title": "Times and rules",
+   "about": "This checks that you can read times and places and use the rules on flashing and stopping."
+  },
+  "six-frames-on-paper": {
+   "title": "Six frames on paper",
+   "materials": "paper, pencil, ruler",
+   "setup": "Motion: {x}\nJob: {j}",
+   "say": "Write the job in one sentence; if you cannot, choose another motion. Draw a line 10 centimeters long, start left and end right. Mark six places of the thing at equal times, so it starts fast and ends softly. Measure the steps. On a second line, draw one speed. Draw six small frames for the version you like better. Write how long it takes in tenths of a second, and why. Add what a person with motion switched off sees.",
+   "watch": [
+    {
+     "see": "If all the steps are the same length.",
+     "means": "That is one speed.",
+     "next": "Make the first step the longest and shorten each next one."
+    },
+    {
+     "see": "If the last step is the longest.",
+     "means": "It gets faster and stops with a bump.",
+     "next": "Turn the order of the steps around."
+    },
+    {
+     "see": "If your job is “it looks nice”.",
+     "means": "Nothing would be lost without the motion.",
+     "next": "Ask what the user would wonder if it did not move."
+    }
+   ],
+   "safety": "Work on paper only. Do not make or look for flashing pictures: they can set off a seizure in some people."
+  },
+  "say-it-without-moving": {
+   "title": "Say it without moving",
+   "materials": "pencil and paper",
+   "setup": "Motion: {x}",
+   "say": "Write what the motion tells: where from, what happened or where to look. Find two ways to tell the same without movement. Try a word, a line, a frame, a place or a before-and-after picture. Sketch both. Which one also works for somebody who listens to the page? Write one rule for your app: what happens when “reduce motion” is on?",
+   "watch": [
+    {
+     "see": "If the still version tells less.",
+     "means": "That can happen; something is lost.",
+     "next": "Find a word that would bring it back."
+    },
+    {
+     "see": "If your rule says “everything is off”.",
+     "means": "Answers may vanish too.",
+     "next": "Turn off the movement and keep the message."
+    },
+    {
+     "see": "If both of your ways are pictures.",
+     "means": "A listener gets nothing from them.",
+     "next": "Add a sentence that can be read aloud."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "job": "What is this motion for? Tap one. Then tap the check mark.",
+  "job.w": "It keeps places clear: what came from where, and where it is now.",
+  "job.a": "It tells you that your action has arrived, or that it did not work.",
+  "job.e": "Something needs attention, and the motion is the only one there.",
+  "job.d": "It tells nothing. It only takes attention or time.",
+  "times.i1": "How does it move? Tap one. Then tap the check mark.",
+  "times.i1.why": "The steps are 40, 30, 18, 9, 3: shorter and shorter. This is ease-out.",
+  "times.i2": "How does it move? Tap one. Then tap the check mark.",
+  "times.i2.why": "Each step is 20 millimeters. That is linear motion.",
+  "times.i3": "How does it move? Tap one. Then tap the check mark.",
+  "times.i3.why": "The steps are 3, 9, 18, 30, 40: longer and longer. This is ease-in.",
+  "times.i4": "When is it fastest? Tap one. Then tap the check mark.",
+  "times.i4.why": "In the first tenth it covers 40 millimeters, more than in any other.",
+  "times.i5": "Does it keep the three-flashes rule? Tap one. Then tap the check mark.",
+  "times.i5.why": "The web standard allows at most three flashes in any one second. More can set off a seizure in some people.",
+  "times.i6": "Does it break the three-flashes rule? Tap one. Then tap the check mark.",
+  "times.i6.why": "6 divided by 3 is 2. It may still annoy; most pages do better without it.",
+  "times.i7": "Why is a stop button not enough here? Tap one. Then tap the check mark.",
+  "times.i7.why": "That is why such flashing is left out from the start.",
+  "times.i8": "What does the web standard ask for? Tap one. Then tap the check mark.",
+  "times.i8.why": "It starts by itself and lasts more than five seconds beside other content.",
+  "times.i9": "Who set it, and what should the app do? Tap one. Then tap the check mark.",
+  "times.i9.why": "Some people get dizzy or sick from large motion. The app can ask the phone for this setting.",
+  "times.i10": "What takes the place of the motion? Tap one. Then tap the check mark.",
+  "times.i10.why": "The news must stay, even if the motion goes.",
+  "times.i11": "Which motion is essential? Tap one. Then tap the check mark.",
+  "times.i11.why": "Without it the content itself would be lost. The other two only decorate.",
+  "times.i12": "How long is that? Tap one. Then tap the check mark.",
+  "times.i12.why": "1,000 milliseconds are one second, and 250 is a quarter of 1,000.",
+  "times.i13": "How much waiting does it add in a day? Tap one. Then tap the check mark.",
+  "times.i13.why": "300 seconds are 5 minutes. At a quarter of a second it would be 75 seconds.",
+  "times.i14": "Which of the two should be shorter? Tap one. Then tap the check mark.",
+  "times.i14.why": "What charms once is in the way at the fortieth time.",
+  "times.i15": "What went wrong? Tap one. Then tap the check mark.",
+  "times.i15.why": "A change that cannot be seen tells nothing. Give a large change two or three tenths of a second.",
+  "times.i16": "What would you change first? Tap one. Then tap the check mark.",
+  "times.i16.why": "A small change needs little time. Nearly a second feels like a machine that is stuck.",
+  "times.i17": "What fits a card that comes in? Tap one. Then tap the check mark.",
+  "times.i17.why": "It answers at once, and the eye can settle on it as it slows down.",
+  "times.i18": "What do the drawings show? Tap one. Then tap the check mark.",
+  "times.i18.why": "The gaps shrink from left to right: less way in the same time.",
+  "times.i19": "What do the drawings show? Tap one. Then tap the check mark.",
+  "times.i19.why": "The gaps grow: more way in the same time.",
+  "times.i20": "How many drawings are needed? Tap one. Then tap the check mark.",
+  "times.i20.why": "Half of 12 is 6.",
+  "times.i21": "Where will the eye go? Tap one. Then tap the check mark.",
+  "times.i21.why": "If only the message moved, it would win.",
+  "times.i22": "What does the motion promise wrongly? Tap one. Then tap the check mark.",
+  "times.i22.why": "Left and right are used as places. “Back” should come from the other side.",
+  "times.i23": "What is the ring good for? Tap one. Then tap the check mark.",
+  "times.i23.why": "Past about ten seconds, people want to know how far it is. A turning ring looks the same when things are stuck.",
+  "times.i24": "What is wrong with this advice? Tap one. Then tap the check mark.",
+  "times.i24.why": "Too slow is a wait, and too fast is a riddle. The size of the change decides.",
+  "times.i25": "Which test is right? Tap one. Then tap the check mark.",
+  "times.i25.why": "If nobody loses the way or misses an answer, it was only ornament.",
+  "times.i26": "What happens in this principle of cartoon makers? Tap one. Then tap the check mark.",
+  "times.i26.why": "Cartoon makers call it anticipation. A small move the other way prepares the eye.",
+  "times.i27": "What do these two have in common? Tap one. Then tap the check mark.",
+  "times.i27.why": "The change of form makes a push visible.",
+  "times.i28": "What would you check before you put it online? Tap one. Then tap the check mark.",
+  "times.i28.why": "A warning alone does not make it safe. There are tools that measure flashes; if it breaks the rule, cut or change that part.",
+  "times.i29": "Why is “plays by itself, forever” a poor choice? Tap one. Then tap the check mark.",
+  "times.i29.why": "The eye is drawn to movement. Let it wave once, or let the reader start it.",
+  "times.i30": "How long may it take, if the rule is kept? Tap one. Then tap the check mark.",
+  "times.i30.why": "What leaves needs less attention. Nielsen Norman Group names 200 to 250 for such a case."
+ }
+}

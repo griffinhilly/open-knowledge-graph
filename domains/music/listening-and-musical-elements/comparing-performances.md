@@ -24,52 +24,76 @@ status: draft
 # Comparing Performances
 
 ## Core Idea
-The same piece of music can sound very different when performed by different musicians. Performers make choices about tempo, dynamics, articulation, and tone color that shape their interpretation. Comparing performances develops critical listening skills and reveals that music is not just a fixed set of notes but a living art form brought to life by each performer.
+Two performers can play the same piece and differ in tempo, loudness, joining of notes and tone color. You compare one thing at a time, at the same spot and equally loud. First write what you find, then write what you like. Which one you like is yours to say. What is in the sound can be checked.
 
 ## How It's Best Learned
-Listen to two different recordings of the same piece and make a chart comparing tempo, dynamics, tone quality, and overall feeling. Discuss which interpretation you prefer and why, using specific musical evidence. Have two students perform the same short piece and compare their choices.
+You can work alone or with any partner.
+
+1. Choose one short passage, 20 to 30 seconds, in two recordings.
+2. Set both to the same low loudness.
+3. First round: listen only for tempo. Tap 10 beats and time them with a clock.
+4. Then listen only for loudness. Next, listen for joined or cut notes. Last, listen for tone color.
+5. Write each finding so that somebody else could check it.
+6. With filmed performances, cover the picture, or watch only the picture. See whether your judgment changes.
+7. Last of all, say which you like, and why.
+
+If you do not use hearing, use the wave pictures in a free audio program, or two films. Compare length, height and gaps. If you are stuck, ask only “which one is faster?”
+
+Keep the volume so low that you can talk over it; headphones low, or none; sing, do not shout.
 
 ## Common Misconceptions
-- Thinking one performance is objectively correct and others are wrong; interpretation is a valid artistic choice.
-- Believing the fastest or loudest performance is the best; musicality matters more than extremes.
-- Assuming the composer's markings leave no room for interpretation; performers always bring personal expression.
+- “The longer recording is slower.” It may play the repeats or hold the last note longer.
+- “Louder is better.” The louder one often wins at first, so make both equally loud.
+- There is no rule that says “there is one right way.” A score leaves much open, and players choose.
+- A belief to check: “the notes are always fixed.” In jazz, raga and much older European music, players add or change notes by the style’s rules.
+- “I only judge by ear.” What you see can change your judgment.
 
 ## Questions
 
 ```yaml
-- question: "When comparing two performances of the same piece, which factor is least controllable by the performer?"
+- question: "Two pianists play the same printed page. Which is most likely to be the same in both?"
   type: multiple-choice
-  options: ["Tempo and pacing", "Dynamics and expression", "The notes written on the page", "Articulation and phrasing"]
-  answer: 2
-  explanation: "The notes themselves are fixed by the composer and cannot be changed. A performer can control how fast, loud, connected, or expressive they play, but not which notes to play."
+  options: ["The tempo", "The loudness", "The color of the sound", "The order of the notes"]
+  answer: 3
+  explanation: "For a printed piece like this, both usually keep the notes. In jazz or raga even the notes may differ."
 
 - question: "Two different performances of the same piece will always sound identical."
   type: true-false
   answer: false
   explanation: "Every performer interprets a piece differently through choices about tempo, dynamics, articulation, and expression. These interpretive choices are part of what makes each performance unique."
 
-- question: "Why is it valuable to listen to multiple performances of the same piece?"
+- question: "You want to know which of two recordings is faster. What do you do first?"
   type: multiple-choice
-  options: ["To find out which performance is objectively the best", "To hear different valid interpretations and understand multiple ways to bring the piece to life", "To prove that some performances are wrong", "To memorize how the piece should be played"]
+  options: ["Compare the total times", "Time ten beats in each", "Choose the one you like", "Turn up the older one"]
   answer: 1
-  explanation: "Comparing performances shows you that there are multiple valid ways to interpret a piece, and helps you develop your own musical taste and understanding of interpretive choice."
+  explanation: "The total time can mislead, because one player may take the repeats. Ten beats at the same spot tell the speed."
 
 - question: "Faster tempos are always better than slower tempos in classical music."
   type: true-false
   answer: false
   explanation: "Neither faster nor slower is inherently better. Different tempos can create different moods and effects, and the best tempo depends on the musical context and the performer's interpretation."
 
-- question: "Listen to two recordings of a piece and identify one significant difference in how they are performed. What effect does that difference have on the music?"
+- question: "Compare two performances of one short passage. Name one difference that somebody else could check, and one opinion of your own."
   type: short-answer
-  answer: "Example: In two recordings of 'Clair de Lune,' one pianist plays it more slowly with gentle, soft dynamics, creating a dreamy and intimate feeling. The other pianist plays it slightly faster with more varied dynamics, creating a more active and engaging feeling. The slower version emphasizes the moonlight imagery, while the faster version emphasizes the music's underlying structure."
-  explanation: "A good answer compares a specific difference (tempo, dynamics, articulation, etc.) and explains how that difference changes the emotional or musical effect of the piece."
+  answer: "Example: ten beats take 6 seconds in the first and 8 in the second, so the second is slower. That can be checked. I like the slower one better, and that is my opinion. Any other piece and difference is right too."
+  explanation: "A good answer keeps the finding and the opinion apart."
 
 ```
 
 ## Explainer
 
-When you listen to two different performances of the same piece of music, you'll notice that they sound different even though the notes are the same. This happens because performers make interpretive choices about **tempo** (how fast to play), **dynamics** (how loud or soft), **articulation** (how connected or separated to make the notes), **phrasing** (where to breathe and shape the phrases), and **expression** (the overall mood and feeling). These choices are part of a performer's personal interpretation.
+Two performers can play the same piece and sound different. What may differ? The **tempo** and timing. The **dynamics** (loud and soft). The **articulation** (joined or cut). The **tone color** (the kind of sound).
 
-Comparing performances is a powerful way to develop your ear and your understanding of music. By listening to multiple interpretations of the same piece, you discover that there isn't just one "correct" way to play a piece. Instead, there are many valid interpretations, each bringing out different aspects of the music. A slower, gentler performance might emphasize beauty and intimacy, while a faster, more energetic performance might emphasize rhythm and drive. A performance with lots of dynamic contrast might feel dramatic and engaging, while a more even performance might feel calm and meditative.
+How far the notes themselves are fixed depends on the music. In much jazz, raga and older European music, players add or change notes by the style’s rules.
 
-Masters of music build their interpretive skills partly by studying how great performers have approached the same pieces. By comparing different recordings, you train yourself to hear the choices performers make and to develop your own sense of how you would like to play or perform music. This deep listening skill transfers to all musical activities—whether you're learning to play an instrument, singing, composing, or simply appreciating music more fully.
+**A fair comparison** follows a few rules. Take the same passage in both. Make both equally loud. Listen for one thing at a time, and listen several rounds.
+
+**A worked example.** Both takes play 16 bars with 4 beats each, which makes 64 beats. Take 1 needs 32 seconds. 64 beats in 32 seconds are 2 beats a second, or 120 a minute. Take 2 needs 40 seconds. 64 beats in 40 seconds are 1.6 beats a second, or 96 a minute. So take 1 is faster. You can turn the sum round. 48 beats at 96 a minute take 48 ÷ 96 = half a minute, so 30 seconds.
+
+The total time of a whole recording can mislead. A take may play the repeats or hold the last note longer. Loudness can mislead too, since the louder one often wins at first. Glenn Gould recorded Bach’s Goldberg Variations twice. The one recorded in 1955 lasts 38:34, and the one from 1981 lasts 51:18. In the second he also repeats many sections.
+
+**Finding and opinion.** “The second player cuts the notes short” is a finding. “The second is nicer” is an opinion. You may say both, but keep them apart.
+
+Some things make a test unfair: another passage, a louder speaker or a better microphone.
+
+Seeing counts too. In one set of experiments, people picked the winners of competitions better from silent film than from sound. So listen once without the picture, or name what comes from the picture.

@@ -1,0 +1,948 @@
+{
+ "topic": "identifying-misinformation-and-bias",
+ "learner": "self",
+ "understand": {
+  "mis": "misinformation: false, but passed on without meaning to deceive; many who pass it on believe it; disinformation: false and made or spread on purpose to deceive",
+  "bias": "bias: a tilt to one side; a report can hold only true facts and still tilt, by what it leaves out or by loaded words; often nobody means to do it",
+  "three": "three questions: is it true? what is missing? which word tells me what to feel?",
+  "far": "a headline may not say more than the text: watch some and all, may and does, one trial and proof, together and because",
+  "compare": "no single report shows everything; read a second one from somebody who sees it otherwise, and look where they part",
+  "pull": "strong feeling and hurry are a sign to slow down, in news as in false messages",
+  "kind": "anybody can be fooled; correct the claim, not the person"
+ },
+ "can": {
+  "fault": {
+   "claim": "recognize",
+   "does": "tells false, left out and loaded words apart"
+  },
+  "carry": {
+   "claim": "explain",
+   "does": "finds the headline that the text supports"
+  },
+  "put-back": {
+   "claim": "produce",
+   "does": "turns a tilted report into a fair one"
+  },
+  "tell": {
+   "claim": "transfer",
+   "does": "corrects a claim without shaming anybody"
+  }
+ },
+ "errors": {
+  "calls-it-false": {
+   "looks": "calls a true sentence false",
+   "suggests": "may feel the tilt and take it for a lie",
+   "next": "check each word against the facts: is one wrong?"
+  },
+  "misses-the-false-part": {
+   "looks": "takes a false report for a true one",
+   "suggests": "may have read past a number or a small word",
+   "next": "lay the report beside the facts, piece by piece"
+  },
+  "misses-what-is-gone": {
+   "looks": "does not see that a fact is missing",
+   "suggests": "what is not there is hard to see",
+   "next": "tick off each fact: is it in the report?"
+  },
+  "overlooks-the-loaded-word": {
+   "looks": "does not see the word that judges",
+   "suggests": "the facts are complete, so it seems fair",
+   "next": "take the word out: does a fact get lost?"
+  },
+  "finds-a-fault-in-a-fair-one": {
+   "looks": "sees a fault in a fair report",
+   "suggests": "may have become suspicious of everything",
+   "next": "name the fault aloud; if you cannot, there may be none"
+  },
+  "goes-too-far": {
+   "looks": "picks a headline that says more than the text",
+   "suggests": "the stronger line sounds better",
+   "next": "underline all, never, always, proves: does the text say it?"
+  },
+  "turns-it-round": {
+   "looks": "picks a headline that says the opposite or swaps cause and effect",
+   "suggests": "may have read quickly",
+   "next": "say the text again in your own words first"
+  }
+ },
+ "tasks": [
+  {
+   "id": "fair-false-or-tilted",
+   "can": "fault",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "rep",
+    "silent": true,
+    "groups": {
+     "c": "fair: the facts, both sides, plain words",
+     "f": "false: it goes against the facts",
+     "s": "true, but something important is left out",
+     "w": "complete, but loaded with judging words"
+    },
+    "items": [
+     {
+      "t": "Facts: 40 came to the concert; 6 left early.\nReport: “Forty people came to the concert. Six left before the end.”",
+      "g": "c",
+      "e": {
+       "f": "finds-a-fault-in-a-fair-one",
+       "s": "finds-a-fault-in-a-fair-one",
+       "w": "finds-a-fault-in-a-fair-one"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Facts: the pool will cost 2 million; a repair would cost 1.6 million.\nReport: “A new pool costs 2 million, a repair 1.6 million.”",
+      "g": "c",
+      "e": {
+       "f": "finds-a-fault-in-a-fair-one",
+       "s": "finds-a-fault-in-a-fair-one",
+       "w": "finds-a-fault-in-a-fair-one"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Facts: 3 of 5 judges chose Ada, 2 chose Ben.\nReport: “Ada won by three votes to two.”",
+      "g": "c",
+      "e": {
+       "f": "finds-a-fault-in-a-fair-one",
+       "s": "finds-a-fault-in-a-fair-one",
+       "w": "finds-a-fault-in-a-fair-one"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Facts: the new bus is faster and has fewer seats.\nReport: “The new bus saves 10 minutes but has 20 seats fewer.”",
+      "g": "c",
+      "e": {
+       "f": "finds-a-fault-in-a-fair-one",
+       "s": "finds-a-fault-in-a-fair-one",
+       "w": "finds-a-fault-in-a-fair-one"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Facts: a trial with 12 plants; 7 grew taller.\nReport: “In a small trial, 7 of 12 plants grew taller.”",
+      "g": "c",
+      "e": {
+       "f": "finds-a-fault-in-a-fair-one",
+       "s": "finds-a-fault-in-a-fair-one",
+       "w": "finds-a-fault-in-a-fair-one"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Facts: the bakery closed; nobody knows why.\nReport: “The bakery has closed. The reason is not known.”",
+      "g": "c",
+      "e": {
+       "f": "finds-a-fault-in-a-fair-one",
+       "s": "finds-a-fault-in-a-fair-one",
+       "w": "finds-a-fault-in-a-fair-one"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Facts: the town cut 11 old trees and planted 30 young ones.\nReport: “Eleven old trees were cut, and thirty young ones were planted.”",
+      "g": "c",
+      "e": {
+       "f": "finds-a-fault-in-a-fair-one",
+       "s": "finds-a-fault-in-a-fair-one",
+       "w": "finds-a-fault-in-a-fair-one"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Facts: more visitors than last year, fewer than two years ago.\nReport: “The museum had more visitors than last year, but fewer than the year before that.”",
+      "g": "c",
+      "e": {
+       "f": "finds-a-fault-in-a-fair-one",
+       "s": "finds-a-fault-in-a-fair-one",
+       "w": "finds-a-fault-in-a-fair-one"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Facts: 40 came to the concert; 6 left early.\nReport: “Half of the guests left early.”",
+      "g": "f",
+      "e": {
+       "c": "misses-the-false-part",
+       "s": "misses-the-false-part",
+       "w": "misses-the-false-part"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Facts: 3 of 5 judges chose Ada, 2 chose Ben.\nReport: “All the judges were for Ada.”",
+      "g": "f",
+      "e": {
+       "c": "misses-the-false-part",
+       "s": "misses-the-false-part",
+       "w": "misses-the-false-part"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Facts: the bakery closed; nobody knows why.\nReport: “The bakery closed because the bread was bad.”",
+      "g": "f",
+      "e": {
+       "c": "misses-the-false-part",
+       "s": "misses-the-false-part",
+       "w": "misses-the-false-part"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Facts: the photo shows the flood of 2009.\nReport, under the photo: “Our street this morning.”",
+      "g": "f",
+      "e": {
+       "c": "misses-the-false-part",
+       "s": "misses-the-false-part",
+       "w": "misses-the-false-part"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Facts: the mayor said, “I have not decided yet.”\nReport: “The mayor has said yes to the road.”",
+      "g": "f",
+      "e": {
+       "c": "misses-the-false-part",
+       "s": "misses-the-false-part",
+       "w": "misses-the-false-part"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Facts: the bridge was closed for 3 days.\nReport: “For weeks nobody could cross the bridge.”",
+      "g": "f",
+      "e": {
+       "c": "misses-the-false-part",
+       "s": "misses-the-false-part",
+       "w": "misses-the-false-part"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Facts: the price of a ticket went from 4 to 5 dollars.\nReport: “Tickets now cost twice as much.”",
+      "g": "f",
+      "e": {
+       "c": "misses-the-false-part",
+       "s": "misses-the-false-part",
+       "w": "misses-the-false-part"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Facts: the study asked 60 people in one town.\nReport: “A study of the whole country shows ...”",
+      "g": "f",
+      "e": {
+       "c": "misses-the-false-part",
+       "s": "misses-the-false-part",
+       "w": "misses-the-false-part"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Facts: 40 came to the concert; 6 left early.\nReport: “People walked out of the concert before the end.”",
+      "g": "s",
+      "e": {
+       "c": "misses-what-is-gone",
+       "f": "calls-it-false",
+       "w": "misses-what-is-gone"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Facts: the pool will cost 2 million; a repair would cost 1.6 million.\nReport: “The new pool will cost 2 million.”",
+      "g": "s",
+      "e": {
+       "c": "misses-what-is-gone",
+       "f": "calls-it-false",
+       "w": "misses-what-is-gone"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Facts: the new bus is faster and has fewer seats.\nReport: “The new bus saves you 10 minutes on each trip.”",
+      "g": "s",
+      "e": {
+       "c": "misses-what-is-gone",
+       "f": "calls-it-false",
+       "w": "misses-what-is-gone"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Facts: a trial of a plant food with 12 plants; 7 grew taller, 5 did not.\nReport: “Seven plants grew taller with our plant food!”",
+      "g": "s",
+      "e": {
+       "c": "misses-what-is-gone",
+       "f": "calls-it-false",
+       "w": "misses-what-is-gone"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Facts: the town cut 11 old trees and planted 30 young ones.\nReport: “The town has cut eleven old trees.”",
+      "g": "s",
+      "e": {
+       "c": "misses-what-is-gone",
+       "f": "calls-it-false",
+       "w": "misses-what-is-gone"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Facts: more visitors than last year, fewer than two years ago.\nReport: “More visitors than last year!”",
+      "g": "s",
+      "e": {
+       "c": "misses-what-is-gone",
+       "f": "calls-it-false",
+       "w": "misses-what-is-gone"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Facts: of 200 letters, 190 were for the park, 10 against.\nReport: “Letters against the park have reached the town hall.”",
+      "g": "s",
+      "e": {
+       "c": "misses-what-is-gone",
+       "f": "calls-it-false",
+       "w": "misses-what-is-gone"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Facts: Kim was late once in 90 days.\nReport: “Kim was late in March.”",
+      "g": "s",
+      "e": {
+       "c": "misses-what-is-gone",
+       "f": "calls-it-false",
+       "w": "misses-what-is-gone"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Facts: 40 came to the concert; 6 left early.\nReport: “Forty came; six poor souls fled the torture before the end.”",
+      "g": "w",
+      "e": {
+       "c": "overlooks-the-loaded-word",
+       "f": "calls-it-false",
+       "s": "overlooks-the-loaded-word"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Facts: 3 of 5 judges chose Ada, 2 chose Ben.\nReport: “Ada scraped through by a miserable three to two.”",
+      "g": "w",
+      "e": {
+       "c": "overlooks-the-loaded-word",
+       "f": "calls-it-false",
+       "s": "overlooks-the-loaded-word"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Facts: the pool costs 2 million, a repair 1.6 million.\nReport: “They want to throw 2 million at a pool; a repair is 1.6 million.”",
+      "g": "w",
+      "e": {
+       "c": "overlooks-the-loaded-word",
+       "f": "calls-it-false",
+       "s": "overlooks-the-loaded-word"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Facts: the town cut 11 old trees and planted 30 young ones.\nReport: “After the massacre of eleven trees come thirty little twigs.”",
+      "g": "w",
+      "e": {
+       "c": "overlooks-the-loaded-word",
+       "f": "calls-it-false",
+       "s": "overlooks-the-loaded-word"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Facts: the group asked for longer opening hours.\nReport: “The group whined about the opening hours, which it wants longer.”",
+      "g": "w",
+      "e": {
+       "c": "overlooks-the-loaded-word",
+       "f": "calls-it-false",
+       "s": "overlooks-the-loaded-word"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Facts: the shop raised prices by 5 percent, and wages too.\nReport: “The greedy shop puts prices up by 5 percent, and wages with them.”",
+      "g": "w",
+      "e": {
+       "c": "overlooks-the-loaded-word",
+       "f": "calls-it-false",
+       "s": "overlooks-the-loaded-word"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Facts: 20 people sat on the steps until noon.\nReport: “A heroic twenty held the steps until noon.”",
+      "g": "w",
+      "e": {
+       "c": "overlooks-the-loaded-word",
+       "f": "calls-it-false",
+       "s": "overlooks-the-loaded-word"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Facts: the rule was changed on Monday after a vote, 6 to 5.\nReport: “On Monday the rule was finally rescued, 6 to 5.”",
+      "g": "w",
+      "e": {
+       "c": "overlooks-the-loaded-word",
+       "f": "calls-it-false",
+       "s": "overlooks-the-loaded-word"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-the-text-carries",
+   "can": "carry",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "head",
+    "silent": true,
+    "items": [
+     {
+      "id": "i1",
+      "show": "In a trial with 30 people, those who took a walk remembered a few more words afterward.",
+      "a": "Small trial shows that walkers remembered a little more",
+      "no": {
+       "Trial shows it: a daily walk doubles what you remember": "goes-too-far",
+       "Remembering words makes people walk": "turns-it-round"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "In towns with more ice cream shops there are more swimmers. Both have hot summers.",
+      "a": "Hot towns have more ice cream shops and more swimmers",
+      "no": {
+       "Ice cream shops bring people to swimming in hot towns": "goes-too-far",
+       "Swimmers open ice cream shops": "turns-it-round"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A survey at a chess club: 9 of 10 like chess best.",
+      "a": "Nine of ten in one chess club like chess best",
+      "no": {
+       "Survey: nine of ten people in the country like chess best": "goes-too-far",
+       "Nobody plays soccer any more": "goes-too-far"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The number of stolen bikes went from 2 to 4 this year in Milltown.",
+      "a": "Four bikes stolen in Milltown, two more than last year",
+      "no": {
+       "Wave of bike theft: nobody’s bike is safe in Milltown now": "goes-too-far",
+       "Bikes are safer than ever in Milltown": "turns-it-round"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A team found bones of a large bird. It may have been taller than a man. They are still measuring.",
+      "a": "Bones show a large bird that may have been taller than a man",
+      "no": {
+       "Bones show it: giant killer bird stood three meters tall": "goes-too-far",
+       "Team proves that birds were once small": "turns-it-round"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The council talked about a skate park. It votes in May.",
+      "a": "Council to vote on skate park in May",
+      "no": {
+       "Council has agreed: skate park in May": "goes-too-far",
+       "Council says no to skate park": "turns-it-round"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Of 100 lamps tested, 97 worked after a year.",
+      "a": "97 of 100 lamps still worked after a year",
+      "no": {
+       "Lamps for life: 97 of 100 lamps go on forever": "goes-too-far",
+       "Lamps fail in test": "turns-it-round"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A doctor tells of one patient who felt better after drinking a tea.",
+      "a": "One patient felt better after a tea, says a doctor",
+      "no": {
+       "Doctors agree that a tea makes sick people well": "goes-too-far",
+       "Tea makes people ill": "turns-it-round"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The film was liked by 48 of 100 viewers.",
+      "a": "Almost half of the viewers liked the film",
+      "no": {
+       "A large majority of viewers loved the film": "goes-too-far",
+       "Nobody likes the film": "goes-too-far"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A school began an hour later for a term. Marks stayed the same. Pupils said they were less tired.",
+      "a": "Later start: same marks, but pupils felt less tired",
+      "no": {
+       "Later start: smarter and less tired pupils after one term": "goes-too-far",
+       "Later start ruins the marks": "turns-it-round"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "On average, the people in the study slept 7 hours. Some slept 5, some 9.",
+      "a": "People in the study slept 7 hours on average",
+      "no": {
+       "Study finds that a person needs exactly 7 hours of sleep": "goes-too-far",
+       "Whoever sleeps 9 hours is ill": "goes-too-far"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The river had less waste this year. A new rule began this year. The factory also moved away.",
+      "a": "Less waste in the river; two possible causes",
+      "no": {
+       "New rule has cleaned the river in a single year": "goes-too-far",
+       "Factory made the river clean": "goes-too-far"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A photo shows a full square. The caption says: “taken at the summer festival”. A post uses it for yesterday’s speech.",
+      "a": "Photo that is said to show the speech is from a festival",
+      "no": {
+       "Full square: thousands came to hear yesterday’s speech": "goes-too-far",
+       "Nobody came to the speech": "goes-too-far"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A graph starts at 90 instead of 0. One bar is 92, the other 96.",
+      "a": "96 against 92: a small difference, drawn large",
+      "no": {
+       "The second one is three times as large as the first": "goes-too-far",
+       "The two are exactly the same": "goes-too-far"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "12 of 400 pupils were absent on Monday.",
+      "a": "Three in a hundred were absent on Monday",
+      "no": {
+       "More and more pupils stay away from school on Mondays": "goes-too-far",
+       "Monday: the school was half empty, and nobody knows why": "goes-too-far"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "An expert said: “It is possible, but I doubt it.”",
+      "a": "Expert says that it is possible but not likely",
+      "no": {
+       "Expert: it is possible, so it will come soon": "goes-too-far",
+       "Expert is certain that it can never happen": "goes-too-far"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A test of 5 helmets: the cheapest came second.",
+      "a": "A cheap helmet came second in a test of five",
+      "no": {
+       "Test of five shows that cheap helmets are better than dear ones": "goes-too-far",
+       "Expensive helmets are useless": "goes-too-far"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "In 2024 there were 10 storms, in 2025 there were 6, in 2026 there were 9.",
+      "a": "Nine storms this year, after six and ten",
+      "no": {
+       "More and more storms every year since 2024": "goes-too-far",
+       "Storms are dying out": "goes-too-far"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The museum asked visitors who came out: 8 of 10 would come again.",
+      "a": "Eight of ten visitors who were asked would return",
+      "no": {
+       "Eight of ten people in town love going to the museum": "goes-too-far",
+       "Two of ten hated the museum": "goes-too-far"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "People who own a boat live longer on average. They also have more money.",
+      "a": "Boat owners live longer; money may play a part",
+      "no": {
+       "Buy a boat and live longer, like its owners": "goes-too-far",
+       "Living longer makes you buy a boat": "turns-it-round"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The team won 3 of its last 4 games; before that it lost 9.",
+      "a": "After nine losses the team has won 3 of 4",
+      "no": {
+       "The team that always wins has done it again": "goes-too-far",
+       "The team never wins": "goes-too-far"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A new road made the trip 2 minutes shorter for drivers and 6 minutes longer for walkers.",
+      "a": "New road: drivers gain 2 minutes, walkers lose 6",
+      "no": {
+       "New road: shorter trips for drivers and for walkers": "goes-too-far",
+       "New road makes all trips longer": "goes-too-far"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Two studies say that the snail sleeps for days, one says it does not.",
+      "a": "It is not settled how long the snail sleeps",
+      "no": {
+       "Science proves: the snail sleeps for days on end": "goes-too-far",
+       "Snail never sleeps, says science": "goes-too-far"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A town counted 50 swans. Last time it counted only half of the lake: 20.",
+      "a": "50 swans counted, this time on the whole lake",
+      "no": {
+       "Swans on the lake have more than doubled since last time": "goes-too-far",
+       "Swans are leaving the lake": "turns-it-round"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A singer said in a joke: “I will never sing again!” Then she sang.",
+      "a": "Singer jokes about stopping, then sings on",
+      "no": {
+       "Singer ends her career: “I will never sing again!”": "goes-too-far",
+       "Singer sings forever, she promises": "goes-too-far"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The bridge was checked. Two bolts must be replaced. It stays open.",
+      "a": "Bridge is open; two bolts are to be replaced",
+      "no": {
+       "Bridge about to fall: check finds two bad bolts": "goes-too-far",
+       "Bridge is in perfect shape, says the check": "goes-too-far"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "In the poll 45 were for it, 40 against, 15 did not know.",
+      "a": "More for than against, but no majority",
+      "no": {
+       "Poll: a majority of the people is for it": "goes-too-far",
+       "Most people are against it": "turns-it-round"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A page says: “Up to 50 percent off.” One lamp costs half, all else 5 percent less.",
+      "a": "One lamp at half price, the rest 5 percent off",
+      "no": {
+       "All lamps and all else now at half price": "goes-too-far",
+       "Nothing is cheaper": "goes-too-far"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A mouse got well with a new drug. It has not been tried on people.",
+      "a": "New drug helped a mouse; not yet tried on people",
+      "no": {
+       "New drug heals people after a long search for one": "goes-too-far",
+       "New drug is dangerous for people": "goes-too-far"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A quiz of 10 questions: boys got 6.9 right on average, girls 7.0.",
+      "a": "Boys and girls are nearly equal in a quiz",
+      "no": {
+       "Quiz with ten questions shows that girls are smarter than boys": "goes-too-far",
+       "Boys lose badly": "goes-too-far"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Last year the paper wrote that the well was dry. In May it wrote: “We were wrong.”",
+      "a": "Paper corrects its report about the well",
+      "no": {
+       "Paper always prints lies": "goes-too-far",
+       "The well is dry": "goes-too-far"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "At the crossing there were 3 accidents a year before the mirror and 1 in the year after.",
+      "a": "One accident in the first year with the mirror, 3 before",
+      "no": {
+       "Mirror ends accidents at the crossing once and for all time": "goes-too-far",
+       "Mirror causes accidents": "turns-it-round"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "put-the-missing-line-back",
+   "can": "put-back",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "1 the club room moves to a smaller house; 2 it costs half as much; 3 it is 15 minutes farther away; 4 all groups can stay",
+      "r": "“Our club is being thrown out into a tiny house at the end of the world.”",
+      "m": "the lower cost, and that all groups can stay; loaded: thrown out, tiny, end of the world"
+     },
+     {
+      "f": "1 the lunch room serves soup on Mondays now; 2 it wastes less food; 3 a third of the pupils bring their own lunch on that day; 4 before it was a tenth",
+      "r": "“Great success: soup Monday saves food!”",
+      "m": "that more pupils bring their own lunch; loaded: great success"
+     },
+     {
+      "f": "1 the library will close on Saturdays; 2 it will open until eight on three evenings; 3 it has one worker fewer",
+      "r": "“Library shuts its doors to readers.”",
+      "m": "the three evenings and the reason; “shuts its doors” sounds as if for good"
+     },
+     {
+      "f": "1 the band played for two hours; 2 the sound failed for ten minutes; 3 people clapped until they came back",
+      "r": "“Disaster on stage: sound dead!”",
+      "m": "two hours of music and the clapping; loaded: disaster, dead"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the facts: {f}\nthe report: {r}",
+   "ask": "tick each fact that the report tells; circle those that it leaves out; underline each word that judges | compare: {m} | write a fair report in two or three sentences | now write the opposite tilt, with true facts only: praise what was blamed, or the other way round | lay the three side by side: which one would be passed on most? why? | who could honestly have written each: what did they care about?",
+   "watch": [
+    {
+     "see": "the fair report has become very long",
+     "means": "fair does not mean everything",
+     "next": "which facts would change a reader’s mind? keep those"
+    },
+    {
+     "see": "calls the writer a liar",
+     "means": "one can tilt without a false word and without meaning to",
+     "next": "say: “It leaves out ...”"
+    },
+    {
+     "see": "both sides get the same room although the facts are clear",
+     "means": "fair is not half and half",
+     "next": "give each point the weight that the facts give it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "tell-a-friend-kindly",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "“Tomorrow school is closed!!! Tell everybody!”",
+      "k": "the school’s own page says nothing of the kind; the picture of the letter is from another year",
+      "v": "“I looked at the school’s page, and it’s a normal day. The letter in the photo is from last year.”"
+     },
+     {
+      "p": "a photo: “A whale in our river, this morning!”",
+      "k": "a search with the image finds the same photo in a report from a harbor far away, two years old",
+      "v": "“What a photo! I found it in a report from two years ago, from another place.”"
+     },
+     {
+      "p": "“They will take away the bus to the lake!”",
+      "k": "the bus company writes that the stop moves by 200 meters",
+      "v": "“Good news: the bus stays. Only the stop moves by 200 meters.”"
+     },
+     {
+      "p": "“Put your phone in the microwave to dry it.”",
+      "k": "makers warn against it: it can burn",
+      "v": "“Please don’t try this, it can start a fire. Could you take the post down?”"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "a friend passed this on: {p} | you looked it up: {k} | all of it is made up",
+   "ask": "write what the friend may have felt when passing it on | write an answer of two sentences: what is so, and how you know; no “you” with blame | one way: {v} | would you write it to the group or only to the friend? give a reason for each | say it aloud: does it sound like help or like a win? | what do you do when you are the one who passed on something wrong? write that sentence too",
+   "watch": [
+    {
+     "see": "begins with “You always ...”",
+     "means": "then the friend defends themselves and not the claim",
+     "next": "begin with what you found"
+    },
+    {
+     "see": "repeats the false claim in large letters",
+     "means": "readers may keep only that",
+     "next": "say first what is so"
+    },
+    {
+     "see": "the friend does not believe it",
+     "means": "that happens",
+     "next": "name your source and leave it; one need not win"
+    },
+    {
+     "see": "says nothing, to keep the peace",
+     "means": "often fine; with something dangerous it is not",
+     "next": "could somebody get hurt? then write, or tell a grown-up"
+    }
+   ],
+   "safety": "post nothing for this exercise | if a post threatens you or somebody else, or shows a private picture: do not pass it on and tell a grown-up you trust today; it is not your fault"
+  }
+ ],
+ "left_out": {
+  "how to look up a site": "evaluating-online-information",
+  "pulls of our own judgment": "cognitive-biases-critical-thinking",
+  "false messages in detail": "phishing-and-scams and email-security-and-professional-tone; this page keeps one paragraph",
+  "real parties, outlets, faiths, living conspiracy stories": "not used, on purpose; all reports are invented",
+  "does correcting make it worse (backfire)": "did not hold up in large studies; see cognitive-biases-critical-thinking"
+ },
+ "sources": [
+  "https://www.cyber.gc.ca/en/guidance/how-identify-misinformation-disinformation-and-malinformation-itsap00300 (opened: misinformation is not intended to cause harm, disinformation is intended to manipulate)",
+  "https://support.google.com/websearch/answer/1325808 (searching with an image)",
+  "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams",
+  "fair, left out, loaded: plain reasoning on invented facts; numbers worked out by hand and checked",
+  "phone in a microwave can burn: from memory, common fire-service advice"
+ ],
+ "lines": {
+  "rep": "compare the report with the facts. what is it?",
+  "rep.c": "nothing is wrong, missing or loaded",
+  "rep.f": "at least one thing in it is not so",
+  "rep.s": "what it says is right; what is missing changes the picture",
+  "rep.w": "the facts are there, and the words push",
+  "rep.r1": "Both facts are there, and no word pushes.",
+  "rep.r2": "Both prices stand side by side.",
+  "rep.r3": "It shows who won and how close it was.",
+  "rep.r4": "Gain and loss are both named.",
+  "rep.r5": "“Small” and the two numbers let you judge for yourself.",
+  "rep.r6": "It says openly what nobody knows.",
+  "rep.r7": "You learn both halves.",
+  "rep.r8": "Two comparisons keep the picture straight.",
+  "rep.r9": "Six of forty are far fewer than half.",
+  "rep.r10": "Two of the five chose Ben.",
+  "rep.r11": "Nobody knows the reason, so this one is made up.",
+  "rep.r12": "The picture is real. What is said about it is not.",
+  "rep.r13": "Not decided is not yes.",
+  "rep.r14": "Three days are not weeks.",
+  "rep.r15": "Twice 4 would be 8.",
+  "rep.r16": "It was one town and 60 people.",
+  "rep.r17": "It happened, but you do not learn that 34 stayed.",
+  "rep.r18": "The number is right. That a repair costs nearly as much is missing.",
+  "rep.r19": "The lost seats are not mentioned.",
+  "rep.r20": "You do not hear about the other five.",
+  "rep.r21": "It is true, and the thirty new ones are missing.",
+  "rep.r22": "The better year before has been left out.",
+  "rep.r23": "Ten did, but the 190 others are not named.",
+  "rep.r24": "It is true. One day in ninety gives another picture.",
+  "rep.r25": "Both numbers are there. “Fled” and “torture” tell you what to feel.",
+  "rep.r26": "The count is right. “Scraped” and “miserable” make it small.",
+  "rep.r27": "“Throw at” says that it is a waste, without a reason.",
+  "rep.r28": "Nothing is left out, but the picture words judge.",
+  "rep.r29": "To ask is not to whine.",
+  "rep.r30": "“Greedy” is a verdict slipped in among the facts.",
+  "rep.r31": "Praise can load a sentence as well as blame can.",
+  "rep.r32": "“Rescued” and “finally” take the side of the six.",
+  "head.i1": "which headline does the text support?",
+  "head.i1.why": "Few people, a small gain: the headline says no more than that.",
+  "head.i2": "which headline does the text support?",
+  "head.i2.why": "The heat explains both. Neither causes the other here.",
+  "head.i3": "which headline does the text support?",
+  "head.i3.why": "Only a chess club was asked.",
+  "head.i4": "which headline does the text support?",
+  "head.i4.why": "Twice as many sounds large, and it is two bikes. The headline shows the numbers.",
+  "head.i5": "which headline does the text support?",
+  "head.i5.why": "“May” stays in, because they are still measuring.",
+  "head.i6": "which headline does the text support?",
+  "head.i6.why": "So far they have only talked.",
+  "head.i7": "which headline does the text support?",
+  "head.i7.why": "A year is not forever, and three did fail.",
+  "head.i8": "which headline does the text support?",
+  "head.i8.why": "One patient and one doctor: we cannot know whether it was the tea.",
+  "head.i9": "which headline does the text support?",
+  "head.i9.why": "48 of 100 is a little less than half.",
+  "head.i10": "which headline does the text support?",
+  "head.i10.why": "Two results, and the headline carries both.",
+  "head.i11": "which headline does the text support?",
+  "head.i11.why": "An average says what was, not what each person needs.",
+  "head.i12": "which headline does the text support?",
+  "head.i12.why": "Two things changed at once, so nobody can tell yet which one did it.",
+  "head.i13": "which headline does the text support?",
+  "head.i13.why": "The photo shows the festival. How many came to the speech, we do not learn.",
+  "head.i14": "which headline does the text support?",
+  "head.i14.why": "The bars look 2 and 6 high. The numbers are 92 and 96.",
+  "head.i15": "which headline does the text support?",
+  "head.i15.why": "12 of 400 is 3 of 100.",
+  "head.i16": "which headline does the text support?",
+  "head.i16.why": "Both halves of the sentence count.",
+  "head.i17": "which headline does the text support?",
+  "head.i17.why": "One cheap helmet did well. That says little about all the others.",
+  "head.i18": "which headline does the text support?",
+  "head.i18.why": "It went down and then up. Three numbers make no steady line.",
+  "head.i19": "which headline does the text support?",
+  "head.i19.why": "Those who never go were not asked, and “would not return” is not “hated”.",
+  "head.i20": "which headline does the text support?",
+  "head.i20.why": "A third thing, money, can help with both.",
+  "head.i21": "which headline does the text support?",
+  "head.i21.why": "It names the good weeks and the bad ones.",
+  "head.i22": "which headline does the text support?",
+  "head.i22.why": "It helps some and costs others.",
+  "head.i23": "which headline does the text support?",
+  "head.i23.why": "Two against one is not settled.",
+  "head.i24": "which headline does the text support?",
+  "head.i24.why": "They looked at more water, so the two numbers cannot be compared.",
+  "head.i25": "which headline does the text support?",
+  "head.i25.why": "Without the joke the words mean something else.",
+  "head.i26": "which headline does the text support?",
+  "head.i26.why": "It is neither perfect nor falling.",
+  "head.i27": "which headline does the text support?",
+  "head.i27.why": "45 of 100 is the largest group but less than half.",
+  "head.i28": "which headline does the text support?",
+  "head.i28.why": "“Up to” can hang on a single lamp.",
+  "head.i29": "which headline does the text support?",
+  "head.i29.why": "Nobody has tried it on people, so nobody knows either way.",
+  "head.i30": "which headline does the text support?",
+  "head.i30.why": "A tenth of a question is next to nothing.",
+  "head.i31": "which headline does the text support?",
+  "head.i31.why": "A correction shows one mistake, and that somebody checks.",
+  "head.i32": "which headline does the text support?",
+  "head.i32.why": "It looks good, and one year is a short time."
+ }
+}

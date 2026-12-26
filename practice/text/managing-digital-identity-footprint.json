@@ -1,0 +1,207 @@
+{
+ "title": "Your digital footprint",
+ "intro": "You are learning who leaves traces about you, what a step such as deleting changes, and what to show.",
+ "errors": {
+  "calls-it-a-post": {
+   "means": "The trace is about the person, so it may seem to be by them.",
+   "next": "Ask whether they wrote anything or pressed “send”. If not, who did?"
+  },
+  "overlooks-own-part": {
+   "means": "A heart or a nickname can seem like nothing.",
+   "next": "Ask whether the trace would exist if the person had not chosen it."
+  },
+  "overlooks-the-silent-record": {
+   "means": "You may not see it happen, but a service took notes.",
+   "next": "Ask what the service knows now that it did not know before."
+  },
+  "overlooks-the-others": {
+   "means": "You may be thinking only of the person and the service.",
+   "next": "Ask whose hand was on the button."
+  },
+  "thinks-gone-is-gone": {
+   "means": "The button said “delete”, so one step may seem to solve all.",
+   "next": "Ask where else it could be, and who had seen it."
+  },
+  "gives-up-or-panics": {
+   "means": "You may have often heard that everything online stays forever.",
+   "next": "Ask whether it is harder to find now than before."
+  },
+  "makes-light-of-it": {
+   "means": "This takes a risk or a duty for smaller than it is. It can look small when others do it too.",
+   "next": "Ask who could see it, save it or join it with other things."
+  },
+  "overstates": {
+   "means": "This says more than the facts do. One true thing has grown into a rule.",
+   "next": "Say what the step really does. Then look for what you added."
+  }
+ },
+ "tasks": {
+  "who-left-the-trace": {
+   "title": "Who left the trace?",
+   "about": "This checks that you can say who left a trace."
+  },
+  "what-does-the-step-change": {
+   "title": "What does the step change?",
+   "about": "This checks that you can say what a step changes and what it does not."
+  },
+  "a-page-that-shows-work": {
+   "title": "A page that shows work",
+   "materials": "paper and a pencil",
+   "setup": "An invented person: {p}.\nWhat this person wants: {w}.\nOn the page now:\n{r}",
+   "say": "Mark each thing: keep, change or take out, with half a sentence on why.\nPut two harmless things together. What could a stranger work out from them?\nDraw the page anew: a made-up name, what is shown, how somebody can write something, and who reads it first.\nWrite the line “about me” in 20 words, without school, place and age.\nWhat may stay although it is personal, because it is the point of the page?\nWhat would this person ask a parent before it goes online?",
+   "watch": [
+    {
+     "see": "If you take everything out:",
+     "means": "Then the page shows nobody.",
+     "next": "Keep what the person is proud of."
+    },
+    {
+     "see": "If you keep the photo because the face is not in it:",
+     "means": "A door or a sign can tell the place.",
+     "next": "Cover the face and look at the rest."
+    },
+    {
+     "see": "If you believe that a made-up name is enough:",
+     "means": "The small facts are still there.",
+     "next": "Ask who lives near and would know at once."
+    }
+   ],
+   "values": {
+    "a photo in front of the school; full name; “I draw at the cafe on Mill Street every Friday”; twelve comics; an old quarrel in the comments": "- a photo in front of the school\n- full name\n- “I draw at the cafe on Mill Street every Friday”\n- twelve comics\n- an old quarrel in the comments",
+    "pictures with the house number behind them; the phone number for questions; a price list; a film with a younger brother in it": "- pictures with the house number behind them\n- the phone number for questions\n- a price list\n- a film with a younger brother in it",
+    "the exact spot of a nest; time and way of each morning walk; good drawings; the name of a friend who comes along": "- the exact spot of a nest\n- time and way of each morning walk\n- good drawings\n- the name of a friend who comes along",
+    "five songs; birthday with year; a film of the bedroom with a letter on the desk; “message me any time”": "- five songs\n- birthday with year\n- a film of the bedroom with a letter on the desk\n- “message me any time”"
+   },
+   "safety": "A picture, a threat, sexual talk or somebody who wants to meet: it is never your fault, also when you answered, sent something or paid. You may still tell and get help.\nWhat you can do alone: send nothing more, pay nothing, do not go to meet them. Report the account to the site, then block it. Keep your profile and the messages. Do not copy the picture or send it on.\nWith an adult you trust: tell one today. If the first one does not help, tell another.\nIn the US: report.cybertip.org or 1-800-843-5678, day and night. No adult to turn to: gethelp@ncmec.org.\nFree help to take pictures down without uploading them: takeitdown.ncmec.org.\nA person is hurting you, at home or elsewhere: call Childhelp, 1-800-422-4453, or text GO to that number. A shared device can show what was looked at.\nThoughts of dying or of hurting yourself: call or text 988, day or night.\n911 if there is danger now."
+  },
+  "before-you-post-about-them": {
+   "title": "Before you post about them",
+   "materials": "paper and a pencil",
+   "setup": "You have your thumb over “send”. It is {c}.",
+   "say": "Who is in it, and who would see it?\nHow might the person feel today, and how in five years?\nCompare: {g}.\nWrite the message in which you ask. Make it easy to say no.\nWrite what you do when the answer is “no”, and when no answer comes.\nTurn it round: somebody has posted this about you. Write a friendly line that asks them to take it down.",
+   "watch": [
+    {
+     "see": "If you think, “They won’t mind”:",
+     "means": "Perhaps, but only they know.",
+     "next": "Think how little time it takes to ask."
+    },
+    {
+     "see": "If your question presses, such as “You don’t mind, do you?”:",
+     "means": "Then a no is hard to say.",
+     "next": "Write “It’s fine if not.”"
+    },
+    {
+     "see": "If you count no answer as a yes:",
+     "means": "Silence is no yes.",
+     "next": "Wait, or leave the person out."
+    }
+   ],
+   "values": {
+    "a funny photo from the class trip; Mei is asleep with her mouth open": "a funny photo from the class trip: Mei is asleep with her mouth open",
+    "your team won, and you want to post the list with all names and times": "the list with all names and times, after your team won",
+    "a friend has told you good news about the family and has not told the others": "good news about a friend’s family, which your friend has not told the others",
+    "your small brother says something very funny in a film": "a film in which your small brother says something very funny"
+   },
+   "safety": "A picture, a threat, sexual talk or somebody who wants to meet: it is never your fault, also when you answered, sent something or paid. You may still tell and get help.\nWhat you can do alone: send nothing more, pay nothing, do not go to meet them. Report the account to the site, then block it. Keep your profile and the messages. Do not copy the picture or send it on.\nWith an adult you trust: tell one today. If the first one does not help, tell another.\nIn the US: report.cybertip.org or 1-800-843-5678, day and night. No adult to turn to: gethelp@ncmec.org.\nFree help to take pictures down without uploading them: takeitdown.ncmec.org.\nA person is hurting you, at home or elsewhere: call Childhelp, 1-800-422-4453, or text GO to that number. A shared device can show what was looked at.\nThoughts of dying or of hurting yourself: call or text 988, day or night.\n911 if there is danger now."
+  }
+ },
+ "lines": {
+  "trace": "Who left this trace? Tap one. Then tap the check mark.",
+  "trace.me": "The person wrote, pressed or chose it.",
+  "trace.do": "It was noted while the person did something else.",
+  "trace.ot": "Another person or group put it there.",
+  "trace.r1": "She typed it and sent it off.",
+  "trace.r2": "It was his own choice to show it.",
+  "trace.r3": "Each word there comes from Ira.",
+  "trace.r4": "Stars are a statement too, and he gave them.",
+  "trace.r5": "One press is a small post.",
+  "trace.r6": "He picked it, and it stands beside all that he writes.",
+  "trace.r7": "The answer stays there under the name that she uses.",
+  "trace.r8": "He made it and he put it out.",
+  "trace.r9": "To sign is to post.",
+  "trace.r10": "By joining, Noor put a name on an open list.",
+  "trace.r11": "Jo sent it. Thirty people can pass it on.",
+  "trace.r12": "Nobody typed anything. The app wrote it down on the way.",
+  "trace.r13": "He only looked. The page took notes.",
+  "trace.r14": "Stopping was enough to leave a trace.",
+  "trace.r15": "He wanted an answer. The list came about beside it.",
+  "trace.r16": "The camera wrote both into it by itself.",
+  "trace.r17": "Playing makes the record.",
+  "trace.r18": "That goes along with each visit, roughly at least.",
+  "trace.r19": "The browser carries the small note; the visitor often does not notice.",
+  "trace.r20": "He walked, and the watch reported.",
+  "trace.r21": "The firm stands behind both pages and puts one and one together.",
+  "trace.r22": "Reading alone left this number.",
+  "trace.r23": "Those in the picture did not put it there.",
+  "trace.r24": "The club published it.",
+  "trace.r25": "It is Lou’s news and the aunt’s post.",
+  "trace.r26": "The paper wrote it. Sam only won.",
+  "trace.r27": "Pia told it in one place. Somebody else carried it on.",
+  "trace.r28": "The school took and posted the picture.",
+  "trace.r29": "Dan could not even read then.",
+  "trace.r30": "Max did nothing. His number went along with hers.",
+  "trace.r31": "The tag came from another hand.",
+  "trace.r32": "Emil was only riding by.",
+  "trace.r33": "The friend meant well, but the entry is not Nia’s.",
+  "step.i1": "What is true, or what would be wise? Tap one. Then tap the check mark.",
+  "step.i1.why": "Fewer people will find it now, and that is worth the trouble.",
+  "step.i2": "What is true, or what would be wise? Tap one. Then tap the check mark.",
+  "step.i2.why": "It works forward, not back.",
+  "step.i3": "What is true, or what would be wise? Tap one. Then tap the check mark.",
+  "step.i3.why": "Each fact is small. Three of them often fit only one person.",
+  "step.i4": "What is true, or what would be wise? Tap one. Then tap the check mark.",
+  "step.i4.why": "For pictures of people under 18, they or a parent can ask one large engine. The page has to be asked too.",
+  "step.i5": "What is true, or what would be wise? Tap one. Then tap the check mark.",
+  "step.i5.why": "It is useful on a shared computer. It is no cloak.",
+  "step.i6": "What is true, or what would be wise? Tap one. Then tap the check mark.",
+  "step.i6.why": "He must log in anew. What a site has stored in his account stays.",
+  "step.i7": "What is true, or what would be wise? Tap one. Then tap the check mark.",
+  "step.i7.why": "The app is only the door. The account lies with the company.",
+  "step.i8": "What is true, or what would be wise? Tap one. Then tap the check mark.",
+  "step.i8.why": "Tags, lists and photos by others count as well. One can ask for them to be taken down.",
+  "step.i9": "What is true, or what would be wise? Tap one. Then tap the check mark.",
+  "step.i9.why": "“Gone after a day” is a promise about the app, not about people.",
+  "step.i10": "What is true, or what would be wise? Tap one. Then tap the check mark.",
+  "step.i10.why": "And a street sign in the picture tells the place without any setting.",
+  "step.i11": "What is true, or what would be wise? Tap one. Then tap the check mark.",
+  "step.i11.why": "People change, and most know that. A clear sorry shows it.",
+  "step.i12": "What is true, or what would be wise? Tap one. Then tap the check mark.",
+  "step.i12.why": "What a quiz asks can be what an account asks.",
+  "step.i13": "What is true, or what would be wise? Tap one. Then tap the check mark.",
+  "step.i13.why": "That is a US law for sites. Other countries have other ages and rules.",
+  "step.i14": "What is true, or what would be wise? Tap one. Then tap the check mark.",
+  "step.i14.why": "Logged out she sees what a stranger sees.",
+  "step.i15": "What is true, or what would be wise? Tap one. Then tap the check mark.",
+  "step.i15.why": "A footprint can be a good one. He chose what is in it.",
+  "step.i16": "What is true, or what would be wise? Tap one. Then tap the check mark.",
+  "step.i16.why": "Most sites have a button to report. A grown-up can help with a new number if need be.",
+  "step.i17": "What is true, or what would be wise? Tap one. Then tap the check mark.",
+  "step.i17.why": "Many things are open, and few are read. Asking costs one short letter.",
+  "step.i18": "What is true, or what would be wise? Tap one. Then tap the check mark.",
+  "step.i18.why": "One firm serves many pages. In the settings one can often limit it.",
+  "step.i19": "What is true, or what would be wise? Tap one. Then tap the check mark.",
+  "step.i19.why": "We shut the bathroom door too, and nobody is up to anything there.",
+  "step.i20": "What is true, or what would be wise? Tap one. Then tap the check mark.",
+  "step.i20.why": "Read what the switch says. It does one thing, not all.",
+  "step.i21": "What is true, or what would be wise? Tap one. Then tap the check mark.",
+  "step.i21.why": "Post it afterward. It is just as nice then.",
+  "step.i22": "What is true, or what would be wise? Tap one. Then tap the check mark.",
+  "step.i22.why": "Two places, two requests. Some say yes.",
+  "step.i23": "What is true, or what would be wise? Tap one. Then tap the check mark.",
+  "step.i23.why": "For what should stay apart, take different names.",
+  "step.i24": "What is true, or what would be wise? Tap one. Then tap the check mark.",
+  "step.i24.why": "A yes may change. Copies may be left, but the main place is clear.",
+  "step.i25": "What is true, or what would be wise? Tap one. Then tap the check mark.",
+  "step.i25.why": "Say it to those who need it, and not in the open.",
+  "step.i26": "What is true, or what would be wise? Tap one. Then tap the check mark.",
+  "step.i26.why": "Ask what it needs for its job.",
+  "step.i27": "What is true, or what would be wise? Tap one. Then tap the check mark.",
+  "step.i27.why": "It is his picture too. Most people did not think of it.",
+  "step.i28": "What is true, or what would be wise? Tap one. Then tap the check mark.",
+  "step.i28.why": "Names are not rare. And what she finds is his to tell.",
+  "step.i29": "What is true, or what would be wise? Tap one. Then tap the check mark.",
+  "step.i29.why": "Passing it on hurts the person in it again. It is not his fault that it came. A grown-up knows whom to call.",
+  "step.i30": "What is true, or what would be wise? Tap one. Then tap the check mark.",
+  "step.i30.why": "The most useful bit first. After that it may rest."
+ }
+}

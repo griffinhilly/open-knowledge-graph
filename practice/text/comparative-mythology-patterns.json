@@ -88,7 +88,7 @@
   }
  },
  "lines": {
-  "compare": "What would you say to this comparison?",
+  "compare": "What would you say to this comparison? Tap one. Then tap the check mark.",
   "compare.g": "Both tales keep their own face.",
   "compare.d": "The speaker knows of it or shows it, and jumps over it.",
   "compare.w": "With such a wide word everything is alike.",
@@ -129,7 +129,7 @@
   "compare.w34": "How likely chance is was never tested.",
   "compare.w35": "Older does not mean that anybody knew it.",
   "compare.w36": "The cause is made up.",
-  "contact": "Two tales are alike. What does this finding say about contact?",
+  "contact": "Two tales are alike. What does this finding say about contact? Tap one. Then tap the check mark.",
   "contact.y": "It shows a road, or a rare detail that hardly comes up twice.",
   "contact.n": "At this time, or in this way, the tale could hardly have been carried.",
   "contact.o": "It is true with or without contact.",

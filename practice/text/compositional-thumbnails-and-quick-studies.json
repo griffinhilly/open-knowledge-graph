@@ -1,0 +1,193 @@
+{
+ "title": "Thumbnails and quick studies",
+ "intro": "You are learning to plan a picture with small, fast studies. Each study answers one question before you start the large sheet.",
+ "errors": {
+  "takes-the-wrong-study": {
+   "means": "You may be using a study that answers another question.",
+   "next": "Finish the sentence: “I do not know yet whether …”"
+  },
+  "changes-the-frame": {
+   "means": "Your small frame may have another form than the sheet.",
+   "next": "Divide both sides by the same number."
+  },
+  "finishes-the-study": {
+   "means": "You may be drawing the study finely and slowly.",
+   "next": "Set a timer, then ask whether the question is answered."
+  },
+  "tries-the-same-again": {
+   "means": "Your tries may hardly differ, with the first idea still in your head.",
+   "next": "Change something big."
+  },
+  "chooses-without-reason": {
+   "means": "You may be taking the first or the prettiest study without a reason.",
+   "next": "Write: “This one, because …”"
+  }
+ },
+ "tasks": {
+  "which-quick-study": {
+   "title": "Which quick study",
+   "about": "This checks that you can pick the quick study that answers a question."
+  },
+  "plan-with-studies": {
+   "title": "Plan with studies",
+   "about": "This checks that you can find frame sizes, time plans and mistakes."
+  },
+  "four-frames-far-apart": {
+   "title": "Four frames far apart",
+   "materials": "Pencil, ruler, paper, timer.",
+   "setup": "Your subject is {s}. The large picture will be {w}, and your frames are {f}.",
+   "say": "1. Check first: did both sides shrink by the same number?\n2. Fill four frames, two minutes each. Each must differ in something big:\nframe 1: the whole thing, small, with much room\nframe 2: so near that the edges cut it off\nframe 3: from above or from below\nframe 4: an idea of your own\n3. Write a word for the mood below each.\n4. Choose one for this aim: somebody has just left.\n5. Finish: “I take number …, because in it one can see …”",
+   "watch": [
+    {
+     "see": "If two frames look alike:",
+     "means": "The change was small.",
+     "next": "Double the size, or change the point of view."
+    },
+    {
+     "see": "If the timer rings and a frame is not finished:",
+     "means": "It need not be.",
+     "next": "Check that the idea is clear, then go on."
+    },
+    {
+     "see": "If you cannot choose:",
+     "means": "The aim is not in your mind.",
+     "next": "Read the aim aloud and cross out two."
+    },
+    {
+     "see": "If a frame has another form than the sheet:",
+     "means": "Only one side was divided.",
+     "next": "Divide both sides by the same number."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade."
+  },
+  "two-questions-two-studies": {
+   "title": "Two questions, two studies",
+   "materials": "Pencil, a few colored pencils, paper, timer.",
+   "setup": "The planned picture is this: {p}.",
+   "say": "1. Write two things you do not know yet, each as a question. One is for a {a} study, one for a {b} study.\n2. Make three tries for each question, one or two minutes a try.\n3. Answer both questions in one sentence each.\n4. Join the two answers in one frame. Does it still work?\n5. Wait ten minutes, or show it to a partner. What is seen first?\n6. Say which question you would ask next, and with which study.",
+   "watch": [
+    {
+     "see": "If a study answers something else:",
+     "means": "The question was too wide.",
+     "next": "Write it as: “whether … or …”"
+    },
+    {
+     "see": "If the tries got better and better drawn:",
+     "means": "They are drawings now, and no longer studies.",
+     "next": "Set the timer shorter."
+    },
+    {
+     "see": "If the two answers do not fit each other:",
+     "means": "That happens.",
+     "next": "Change the weaker one and try again."
+    },
+    {
+     "see": "If no question comes to mind:",
+     "means": "Think of what went wrong last time.",
+     "next": "Begin with: “What should be seen first?”"
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade."
+  }
+ },
+ "lines": {
+  "study": "Somebody plans a picture and does not know something yet. Which quick study gives the answer? Tap one. Then tap the check mark.",
+  "study.p": "The question is where, how large, or which frame.",
+  "study.v": "The question is light or dark.",
+  "study.g": "The question is how a body leans, turns or moves.",
+  "study.c": "The question is which colors go together.",
+  "study.w1": "This is about place.",
+  "study.w2": "The form of the frame is open.",
+  "study.w3": "A line needs its place.",
+  "study.w4": "This is about size in the frame.",
+  "study.w5": "This is about spacing.",
+  "study.w6": "The frame decides.",
+  "study.w7": "Space has to be shared out.",
+  "study.w8": "Number and place.",
+  "study.w9": "Two grays may be too alike.",
+  "study.w10": "Light and dark are open.",
+  "study.w11": "Dark is shared out.",
+  "study.w12": "Dark shapes may melt together.",
+  "study.w13": "One tone will rule.",
+  "study.w14": "Contrast is the question.",
+  "study.w15": "The lightest tone is being saved.",
+  "study.w16": "Tones get joined.",
+  "study.w17": "The line of a movement.",
+  "study.w18": "The line of a movement.",
+  "study.w19": "A movement is caught in a few lines.",
+  "study.w20": "The pose tells.",
+  "study.w21": "The pose of the whole body.",
+  "study.w22": "The lean of the body shows it.",
+  "study.w23": "The main line of the animal.",
+  "study.w24": "One line through the body.",
+  "study.w25": "Two hues are tried side by side.",
+  "study.w26": "Hue is open.",
+  "study.w27": "Hues are compared.",
+  "study.w28": "Two reds are set side by side.",
+  "study.w29": "The palette is chosen.",
+  "study.w30": "The hue of a shadow.",
+  "study.w31": "Neighbors change how a color looks.",
+  "study.w32": "The ground is a color too.",
+  "study.i1": "What do you try next? Tap one. Then tap the check mark.",
+  "study.i1.why": "Close neighbors teach little. A big change shows something new.",
+  "study.i2": "What would you do from now on? Tap one. Then tap the check mark.",
+  "study.i2.why": "The study should answer a question, not be finished.",
+  "study.i3": "Which study helps? Tap one. Then tap the check mark.",
+  "study.i3.why": "The question is about the body, so draw the body, fast.",
+  "study.i4": "What is the trouble? Tap one. Then tap the check mark.",
+  "study.i4.why": "Things that fit side by side in a wide frame get squeezed in an upright one.",
+  "study.i5": "Which answer helps most? Tap one. Then tap the check mark.",
+  "study.i5.why": "This reason can be seen and tested.",
+  "study.i6": "What can a quick thumbnail still do now? Tap one. Then tap the check mark.",
+  "study.i6.why": "A few small frames show whether another edge would save it.",
+  "study.i7": "What do you answer? Tap one. Then tap the check mark.",
+  "study.i7.why": "It is a tool. Use it where a large mistake would cost much.",
+  "study.i8": "Do you need thumbnails first? Tap one. Then tap the check mark.",
+  "study.i8.why": "A plan pays off when the picture takes long.",
+  "study.i9": "What was too much? Tap one. Then tap the check mark.",
+  "study.i9.why": "Patches of roof, field and sky would have answered it.",
+  "study.i10": "What can you do besides choosing one? Tap one. Then tap the check mark.",
+  "study.i10.why": "Tries can be combined. Test whether the two good things go together.",
+  "study.i11": "Which study was missing? Tap one. Then tap the check mark.",
+  "study.i11.why": "Lines do not show whether two tones are alike.",
+  "study.i12": "What may go wrong? Tap one. Then tap the check mark.",
+  "study.i12.why": "Try the colors with the material you will use.",
+  "study.i13": "What do you do? Tap one. Then tap the check mark.",
+  "study.i13.why": "The question must fit the aim.",
+  "study.i14": "What is an easy way to a new idea? Tap one. Then tap the check mark.",
+  "study.i14.why": "Another place gives other overlaps and sizes.",
+  "study.i15": "How could you have noticed sooner? Tap one. Then tap the check mark.",
+  "study.i15.why": "Carry the places over, then draw.",
+  "study.i16": "Was the time lost? Tap one. Then tap the check mark.",
+  "study.i16.why": "Mistakes cost two minutes here, and hours on the large sheet.",
+  "study.i17": "Which quick test fits? Tap one. Then tap the check mark.",
+  "study.i17.why": "A small picture seen from close by looks like a large one from afar.",
+  "study.i18": "What do you draw? Tap one. Then tap the check mark.",
+  "study.i18.why": "Thirty seconds are enough for the main line of a pose.",
+  "study.i19": "What is that good for? Tap one. Then tap the check mark.",
+  "study.i19.why": "You can compare the word with what you want the picture to say.",
+  "study.i20": "What is a fair answer? Tap one. Then tap the check mark.",
+  "study.i20.why": "Without the others you would have nothing to compare it with.",
+  "study.i21": "How do you change the advice? Tap one. Then tap the check mark.",
+  "study.i21.why": "12 and 18, each divided by 6, are 2 and 3.",
+  "study.i22": "What could they do next time? Tap one. Then tap the check mark.",
+  "study.i22.why": "A study may stay rough. Keep the joy for the large picture.",
+  "study.i23": "How high must it be? Tap one. Then tap the check mark.",
+  "study.i23.why": "Both sides are divided by 5: 30 ÷ 5 = 6.",
+  "study.i24": "How high must it be? Tap one. Then tap the check mark.",
+  "study.i24.why": "Both sides are divided by 5: 45 ÷ 5 = 9.",
+  "study.i25": "How high must it be? Tap one. Then tap the check mark.",
+  "study.i25.why": "Both sides are divided by 10: 20 ÷ 10 = 2.",
+  "study.i26": "Which frame fits? Tap one. Then tap the check mark.",
+  "study.i26.why": "24 ÷ 3 = 8 and 18 ÷ 3 = 6.",
+  "study.i27": "What do you change? Tap one. Then tap the check mark.",
+  "study.i27.why": "A square needs a square frame.",
+  "study.i28": "How many thumbnails can you make? Tap one. Then tap the check mark.",
+  "study.i28.why": "30 − 6 = 24, and 24 ÷ 3 = 8.",
+  "study.i29": "How long may each study take at most? Tap one. Then tap the check mark.",
+  "study.i29.why": "60 − 45 = 15 minutes for six studies.",
+  "study.i30": "Where does the tree stand there? Tap one. Then tap the check mark.",
+  "study.i30.why": "The sheet is 5 times as wide, so 2 cm become 10 cm."
+ }
+}

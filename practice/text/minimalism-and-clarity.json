@@ -1,0 +1,166 @@
+{
+ "title": "Minimalism and clarity",
+ "intro": "You are learning to ask what each part of a page is for. You take away what has no job and keep or add what a reader needs.",
+ "errors": {
+  "adds-by-reflex": {
+   "means": "Adding can feel like helping.",
+   "next": "Ask which question of the reader is still open."
+  },
+  "cuts-what-is-needed": {
+   "means": "A page with less on it can look cleaner.",
+   "next": "Ask which question nobody can answer now."
+  },
+  "keeps-out-of-habit": {
+   "means": "A part can stay because it was always there, or because it took work.",
+   "next": "Ask who would miss it."
+  },
+  "misses-the-gap": {
+   "means": "It is easier to see what is there than what is not.",
+   "next": "Play the reader and ask who, what, where, when and how much."
+  },
+  "less-is-always-more": {
+   "means": "“Less is more” is a well-known saying.",
+   "next": "Check whether the task can still be done."
+  },
+  "style-is-clarity": {
+   "means": "Many tidy pages are white and gray, so the look can seem to be the point.",
+   "next": "Cover the look and ask what readers can do."
+  }
+ },
+ "tasks": {
+  "which-line-can-go": {
+   "title": "Which line can go?",
+   "about": "This checks that you can find the line without a job and judge claims about minimalism."
+  },
+  "away-keep-or-missing": {
+   "title": "Away, keep or add?",
+   "about": "This checks that you can tell what to take away, what to keep and what is missing."
+  },
+  "one-away-each-round": {
+   "title": "One away each round",
+   "materials": "the page, slips of paper to cover parts, pencil",
+   "setup": "Your page: {p}.\nThe task: {t}.",
+   "say": "Do the task once with the whole page. Then cover one part that you think has no job, using a slip of paper. Do the task again, or let somebody do it who has not seen the page. If it still works, cover the next part. When the task fails, uncover the last part.\nWrite two lists: went without loss, and had a job (say which). Mark with a heart any part you put back only because you like it.",
+   "watch": [
+    {
+     "see": "If you could cover almost all of it:",
+     "means": "You know the page by heart.",
+     "next": "Let somebody new do the task."
+    },
+    {
+     "see": "If the first cut already fails:",
+     "means": "You chose a part with a job.",
+     "next": "Say which question it answered."
+    },
+    {
+     "see": "If another reader needs something else:",
+     "means": "What is needed depends on the task.",
+     "next": "Write for whom the page is."
+    }
+   ]
+  },
+  "fewer-words-same-job": {
+   "title": "Fewer words, same job",
+   "materials": "paper, pencil",
+   "setup": "A notice about {n}.\nThe reader’s questions: {q}.",
+   "say": "Write a long notice of about 60 words. Underline the words that answer the questions. Cross out one group of words after another. After each cut, check the questions. Stop when the next cut would lose an answer. Count the words before and after.\nGive the short one to somebody and ask the questions, or read it again tomorrow. Which cut did you take back?",
+   "watch": [
+    {
+     "see": "If all questions are answered but it sounds rude:",
+     "means": "Tone is a job too.",
+     "next": "Put one friendly word back."
+    },
+    {
+     "see": "If it is short and one question stays open:",
+     "means": "You cut too much.",
+     "next": "Compare it with the underlined words."
+    },
+    {
+     "see": "If you could cut nothing:",
+     "means": "It may be short already.",
+     "next": "Look for things said twice."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "line.i1": "Which line can go? Tap one. Then tap the check mark.",
+  "line.i1.why": "When the idea came up helps nobody to come.",
+  "line.i2": "Which line would this reader miss least? Tap one. Then tap the check mark.",
+  "line.i2.why": "The day and time are there already. This says it again, less exactly.",
+  "line.i3": "One line has no job for this reader. Which? Tap one. Then tap the check mark.",
+  "line.i3.why": "Buyers do not need to know who bought the flour.",
+  "line.i4": "Which line would this reader miss least? Tap one. Then tap the check mark.",
+  "line.i4.why": "It is true of all cats and does not help to find this one.",
+  "line.i5": "One line has no job for this reader. Which? Tap one. Then tap the check mark.",
+  "line.i5.why": "The first line says it already.",
+  "line.i6": "Which line can go? Tap one. Then tap the check mark.",
+  "line.i6.why": "The number of notices does not help the finder.",
+  "line.i7": "One line has no job for this reader. Which? Tap one. Then tap the check mark.",
+  "line.i7.why": "The wood of the shelves is not needed to borrow a book.",
+  "line.i8": "Which line can go? Tap one. Then tap the check mark.",
+  "line.i8.why": "Monday to Friday says the same and adds the hours.",
+  "line.i9": "Which line would this reader miss least? Tap one. Then tap the check mark.",
+  "line.i9.why": "It may be a nice thought, but no question is answered by it.",
+  "line.i10": "Which line can go? Tap one. Then tap the check mark.",
+  "line.i10.why": "History can wait until the tent stands.",
+  "line.i11": "Which line would this reader miss least? Tap one. Then tap the check mark.",
+  "line.i11.why": "The step with the pegs says it already.",
+  "line.i12": "One line has no job for this reader. Which? Tap one. Then tap the check mark.",
+  "line.i12.why": "The color changes nothing in the steps.",
+  "line.i13": "Which line would this reader miss least? Tap one. Then tap the check mark.",
+  "line.i13.why": "You find the bus by its number and not by a shirt.",
+  "line.i14": "One line has no job for this reader. Which? Tap one. Then tap the check mark.",
+  "line.i14.why": "Every 20 minutes is the same.",
+  "line.i15": "Which line can go? Tap one. Then tap the check mark.",
+  "line.i15.why": "It helps nobody to choose or find the bus.",
+  "line.i16": "One line has no job for this reader. Which? Tap one. Then tap the check mark.",
+  "line.i16.why": "You will see that on the first day.",
+  "line.i17": "Which line can go? Tap one. Then tap the check mark.",
+  "line.i17.why": "“Beginners welcome” says it already.",
+  "line.i18": "Which line would this reader miss least? Tap one. Then tap the check mark.",
+  "line.i18.why": "A shelf does not help anybody to join.",
+  "line.i19": "Which line can go? Tap one. Then tap the check mark.",
+  "line.i19.why": "Where it came from changes nothing in the care.",
+  "line.i20": "Which line would this reader miss least? Tap one. Then tap the check mark.",
+  "line.i20.why": "“Fern: water every day” says it already.",
+  "line.i21": "One line has no job for this reader. Which? Tap one. Then tap the check mark.",
+  "line.i21.why": "It is true, but it does not say what to do.",
+  "line.i22": "Which line would this reader miss least? Tap one. Then tap the check mark.",
+  "line.i22.why": "Who made the doors is of no use in a hurry.",
+  "line.i23": "One line has no job for this reader. Which? Tap one. Then tap the check mark.",
+  "line.i23.why": "“The big tree” is enough to find it.",
+  "line.i24": "Which line can go? Tap one. Then tap the check mark.",
+  "line.i24.why": "Friendly, but it costs time that people do not have here.",
+  "line.i25": "One line has no job for this reader. Which? Tap one. Then tap the check mark.",
+  "line.i25.why": "It sets no rule for this contest.",
+  "line.i26": "Which line can go? Tap one. Then tap the check mark.",
+  "line.i26.why": "The first line says it already.",
+  "line.i27": "Which line would this reader miss least? Tap one. Then tap the check mark.",
+  "line.i27.why": "There is one box in room 5. Its form does not matter.",
+  "line.i28": "Visitors ask: “Pool or soup?” What went wrong? Tap one. Then tap the check mark.",
+  "line.i28.why": "A sign that needs guessing is short, but it is not clear. Put the word back.",
+  "line.i29": "What does this show? Tap one. Then tap the check mark.",
+  "line.i29.why": "The page looks emptier, but people do not find what they do not see.",
+  "line.i30": "What is the best reply? Tap one. Then tap the check mark.",
+  "line.i30.why": "A look is not a proof. Watch somebody use the page.",
+  "line.i31": "What did the border do? Tap one. Then tap the check mark.",
+  "line.i31.why": "You notice its job when it is gone. Put it back, or part the two with a wide gap.",
+  "line.i32": "What may you say about your poster? Tap one. Then tap the check mark.",
+  "line.i32.why": "The study gives a good reason to try. Your poster is another case, so test it.",
+  "line.i33": "May it stay in a tidy design? Tap one. Then tap the check mark.",
+  "line.i33.why": "A mood can be a purpose. Know that you keep it for that, and check that it hides nothing.",
+  "line.i34": "The same is said three times. Which should go? Tap one. Then tap the check mark.",
+  "line.i34.why": "At dusk the color fades. From behind, only the form is seen. Saying it twice can be a job.",
+  "line.i35": "What do you do with the nine? Tap one. Then tap the check mark.",
+  "line.i35.why": "They cost each person time and help nobody. If a need turns up, a box can be added.",
+  "line.i36": "What is the rule behind this? Tap one. Then tap the check mark.",
+  "line.i36.why": "Forty questions show that the date had a job.",
+  "line.i37": "What can you do besides removing all jokes? Tap one. Then tap the check mark.",
+  "line.i37.why": "The jokes are fun, but in the wrong place. Order can solve what cutting would spoil.",
+  "edit": "What does the page need? Tap one. Then tap the check mark.",
+  "edit.a": "No reader needs it, and it gets in the way.",
+  "edit.k": "Without it readers would lose something.",
+  "edit.m": "A question that readers have is left open."
+ }
+}

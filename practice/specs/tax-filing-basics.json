@@ -1,0 +1,1220 @@
+{
+ "topic": "tax-filing-basics",
+ "learner": "self",
+ "understand": {
+  "return": "a tax return adds up the income of a year, works out the tax, and compares it with what was paid already",
+  "steps": "income, less deductions, is taxable income; brackets give the tax; credits come off the tax; then what was paid comes off",
+  "bracket": "a higher rate falls only on the part above the line, never on all of it",
+  "deduct": "a deduction makes the taxed income smaller; a credit makes the tax itself smaller, dollar for dollar (IRS)",
+  "refund": "a refund is one’s own money coming back; some credits can pay out more than the tax",
+  "when": "US: usually due April 15; more time to file is no more time to pay (IRS)",
+  "help": "free help for many households: VITA (IRS)",
+  "numbers": "the real lines and the standard deduction change every year; the games use an invented country"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells which step of the return a line belongs to"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "works out tax by brackets, a refund, and what a credit or deduction does"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "finds the slip in what is said about taxes"
+  },
+  "do": {
+   "claim": "transfer",
+   "does": "works through a whole return for an invented person"
+  }
+ },
+ "errors": {
+  "whereontheretu-as-i": {
+   "looks": "puts something else under \"it is income\"",
+   "suggests": "may have taken something that comes off, or was already paid, for money that came in",
+   "next": "did it come in because of work, savings or a gain?"
+  },
+  "whereontheretu-as-d": {
+   "looks": "puts something else under \"it makes the taxed income smaller\"",
+   "suggests": "may have mixed up income and tax",
+   "next": "does it come off before or after the rate?"
+  },
+  "whereontheretu-as-c": {
+   "looks": "puts something else under \"it makes the tax itself smaller\"",
+   "suggests": "may have mixed up a credit with a deduction or with a payment",
+   "next": "is it a help by law, or money already sent in?"
+  },
+  "whereontheretu-as-p": {
+   "looks": "puts something else under \"it was paid already\"",
+   "suggests": "may have taken it for money that was already sent in",
+   "next": "did this money go to the tax office before the return?"
+  },
+  "all-at-the-high-rate": {
+   "looks": "takes the higher rate for all of the income",
+   "suggests": "the words “in the 20% bracket” sound like that",
+   "next": "which part lies above the line?"
+  },
+  "taxed-part": {
+   "looks": "gives the income above the line and not the tax",
+   "suggests": "may have stopped one step early",
+   "next": "now take the rate of it"
+  },
+  "gives-the-tax": {
+   "looks": "gives the tax",
+   "suggests": "may have answered another question",
+   "next": "compare it with what was paid"
+  },
+  "adds-paid-and-tax": {
+   "looks": "adds the two",
+   "suggests": "may have lost the direction",
+   "next": "what was paid comes off"
+  },
+  "deduction-as-credit": {
+   "looks": "treats the deduction like a credit",
+   "suggests": "the two words stand together",
+   "next": "a deduction makes the income smaller"
+  },
+  "gives-the-saving": {
+   "looks": "gives what is saved and not the tax",
+   "suggests": "may have answered another question",
+   "next": "tax before, less this"
+  },
+  "high-part-only": {
+   "looks": "works out the part above the line only",
+   "suggests": "may have stopped early",
+   "next": "the part below is taxed as well"
+  },
+  "gives-what-was-paid": {
+   "looks": "gives what was taken off during the year",
+   "suggests": "may have answered another question",
+   "next": "compare it with the tax"
+  },
+  "credit-as-deduction": {
+   "looks": "treats the credit like a deduction",
+   "suggests": "the two words stand together",
+   "next": "a credit comes off the tax itself"
+  },
+  "no-help": {
+   "looks": "leaves the credit or deduction out",
+   "suggests": "may have lost a line",
+   "next": "what is taken off, and where?"
+  },
+  "all-at-the-low-rate": {
+   "looks": "takes the lower rate for all",
+   "suggests": "may have missed the line",
+   "next": "what lies above it?"
+  },
+  "guesses-a-rule": {
+   "looks": "makes up a rule",
+   "suggests": "taxes seem full of odd rules",
+   "next": "what do the form and the year say?"
+  },
+  "refund-is-a-gift": {
+   "looks": "takes a refund for a gift",
+   "suggests": "money arrives at once",
+   "next": "whose money was it?"
+  },
+  "mixes-the-two": {
+   "looks": "mixes up deduction and credit",
+   "suggests": "both make the tax smaller",
+   "next": "does it touch the income or the tax?"
+  },
+  "date-mixed-up": {
+   "looks": "mixes up filing and paying",
+   "suggests": "both have the same day",
+   "next": "what does more time allow?"
+  },
+  "bracket-jump": {
+   "looks": "thinks that a higher bracket takes all of the pay",
+   "suggests": "people often say it like that",
+   "next": "which dollars get the higher rate?"
+  },
+  "does-not-fit-the-scene": {
+   "looks": "picks something that sounds possible",
+   "suggests": "may have gone by what sounds right",
+   "next": "read the scene again: what follows from it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-on-the-return",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "whereontheretu",
+    "groups": {
+     "i": "it is income",
+     "d": "it makes the taxed income smaller",
+     "c": "it makes the tax itself smaller",
+     "p": "it was paid already"
+    },
+    "items": [
+     {
+      "t": "Wages from a job in a bakery",
+      "g": "i",
+      "e": {
+       "d": "whereontheretu-as-d",
+       "c": "whereontheretu-as-c",
+       "p": "whereontheretu-as-p"
+      }
+     },
+     {
+      "t": "Tips from the summer",
+      "g": "i",
+      "e": {
+       "d": "whereontheretu-as-d",
+       "c": "whereontheretu-as-c",
+       "p": "whereontheretu-as-p"
+      }
+     },
+     {
+      "t": "Interest from a savings account",
+      "g": "i",
+      "e": {
+       "d": "whereontheretu-as-d",
+       "c": "whereontheretu-as-c",
+       "p": "whereontheretu-as-p"
+      }
+     },
+     {
+      "t": "Pay for mowing lawns",
+      "g": "i",
+      "e": {
+       "d": "whereontheretu-as-d",
+       "c": "whereontheretu-as-c",
+       "p": "whereontheretu-as-p"
+      }
+     },
+     {
+      "t": "A bonus in December",
+      "g": "i",
+      "e": {
+       "d": "whereontheretu-as-d",
+       "c": "whereontheretu-as-c",
+       "p": "whereontheretu-as-p"
+      }
+     },
+     {
+      "t": "Rent from a room that was rented out",
+      "g": "i",
+      "e": {
+       "d": "whereontheretu-as-d",
+       "c": "whereontheretu-as-c",
+       "p": "whereontheretu-as-p"
+      }
+     },
+     {
+      "t": "Profit from selling cakes",
+      "g": "i",
+      "e": {
+       "d": "whereontheretu-as-d",
+       "c": "whereontheretu-as-c",
+       "p": "whereontheretu-as-p"
+      }
+     },
+     {
+      "t": "Pay from a second job",
+      "g": "i",
+      "e": {
+       "d": "whereontheretu-as-d",
+       "c": "whereontheretu-as-c",
+       "p": "whereontheretu-as-p"
+      }
+     },
+     {
+      "t": "The standard deduction, a set amount",
+      "g": "d",
+      "e": {
+       "i": "whereontheretu-as-i",
+       "c": "whereontheretu-as-c",
+       "p": "whereontheretu-as-p"
+      }
+     },
+     {
+      "t": "Interest paid on a student loan, within the limits",
+      "g": "d",
+      "e": {
+       "i": "whereontheretu-as-i",
+       "c": "whereontheretu-as-c",
+       "p": "whereontheretu-as-p"
+      }
+     },
+     {
+      "t": "A contribution to a traditional retirement account that counts",
+      "g": "d",
+      "e": {
+       "i": "whereontheretu-as-i",
+       "c": "whereontheretu-as-c",
+       "p": "whereontheretu-as-p"
+      }
+     },
+     {
+      "t": "A gift to a food bank, if the deductions are listed one by one",
+      "g": "d",
+      "e": {
+       "i": "whereontheretu-as-i",
+       "c": "whereontheretu-as-c",
+       "p": "whereontheretu-as-p"
+      }
+     },
+     {
+      "t": "Interest on a home loan, if the deductions are listed one by one",
+      "g": "d",
+      "e": {
+       "i": "whereontheretu-as-i",
+       "c": "whereontheretu-as-c",
+       "p": "whereontheretu-as-p"
+      }
+     },
+     {
+      "t": "Half of the self-employment tax",
+      "g": "d",
+      "e": {
+       "i": "whereontheretu-as-i",
+       "c": "whereontheretu-as-c",
+       "p": "whereontheretu-as-p"
+      }
+     },
+     {
+      "t": "A contribution to a health savings account that counts",
+      "g": "d",
+      "e": {
+       "i": "whereontheretu-as-i",
+       "c": "whereontheretu-as-c",
+       "p": "whereontheretu-as-p"
+      }
+     },
+     {
+      "t": "What a teacher paid for classroom supplies, within the limits",
+      "g": "d",
+      "e": {
+       "i": "whereontheretu-as-i",
+       "c": "whereontheretu-as-c",
+       "p": "whereontheretu-as-p"
+      }
+     },
+     {
+      "t": "The child tax credit",
+      "g": "c",
+      "e": {
+       "i": "whereontheretu-as-i",
+       "d": "whereontheretu-as-d",
+       "p": "whereontheretu-as-p"
+      }
+     },
+     {
+      "t": "The earned income tax credit for workers with lower pay",
+      "g": "c",
+      "e": {
+       "i": "whereontheretu-as-i",
+       "d": "whereontheretu-as-d",
+       "p": "whereontheretu-as-p"
+      }
+     },
+     {
+      "t": "A credit for costs of the first years of college",
+      "g": "c",
+      "e": {
+       "i": "whereontheretu-as-i",
+       "d": "whereontheretu-as-d",
+       "p": "whereontheretu-as-p"
+      }
+     },
+     {
+      "t": "The credit for the care of a small child while parents work",
+      "g": "c",
+      "e": {
+       "i": "whereontheretu-as-i",
+       "d": "whereontheretu-as-d",
+       "p": "whereontheretu-as-p"
+      }
+     },
+     {
+      "t": "The adoption credit",
+      "g": "c",
+      "e": {
+       "i": "whereontheretu-as-i",
+       "d": "whereontheretu-as-d",
+       "p": "whereontheretu-as-p"
+      }
+     },
+     {
+      "t": "A credit for people who are 65 or older, with little income",
+      "g": "c",
+      "e": {
+       "i": "whereontheretu-as-i",
+       "d": "whereontheretu-as-d",
+       "p": "whereontheretu-as-p"
+      }
+     },
+     {
+      "t": "300 dollars that come straight off the tax",
+      "g": "c",
+      "e": {
+       "i": "whereontheretu-as-i",
+       "d": "whereontheretu-as-d",
+       "p": "whereontheretu-as-p"
+      }
+     },
+     {
+      "t": "A help by law that lowers the bill by its full amount",
+      "g": "c",
+      "e": {
+       "i": "whereontheretu-as-i",
+       "d": "whereontheretu-as-d",
+       "p": "whereontheretu-as-p"
+      }
+     },
+     {
+      "t": "Federal income tax taken off each paycheck",
+      "g": "p",
+      "e": {
+       "i": "whereontheretu-as-i",
+       "d": "whereontheretu-as-d",
+       "c": "whereontheretu-as-c"
+      }
+     },
+     {
+      "t": "A payment for the year sent in by mail in June",
+      "g": "p",
+      "e": {
+       "i": "whereontheretu-as-i",
+       "d": "whereontheretu-as-d",
+       "c": "whereontheretu-as-c"
+      }
+     },
+     {
+      "t": "Last year's refund, left with the tax office for this year",
+      "g": "p",
+      "e": {
+       "i": "whereontheretu-as-i",
+       "d": "whereontheretu-as-d",
+       "c": "whereontheretu-as-c"
+      }
+     },
+     {
+      "t": "Tax taken off a bonus in December",
+      "g": "p",
+      "e": {
+       "i": "whereontheretu-as-i",
+       "d": "whereontheretu-as-d",
+       "c": "whereontheretu-as-c"
+      }
+     },
+     {
+      "t": "A payment made together with the request for more time",
+      "g": "p",
+      "e": {
+       "i": "whereontheretu-as-i",
+       "d": "whereontheretu-as-d",
+       "c": "whereontheretu-as-c"
+      }
+     },
+     {
+      "t": "The amount in the box “federal income tax withheld” on form W-2",
+      "g": "p",
+      "e": {
+       "i": "whereontheretu-as-i",
+       "d": "whereontheretu-as-d",
+       "c": "whereontheretu-as-c"
+      }
+     },
+     {
+      "t": "A quarter of the year's tax, sent in January",
+      "g": "p",
+      "e": {
+       "i": "whereontheretu-as-i",
+       "d": "whereontheretu-as-d",
+       "c": "whereontheretu-as-c"
+      }
+     },
+     {
+      "t": "Extra tax that a worker asked to have taken off each week",
+      "g": "p",
+      "e": {
+       "i": "whereontheretu-as-i",
+       "d": "whereontheretu-as-d",
+       "c": "whereontheretu-as-c"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "work-out-the-tax",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "workoutthetax",
+    "items": [
+     {
+      "id": "i1",
+      "show": "An invented country: 5% on the first $10,000, 15% on all above. Rosa has $17,500 of taxed income.",
+      "a": "$1,625",
+      "no": {
+       "$2,625": "all-at-the-high-rate",
+       "$7,500": "taxed-part"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The tax of the year is $1,150. Over the year $2,950 were taken off the pay of Kira.",
+      "a": "$1,800",
+      "no": {
+       "$1,150": "gives-the-tax",
+       "$4,100": "adds-paid-and-tax"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "One rate for all: 10%. Taxed income $31,000, and then a deduction of $400.",
+      "a": "$3,060",
+      "no": {
+       "$2,700": "deduction-as-credit",
+       "$40": "gives-the-saving"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Rule in a made-up land: up to $20,000 the rate is 5%; the part above pays 15%. Taxed income: $26,500.",
+      "a": "$1,975",
+      "no": {
+       "$975": "high-part-only",
+       "$6,500": "taxed-part"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Taken off each payday, in all: $1,050. Worked out on the return: $550.",
+      "a": "$500",
+      "no": {
+       "$550": "gives-the-tax",
+       "$1,050": "gives-what-was-paid"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Priya has $22,000 of income and a credit of $1,400. The rate is 25% on all of it.",
+      "a": "$4,100",
+      "no": {
+       "$5,150": "credit-as-deduction",
+       "$5,500": "no-help"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Diego has a taxed income of $24,000. The line lies at $20,000: 10% below it, 30% above it.",
+      "a": "$3,200",
+      "no": {
+       "$1,200": "high-part-only",
+       "$2,400": "all-at-the-low-rate"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Zoe paid in $600 during the year and owes $450 for the whole year.",
+      "a": "$150",
+      "no": {
+       "$450": "gives-the-tax",
+       "$600": "gives-what-was-paid"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "An invented country takes 20%. Farah: income $33,000; deduction: $200.",
+      "a": "$6,560",
+      "no": {
+       "$6,600": "no-help",
+       "$40": "gives-the-saving"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "An invented country: 10% on the first $20,000, 20% on all above. Tia has $24,500 of taxed income.",
+      "a": "$2,900",
+      "no": {
+       "$2,450": "all-at-the-low-rate",
+       "$4,500": "taxed-part"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The tax of the year is $1,600. Over the year $2,600 were taken off the pay of Zoe.",
+      "a": "$1,000",
+      "no": {
+       "$1,600": "gives-the-tax",
+       "$2,600": "gives-what-was-paid"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "One rate for all: 20%. Taxed income $14,000, and then a credit of $1,200.",
+      "a": "$1,600",
+      "no": {
+       "$2,560": "credit-as-deduction",
+       "$2,800": "no-help"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Rule in a made-up land: up to $20,000 the rate is 10%; the part above pays 30%. Taxed income: $27,000.",
+      "a": "$4,100",
+      "no": {
+       "$2,100": "high-part-only",
+       "$2,700": "all-at-the-low-rate"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Taken off each payday, in all: $1,400. Worked out on the return: $850.",
+      "a": "$550",
+      "no": {
+       "$850": "gives-the-tax",
+       "$2,250": "adds-paid-and-tax"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Kira has $12,000 of income and a deduction of $800. The rate is 25% on all of it.",
+      "a": "$2,800",
+      "no": {
+       "$2,200": "deduction-as-credit",
+       "$3,000": "no-help"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Ana has a taxed income of $25,500. The line lies at $20,000: 10% below it, 30% above it.",
+      "a": "$3,650",
+      "no": {
+       "$7,650": "all-at-the-high-rate",
+       "$5,500": "taxed-part"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Priya paid in $1,450 during the year and owes $400 for the whole year.",
+      "a": "$1,050",
+      "no": {
+       "$400": "gives-the-tax",
+       "$1,450": "gives-what-was-paid"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "An invented country takes 20%. Ivo: income $27,000; deduction: $800.",
+      "a": "$5,240",
+      "no": {
+       "$4,600": "deduction-as-credit",
+       "$160": "gives-the-saving"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "An invented country: 10% on the first $10,000, 20% on all above. Farah has $17,000 of taxed income.",
+      "a": "$2,400",
+      "no": {
+       "$1,400": "high-part-only",
+       "$1,700": "all-at-the-low-rate"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The tax of the year is $850. Over the year $2,250 were taken off the pay of Zoe.",
+      "a": "$1,400",
+      "no": {
+       "$2,250": "gives-what-was-paid",
+       "$3,100": "adds-paid-and-tax"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "One rate for all: 10%. Taxed income $15,000, and then a credit of $200.",
+      "a": "$1,300",
+      "no": {
+       "$1,480": "credit-as-deduction",
+       "$200": "gives-the-saving"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Rule in a made-up land: up to $8,000 the rate is 10%; the part above pays 25%. Taxed income: $16,000.",
+      "a": "$2,800",
+      "no": {
+       "$4,000": "all-at-the-high-rate",
+       "$8,000": "taxed-part"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Taken off each payday, in all: $1,650. Worked out on the return: $700.",
+      "a": "$950",
+      "no": {
+       "$700": "gives-the-tax",
+       "$2,350": "adds-paid-and-tax"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Farah has $27,000 of income and a deduction of $600. The rate is 20% on all of it.",
+      "a": "$5,280",
+      "no": {
+       "$4,800": "deduction-as-credit",
+       "$120": "gives-the-saving"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Mina has a taxed income of $11,000. The line lies at $10,000: 10% below it, 20% above it.",
+      "a": "$1,200",
+      "no": {
+       "$2,200": "all-at-the-high-rate",
+       "$200": "high-part-only"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Goran paid in $2,900 during the year and owes $2,400 for the whole year.",
+      "a": "$500",
+      "no": {
+       "$2,400": "gives-the-tax",
+       "$2,900": "gives-what-was-paid"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "An invented country takes 25%. Ana: income $20,000; credit: $1,400.",
+      "a": "$3,600",
+      "no": {
+       "$4,650": "credit-as-deduction",
+       "$5,000": "no-help"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "An invented country: 5% on the first $20,000, 15% on all above. Nia has $27,000 of taxed income.",
+      "a": "$2,050",
+      "no": {
+       "$4,050": "all-at-the-high-rate",
+       "$7,000": "taxed-part"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The tax of the year is $500. Over the year $1,850 were taken off the pay of Hana.",
+      "a": "$1,350",
+      "no": {
+       "$500": "gives-the-tax",
+       "$2,350": "adds-paid-and-tax"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "One rate for all: 20%. Taxed income $23,000, and then a credit of $800.",
+      "a": "$3,800",
+      "no": {
+       "$800": "gives-the-saving",
+       "$160": "gives-the-saving"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Rule in a made-up land: up to $10,000 the rate is 10%; the part above pays 20%. Taxed income: $17,000.",
+      "a": "$2,400",
+      "no": {
+       "$1,400": "high-part-only",
+       "$7,000": "taxed-part"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Taken off each payday, in all: $1,900. Worked out on the return: $450.",
+      "a": "$1,450",
+      "no": {
+       "$450": "gives-the-tax",
+       "$1,900": "gives-what-was-paid"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Sam has $29,000 of income and a credit of $400. The rate is 20% on all of it.",
+      "a": "$5,400",
+      "no": {
+       "$5,720": "credit-as-deduction",
+       "$5,800": "no-help"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Jamal has a taxed income of $16,000. The line lies at $10,000: 10% below it, 25% above it.",
+      "a": "$2,500",
+      "no": {
+       "$1,500": "high-part-only",
+       "$1,600": "all-at-the-low-rate"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Rosa paid in $700 during the year and owes $400 for the whole year.",
+      "a": "$300",
+      "no": {
+       "$400": "gives-the-tax",
+       "$1,100": "adds-paid-and-tax"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "An invented country takes 10%. Jamal: income $31,000; credit: $1,400.",
+      "a": "$1,700",
+      "no": {
+       "$3,100": "no-help",
+       "$140": "gives-the-saving"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-the-slip",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatistheslip",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“I say no to the raise of 500. It puts me into a higher bracket, and I would have less.”",
+      "a": "Only the part above the line pays more.",
+      "no": {
+       "A raise is never taxed in its first year.": "guesses-a-rule",
+       "The higher rate starts next year.": "guesses-a-rule"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Tia gets 900 dollars back. “The state gave me a gift.”",
+      "a": "her own money, paid too early",
+      "no": {
+       "a prize for being early this year": "refund-is-a-gift",
+       "interest on her savings": "refund-is-a-gift"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Two helps: a deduction of 1,000, a credit of 1,000. The rate is 12%.",
+      "a": "the credit, by 1,000",
+      "no": {
+       "the deduction, by 1,000": "mixes-the-two",
+       "both the same": "mixes-the-two"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Ben asks for more time to file. He owes 400 and sends nothing in April.",
+      "a": "The payment was still due in April.",
+      "no": {
+       "The tax office never gives anybody more time.": "date-mixed-up",
+       "He may pay whenever he likes.": "date-mixed-up"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“I am in the 22% bracket, so I pay 22% of my income.”",
+      "a": "Only the last part pays 22%.",
+      "no": {
+       "All of it pays 22%.": "bracket-jump",
+       "Nobody in this bracket pays 22%.": "guesses-a-rule"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Hana worked four weeks last summer. Income tax was taken off. She earned little.",
+      "a": "She may get that money back.",
+      "no": {
+       "She has to pay it a second time.": "guesses-a-rule",
+       "All workers get a gift.": "refund-is-a-gift"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Emre has two W-2 forms from two jobs. He uses the larger one.",
+      "a": "One pay is missing from the return.",
+      "no": {
+       "The pay from a second job is free of tax.": "guesses-a-rule",
+       "The two forms cancel out.": "guesses-a-rule"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Someone calls: “This is the IRS. Pay with gift cards today, or the police come.”",
+      "a": "a fraud",
+      "no": {
+       "a late payment": "does-not-fit-the-scene",
+       "the usual second notice": "guesses-a-rule"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Oren writes 5,100 where the form says 1,500.",
+      "a": "The numbers will not match.",
+      "no": {
+       "Nobody can ever notice it.": "guesses-a-rule",
+       "He gets a larger credit by this.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Two people with equal pay owe different amounts.",
+      "a": "One of them has a small child.",
+      "no": {
+       "One of them asked the office more nicely.": "guesses-a-rule",
+       "One was given a gift.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“I did not get the form for my savings, so I leave the 40 dollars of interest out.”",
+      "a": "Interest counts, form or no form.",
+      "no": {
+       "Interest counts only from 1,000 dollars on.": "guesses-a-rule",
+       "Savings are never taxed.": "guesses-a-rule"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Tax 800, credit 1,000, and this credit can be paid out.",
+      "a": "200 are paid out.",
+      "no": {
+       "1,800 are due.": "does-not-fit-the-scene",
+       "The credit is lost.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Uma steps from 12,000 to 12,100 of taxed income. The line is at 12,000.",
+      "a": "on 100",
+      "no": {
+       "on 12,100": "bracket-jump",
+       "on 12,000": "bracket-jump"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Leo finishes the form and shreds the W-2 the same day.",
+      "a": "keep the papers for some years",
+      "no": {
+       "send them to a friend": "guesses-a-rule",
+       "mail the only copy of them back to his boss": "guesses-a-rule"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A page promises: “We get you a bigger refund than anyone, for 20% of it.”",
+      "a": "A true return gives the same sum anywhere.",
+      "no": {
+       "Refunds are made larger by paying.": "does-not-fit-the-scene",
+       "20% is the tax rate.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The return says: owes 150. “I did something wrong.”",
+      "a": "Too little was taken off during the year.",
+      "no": {
+       "Whoever owes is being punished.": "guesses-a-rule",
+       "The tax was worked out twice.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Rosa earns 9,000 and may take off a set amount of 16,000.",
+      "a": "zero",
+      "no": {
+       "25,000": "does-not-fit-the-scene",
+       "minus 7,000, so she is paid 7,000": "refund-is-a-gift"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“My aunt files for me, so I need not look.” Zoe, 19, signs.",
+      "a": "that the return is true",
+      "no": {
+       "that her aunt pays if there is a mistake": "guesses-a-rule",
+       "that she saw the date": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Wen lists his gifts and his loan interest: 6,000 together. The set amount is 16,000.",
+      "a": "the set amount",
+      "no": {
+       "the list": "does-not-fit-the-scene",
+       "both at once": "guesses-a-rule"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A taxi driver was paid mostly in cash.",
+      "a": "all of it",
+      "no": {
+       "only what went into the bank": "guesses-a-rule",
+       "only fares above 20 dollars": "guesses-a-rule"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Mateo's return is due on April 15. That day is a Saturday in this story.",
+      "a": "on the next working day",
+      "no": {
+       "on the Friday before": "does-not-fit-the-scene",
+       "a month later": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“A refund of 3,000 is always a good thing.”",
+      "a": "It was missing in each month.",
+      "no": {
+       "It has to be paid back in May.": "refund-is-a-gift",
+       "It raises the tax rate.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The computer program says “done,” and one box is still open.",
+      "a": "find out what the box asks",
+      "no": {
+       "leave it, the program knows": "guesses-a-rule",
+       "write zero into it": "guesses-a-rule"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A family with low pay thinks that help with a return always costs money.",
+      "a": "free help by trained volunteers",
+      "no": {
+       "nothing below a pay of 80,000": "guesses-a-rule",
+       "help only for firms": "guesses-a-rule"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-return-on-one-page",
+   "can": "do",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper and pencil",
+   "setup": "a made-up country: everybody takes off 10,000 first; the next 10,000 are taxed at 10%, all above at 20%. an invented person: {p}",
+   "ask": "write six lines: income, taken off, taxed income, tax, credit, paid already | fill in each line and show each sum | say whether money comes back or is still due, and how much | draw the taxed income as two buckets and color what each rate takes | now this changes: {e} | say before you work it out: does the tax go up or down? | work it out",
+   "watch": [
+    {
+     "see": "you used 20% for all of the taxed income",
+     "means": "that is the most common slip",
+     "next": "fill the first bucket at 10% before you begin the second"
+    },
+    {
+     "see": "the credit came off the income",
+     "means": "that would be a deduction",
+     "next": "take it off the tax"
+    },
+    {
+     "see": "your guess about the change was wrong",
+     "means": "then it taught you the most",
+     "next": "which line did the change touch first?"
+    },
+    {
+     "see": "the taxed income is below zero",
+     "means": "it stops at zero",
+     "next": "write 0 and go on"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home | nobody sends a form or types data into a page for this",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "Ada: income 24,000, credit 200, paid already 1,500",
+      "e": "she earns 1,000 more"
+     },
+     {
+      "p": "Bram: income 32,000, no credit, paid already 3,000",
+      "e": "he gets a credit of 500"
+     },
+     {
+      "p": "Cleo: income 18,000, credit 300, paid already 700",
+      "e": "she may take off 2,000 more"
+     },
+     {
+      "p": "Dan: income 9,000, no credit, paid already 250",
+      "e": "he earns 3,000 more"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "planning ahead": "tax-planning-and-liability-management",
+  "lines of a pay stub": "understanding-pay-stubs",
+  "self-employment tax": "gig-economy-and-side-income-management",
+  "real brackets": "they change each year; the lesson names two of 2026 as an example"
+ },
+ "sources": [
+  "https://www.irs.gov/newsroom/tax-credits-and-deductions-for-individuals",
+  "https://www.irs.gov/taxtopics/tc551",
+  "https://www.irs.gov/filing/individuals/when-to-file",
+  "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+  "https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers",
+  "https://consumer.ftc.gov/articles/how-avoid-government-impersonation-scam"
+ ],
+ "lines": {
+  "whereontheretu": "an invented person files a US return; where does this line work?",
+  "whereontheretu.i": "it is money earned or gained in the year",
+  "whereontheretu.d": "it is a deduction: it comes off the income before the rate is used",
+  "whereontheretu.c": "it is a credit: it comes off the tax, dollar for dollar",
+  "whereontheretu.p": "it was already sent to the tax office for this tax year",
+  "workoutthetax.i1": "How much tax is that?",
+  "workoutthetax.i1.why": "5% of 10,000 is 500; 15% of 7,500 is 1,125; 500 plus 1,125 is 1,625",
+  "workoutthetax.i2": "How much comes back?",
+  "workoutthetax.i2.why": "2,950 less 1,150 is 1,800; that much was overpaid",
+  "workoutthetax.i3": "What is the tax?",
+  "workoutthetax.i3.why": "31,000 less 400 is 30,600; 10% of 30,600 is 3,060; a deduction comes off the income",
+  "workoutthetax.i4": "What is the tax?",
+  "workoutthetax.i4.why": "5% of 20,000 is 1,000; 15% of 6,500 is 975; 1,000 plus 975 is 1,975",
+  "workoutthetax.i5": "What is the refund?",
+  "workoutthetax.i5.why": "1,050 less 550 is 500; that much was overpaid",
+  "workoutthetax.i6": "How much tax is due?",
+  "workoutthetax.i6.why": "25% of 22,000 is 5,500; 5,500 less 1,400 is 4,100; a credit comes off the tax",
+  "workoutthetax.i7": "What does the tax come to?",
+  "workoutthetax.i7.why": "10% of 20,000 is 2,000; 30% of 4,000 is 1,200; 2,000 plus 1,200 is 3,200",
+  "workoutthetax.i8": "What amount is paid back?",
+  "workoutthetax.i8.why": "600 less 450 is 150; that much was overpaid",
+  "workoutthetax.i9": "What does the return show as tax?",
+  "workoutthetax.i9.why": "33,000 less 200 is 32,800; 20% of 32,800 is 6,560; a deduction comes off the income",
+  "workoutthetax.i10": "How much tax is that?",
+  "workoutthetax.i10.why": "10% of 20,000 is 2,000; 20% of 4,500 is 900; 2,000 plus 900 is 2,900",
+  "workoutthetax.i11": "How much comes back?",
+  "workoutthetax.i11.why": "2,600 less 1,600 is 1,000; that much was overpaid",
+  "workoutthetax.i12": "What is the tax?",
+  "workoutthetax.i12.why": "20% of 14,000 is 2,800; 2,800 less 1,200 is 1,600; a credit comes off the tax",
+  "workoutthetax.i13": "What is the tax?",
+  "workoutthetax.i13.why": "10% of 20,000 is 2,000; 30% of 7,000 is 2,100; 2,000 plus 2,100 is 4,100",
+  "workoutthetax.i14": "What is the refund?",
+  "workoutthetax.i14.why": "1,400 less 850 is 550; that much was overpaid",
+  "workoutthetax.i15": "How much tax is due?",
+  "workoutthetax.i15.why": "12,000 less 800 is 11,200; 25% of 11,200 is 2,800; a deduction comes off the income",
+  "workoutthetax.i16": "What does the tax come to?",
+  "workoutthetax.i16.why": "10% of 20,000 is 2,000; 30% of 5,500 is 1,650; 2,000 plus 1,650 is 3,650",
+  "workoutthetax.i17": "What amount is paid back?",
+  "workoutthetax.i17.why": "1,450 less 400 is 1,050; that much was overpaid",
+  "workoutthetax.i18": "What does the return show as tax?",
+  "workoutthetax.i18.why": "27,000 less 800 is 26,200; 20% of 26,200 is 5,240; a deduction comes off the income",
+  "workoutthetax.i19": "How much tax is that?",
+  "workoutthetax.i19.why": "10% of 10,000 is 1,000; 20% of 7,000 is 1,400; 1,000 plus 1,400 is 2,400",
+  "workoutthetax.i20": "How much comes back?",
+  "workoutthetax.i20.why": "2,250 less 850 is 1,400; that much was overpaid",
+  "workoutthetax.i21": "What is the tax?",
+  "workoutthetax.i21.why": "10% of 15,000 is 1,500; 1,500 less 200 is 1,300; a credit comes off the tax",
+  "workoutthetax.i22": "What is the tax?",
+  "workoutthetax.i22.why": "10% of 8,000 is 800; 25% of 8,000 is 2,000; 800 plus 2,000 is 2,800",
+  "workoutthetax.i23": "What is the refund?",
+  "workoutthetax.i23.why": "1,650 less 700 is 950; that much was overpaid",
+  "workoutthetax.i24": "How much tax is due?",
+  "workoutthetax.i24.why": "27,000 less 600 is 26,400; 20% of 26,400 is 5,280; a deduction comes off the income",
+  "workoutthetax.i25": "What does the tax come to?",
+  "workoutthetax.i25.why": "10% of 10,000 is 1,000; 20% of 1,000 is 200; 1,000 plus 200 is 1,200",
+  "workoutthetax.i26": "What amount is paid back?",
+  "workoutthetax.i26.why": "2,900 less 2,400 is 500; that much was overpaid",
+  "workoutthetax.i27": "What does the return show as tax?",
+  "workoutthetax.i27.why": "25% of 20,000 is 5,000; 5,000 less 1,400 is 3,600; a credit comes off the tax",
+  "workoutthetax.i28": "How much tax is that?",
+  "workoutthetax.i28.why": "5% of 20,000 is 1,000; 15% of 7,000 is 1,050; 1,000 plus 1,050 is 2,050",
+  "workoutthetax.i29": "How much comes back?",
+  "workoutthetax.i29.why": "1,850 less 500 is 1,350; that much was overpaid",
+  "workoutthetax.i30": "What is the tax?",
+  "workoutthetax.i30.why": "20% of 23,000 is 4,600; 4,600 less 800 is 3,800; a credit comes off the tax",
+  "workoutthetax.i31": "What is the tax?",
+  "workoutthetax.i31.why": "10% of 10,000 is 1,000; 20% of 7,000 is 1,400; 1,000 plus 1,400 is 2,400",
+  "workoutthetax.i32": "What is the refund?",
+  "workoutthetax.i32.why": "1,900 less 450 is 1,450; that much was overpaid",
+  "workoutthetax.i33": "How much tax is due?",
+  "workoutthetax.i33.why": "20% of 29,000 is 5,800; 5,800 less 400 is 5,400; a credit comes off the tax",
+  "workoutthetax.i34": "What does the tax come to?",
+  "workoutthetax.i34.why": "10% of 10,000 is 1,000; 25% of 6,000 is 1,500; 1,000 plus 1,500 is 2,500",
+  "workoutthetax.i35": "What amount is paid back?",
+  "workoutthetax.i35.why": "700 less 400 is 300; that much was overpaid",
+  "workoutthetax.i36": "What does the return show as tax?",
+  "workoutthetax.i36.why": "10% of 31,000 is 3,100; 3,100 less 1,400 is 1,700; a credit comes off the tax",
+  "whatistheslip.i1": "What is the slip?",
+  "whatistheslip.i1.why": "the higher rate takes a part of the new dollars and none of the old ones",
+  "whatistheslip.i2": "What is it in truth?",
+  "whatistheslip.i2.why": "more was taken off during the year than she owed",
+  "whatistheslip.i3": "Which one lowers the tax more?",
+  "whatistheslip.i3.why": "12% of 1,000 is 120: that is what the deduction saves",
+  "whatistheslip.i4": "What did he miss?",
+  "whatistheslip.i4.why": "the IRS gives time for the form, not for the money",
+  "whatistheslip.i5": "What is right?",
+  "whatistheslip.i5.why": "the lower parts pay 10% and 12% (US, 2026)",
+  "whatistheslip.i6": "Why may filing be worth it for her?",
+  "whatistheslip.i6.why": "without a return the tax office keeps what was paid too much",
+  "whatistheslip.i7": "What will happen?",
+  "whatistheslip.i7.why": "each employer sends a form, and all of them count",
+  "whatistheslip.i8": "What is this?",
+  "whatistheslip.i8.why": "the IRS writes letters first and never asks for gift cards; hang up and tell a grown-up",
+  "whatistheslip.i9": "What is likely?",
+  "whatistheslip.i9.why": "the IRS has a copy of the form",
+  "whatistheslip.i10": "What could be the reason?",
+  "whatistheslip.i10.why": "credits and deductions follow the life",
+  "whatistheslip.i11": "What is right?",
+  "whatistheslip.i11.why": "income is reported also when no paper came",
+  "whatistheslip.i12": "What may happen?",
+  "whatistheslip.i12.why": "1,000 less 800 is 200; only some credits work like that",
+  "whatistheslip.i13": "On how much does she pay the higher rate?",
+  "whatistheslip.i13.why": "12,100 less 12,000 is 100",
+  "whatistheslip.i14": "What is wise?",
+  "whatistheslip.i14.why": "questions can come later; in most cases three years are enough",
+  "whatistheslip.i15": "What should one think?",
+  "whatistheslip.i15.why": "a larger sum by a false line has to be paid back, with a penalty",
+  "whatistheslip.i16": "What is more likely?",
+  "whatistheslip.i16.why": "owing in April is ordinary",
+  "whatistheslip.i17": "What is her taxed income?",
+  "whatistheslip.i17.why": "it cannot fall below zero",
+  "whatistheslip.i18": "What does her signature say?",
+  "whatistheslip.i18.why": "whoever signs answers for what is in it",
+  "whatistheslip.i19": "Which one is worth more to him?",
+  "whatistheslip.i19.why": "one may choose one of the two; the larger one saves more",
+  "whatistheslip.i20": "What goes on the return?",
+  "whatistheslip.i20.why": "cash is income like any other",
+  "whatistheslip.i21": "When is it due?",
+  "whatistheslip.i21.why": "the IRS moves the day when it falls on a weekend or holiday",
+  "whatistheslip.i22": "What is the other side?",
+  "whatistheslip.i22.why": "some people like the large sum, some would rather have had it month by month; both are fair",
+  "whatistheslip.i23": "What is the best next step?",
+  "whatistheslip.i23.why": "the program knows only what one types",
+  "whatistheslip.i24": "What is there in the US?",
+  "whatistheslip.i24.why": "the IRS program is called VITA; the library can often tell where"
+ }
+}

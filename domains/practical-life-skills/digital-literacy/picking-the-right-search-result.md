@@ -23,61 +23,87 @@ status: validated
 # Evaluating Search Results
 
 ## Core Idea
-When you search for something, you get many results. Not all of them will be exactly what you need or be correct. Good results usually come from trusted websites and have descriptions that match what you're looking for. Learning to pick the right result saves time and gets you better answers.
+A search gives you a list, not an answer. Before you open anything, say what kind of page you need. Then read the address to see who speaks, and the title to see the topic. Read the snippet, the short text below, to see whether it answers. The first place is a program’s guess or was paid for.
 
 ## How It's Best Learned
-Do a search with children and look at the first few results together. Read the descriptions and discuss which one seems most relevant.
+1. Choose a question that you really have. Leave out questions about your health or about a person.
+2. Write what kind of page would know: an office, a museum, a tester or a map.
+3. Search, and keep your hands off the list for half a minute.
+4. Behind each of the first five results, write who speaks and whether the line answers.
+5. Open the best one and read around the place you need.
+6. If it matters, open a second page that uses other words.
+7. If you fail, go back to the list first. Change your search words second.
+
+If you are stuck, put your question beside the snippet. Could you answer it now? You can do this alone or with any partner.
 
 ## Common Misconceptions
-- Assuming ads at the top are better results than regular results.
-- Not reading the short description before clicking a result.
-- Thinking Wikipedia is unreliable just because anyone can edit it.
+- “The first one is the best one.” It may be paid for, and the program does not know your question as you do.
+- “Sponsored means bad.” It means that somebody paid. For a price, a shop can be the right place.
+- “The snippet is the answer.” It is cut out of the page. The important word may stand after it.
+- “An address ending in .org, .edu or .gov is always right.” The ending tells something about who speaks, not whether this page is right or fresh. Anybody can get .org.
+- “Wikipedia is useless, since anybody can edit it.” It is a good start, because its notes lead you to the sources.
 
 ## Questions
 
 ```yaml
-- question: "You search for 'how to treat a sprained ankle' and the top result is a sponsored ad from an online pharmacy, followed by an article from webmd.com. What does the sponsored placement tell you about the first result?"
+- question: "Above the first result stands the word “Sponsored”. What does it tell you?"
   type: multiple-choice
   options:
-    - "It is the most relevant and authoritative result for your query"
-    - "It was paid to appear there — its position reflects advertiser spending, not search engine quality ranking"
-    - "It should be trusted because companies would not advertise inaccurate medical information"
-    - "Sponsored results are automatically filtered for accuracy before being shown"
-  answer: 1
-  explanation: "Sponsored results are paid placements, not algorithmic quality rankings. The search engine ranks advertisers by bid and ad relevance, not by the accuracy or authority of their content. A pharmacy ad at the top of a medical query means someone paid for that position — it says nothing about whether the content will actually answer your question. The organic result from webmd.com, ranked by the algorithm for relevance and authority signals, is generally a better first click for factual health information."
+    - "The search engine has checked it"
+    - "Most people were happy with it"
+    - "It fits your question the best"
+    - "Somebody has paid for this place"
+  answer: 3
+  explanation: "The place was bought. The page may still help, but the place says nothing about that."
 
-- question: "Before clicking any result, you read its snippet: 'Discover our comprehensive guide to ankle health with expert tips and wellness resources.' A second result's snippet reads: 'RICE method (Rest, Ice, Compression, Elevation) is the standard first-aid protocol for sprains.' Which snippet better predicts a useful page, and why?"
+- question: "You ask: “How do I get gum out of wool?” Which snippet is most likely to help?"
   type: multiple-choice
   options:
-    - "The first snippet, because the word 'expert' signals authoritative content"
-    - "The second snippet, because it directly summarizes the answer to the question being asked"
-    - "Both are equally useful — only the URL domain determines reliability"
-    - "Neither — snippets are auto-generated and don't reliably represent page content"
-  answer: 1
-  explanation: "The snippet is a pre-click preview of page content. A snippet that directly summarizes a factual answer ('RICE method is the standard protocol') tells you the page is likely to contain what you need. A marketing-style snippet ('comprehensive guide... expert tips... wellness resources') signals a promotional page that uses your keywords without necessarily answering your specific question. Reading snippets before clicking is one of the highest-value habits in search evaluation — it saves clicks and gets you to useful information faster."
+    - "“Put it in the freezer, then break it off”"
+    - "“Our big guide to wool: tips from experts”"
+    - "“Wool care, made easy, for everybody”"
+    - "“Shop now: wool sweaters that last”"
+  answer: 0
+  explanation: "This line already says what to do. The others only promise or sell."
 
-- question: "Sponsored (ad) results appear at the top of a search page because the search engine has algorithmically ranked them as the most relevant and authoritative results for your query."
-  type: true-false
-  answer: false
-  explanation: "Sponsored results appear at the top because advertisers have paid for that placement, not because the search engine ranked them highest for quality or relevance. They are labeled as 'Sponsored' or 'Ad' precisely because they are commercial placements, not organic rankings. Clicking them first conflates commercial intent with information quality — the most common trap in evaluating search results."
-
-- question: "When multiple independent, reputable sources agree on the same factual answer, that convergence is stronger evidence of accuracy than any single authoritative source alone."
+- question: "You need the opening hours of a museum. The museum’s own page is a better choice than a travel page with more visitors."
   type: true-false
   answer: true
-  explanation: "Convergence across independent sources is a powerful reliability signal. If a medical fact appears consistently across Mayo Clinic, the CDC, and a peer-reviewed journal, the agreement among sources that have no coordinating relationship makes it far less likely that all three are wrong. A single authoritative source, even a strong one, can publish errors. Checking for convergence — seeing whether sources 2 through 5 agree with source 1 — is a key habit for verifying important information."
+  explanation: "The museum sets its hours and changes them first on its own page. Many visitors do not make a page fresh."
 
-- question: "Before clicking any search result, what specific information visible on the results page can you use to predict whether the page will actually answer your question?"
+- question: "Four results say the same in the same words. That is four times as sure as one."
+  type: true-false
+  answer: false
+  explanation: "The same words suggest that they copied. Look for a page that found it out in its own way."
+
+- question: "What can you find out about a page before you open it? Name three things and what each tells you."
   type: short-answer
-  answer: "Three things: (1) the snippet — a short description that previews the page content; if it directly summarizes an answer rather than using marketing language, the page is likely relevant; (2) the URL domain — recognized institutions (.gov, .edu, known organizations like mayoclinic.org) signal editorial processes; unfamiliar hyphenated domains warrant skepticism; (3) the result type — whether it is an organic result or a paid ad, which signals intent."
-  explanation: "The key skill is front-loading evaluation before the click, not after. Ads tell you about commercial intent, not quality. Snippets that directly summarize an answer are far more predictive of useful content than snippets using generic marketing language. Domain names are imperfect but fast first-pass filters — an .edu or established health organization signals that someone with relevant expertise produced the content. Using all three signals together takes under five seconds and dramatically improves the quality of information you retrieve."
+  answer: "The address: whose page it is. The title: what it is about. The snippet: whether it answers or only promises. Also the word “Sponsored”, and sometimes a date."
+  explanation: "Half a minute with the list often saves several wrong pages."
 ```
 
 ## Explainer
 
-The search results page you see after a query is not a neutral list — it is a ranked mixture of different content types, each with different intents and reliability. You already know how to run a search and craft keywords; now the challenge is reading what comes back intelligently. **Sponsored results** (ads) appear at the top and are clearly labeled, but many people click them as though they were the most authoritative results. They represent advertisers paying for placement, not the search engine ranking them as the best answer on your topic.
+A search gives you a list. Before you open anything, decide what kind of page could answer your question.
 
-Below the ads, **organic results** are ranked algorithmically based on relevance and authority signals. Each result shows a title (the blue link), a URL (the web address), and a **snippet** — the short description pulled from the page. Before clicking, read the snippet. It often tells you whether the page actually answers your question or merely contains your keywords in an unrelated context. A snippet that reads "Learn about X with our comprehensive guide..." signals marketing content; a snippet that directly summarizes an answer is usually a better bet.
+Take this question: “May dogs come into the town garden?” Who would know? The garden itself, because it makes its own rules.
 
-The URL itself carries fast, useful information. A `.gov` or `.edu` domain signals institutional authorship, often more reliable for factual claims. A recognized organization name in the URL (bbc.com, mayoclinic.org) signals an editorial process. An unfamiliar domain packed with hyphens (best-health-tips-online-now.com) warrants extra skepticism. This isn't a rule — unfamiliar sites can be correct — but it is a quick first-pass filter before you commit a click.
+Now read the whole list.
 
-If the first result doesn't fully answer your question, don't stop there. A key habit is scanning results 2 through 5 before clicking anything — the best answer is sometimes not ranked first. Also watch for **convergence**: when multiple independent, reputable sources agree on the same answer, that convergence is a stronger signal of accuracy than any single authoritative result. Wikipedia, despite the common misconception, is often an excellent starting point — its sourcing is transparent, and its Talk pages document active disputes, letting you see exactly where consensus is strong versus contested.
+1. dog-food.example, marked “Sponsored”
+2. ten-gardens.example: “The finest gardens for a walk”
+3. town-garden.example: “Visitors: bikes stay at the gate, dogs on a lead”
+
+For each result, look at three things. The **address** tells you who speaks. The **title** tells you about what. The **snippet**, the short text below, shows whether the page answers or only promises.
+
+The first result was paid for, and it sells food. The second has the words but shows no rule. The third is the garden itself, and its line answers. Open the third.
+
+Then read around the line. The page says: “dogs on a lead, not on the playground.” The snippet had cut off the second half.
+
+The best page depends on the question. For opening hours, ask the owner of the place. For a test, take somebody who does not sell the thing. For a law, take the office in charge. For an old event, try a museum.
+
+One study watched people who check facts for a living. They read the list before they clicked, and they did well compared with historians and students.
+
+An address ending in **.gov** belongs to a US government office. That tells you who speaks, not that the page is fresh. An address ending in **.org** can be had by anybody.
+
+When it matters, open a second page that did not copy from the first. If two pages use the same words, they count as one.

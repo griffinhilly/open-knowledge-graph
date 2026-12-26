@@ -33,43 +33,88 @@ status: validated
 # Net Worth: Assets Minus Liabilities
 
 ## Core Idea
-Net worth is the difference between everything you own (assets) and everything you owe (liabilities): Net Worth = Assets − Liabilities. Assets include cash, investments, real estate, and valuable property; liabilities include loans, credit card balances, and mortgages. Tracking net worth monthly gives a more complete picture of financial health than cash flow alone — someone can have a high income but negative net worth if debts outpace accumulation.
+Net worth is all that you own less all that you owe, on one day. Things count with what they would bring today, not with what they cost. The number can be below zero, and it is no grade for a person. The same list on several days shows which way it goes.
 
 ## How It's Best Learned
-Build a personal balance sheet in a spreadsheet, listing every asset at current market value and every liability at current payoff amount. Recalculate monthly and watch the trend line rather than fixating on a single snapshot.
+1. Invent a person and write down six things they own or owe.
+2. Make two columns: owned, owed.
+3. Give each thing the price it would bring today.
+4. Add each column, then take owed from owned.
+5. Let an invented half year pass: one thing loses value, one debt shrinks.
+6. Make the list again with the same lines.
+7. Draw the numbers as dots over time, with room below zero.
+
+If you are stuck, ask: “Is it there tonight? Would somebody pay for it, or must it be paid?”
 
 ## Common Misconceptions
-- A car or depreciating asset is not a strong asset for net worth purposes, even if you own it outright.
-- High income automatically implies high net worth — spending patterns determine accumulation, not gross pay.
+- “What a thing cost is what it is worth.” The list needs the price of today.
+- “Paying a debt from savings makes you poorer.” Both sides shrink by the same amount.
+- “High pay means a high net worth.” What goes out and what is owed count too.
+- “Below zero means failed.” Many people borrow for school or a home.
+- “One day tells it all.” Only several days show a direction.
 
 ## Questions
 
 ```yaml
-- question: "A person has $15,000 in savings, a car worth $8,000, $5,000 in credit card debt, and a $20,000 student loan balance. What is their net worth?"
+- question: "Owned: savings 1,500 and a car worth 800. Owed: a card 500 and a loan 2,000. What is the net worth?"
   type: multiple-choice
-  options: ["-$2,000", "$28,000", "$18,000", "$2,000"]
-  answer: 0
-  explanation: "Net worth = Assets − Liabilities = ($15,000 + $8,000) − ($5,000 + $20,000) = $23,000 − $25,000 = −$2,000. Both debts are liabilities regardless of what they funded. Many people accidentally omit one debt category or confuse gross assets with net worth."
+  options:
+    - "200 dollars"
+    - "minus 200 dollars"
+    - "minus 2,500 dollars"
+    - "4,800 dollars"
+  answer: 1
+  explanation: "1,500 plus 800 is 2,300. 500 plus 2,000 is 2,500. More is owed than owned, by 200. Minus 2,500 forgets what is owned, and 4,800 adds the two."
 
-- question: "A person earning $150,000 per year must have a higher net worth than someone earning $60,000 per year."
+- question: "A person with higher pay always has a higher net worth."
   type: true-false
   answer: false
-  explanation: "Net worth is determined by what you own minus what you owe — not by income. A high earner who spends everything, carries large loan balances, and has minimal savings can have a lower (or even negative) net worth than a moderate earner who saves consistently and carries little debt. Income affects the potential to accumulate net worth, but spending and debt patterns determine the actual outcome."
+  explanation: "What is spent and what is owed count as well."
 
-- question: "Why is tracking net worth monthly a more informative financial health metric than only monitoring monthly cash flow?"
+- question: "Tom pays 300 dollars of debt from his savings. What happens to his net worth, and why?"
   type: short-answer
-  answer: "Cash flow shows what moved in and out during one period, but net worth reveals the cumulative result of all financial decisions over time — whether assets are growing faster than liabilities. You can have positive monthly cash flow and still have declining net worth if you are simultaneously accumulating debt faster than you are saving."
-  explanation: "A budget tells you if you're living within your means this month. Net worth tells you whether you're building or eroding financial security over years. Both matter, but net worth is the longer-run signal. This is why balance sheets, not income statements, are the primary measure of a company's financial health — the same principle applies personally."
+  answer: "It stays the same. He owns 300 less and owes 300 less."
+  explanation: "Both sides of the list shrink by the same amount."
 ```
 
 ## Explainer
 
-You already understand how a personal budget works: income comes in, expenses go out, and the difference is either saved or overspent. Net worth extends that picture from one month to your entire financial life. Where cash flow asks "how did this month go?", net worth asks "what is the cumulative result of every financial decision I've ever made?"
+Mateo is 26 and wants one number that shows where he stands. On March 31 he makes a list.
 
-The calculation is straightforward: Net Worth = Assets − Liabilities. Assets are everything you own that has monetary value — cash and checking accounts, investment accounts, retirement accounts, real estate, and personal property. Liabilities are everything you owe — student loans, car loans, credit card balances, mortgages. Subtract the total liabilities from the total assets and you get a single number that can be positive (you own more than you owe) or negative (you owe more than you own). A negative net worth is common early in life and is not a crisis — it's a baseline to improve from.
+What does he own? There are 1,200 dollars in an account and a car. He paid 6,000 for the car, but today it would bring 3,500. So he writes 3,500.
 
-The most important thing about net worth is the trend over time, not the current value. Someone at 25 with −$30,000 net worth (a student loan and no savings yet) is in a very different position than someone at 45 with the same number. Monthly tracking turns net worth from a snapshot into a graph, and the slope of that graph is what tells you whether your financial behavior is working. Even small monthly additions to retirement accounts, compounding over decades, produce a dramatically different trajectory than the same income spent entirely on consumption.
+1,200 plus 3,500 is 4,700.
 
-Two misconceptions are worth confronting directly. First, a depreciating asset like a car technically counts as an asset, but it contributes poorly to net worth growth — its value falls each year while any outstanding car loan is a liability. Owning a car outright is better than having a loan on it, but neither builds wealth the way a savings account or investment does. Second, and more importantly, high income does not produce high net worth automatically. Many high earners have near-zero or negative net worth because their spending scales with income. The path to net worth growth is the gap between assets accumulated and liabilities incurred — income determines the ceiling, but habits determine the outcome.
+What does he owe? A car loan of 2,900, 100 to a friend and a student loan of 5,000.
 
-To build a personal balance sheet, list every asset at its current market value (what you could sell it for today, not what you paid) and every liability at its current payoff amount (the amount you'd need to pay to eliminate the debt right now). Subtract. Update monthly. The act of doing this regularly creates awareness that spending decisions have a net worth cost, which is motivating in a way that a monthly budget alone often is not.
+2,900 plus 100 is 3,000.
+
+3,000 plus 5,000 is 8,000.
+
+Net worth is what is owned less what is owed. Here 4,700 is less than 8,000.
+
+8,000 less 4,700 is 3,300.
+
+So his net worth is minus 3,300 dollars.
+
+Is that bad? It is a number. The student loan paid for his training. Many people start like this.
+
+On September 30 he makes the same list. He has 1,500 in the account, and the car would bring 3,200. He owes 2,300 on the car and 4,700 for school. The friend is paid.
+
+1,500 plus 3,200 is 4,700.
+
+2,300 plus 4,700 is 7,000.
+
+7,000 less 4,700 is 2,300.
+
+Now it is minus 2,300. It rose by 1,000, though what he owns is still worth 4,700.
+
+What changed? The car would bring 300 less, and the account holds 300 more. Those two cancel each other. The debts fell from 8,000 to 7,000. That is where the 1,000 came from.
+
+Some things do not move the number. If he pays a friend from his account, he owns 100 less and owes 100 less.
+
+Some things move it without his doing. A car loses value. A house can gain or lose.
+
+The number leaves things out: pay, health, how fast something could be used, and who he is.
+
+Two or four lists a year are enough. Use the same lines each time.

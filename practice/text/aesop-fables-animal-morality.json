@@ -88,7 +88,7 @@
   }
  },
  "lines": {
-  "decides": "What decides how this story ends?",
+  "decides": "What decides how this story ends? Tap one. Then tap the check mark.",
   "decides.c": "Somebody gets there by an idea or a trick.",
   "decides.s": "The stronger side wins, right or wrong.",
   "decides.p": "Steady effort or early care pays.",
@@ -125,7 +125,7 @@
   "decides.w30": "She cared for him, and he is there for her.",
   "decides.w31": "The shared water comes back as a warning.",
   "decides.w32": "The shared lunch comes back.",
-  "test": "What does the fable do to the claim?",
+  "test": "What does the fable do to the claim? Tap one. Then tap the check mark.",
   "test.f": "The plot does what the claim says.",
   "test.x": "One case like this is enough against “always”, “never” or “all”.",
   "test.o": "The claim speaks of something that is not in this fable.",

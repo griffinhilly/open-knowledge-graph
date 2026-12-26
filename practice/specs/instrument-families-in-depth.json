@@ -1,0 +1,1546 @@
+{
+ "topic": "instrument-families-in-depth",
+ "learner": "self",
+ "understand": {
+  "terms": "school terms: range, register, reed, idiophone, membranophone, chordophone, aerophone, electrophone",
+  "families": "the orchestra sorts into strings, woodwinds, brass and percussion; that is a seating plan with a history, not a law",
+  "vib": "a system used for instruments of all peoples (Hornbostel and Sachs, 1914) asks: what vibrates first: the body itself, a skin, a string, the air? a fifth group, electrophones, came later",
+  "wind": "flutes split the air on an edge, reeds beat, brass players buzz their lips; the material does not decide: a saxophone is brass and still a woodwind",
+  "size": "in one family the longer string or tube sounds lower; halve a string and it sounds an octave higher, double an open tube and it sounds an octave lower",
+  "members": "low members are often left out of lists: the contrabassoon lies an octave below the bassoon",
+  "other": "an old Chinese system sorts by material: silk, bamboo, wood, stone, metal, clay, gourd, skin"
+ },
+ "can": {
+  "vib": {
+   "claim": "recognize",
+   "does": "finds what vibrates first"
+  },
+  "range": {
+   "claim": "produce",
+   "does": "reads a table of ranges and finds who can play a note"
+  },
+  "size": {
+   "claim": "explain",
+   "does": "works out how length and pitch go together"
+  },
+  "rule": {
+   "claim": "explain",
+   "does": "finds the rule by which somebody sorts"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "builds a small family from one thing"
+  }
+ },
+ "errors": {
+  "goes-by-the-orchestra": {
+   "looks": "sorts by the family in the orchestra or by the way of playing",
+   "suggests": "struck does not mean drum: a piano is struck and has strings",
+   "next": "ask only: what starts to swing first?"
+  },
+  "goes-by-the-material": {
+   "looks": "lets wood or metal decide",
+   "suggests": "a metal flute and a wooden one work alike",
+   "next": "leave out the material"
+  },
+  "overlooks-the-octave-number": {
+   "looks": "compares the letters only",
+   "suggests": "B2 is far below C3",
+   "next": "compare the number first; it changes at C"
+  },
+  "one-note-off": {
+   "looks": "is close, but the note lies just outside the range",
+   "suggests": "the limits are part of the table",
+   "next": "write both limits and the note in a row"
+  },
+  "thinks-longer-is-higher": {
+   "looks": "turns the rule round",
+   "suggests": "longer strings and tubes swing more slowly",
+   "next": "think of a double bass and a violin"
+  },
+  "adds-instead-of-halving": {
+   "looks": "takes the same number of centimeters away again",
+   "suggests": "an octave is a matter of half and double, not of plus and minus",
+   "next": "find the half, then the half of the half"
+  },
+  "names-another-rule": {
+   "looks": "takes another rule for the one used",
+   "suggests": "one instrument may fit several rules",
+   "next": "what do the things in one group have in common, and only they?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-vibrates-first",
+   "can": "vib",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "vib",
+    "groups": {
+     "b": "its own body (idiophone)",
+     "s": "a stretched skin (membranophone)",
+     "c": "a string (chordophone)",
+     "a": "the air (aerophone)"
+    },
+    "items": [
+     {
+      "t": "Balafon from West Africa: wooden bars over gourds, struck with sticks.",
+      "g": "b",
+      "e": {
+       "s": "goes-by-the-orchestra",
+       "c": "goes-by-the-orchestra",
+       "a": "goes-by-the-orchestra"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Triangle",
+      "g": "b",
+      "e": {
+       "s": "goes-by-the-orchestra",
+       "c": "goes-by-the-orchestra",
+       "a": "goes-by-the-orchestra"
+      }
+     },
+     {
+      "t": "A pair of cymbals",
+      "g": "b",
+      "e": {
+       "s": "goes-by-the-orchestra",
+       "c": "goes-by-the-orchestra",
+       "a": "goes-by-the-orchestra"
+      }
+     },
+     {
+      "t": "Mbira from Zimbabwe: metal tongues plucked with the thumbs.",
+      "g": "b",
+      "e": {
+       "s": "goes-by-the-orchestra",
+       "c": "goes-by-the-orchestra",
+       "a": "goes-by-the-orchestra"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Maracas",
+      "g": "b",
+      "e": {
+       "s": "goes-by-the-orchestra",
+       "c": "goes-by-the-orchestra",
+       "a": "goes-by-the-orchestra"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Castanets",
+      "g": "b",
+      "e": {
+       "s": "goes-by-the-orchestra",
+       "c": "goes-by-the-orchestra",
+       "a": "goes-by-the-orchestra"
+      }
+     },
+     {
+      "t": "A bronze gong from Java",
+      "g": "b",
+      "e": {
+       "s": "goes-by-the-orchestra",
+       "c": "goes-by-the-orchestra",
+       "a": "goes-by-the-orchestra"
+      }
+     },
+     {
+      "t": "Church bell",
+      "g": "b",
+      "e": {
+       "s": "goes-by-the-orchestra",
+       "c": "goes-by-the-orchestra",
+       "a": "goes-by-the-orchestra"
+      }
+     },
+     {
+      "t": "Jaw harp: a springy tongue in a frame at the mouth.",
+      "g": "b",
+      "e": {
+       "s": "goes-by-the-orchestra",
+       "c": "goes-by-the-orchestra",
+       "a": "goes-by-the-orchestra"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Tabla, the pair of hand drums of North India",
+      "g": "s",
+      "e": {
+       "b": "goes-by-the-orchestra",
+       "c": "goes-by-the-orchestra",
+       "a": "goes-by-the-orchestra"
+      }
+     },
+     {
+      "t": "Timpani, the big copper kettles of the orchestra",
+      "g": "s",
+      "e": {
+       "b": "goes-by-the-orchestra",
+       "c": "goes-by-the-orchestra",
+       "a": "goes-by-the-orchestra"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Djembe from West Africa",
+      "g": "s",
+      "e": {
+       "b": "goes-by-the-orchestra",
+       "c": "goes-by-the-orchestra",
+       "a": "goes-by-the-orchestra"
+      }
+     },
+     {
+      "t": "Kazoo: you hum, and a thin sheet buzzes.",
+      "g": "s",
+      "e": {
+       "b": "goes-by-the-orchestra",
+       "c": "goes-by-the-orchestra",
+       "a": "goes-by-the-orchestra"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Snare drum",
+      "g": "s",
+      "e": {
+       "b": "goes-by-the-orchestra",
+       "c": "goes-by-the-orchestra",
+       "a": "goes-by-the-orchestra"
+      }
+     },
+     {
+      "t": "Mridangam: a drum with two heads, lying across the lap.",
+      "g": "s",
+      "e": {
+       "b": "goes-by-the-orchestra",
+       "c": "goes-by-the-orchestra",
+       "a": "goes-by-the-orchestra"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A friction drum: the player rubs its skin.",
+      "g": "s",
+      "e": {
+       "b": "goes-by-the-orchestra",
+       "c": "goes-by-the-orchestra",
+       "a": "goes-by-the-orchestra"
+      }
+     },
+     {
+      "t": "Bongos",
+      "g": "s",
+      "e": {
+       "b": "goes-by-the-orchestra",
+       "c": "goes-by-the-orchestra",
+       "a": "goes-by-the-orchestra"
+      }
+     },
+     {
+      "t": "Frame drum, held in one hand and tapped with the other",
+      "g": "s",
+      "e": {
+       "b": "goes-by-the-orchestra",
+       "c": "goes-by-the-orchestra",
+       "a": "goes-by-the-orchestra"
+      }
+     },
+     {
+      "t": "Piano: a key throws a felt hammer.",
+      "g": "c",
+      "e": {
+       "b": "goes-by-the-orchestra",
+       "s": "goes-by-the-orchestra",
+       "a": "goes-by-the-orchestra"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Oud: eleven strings, no frets.",
+      "g": "c",
+      "e": {
+       "b": "goes-by-the-orchestra",
+       "s": "goes-by-the-orchestra",
+       "a": "goes-by-the-orchestra"
+      }
+     },
+     {
+      "t": "Harpsichord: a small quill plucks inside the case.",
+      "g": "c",
+      "e": {
+       "b": "goes-by-the-orchestra",
+       "s": "goes-by-the-orchestra",
+       "a": "goes-by-the-orchestra"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Guqin, the seven-stringed zither of China",
+      "g": "c",
+      "e": {
+       "b": "goes-by-the-orchestra",
+       "s": "goes-by-the-orchestra",
+       "a": "goes-by-the-orchestra"
+      }
+     },
+     {
+      "t": "Double bass, slapped by a jazz player",
+      "g": "c",
+      "e": {
+       "b": "goes-by-the-orchestra",
+       "s": "goes-by-the-orchestra",
+       "a": "goes-by-the-orchestra"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Hammered dulcimer: two light sticks on many wires.",
+      "g": "c",
+      "e": {
+       "b": "goes-by-the-orchestra",
+       "s": "goes-by-the-orchestra",
+       "a": "goes-by-the-orchestra"
+      }
+     },
+     {
+      "t": "Berimbau from Brazil: one wire on a bow, tapped with a stick.",
+      "g": "c",
+      "e": {
+       "b": "goes-by-the-orchestra",
+       "s": "goes-by-the-orchestra",
+       "a": "goes-by-the-orchestra"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Kora: twenty-one strings over half a gourd.",
+      "g": "c",
+      "e": {
+       "b": "goes-by-the-orchestra",
+       "s": "goes-by-the-orchestra",
+       "a": "goes-by-the-orchestra"
+      }
+     },
+     {
+      "t": "Harp",
+      "g": "c",
+      "e": {
+       "b": "goes-by-the-orchestra",
+       "s": "goes-by-the-orchestra",
+       "a": "goes-by-the-orchestra"
+      }
+     },
+     {
+      "t": "Didgeridoo: buzzing lips at the end of a long wooden tube.",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-material",
+       "s": "goes-by-the-material",
+       "c": "goes-by-the-material"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Saxophone, made of brass",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-material",
+       "s": "goes-by-the-material",
+       "c": "goes-by-the-material"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Shakuhachi: the breath is split at the edge of a bamboo tube.",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-material",
+       "s": "goes-by-the-material",
+       "c": "goes-by-the-material"
+      }
+     },
+     {
+      "t": "Pan pipes",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-material",
+       "s": "goes-by-the-material",
+       "c": "goes-by-the-material"
+      }
+     },
+     {
+      "t": "Sheng: a Chinese mouth organ with many upright pipes",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-material",
+       "s": "goes-by-the-material",
+       "c": "goes-by-the-material"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Accordion",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-material",
+       "s": "goes-by-the-material",
+       "c": "goes-by-the-material"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Pipe organ",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-material",
+       "s": "goes-by-the-material",
+       "c": "goes-by-the-material"
+      }
+     },
+     {
+      "t": "Trumpet",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-material",
+       "s": "goes-by-the-material",
+       "c": "goes-by-the-material"
+      }
+     },
+     {
+      "t": "Ocarina, a small clay flute with holes",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-material",
+       "s": "goes-by-the-material",
+       "c": "goes-by-the-material"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-the-range-table",
+   "can": "range",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "rng",
+    "items": [
+     {
+      "id": "i1",
+      "a": "cello",
+      "no": {
+       "trombone": "one-note-off",
+       "viola": "overlooks-the-octave-number"
+      },
+      "show": "Table of ranges: trombone E2 to B♭4; viola C3 to C6; cello C2 to E5. The tune goes down to E♭2."
+     },
+     {
+      "id": "i2",
+      "a": "double bass",
+      "no": {
+       "horn": "one-note-off",
+       "viola": "overlooks-the-octave-number"
+      },
+      "show": "An arranger looks up: double bass E1 to B3; viola C3 to C6; horn B1 to F5. The lowest note of the part is E1."
+     },
+     {
+      "id": "i3",
+      "a": "contrabassoon",
+      "no": {
+       "cello": "one-note-off",
+       "viola": "overlooks-the-octave-number"
+      },
+      "show": "From a chart of what players commonly reach: viola C3 to C6; cello C2 to E5; contrabassoon B♭0 to E♭3. You need a A1."
+     },
+     {
+      "id": "i4",
+      "a": "trombone",
+      "no": {
+       "trumpet": "one-note-off",
+       "flute": "overlooks-the-octave-number"
+      },
+      "show": "flute C4 to C7; trombone E2 to B♭4; trumpet E3 to B♭5: that is what the book gives. The bass line has a B♭2."
+     },
+     {
+      "id": "i5",
+      "a": "horn",
+      "no": {
+       "clarinet": "one-note-off",
+       "trumpet": "overlooks-the-octave-number"
+      },
+      "show": "Table of ranges: horn B1 to F5; clarinet D3 to B♭6; trumpet E3 to B♭5. The tune goes down to E2."
+     },
+     {
+      "id": "i6",
+      "a": "bass clarinet",
+      "no": {
+       "viola": "one-note-off",
+       "oboe": "overlooks-the-octave-number"
+      },
+      "show": "An arranger looks up: oboe B♭3 to F6; viola C3 to C6; bass clarinet D2 to F5. The lowest note of the part is G♭2."
+     },
+     {
+      "id": "i7",
+      "a": "contrabassoon",
+      "no": {
+       "horn": "one-note-off",
+       "viola": "overlooks-the-octave-number"
+      },
+      "show": "From a chart of what players commonly reach: contrabassoon B♭0 to E♭3; viola C3 to C6; horn B1 to F5. You need a B0."
+     },
+     {
+      "id": "i8",
+      "a": "viola",
+      "no": {
+       "oboe": "one-note-off",
+       "flute": "overlooks-the-octave-number"
+      },
+      "show": "flute C4 to C7; oboe B♭3 to F6; viola C3 to C6: that is what the book gives. The bass line has a E3."
+     },
+     {
+      "id": "i9",
+      "a": "clarinet",
+      "no": {
+       "violin": "one-note-off",
+       "oboe": "overlooks-the-octave-number"
+      },
+      "show": "Table of ranges: violin G3 to E7; oboe B♭3 to F6; clarinet D3 to B♭6. The tune goes down to D3."
+     },
+     {
+      "id": "i10",
+      "a": "double bass",
+      "no": {
+       "bassoon": "one-note-off",
+       "bass clarinet": "overlooks-the-octave-number"
+      },
+      "show": "An arranger looks up: bassoon B♭1 to B♭5; bass clarinet D2 to F5; double bass E1 to B3. The lowest note of the part is F1."
+     },
+     {
+      "id": "i11",
+      "a": "double bass",
+      "no": {
+       "cello": "one-note-off",
+       "flute": "overlooks-the-octave-number"
+      },
+      "show": "From a chart of what players commonly reach: cello C2 to E5; flute C4 to C7; double bass E1 to B3. You need a E1."
+     },
+     {
+      "id": "i12",
+      "a": "trombone",
+      "no": {
+       "trumpet": "one-note-off",
+       "violin": "overlooks-the-octave-number"
+      },
+      "show": "violin G3 to E7; trumpet E3 to B♭5; trombone E2 to B♭4: that is what the book gives. The bass line has a B♭2."
+     },
+     {
+      "id": "i13",
+      "a": "oboe",
+      "no": {
+       "bass clarinet": "one-note-off",
+       "trombone": "overlooks-the-octave-number"
+      },
+      "show": "Table of ranges: bass clarinet D2 to F5; oboe B♭3 to F6; trombone E2 to B♭4. The tune climbs to D♭6."
+     },
+     {
+      "id": "i14",
+      "a": "bassoon",
+      "no": {
+       "trombone": "one-note-off",
+       "double bass": "overlooks-the-octave-number"
+      },
+      "show": "A composer checks the chart: double bass E1 to B3; bassoon B♭1 to B♭5; trombone E2 to B♭4. The top note will be B♭5."
+     },
+     {
+      "id": "i15",
+      "a": "oboe",
+      "no": {
+       "trumpet": "one-note-off",
+       "horn": "overlooks-the-octave-number"
+      },
+      "show": "trumpet E3 to B♭5; oboe B♭3 to F6; horn B1 to F5: these are the usual limits. The solo peaks at F6."
+     },
+     {
+      "id": "i16",
+      "a": "violin",
+      "no": {
+       "flute": "one-note-off",
+       "trombone": "overlooks-the-octave-number"
+      },
+      "show": "Table of ranges: trombone E2 to B♭4; violin G3 to E7; flute C4 to C7. The tune climbs to D7."
+     },
+     {
+      "id": "i17",
+      "a": "trumpet",
+      "no": {
+       "horn": "one-note-off",
+       "bass clarinet": "overlooks-the-octave-number"
+      },
+      "show": "A composer checks the chart: horn B1 to F5; bass clarinet D2 to F5; trumpet E3 to B♭5. The top note will be B♭5."
+     },
+     {
+      "id": "i18",
+      "a": "flute",
+      "no": {
+       "oboe": "one-note-off",
+       "contrabassoon": "overlooks-the-octave-number"
+      },
+      "show": "contrabassoon B♭0 to E♭3; flute C4 to C7; oboe B♭3 to F6: these are the usual limits. The solo peaks at B♭6."
+     },
+     {
+      "id": "i19",
+      "a": "clarinet",
+      "no": {
+       "viola": "one-note-off",
+       "double bass": "overlooks-the-octave-number"
+      },
+      "show": "Table of ranges: double bass E1 to B3; clarinet D3 to B♭6; viola C3 to C6. The tune climbs to G♭6."
+     },
+     {
+      "id": "i20",
+      "a": "oboe",
+      "no": {
+       "viola": "one-note-off",
+       "double bass": "overlooks-the-octave-number"
+      },
+      "show": "A composer checks the chart: oboe B♭3 to F6; viola C3 to C6; double bass E1 to B3. The top note will be F6."
+     },
+     {
+      "id": "i21",
+      "a": "violin",
+      "no": {
+       "clarinet": "one-note-off",
+       "trombone": "overlooks-the-octave-number"
+      },
+      "show": "trombone E2 to B♭4; violin G3 to E7; clarinet D3 to B♭6: these are the usual limits. The solo peaks at B6."
+     },
+     {
+      "id": "i22",
+      "a": "bassoon",
+      "no": {
+       "horn": "overlooks-the-octave-number",
+       "trumpet": "overlooks-the-octave-number"
+      },
+      "show": "Lowest notes: trumpet E3; horn B1; bassoon B♭1."
+     },
+     {
+      "id": "i23",
+      "a": "cello",
+      "no": {
+       "trombone": "overlooks-the-octave-number",
+       "viola": "overlooks-the-octave-number"
+      },
+      "show": "Three players compare the deepest note each can reach: viola C3; cello C2; trombone E2."
+     },
+     {
+      "id": "i24",
+      "a": "trombone",
+      "no": {
+       "trumpet": "overlooks-the-octave-number",
+       "violin": "overlooks-the-octave-number"
+      },
+      "show": "A quiz about ranges: trumpet E3; trombone E2; violin G3."
+     },
+     {
+      "id": "i25",
+      "a": "horn",
+      "no": {
+       "trumpet": "overlooks-the-octave-number",
+       "flute": "overlooks-the-octave-number"
+      },
+      "show": "Lowest notes: horn B1; trumpet E3; flute C4."
+     },
+     {
+      "id": "i26",
+      "a": "viola",
+      "no": {
+       "trumpet": "overlooks-the-octave-number",
+       "flute": "overlooks-the-octave-number"
+      },
+      "show": "Three players compare the deepest note each can reach: trumpet E3; viola C3; flute C4."
+     },
+     {
+      "id": "i27",
+      "a": "viola",
+      "no": {
+       "clarinet": "overlooks-the-octave-number",
+       "violin": "overlooks-the-octave-number"
+      },
+      "show": "A quiz about ranges: viola C3; violin G3; clarinet D3."
+     },
+     {
+      "id": "i28",
+      "a": "7 half steps: a fifth",
+      "no": {
+       "5 half steps: a fourth": "one-note-off",
+       "12 half steps: an octave": "overlooks-the-octave-number"
+      },
+      "show": "The lowest note of the violin is G3, of the viola C3."
+     },
+     {
+      "id": "i29",
+      "a": "12 half steps: an octave",
+      "no": {
+       "5 half steps: a fourth": "one-note-off",
+       "7 half steps: a fifth": "overlooks-the-octave-number"
+      },
+      "show": "The lowest note of the bassoon is B♭1, of the contrabassoon B♭0."
+     },
+     {
+      "id": "i30",
+      "a": "12 half steps: an octave",
+      "no": {
+       "5 half steps: a fourth": "one-note-off",
+       "7 half steps: a fifth": "overlooks-the-octave-number"
+      },
+      "show": "The lowest note of the cello is C2, of the viola C3."
+     },
+     {
+      "id": "i31",
+      "a": "12 half steps: an octave",
+      "no": {
+       "5 half steps: a fourth": "one-note-off",
+       "7 half steps: a fifth": "overlooks-the-octave-number"
+      },
+      "show": "The lowest note of the trumpet is E3, of the trombone E2."
+     }
+    ]
+   }
+  },
+  {
+   "id": "half-the-string",
+   "can": "size",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "len",
+    "items": [
+     {
+      "id": "i1",
+      "a": "220",
+      "no": {
+       "330": "adds-instead-of-halving",
+       "440": "adds-instead-of-halving"
+      },
+      "show": "A guitar string of 64 cm, plucked open, sounds 110 hertz. You press it so that 32 cm can swing."
+     },
+     {
+      "id": "i2",
+      "a": "800",
+      "no": {
+       "50": "thinks-longer-is-higher",
+       "1000": "adds-instead-of-halving"
+      },
+      "show": "One string, 80 cm, 200 hertz. A bridge is moved until 20 cm are left."
+     },
+     {
+      "id": "i3",
+      "a": "440",
+      "no": {
+       "110": "thinks-longer-is-higher",
+       "250": "adds-instead-of-halving"
+      },
+      "show": "A string 60 cm long swings 220 times a second. Now only 30 cm of it swing, equally tight."
+     },
+     {
+      "id": "i4",
+      "a": "200",
+      "no": {
+       "250": "adds-instead-of-halving",
+       "400": "adds-instead-of-halving"
+      },
+      "show": "A guitar string of 100 cm, plucked open, sounds 50 hertz. You press it so that 25 cm can swing."
+     },
+     {
+      "id": "i5",
+      "a": "300",
+      "no": {
+       "33": "thinks-longer-is-higher",
+       "400": "adds-instead-of-halving"
+      },
+      "show": "One string, 90 cm, 100 hertz. A bridge is moved until 30 cm are left."
+     },
+     {
+      "id": "i6",
+      "a": "392",
+      "no": {
+       "98": "thinks-longer-is-higher",
+       "229": "adds-instead-of-halving"
+      },
+      "show": "A string 66 cm long swings 196 times a second. Now only 33 cm of it swing, equally tight."
+     },
+     {
+      "id": "i7",
+      "a": "260",
+      "no": {
+       "390": "adds-instead-of-halving",
+       "520": "adds-instead-of-halving"
+      },
+      "show": "A guitar string of 72 cm, plucked open, sounds 130 hertz. You press it so that 36 cm can swing."
+     },
+     {
+      "id": "i8",
+      "a": "180",
+      "no": {
+       "20": "thinks-longer-is-higher",
+       "240": "adds-instead-of-halving"
+      },
+      "show": "One string, 120 cm, 60 hertz. A bridge is moved until 40 cm are left."
+     },
+     {
+      "id": "i9",
+      "a": "32",
+      "no": {
+       "128": "thinks-longer-is-higher",
+       "52": "adds-instead-of-halving"
+      },
+      "show": "A string of 64 cm is to sound one octave higher."
+     },
+     {
+      "id": "i10",
+      "a": "20",
+      "no": {
+       "320": "thinks-longer-is-higher",
+       "56": "adds-instead-of-halving"
+      },
+      "show": "You build a harp. The longest string for C has 80 cm; the same kind of string, equally tight, should give the C two octaves above."
+     },
+     {
+      "id": "i11",
+      "a": "48",
+      "no": {
+       "192": "thinks-longer-is-higher",
+       "24": "adds-instead-of-halving"
+      },
+      "show": "Same thickness, same pull: 96 cm give one note. You want the note one octave higher."
+     },
+     {
+      "id": "i12",
+      "a": "30",
+      "no": {
+       "480": "thinks-longer-is-higher",
+       "96": "adds-instead-of-halving"
+      },
+      "show": "A string of 120 cm is to sound two octaves higher."
+     },
+     {
+      "id": "i13",
+      "a": "36",
+      "no": {
+       "144": "thinks-longer-is-higher",
+       "60": "adds-instead-of-halving"
+      },
+      "show": "You build a harp. The longest string for C has 72 cm; the same kind of string, equally tight, should give the C one octave above."
+     },
+     {
+      "id": "i14",
+      "a": "25",
+      "no": {
+       "400": "thinks-longer-is-higher",
+       "12": "adds-instead-of-halving"
+      },
+      "show": "Same thickness, same pull: 100 cm give one note. You want the note two octaves higher."
+     },
+     {
+      "id": "i15",
+      "a": "120",
+      "no": {
+       "30": "thinks-longer-is-higher",
+       "72": "adds-instead-of-halving"
+      },
+      "show": "An open pipe of 60 cm gives a note. The organ builder wants the note one octave lower."
+     },
+     {
+      "id": "i16",
+      "a": "70",
+      "no": {
+       "105": "adds-instead-of-halving",
+       "140": "adds-instead-of-halving"
+      },
+      "show": "Pan pipes: one tube is 35 cm long. A tube of the same kind should sound one octave lower."
+     },
+     {
+      "id": "i17",
+      "a": "120",
+      "no": {
+       "15": "thinks-longer-is-higher",
+       "150": "adds-instead-of-halving"
+      },
+      "show": "A plain flute-like tube, open at both ends, 30 cm. How about two octaves lower?"
+     },
+     {
+      "id": "i18",
+      "a": "100",
+      "no": {
+       "25": "thinks-longer-is-higher",
+       "62": "adds-instead-of-halving"
+      },
+      "show": "An open pipe of 50 cm gives a note. The organ builder wants the note one octave lower."
+     },
+     {
+      "id": "i19",
+      "a": "100",
+      "no": {
+       "125": "adds-instead-of-halving",
+       "200": "adds-instead-of-halving"
+      },
+      "show": "Pan pipes: one tube is 25 cm long. A tube of the same kind should sound two octaves lower."
+     },
+     {
+      "id": "i20",
+      "a": "80",
+      "no": {
+       "20": "thinks-longer-is-higher",
+       "120": "adds-instead-of-halving"
+      },
+      "show": "A plain flute-like tube, open at both ends, 40 cm. How about one octave lower?"
+     },
+     {
+      "id": "i21",
+      "a": "the shorter one",
+      "no": {
+       "the longer one": "thinks-longer-is-higher",
+       "both the same": "thinks-longer-is-higher"
+      },
+      "show": "Two strings of the same kind, equally tight. One is a little shorter."
+     },
+     {
+      "id": "i22",
+      "a": "an octave",
+      "no": {
+       "a half step": "thinks-longer-is-higher",
+       "two octaves": "thinks-longer-is-higher"
+      },
+      "show": "A bassoon tube is over 2 meters long, folded. A contrabassoon is about twice as long."
+     },
+     {
+      "id": "i23",
+      "a": "it gets lower",
+      "no": {
+       "it gets higher": "thinks-longer-is-higher",
+       "it only gets louder": "thinks-longer-is-higher"
+      },
+      "show": "A trumpeter presses a valve, and the air must go through an extra piece of tube."
+     },
+     {
+      "id": "i24",
+      "a": "it gets higher",
+      "no": {
+       "it gets lower": "thinks-longer-is-higher",
+       "it only gets softer": "thinks-longer-is-higher"
+      },
+      "show": "A trombonist pulls the slide in."
+     },
+     {
+      "id": "i25",
+      "a": "they climb",
+      "no": {
+       "they fall": "thinks-longer-is-higher",
+       "they stay the same": "thinks-longer-is-higher"
+      },
+      "show": "A flute player opens the holes at the far end, one after the other."
+     },
+     {
+      "id": "i26",
+      "a": "the heavier one",
+      "no": {
+       "the lighter one": "thinks-longer-is-higher",
+       "both the same": "thinks-longer-is-higher"
+      },
+      "show": "Two strings are equally long and equally tight. One is thicker and heavier."
+     },
+     {
+      "id": "i27",
+      "a": "it gets higher",
+      "no": {
+       "it gets lower": "thinks-longer-is-higher",
+       "it stays the same": "thinks-longer-is-higher"
+      },
+      "show": "A guitarist turns a peg and makes one string tighter. The length stays."
+     },
+     {
+      "id": "i28",
+      "a": "thickness and tension count too",
+      "no": {
+       "right, size alone decides": "thinks-longer-is-higher",
+       "wrong, size never matters": "thinks-longer-is-higher"
+      },
+      "show": "Somebody says: “A bigger instrument is always lower.” A small bass guitar has thick strings; a big old guitar has thin ones."
+     },
+     {
+      "id": "i29",
+      "a": "it gets higher",
+      "no": {
+       "it gets lower": "thinks-longer-is-higher",
+       "it only gets duller": "thinks-longer-is-higher"
+      },
+      "show": "A bar of a xylophone is swapped for a shorter one of the same wood and thickness."
+     },
+     {
+      "id": "i30",
+      "a": "the half full one",
+      "no": {
+       "the one with little water": "thinks-longer-is-higher",
+       "both the same": "thinks-longer-is-higher"
+      },
+      "show": "A singer fills two equal bottles, one with a little water, one half full, and blows across them."
+     }
+    ]
+   }
+  },
+  {
+   "id": "by-which-rule",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "rule",
+    "groups": {
+     "v": "by what vibrates",
+     "m": "by what they are made of",
+     "p": "by what the player does",
+     "u": "by where or for what they are used"
+    },
+    "items": [
+     {
+      "t": "Piano, harp and berimbau on one shelf: they all have strings.",
+      "g": "v",
+      "e": {
+       "m": "names-another-rule",
+       "p": "names-another-rule",
+       "u": "names-another-rule"
+      }
+     },
+     {
+      "t": "“A drum has a skin, a gong has none, so they part company.”",
+      "g": "v",
+      "e": {
+       "m": "names-another-rule",
+       "p": "names-another-rule",
+       "u": "names-another-rule"
+      }
+     },
+     {
+      "t": "Group 4 in the museum: everything in which a column of air does the work.",
+      "g": "v",
+      "e": {
+       "m": "names-another-rule",
+       "p": "names-another-rule",
+       "u": "names-another-rule"
+      }
+     },
+     {
+      "t": "Hornbostel and Sachs, 1914: body, skin, string, air.",
+      "g": "v",
+      "e": {
+       "m": "names-another-rule",
+       "p": "names-another-rule",
+       "u": "names-another-rule"
+      }
+     },
+     {
+      "t": "Xylophone and triangle together: the bar or rod itself hums on.",
+      "g": "v",
+      "e": {
+       "m": "names-another-rule",
+       "p": "names-another-rule",
+       "u": "names-another-rule"
+      }
+     },
+     {
+      "t": "The kazoo goes to the drums, for a thin sheet buzzes in it.",
+      "g": "v",
+      "e": {
+       "m": "names-another-rule",
+       "p": "names-another-rule",
+       "u": "names-another-rule"
+      }
+     },
+     {
+      "t": "“Take off the strings, and it falls silent. That puts it with the lutes.”",
+      "g": "v",
+      "e": {
+       "m": "names-another-rule",
+       "p": "names-another-rule",
+       "u": "names-another-rule"
+      }
+     },
+     {
+      "t": "A saxophone next to an oboe: in both a reed beats and the air column answers.",
+      "g": "v",
+      "e": {
+       "m": "names-another-rule",
+       "p": "names-another-rule",
+       "u": "names-another-rule"
+      }
+     },
+     {
+      "t": "Silk, bamboo, wood, stone, metal, clay, gourd, skin: eight groups.",
+      "g": "m",
+      "e": {
+       "v": "names-another-rule",
+       "p": "names-another-rule",
+       "u": "names-another-rule"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "All that is brass on the left, all that is wood on the right.",
+      "g": "m",
+      "e": {
+       "v": "names-another-rule",
+       "p": "names-another-rule",
+       "u": "names-another-rule"
+      }
+     },
+     {
+      "t": "“The metal flute belongs with the trumpets, the wooden one with the clarinets.”",
+      "g": "m",
+      "e": {
+       "v": "names-another-rule",
+       "p": "names-another-rule",
+       "u": "names-another-rule"
+      }
+     },
+     {
+      "t": "A shop for people with allergies lists instruments without nickel.",
+      "g": "m",
+      "e": {
+       "v": "names-another-rule",
+       "p": "names-another-rule",
+       "u": "names-another-rule"
+      }
+     },
+     {
+      "t": "Plastic recorders in one box, those of pear wood in another.",
+      "g": "m",
+      "e": {
+       "v": "names-another-rule",
+       "p": "names-another-rule",
+       "u": "names-another-rule"
+      }
+     },
+     {
+      "t": "The panpipe of clay stands beside the clay drum.",
+      "g": "m",
+      "e": {
+       "v": "names-another-rule",
+       "p": "names-another-rule",
+       "u": "names-another-rule"
+      }
+     },
+     {
+      "t": "“Everything that a termite would eat, please into this room.”",
+      "g": "m",
+      "e": {
+       "v": "names-another-rule",
+       "p": "names-another-rule",
+       "u": "names-another-rule"
+      }
+     },
+     {
+      "t": "Instruments from shells and bones, says the sign in the museum.",
+      "g": "m",
+      "e": {
+       "v": "names-another-rule",
+       "p": "names-another-rule",
+       "u": "names-another-rule"
+      }
+     },
+     {
+      "t": "Things to blow, things to strike, things to pluck.",
+      "g": "p",
+      "e": {
+       "v": "names-another-rule",
+       "m": "names-another-rule",
+       "u": "names-another-rule"
+      }
+     },
+     {
+      "t": "“Guitar and mbira in one group, for both are plucked.”",
+      "g": "p",
+      "e": {
+       "v": "names-another-rule",
+       "m": "names-another-rule",
+       "u": "names-another-rule"
+      }
+     },
+     {
+      "t": "In the music room: a box of shakers, a box of scrapers.",
+      "g": "p",
+      "e": {
+       "v": "names-another-rule",
+       "m": "names-another-rule",
+       "u": "names-another-rule"
+      }
+     },
+     {
+      "t": "Bowed: violin, erhu, rebab. Not bowed: all the rest.",
+      "g": "p",
+      "e": {
+       "v": "names-another-rule",
+       "m": "names-another-rule",
+       "u": "names-another-rule"
+      }
+     },
+     {
+      "t": "One list for hands, one for sticks, one for the mouth.",
+      "g": "p",
+      "e": {
+       "v": "names-another-rule",
+       "m": "names-another-rule",
+       "u": "names-another-rule"
+      }
+     },
+     {
+      "t": "The piano goes with the drums, as a hammer hits something in both.",
+      "g": "p",
+      "e": {
+       "v": "names-another-rule",
+       "m": "names-another-rule",
+       "u": "names-another-rule"
+      }
+     },
+     {
+      "t": "“With these you need breath; with those you need fingers.”",
+      "g": "p",
+      "e": {
+       "v": "names-another-rule",
+       "m": "names-another-rule",
+       "u": "names-another-rule"
+      }
+     },
+     {
+      "t": "Stepped on or not: organ pedals, foot bells, bass drum with a pedal.",
+      "g": "p",
+      "e": {
+       "v": "names-another-rule",
+       "m": "names-another-rule",
+       "u": "names-another-rule"
+      }
+     },
+     {
+      "t": "One case for weddings, one for funerals, one for dances.",
+      "g": "u",
+      "e": {
+       "v": "names-another-rule",
+       "m": "names-another-rule",
+       "p": "names-another-rule"
+      }
+     },
+     {
+      "t": "“These are loud enough for the open air, those are for the parlor.”",
+      "g": "u",
+      "e": {
+       "v": "names-another-rule",
+       "m": "names-another-rule",
+       "p": "names-another-rule"
+      }
+     },
+     {
+      "t": "Instruments of shepherds, of soldiers, of the court.",
+      "g": "u",
+      "e": {
+       "v": "names-another-rule",
+       "m": "names-another-rule",
+       "p": "names-another-rule"
+      }
+     },
+     {
+      "t": "In the orchestra: front, middle, back.",
+      "g": "u",
+      "e": {
+       "v": "names-another-rule",
+       "m": "names-another-rule",
+       "p": "names-another-rule"
+      }
+     },
+     {
+      "t": "What a school band plays on the street, and what stays in the hall.",
+      "g": "u",
+      "e": {
+       "v": "names-another-rule",
+       "m": "names-another-rule",
+       "p": "names-another-rule"
+      }
+     },
+     {
+      "t": "“These may be heard only at the harvest feast.”",
+      "g": "u",
+      "e": {
+       "v": "names-another-rule",
+       "m": "names-another-rule",
+       "p": "names-another-rule"
+      }
+     },
+     {
+      "t": "List A: accompanies singing. List B: plays for dancers.",
+      "g": "u",
+      "e": {
+       "v": "names-another-rule",
+       "m": "names-another-rule",
+       "p": "names-another-rule"
+      }
+     },
+     {
+      "t": "A hospital keeps two sets: quiet ones for the ward, others for the garden.",
+      "g": "u",
+      "e": {
+       "v": "names-another-rule",
+       "m": "names-another-rule",
+       "p": "names-another-rule"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-family-from-one-thing",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "five strips of stiff cardboard, held flat on the edge of a table with part of each sticking out",
+      "l": "the length that sticks out",
+      "v": "the strip itself"
+     },
+     {
+      "t": "six paper or cardboard tubes of the same width; blow gently across the end",
+      "l": "the length of the tube",
+      "v": "the air in the tube"
+     },
+     {
+      "t": "five plastic cups of different sizes with paper stretched and taped over the top; tap lightly with a fingertip",
+      "l": "the size of the cup",
+      "v": "the paper, like a skin"
+     }
+    ]
+   },
+   "materials": "{t}; paper, tape, scissors with blunt tips",
+   "setup": "make a family of members, from low to high, out of this: {t}",
+   "ask": "say what vibrates first: {v} | guess the order from low to high, by {l}; write the guess down | try it, and put them in the order you hear or feel | without hearing: rest a fingertip near the end; slower, wider shaking means lower | mark the lowest and the highest; that is the range of your family | which member breaks your rule, and what else differs in it (thickness, tightness, width)? | a partner sorts them without knowing your order; or mix them and sort again next day | give the family a place in the system: body, skin, string or air?",
+   "watch": [
+    {
+     "see": "two members sound the same",
+     "means": "the difference may be too small",
+     "next": "change the length by a third or more"
+    },
+    {
+     "see": "you hear only a dull thud",
+     "means": "cardboard dies away fast; that is the material",
+     "next": "listen to the first moment, or feel it"
+    },
+    {
+     "see": "a longer one sounds higher",
+     "means": "something else has changed, perhaps the thickness or how tight it is",
+     "next": "make two that differ only in length"
+    },
+    {
+     "see": "you sort it with the drums because you tap it",
+     "means": "the question is what swings, not what your hand does",
+     "next": "is there a stretched skin?"
+    }
+   ],
+   "safety": "no rubber bands near a face, no glass; tubes are for one person only; no hard blowing: stop if you feel dizzy; scissors stay on the table; sing, do not shout; nothing loud close to an ear; music at a volume you can talk over; headphones low, or none"
+  }
+ ],
+ "left_out": {
+  "which instrument do you hear": "the engine has only one tone color",
+  "the seating of an orchestra": "differs from place to place"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Hornbostel%E2%80%93Sachs",
+  "https://en.wikipedia.org/wiki/Woodwind_instrument",
+  "https://hyperphysics.gsu.edu/hbase/Music/orchins.html",
+  "https://en.wikipedia.org/wiki/Contrabassoon",
+  "https://en.wikipedia.org/wiki/Didgeridoo",
+  "https://en.wikipedia.org/wiki/Balafon",
+  "https://en.wikipedia.org/wiki/Oud",
+  "https://en.wikipedia.org/wiki/List_of_Chinese_musical_instruments"
+ ],
+ "lines": {
+  "vib": "what vibrates first in this instrument?",
+  "vib.b": "no string, no skin: the thing itself swings",
+  "vib.s": "a skin or thin sheet is stretched and swings",
+  "vib.c": "a stretched string swings, whatever sets it going",
+  "vib.a": "the player’s breath or a bellows sets air swinging",
+  "vib.w1": "the bars swing; the gourds only make it stronger",
+  "vib.w2": "plucked, but not a string: the tongue is a stiff piece of metal",
+  "vib.w3": "the seeds strike the shell, and the shell sounds",
+  "vib.w4": "the tongue swings first; the mouth shapes the sound",
+  "vib.w5": "the kettle is metal, but the skin is struck",
+  "vib.w6": "your voice makes the skin buzz; it is a singing membrane",
+  "vib.w7": "from South India",
+  "vib.w8": "the hammer strikes a string",
+  "vib.w9": "a keyboard, but strings do the work",
+  "vib.w10": "slapped or bowed: it is the string that swings",
+  "vib.w11": "tapped like a drum, but it is a wire",
+  "vib.w12": "it is sounded like a trumpet, with the lips",
+  "vib.w13": "a reed starts the air; the metal does not decide",
+  "vib.w14": "small free reeds in the pipes",
+  "vib.w15": "a bellows drives air past metal reeds",
+  "rng.i1": "who can play it?",
+  "rng.i1.why": "cello reaches C2; trombone stops at E2",
+  "rng.i2": "who can play it?",
+  "rng.i2.why": "double bass reaches E1; horn stops at B1",
+  "rng.i3": "who can play it?",
+  "rng.i3.why": "contrabassoon reaches B♭0; cello stops at C2",
+  "rng.i4": "who can play it?",
+  "rng.i4.why": "trombone reaches E2; trumpet stops at E3",
+  "rng.i5": "who can play it?",
+  "rng.i5.why": "horn reaches B1; clarinet stops at D3",
+  "rng.i6": "who can play it?",
+  "rng.i6.why": "bass clarinet reaches D2; viola stops at C3",
+  "rng.i7": "who can play it?",
+  "rng.i7.why": "contrabassoon reaches B♭0; horn stops at B1",
+  "rng.i8": "who can play it?",
+  "rng.i8.why": "viola reaches C3; oboe stops at B♭3",
+  "rng.i9": "who can play it?",
+  "rng.i9.why": "clarinet reaches D3; violin stops at G3",
+  "rng.i10": "who can play it?",
+  "rng.i10.why": "double bass reaches E1; bassoon stops at B♭1",
+  "rng.i11": "who can play it?",
+  "rng.i11.why": "double bass reaches E1; cello stops at C2",
+  "rng.i12": "who can play it?",
+  "rng.i12.why": "trombone reaches E2; trumpet stops at E3",
+  "rng.i13": "who can play it?",
+  "rng.i13.why": "oboe reaches F6; bass clarinet stops at F5",
+  "rng.i14": "who can play it?",
+  "rng.i14.why": "bassoon reaches B♭5; trombone stops at B♭4",
+  "rng.i15": "who can play it?",
+  "rng.i15.why": "oboe reaches F6; trumpet stops at B♭5",
+  "rng.i16": "who can play it?",
+  "rng.i16.why": "violin reaches E7; flute stops at C7",
+  "rng.i17": "who can play it?",
+  "rng.i17.why": "trumpet reaches B♭5; horn stops at F5",
+  "rng.i18": "who can play it?",
+  "rng.i18.why": "flute reaches C7; oboe stops at F6",
+  "rng.i19": "who can play it?",
+  "rng.i19.why": "clarinet reaches B♭6; viola stops at C6",
+  "rng.i20": "who can play it?",
+  "rng.i20.why": "oboe reaches F6; viola stops at C6",
+  "rng.i21": "who can play it?",
+  "rng.i21.why": "violin reaches E7; clarinet stops at B♭6",
+  "rng.i22": "who goes lowest?",
+  "rng.i22.why": "from low to high: bassoon B♭1, horn B1, trumpet E3",
+  "rng.i23": "who goes lowest?",
+  "rng.i23.why": "from low to high: cello C2, trombone E2, viola C3",
+  "rng.i24": "who goes lowest?",
+  "rng.i24.why": "from low to high: trombone E2, trumpet E3, violin G3",
+  "rng.i25": "who goes lowest?",
+  "rng.i25.why": "from low to high: horn B1, trumpet E3, flute C4",
+  "rng.i26": "who goes lowest?",
+  "rng.i26.why": "from low to high: viola C3, trumpet E3, flute C4",
+  "rng.i27": "who goes lowest?",
+  "rng.i27.why": "from low to high: viola C3, clarinet D3, violin G3",
+  "rng.i28": "how far apart are they?",
+  "rng.i28.why": "count from C3 up to G3: 7 half steps",
+  "rng.i29": "how far apart are they?",
+  "rng.i29.why": "count from B♭0 up to B♭1: 12 half steps",
+  "rng.i30": "how far apart are they?",
+  "rng.i30.why": "count from C2 up to C3: 12 half steps",
+  "rng.i31": "how far apart are they?",
+  "rng.i31.why": "count from E2 up to E3: 12 half steps",
+  "len.i1": "how many hertz now?",
+  "len.i1.why": "a half of the length swings 2 times as fast: 110 × 2 = 220",
+  "len.i2": "how many hertz now?",
+  "len.i2.why": "a quarter of the length swings 4 times as fast: 200 × 4 = 800",
+  "len.i3": "how many hertz now?",
+  "len.i3.why": "a half of the length swings 2 times as fast: 220 × 2 = 440",
+  "len.i4": "how many hertz now?",
+  "len.i4.why": "a quarter of the length swings 4 times as fast: 50 × 4 = 200",
+  "len.i5": "how many hertz now?",
+  "len.i5.why": "a third of the length swings 3 times as fast: 100 × 3 = 300",
+  "len.i6": "how many hertz now?",
+  "len.i6.why": "a half of the length swings 2 times as fast: 196 × 2 = 392",
+  "len.i7": "how many hertz now?",
+  "len.i7.why": "a half of the length swings 2 times as fast: 130 × 2 = 260",
+  "len.i8": "how many hertz now?",
+  "len.i8.why": "a third of the length swings 3 times as fast: 60 × 3 = 180",
+  "len.i9": "how long must it be, in cm?",
+  "len.i9.why": "each octave up halves the length: 64 → 32",
+  "len.i10": "how long must it be, in cm?",
+  "len.i10.why": "each octave up halves the length: 80 → 40 → 20",
+  "len.i11": "how long must it be, in cm?",
+  "len.i11.why": "each octave up halves the length: 96 → 48",
+  "len.i12": "how long must it be, in cm?",
+  "len.i12.why": "each octave up halves the length: 120 → 60 → 30",
+  "len.i13": "how long must it be, in cm?",
+  "len.i13.why": "each octave up halves the length: 72 → 36",
+  "len.i14": "how long must it be, in cm?",
+  "len.i14.why": "each octave up halves the length: 100 → 50 → 25",
+  "len.i15": "about how long must it be, in cm?",
+  "len.i15.why": "each octave down doubles the length: 60 → 120",
+  "len.i16": "about how long must it be, in cm?",
+  "len.i16.why": "each octave down doubles the length: 35 → 70",
+  "len.i17": "about how long must it be, in cm?",
+  "len.i17.why": "each octave down doubles the length: 30 → 60 → 120",
+  "len.i18": "about how long must it be, in cm?",
+  "len.i18.why": "each octave down doubles the length: 50 → 100",
+  "len.i19": "about how long must it be, in cm?",
+  "len.i19.why": "each octave down doubles the length: 25 → 50 → 100",
+  "len.i20": "about how long must it be, in cm?",
+  "len.i20.why": "each octave down doubles the length: 40 → 80",
+  "len.i21": "which sounds higher?",
+  "len.i21.why": "less string swings faster",
+  "len.i22": "how much lower is the contrabassoon?",
+  "len.i22.why": "double the length, an octave down",
+  "len.i23": "what happens to the note?",
+  "len.i23.why": "the valve makes the tube longer",
+  "len.i24": "what happens to the note?",
+  "len.i24.why": "the tube is shorter now",
+  "len.i25": "what happens to the notes?",
+  "len.i25.why": "an open hole makes the sounding part of the tube shorter",
+  "len.i26": "which sounds lower?",
+  "len.i26.why": "length is not all: a heavier string swings more slowly",
+  "len.i27": "what happens to the note?",
+  "len.i27.why": "a tighter string swings faster",
+  "len.i28": "what do you answer?",
+  "len.i28.why": "a short thick string can sound lower than a longer thin one",
+  "len.i29": "what happens to the note?",
+  "len.i29.why": "shorter bars swing faster too",
+  "len.i30": "which sounds higher?",
+  "len.i30.why": "there the column of air is shorter",
+  "rule": "somebody sorts instruments: by which rule?",
+  "rule.v": "the question behind it: which part swings first?",
+  "rule.m": "the question behind it: which material?",
+  "rule.p": "the question behind it: blow, strike, pluck, bow, shake?",
+  "rule.u": "the question behind it: at which place or occasion?",
+  "rule.w1": "the old Chinese system; silk was used for strings"
+ }
+}

@@ -23,59 +23,88 @@ status: validated
 # Paint Properties: Transparency and Opacity
 
 ## Core Idea
-Paints vary in how much light they transmit or block: transparent paints allow underlying layers to show through, while opaque paints cover completely. This property varies by pigment type and is independent of color. Understanding transparency allows artists to plan layering strategies—transparent glazes modify underlying colors, while opaque layers reset the painting surface.
+Some paints let you see what lies below, and some hide it. See-through paint is called transparent, and covering paint is called opaque. You cannot tell by whether a color is light or dark, so test it over a black stripe. Use see-through layers for glow and depth, and covering paint for light on dark and for mending. Water makes a layer thinner, and then it hides less.
 
 ## How It's Best Learned
-Paint thin and thick layers of the same color on a dark surface to observe transparency differences. Create a color chart noting opacity for each pigment.
+Work alone or with any partner. With paint: use only paint with the AP seal, the words “conforms to ASTM D4236” and no warning on the label. Paint is not for eating. Cover cuts first. Never put the brush in your mouth or shape its tip with your lips. Put paint water in a wide, marked jar that nobody drinks from. Use water-based paint, and only water for thinning. With no paint at hand, test colored pencils, crayons and markers.
+
+1. Draw a black stripe on white paper and let it dry.
+2. Bet which of your colors will hide it.
+3. Paint one even stroke of each across white and black.
+4. When dry, compare the two parts. The more alike they are, the better the color covers.
+5. Thin one color with water and test it again.
+6. Plan a small picture. What should show through, and what should be hidden?
+
+If you get stuck, look at the black part only.
 
 ## Common Misconceptions
-Assuming light colors are opaque and dark colors are transparent. Some yellows are highly opaque; some blacks are surprisingly transparent.
+- “Light colors cover, dark ones do not.” Or the other way round. Neither is a rule, because the pigment decides.
+- “White always covers.” Titanium white covers well, zinc white less.
+- “The label tells all.” It speaks of a normal layer. With much water the paint acts differently.
+- “More thin coats will hide the dark.” See-through coats hide little, so take a covering paint.
+- “Covering paint is better.” Each kind has its jobs.
 
 ## Questions
 
 ```yaml
-- question: "A painter is trying to lighten a dark shadow area by applying coats of a light-colored paint over it, but the dark keeps showing through even after several coats. What is the most likely cause?"
+- question: "You paint pale yellow over dark blue. After three coats the blue still shows. What helps?"
   type: multiple-choice
   options:
-    - "The painter is not mixing enough medium into the paint"
-    - "The painter is using a transparent or semi-transparent paint, which cannot fully cover a darker layer regardless of how many coats are applied"
-    - "Dark colors chemically bond to the canvas and can never be covered by lighter colors"
-    - "Light-valued paints are always weaker than dark-valued paints and require a primer coat first"
+    - "a fourth thin coat"
+    - "a covering paint"
+    - "more water"
+    - "a paler yellow"
   answer: 1
-  explanation: "Coverage depends on opacity, not color value. A transparent or semi-transparent paint allows light to pass through it and interact with whatever is underneath — no number of thin coats will fully hide a dark layer, because each coat still transmits light down to the dark surface below. To cover a dark passage, you need an opaque pigment. Titanium White, for example, is among the most opaque pigments available and will cover effectively. The common mistake is assuming light-valued colors must be opaque — transparency is a property of the pigment particle structure, independent of the color's value."
+  explanation: "This yellow lets light through to the blue. A covering paint throws the light back before it gets there."
 
-- question: "Why does a transparent red glaze applied over a dry yellow layer produce a richer, more luminous orange than mixing red and yellow pigments together on the palette?"
+- question: "Thin red lies over dry yellow and looks like glowing orange. What does the light do?"
   type: multiple-choice
   options:
-    - "Glazing allows pigments to chemically bond, creating new colors impossible through mixing"
-    - "The yellow underpainting is a brighter pigment than any orange available in a tube"
-    - "Light travels through the transparent red layer, reflects off the yellow underneath, and passes back through the red again — creating optical rather than physical color mixing"
-    - "Glazing prevents oxidation, which makes physically mixed colors appear duller over time"
-  answer: 2
-  explanation: "This is the mechanism of glazing: with a transparent pigment, light physically passes through the paint layer rather than reflecting off its surface. The light travels down through the red glaze, hits the yellow underpainting, and bounces back up through the red again. The color the viewer perceives results from this double passage — it is mixed by light rather than by combining pigment particles. Physical mixing is subtractive (each pigment absorbs some wavelengths) and inevitably dulls the result. Optical mixing through transparent glazes preserves more light and produces the luminous quality seen in Old Master paintings."
+    - "It passes the red, meets the yellow and comes back."
+    - "It stops on top of the red and turns back from there."
+    - "It mixes the wet paints in the brush."
+    - "It comes out of the yellow pigment by itself."
+  answer: 0
+  explanation: "You see both layers at once. The light goes through the red twice, on the way down and on the way back."
 
-- question: "In painting, light-colored paints such as yellows and creams are generally transparent, while dark-colored paints such as blacks and deep blues tend to be opaque."
+- question: "You can tell from a color, light or dark, whether it covers."
   type: true-false
   answer: false
-  explanation: "Transparency and opacity are properties of the pigment particle structure, not of color or value. Cadmium Yellow is notoriously opaque despite being light-valued. Alizarin Crimson is deeply transparent despite being a dark, intense color. Titanium White is the most opaque pigment available. Some blacks (like Ivory Black) are semi-transparent. Paint manufacturers indicate this on tube labels with a small square icon — filled for opaque, empty for transparent. Assuming opacity from color value leads to predictable frustrations in the studio."
+  explanation: "There are light paints that cover and light paints that do not. The same is true for dark ones. Test them over a black stripe."
 
-- question: "A transparent red glaze over a dry yellow underpainting produces an optically different result from a pre-mixed orange of the same apparent hue, because light travels through and back through the glaze layer rather than reflecting off a single mixed surface."
+- question: "The same paint can hide a line in a thick layer and let it show in a thin one."
   type: true-false
   answer: true
-  explanation: "Optical color mixing (through transparent layers) and physical color mixing (on the palette) operate differently. In physical mixing, each pigment absorbs some wavelengths — the more pigments combined, the more light is absorbed, producing a duller result. In glazing, light penetrates the transparent layer, reflects off the layer below, and returns through the top layer again. The viewer perceives a combination modulated by this double passage of light, which appears more luminous than a physically mixed equivalent. This is why glazing was central to Flemish and Renaissance painting techniques."
+  explanation: "A thin layer has fewer pigment grains to stop the light. Thinning with water has the same effect."
 
-- question: "Why does the transparency or opacity of a paint depend on the pigment rather than the color, and how does this affect a painter's layering strategy?"
+- question: "You want a white boat on dark water, and a sky in which yellow glows through pink. Which kind of paint do you need for each, and why?"
   type: short-answer
-  answer: "Transparency and opacity are determined by the physical structure of the pigment particles — how much light they absorb or transmit — not by the color those particles produce. Dense, solid particles block light (opaque); fine, glass-like particles allow light to pass through (transparent). Because this property is independent of color value, painters cannot predict coverage from color alone. In practice: transparent glazes are used for optical mixing, building depth, and creating luminous shadows; opaque paints are used for coverage, corrections, and highlights that must sit on the surface. Matching the paint's transparency to the task is the foundation of intelligent paint handling."
-  explanation: "This question requires the student to integrate two connected ideas: the physical basis of the property (why it doesn't follow from color) and the practical consequences (how it shapes what you do with each paint). A student who can answer this has understood not just the fact but the reasoning and its application to real painting problems."
+  answer: "Covering white for the boat, because the dark must not show. See-through pink for the sky, because the yellow should show."
+  explanation: "Without a covering white, leave the paper bare where the boat will be."
 ```
 
 ## Explainer
 
-Your understanding of color, light, and pigment has taught you that paint gets its color from pigment particles suspended in a binder. Now consider what happens when light hits those particles. Some pigments are made of dense, chunite-like particles that block light completely — the light bounces off the surface and you see only the paint's color. Other pigments are made of particles that light can pass through, like stained glass — the light travels through the paint layer, hits whatever is underneath, and bounces back through the pigment, mixing the paint's color with the color below. This is the fundamental distinction between **opaque** and **transparent** paints, and it governs how you build a painting in layers.
+Hold a colored foil against a window, then a piece of cardboard. One lets light through, and one does not. Paints lie between these two.
 
-Opacity and transparency are properties of the **pigment**, not the color. This is the most counterintuitive aspect. You might assume that white paint is opaque and dark paint is transparent, but the reality cuts across the value scale. Cadmium Yellow is intensely opaque despite being light-valued. Alizarin Crimson is deeply transparent despite being dark. Titanium White is the most opaque pigment available; Zinc White is semi-transparent. Paint manufacturers indicate transparency on the tube label with a small square — filled for opaque, half-filled for semi-opaque, empty for transparent. Learning to read these labels and memorize the transparency of your most-used colors is a practical necessity.
+Paint is made of grains of color, called pigment, in a binder that glues them.
 
-The reason this matters is **layering strategy**. Transparent paints are the basis of **glazing** — applying thin layers of transparent color over dried underlayers to modify hue, deepen shadows, or create luminous optical mixtures. A transparent red glazed over a dry yellow produces a glowing orange that is richer than any orange mixed on the palette, because light passes through the red, hits the yellow, and returns through the red again. This optical mixing is how the Old Masters achieved their luminous flesh tones and deep, resonant shadows. Opaque paints, by contrast, are used to **cover** — to establish solid areas, correct mistakes, or paint highlights that sit on top of the surface. Most paintings use both: transparent layers to build depth and atmosphere, opaque strokes to assert highlights, sharp edges, and areas of strong local color.
+With see-through paint, light goes through the layer, meets what lies below and comes back. You see both. With covering paint, light is thrown back or swallowed before it gets there.
 
-Understanding this property also prevents common frustrations. If you try to cover a dark passage with a transparent light color, the dark will ghost through no matter how many coats you apply. You need an opaque pigment for that job. Conversely, if you try to glaze with an opaque color, the result will look chalky and dead rather than luminous. Matching the transparency of your paint to the task at hand — glazing with transparents, covering with opaques, and using semi-opaques for versatile middle-ground work — is the foundation of intelligent paint handling.
+What decides this? It depends on which pigment there is, how much of it, how thick the layer is and which binder holds it. It does not depend on the color being light or dark.
+
+Here is one example, a black stripe test, from start to end. Tones run from 1, white, to 9, black.
+
+1. Paint A shows 3 over white and 8 over black. The difference is 5, so it is see-through.
+2. Paint B shows 4 and 5. The difference is 1, so it covers well.
+3. Now thin B with much water. It shows 3 and 7. The difference is 4. The same tube is now nearly see-through.
+
+These steps are a simple game model for reading the test.
+
+Some labels carry an empty, half or full square. Signs differ, so test your own paints.
+
+See-through layers can put color over a gray drawing, make shadows deeper or let one color glow through another. The layer below must be dry.
+
+Covering paint puts light on dark, mends mistakes and makes flat shapes. If you have no covering white, leave the paper bare for the light places.
+
+Use only water-based paint and water. Some pigments carry a warning, and those are not for you.

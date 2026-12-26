@@ -1,0 +1,1183 @@
+{
+ "topic": "building-and-maintaining-credit",
+ "learner": "self",
+ "understand": {
+  "habit": "credit is built by habits over time: pay on time, use a small part of the limit, open few accounts",
+  "no-balance": "nobody has to carry a balance; paying all by the due date is enough and usually costs no interest on purchases (CFPB)",
+  "start": "first steps in the US: a card with a deposit, a small credit-builder loan, being added to the card of somebody who pays on time",
+  "late": "one missed payment can hurt for years; an automatic payment helps, if there is money in the account",
+  "close": "closing a card can raise the used share of the limits; a yearly fee or the wish to overspend can still speak for closing (CFPB)",
+  "young": "contracts for credit need an adult; US cards for people under 21 ask for own income or a cosigner",
+  "not": "no history is not bad history; and a score is no measure of a person"
+ },
+ "can": {
+  "effect": {
+   "claim": "recognize",
+   "does": "tells which habit helps, hurts or does nothing"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "works out what a credit habit costs and how far a limit goes"
+  },
+  "tale": {
+   "claim": "explain",
+   "does": "tells sound advice on credit from a tale and says why"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "writes a first year of credit for an invented adult"
+  }
+ },
+ "errors": {
+  "whatdoesthehab-as-h": {
+   "looks": "puts something else under \"usually helps\"",
+   "suggests": "may have taken something neutral or harmful for a help",
+   "next": "does it show paying back on time, or low use?"
+  },
+  "whatdoesthehab-as-d": {
+   "looks": "puts something else under \"usually hurts\"",
+   "suggests": "may see a harm where nothing is reported or all is paid",
+   "next": "was something late, very full, or asked for many times?"
+  },
+  "whatdoesthehab-as-n": {
+   "looks": "puts something else under \"does nothing\"",
+   "suggests": "may have missed that this reaches the credit report",
+   "next": "has it to do with borrowing and paying back?"
+  },
+  "year-for-a-month": {
+   "looks": "takes the rate of a year for one month",
+   "suggests": "the percent stands there as it is",
+   "next": "share it by 12"
+  },
+  "gives-what-is-owed": {
+   "looks": "gives what is still owed",
+   "suggests": "may have stopped one step early",
+   "next": "now work out the interest on it"
+  },
+  "forgets-what-is-back": {
+   "looks": "gives all payments as the cost",
+   "suggests": "may have missed that a sum comes back",
+   "next": "payments less what is paid out"
+  },
+  "cost-of-one-month": {
+   "looks": "gives the cost for one payment",
+   "suggests": "may have shared by the payments",
+   "next": "the question is about the whole loan"
+  },
+  "gives-what-is-used": {
+   "looks": "gives what is used already",
+   "suggests": "may have answered another question",
+   "next": "how much more may be used?"
+  },
+  "taken-off-twice": {
+   "looks": "takes off twice what is used",
+   "suggests": "may have done a step again",
+   "next": "once is enough"
+  },
+  "interest-on-the-paid-part": {
+   "looks": "works out interest on what was paid",
+   "suggests": "may have taken the wrong number",
+   "next": "only what is left costs interest"
+  },
+  "one-payment": {
+   "looks": "gives one payment",
+   "suggests": "may have stopped early",
+   "next": "how many payments are there?"
+  },
+  "whole-share": {
+   "looks": "gives the whole share and forgets what is used already",
+   "suggests": "may have stopped one step early",
+   "next": "take off what is owed now"
+  },
+  "share-of-the-rest": {
+   "looks": "takes the share of what is still free",
+   "suggests": "may have taken the wrong whole",
+   "next": "percent of the limit"
+  },
+  "interest-on-everything": {
+   "looks": "counts interest on the whole bill",
+   "suggests": "may have missed that a part was paid",
+   "next": "only what is still owed costs interest"
+  },
+  "gives-the-room": {
+   "looks": "gives all that is left of the limit",
+   "suggests": "the bank allows it",
+   "next": "only the chosen share counts here"
+  },
+  "gives-what-comes-back": {
+   "looks": "gives the sum that is paid out",
+   "suggests": "may have answered another question",
+   "next": "what was paid in, and what came back?"
+  },
+  "debt-builds": {
+   "looks": "thinks that a debt must be left standing",
+   "suggests": "it is a common tale",
+   "next": "what does the report show when all is paid?"
+  },
+  "fast-trick": {
+   "looks": "looks for a quick trick",
+   "suggests": "many pages promise one",
+   "next": "which habit takes time?"
+  },
+  "more-is-better": {
+   "looks": "thinks that more accounts are better",
+   "suggests": "it sounds like more trust",
+   "next": "what do lenders see in five requests in a month?"
+  },
+  "looking-hurts": {
+   "looks": "thinks that a look of one’s own hurts",
+   "suggests": "some looks do count a little",
+   "next": "who is looking, and why?"
+  },
+  "score-is-worth": {
+   "looks": "takes the score for the worth of a person",
+   "suggests": "the word good is used for both",
+   "next": "what does the number not know?"
+  },
+  "someone-elses-risk": {
+   "looks": "overlooks who has to pay",
+   "suggests": "the help is meant kindly",
+   "next": "whose name stands on the contract?"
+  },
+  "does-not-fit-the-scene": {
+   "looks": "picks something that sounds possible",
+   "suggests": "may have gone by what sounds right",
+   "next": "read the scene again: what follows from it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-the-habit-do",
+   "can": "effect",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatdoesthehab",
+    "groups": {
+     "h": "usually helps",
+     "d": "usually hurts",
+     "n": "does nothing"
+    },
+    "items": [
+     {
+      "t": "Paying each card bill in full by the due date",
+      "g": "h",
+      "e": {
+       "d": "whatdoesthehab-as-d",
+       "n": "whatdoesthehab-as-n"
+      }
+     },
+     {
+      "t": "A loan payment that has arrived on time for three years",
+      "g": "h",
+      "e": {
+       "d": "whatdoesthehab-as-d",
+       "n": "whatdoesthehab-as-n"
+      }
+     },
+     {
+      "t": "An automatic payment that never misses the date",
+      "g": "h",
+      "e": {
+       "d": "whatdoesthehab-as-d",
+       "n": "whatdoesthehab-as-n"
+      }
+     },
+     {
+      "t": "Using 80 dollars of a 1,000-dollar limit",
+      "g": "h",
+      "e": {
+       "d": "whatdoesthehab-as-d",
+       "n": "whatdoesthehab-as-n"
+      }
+     },
+     {
+      "t": "Keeping an old card without a fee, now and then used",
+      "g": "h",
+      "e": {
+       "d": "whatdoesthehab-as-d",
+       "n": "whatdoesthehab-as-n"
+      }
+     },
+     {
+      "t": "Catching up on a missed bill and staying on time",
+      "g": "h",
+      "e": {
+       "d": "whatdoesthehab-as-d",
+       "n": "whatdoesthehab-as-n"
+      }
+     },
+     {
+      "t": "Having a false late payment taken out",
+      "g": "h",
+      "e": {
+       "d": "whatdoesthehab-as-d",
+       "n": "whatdoesthehab-as-n"
+      }
+     },
+     {
+      "t": "Paying a full card down to a small part",
+      "g": "h",
+      "e": {
+       "d": "whatdoesthehab-as-d",
+       "n": "whatdoesthehab-as-n"
+      }
+     },
+     {
+      "t": "Being added to the card of an aunt who pays on time",
+      "g": "h",
+      "e": {
+       "d": "whatdoesthehab-as-d",
+       "n": "whatdoesthehab-as-n"
+      },
+      "w": "h1"
+     },
+     {
+      "t": "A credit-builder loan, paid each month",
+      "g": "h",
+      "e": {
+       "d": "whatdoesthehab-as-d",
+       "n": "whatdoesthehab-as-n"
+      }
+     },
+     {
+      "t": "A card payment that is two months late",
+      "g": "d",
+      "e": {
+       "h": "whatdoesthehab-as-h",
+       "n": "whatdoesthehab-as-n"
+      }
+     },
+     {
+      "t": "Using 960 dollars of a 1,000-dollar limit",
+      "g": "d",
+      "e": {
+       "h": "whatdoesthehab-as-h",
+       "n": "whatdoesthehab-as-n"
+      }
+     },
+     {
+      "t": "Asking for five new cards in one month",
+      "g": "d",
+      "e": {
+       "h": "whatdoesthehab-as-h",
+       "n": "whatdoesthehab-as-n"
+      }
+     },
+     {
+      "t": "A debt that went to a collector",
+      "g": "d",
+      "e": {
+       "h": "whatdoesthehab-as-h",
+       "n": "whatdoesthehab-as-n"
+      }
+     },
+     {
+      "t": "Stopping the payments on a car loan",
+      "g": "d",
+      "e": {
+       "h": "whatdoesthehab-as-h",
+       "n": "whatdoesthehab-as-n"
+      }
+     },
+     {
+      "t": "A cosigned loan that the other person does not pay",
+      "g": "d",
+      "e": {
+       "h": "whatdoesthehab-as-h",
+       "n": "whatdoesthehab-as-n"
+      },
+      "w": "d2"
+     },
+     {
+      "t": "Being added to a card that is always full and late",
+      "g": "d",
+      "e": {
+       "h": "whatdoesthehab-as-h",
+       "n": "whatdoesthehab-as-n"
+      }
+     },
+     {
+      "t": "A bankruptcy",
+      "g": "d",
+      "e": {
+       "h": "whatdoesthehab-as-h",
+       "n": "whatdoesthehab-as-n"
+      }
+     },
+     {
+      "t": "Paying the least sum, each time 40 days late",
+      "g": "d",
+      "e": {
+       "h": "whatdoesthehab-as-h",
+       "n": "whatdoesthehab-as-n"
+      }
+     },
+     {
+      "t": "Closing a card while the others are nearly full",
+      "g": "d",
+      "e": {
+       "h": "whatdoesthehab-as-h",
+       "n": "whatdoesthehab-as-n"
+      },
+      "w": "d3"
+     },
+     {
+      "t": "Looking at one's own report",
+      "g": "n",
+      "e": {
+       "h": "whatdoesthehab-as-h",
+       "d": "whatdoesthehab-as-d"
+      }
+     },
+     {
+      "t": "Getting a raise at work",
+      "g": "n",
+      "e": {
+       "h": "whatdoesthehab-as-h",
+       "d": "whatdoesthehab-as-d"
+      }
+     },
+     {
+      "t": "Paying cash for a bicycle",
+      "g": "n",
+      "e": {
+       "h": "whatdoesthehab-as-h",
+       "d": "whatdoesthehab-as-d"
+      }
+     },
+     {
+      "t": "Moving money from checking to savings",
+      "g": "n",
+      "e": {
+       "h": "whatdoesthehab-as-h",
+       "d": "whatdoesthehab-as-d"
+      }
+     },
+     {
+      "t": "Getting married",
+      "g": "n",
+      "e": {
+       "h": "whatdoesthehab-as-h",
+       "d": "whatdoesthehab-as-d"
+      }
+     },
+     {
+      "t": "Buying groceries with a debit card",
+      "g": "n",
+      "e": {
+       "h": "whatdoesthehab-as-h",
+       "d": "whatdoesthehab-as-d"
+      }
+     },
+     {
+      "t": "Turning down a card offered by mail",
+      "g": "n",
+      "e": {
+       "h": "whatdoesthehab-as-h",
+       "d": "whatdoesthehab-as-d"
+      }
+     },
+     {
+      "t": "Losing a job, with all bills still paid on time",
+      "g": "n",
+      "e": {
+       "h": "whatdoesthehab-as-h",
+       "d": "whatdoesthehab-as-d"
+      }
+     },
+     {
+      "t": "An employer looks at the report",
+      "g": "n",
+      "e": {
+       "h": "whatdoesthehab-as-h",
+       "d": "whatdoesthehab-as-d"
+      }
+     },
+     {
+      "t": "Saving coins in a jar",
+      "g": "n",
+      "e": {
+       "h": "whatdoesthehab-as-h",
+       "d": "whatdoesthehab-as-d"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-habit-cost",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatdoesthehab",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A card bill of $1,000. Diego pays $700 on time and leaves the rest. Rate: 12% a year.",
+      "a": "$3",
+      "no": {
+       "$36": "year-for-a-month",
+       "$300": "gives-what-is-owed"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A credit-builder loan: 24 payments of $54. At the end Zoe gets $1,224 paid out.",
+      "a": "$72",
+      "no": {
+       "$1,296": "forgets-what-is-back",
+       "$3": "cost-of-one-month"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Limit $900. Kira wants to use at most 30% of it. $40 are used already.",
+      "a": "$230",
+      "no": {
+       "$40": "gives-what-is-used",
+       "$190": "taken-off-twice"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Kira owes $1,700 on a card, pays back $200, and buys nothing new. The card asks 24% a year.",
+      "a": "$30",
+      "no": {
+       "$1,500": "gives-what-is-owed",
+       "$4": "interest-on-the-paid-part"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Wen pays in $39 a month, 24 times, and then receives $864.",
+      "a": "$72",
+      "no": {
+       "$39": "one-payment",
+       "$3": "cost-of-one-month"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Emre keeps the card below 10% of its $400 limit. So far this month: $20.",
+      "a": "$20",
+      "no": {
+       "$40": "whole-share",
+       "$38": "share-of-the-rest"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Bill $1,000, paid $700, 24% a year on what is left.",
+      "a": "$6",
+      "no": {
+       "$20": "interest-on-everything",
+       "$72": "year-for-a-month"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Paid in: 10 times $46. Paid out at the end: $450.",
+      "a": "$10",
+      "no": {
+       "$460": "forgets-what-is-back",
+       "$46": "one-payment"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A card with a limit of $900, and $40 on it. The mark is at 20%.",
+      "a": "$140",
+      "no": {
+       "$180": "whole-share",
+       "$40": "gives-what-is-used"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A card bill of $800. Leo pays $200 on time and leaves the rest. Rate: 18% a year.",
+      "a": "$9",
+      "no": {
+       "$108": "year-for-a-month",
+       "$3": "interest-on-the-paid-part"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A credit-builder loan: 10 payments of $24. At the end Nia gets $210 paid out.",
+      "a": "$30",
+      "no": {
+       "$24": "one-payment",
+       "$3": "cost-of-one-month"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Limit $1,600. Emre wants to use at most 30% of it. $430 are used already.",
+      "a": "$50",
+      "no": {
+       "$1,170": "gives-the-room",
+       "$351": "share-of-the-rest"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Yara owes $600 on a card, pays back $200, and buys nothing new. The card asks 36% a year.",
+      "a": "$12",
+      "no": {
+       "$18": "interest-on-everything",
+       "$144": "year-for-a-month"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Wen pays in $41 a month, 12 times, and then receives $456.",
+      "a": "$36",
+      "no": {
+       "$492": "forgets-what-is-back",
+       "$41": "one-payment"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Ben keeps the card below 10% of its $1,400 limit. So far this month: $50.",
+      "a": "$90",
+      "no": {
+       "$135": "share-of-the-rest",
+       "$50": "gives-what-is-used"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Bill $1,600, paid $1,200, 18% a year on what is left.",
+      "a": "$6",
+      "no": {
+       "$24": "interest-on-everything",
+       "$18": "interest-on-the-paid-part"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Paid in: 6 times $42. Paid out at the end: $246.",
+      "a": "$6",
+      "no": {
+       "$252": "forgets-what-is-back",
+       "$1": "cost-of-one-month"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A card with a limit of $2,000, and $60 on it. The mark is at 10%.",
+      "a": "$140",
+      "no": {
+       "$60": "gives-what-is-used",
+       "$80": "taken-off-twice"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A card bill of $1,400. Chloe pays $800 on time and leaves the rest. Rate: 12% a year.",
+      "a": "$6",
+      "no": {
+       "$14": "interest-on-everything",
+       "$72": "year-for-a-month"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A credit-builder loan: 12 payments of $38. At the end Wen gets $432 paid out.",
+      "a": "$24",
+      "no": {
+       "$432": "gives-what-comes-back",
+       "$38": "one-payment"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Limit $900. Priya wants to use at most 10% of it. $10 are used already.",
+      "a": "$80",
+      "no": {
+       "$90": "whole-share",
+       "$70": "taken-off-twice"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Farah owes $1,900 on a card, pays back $600, and buys nothing new. The card asks 24% a year.",
+      "a": "$26",
+      "no": {
+       "$38": "interest-on-everything",
+       "$312": "year-for-a-month"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Oren pays in $58 a month, 6 times, and then receives $342.",
+      "a": "$6",
+      "no": {
+       "$58": "one-payment",
+       "$1": "cost-of-one-month"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Nia keeps the card below 20% of its $2,500 limit. So far this month: $80.",
+      "a": "$420",
+      "no": {
+       "$80": "gives-what-is-used",
+       "$340": "taken-off-twice"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Bill $1,500, paid $100, 12% a year on what is left.",
+      "a": "$14",
+      "no": {
+       "$1,400": "gives-what-is-owed",
+       "$1": "interest-on-the-paid-part"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Paid in: 18 times $32. Paid out at the end: $540.",
+      "a": "$36",
+      "no": {
+       "$32": "one-payment",
+       "$2": "cost-of-one-month"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A card with a limit of $900, and $20 on it. The mark is at 20%.",
+      "a": "$160",
+      "no": {
+       "$180": "whole-share",
+       "$880": "gives-the-room"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A card bill of $1,800. Diego pays $400 on time and leaves the rest. Rate: 12% a year.",
+      "a": "$14",
+      "no": {
+       "$18": "interest-on-everything",
+       "$1,400": "gives-what-is-owed"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A credit-builder loan: 10 payments of $24. At the end Ben gets $220 paid out.",
+      "a": "$20",
+      "no": {
+       "$24": "one-payment",
+       "$2": "cost-of-one-month"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Limit $800. Mateo wants to use at most 20% of it. $50 are used already.",
+      "a": "$110",
+      "no": {
+       "$50": "gives-what-is-used",
+       "$60": "taken-off-twice"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Ivo owes $1,400 on a card, pays back $300, and buys nothing new. The card asks 24% a year.",
+      "a": "$22",
+      "no": {
+       "$28": "interest-on-everything",
+       "$6": "interest-on-the-paid-part"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Goran pays in $26 a month, 24 times, and then receives $576.",
+      "a": "$48",
+      "no": {
+       "$26": "one-payment",
+       "$2": "cost-of-one-month"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Ivo keeps the card below 20% of its $2,500 limit. So far this month: $90.",
+      "a": "$410",
+      "no": {
+       "$2,410": "gives-the-room",
+       "$482": "share-of-the-rest"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Bill $1,400, paid $1,000, 24% a year on what is left.",
+      "a": "$8",
+      "no": {
+       "$28": "interest-on-everything",
+       "$96": "year-for-a-month"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Paid in: 10 times $29. Paid out at the end: $270.",
+      "a": "$20",
+      "no": {
+       "$270": "gives-what-comes-back",
+       "$29": "one-payment"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "A card with a limit of $1,100, and $70 on it. The mark is at 30%.",
+      "a": "$260",
+      "no": {
+       "$330": "whole-share",
+       "$190": "taken-off-twice"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "true-or-a-tale",
+   "can": "tale",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "trueoratale",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“Leave a little unpaid each month, or no credit is built.”",
+      "a": "Paying it all builds credit, too.",
+      "no": {
+       "Leaving half is even better.": "debt-builds",
+       "Only cards with something unpaid are reported.": "debt-builds"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“We fix your score in a week, for 300 dollars.”",
+      "a": "Nobody can take true marks out.",
+      "no": {
+       "300 is too cheap for this work.": "fast-trick",
+       "A week is too slow.": "fast-trick"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Rosa wants credit for the first time. She sends off six requests in one week.",
+      "a": "a person in sudden need of money",
+      "no": {
+       "a person whom six banks trust": "more-is-better",
+       "nothing, requests are secret": "looking-hurts"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Leo has never borrowed. A bank finds no history.",
+      "a": "nothing bad and nothing good",
+      "no": {
+       "that he does not pay his bills": "score-is-worth",
+       "that he has a poor score": "score-is-worth"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Grandpa signs along for a car loan. The buyer stops paying.",
+      "a": "He owes it, and it shows in his report.",
+      "no": {
+       "Nothing at all, for he only did a favor.": "someone-elses-risk",
+       "He gets the car at once.": "someone-elses-risk"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Mina has a card with a fee of 95 a year. She never uses it.",
+      "a": "the fee each year",
+      "no": {
+       "that closing always lifts the score": "fast-trick",
+       "that a second look at it would hurt": "looking-hurts"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Yara looks at her report each month. A friend says: “That ruins it.”",
+      "a": "Her own look does not count.",
+      "no": {
+       "Twelve looks count as twelve requests.": "looking-hurts",
+       "It counts, but only in winter.": "looking-hurts"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "An automatic payment is set for the 5th. The account is empty on the 5th.",
+      "a": "The payment fails and is late.",
+      "no": {
+       "Nothing, the machine pays.": "does-not-fit-the-scene",
+       "The card is closed the same day.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Tim is added to his aunt's card. The aunt pays late all year.",
+      "a": "It can hurt his history.",
+      "no": {
+       "It can only help him.": "someone-elses-risk",
+       "It cannot show up at all.": "someone-elses-risk"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“My score is 610, so I am a bad person.”",
+      "a": "a guess about paying with a person's worth",
+      "no": {
+       "a score with an account number": "does-not-fit-the-scene",
+       "nothing, for that is just what the number means": "score-is-worth"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Ivo missed one payment two years ago. Since then all were on time.",
+      "a": "It weighs less with each year.",
+      "no": {
+       "It will weigh the same forever.": "does-not-fit-the-scene",
+       "It is gone the day he pays.": "fast-trick"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A card with a deposit: Nia pays in 200 and may use 200.",
+      "a": "in case she does not pay",
+      "no": {
+       "as a gift to the bank": "does-not-fit-the-scene",
+       "as her first card bill": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Ana could take a loan “for a better mix of credit.” She needs no money.",
+      "a": "Do not borrow only for the score.",
+      "no": {
+       "Take two, then the mix is perfect.": "more-is-better",
+       "Take it and pay late once.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A store offers 10% off if you open its card today. Omar wants a house loan next month.",
+      "a": "A request now can lower his score a little.",
+      "no": {
+       "Store cards are against the law.": "does-not-fit-the-scene",
+       "A house loan needs five cards or more in the report.": "more-is-better"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Two cards, both paid in full. Kira uses 40 of 1,000, Ben uses 900 of 1,000.",
+      "a": "Kira's",
+      "no": {
+       "Ben's, since he uses his card more": "more-is-better",
+       "both look alike": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“Pay for my course, and you will know the secret of 850.”",
+      "a": "nothing, the habits are public",
+      "no": {
+       "the price, for 850 opens every door": "fast-trick",
+       "more, the higher the price": "fast-trick"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Sam has paid rent on time for four years. His report does not show it.",
+      "a": "Many landlords do not report it.",
+      "no": {
+       "He must have paid too little.": "does-not-fit-the-scene",
+       "Rent counts double and is hidden.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Uma, 15, wants to start building credit alone.",
+      "a": "She needs an adult for any credit.",
+      "no": {
+       "She may open a card with a false age.": "does-not-fit-the-scene",
+       "She should borrow from friends online.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A family missed payments when the father was ill.",
+      "a": "late payments, without the reason",
+      "no": {
+       "that he was ill": "score-is-worth",
+       "that they did not care to pay any of it": "score-is-worth"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Zoe pays the least sum on time, each month.",
+      "a": "It is on time, and the debt costs a lot.",
+      "no": {
+       "It counts as late.": "does-not-fit-the-scene",
+       "It is the cheapest way to pay for a thing.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Emre has two old cards. He pays off the last dollar of both.",
+      "a": "It lowers the used share.",
+      "no": {
+       "It deletes his history.": "does-not-fit-the-scene",
+       "It makes him look poor.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“Close every card, then nothing can go wrong.” One card still holds 500.",
+      "a": "It goes up.",
+      "no": {
+       "It drops to zero.": "does-not-fit-the-scene",
+       "It stays the same.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Hana sees a late mark for a card she never had.",
+      "a": "dispute it with the bureau, for free",
+      "no": {
+       "pay it, so that it goes away": "does-not-fit-the-scene",
+       "wait seven whole years for it to fade": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Oren asks: “What can I do today that helps in three years?”",
+      "a": "Start paying each bill on time.",
+      "no": {
+       "Open one new card in each month of the year.": "more-is-better",
+       "Borrow a lot and leave it.": "debt-builds"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-plan-for-a-first-year",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper and pencil",
+   "setup": "an invented adult in the US with no credit history: {p}",
+   "ask": "choose one way to begin, and write why | write four rules for the year, each as “when ..., then ...” | write what each rule costs in money or in care | in month seven this happens: {e} | write what the person does on that day, and what in that week | write one sentence on what the score at the end cannot tell",
+   "watch": [
+    {
+     "see": "a rule says to leave something unpaid",
+     "means": "that is a common tale",
+     "next": "change it to paying all by the due date"
+    },
+    {
+     "see": "the plan opens several cards",
+     "means": "each request can lower the score a little",
+     "next": "begin with one"
+    },
+    {
+     "see": "your rule for a bad month is only “try harder”",
+     "means": "a rule needs a step",
+     "next": "write whom the person calls before the bill is late"
+    },
+    {
+     "see": "your last sentence says the score shows who is careful",
+     "means": "it shows payments, not reasons",
+     "next": "name something that the number does not know"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home | nobody opens an account or asks for credit for this",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "Bo, 22, with a small steady pay",
+      "e": "hours are cut, and the card bill of 90 is due in three days"
+     },
+     {
+      "p": "Lin, 34, who came from another country and has always paid cash",
+      "e": "a caller promises a perfect score for 200 dollars"
+     },
+     {
+      "p": "Rae, 19, a student with a weekend job",
+      "e": "a friend asks Rae to sign along for a car loan"
+     },
+     {
+      "p": "Mr. Diaz, 61, who has never had a loan",
+      "e": "the report shows a card that he never opened"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "what the score weighs, sums on limits": "credit-scores-and-reports",
+  "what stands in the report": "credit-reports-contents-and-history",
+  "interest on what is still owed": "revolving-vs-installment-credit",
+  "which card or lender": "no advice"
+ },
+ "sources": [
+  "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-and-keep-a-good-credit-score-en-318/",
+  "https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-inquiry-en-1317/",
+  "https://www.consumerfinance.gov/ask-cfpb/does-it-hurt-my-credit-to-close-a-credit-card-en-1231/",
+  "https://files.consumerfinance.gov/f/documents/201612_cfpb_credit_invisible_checklist.PDF"
+ ],
+ "lines": {
+  "whatdoesthehab": "an invented adult in the US; what does this usually do to the credit history?",
+  "whatdoesthehab.h": "it shows, over time, that what is borrowed is paid back",
+  "whatdoesthehab.d": "lenders read it as a sign of trouble with paying",
+  "whatdoesthehab.n": "it is not reported, or it is not counted",
+  "whatdoesthehab.h1": "the card may show in their own report, too; that helps only as long as the aunt pays on time",
+  "whatdoesthehab.d2": "whoever signs along owes it, too, so it shows in both reports",
+  "whatdoesthehab.d3": "the same debt now fills a larger share of the limits",
+  "whatdoesthehab.i1": "About how much interest does the rest cost in one month?",
+  "whatdoesthehab.i1.why": "1,000 less 700 is 300; 12 percent a year is 1 percent a month; 1% of 300 is 3",
+  "whatdoesthehab.i2": "What did building credit this way cost?",
+  "whatdoesthehab.i2.why": "24 times 54 is 1,296; 1,296 less 1,224 is 72",
+  "whatdoesthehab.i3": "How much more can be charged?",
+  "whatdoesthehab.i3.why": "30% of 900 is 270; 270 less 40 is 230",
+  "whatdoesthehab.i4": "What does one month of the unpaid part cost, simply worked out?",
+  "whatdoesthehab.i4.why": "1,700 less 200 is 1,500; 24 percent a year is 2 percent a month; 2% of 1,500 is 30",
+  "whatdoesthehab.i5": "How much was paid for the loan in all, after what came back?",
+  "whatdoesthehab.i5.why": "24 times 39 is 936; 936 less 864 is 72",
+  "whatdoesthehab.i6": "How far is it to that mark?",
+  "whatdoesthehab.i6.why": "10% of 400 is 40; 40 less 20 is 20",
+  "whatdoesthehab.i7": "What is the interest for a month on what is left?",
+  "whatdoesthehab.i7.why": "1,000 less 700 is 300; 24 percent a year is 2 percent a month; 2% of 300 is 6",
+  "whatdoesthehab.i8": "What is the cost?",
+  "whatdoesthehab.i8.why": "10 times 46 is 460; 460 less 450 is 10",
+  "whatdoesthehab.i9": "How many dollars are left up to the mark?",
+  "whatdoesthehab.i9.why": "20% of 900 is 180; 180 less 40 is 140",
+  "whatdoesthehab.i10": "About how much interest does the rest cost in one month?",
+  "whatdoesthehab.i10.why": "800 less 200 is 600; 18 percent a year is 1.5 percent a month; 1.5% of 600 is 9",
+  "whatdoesthehab.i11": "What did building credit this way cost?",
+  "whatdoesthehab.i11.why": "10 times 24 is 240; 240 less 210 is 30",
+  "whatdoesthehab.i12": "How much more can be charged?",
+  "whatdoesthehab.i12.why": "30% of 1,600 is 480; 480 less 430 is 50",
+  "whatdoesthehab.i13": "What does one month of the unpaid part cost, simply worked out?",
+  "whatdoesthehab.i13.why": "600 less 200 is 400; 36 percent a year is 3 percent a month; 3% of 400 is 12",
+  "whatdoesthehab.i14": "How much was paid for the loan in all, after what came back?",
+  "whatdoesthehab.i14.why": "12 times 41 is 492; 492 less 456 is 36",
+  "whatdoesthehab.i15": "How far is it to that mark?",
+  "whatdoesthehab.i15.why": "10% of 1,400 is 140; 140 less 50 is 90",
+  "whatdoesthehab.i16": "What is the interest for a month on what is left?",
+  "whatdoesthehab.i16.why": "1,600 less 1,200 is 400; 18 percent a year is 1.5 percent a month; 1.5% of 400 is 6",
+  "whatdoesthehab.i17": "What is the cost?",
+  "whatdoesthehab.i17.why": "6 times 42 is 252; 252 less 246 is 6",
+  "whatdoesthehab.i18": "How many dollars are left up to the mark?",
+  "whatdoesthehab.i18.why": "10% of 2,000 is 200; 200 less 60 is 140",
+  "whatdoesthehab.i19": "About how much interest does the rest cost in one month?",
+  "whatdoesthehab.i19.why": "1,400 less 800 is 600; 12 percent a year is 1 percent a month; 1% of 600 is 6",
+  "whatdoesthehab.i20": "What did building credit this way cost?",
+  "whatdoesthehab.i20.why": "12 times 38 is 456; 456 less 432 is 24",
+  "whatdoesthehab.i21": "How much more can be charged?",
+  "whatdoesthehab.i21.why": "10% of 900 is 90; 90 less 10 is 80",
+  "whatdoesthehab.i22": "What does one month of the unpaid part cost, simply worked out?",
+  "whatdoesthehab.i22.why": "1,900 less 600 is 1,300; 24 percent a year is 2 percent a month; 2% of 1,300 is 26",
+  "whatdoesthehab.i23": "How much was paid for the loan in all, after what came back?",
+  "whatdoesthehab.i23.why": "6 times 58 is 348; 348 less 342 is 6",
+  "whatdoesthehab.i24": "How far is it to that mark?",
+  "whatdoesthehab.i24.why": "20% of 2,500 is 500; 500 less 80 is 420",
+  "whatdoesthehab.i25": "What is the interest for a month on what is left?",
+  "whatdoesthehab.i25.why": "1,500 less 100 is 1,400; 12 percent a year is 1 percent a month; 1% of 1,400 is 14",
+  "whatdoesthehab.i26": "What is the cost?",
+  "whatdoesthehab.i26.why": "18 times 32 is 576; 576 less 540 is 36",
+  "whatdoesthehab.i27": "How many dollars are left up to the mark?",
+  "whatdoesthehab.i27.why": "20% of 900 is 180; 180 less 20 is 160",
+  "whatdoesthehab.i28": "About how much interest does the rest cost in one month?",
+  "whatdoesthehab.i28.why": "1,800 less 400 is 1,400; 12 percent a year is 1 percent a month; 1% of 1,400 is 14",
+  "whatdoesthehab.i29": "What did building credit this way cost?",
+  "whatdoesthehab.i29.why": "10 times 24 is 240; 240 less 220 is 20",
+  "whatdoesthehab.i30": "How much more can be charged?",
+  "whatdoesthehab.i30.why": "20% of 800 is 160; 160 less 50 is 110",
+  "whatdoesthehab.i31": "What does one month of the unpaid part cost, simply worked out?",
+  "whatdoesthehab.i31.why": "1,400 less 300 is 1,100; 24 percent a year is 2 percent a month; 2% of 1,100 is 22",
+  "whatdoesthehab.i32": "How much was paid for the loan in all, after what came back?",
+  "whatdoesthehab.i32.why": "24 times 26 is 624; 624 less 576 is 48",
+  "whatdoesthehab.i33": "How far is it to that mark?",
+  "whatdoesthehab.i33.why": "20% of 2,500 is 500; 500 less 90 is 410",
+  "whatdoesthehab.i34": "What is the interest for a month on what is left?",
+  "whatdoesthehab.i34.why": "1,400 less 1,000 is 400; 24 percent a year is 2 percent a month; 2% of 400 is 8",
+  "whatdoesthehab.i35": "What is the cost?",
+  "whatdoesthehab.i35.why": "10 times 29 is 290; 290 less 270 is 20",
+  "whatdoesthehab.i36": "How many dollars are left up to the mark?",
+  "whatdoesthehab.i36.why": "30% of 1,100 is 330; 330 less 70 is 260",
+  "trueoratale.i1": "What is right?",
+  "trueoratale.i1.why": "nobody has to carry a balance; the unpaid part only costs interest",
+  "trueoratale.i2": "What should ring a bell?",
+  "trueoratale.i2.why": "true late payments stay for years; false ones can be disputed for free",
+  "trueoratale.i3": "What do lenders see?",
+  "trueoratale.i3.why": "each request for credit can lower the score a little",
+  "trueoratale.i4": "What does this say about him?",
+  "trueoratale.i4.why": "no history is not a bad history",
+  "trueoratale.i5": "What happens to Grandpa?",
+  "trueoratale.i5.why": "whoever signs along promises to pay",
+  "trueoratale.i6": "What speaks for closing it?",
+  "trueoratale.i6.why": "the score may fall a little, and 95 dollars a year are saved",
+  "trueoratale.i7": "What is true?",
+  "trueoratale.i7.why": "only looks by lenders after a request can lower it a little",
+  "trueoratale.i8": "What can go wrong?",
+  "trueoratale.i8.why": "it needs money in the account",
+  "trueoratale.i9": "What can this do to him?",
+  "trueoratale.i9.why": "the card may show in his report as well, with its late marks",
+  "trueoratale.i10": "What was mixed up?",
+  "trueoratale.i10.why": "the number knows nothing of care, illness or kindness",
+  "trueoratale.i11": "What is likely?",
+  "trueoratale.i11.why": "old marks count less than new ones, and most leave the report after 7 years",
+  "trueoratale.i12": "Why does the bank ask for the 200?",
+  "trueoratale.i12.why": "the deposit guards the bank and comes back when all is paid",
+  "trueoratale.i13": "What is a sound answer?",
+  "trueoratale.i13.why": "a loan costs interest, and the mix counts little",
+  "trueoratale.i14": "Why might he say no?",
+  "trueoratale.i14.why": "new requests count most when they are fresh",
+  "trueoratale.i15": "Whose report looks safer to a lender?",
+  "trueoratale.i15.why": "a nearly full card looks like a tight month, even if it is paid later",
+  "trueoratale.i16": "What is the secret worth?",
+  "trueoratale.i16.why": "on time, low use, few requests: the consumer office writes it for free",
+  "trueoratale.i17": "What could be the reason?",
+  "trueoratale.i17.why": "only what is reported can count",
+  "trueoratale.i18": "What is true in the US?",
+  "trueoratale.i18.why": "contracts for credit need an adult; until then nothing is lost",
+  "trueoratale.i19": "What does the report show?",
+  "trueoratale.i19.why": "the report holds payments, not reasons",
+  "trueoratale.i20": "What is true?",
+  "trueoratale.i20.why": "on time is good for the history; the unpaid part goes on costing interest",
+  "trueoratale.i21": "What does paying off do?",
+  "trueoratale.i21.why": "accounts that are paid stay in the report for years",
+  "trueoratale.i22": "What happens to the used share?",
+  "trueoratale.i22.why": "the same 500 now stand against a smaller limit",
+  "trueoratale.i23": "What is the first step?",
+  "trueoratale.i23.why": "a wrong mark can be taken out, and it may be a sign of theft",
+  "trueoratale.i24": "Which answer fits?",
+  "trueoratale.i24.why": "time does the rest"
+ }
+}

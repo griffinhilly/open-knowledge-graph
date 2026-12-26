@@ -1,0 +1,202 @@
+{
+ "title": "Search operators and filters",
+ "intro": "You are learning signs that tell a search engine what to keep and what to throw out. You also learn what each sign can lose.",
+ "errors": {
+  "ignores-a-sign": {
+   "means": "You may be reading a sign as decoration. So a page got through that the sign throws out, or the other way round.",
+   "next": "Take one sign at a time and cross out what fails."
+  },
+  "forgets-a-word": {
+   "means": "You may be looking at the signs only.",
+   "next": "Check that the plain words are on the page as well."
+  },
+  "misses-the-gap": {
+   "means": "You did not see the space after a sign. It is easy to overlook.",
+   "next": "Point at the sign. Does it touch the next letter?"
+  },
+  "mixes-up-the-signs": {
+   "means": "You may know the signs by their look, not by their use.",
+   "next": "Say aloud what the sign keeps and what it throws out."
+  },
+  "does-not-see-the-loss": {
+   "means": "You may think that a shorter list is always better.",
+   "next": "Invent a good page that this search would throw out."
+  },
+  "suspects-a-good-search": {
+   "means": "You found a slip where there is none. You may not trust the look of the search.",
+   "next": "Compare each piece with the wish."
+  },
+  "leaves-a-page-out": {
+   "means": "You left out a page that passes. Maybe you stopped at the first one that fits.",
+   "next": "Go through all four pages, also after one has passed."
+  }
+ },
+ "tasks": {
+  "which-pages-pass": {
+   "title": "Which pages pass?",
+   "about": "This checks that you can work out which pages a search lets through."
+  },
+  "where-is-the-slip": {
+   "title": "Where is the slip?",
+   "about": "This checks that you can find what is wrong in a search."
+  },
+  "from-wish-to-search": {
+   "title": "From wish to search",
+   "materials": "paper and a pencil",
+   "setup": "The wish:\n{w}.",
+   "say": "Write the wish as a search, on paper, letter by letter.\nMark each sign and say what it keeps and what it throws out.\nInvent three titles: one that should come, one that should not, and a good one that gets lost by mistake. Does your search do what you want with each?\nCompare with this search. Yours may be different and just as good.\n{g}\nMake the wish one step harder and add one sign.\nWith a partner: they write a wish and you write the search. Then they play the engine and take every sign at its word.",
+   "watch": [
+    {
+     "see": "If there is a space after the colon or the minus:",
+     "means": "This is a very common slip.",
+     "next": "Write the sign and the word without lifting your pencil."
+    },
+    {
+     "see": "If you have five signs in one search:",
+     "means": "Each one may throw out something good.",
+     "next": "Ask which one could go without harm."
+    },
+    {
+     "see": "If you cannot find a good page that gets lost:",
+     "means": "Each sign can lose something.",
+     "next": "Think of a good page that mentions a thrown-out word once."
+    }
+   ]
+  },
+  "one-sign-at-a-time": {
+   "title": "One sign at a time",
+   "materials": "paper and a pencil; a device with a search engine, or paper only",
+   "setup": "You look for: {t}.\nThe first try is plain words:\n{s}",
+   "say": "Draw a table with four columns: search, what came, what was wrong, next change.\nFill in the first line, online if you have a device, or from your imagination.\nChange one thing only: add a word, or one sign. Do that three times.\nThen go back one step. Did the last sign throw out something good?\nLook under Tools for the choice of time and try it once.\nWrite the search that you would give to a friend, and one sentence on why.",
+   "watch": [
+    {
+     "see": "If you changed three things at once:",
+     "means": "Then you cannot tell which one helped.",
+     "next": "Make one change on each line."
+    },
+    {
+     "see": "If nothing is found:",
+     "means": "One of the signs is too strict.",
+     "next": "Take the last one away."
+    },
+    {
+     "see": "If a page shows up in spite of the minus:",
+     "means": "Engines differ, and they change.",
+     "next": "Read the help page of this engine, or choose another word."
+    }
+   ],
+   "safety": "Look for things, not for people. Leave out your own name, school and address."
+  }
+ },
+ "lines": {
+  "pass.i1": "A small search engine takes each sign and each word at its word. Which pages does it show? Tap one. Then tap the check mark.",
+  "pass.i1.why": "The quotation marks want “snowy owl” side by side, in this order. That leaves A and D.",
+  "pass.i2": "A small search engine takes each sign and each word at its word. Which pages does it show? Tap one. Then tap the check mark.",
+  "pass.i2.why": "The minus throws out every page with “wool”. And “snowy” must be there. That leaves A, B and C.",
+  "pass.i3": "A small search engine takes each sign and each word at its word. Which pages does it show? Tap one. Then tap the check mark.",
+  "pass.i3.why": "Only pages on zoo.example count. And “owl” must be there. That leaves A.",
+  "pass.i4": "A small search engine takes each sign and each word at its word. Which pages does it show? Tap one. Then tap the check mark.",
+  "pass.i4.why": "Only PDF files count. And “snowy” must be there. That leaves B and C.",
+  "pass.i5": "A small search engine takes each sign and each word at its word. Which pages does it show? Tap one. Then tap the check mark.",
+  "pass.i5.why": "The minus throws out every page with “speed”. And “jaguar” must be there. That leaves B.",
+  "pass.i6": "A small search engine takes each sign and each word at its word. Which pages does it show? Tap one. Then tap the check mark.",
+  "pass.i6.why": "The quotation marks want “top speed” side by side, in this order. That leaves A.",
+  "pass.i7": "A small search engine takes each sign and each word at its word. Which pages does it show? Tap one. Then tap the check mark.",
+  "pass.i7.why": "Only PDF files count. And “speed” must be there. That leaves C and D.",
+  "pass.i8": "A small search engine takes each sign and each word at its word. Which pages does it show? Tap one. Then tap the check mark.",
+  "pass.i8.why": "Only pages on zoo.example count. Only what is newer than 2020 counts. That leaves B.",
+  "pass.i9": "A small search engine takes each sign and each word at its word. Which pages does it show? Tap one. Then tap the check mark.",
+  "pass.i9.why": "The minus throws out every page with “coconut”. And “pumpkin” and “soup” must be there. That leaves B.",
+  "pass.i10": "A small search engine takes each sign and each word at its word. Which pages does it show? Tap one. Then tap the check mark.",
+  "pass.i10.why": "The quotation marks want “pumpkin soup” side by side, in this order. That leaves A and B.",
+  "pass.i11": "A small search engine takes each sign and each word at its word. Which pages does it show? Tap one. Then tap the check mark.",
+  "pass.i11.why": "Only what is newer than 2022 counts. And “pumpkin” must be there. That leaves A and C.",
+  "pass.i12": "A small search engine takes each sign and each word at its word. Which pages does it show? Tap one. Then tap the check mark.",
+  "pass.i12.why": "Only pages on recipes.example count. The minus throws out every page with “cream”. And “pumpkin” must be there. That leaves A.",
+  "pass.i13": "A small search engine takes each sign and each word at its word. Which pages does it show? Tap one. Then tap the check mark.",
+  "pass.i13.why": "The quotation marks want “mill bridge” side by side, in this order. That leaves A and C.",
+  "pass.i14": "A small search engine takes each sign and each word at its word. Which pages does it show? Tap one. Then tap the check mark.",
+  "pass.i14.why": "The minus throws out every page with “bridge”. And “mill” must be there. That leaves D.",
+  "pass.i15": "A small search engine takes each sign and each word at its word. Which pages does it show? Tap one. Then tap the check mark.",
+  "pass.i15.why": "The quotation marks want “old mill” side by side, in this order. Only what is older than 2026 counts. That leaves A and D.",
+  "pass.i16": "A small search engine takes each sign and each word at its word. Which pages does it show? Tap one. Then tap the check mark.",
+  "pass.i16.why": "Only pages on museum.example count. Only PDF files count. And “bridge” must be there. That leaves C.",
+  "pass.i17": "A small search engine takes each sign and each word at its word. Which pages does it show? Tap one. Then tap the check mark.",
+  "pass.i17.why": "The quotation marks want “paper moon” side by side, in this order. That leaves A and D.",
+  "pass.i18": "A small search engine takes each sign and each word at its word. Which pages does it show? Tap one. Then tap the check mark.",
+  "pass.i18.why": "The minus throws out every page with “song”. And “moon” must be there. That leaves B and D.",
+  "pass.i19": "A small search engine takes each sign and each word at its word. Which pages does it show? Tap one. Then tap the check mark.",
+  "pass.i19.why": "Only pages on music.example count. The minus throws out every page with “moon”. That leaves C.",
+  "pass.i20": "A small search engine takes each sign and each word at its word. Which pages does it show? Tap one. Then tap the check mark.",
+  "pass.i20.why": "Only what is older than 2020 counts. And “paper” must be there. That leaves D.",
+  "pass.i21": "A small search engine takes each sign and each word at its word. Which pages does it show? Tap one. Then tap the check mark.",
+  "pass.i21.why": "The quotation marks want “bee dance” side by side, in this order. That leaves A and D.",
+  "pass.i22": "A small search engine takes each sign and each word at its word. Which pages does it show? Tap one. Then tap the check mark.",
+  "pass.i22.why": "Pages on bees.example are thrown out. And “bee” must be there. That leaves B and D.",
+  "pass.i23": "A small search engine takes each sign and each word at its word. Which pages does it show? Tap one. Then tap the check mark.",
+  "pass.i23.why": "Only what is newer than 2024 counts. And “bee” must be there. That leaves A and D.",
+  "pass.i24": "A small search engine takes each sign and each word at its word. Which pages does it show? Tap one. Then tap the check mark.",
+  "pass.i24.why": "The minus throws out every page with “film”. And “dance” must be there. That leaves A and B.",
+  "pass.i25": "A small search engine takes each sign and each word at its word. Which pages does it show? Tap one. Then tap the check mark.",
+  "pass.i25.why": "The minus throws out every page with “planet”. And “mercury” must be there. That leaves B and D.",
+  "pass.i26": "A small search engine takes each sign and each word at its word. Which pages does it show? Tap one. Then tap the check mark.",
+  "pass.i26.why": "The minus throws out every page with “planet”. The minus throws out every page with “gods”. And “mercury” must be there. That leaves B.",
+  "pass.i27": "A small search engine takes each sign and each word at its word. Which pages does it show? Tap one. Then tap the check mark.",
+  "pass.i27.why": "Only pages on sky.example count. And “planet” must be there. That leaves A and C.",
+  "pass.i28": "A small search engine takes each sign and each word at its word. Which pages does it show? Tap one. Then tap the check mark.",
+  "pass.i28.why": "Only what is newer than 2022 counts. And “mercury” must be there. That leaves A and D.",
+  "pass.i29": "A small search engine takes each sign and each word at its word. Which pages does it show? Tap one. Then tap the check mark.",
+  "pass.i29.why": "Pages on chess.example are thrown out. And “queen” must be there. That leaves B and D.",
+  "pass.i30": "A small search engine takes each sign and each word at its word. Which pages does it show? Tap one. Then tap the check mark.",
+  "pass.i30.why": "Only PDF files count. And “beginners” must be there. That leaves A.",
+  "pass.i31": "A small search engine takes each sign and each word at its word. Which pages does it show? Tap one. Then tap the check mark.",
+  "pass.i31.why": "The quotation marks want “queen gambit” side by side, in this order. That leaves A.",
+  "pass.i32": "A small search engine takes each sign and each word at its word. Which pages does it show? Tap one. Then tap the check mark.",
+  "pass.i32.why": "Only what is older than 2022 counts. And “queen” must be there. That leaves B and D.",
+  "pass.i33": "A small search engine takes each sign and each word at its word. Which pages does it show? Tap one. Then tap the check mark.",
+  "pass.i33.why": "The quotation marks want “night train” side by side, in this order. That leaves A and C.",
+  "pass.i34": "A small search engine takes each sign and each word at its word. Which pages does it show? Tap one. Then tap the check mark.",
+  "pass.i34.why": "The minus throws out every page with “train”. And “night” must be there. That leaves D.",
+  "pass.i35": "A small search engine takes each sign and each word at its word. Which pages does it show? Tap one. Then tap the check mark.",
+  "pass.i35.why": "Only pages on trains.example count. And “train” must be there. That leaves A and B.",
+  "pass.i36": "A small search engine takes each sign and each word at its word. Which pages does it show? Tap one. Then tap the check mark.",
+  "pass.i36.why": "Only what is newer than 2024 counts. The minus throws out every page with “film”. And “night” and “train” must be there. That leaves A.",
+  "slip": "A wish, and under it the search. What do you say? Tap one. Then tap the check mark.",
+  "slip.ok": "The words and signs fit the wish.",
+  "slip.sp": "The sign must touch what follows.",
+  "slip.wr": "The sign keeps or throws out the wrong thing.",
+  "slip.st": "The signs are used rightly, but they shut out good pages.",
+  "slip.r1": "The word, the sign and the address stand as they should.",
+  "slip.r2": "The quotation marks keep the six words together.",
+  "slip.r3": "The minus stands right before the word that must go.",
+  "slip.r4": "It asks for the kind of file, and pdf is one.",
+  "slip.r5": "After 2024 begins with 2025.",
+  "slip.r6": "Minus and site: work together.",
+  "slip.r7": "Two signs, each with its own job.",
+  "slip.r8": "The name stays whole, and “band” tells it apart.",
+  "slip.r9": "A space has slipped in after the colon.",
+  "slip.r10": "The minus must touch the word.",
+  "slip.r11": "After the colon there may be no gap.",
+  "slip.r12": "The year must follow the colon at once.",
+  "slip.r13": "With a gap the minus no longer belongs to “coconut”.",
+  "slip.r14": "Close the gap before the address.",
+  "slip.r15": "The colon and the year belong together.",
+  "slip.r16": "A single minus with gaps on both sides is no sign for the engine.",
+  "slip.r17": "Filetype: is for kinds of files. For an address one takes site:.",
+  "slip.r18": "Site: wants an address. The kind of file goes with filetype:.",
+  "slip.r19": "The marks ask for “car”. It should go, so it needs a minus.",
+  "slip.r20": "The minus throws out just the words you need.",
+  "slip.r21": "Before: looks the wrong way.",
+  "slip.r22": "Without the minus you get only the toy shop.",
+  "slip.r23": "It finds only what came later.",
+  "slip.r24": "The one thing you want is thrown out.",
+  "slip.r25": "Hardly any page has just these nine words in a row.",
+  "slip.r26": "You wanted any good page and allow only one site.",
+  "slip.r27": "Nearly every soup page has one of these words, so nearly all go.",
+  "slip.r28": "Good pages from before, or in another form, are lost.",
+  "slip.r29": "Each marked word must be there. “Good” and “free” help nobody.",
+  "slip.r30": "A zoo’s site is no place for this question.",
+  "slip.r31": "That looks only at the pages about tickets.",
+  "slip.r32": "Pages on the animal often say that it is fast. They go as well."
+ }
+}

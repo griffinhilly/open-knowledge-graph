@@ -1,0 +1,834 @@
+{
+ "topic": "language-and-culture",
+ "learner": "self",
+ "understand": {
+  "field": "linguistic anthropology studies how people live with language: what they must say, how they choose their way of speaking, how words travel",
+  "two": "the idea that language shapes thought (linguistic relativity) is linked with Edward Sapir and Benjamin Lee Whorf; the strong form (without the word you cannot think it) is rejected by nearly all linguists; a weak form (language can draw attention to some things) has some support and is debated",
+  "must": "languages differ most in what they make you say: Turkish has two past endings, one for what one saw and one for what one heard or worked out; in a world survey 237 of 418 languages had such markers (evidentials)",
+  "blue": "Russian has two basic words for blue, light and dark; in a study of 2007 Russian speakers were a bit faster when two blues had two names; English speakers were not; it does not mean that others cannot see it; a repeat of the test in 2020 (Martinovic and others, Cognition) did not find the gain in speed for the two blues",
+  "space": "Guugu Yimithirr in Australia uses north, south, east, west also for small things nearby; speakers keep track of directions; how much comes from the language and how much from the way of life is debated",
+  "snow": "snow words: Franz Boas gave four in 1911; the number grew in retelling to 50 and 100; Inuit and Yupik languages build long words from parts, so counting words is not a fair measure; there are rich snow and ice vocabularies there, as English speakers who ski have their own",
+  "switch": "code-switching: changing language or style with the listener and the moment; a skill, not a muddle",
+  "change": "all languages change and borrow; every language can say new things; none is primitive; creoles are full languages"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells what a language example shows"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "trims claims about language and thought to what the evidence says"
+  },
+  "must": {
+   "claim": "produce",
+   "does": "tries out a rule that forces more information"
+  },
+  "voice": {
+   "claim": "transfer",
+   "does": "shows how one message changes with the listener"
+  }
+ },
+ "errors": {
+  "no-word-no-thought": {
+   "looks": "thinks that people cannot think what they have no word for",
+   "suggests": "a word makes a thing easy to grasp",
+   "next": "can you describe it without the word?"
+  },
+  "counts-words-for-rank": {
+   "looks": "ranks languages by numbers of words or endings",
+   "suggests": "numbers look like a score",
+   "next": "what does this language do in another way?"
+  },
+  "mixing-is-a-fault": {
+   "looks": "takes switching or borrowing for decay",
+   "suggests": "schools teach one form at a time",
+   "next": "who is listening, and does it work?"
+  },
+  "more-than-the-study": {
+   "looks": "makes a small finding large",
+   "suggests": "stories grow in retelling",
+   "next": "who was tested, and on what?"
+  },
+  "mixes-up-the-examples": {
+   "looks": "takes one kind of example for another",
+   "suggests": "they all deal with words",
+   "next": "is it about a choice, a rule or a loan?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-the-example-show",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "c": "a speaker chooses a way of speaking",
+     "b": "a word has traveled or changed",
+     "g": "the grammar makes you say it",
+     "n": "the words divide the world differently"
+    },
+    "items": [
+     {
+      "t": "Nadia says “good evening” to the judge and “hey” to her brother.",
+      "g": "c",
+      "e": {
+       "b": "mixes-up-the-examples",
+       "g": "mixes-up-the-examples",
+       "n": "mixes-up-the-examples"
+      }
+     },
+     {
+      "t": "With his grandmother Luis speaks Spanish; when his friend joins, he goes over to English.",
+      "g": "c",
+      "e": {
+       "b": "mixes-up-the-examples",
+       "g": "mixes-up-the-examples",
+       "n": "mixes-up-the-examples"
+      }
+     },
+     {
+      "t": "On the phone to the office her accent changes.",
+      "g": "c",
+      "e": {
+       "b": "mixes-up-the-examples",
+       "g": "mixes-up-the-examples",
+       "n": "mixes-up-the-examples"
+      }
+     },
+     {
+      "t": "He tells the joke in dialect, for it is funnier that way.",
+      "g": "c",
+      "e": {
+       "b": "mixes-up-the-examples",
+       "g": "mixes-up-the-examples",
+       "n": "mixes-up-the-examples"
+      }
+     },
+     {
+      "t": "A doctor says “fracture” to the nurse and “broken” to the patient.",
+      "g": "c",
+      "e": {
+       "b": "mixes-up-the-examples",
+       "g": "mixes-up-the-examples",
+       "n": "mixes-up-the-examples"
+      }
+     },
+     {
+      "t": "In the team chat Mei writes no periods; in the letter she does.",
+      "g": "c",
+      "e": {
+       "b": "mixes-up-the-examples",
+       "g": "mixes-up-the-examples",
+       "n": "mixes-up-the-examples"
+      }
+     },
+     {
+      "t": "Two sisters slip into Tagalog when the bill comes.",
+      "g": "c",
+      "e": {
+       "b": "mixes-up-the-examples",
+       "g": "mixes-up-the-examples",
+       "n": "mixes-up-the-examples"
+      }
+     },
+     {
+      "t": "The guide drops all long words as soon as tired children arrive.",
+      "g": "c",
+      "e": {
+       "b": "mixes-up-the-examples",
+       "g": "mixes-up-the-examples",
+       "n": "mixes-up-the-examples"
+      }
+     },
+     {
+      "t": "“Ketchup” probably goes back to a word from Asia.",
+      "g": "b",
+      "e": {
+       "c": "mixes-up-the-examples",
+       "g": "mixes-up-the-examples",
+       "n": "mixes-up-the-examples"
+      }
+     },
+     {
+      "t": "Japanese says “terebi” for television.",
+      "g": "b",
+      "e": {
+       "c": "mixes-up-the-examples",
+       "g": "mixes-up-the-examples",
+       "n": "mixes-up-the-examples"
+      }
+     },
+     {
+      "t": "“Mouse” once meant only an animal.",
+      "g": "b",
+      "e": {
+       "c": "mixes-up-the-examples",
+       "g": "mixes-up-the-examples",
+       "n": "mixes-up-the-examples"
+      }
+     },
+     {
+      "t": "English has “beef” from French and “cow” from its own older stock.",
+      "g": "b",
+      "e": {
+       "c": "mixes-up-the-examples",
+       "g": "mixes-up-the-examples",
+       "n": "mixes-up-the-examples"
+      }
+     },
+     {
+      "t": "“Kayak” is an Inuit word that is used all over the world.",
+      "g": "b",
+      "e": {
+       "c": "mixes-up-the-examples",
+       "g": "mixes-up-the-examples",
+       "n": "mixes-up-the-examples"
+      }
+     },
+     {
+      "t": "The word “nice” once meant foolish.",
+      "g": "b",
+      "e": {
+       "c": "mixes-up-the-examples",
+       "g": "mixes-up-the-examples",
+       "n": "mixes-up-the-examples"
+      }
+     },
+     {
+      "t": "Swahili has “shule” for school, from German “Schule”.",
+      "g": "b",
+      "e": {
+       "c": "mixes-up-the-examples",
+       "g": "mixes-up-the-examples",
+       "n": "mixes-up-the-examples"
+      }
+     },
+     {
+      "t": "“Algebra” goes back to an Arabic word.",
+      "g": "b",
+      "e": {
+       "c": "mixes-up-the-examples",
+       "g": "mixes-up-the-examples",
+       "n": "mixes-up-the-examples"
+      }
+     },
+     {
+      "t": "In Turkish, the ending of a past verb tells whether one saw it or only learned of it.",
+      "g": "g",
+      "e": {
+       "c": "mixes-up-the-examples",
+       "b": "mixes-up-the-examples",
+       "n": "mixes-up-the-examples"
+      }
+     },
+     {
+      "t": "In English you must decide: “a dog” or “dogs”.",
+      "g": "g",
+      "e": {
+       "c": "mixes-up-the-examples",
+       "b": "mixes-up-the-examples",
+       "n": "mixes-up-the-examples"
+      }
+     },
+     {
+      "t": "In French you cannot say “the table” without the feminine word for “the”.",
+      "g": "g",
+      "e": {
+       "c": "mixes-up-the-examples",
+       "b": "mixes-up-the-examples",
+       "n": "mixes-up-the-examples"
+      }
+     },
+     {
+      "t": "In Spanish “the” has to change with the noun: “el libro”, “la mesa”.",
+      "g": "g",
+      "e": {
+       "c": "mixes-up-the-examples",
+       "b": "mixes-up-the-examples",
+       "n": "mixes-up-the-examples"
+      }
+     },
+     {
+      "t": "In Tuyuca a verb ending says whether you saw the thing or heard it.",
+      "g": "g",
+      "e": {
+       "c": "mixes-up-the-examples",
+       "b": "mixes-up-the-examples",
+       "n": "mixes-up-the-examples"
+      }
+     },
+     {
+      "t": "English does not let you just say “friend came”: a friend, or the friend?",
+      "g": "g",
+      "e": {
+       "c": "mixes-up-the-examples",
+       "b": "mixes-up-the-examples",
+       "n": "mixes-up-the-examples"
+      }
+     },
+     {
+      "t": "In standard Arabic, “you” to one man and “you” to one woman have different endings.",
+      "g": "g",
+      "e": {
+       "c": "mixes-up-the-examples",
+       "b": "mixes-up-the-examples",
+       "n": "mixes-up-the-examples"
+      }
+     },
+     {
+      "t": "In Russian the past form of “I read” shows whether the speaker is a man or a woman.",
+      "g": "g",
+      "e": {
+       "c": "mixes-up-the-examples",
+       "b": "mixes-up-the-examples",
+       "n": "mixes-up-the-examples"
+      }
+     },
+     {
+      "t": "One word in Russian for light blue, another for dark blue.",
+      "g": "n",
+      "e": {
+       "c": "mixes-up-the-examples",
+       "b": "mixes-up-the-examples",
+       "g": "mixes-up-the-examples"
+      }
+     },
+     {
+      "t": "Some languages have one word for hand and arm together.",
+      "g": "n",
+      "e": {
+       "c": "mixes-up-the-examples",
+       "b": "mixes-up-the-examples",
+       "g": "mixes-up-the-examples"
+      }
+     },
+     {
+      "t": "English “uncle” covers mother’s brother and father’s brother; other tongues have two words.",
+      "g": "n",
+      "e": {
+       "c": "mixes-up-the-examples",
+       "b": "mixes-up-the-examples",
+       "g": "mixes-up-the-examples"
+      }
+     },
+     {
+      "t": "Where English says “rice”, Malay has separate words for the plant, the raw grain and the cooked food.",
+      "g": "n",
+      "e": {
+       "c": "mixes-up-the-examples",
+       "b": "mixes-up-the-examples",
+       "g": "mixes-up-the-examples"
+      }
+     },
+     {
+      "t": "German “Finger” leaves out the toes; Spanish “dedo” covers both.",
+      "g": "n",
+      "e": {
+       "c": "mixes-up-the-examples",
+       "b": "mixes-up-the-examples",
+       "g": "mixes-up-the-examples"
+      }
+     },
+     {
+      "t": "Many languages have one color word that covers green and blue.",
+      "g": "n",
+      "e": {
+       "c": "mixes-up-the-examples",
+       "b": "mixes-up-the-examples",
+       "g": "mixes-up-the-examples"
+      }
+     },
+     {
+      "t": "English “know” covers facts and people; French has two verbs for that.",
+      "g": "n",
+      "e": {
+       "c": "mixes-up-the-examples",
+       "b": "mixes-up-the-examples",
+       "g": "mixes-up-the-examples"
+      }
+     },
+     {
+      "t": "What is “leg” and “foot” in English is one word in some languages.",
+      "g": "n",
+      "e": {
+       "c": "mixes-up-the-examples",
+       "b": "mixes-up-the-examples",
+       "g": "mixes-up-the-examples"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trim-the-claim",
+   "can": "claim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "claim",
+    "items": [
+     {
+      "id": "i1",
+      "show": "In 2007 people had to tell shades of blue apart quickly. Russian has two basic words for blue. Russian speakers were a little faster when the two shades had two names. English speakers were not. A repeat in 2020 did not find this gain.",
+      "a": "In the first study, two names went with speed.",
+      "no": {
+       "English speakers cannot see light blue.": "no-word-no-thought",
+       "Russians have better eyes than others.": "more-than-the-study"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "In the 2007 study, Russian speakers then repeated numbers in their heads meanwhile, and the gain was gone. A repeat in 2020 found no gain for the two blues.",
+      "a": "There, inner speech seemed to play a part.",
+      "no": {
+       "Numbers are harder to say in Russian.": "mixes-up-the-examples",
+       "They could no longer see blue.": "no-word-no-thought"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "1911: Franz Boas gives four snow words of an Inuit language. 1978: a writer says 50. 1984: a newspaper says 100.",
+      "a": "It grew in retelling.",
+      "no": {
+       "More snow fell over the years.": "mixes-up-the-examples",
+       "Boas had lost most of his notes.": "more-than-the-study"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Inuit and Yupik languages build long words from many parts, as if English wrote “freshsnowontheroof” as one word.",
+      "a": "There is no end to words made in this way.",
+      "no": {
+       "There are no words for snow in them at all.": "counts-words-for-rank",
+       "Snow is a thing that needs no words.": "no-word-no-thought"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Powder, crust, corn, slush, packed.",
+      "a": "people who ski, in English",
+      "no": {
+       "nobody outside the Arctic": "counts-words-for-rank",
+       "only people who study words": "mixes-up-the-examples"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "English has no single word for “the feeling when a guest has left and the house is quiet”.",
+      "a": "You understood it all the same.",
+      "no": {
+       "English speakers never have guests.": "no-word-no-thought",
+       "The feeling does not exist in English.": "no-word-no-thought"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Does language shape thought? Three answers.",
+      "a": "“It can make us pay attention to some things more often.”",
+      "no": {
+       "“We can think only what our language has words for.”": "no-word-no-thought",
+       "“It has nothing to do with how we think.”": "more-than-the-study"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Turkish has two past endings: one for what you saw, one for what you heard or worked out.",
+      "a": "how they know it",
+      "no": {
+       "when it happened": "mixes-up-the-examples",
+       "whether it is true": "more-than-the-study"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Turkish shows with an ending that the speaker did not see it.",
+      "a": "yes: “They say he came.”",
+      "no": {
+       "no: English has no such ending": "no-word-no-thought",
+       "no: English speakers do not care": "more-than-the-study"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "In a survey of 418 languages, 237 had grammar for how one knows a thing.",
+      "a": "More than half of these had it.",
+      "no": {
+       "English is one of the few without it.": "counts-words-for-rank",
+       "Every language needs such grammar.": "more-than-the-study"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“People who mix two languages speak neither of them well.”",
+      "a": "They know when to use which; that takes skill.",
+      "no": {
+       "They should finish one language before the next.": "mixing-is-a-fault",
+       "They cannot decide who they want to be.": "mixing-is-a-fault"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "At work Omar speaks standard English all day. A cousin calls, and he answers in the way of his old street.",
+      "a": "to show that he belongs there too",
+      "no": {
+       "because he had forgotten his English": "mixing-is-a-fault",
+       "so that the cousin would hang up": "mixes-up-the-examples"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Two people give the same good answer in a job talk. One has a strong regional accent and is called “less clever”.",
+      "a": "The accent is judged, not the answer.",
+      "no": {
+       "The answers should have been longer.": "mixes-up-the-examples",
+       "Regional accents cannot be understood.": "counts-words-for-rank"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A traveler: “Their language has no writing, so it must be simple.”",
+      "a": "Unwritten languages have full grammars too.",
+      "no": {
+       "A language begins when it is written down.": "counts-words-for-rank",
+       "Simple languages are the ones without books.": "counts-words-for-rank"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "In some places, people of many languages were thrown together, often by slavery. Their children grew up with a new language, with its own grammar.",
+      "a": "that people can make a full language anew",
+      "no": {
+       "that the children never learned to speak well": "mixing-is-a-fault",
+       "that mixing always ends in single words": "mixing-is-a-fault"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Somebody says that Haitian Creole is broken French.",
+      "a": "It has rules of its own, and one can break them.",
+      "no": {
+       "It has no words from French at all.": "mixes-up-the-examples",
+       "It is older than French.": "mixes-up-the-examples"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Speakers of Guugu Yimithirr in Australia say “the cup to the north of you”. They keep track of north even indoors.",
+      "a": "They have much practice, and language is part of it.",
+      "no": {
+       "They were born with a compass in their heads.": "more-than-the-study",
+       "Nobody else could ever learn to do that.": "no-word-no-thought"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Some peoples who use north and south for everything also spend much time outdoors.",
+      "a": "compare outdoor people whose language says left and right",
+      "no": {
+       "ask one speaker whether he likes the outdoors": "more-than-the-study",
+       "translate “north” into as many languages as possible": "mixes-up-the-examples"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“The word ‘empty’ made workers smoke beside empty fuel drums, though the fumes were explosive. So language shapes thought.”",
+      "a": "They may just not have known about fumes.",
+      "no": {
+       "The word “empty” does not exist in English.": "no-word-no-thought",
+       "Fuel drums are never really empty.": "mixes-up-the-examples"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“Because German puts the verb at the end, Germans must be patient listeners.”",
+      "a": "“must”",
+      "no": {
+       "“verb”": "mixes-up-the-examples",
+       "“end”": "mixes-up-the-examples"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "In boarding schools in several countries, Indigenous children were punished for speaking their own language.",
+      "a": "stories, names, ties to the grandparents",
+      "no": {
+       "nothing, since they learned another one": "counts-words-for-rank",
+       "the ability to think in a clear way": "no-word-no-thought"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "English took in thousands of French words after 1066. Later it gave “weekend” to French.",
+      "a": "no: living languages take and give",
+      "no": {
+       "yes: a pure English was lost then": "mixing-is-a-fault",
+       "yes: French is weaker since then": "mixing-is-a-fault"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "After 1066 the lords in England spoke French, the farmers English.",
+      "a": "those who ate and those who herded spoke differently",
+      "no": {
+       "cows were not eaten in England before the French came": "more-than-the-study",
+       "French has no word for the animal in the field": "no-word-no-thought"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A small study: 24 speakers of each of two languages. One group remembered colors with two names slightly better.",
+      "a": "“Color names may help memory a little”",
+      "no": {
+       "“Your language decides what you can see”": "no-word-no-thought",
+       "“Scientists find the smartest language”": "counts-words-for-rank"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“Bei uns ist es gemütlich.” The translator needs a whole phrase: “It is warm, friendly and snug at ours.”",
+      "a": "Some words take a phrase to carry over.",
+      "no": {
+       "That feeling is known only in German.": "no-word-no-thought",
+       "English is a poorer language.": "counts-words-for-rank"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A form asks for “title: Mr. / Mrs. / Miss”. There is no other box.",
+      "a": "sort themselves by marriage or gender",
+      "no": {
+       "tell how they would like to be greeted": "mixes-up-the-examples",
+       "learn three new English words": "mixes-up-the-examples"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“They have no word for ‘please’, so they are rude.”",
+      "a": "Ask how they show politeness.",
+      "no": {
+       "Teach them the word at once.": "counts-words-for-rank",
+       "Then they do not know what it is.": "no-word-no-thought"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Two languages: one has 6 cases, the other has none but a strict word order.",
+      "a": "They do the same job in two ways.",
+      "no": {
+       "The one with 6 is the better one.": "counts-words-for-rank",
+       "The one with none is unfinished.": "counts-words-for-rank"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Later writers split the idea into a strong and a weak form.",
+      "a": "They did not use these two names themselves.",
+      "no": {
+       "They proved the strong form with a test.": "more-than-the-study",
+       "They both said that language does nothing.": "more-than-the-study"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You read: “The people of X have no word for time and so live without worry.”",
+      "a": "find out who says so and how they know",
+      "no": {
+       "tell it to friends, for it is a lovely idea": "more-than-the-study",
+       "try to forget the word for time": "no-word-no-thought"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-week-with-an-extra-ending",
+   "can": "must",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "after each verb say “-see” if you saw it yourself, “-hear” if somebody told you, “-guess” if you worked it out"
+     },
+     {
+      "r": "never say left, right, in front or behind; only north, south, east, west"
+     },
+     {
+      "r": "“we” has two forms: “we-all” with the listener, “we-not-you” without"
+     },
+     {
+      "r": "each thing you name gets “-mine”, “-yours” or “-nobody’s”"
+     }
+    ]
+   },
+   "materials": "pencil and paper; for the directions, find north on a map",
+   "setup": "new rule for your English: {r}",
+   "ask": "write five sentences about your morning in the usual way | write them again with the new rule; the rule has no exceptions | tell a partner, or yourself aloud, what you did yesterday, for one minute, with the rule | note: at which sentence did you have to stop and think? what did you notice that you would have left out? | write: does the rule change what you can say, or what you must say? | make up a rule of your own that forces something else",
+   "watch": [
+    {
+     "see": "the rule gets easier after a while",
+     "means": "practice makes habits",
+     "next": "What do you now notice without trying?"
+    },
+    {
+     "see": "a sentence cannot be said",
+     "means": "look again: it can, but not without the new piece of news",
+     "next": "What does the rule want to know from you?"
+    },
+    {
+     "see": "you do not know which ending fits",
+     "means": "then you have found a gap in what you know",
+     "next": "How do you know it at all?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-message-three-listeners",
+   "can": "voice",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "I will be an hour late.",
+      "l": "a friend, a head teacher, a small cousin"
+     },
+     {
+      "m": "Your music is too loud.",
+      "l": "a stranger on the bus, a brother, an old neighbor"
+     },
+     {
+      "m": "I do not understand this.",
+      "l": "a classmate, a doctor, a help page"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "message: {m}\nlisteners: {l}",
+   "ask": "write the message for each listener as you would really say it | underline what stays the same in all three | circle what changes: greeting, length, words, how you ask | write one line for each: what does this way of speaking say about the two of you? | swap two of them and read them aloud: who would laugh, who would be hurt? | write what someone would have to learn who is new to your language",
+   "watch": [
+    {
+     "see": "all three texts are the same",
+     "means": "perhaps the message is very short",
+     "next": "Add how you begin and how you end."
+    },
+    {
+     "see": "one of them seems “wrong” to you",
+     "means": "it may be right for its listener",
+     "next": "Who would find it natural?"
+    },
+    {
+     "see": "you use another language or a dialect for one",
+     "means": "good: that is code-switching",
+     "next": "What would be lost in standard English?"
+    }
+   ],
+   "safety": "Use invented people. Do not write down the names or messages of real ones."
+  }
+ ],
+ "left_out": {
+  "culture as learned and shared": "culture-concept",
+  "one time or through time": "synchronic-diachronic-perspectives",
+  "words for relatives": "kinship-and-descent"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Linguistic_relativity",
+  "https://wals.info/chapter/77",
+  "https://en.wikipedia.org/wiki/Eskimo_words_for_snow",
+  "https://en.wikipedia.org/wiki/Creole_language",
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ext_id:17470790%20src:med&resultType=core&format=json (Winawer 2007, abstract opened)",
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Russian%20blues%20reveal%20the%20limits%22&resultType=core&format=json (Martinovic 2020, abstract opened)",
+  "https://en.wiktionary.org/wiki/beras",
+  "https://en.wiktionary.org/wiki/shule",
+  "https://en.wiktionary.org/wiki/ketchup"
+ ],
+ "lines": {
+  "kind": "What does this example show?",
+  "kind.c": "The person knows several ways and picks one for this listener or moment.",
+  "kind.b": "A language has taken in a word, or a word has got a new use.",
+  "kind.g": "In this language you cannot leave it out, even if it does not matter to you.",
+  "kind.n": "Two languages draw their lines at different places between things.",
+  "claim.i1": "Which sentence fits the study?",
+  "claim.i1.why": "All could see the shades. In the first study, the names helped with speed in this task.",
+  "claim.i2": "What follows from this extra test?",
+  "claim.i2.why": "With the inner voice busy, the names could not help. That was one study: when others repeated the test in 2020, they did not find the gain for the two blues.",
+  "claim.i3": "What has happened to this number?",
+  "claim.i3.why": "Nobody had counted in between. Go back to the first source.",
+  "claim.i4": "Why is “How many words for snow?” a poor question?",
+  "claim.i4.why": "Counting works badly when a word can hold a whole phrase. Ask instead which kinds of snow people tell apart.",
+  "claim.i5": "Who else has many words for snow?",
+  "claim.i5.why": "People who work or play with something get words for it. This holds in every language.",
+  "claim.i6": "What does this case show against the strong claim?",
+  "claim.i6.why": "We can think it, describe it and, if we like, invent a word.",
+  "claim.i7": "Which sentence is the weak form of the idea?",
+  "claim.i7.why": "The strong form says “only”. The weak one speaks of habits.",
+  "claim.i8": "What must a Turkish speaker show that an English speaker may leave out?",
+  "claim.i8.why": "English can add “I hear that ...”, but its grammar does not ask for it.",
+  "claim.i9": "Can English say this too?",
+  "claim.i9.why": "Languages differ less in what they can say than in what they make you say.",
+  "claim.i10": "What do the numbers say?",
+  "claim.i10.why": "237 of 418 is about 57 percent. English is one of the other 181 and gets along as well.",
+  "claim.i11": "What would you answer?",
+  "claim.i11.why": "Switching follows listener, topic and mood. One has to know both to do it.",
+  "claim.i12": "Why did he switch?",
+  "claim.i12.why": "A way of speaking also says: we are close.",
+  "claim.i13": "What is unfair here?",
+  "claim.i13.why": "An accent tells where someone learned to speak, not how well they think.",
+  "claim.i14": "Which claim about languages is true?",
+  "claim.i14.why": "Writing is an invention beside language. Children learn to speak without it.",
+  "claim.i15": "What does a creole show?",
+  "claim.i15.why": "Haitian Creole, for example, is spoken by millions and has its own rules.",
+  "claim.i16": "Why is “broken French” the wrong name?",
+  "claim.i16.why": "Many of its words come from French. Its grammar is not French with mistakes in it.",
+  "claim.i17": "What can one say about this skill?",
+  "claim.i17.why": "To talk like this, one must always know the direction. Life outdoors may help as well; how much each does is debated.",
+  "claim.i18": "How could one test which it is: the language or the way of life?",
+  "claim.i18.why": "If both groups find north equally well, the way of life may be doing the work.",
+  "claim.i19": "What is the trouble with this example?",
+  "claim.i19.why": "Whorf told this story. Critics say that a wrong belief explains it just as well.",
+  "claim.i20": "Which word goes too far?",
+  "claim.i20.why": "Word order is no proof of character. No one has measured patience here.",
+  "claim.i21": "What is lost when people are forbidden to speak their language?",
+  "claim.i21.why": "Many communities now teach their languages again, with books, camps and apps.",
+  "claim.i22": "Is that decay?",
+  "claim.i22.why": "No language is pure. Borrowing shows contact, sometimes also who had the power.",
+  "claim.i23": "What is the usual account of “beef” from French beside English “cow”?",
+  "claim.i23.why": "That is the usual account: words can keep a trace of who served whom.",
+  "claim.i24": "What would a fair headline be?",
+  "claim.i24.why": "A small gain in one task, with few people: “may” and “a little”.",
+  "claim.i25": "What does the translator’s trouble show?",
+  "claim.i25.why": "It took more words, and it arrived.",
+  "claim.i26": "What did the form force people to do?",
+  "claim.i26.why": "Like a grammar, a form can make you say what you would rather leave out.",
+  "claim.i27": "What is the best reply?",
+  "claim.i27.why": "It may lie in a verb form, a tone, a gesture. Look at what people do.",
+  "claim.i28": "Which comparison is fair?",
+  "claim.i28.why": "Who does what to whom can be shown by endings or by order.",
+  "claim.i29": "What did Sapir and Whorf write, and what not?",
+  "claim.i29.why": "The names came later. So be careful with “Whorf proved that ...”.",
+  "claim.i30": "What should come next?",
+  "claim.i30.why": "Such stories are often repeated and seldom checked. Speakers of the language are the ones to ask."
+ }
+}

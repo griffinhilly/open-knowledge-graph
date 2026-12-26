@@ -1,0 +1,150 @@
+{
+ "title": "Constraints and tradeoffs",
+ "intro": "You are learning to work with limits and with choices where one good thing costs another. You say what you gave up, and who pays.",
+ "errors": {
+  "breaks-a-firm-limit": {
+   "means": "You may be choosing an option that breaks a limit because it is strong elsewhere.",
+   "next": "Ask: does it keep every limit?"
+  },
+  "wants-it-all": {
+   "means": "You may be looking for the option that is best at everything.",
+   "next": "Ask: what does it cost, and who pays?"
+  },
+  "cheapest-or-dearest": {
+   "means": "You may be going by price alone.",
+   "next": "Ask: what else do you need it to do?"
+  },
+  "slips-in-the-numbers": {
+   "means": "You may be comparing the wrong numbers.",
+   "next": "Check which number belongs to which option."
+  },
+  "mixes-the-sources": {
+   "means": "You may be taking a rule for a law of nature, or a wish for a limit.",
+   "next": "Ask: who or what would stop you?"
+  }
+ },
+ "tasks": {
+  "where-does-the-limit-come-from": {
+   "title": "Where does the limit come from?",
+   "about": "This checks that you can tell where a limit comes from."
+  },
+  "drop-compare-and-price": {
+   "title": "Drop, compare, price",
+   "about": "This checks that you can drop what breaks a limit, compare the rest and say the price."
+  },
+  "three-ways-to-get-it-done": {
+   "title": "Three ways to do it",
+   "materials": "pencil and paper",
+   "setup": "Decision: {x}\nFirm limits: {f}",
+   "say": "Write three quite different ways to do it. Cross out each way that breaks a firm limit. If all are gone, find one more. Make a table for the rest: time, money, effort and what it is like for the others. If one is worse in everything, cross it out. For your choice write “I get more …, I give up …”. Write who else pays or gains. Then change one limit, such as twice the time or no money. Does your choice change?",
+   "watch": [
+    {
+     "see": "If all three ways are nearly the same.",
+     "means": "The first idea is pulling the others along.",
+     "next": "Find one way without buying, one without carrying and one with help."
+    },
+    {
+     "see": "If you wrote “no drawbacks”.",
+     "means": "One is usually hiding.",
+     "next": "Ask the choice about time, money, noise and repair."
+    },
+    {
+     "see": "If the changed limit changes your choice.",
+     "means": "That shows which limit was the tight one.",
+     "next": "Write down: “This one decides.”"
+    }
+   ]
+  },
+  "tower-with-two-masters": {
+   "title": "A tower with two masters",
+   "materials": "used paper, a ruler, some coins, a table",
+   "setup": "Material: {m}\nRule: {r}",
+   "say": "Write which two good things may clash: height, strength, amount of paper, time. Give yourself 15 minutes. Build one tower for height and measure it. Build one that holds more. Put coins on top one by one until it gives way, and count. Build a third that is a fair middle. Make a table with height, coins and paper used. Write one sentence: “From tower 1 to tower 2 I gave up … and got …”.",
+   "watch": [
+    {
+     "see": "If the tallest tower also held the most.",
+     "means": "You found a better idea, or the others were not at their limit.",
+     "next": "Try to make the second one stronger still."
+    },
+    {
+     "see": "If a tower falls before you measure.",
+     "means": "That is a result too.",
+     "next": "Write height 0 and what gave way."
+    },
+    {
+     "see": "If you broke your rule.",
+     "means": "This happens when time runs short.",
+     "next": "Say which rule it was and whether it was firm."
+    }
+   ],
+   "safety": "Build on a table or on the floor, no higher than you can reach while standing on the ground. Coins stay away from small children: they could swallow them."
+  }
+ },
+ "lines": {
+  "from": "Where does this limit come from? Tap one. Then tap the check mark.",
+  "from.n": "No law and no money can change it. The thing itself or its surroundings set it.",
+  "from.m": "With a larger purse or a later date, it could be otherwise.",
+  "from.r": "People have set it down, and somebody checks it.",
+  "from.u": "It follows from what users can do, reach, see or carry.",
+  "weigh.i1": "Which backpack keeps all the limits? Tap one. Then tap the check mark.",
+  "weigh.i1.why": "B is too heavy with 1,100 grams. C costs 15 dollars and holds only 6 liters.",
+  "weigh.i2": "Which lamp would nobody have a reason to buy, if only these numbers count? Tap one. Then tap the check mark.",
+  "weigh.i2.why": "B costs more and shines for less time than A.",
+  "weigh.i3": "Lamp C is new. What changes? Tap one. Then tap the check mark.",
+  "weigh.i3.why": "If only these two numbers count, there is nothing to trade: C is better in both.",
+  "weigh.i4": "Which one can be left out at once? Tap one. Then tap the check mark.",
+  "weigh.i4.why": "B costs more than A, lasts no longer and weighs more. C is cheaper and lighter than A but lasts for less time, so it stays in.",
+  "weigh.i5": "What does each kilogram less cost, from A to B? Tap one. Then tap the check mark.",
+  "weigh.i5.why": "55 − 40 = 15 dollars more, for 3 − 2 = 1 kilogram less.",
+  "weigh.i6": "Who would rather take tent C? Tap one. Then tap the check mark.",
+  "weigh.i6.why": "C costs 30 dollars more than A and is 2 kilograms lighter. That pays only if weight matters.",
+  "weigh.i7": "Which one carries most for its own weight? Tap one. Then tap the check mark.",
+  "weigh.i7.why": "90 ÷ 2 = 45, 240 ÷ 5 = 48, 210 ÷ 3 = 70. The tube carries 70 times its own weight.",
+  "weigh.i8": "Which one do you take if the load is 230 kilograms? Tap one. Then tap the check mark.",
+  "weigh.i8.why": "The load is a firm limit. Only the beam, with 240, keeps it.",
+  "weigh.i9": "What is the tradeoff here? Tap one. Then tap the check mark.",
+  "weigh.i9.why": "More of the one means that the other gets worse.",
+  "weigh.i10": "Is that a tradeoff? Tap one. Then tap the check mark.",
+  "weigh.i10.why": "Sometimes a better idea wins on all points you looked at. Then look for one that you have not measured.",
+  "weigh.i11": "What does “fast, cheap, good: pick two” leave out? Tap one. Then tap the check mark.",
+  "weigh.i11.why": "It is a joke with a true core. Whether they clash depends on the job.",
+  "weigh.i12": "Which limit is only a habit? Tap one. Then tap the check mark.",
+  "weigh.i12.why": "Nothing goes wrong if it is round and yellow. Ask whose wish it is before you treat it as firm.",
+  "weigh.i13": "What would you ask first? Tap one. Then tap the check mark.",
+  "weigh.i13.why": "Some dates are firm, such as a wedding. Others are a wish.",
+  "weigh.i14": "Which of these may not be traded away? Tap one. Then tap the check mark.",
+  "weigh.i14.why": "A baby could get stuck in a wider gap. A safety limit is not a price to bargain over.",
+  "weigh.i15": "Who gains, and who pays? Tap one. Then tap the check mark.",
+  "weigh.i15.why": "Ask about each choice: who has the good side, who the bad one?",
+  "weigh.i16": "What is wrong with this praise? Tap one. Then tap the check mark.",
+  "weigh.i16.why": "Ask about weight, price, repair, material. One of them will have cost something.",
+  "weigh.i17": "What did the limit do? Tap one. Then tap the check mark.",
+  "weigh.i17.why": "Without glue the easy way was closed. The idea still had to be found.",
+  "weigh.i18": "Which story speaks against “limits always make you creative”? Tap one. Then tap the check mark.",
+  "weigh.i18.why": "A tight limit can also simply stop people.",
+  "weigh.i19": "What did they do in the wrong order? Tap one. Then tap the check mark.",
+  "weigh.i19.why": "Check the firm limits before you compare beauty.",
+  "weigh.i20": "What has the engineer decided? Tap one. Then tap the check mark.",
+  "weigh.i20.why": "For a storm on the coast the same person might choose the other way.",
+  "weigh.i21": "How much must be saved elsewhere? Tap one. Then tap the check mark.",
+  "weigh.i21.why": "28 + 7 + 21 = 56, and 56 − 50 = 6.",
+  "weigh.i22": "What is the largest number of shelves? Tap one. Then tap the check mark.",
+  "weigh.i22.why": "By weight 24 ÷ 5 allows 4, by money 40 ÷ 9 allows 4 as well. A fifth would break both.",
+  "weigh.i23": "Which limit stops you first? Tap one. Then tap the check mark.",
+  "weigh.i23.why": "At 45 rolls the tins are full. More flour would not help before you have more tins.",
+  "weigh.i24": "What helps to get more rolls? Tap one. Then tap the check mark.",
+  "weigh.i24.why": "Loosen the limit that binds. After that, flour is the next one.",
+  "weigh.i25": "What does the cheaper choice really cost? Tap one. Then tap the check mark.",
+  "weigh.i25.why": "Three pairs of A are 90 dollars. But you must have the 75 dollars at once: that is a limit too.",
+  "weigh.i26": "When is A still a sensible choice? Tap one. Then tap the check mark.",
+  "weigh.i26.why": "What is best depends on what you need, not only on the sum.",
+  "weigh.i27": "What belongs in the report? Tap one. Then tap the check mark.",
+  "weigh.i27.why": "Whoever reads it later can see that it was a choice, and may choose anew if things change.",
+  "weigh.i28": "What is new for the team? Tap one. Then tap the check mark.",
+  "weigh.i28.why": "People who will use it set limits too. It is better to know that before the building starts.",
+  "weigh.i29": "What is the best next step? Tap one. Then tap the check mark.",
+  "weigh.i29.why": "A date or a sum may be moved with the client’s consent. A law of nature or a safety rule may not.",
+  "weigh.i30": "Which statement is too strong? Tap one. Then tap the check mark.",
+  "weigh.i30.why": "A cheap plain hinge may outlive a dear one with a motor. Look at the tests, not the price."
+ }
+}

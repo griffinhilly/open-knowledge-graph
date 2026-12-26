@@ -25,59 +25,102 @@ status: validated
 # Saving vs. Investing: Fundamental Distinction and Strategy
 
 ## Core Idea
-Saving prioritizes capital preservation and liquidity—keeping money accessible in low-risk accounts—and is appropriate for short time horizons and emergency funds. Investing prioritizes growth by accepting market risk and illiquidity in exchange for higher potential returns, suitable for long time horizons. The choice depends on your goals, time horizon, and risk tolerance.
+Saving means keeping money so that it is there when you need it. Investing means buying something that may gain or lose value, such as a part of a company. The sooner you need the money, the less you can bear a loss. Saved money can lose buying power when prices rise. Invested money can lose its value, and nobody can promise a gain.
 
 ## How It's Best Learned
-Compare returns on a savings account versus a stock investment over different time periods (1 year, 5 years, 20 years). Understand why the riskier investment only makes sense with a longer horizon.
+1. Write three sums of an invented person on slips of paper.
+2. Write a date on each: when is it needed?
+3. Let each sum fall by a third and say what would happen on that date.
+4. Lay the slips in a row from “must be there” to “can wait”.
+5. Toss a coin five times: heads up 20%, tails down 20%. Write the value each time.
+6. Do it twice and compare.
+7. Work out what 100 dollars buy when prices have risen by 10%.
+
+If you are stuck, ask: “What does this money have to do, and when?”
 
 ## Common Misconceptions
-Investing is for wealthy people (anyone can start with small amounts). Saving always means putting money in a bank (you can save in accessible investment accounts too).
+- “Saved money never loses.” The number stays, but prices rise.
+- “Investments always come back.” Some never do.
+- “One of the two is better.” They do different jobs.
+- “A fall of 20% and a rise of 20% make it even.” 100 becomes 80, and then 96.
+- “Only the rich can invest.” Small sums are possible too, but money that is needed soon cannot stand a loss.
+- “A high gain without risk exists.” It is a sign of fraud.
 
 ## Questions
 
 ```yaml
-- question: "You have $8,000 set aside for a car down payment you plan to make in 14 months. Where should this money be?"
+- question: "Ola needs 800 dollars in five months. What speaks for keeping it in an insured savings account?"
   type: multiple-choice
   options:
-    - "In a diversified stock index fund, because 14 months is long enough to recover from any downturn"
-    - "In a high-yield savings account or money market account, because you need the money accessible and can't risk a market downturn"
-    - "Evenly split between stocks and bonds, since the hybrid approach balances growth and safety"
-    - "In a savings account only if you already have an emergency fund; otherwise invest it and withdraw when needed"
+    - "It will grow faster there."
+    - "It will be there on that day."
+    - "Prices cannot rise in that time."
+    - "It is not allowed to do anything else."
   answer: 1
-  explanation: "The 14-month time horizon makes this a clear saving scenario. Investing requires a long enough horizon to ride out market downturns — the 2007–2009 financial crisis saw stocks fall 40%+ over 18 months. Anyone who needed their money in that window and had invested it faced real losses. Short-term goals (under two years) require capital preservation and liquidity, which savings accounts provide. The potential growth from 14 months of investing is not worth the risk of needing to withdraw during a downturn."
+  explanation: "The number does not fall. Growth is small, and prices can rise all the same."
 
-- question: "Two people both have 20-year investment horizons for retirement. One has high risk tolerance; one has low risk tolerance. What does the topic's key insight suggest?"
+- question: "Shares for 100 dollars fall by 20% and then rise by 20%. What are they worth?"
   type: multiple-choice
   options:
-    - "The low-risk-tolerance person should save instead of invest, since their discomfort with volatility outweighs the growth benefit"
-    - "Both should invest, though they may choose different allocations — risk tolerance is a secondary factor after time horizon"
-    - "Risk tolerance is the primary decision variable; time horizon matters less than how you feel about volatility"
-    - "Both should use identical portfolios since a 20-year horizon erases the relevance of individual risk tolerance"
+    - "100 dollars"
+    - "96 dollars"
+    - "80 dollars"
+    - "140 dollars"
   answer: 1
-  explanation: "Time horizon is the primary decision variable. A 20-year horizon means both people should be investing — keeping that money in savings accounts over 20 years would be a costly mistake given the historical growth differential. Risk tolerance is a secondary factor that shapes *how* they invest (more or less equity exposure, more or less volatility) but not *whether* they should invest. Choosing to save instead of invest due to risk aversion over a 20-year horizon is itself the riskier long-term decision."
+  explanation: "20% of 100 is 20, that leaves 80. 20% of 80 is 16. 80 plus 16 is 96."
 
-- question: "For long-term goals like retirement, keeping money in a savings account is always the safer choice because you avoid market risk."
+- question: "Money in a savings account always buys the same amount, even after many years."
   type: true-false
   answer: false
-  explanation: "Over long horizons, inflation risk becomes as real as market risk. Savings accounts typically earn 2–5%, while inflation erodes purchasing power by 2–3% annually — meaning your real return is minimal or zero. Broad stock market indices have historically returned 7–10% annually after inflation over 20-year periods. For someone with a long time horizon, *not* investing is a form of risk — the risk of falling behind inflation and losing real purchasing power. True safety over long horizons requires growth, not just stability."
+  explanation: "When prices rise more than the interest, it buys less."
 
-- question: "Investing $10,000 in a broadly diversified index fund and then being forced to withdraw it during a market crash would result in a loss."
+- question: "Whoever sells shares for less than they cost has lost part of the money for good."
   type: true-false
   answer: true
-  explanation: "This is the central reason why time horizon matters. Investing is not inherently safe — a diversified portfolio can lose 30–50% of its value during a severe downturn. The historical 7–10% annual return only materializes if you can leave the investment untouched long enough to recover and grow. If you must withdraw during a crash, the paper loss becomes a real one. This is why short-term funds should be saved, not invested: you cannot afford to absorb the variance."
+  explanation: "The price of that day counts. A later rise comes too late for shares that are sold."
 
-- question: "Explain why time horizon — rather than risk tolerance — is the primary factor in deciding whether to save or invest."
+- question: "Why does it matter when the money is needed?"
   type: short-answer
-  answer: "Time horizon determines whether you can afford to ride out market volatility. Investments are risky in the short run but have historically generated strong returns over long periods. If you need the money within two years, a market downturn could force you to sell at a loss — you can't wait for recovery. If you have 15–20 years, short-term downturns are just noise; you have time to let compounding work and recover from any dip. Risk tolerance affects which specific investments you choose, but it doesn't change the fundamental math: savings accounts can't keep pace with inflation over decades, so long time horizons require growth, which requires accepting market risk."
-  explanation: "The practical implication is that two people with identical risk tolerances but different time horizons should make very different decisions. A risk-averse 25-year-old saving for retirement should still invest, because their 40-year horizon makes the long-term growth math overwhelmingly favorable. A bold 58-year-old planning to retire in 3 years should hold significant savings, because their short horizon makes them vulnerable to a poorly timed crash."
+  answer: "If it is needed soon, there may be no time to wait after a fall. If it is needed much later, one can wait, but a rise is not certain."
+  explanation: "Time gives a chance to recover, not a promise."
 ```
 
 ## Explainer
 
-Money, as you've learned, is a medium of exchange and store of value — but it only stores value well if it keeps pace with inflation. Holding cash under a mattress means losing purchasing power every year as prices rise. **Saving** and **investing** are the two strategies for deploying money productively, and they solve different problems. Understanding when to use each is one of the most important applied financial skills you can develop.
+Kenji has 1,500 dollars. Of these, 500 are for a moving van in September, in three months. The other 1,000 are for a time far away, maybe in twenty years. There are two sums with two jobs.
 
-**Saving** is about capital preservation and liquidity — keeping money safe and accessible in the short term. A savings account, money market account, or short-term CD earns modest interest while keeping your funds available. The goal isn't to grow wealth; it's to not lose what you have and to have it there when you need it. This makes saving the right tool for your **emergency fund** (3–6 months of expenses, accessible within days), short-term goals (a vacation next year, a car down payment in two years), or any money you might need before you'd have time to recover from a market downturn.
+The 500 have to be there in September. In an insured savings account, the number does not fall. That is saving. Insured means that the money is covered if the bank fails.
 
-**Investing** accepts risk in exchange for higher expected growth. When you invest in stocks, real estate, or a business, you're transferring your capital to something productive with a variable return. In any given year, stocks might rise 25% or fall 40%. But over 20-year horizons, broad stock market indices have historically grown 7–10% annually after inflation — far outpacing savings accounts. The key word is "horizon." Investing only makes sense when you can leave the money untouched long enough to ride out downturns. If you invested $10,000 in 2007 and needed it in 2009 during the financial crisis, you'd have withdrawn $6,000. If you didn't need it until 2015, you'd have more than you started with.
+The 1,000 can wait. With them he could buy small parts of many companies. That is investing. Such parts are called shares. They can rise and fall, and nobody insures them against a loss.
 
-**Time horizon** is therefore the primary decision variable. Goals more than five years out — retirement, your child's college education two decades away — are natural candidates for investing. Goals within two years are natural candidates for saving. Goals in between (three to five years) occupy a gray zone where a conservative mix of both may be appropriate. Your **risk tolerance** is a secondary factor: two people with the same 15-year horizon might make different choices based on whether they can sleep at night during a market correction. But don't let risk aversion lead you to save when you should be investing long-term — that's a more costly mistake over decades than most people realize.
+What if shares fall by 30%? Look at the van money first.
+
+30% of 500 is 150.
+
+500 less 150 is 350.
+
+With 350 he cannot pay for the van in September. Now look at the far sum.
+
+30% of 1,000 is 300.
+
+1,000 less 300 is 700.
+
+That hurts too, but he does not need the money for years. He can wait. It may come back, or it may not.
+
+Is saving without risk, then? Not quite, because prices rise. Say a van costs 500 now and prices rise by 4%.
+
+4% of 500 is 20, so it costs 520 next year.
+
+With 1% of interest, which the bank pays him, his 500 have become 505.
+
+520 less 505 is 15.
+
+Those 15 dollars are missing.
+
+So each has its own danger. With saving, the money may buy less over many years. With investing, much may be lost just on the day it is needed.
+
+Some pages say that shares always go up in the end. Nobody can promise that. What happened before is no promise. Others say there is a high gain with no risk. That is a sign of fraud.
+
+Many people do both, each for its own job. How much of each is for a grown-up to decide, with their own numbers. Help, if they like it, can come from somebody who is not paid for selling something.
+
+Some people have nothing left over. Then neither is possible, and that is no fault.

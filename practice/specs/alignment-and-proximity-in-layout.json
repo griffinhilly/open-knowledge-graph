@@ -1,0 +1,1009 @@
+{
+ "topic": "alignment-and-proximity-in-layout",
+ "learner": "self",
+ "understand": {
+  "line": "things are aligned if they share a line: their left edges, their right edges, or their middles; numbers can show it",
+  "middle": "the middle of a thing is halfway between its edges: from 20 to 60 it is 40",
+  "near": "nearly aligned looks like a slip; meet the line, or stay clearly away from it",
+  "choose": "left edges suit running text in a script read from left to right (right edges in one read from right to left); numbers to be compared are lined up by their digits; centered lines suit a few short lines",
+  "optic": "a triangle set in the middle by its edges has most of its area near its flat side; its center of area lies a third of the way from the flat side; many designers move it toward the point",
+  "circle": "in a circle the middle by edges and the center of area are the same point; round letters are still drawn a little larger, about 1 to 3 percent, so that they look as tall as flat ones",
+  "both": "alignment says what lies on one line, nearness says what belongs together; use both"
+ },
+ "can": {
+  "line": {
+   "claim": "recognize",
+   "does": "finds from numbers whether edges or middles share a line"
+  },
+  "area": {
+   "claim": "explain",
+   "does": "works out middles and centers of area, and chooses a line for a purpose"
+  },
+  "tri": {
+   "claim": "transfer",
+   "does": "compares the measured middle with the one that looks right"
+  },
+  "three": {
+   "claim": "produce",
+   "does": "brings a scattered card onto few lines and groups it by gaps"
+  }
+ },
+ "errors": {
+  "checks-one-edge": {
+   "looks": "compares one edge and stops",
+   "suggests": "one edge is seen first",
+   "next": "write down left edge, right edge and middle of each thing"
+  },
+  "nearly-is-aligned": {
+   "looks": "takes a near miss for alignment",
+   "suggests": "rounds in the head",
+   "next": "are the numbers equal?"
+  },
+  "forgets-the-middle": {
+   "looks": "leaves the middle out, or misjudges it",
+   "suggests": "the middle is written nowhere and must be worked out",
+   "next": "add both edges and halve the sum"
+  },
+  "area-is-not-box": {
+   "looks": "takes the middle of the box for the middle of the area",
+   "suggests": "for squares and circles both are the same",
+   "next": "where is more of the shape, left or right?"
+  },
+  "one-way-for-all": {
+   "looks": "makes one way of aligning the rule for everything",
+   "suggests": "one way worked well once",
+   "next": "what do readers do with it: read, compare, or glance?"
+  },
+  "line-without-group": {
+   "looks": "aligns, but leaves gaps that say the wrong thing",
+   "suggests": "takes order for meaning",
+   "next": "which gap is the smallest?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-line-do-they-share",
+   "can": "line",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "line",
+    "groups": {
+     "l": "the left edge",
+     "r": "the right edge",
+     "c": "the middle",
+     "n": "none"
+    },
+    "items": [
+     {
+      "t": "Title: from 40 to 60\nPicture: from 40 to 80\nText: from 40 to 70",
+      "g": "l",
+      "e": {
+       "r": "checks-one-edge",
+       "c": "forgets-the-middle",
+       "n": "checks-one-edge"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Title: from 20 to 110\nPicture: from 55 to 75\nText: from 35 to 95",
+      "g": "c",
+      "e": {
+       "l": "checks-one-edge",
+       "r": "checks-one-edge",
+       "n": "forgets-the-middle"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Title: from 25 to 75\nPicture: from 25 to 65\nText: from 25 to 85",
+      "g": "l",
+      "e": {
+       "r": "checks-one-edge",
+       "c": "forgets-the-middle",
+       "n": "checks-one-edge"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Title: from 20 to 50\nPicture: from 20 to 60\nText: from 20 to 100",
+      "g": "l",
+      "e": {
+       "r": "checks-one-edge",
+       "c": "forgets-the-middle",
+       "n": "checks-one-edge"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Title: from 40 to 110\nPicture: from 40 to 60\nText: from 43 to 73",
+      "g": "n",
+      "e": {
+       "l": "nearly-is-aligned",
+       "r": "nearly-is-aligned",
+       "c": "nearly-is-aligned"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Title: from 25 to 75\nPicture: from 20 to 80\nText: from 40 to 60",
+      "g": "c",
+      "e": {
+       "l": "checks-one-edge",
+       "r": "checks-one-edge",
+       "n": "forgets-the-middle"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Title: from 35 to 115\nPicture: from 67 to 117\nText: from 25 to 115",
+      "g": "n",
+      "e": {
+       "l": "nearly-is-aligned",
+       "r": "nearly-is-aligned",
+       "c": "nearly-is-aligned"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Title: from 55 to 115\nPicture: from 95 to 115\nText: from 35 to 115",
+      "g": "r",
+      "e": {
+       "l": "checks-one-edge",
+       "c": "forgets-the-middle",
+       "n": "checks-one-edge"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Title: from 15 to 105\nPicture: from 40 to 80\nText: from 45 to 75",
+      "g": "c",
+      "e": {
+       "l": "checks-one-edge",
+       "r": "checks-one-edge",
+       "n": "forgets-the-middle"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Title: from 35 to 65\nPicture: from 35 to 125\nText: from 35 to 95",
+      "g": "l",
+      "e": {
+       "r": "checks-one-edge",
+       "c": "forgets-the-middle",
+       "n": "checks-one-edge"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Title: from 70 to 120\nPicture: from 100 to 120\nText: from 60 to 120",
+      "g": "r",
+      "e": {
+       "l": "checks-one-edge",
+       "c": "forgets-the-middle",
+       "n": "checks-one-edge"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Title: from 55 to 105\nPicture: from 70 to 90\nText: from 60 to 100",
+      "g": "c",
+      "e": {
+       "l": "checks-one-edge",
+       "r": "checks-one-edge",
+       "n": "forgets-the-middle"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Title: from 20 to 110\nPicture: from 20 to 40\nText: from 20 to 60",
+      "g": "l",
+      "e": {
+       "r": "checks-one-edge",
+       "c": "forgets-the-middle",
+       "n": "checks-one-edge"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Title: from 25 to 55\nPicture: from 25 to 65\nText: from 25 to 105",
+      "g": "l",
+      "e": {
+       "r": "checks-one-edge",
+       "c": "forgets-the-middle",
+       "n": "checks-one-edge"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Title: from 50 to 90\nPicture: from 62 to 82\nText: from 45 to 95",
+      "g": "n",
+      "e": {
+       "l": "nearly-is-aligned",
+       "r": "nearly-is-aligned",
+       "c": "nearly-is-aligned"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Title: from 15 to 75\nPicture: from 15 to 95\nText: from 15 to 55",
+      "g": "l",
+      "e": {
+       "r": "checks-one-edge",
+       "c": "forgets-the-middle",
+       "n": "checks-one-edge"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Title: from 50 to 120\nPicture: from 70 to 120\nText: from 90 to 120",
+      "g": "r",
+      "e": {
+       "l": "checks-one-edge",
+       "c": "forgets-the-middle",
+       "n": "checks-one-edge"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Title: from 30 to 80\nPicture: from 30 to 70\nText: from 30 to 120",
+      "g": "l",
+      "e": {
+       "r": "checks-one-edge",
+       "c": "forgets-the-middle",
+       "n": "checks-one-edge"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Title: from 65 to 125\nPicture: from 95 to 125\nText: from 33 to 123",
+      "g": "n",
+      "e": {
+       "l": "nearly-is-aligned",
+       "r": "nearly-is-aligned",
+       "c": "nearly-is-aligned"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Title: from 30 to 110\nPicture: from 60 to 80\nText: from 40 to 100",
+      "g": "c",
+      "e": {
+       "l": "checks-one-edge",
+       "r": "checks-one-edge",
+       "n": "forgets-the-middle"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Title: from 19 to 99\nPicture: from 55 to 95\nText: from 25 to 95",
+      "g": "n",
+      "e": {
+       "l": "nearly-is-aligned",
+       "r": "nearly-is-aligned",
+       "c": "nearly-is-aligned"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Title: from 50 to 120\nPicture: from 55 to 115\nText: from 40 to 130",
+      "g": "c",
+      "e": {
+       "l": "checks-one-edge",
+       "r": "checks-one-edge",
+       "n": "forgets-the-middle"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Title: from 15 to 85\nPicture: from 15 to 95\nText: from 15 to 75",
+      "g": "l",
+      "e": {
+       "r": "checks-one-edge",
+       "c": "forgets-the-middle",
+       "n": "checks-one-edge"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Title: from 40 to 100\nPicture: from 55 to 85\nText: from 39 to 109",
+      "g": "n",
+      "e": {
+       "l": "nearly-is-aligned",
+       "r": "nearly-is-aligned",
+       "c": "nearly-is-aligned"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Title: from 60 to 100\nPicture: from 55 to 105\nText: from 65 to 95",
+      "g": "c",
+      "e": {
+       "l": "checks-one-edge",
+       "r": "checks-one-edge",
+       "n": "forgets-the-middle"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Title: from 25 to 85\nPicture: from 10 to 100\nText: from 15 to 95",
+      "g": "c",
+      "e": {
+       "l": "checks-one-edge",
+       "r": "checks-one-edge",
+       "n": "forgets-the-middle"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Title: from 65 to 115\nPicture: from 95 to 115\nText: from 85 to 115",
+      "g": "r",
+      "e": {
+       "l": "checks-one-edge",
+       "c": "forgets-the-middle",
+       "n": "checks-one-edge"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Title: from 60 to 120\nPicture: from 90 to 120\nText: from 80 to 120",
+      "g": "r",
+      "e": {
+       "l": "checks-one-edge",
+       "c": "forgets-the-middle",
+       "n": "checks-one-edge"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Title: from 70 to 130\nPicture: from 80 to 130\nText: from 90 to 130",
+      "g": "r",
+      "e": {
+       "l": "checks-one-edge",
+       "c": "forgets-the-middle",
+       "n": "checks-one-edge"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Title: from 5 to 95\nPicture: from 15 to 95\nText: from 35 to 95",
+      "g": "r",
+      "e": {
+       "l": "checks-one-edge",
+       "c": "forgets-the-middle",
+       "n": "checks-one-edge"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Title: from 35 to 125\nPicture: from 75 to 125\nText: from 95 to 125",
+      "g": "r",
+      "e": {
+       "l": "checks-one-edge",
+       "c": "forgets-the-middle",
+       "n": "checks-one-edge"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Title: from 25 to 115\nPicture: from 55 to 85\nText: from 30 to 110",
+      "g": "c",
+      "e": {
+       "l": "checks-one-edge",
+       "r": "checks-one-edge",
+       "n": "forgets-the-middle"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Title: from 25 to 95\nPicture: from 40 to 80\nText: from 20 to 100",
+      "g": "c",
+      "e": {
+       "l": "checks-one-edge",
+       "r": "checks-one-edge",
+       "n": "forgets-the-middle"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "Title: from 15 to 45\nPicture: from 15 to 35\nText: from 13 to 103",
+      "g": "n",
+      "e": {
+       "l": "nearly-is-aligned",
+       "r": "nearly-is-aligned",
+       "c": "nearly-is-aligned"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "Title: from 45 to 105\nPicture: from 55 to 105\nText: from 75 to 105",
+      "g": "r",
+      "e": {
+       "l": "checks-one-edge",
+       "c": "forgets-the-middle",
+       "n": "checks-one-edge"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "Title: from 100 to 120\nPicture: from 90 to 120\nText: from 60 to 120",
+      "g": "r",
+      "e": {
+       "l": "checks-one-edge",
+       "c": "forgets-the-middle",
+       "n": "checks-one-edge"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "Title: from 33 to 93\nPicture: from 45 to 75\nText: from 50 to 70",
+      "g": "n",
+      "e": {
+       "l": "nearly-is-aligned",
+       "r": "nearly-is-aligned",
+       "c": "nearly-is-aligned"
+      },
+      "w": "w37"
+     },
+     {
+      "t": "Title: from 20 to 110\nPicture: from 20 to 60\nText: from 20 to 50",
+      "g": "l",
+      "e": {
+       "r": "checks-one-edge",
+       "c": "forgets-the-middle",
+       "n": "checks-one-edge"
+      },
+      "w": "w38"
+     },
+     {
+      "t": "Title: from 35 to 95\nPicture: from 35 to 115\nText: from 33 to 103",
+      "g": "n",
+      "e": {
+       "l": "nearly-is-aligned",
+       "r": "nearly-is-aligned",
+       "c": "nearly-is-aligned"
+      },
+      "w": "w39"
+     },
+     {
+      "t": "Title: from 44 to 104\nPicture: from 70 to 100\nText: from 80 to 100",
+      "g": "n",
+      "e": {
+       "l": "nearly-is-aligned",
+       "r": "nearly-is-aligned",
+       "c": "nearly-is-aligned"
+      },
+      "w": "w40"
+     }
+    ]
+   }
+  },
+  {
+   "id": "edge-middle-or-area",
+   "can": "area",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "area",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A play sign: a triangle 60 px wide, flat side on the left, point on the right.",
+      "a": "20 px",
+      "no": {
+       "10 px": "area-is-not-box",
+       "30 px": "area-is-not-box"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A play sign: a triangle 90 px wide, flat side on the left, point on the right.",
+      "a": "30 px",
+      "no": {
+       "45 px": "area-is-not-box",
+       "60 px": "area-is-not-box"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A play sign: a triangle 36 px wide, flat side on the left, point on the right.",
+      "a": "12 px",
+      "no": {
+       "6 px": "area-is-not-box",
+       "3 px": "area-is-not-box"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A play sign: a triangle 48 px wide, flat side on the left, point on the right.",
+      "a": "16 px",
+      "no": {
+       "24 px": "area-is-not-box",
+       "32 px": "area-is-not-box"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A play sign: a triangle 72 px wide, flat side on the left, point on the right.",
+      "a": "24 px",
+      "no": {
+       "12 px": "area-is-not-box",
+       "36 px": "area-is-not-box"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The same kind of triangle, 60 px wide, sits in a circle, centered by its edges. Its center of area is 20 px from the flat side, the middle of its box 30 px.",
+      "a": "10 px",
+      "no": {
+       "20 px": "area-is-not-box",
+       "30 px": "area-is-not-box"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The same kind of triangle, 90 px wide, sits in a circle, centered by its edges. Its center of area is 30 px from the flat side, the middle of its box 45 px.",
+      "a": "15 px",
+      "no": {
+       "7.5 px": "area-is-not-box",
+       "30 px": "area-is-not-box"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The same kind of triangle, 36 px wide, sits in a circle, centered by its edges. Its center of area is 12 px from the flat side, the middle of its box 18 px.",
+      "a": "6 px",
+      "no": {
+       "3 px": "area-is-not-box",
+       "1.5 px": "area-is-not-box"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The same kind of triangle, 48 px wide, sits in a circle, centered by its edges. Its center of area is 16 px from the flat side, the middle of its box 24 px.",
+      "a": "8 px",
+      "no": {
+       "4 px": "area-is-not-box",
+       "16 px": "area-is-not-box"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The same kind of triangle, 72 px wide, sits in a circle, centered by its edges. Its center of area is 24 px from the flat side, the middle of its box 36 px.",
+      "a": "12 px",
+      "no": {
+       "24 px": "area-is-not-box",
+       "36 px": "area-is-not-box"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The same kind of triangle, 24 px wide, sits in a circle, centered by its edges. Its center of area is 8 px from the flat side, the middle of its box 12 px.",
+      "a": "4 px",
+      "no": {
+       "2 px": "area-is-not-box",
+       "1 px": "area-is-not-box"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Someone says: “A circle centered by its edges sits too high in its box.”",
+      "a": "Both centers are the same point.",
+      "no": {
+       "Its center of area lies lower.": "area-is-not-box",
+       "Its center of area lies higher.": "area-is-not-box"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The letter O is drawn 2 percent taller than the letter H.",
+      "a": "so that both look equally tall",
+      "no": {
+       "so that O gets more ink": "area-is-not-box",
+       "so that O sits on a line of its own": "nearly-is-aligned"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Prices in a list: 3.50, 12.00, 140.25.",
+      "a": "the one through the decimal points",
+      "no": {
+       "the one through their first digits": "one-way-for-all",
+       "the one through their middles": "one-way-for-all"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "An invitation has four short lines, all centered. A story of two pages is centered too.",
+      "a": "in the story: each line starts elsewhere",
+      "no": {
+       "in the invitation: its lines are too short": "one-way-for-all",
+       "in both: centered lines are always wrong": "one-way-for-all"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Three left edges: 20, 20 and 22.",
+      "a": "It is a slip.",
+      "no": {
+       "It is a new group.": "nearly-is-aligned",
+       "It is a heading.": "nearly-is-aligned"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Arabic is written from right to left.",
+      "a": "the right one",
+      "no": {
+       "the left one": "one-way-for-all",
+       "neither of them": "one-way-for-all"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A label stands exactly above its box, left edges equal. It is 9 mm from its own box and 3 mm from the box above.",
+      "a": "The label is too near to the other box.",
+      "no": {
+       "The label should be centered.": "one-way-for-all",
+       "Nothing, since the edges are equal.": "line-without-group"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A page has 14 things and 11 different left edges.",
+      "a": "bring the edges down to three or so",
+      "no": {
+       "add a twelfth edge for the title": "one-way-for-all",
+       "center all 14 things on the page": "one-way-for-all"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Text from 20 to 90, photo from 20 to 60. The caption goes under the photo.",
+      "a": "at 20",
+      "no": {
+       "at 40, the middle": "forgets-the-middle",
+       "at 60, the right edge": "checks-one-edge"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two layouts of a card: A has all on one left edge, B is centered. A tester finds the phone number sooner on A.",
+      "a": "A was quicker for this person here.",
+      "no": {
+       "Left is better on all cards.": "one-way-for-all",
+       "Centered cards cannot be read.": "one-way-for-all"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Buttons “Yes” and “No, go back”. Both texts are centered in equal boxes.",
+      "a": "the middle of their boxes",
+      "no": {
+       "the left edge of the words": "checks-one-edge",
+       "the width of the words": "checks-one-edge"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Name and job of a person: 2 mm apart. Phone and e-mail: 2 mm apart. Between the pairs: 2 mm.",
+      "a": "only the gap between the pairs",
+      "no": {
+       "the left edge of the second pair": "line-without-group",
+       "the size of all four lines": "one-way-for-all"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Pictures of 40, 55 and 70 mm width stand in a column.",
+      "a": "at 30",
+      "no": {
+       "at 10": "forgets-the-middle",
+       "at 40": "forgets-the-middle"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "An arrow in a square points up. Lower half: a thin stem. Upper half: a wide tip.",
+      "a": "in the upper half",
+      "no": {
+       "in the lower half": "area-is-not-box",
+       "in both halves alike": "area-is-not-box"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A long poem has line ends that fall where they like, and a straight left edge.",
+      "a": "left-aligned",
+      "no": {
+       "justified": "one-way-for-all",
+       "right-aligned": "one-way-for-all"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“I moved the sign 5 px by eye, and now it looks right to me.”",
+      "a": "show both to others, without saying which",
+      "no": {
+       "measure the box and move it back": "area-is-not-box",
+       "move it another 5 px in the same way": "nearly-is-aligned"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Two columns of a list: words on the left, page numbers far on the right.",
+      "a": "dots or less room between them",
+      "no": {
+       "words set to their right edge": "one-way-for-all",
+       "numbers in a second typeface": "line-without-group"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Left edges: 15, 15, 15, 35, 35.",
+      "a": "these lines belong under the one above",
+      "no": {
+       "these lines were moved by mistake": "nearly-is-aligned",
+       "these lines are the least important": "line-without-group"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Two photos: one from 10 to 50, one from 60 to 100. A title should stand in the middle above both.",
+      "a": "at 55",
+      "no": {
+       "at 50": "forgets-the-middle",
+       "at 60": "forgets-the-middle"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Times in a plan: 9:05, 10:30, 11:15.",
+      "a": "the right edge",
+      "no": {
+       "the left edge": "one-way-for-all",
+       "the middle": "one-way-for-all"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "A sign has one word above another: “OPEN” is 60 mm wide, “today” 30 mm. OPEN begins at 20.",
+      "a": "at 35",
+      "no": {
+       "at 20": "checks-one-edge",
+       "at 50": "forgets-the-middle"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "triangle-in-a-circle",
+   "can": "tri",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "6 centimeters",
+      "b": "3 centimeters",
+      "a": "2 centimeters",
+      "m": "1 centimeter"
+     },
+     {
+      "w": "9 centimeters",
+      "b": "4.5 centimeters",
+      "a": "3 centimeters",
+      "m": "1.5 centimeters"
+     },
+     {
+      "w": "4.5 centimeters",
+      "b": "2.25 centimeters",
+      "a": "1.5 centimeters",
+      "m": "0.75 centimeter"
+     }
+    ]
+   },
+   "materials": "thick paper, ruler, pencil, scissors, a cup or bowl to trace",
+   "setup": "triangle: {w} from flat side to point",
+   "ask": "cut out the triangle; two equal long sides, one flat side | trace a circle that is clearly larger; cut it out and fold it twice to find its middle | lay the triangle with the middle of its length ({b}) on the mark; does it look centered? | slide it until it looks centered to you; mark where the flat side is now | measure how far you went | the center of area lies {a} from the flat side; to bring it to the mark you go {m} | which of the three places looks best to a partner who does not know the numbers?",
+   "watch": [
+    {
+     "see": "you moved it away from the point",
+     "means": "then even more of it lies on one side",
+     "next": "check which side is full and which is empty"
+    },
+    {
+     "see": "your place lies between the two calculated ones",
+     "means": "eyes do not follow either sum exactly",
+     "next": "write the place down as a result"
+    },
+    {
+     "see": "it looked right at once",
+     "means": "the circle may be much too large to show it",
+     "next": "try a circle that nearly touches the corners"
+    }
+   ],
+   "safety": "scissors: cut at a table, away from your fingers"
+  },
+  {
+   "id": "three-lines-only",
+   "can": "three",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "name, job, street, town, phone, web address"
+     },
+     {
+      "c": "title of a play, author, day, time, place, price"
+     },
+     {
+      "c": "plant name, where from, water, light, price, shop"
+     }
+    ]
+   },
+   "materials": "paper, slips, ruler, pencil",
+   "setup": "the six lines: {c}",
+   "ask": "write each on a slip and throw them on a sheet; glue nothing | rule not more than three upright lines on the sheet | move every slip so that an edge or its middle meets one of the lines | now the gaps: which belong together? inside a group 3 millimeters, between groups at least 9 | write the left edge of each slip as a number: how many different numbers are there? | break one line on purpose, clearly, and say why",
+   "watch": [
+    {
+     "see": "two numbers differ by 1 or 2",
+     "means": "a near miss",
+     "next": "meet the line or go away at least a finger’s width"
+    },
+    {
+     "see": "all gaps are equal",
+     "means": "the lines are right, but no group shows",
+     "next": "enlarge one gap"
+    },
+    {
+     "see": "everything ended in the middle",
+     "means": "centering is one choice; with six lines it leaves two ragged sides",
+     "next": "try the same with a left edge and compare"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "columns and gutters": "grid-systems-and-layout",
+  "gaps alone": "whitespace-and-breathing-room, gestalt-grouping-proximity",
+  "which side is prettier": "taste, not scored"
+ },
+ "sources": [
+  "plain geometry: the center of area of a triangle; computed by script",
+  "https://en.wikipedia.org/wiki/Overshoot_(typography)",
+  "https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html"
+ ],
+ "lines": {
+  "line": "The numbers are millimeters from the left edge of the page. Which line do all three share?",
+  "line.l": "All begin at the same place.",
+  "line.r": "All end at the same place.",
+  "line.c": "Halfway between the edges is the same for all.",
+  "line.n": "Neither the edges nor the middles agree.",
+  "line.w1": "All three begin at 40. They end at 60, 80, 70.",
+  "line.w2": "The middles are all at 65: add both edges and halve.",
+  "line.w3": "All three begin at 25. They end at 75, 65, 85.",
+  "line.w4": "All three begin at 20. They end at 50, 60, 100.",
+  "line.w5": "Left edges: 40, 40, 43. Right edges: 110, 60, 73. Middles: 75, 50, 58. No row is equal.",
+  "line.w6": "The middles are all at 50: add both edges and halve.",
+  "line.w7": "Left edges: 35, 67, 25. Right edges: 115, 117, 115. Middles: 75, 92, 70. No row is equal.",
+  "line.w8": "All three end at 115. They begin at 55, 95, 35.",
+  "line.w9": "The middles are all at 60: add both edges and halve.",
+  "line.w10": "All three begin at 35. They end at 65, 125, 95.",
+  "line.w11": "All three end at 120. They begin at 70, 100, 60.",
+  "line.w12": "The middles are all at 80: add both edges and halve.",
+  "line.w13": "All three begin at 20. They end at 110, 40, 60.",
+  "line.w14": "All three begin at 25. They end at 55, 65, 105.",
+  "line.w15": "Left edges: 50, 62, 45. Right edges: 90, 82, 95. Middles: 70, 72, 70. No row is equal.",
+  "line.w16": "All three begin at 15. They end at 75, 95, 55.",
+  "line.w17": "All three end at 120. They begin at 50, 70, 90.",
+  "line.w18": "All three begin at 30. They end at 80, 70, 120.",
+  "line.w19": "Left edges: 65, 95, 33. Right edges: 125, 125, 123. Middles: 95, 110, 78. No row is equal.",
+  "line.w20": "The middles are all at 70: add both edges and halve.",
+  "line.w21": "Left edges: 19, 55, 25. Right edges: 99, 95, 95. Middles: 59, 75, 60. No row is equal.",
+  "line.w22": "The middles are all at 85: add both edges and halve.",
+  "line.w23": "All three begin at 15. They end at 85, 95, 75.",
+  "line.w24": "Left edges: 40, 55, 39. Right edges: 100, 85, 109. Middles: 70, 70, 74. No row is equal.",
+  "line.w25": "The middles are all at 80: add both edges and halve.",
+  "line.w26": "The middles are all at 55: add both edges and halve.",
+  "line.w27": "All three end at 115. They begin at 65, 95, 85.",
+  "line.w28": "All three end at 120. They begin at 60, 90, 80.",
+  "line.w29": "All three end at 130. They begin at 70, 80, 90.",
+  "line.w30": "All three end at 95. They begin at 5, 15, 35.",
+  "line.w31": "All three end at 125. They begin at 35, 75, 95.",
+  "line.w32": "The middles are all at 70: add both edges and halve.",
+  "line.w33": "The middles are all at 60: add both edges and halve.",
+  "line.w34": "Left edges: 15, 15, 13. Right edges: 45, 35, 103. Middles: 30, 25, 58. No row is equal.",
+  "line.w35": "All three end at 105. They begin at 45, 55, 75.",
+  "line.w36": "All three end at 120. They begin at 100, 90, 60.",
+  "line.w37": "Left edges: 33, 45, 50. Right edges: 93, 75, 70. Middles: 63, 60, 60. No row is equal.",
+  "line.w38": "All three begin at 20. They end at 110, 60, 50.",
+  "line.w39": "Left edges: 35, 35, 33. Right edges: 95, 115, 103. Middles: 65, 75, 68. No row is equal.",
+  "line.w40": "Left edges: 44, 70, 80. Right edges: 104, 100, 100. Middles: 74, 85, 90. No row is equal.",
+  "area.i1": "How far from the flat side is its center of area?",
+  "area.i1.why": "It lies a third of the way: 60 ÷ 3 = 20. The middle of its box would be at 30.",
+  "area.i2": "How far from the flat side is its center of area?",
+  "area.i2.why": "It lies a third of the way: 90 ÷ 3 = 30. The middle of its box would be at 45.",
+  "area.i3": "How far from the flat side is its center of area?",
+  "area.i3.why": "It lies a third of the way: 36 ÷ 3 = 12. The middle of its box would be at 18.",
+  "area.i4": "How far from the flat side is its center of area?",
+  "area.i4.why": "It lies a third of the way: 48 ÷ 3 = 16. The middle of its box would be at 24.",
+  "area.i5": "How far from the flat side is its center of area?",
+  "area.i5.why": "It lies a third of the way: 72 ÷ 3 = 24. The middle of its box would be at 36.",
+  "area.i6": "How far must it move toward its point, so that the center of area is in the middle?",
+  "area.i6.why": "The two points are 30 − 20 = 10 px apart, a sixth of the width.",
+  "area.i7": "How far must it move toward its point, so that the center of area is in the middle?",
+  "area.i7.why": "The two points are 45 − 30 = 15 px apart, a sixth of the width.",
+  "area.i8": "How far must it move toward its point, so that the center of area is in the middle?",
+  "area.i8.why": "The two points are 18 − 12 = 6 px apart, a sixth of the width.",
+  "area.i9": "How far must it move toward its point, so that the center of area is in the middle?",
+  "area.i9.why": "The two points are 24 − 16 = 8 px apart, a sixth of the width.",
+  "area.i10": "How far must it move toward its point, so that the center of area is in the middle?",
+  "area.i10.why": "The two points are 36 − 24 = 12 px apart, a sixth of the width.",
+  "area.i11": "How far must it move toward its point, so that the center of area is in the middle?",
+  "area.i11.why": "The two points are 12 − 8 = 4 px apart, a sixth of the width.",
+  "area.i12": "What do the numbers say?",
+  "area.i12.why": "A circle is equal in all directions. The trouble with triangles does not touch it.",
+  "area.i13": "Why do designers do this?",
+  "area.i13.why": "Only a small part of the round O reaches the line. Drawn exactly as tall, many see it as smaller.",
+  "area.i14": "Which line helps to compare them?",
+  "area.i14.why": "Then ones stand under ones and tens under tens.",
+  "area.i15": "Where does centering hurt, and why?",
+  "area.i15.why": "The eye has to look for the start of each line. In four lines that costs little, in 60 a lot.",
+  "area.i16": "What will a careful viewer think of the 22?",
+  "area.i16.why": "Two millimeters are too much for equal and too little for a purpose. Set it at 20, or clearly in, at 30.",
+  "area.i17": "Which edge of a paragraph is usually straight there?",
+  "area.i17.why": "Lines begin on the right, and the eye goes back there. “Always left” is a habit of some scripts.",
+  "area.i18": "What is still wrong?",
+  "area.i18.why": "The line is right, the gap is not. Readers join it to the nearer box.",
+  "area.i19": "What is a good first step?",
+  "area.i19.why": "Few lines that many things share make the order visible.",
+  "area.i20": "Where should the caption begin so that it joins the photo?",
+  "area.i20.why": "It then shares the edge of its photo. Being near to it does the rest.",
+  "area.i21": "What may you say?",
+  "area.i21.why": "One tester and one card give a hint. Ask more people, and change who sees which card first.",
+  "area.i22": "What do the two texts share?",
+  "area.i22.why": "Their words begin at different places, but halfway between the edges is equal.",
+  "area.i23": "All share the left edge. What would you change?",
+  "area.i23.why": "The line holds the card together. A larger gap then shows the two groups.",
+  "area.i24": "Lea wants equal middles at 50. Where does the 40 mm picture begin?",
+  "area.i24.why": "Half of 40 is 20, and 50 − 20 = 30. It ends at 70.",
+  "area.i25": "It is centered by its edges. Where is more of its area?",
+  "area.i25.why": "The wide tip holds more area than the stem. Some designers would move it down a little and look again.",
+  "area.i26": "What is this called in typing programs?",
+  "area.i26.why": "The name tells which edge is straight. Justified text is straight on both sides.",
+  "area.i27": "How could you check more than your own eye?",
+  "area.i27.why": "The question is how it looks to people. A fair comparison hides which one you moved.",
+  "area.i28": "Which change helps the eye from word to number?",
+  "area.i28.why": "Rows are lost when the way is long. Nearness or a line of dots leads across.",
+  "area.i29": "What does the step to 35 tell readers, if it is used all through?",
+  "area.i29.why": "A clear step, always used for the same thing, shows parts of a whole.",
+  "area.i30": "Where is the middle of the title?",
+  "area.i30.why": "Both together reach from 10 to 100. Halfway is (10 + 100) ÷ 2 = 55.",
+  "area.i31": "Which edge would you share so that minutes stand under minutes?",
+  "area.i31.why": "9:05 is shorter by one digit. With equal right edges the difference is at the front.",
+  "area.i32": "For equal middles, where must “today” begin?",
+  "area.i32.why": "The middle of OPEN is 20 + 30 = 50. Half of 30 is 15, and 50 − 15 = 35."
+ }
+}

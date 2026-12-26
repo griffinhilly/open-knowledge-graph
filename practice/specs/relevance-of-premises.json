@@ -1,0 +1,918 @@
+{
+ "topic": "relevance-of-premises",
+ "learner": "self",
+ "understand": {
+  "what": "a reason is relevant when it makes the claim more likely or less; true alone is not enough",
+  "test": "test: suppose the reason were false; would the claim be any weaker? if not, the reason has no bearing",
+  "question": "first say what the question is; most reasons beside the point answer another one",
+  "kinds": "often beside the point: something about the person, pity, fear, the crowd, habit, a big name from another field",
+  "depends": "none of these is always beside the point: “he was not there” counts against a witness, and a crowd counts when we ask what suits it",
+  "enough": "relevant is not yet enough: one good reason can be too weak alone",
+  "bridge": "sometimes a link is missing: say the unspoken premise and see if it holds"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells reasons that bear on the claim from others"
+  },
+  "for": {
+   "claim": "explain",
+   "does": "finds the claim on which a fact bears"
+  },
+  "question": {
+   "claim": "produce",
+   "does": "names the question at issue and brings back a talk"
+  },
+  "bridge": {
+   "claim": "transfer",
+   "does": "writes the missing link and tests it"
+  }
+ },
+ "errors": {
+  "does-not-see-the-person": {
+   "looks": "takes a word on the person for a reason",
+   "suggests": "a dislike feels like an argument",
+   "next": "cover the name: what is left about the thing?"
+  },
+  "is-moved": {
+   "looks": "takes feeling, habit or number for a reason",
+   "suggests": "it does move us, and that is no shame",
+   "next": "would it still be so if nobody felt it?"
+  },
+  "trusts-the-name": {
+   "looks": "takes a big name from another field",
+   "suggests": "a name shines",
+   "next": "what is this person’s field?"
+  },
+  "rejects-a-good-one": {
+   "looks": "finds a good reason beside the point",
+   "suggests": "it speaks of a person or a crowd, and such reasons are “not allowed”",
+   "next": "would the claim be weaker without it?"
+  },
+  "follows-another-thought": {
+   "looks": "goes on to something that the fact does not touch",
+   "suggests": "one good thing seems to bring others",
+   "next": "what exactly was counted or seen?"
+  },
+  "judges-people": {
+   "looks": "makes a verdict on somebody out of it",
+   "suggests": "we like to know who is to blame",
+   "next": "is there a word about the person in it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "does-it-bear-on-the-claim",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "bear",
+    "silent": true,
+    "groups": {
+     "pe": "no: it is about the person",
+     "cr": "no: feeling, crowd or habit",
+     "fi": "no: a name from another field",
+     "ye": "yes: it makes the claim stronger"
+    },
+    "items": [
+     {
+      "t": "Claim: The path should be lit. Reason: “Whoever is against it has always been a coward.”",
+      "g": "pe",
+      "e": {
+       "cr": "does-not-see-the-person",
+       "fi": "does-not-see-the-person",
+       "ye": "does-not-see-the-person"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Claim: Ada’s sum is wrong. Reason: “She came late again today.”",
+      "g": "pe",
+      "e": {
+       "cr": "does-not-see-the-person",
+       "fi": "does-not-see-the-person",
+       "ye": "does-not-see-the-person"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Claim: We should not try Omar’s plan. Reason: “He wears odd socks.”",
+      "g": "pe",
+      "e": {
+       "cr": "does-not-see-the-person",
+       "fi": "does-not-see-the-person",
+       "ye": "does-not-see-the-person"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Claim: The book is weak. Reason: “The writer is said to be rude to waiters.”",
+      "g": "pe",
+      "e": {
+       "cr": "does-not-see-the-person",
+       "fi": "does-not-see-the-person",
+       "ye": "does-not-see-the-person"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Claim: Kim’s idea for the fair is bad. Reason: “Kim has only been here for two weeks.”",
+      "g": "pe",
+      "e": {
+       "cr": "does-not-see-the-person",
+       "fi": "does-not-see-the-person",
+       "ye": "does-not-see-the-person"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Claim: The rule on phones is unfair. Reason: “Mr. Lim made it, and nobody likes him.”",
+      "g": "pe",
+      "e": {
+       "cr": "does-not-see-the-person",
+       "fi": "does-not-see-the-person",
+       "ye": "does-not-see-the-person"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Claim: Forget what my uncle says against smoking. Reason: “He smokes himself.”",
+      "g": "pe",
+      "e": {
+       "cr": "does-not-see-the-person",
+       "fi": "does-not-see-the-person",
+       "ye": "does-not-see-the-person"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Claim: The proof has a gap. Reason: “It is by the boy who failed last year.”",
+      "g": "pe",
+      "e": {
+       "cr": "does-not-see-the-person",
+       "fi": "does-not-see-the-person",
+       "ye": "does-not-see-the-person"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Claim: The lake water is free of germs.\nReason: “Everybody in town says so.”",
+      "g": "cr",
+      "e": {
+       "pe": "is-moved",
+       "fi": "is-moved",
+       "ye": "is-moved"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Claim: You should buy this bag. Reason: “Think how sad it looks alone on the shelf.”",
+      "g": "cr",
+      "e": {
+       "pe": "is-moved",
+       "fi": "is-moved",
+       "ye": "is-moved"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Claim: This way to fold the tents is the best.\nReason: “We have always done it so.”",
+      "g": "cr",
+      "e": {
+       "pe": "is-moved",
+       "fi": "is-moved",
+       "ye": "is-moved"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Claim: Tea is healthier than water. Reason: “Millions drink it each morning.”",
+      "g": "cr",
+      "e": {
+       "pe": "is-moved",
+       "fi": "is-moved",
+       "ye": "is-moved"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Claim: My essay deserves a better mark. Reason: “I would be so unhappy otherwise.”",
+      "g": "cr",
+      "e": {
+       "pe": "is-moved",
+       "fi": "is-moved",
+       "ye": "is-moved"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Claim: The new way to count is better.\nReason: “Everyone at my old school used it.”",
+      "g": "cr",
+      "e": {
+       "pe": "is-moved",
+       "fi": "is-moved",
+       "ye": "is-moved"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Claim: This song is the best written one.\nReason: “Everybody is singing it.”",
+      "g": "cr",
+      "e": {
+       "pe": "is-moved",
+       "fi": "is-moved",
+       "ye": "is-moved"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Claim: The cellar is haunted.\nReason: “Just think how awful it would be.”",
+      "g": "cr",
+      "e": {
+       "pe": "is-moved",
+       "fi": "is-moved",
+       "ye": "is-moved"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Claim: This cream helps with dry skin. Reason: “A great tennis player uses it.”",
+      "g": "fi",
+      "e": {
+       "pe": "trusts-the-name",
+       "cr": "trusts-the-name",
+       "ye": "trusts-the-name"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Claim: The bridge will hold. Reason: “A well-known singer trusts it.”",
+      "g": "fi",
+      "e": {
+       "pe": "trusts-the-name",
+       "cr": "trusts-the-name",
+       "ye": "trusts-the-name"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Claim: The poem is from 1650. Reason: “My dentist is sure of it.”",
+      "g": "fi",
+      "e": {
+       "pe": "trusts-the-name",
+       "cr": "trusts-the-name",
+       "ye": "trusts-the-name"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Claim: Whales sleep standing. Reason: “A prize winner in economics says so.”",
+      "g": "fi",
+      "e": {
+       "pe": "trusts-the-name",
+       "cr": "trusts-the-name",
+       "ye": "trusts-the-name"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Claim: This car is the safest. Reason: “The actor from the space film drives it.”",
+      "g": "fi",
+      "e": {
+       "pe": "trusts-the-name",
+       "cr": "trusts-the-name",
+       "ye": "trusts-the-name"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Claim: The law allows it. Reason: “A chess master explained it to me.”",
+      "g": "fi",
+      "e": {
+       "pe": "trusts-the-name",
+       "cr": "trusts-the-name",
+       "ye": "trusts-the-name"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Claim: This diet is good for children. Reason: “A star cook recommends it.”",
+      "g": "fi",
+      "e": {
+       "pe": "trusts-the-name",
+       "cr": "trusts-the-name",
+       "ye": "trusts-the-name"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Claim: The painting is real. Reason: “A famous general saw it at once.”",
+      "g": "fi",
+      "e": {
+       "pe": "trusts-the-name",
+       "cr": "trusts-the-name",
+       "ye": "trusts-the-name"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Claim: The path should be lit. Reason: “Last winter three people fell there in the dark.”",
+      "g": "ye",
+      "e": {
+       "pe": "rejects-a-good-one",
+       "cr": "rejects-a-good-one",
+       "fi": "rejects-a-good-one"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Claim: Do not trust his report of the fight. Reason: “He was not there that day.”",
+      "g": "ye",
+      "e": {
+       "pe": "rejects-a-good-one",
+       "cr": "rejects-a-good-one",
+       "fi": "rejects-a-good-one"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Claim: This cream helps with dry hands. Reason: “In a trial, dry hands got better sooner with it than without.”",
+      "g": "ye",
+      "e": {
+       "pe": "rejects-a-good-one",
+       "cr": "rejects-a-good-one",
+       "fi": "rejects-a-good-one"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Claim: Let us meet at five. Reason: “All eight of us said that five suits them.”",
+      "g": "ye",
+      "e": {
+       "pe": "rejects-a-good-one",
+       "cr": "rejects-a-good-one",
+       "fi": "rejects-a-good-one"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Claim: The bridge needs repair. Reason: “The engineer who checked it found two loose bolts.”",
+      "g": "ye",
+      "e": {
+       "pe": "rejects-a-good-one",
+       "cr": "rejects-a-good-one",
+       "fi": "rejects-a-good-one"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Claim: Do not lend him your bike. Reason: “He gave back the last three broken.”",
+      "g": "ye",
+      "e": {
+       "pe": "rejects-a-good-one",
+       "cr": "rejects-a-good-one",
+       "fi": "rejects-a-good-one"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Claim: We should bring the soup inside. Reason: “It has started to rain.”",
+      "g": "ye",
+      "e": {
+       "pe": "rejects-a-good-one",
+       "cr": "rejects-a-good-one",
+       "fi": "rejects-a-good-one"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Claim: Leave the last cake for Mei. Reason: “She has had none yet, and we have had two each.”",
+      "g": "ye",
+      "e": {
+       "pe": "rejects-a-good-one",
+       "cr": "rejects-a-good-one",
+       "fi": "rejects-a-good-one"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-it-a-reason-for",
+   "can": "for",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "claim",
+    "silent": true,
+    "items": [
+     {
+      "id": "i1",
+      "show": "The new bus is ten minutes faster.",
+      "a": "The new bus saves time",
+      "no": {
+       "The new bus is cheaper": "follows-another-thought",
+       "The driver of the new bus is kind to people": "judges-people"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "This lamp uses half as much power as the old one.",
+      "a": "It costs less to run",
+      "no": {
+       "It gives a finer light": "follows-another-thought",
+       "It was made by people who are honest": "judges-people"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "In the poll, 70 of 100 pupils chose blue.",
+      "a": "Most of the pupils asked like blue best",
+      "no": {
+       "Blue is healthier for the eyes than other colors": "follows-another-thought",
+       "The other 30 have bad taste": "judges-people"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The witness wears strong glasses and had lost them that evening.",
+      "a": "She may have mistaken the face",
+      "no": {
+       "She is telling lies about what she saw": "judges-people",
+       "She did not hear the voice": "follows-another-thought"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The bread was baked at five this morning.",
+      "a": "It is fresh",
+      "no": {
+       "It is the best in town": "follows-another-thought",
+       "The baker is a cheerful person": "judges-people"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Ben sold his bike to the man who praises it.",
+      "a": "Ask others about the bike as well",
+      "no": {
+       "The bike is in worse shape than the man says": "follows-another-thought",
+       "The man cannot ride": "judges-people"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The hall holds 200 people. 260 have signed up.",
+      "a": "We need a larger hall or two evenings",
+      "no": {
+       "It will be the best concert that the town has heard": "follows-another-thought",
+       "The hall was built badly": "follows-another-thought"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The ice is 4 centimeters thick. The town allows walking from 15.",
+      "a": "Nobody may walk on it today",
+      "no": {
+       "This winter is the coldest for many years": "follows-another-thought",
+       "The town does not like skaters": "judges-people"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "This poem has 14 lines and rhymes.",
+      "a": "It may be a sonnet",
+      "no": {
+       "It is a good poem": "follows-another-thought",
+       "The poet was in love": "judges-people"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Two tests of the water found germs.",
+      "a": "Do not drink it for now",
+      "no": {
+       "The town hides something": "judges-people",
+       "The fish from it taste bad": "follows-another-thought"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "She has won the race three years in a row.",
+      "a": "She has a good chance this year",
+      "no": {
+       "She is a fair player and a good loser too": "judges-people",
+       "The others have not trained": "judges-people"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The house has had the same roof for 80 years.",
+      "a": "Have the roof looked at",
+      "no": {
+       "The roof is ugly": "follows-another-thought",
+       "The house is haunted": "follows-another-thought"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "He knows the forest and has led 200 groups through it.",
+      "a": "He is a good choice as a guide",
+      "no": {
+       "His stories are true": "judges-people",
+       "He can repair the car": "follows-another-thought"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The recipe is without nuts and milk.",
+      "a": "It suits Ida, who must avoid nuts",
+      "no": {
+       "It tastes of nothing": "follows-another-thought",
+       "It is quick to make": "follows-another-thought"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The clock on the tower is 5 minutes slow.",
+      "a": "Do not set your watch by it",
+      "no": {
+       "The tower will fall": "follows-another-thought",
+       "Nobody in town is on time": "judges-people"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Both twins say that they broke the cup together.",
+      "a": "Ask both to help pay for it",
+      "no": {
+       "The cup was ugly, and nobody will miss it": "follows-another-thought",
+       "Twins always tell the truth": "judges-people"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The report was written one day after the storm.",
+      "a": "It is close to what happened",
+      "no": {
+       "It is well written": "follows-another-thought",
+       "The storm was the worst of the century": "follows-another-thought"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "This key is made of brass, and the lock is stiff.",
+      "a": "Turn it with care, brass bends easily",
+      "no": {
+       "The key does not fit": "follows-another-thought",
+       "Whoever made the lock did not know the trade": "judges-people"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Four of five members can only come on Fridays.",
+      "a": "Friday is the best day for most",
+      "no": {
+       "Friday is the nicest day": "follows-another-thought",
+       "The fifth member does not care for the club": "judges-people"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The dog has growled each time somebody touched its bowl.",
+      "a": "Leave it alone while it eats",
+      "no": {
+       "It is an evil dog and belongs in a cage": "judges-people",
+       "It does not like the food": "follows-another-thought"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The museum is free on the first Sunday of the month.",
+      "a": "Go on that Sunday if money is short",
+      "no": {
+       "The museum is worth a visit": "follows-another-thought",
+       "It is nearly empty on that day, so one sees more": "follows-another-thought"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "In his letter he writes “tomorrow I sail”. The letter is dated May 3.",
+      "a": "He meant to sail on May 4",
+      "no": {
+       "He arrived safely": "follows-another-thought",
+       "He loved the sea": "judges-people"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "This glue needs a day to dry. The fair is in three hours.",
+      "a": "Take another glue",
+      "no": {
+       "The glue is of poor quality": "follows-another-thought",
+       "Do not go to the fair": "follows-another-thought"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "She has read all twelve books by this writer.",
+      "a": "She can say which one to begin with",
+      "no": {
+       "She writes well herself": "judges-people",
+       "The books are the best that one can read": "follows-another-thought"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The shop took back two of the radios last week.",
+      "a": "Ask what was wrong with them",
+      "no": {
+       "The other radios of this kind are broken too": "follows-another-thought",
+       "The shop is unfriendly": "judges-people"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The tree has stood here longer than the house.",
+      "a": "The house was built beside the tree",
+      "no": {
+       "The tree is more useful": "follows-another-thought",
+       "The builder loved trees": "judges-people"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The medicine helped adults. Nobody has tried it with children.",
+      "a": "We do not know yet what it does for children",
+      "no": {
+       "It helps children too, if one gives them less of it": "follows-another-thought",
+       "It harms children": "follows-another-thought"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The two maps show different coasts, and one is from 1700.",
+      "a": "The coast or the mapping may have changed",
+      "no": {
+       "The old one is a fake that somebody made for money": "judges-people",
+       "The new one was copied": "follows-another-thought"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "He has said sorry and paid for the window.",
+      "a": "He has made good what he could",
+      "no": {
+       "He never broke it": "follows-another-thought",
+       "He will break no more": "judges-people"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The path is short but has 300 steps.",
+      "a": "With a stroller take the other way",
+      "no": {
+       "The view is fine": "follows-another-thought",
+       "The path is closed in winter and after rain": "follows-another-thought"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "back-to-the-question",
+   "can": "question",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "A: “Should our club meet on Fridays?” B: “Friday comes from an old goddess.” A: “I never liked Ben’s plan anyway.” B: “Ben has a new bike.” A: “Two of us have choir on Fridays.”",
+      "q": "on which day can the most of us come?",
+      "g": "only the last one"
+     },
+     {
+      "t": "A: “Is the old tree still safe?” B: “My grandmother kissed there.” A: “It has a crack as wide as a hand.” B: “People who cut trees have no heart.” A: “The tree expert comes on Monday.”",
+      "q": "can the tree fall, and how soon?",
+      "g": "the crack and the expert; the memory counts for another question: is it dear to us?"
+     },
+     {
+      "t": "A: “Shall we buy the cheaper tent?” B: “Last time it leaked.” A: “You always complain.” B: “It weighs 2 kilos more.” A: “All my friends have it.”",
+      "q": "which tent serves us best for the money?",
+      "g": "the leak and the weight"
+     },
+     {
+      "t": "A: “Did the well dry up in 1911?” B: “The mayor then was a bad man.” A: “The church book says: carried water from the river, July 1911.” B: “Wells are romantic.” A: “It rained in 1912.”",
+      "q": "what shows that there was no water in that year?",
+      "g": "the church book"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "a made-up talk: {t}",
+   "ask": "write the question at issue in one sentence, ending in a question mark | give each line a tick, a cross or a “counts for another question”, and say which | compare: the question: {q} what bears on it: {g} | write a kind sentence that brings the talk back without calling anybody silly | think of one more relevant reason for each side | which of the crossed lines would be good in another talk?",
+   "watch": [
+    {
+     "see": "crosses out all feelings",
+     "means": "for “is it dear to us?” they count",
+     "next": "which question does this line answer?"
+    },
+    {
+     "see": "the question has two halves",
+     "means": "then half the lines seem to miss",
+     "next": "write two questions and sort anew"
+    },
+    {
+     "see": "writes “That is irrelevant!”",
+     "means": "it is right and ends the talk",
+     "next": "try: “Good point for later; first: ...”"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-missing-bridge",
+   "can": "bridge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "This path has no lamps.",
+      "c": "So we should take the other one tonight.",
+      "b": "at night we walk more safely with light",
+      "n": "holds, unless we have lamps of our own"
+     },
+     {
+      "r": "She is his sister.",
+      "c": "So look for a second witness.",
+      "b": "people like to protect their family",
+      "n": "holds as a reason for a second look; it does not show that she lies"
+     },
+     {
+      "r": "He writes with many mistakes.",
+      "c": "So his sum is wrong.",
+      "b": "whoever spells badly counts badly",
+      "n": "does not hold; many people do one well and not the other"
+     },
+     {
+      "r": "This bread is from yesterday.",
+      "c": "So we cannot eat it.",
+      "b": "bread from the day before is no longer good",
+      "n": "does not hold; it is a little dry at most"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the reason: {r} | the claim: {c}",
+   "ask": "write the unspoken sentence that must be true so that the reason leads to the claim | choose the mildest one that is enough: “often” instead of “always” | does it hold? look for a case against it | compare: {b}; {n} | change the reason so that it bears on the claim better | write a pair of your own: one with a bridge that holds and one with a bridge that breaks",
+   "watch": [
+    {
+     "see": "the bridge only repeats the claim",
+     "means": "then nothing has been linked",
+     "next": "it must contain something of both"
+    },
+    {
+     "see": "writes a very strong bridge: “all, always”",
+     "means": "that is easy to break and unfair",
+     "next": "what is the mildest one that would do?"
+    },
+    {
+     "see": "a true reason is taken for a good one",
+     "means": "true and relevant are two things",
+     "next": "would the claim be weaker if it were false?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "names of all fallacies": "the lessons on fallacies",
+  "is it enough?": "touched in one line; strong-and-weak-arguments",
+  "live quarrels": "none, on purpose; the page has a politician, taxes, climate and vaccines",
+  "find the error": "the card the-missing-bridge, rows 3 and 4"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/fallacies/ (a word on the person is not always beside the point; authority counts in its field)",
+  "https://plato.stanford.edu/entries/logic-informal/ (relevant, sufficient, acceptable; the weakest premise that is enough)",
+  "4 and 15 centimeters of ice: invented numbers for an invented town",
+  "all else plain reasoning"
+ ],
+ "lines": {
+  "bear": "does the reason bear on the claim?",
+  "bear.pe": "the thing itself is not touched",
+  "bear.cr": "it moves us but does not show it",
+  "bear.fi": "the person is good at something else",
+  "bear.ye": "without it the claim would be weaker",
+  "bear.r1": "It speaks of the other side and not of the path.",
+  "bear.r2": "One can come late and add up well.",
+  "bear.r3": "A plan has no socks.",
+  "bear.r4": "A rude person can write a good book.",
+  "bear.r5": "New people can have good ideas. What is the idea?",
+  "bear.r6": "A rule is fair or not, whoever made it.",
+  "bear.r7": "He does not follow his own advice. It can still be right.",
+  "bear.r8": "A gap can be shown in the proof itself.",
+  "bear.r9": "Many can repeat one mistake. A test of the water would count.",
+  "bear.r10": "It moves the heart and says nothing about the bag.",
+  "bear.r11": "That it was so does not show that it is the best.",
+  "bear.r12": "It shows that they like it, not what it does.",
+  "bear.r13": "The feeling is real. The mark is for the essay.",
+  "bear.r14": "Many can use a poor way. Is it quicker, or more often right?",
+  "bear.r15": "Much sung is not the same as well written.",
+  "bear.r16": "It plays on fear. How awful a thing is does not show that it is there.",
+  "bear.r17": "She knows rackets and balls, not skin.",
+  "bear.r18": "A song is no test of a bridge.",
+  "bear.r19": "Teeth are the dentist’s field, not old poems.",
+  "bear.r20": "The prize is for something else. Ask somebody who studies whales.",
+  "bear.r21": "He plays pilots. He does not test cars.",
+  "bear.r22": "The rules of chess are not the law of the land.",
+  "bear.r23": "To cook well is not to know what a growing body needs.",
+  "bear.r24": "For this one asks people who examine paintings.",
+  "bear.r25": "Light helps against just this.",
+  "bear.r26": "It is about a person, and it counts: he could not see it.",
+  "bear.r27": "That is just what the claim is about.",
+  "bear.r28": "Here the number counts, for it is about what suits them.",
+  "bear.r29": "It is her field, and she has looked.",
+  "bear.r30": "What he did with bikes bears on the next bike.",
+  "bear.r31": "Rain and soup outside: the link is plain.",
+  "bear.r32": "It is about sharing fairly, and this shows who has had how much.",
+  "claim.i1": "for which claim is this a reason?",
+  "claim.i1.why": "Faster is about time. Of money and of the driver we hear nothing.",
+  "claim.i2": "for which claim is this a reason?",
+  "claim.i2.why": "Less power, less cost. How fine the light is stays open.",
+  "claim.i3": "for which claim is this a reason?",
+  "claim.i3.why": "A poll shows what people want, not what does them good.",
+  "claim.i4": "for which claim is this a reason?",
+  "claim.i4.why": "Without glasses one sees badly. One hears just as well.",
+  "claim.i5": "for which claim is this a reason?",
+  "claim.i5.why": "The hour tells of its age.",
+  "claim.i6": "for which claim is this a reason?",
+  "claim.i6.why": "He may want to feel that he chose well. That is a reason to ask on, not a proof.",
+  "claim.i7": "for which claim is this a reason?",
+  "claim.i7.why": "Two numbers show that room is lacking.",
+  "claim.i8": "for which claim is this a reason?",
+  "claim.i8.why": "The two numbers are about whether it holds.",
+  "claim.i9": "for which claim is this a reason?",
+  "claim.i9.why": "Number and rhyme are about the form.",
+  "claim.i10": "for which claim is this a reason?",
+  "claim.i10.why": "Germs are about drinking. Of hiding there is no word.",
+  "claim.i11": "for which claim is this a reason?",
+  "claim.i11.why": "Wins speak for speed, not for fairness.",
+  "claim.i12": "for which claim is this a reason?",
+  "claim.i12.why": "Age is a reason to look.",
+  "claim.i13": "for which claim is this a reason?",
+  "claim.i13.why": "It is about ways in the forest.",
+  "claim.i14": "for which claim is this a reason?",
+  "claim.i14.why": "What is not in it matters to people who must avoid it.",
+  "claim.i15": "for which claim is this a reason?",
+  "claim.i15.why": "It is about the time that it shows.",
+  "claim.i16": "for which claim is this a reason?",
+  "claim.i16.why": "If both did it, both can make it good.",
+  "claim.i17": "for which claim is this a reason?",
+  "claim.i17.why": "The day tells how near it was, not how good.",
+  "claim.i18": "for which claim is this a reason?",
+  "claim.i18.why": "Soft metal and a stiff lock: that is about force.",
+  "claim.i19": "for which claim is this a reason?",
+  "claim.i19.why": "It is about when they can, not about what is nice.",
+  "claim.i20": "for which claim is this a reason?",
+  "claim.i20.why": "It shows what the dog does at the bowl.",
+  "claim.i21": "for which claim is this a reason?",
+  "claim.i21.why": "It tells about the price. It may even be full.",
+  "claim.i22": "for which claim is this a reason?",
+  "claim.i22.why": "We know the plan, not the end.",
+  "claim.i23": "for which claim is this a reason?",
+  "claim.i23.why": "For today it is too slow. It may be excellent.",
+  "claim.i24": "for which claim is this a reason?",
+  "claim.i24.why": "She can compare them, since she knows them all.",
+  "claim.i25": "for which claim is this a reason?",
+  "claim.i25.why": "Two are a reason to ask, not a verdict.",
+  "claim.i26": "for which claim is this a reason?",
+  "claim.i26.why": "It is about which came first.",
+  "claim.i27": "for which claim is this a reason?",
+  "claim.i27.why": "What was not tested stays open, either way.",
+  "claim.i28": "for which claim is this a reason?",
+  "claim.i28.why": "Three hundred years lie between the two.",
+  "claim.i29": "for which claim is this a reason?",
+  "claim.i29.why": "It is about what he did afterward.",
+  "claim.i30": "for which claim is this a reason?",
+  "claim.i30.why": "Steps matter to wheels."
+ }
+}

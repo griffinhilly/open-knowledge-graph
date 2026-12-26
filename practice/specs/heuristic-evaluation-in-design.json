@@ -1,0 +1,829 @@
+{
+ "topic": "heuristic-evaluation-in-design",
+ "learner": "self",
+ "understand": {
+  "what": "heuristic evaluation = a few people check a design against a short list of rules of thumb (heuristics), before or beside tests with users",
+  "whose": "the best-known list is by Jakob Nielsen: ten usability heuristics, first worked out with Rolf Molich in 1990, revised in 1994",
+  "ten": "the ten in plain words: show what is going on; speak the user’s language; give a way back; be consistent; prevent errors; let people recognize, not remember; offer shortcuts to the practiced; leave out what is not needed; say errors plainly and help mend them; offer help that can be found",
+  "how": "each checker looks alone first, notes place, rule and harm; then the lists are joined",
+  "numbers": "Nielsen found that one checker saw on average 35 percent of the known problems, in six projects; he advises three to five checkers",
+  "severity": "severity 0 to 4: no problem, cosmetic, minor, major, catastrophe; it depends on how often, how bad, and whether it comes back",
+  "limit": "a list finds what trained people can foresee; watching real users finds the rest; neither replaces the other; no fault found does not prove that there is none"
+ },
+ "can": {
+  "rule": {
+   "claim": "recognize",
+   "does": "tells which rule of thumb a screen breaks"
+  },
+  "method": {
+   "claim": "explain",
+   "does": "plans a check, joins lists and says what a check cannot show"
+  },
+  "audit": {
+   "claim": "produce",
+   "does": "checks a real or drawn thing against the list"
+  },
+  "note": {
+   "claim": "transfer",
+   "does": "writes a finding that somebody else can use"
+  }
+ },
+ "errors": {
+  "names-another-rule": {
+   "looks": "picks a rule that is not the one broken",
+   "suggests": "several rules sound alike",
+   "next": "what exactly was the user unable to do?"
+  },
+  "trusts-the-list-alone": {
+   "looks": "takes the check for a test with users",
+   "suggests": "the list looks complete",
+   "next": "who has actually used it?"
+  },
+  "joins-too-early": {
+   "looks": "lets the checkers talk before each has looked",
+   "suggests": "talking seems quicker",
+   "next": "what might the second person no longer notice?"
+  },
+  "counts-twice": {
+   "looks": "adds the lists without looking for repeats",
+   "suggests": "the same problem has several finders",
+   "next": "write each problem number once"
+  },
+  "judges-by-looks": {
+   "looks": "goes by taste or by looks",
+   "suggests": "looks are seen first",
+   "next": "what can a user not do?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-rule-is-broken",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "rule",
+    "groups": {
+     "s": "show what is going on",
+     "c": "give a way back or out",
+     "m": "let people recognize, not remember",
+     "p": "prevent errors before they happen"
+    },
+    "items": [
+     {
+      "t": "You press “Send”. The screen looks exactly as before.",
+      "g": "s",
+      "e": {
+       "c": "names-another-rule",
+       "m": "names-another-rule",
+       "p": "names-another-rule"
+      }
+     },
+     {
+      "t": "A file is being copied, and no one can say how far along it is.",
+      "g": "s",
+      "e": {
+       "c": "names-another-rule",
+       "m": "names-another-rule",
+       "p": "names-another-rule"
+      }
+     },
+     {
+      "t": "The washing machine stops. Is it done, or is it soaking?",
+      "g": "s",
+      "e": {
+       "c": "names-another-rule",
+       "m": "names-another-rule",
+       "p": "names-another-rule"
+      }
+     },
+     {
+      "t": "After “Pay” there is silence for eight seconds.",
+      "g": "s",
+      "e": {
+       "c": "names-another-rule",
+       "m": "names-another-rule",
+       "p": "names-another-rule"
+      }
+     },
+     {
+      "t": "The tablet is recording sound, but no light or word says so.",
+      "g": "s",
+      "e": {
+       "c": "names-another-rule",
+       "m": "names-another-rule",
+       "p": "names-another-rule"
+      }
+     },
+     {
+      "t": "Your booking went through. You learn it only by calling.",
+      "g": "s",
+      "e": {
+       "c": "names-another-rule",
+       "m": "names-another-rule",
+       "p": "names-another-rule"
+      }
+     },
+     {
+      "t": "The elevator is on its way, but the button stays dark.",
+      "g": "s",
+      "e": {
+       "c": "names-another-rule",
+       "m": "names-another-rule",
+       "p": "names-another-rule"
+      }
+     },
+     {
+      "t": "In a form of six pages, nothing tells you that you are on page 4.",
+      "g": "s",
+      "e": {
+       "c": "names-another-rule",
+       "m": "names-another-rule",
+       "p": "names-another-rule"
+      }
+     },
+     {
+      "t": "You opened the quiz by accident. The only button is “Next”.",
+      "g": "c",
+      "e": {
+       "s": "names-another-rule",
+       "m": "names-another-rule",
+       "p": "names-another-rule"
+      }
+     },
+     {
+      "t": "A photo is gone for good after one tap, with no bin to look in.",
+      "g": "c",
+      "e": {
+       "s": "names-another-rule",
+       "m": "names-another-rule",
+       "p": "names-another-rule"
+      }
+     },
+     {
+      "t": "The tour of the app has to be watched to its end.",
+      "g": "c",
+      "e": {
+       "s": "names-another-rule",
+       "m": "names-another-rule",
+       "p": "names-another-rule"
+      }
+     },
+     {
+      "t": "A pop-up has no X and no “Close”.",
+      "g": "c",
+      "e": {
+       "s": "names-another-rule",
+       "m": "names-another-rule",
+       "p": "names-another-rule"
+      }
+     },
+     {
+      "t": "You chose level 5 by mistake; to change it, you must reinstall the game.",
+      "g": "c",
+      "e": {
+       "s": "names-another-rule",
+       "m": "names-another-rule",
+       "p": "names-another-rule"
+      }
+     },
+     {
+      "t": "Once the paint tool has filled the page, the old picture cannot be had again.",
+      "g": "c",
+      "e": {
+       "s": "names-another-rule",
+       "m": "names-another-rule",
+       "p": "names-another-rule"
+      }
+     },
+     {
+      "t": "Halfway through the order you want to stop. There is no “Cancel”.",
+      "g": "c",
+      "e": {
+       "s": "names-another-rule",
+       "m": "names-another-rule",
+       "p": "names-another-rule"
+      }
+     },
+     {
+      "t": "The ticket machine lets you go forward only, so a wrong date means starting over.",
+      "g": "c",
+      "e": {
+       "s": "names-another-rule",
+       "m": "names-another-rule",
+       "p": "names-another-rule"
+      }
+     },
+     {
+      "t": "Page 3 asks for the code that stood on page 1.",
+      "g": "m",
+      "e": {
+       "s": "names-another-rule",
+       "c": "names-another-rule",
+       "p": "names-another-rule"
+      }
+     },
+     {
+      "t": "To print, you type a command from memory; there is no menu.",
+      "g": "m",
+      "e": {
+       "s": "names-another-rule",
+       "c": "names-another-rule",
+       "p": "names-another-rule"
+      }
+     },
+     {
+      "t": "The symbols are explained once, on the day you install the app.",
+      "g": "m",
+      "e": {
+       "s": "names-another-rule",
+       "c": "names-another-rule",
+       "p": "names-another-rule"
+      }
+     },
+     {
+      "t": "The recipe says “add as much flour as in step 2” on another card.",
+      "g": "m",
+      "e": {
+       "s": "names-another-rule",
+       "c": "names-another-rule",
+       "p": "names-another-rule"
+      }
+     },
+     {
+      "t": "The search does not show what you looked for a minute ago.",
+      "g": "m",
+      "e": {
+       "s": "names-another-rule",
+       "c": "names-another-rule",
+       "p": "names-another-rule"
+      }
+     },
+     {
+      "t": "The bus app wants the stop number; it offers no list of stops.",
+      "g": "m",
+      "e": {
+       "s": "names-another-rule",
+       "c": "names-another-rule",
+       "p": "names-another-rule"
+      }
+     },
+     {
+      "t": "Colors stand for rooms, and the key hangs in the entrance hall only.",
+      "g": "m",
+      "e": {
+       "s": "names-another-rule",
+       "c": "names-another-rule",
+       "p": "names-another-rule"
+      }
+     },
+     {
+      "t": "To compare two bikes, you must learn the numbers of the first by heart.",
+      "g": "m",
+      "e": {
+       "s": "names-another-rule",
+       "c": "names-another-rule",
+       "p": "names-another-rule"
+      }
+     },
+     {
+      "t": "A date field accepts February 31.",
+      "g": "p",
+      "e": {
+       "s": "names-another-rule",
+       "c": "names-another-rule",
+       "m": "names-another-rule"
+      }
+     },
+     {
+      "t": "“Delete all” sits right beside “Save”, and both look the same.",
+      "g": "p",
+      "e": {
+       "s": "names-another-rule",
+       "c": "names-another-rule",
+       "m": "names-another-rule"
+      }
+     },
+     {
+      "t": "The form takes a phone number with three digits and says nothing.",
+      "g": "p",
+      "e": {
+       "s": "names-another-rule",
+       "c": "names-another-rule",
+       "m": "names-another-rule"
+      }
+     },
+     {
+      "t": "The return trip can be set for a day before the trip out.",
+      "g": "p",
+      "e": {
+       "s": "names-another-rule",
+       "c": "names-another-rule",
+       "m": "names-another-rule"
+      }
+     },
+     {
+      "t": "You can order 1,000 pizzas with one slip of the finger.",
+      "g": "p",
+      "e": {
+       "s": "names-another-rule",
+       "c": "names-another-rule",
+       "m": "names-another-rule"
+      }
+     },
+     {
+      "t": "Two plugs fit the same socket; the wrong one ruins the radio.",
+      "g": "p",
+      "e": {
+       "s": "names-another-rule",
+       "c": "names-another-rule",
+       "m": "names-another-rule"
+      }
+     },
+     {
+      "t": "The egg timer accepts 900 minutes without a question.",
+      "g": "p",
+      "e": {
+       "s": "names-another-rule",
+       "c": "names-another-rule",
+       "m": "names-another-rule"
+      }
+     },
+     {
+      "t": "The app lets you name two files alike, and the older one is overwritten.",
+      "g": "p",
+      "e": {
+       "s": "names-another-rule",
+       "c": "names-another-rule",
+       "m": "names-another-rule"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "plan-join-and-judge",
+   "can": "method",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "method",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Ana noted problems 1, 3, 4.\nBo noted problems 3, 5.\nCy noted problems 1, 6, 7.",
+      "a": "6",
+      "no": {
+       "3": "trusts-the-list-alone",
+       "8": "counts-twice"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Dee noted problems 2, 4, 5, 8.\nEli noted problems 4, 5.\nFay noted problems 1, 5, 8.",
+      "a": "5",
+      "no": {
+       "4": "trusts-the-list-alone",
+       "9": "counts-twice"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Gus noted problems 1, 2, 6.\nHana noted problems 2, 3, 6, 9.\nIra noted problems 2, 7.",
+      "a": "6",
+      "no": {
+       "4": "trusts-the-list-alone",
+       "9": "counts-twice"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Jo noted problems 1, 2, 3, 4, 5.\nKim noted problems 4, 5, 6, 7.",
+      "a": "5",
+      "no": {
+       "2": "counts-twice",
+       "7": "counts-twice"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Dee noted problems 2, 4, 5, 8.\nEli noted problems 4, 5.\nFay noted problems 1, 5, 8.",
+      "a": "All three met it by themselves.",
+      "no": {
+       "Fay must have copied it from the list that Dee made.": "joins-too-early",
+       "It is the worst one of all.": "trusts-the-list-alone"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Three checkers sit at one screen and call out what they see.",
+      "a": "findings that only one of them would have made",
+      "no": {
+       "the time it takes to read the ten rules aloud": "joins-too-early",
+       "nothing, since three people always see more than one": "joins-too-early"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Five checkers have found no broken rule in a new app.",
+      "a": "The list has turned up nothing so far.",
+      "no": {
+       "The app is easy to use.": "trusts-the-list-alone",
+       "Users will have no trouble with it from now on.": "trusts-the-list-alone"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "People in one town read “Closed Monday” as “closed until Monday”.",
+      "a": "people from that town who use the sign",
+      "no": {
+       "a checker with the ten rules": "trusts-the-list-alone",
+       "the person who wrote the sign and put it up": "judges-by-looks"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A checker has looked at a ticket page.",
+      "a": "Page 2: no way to change the date. Rule: a way back.",
+      "no": {
+       "Page 2 is a real mess, and nobody will ever like it.": "judges-by-looks",
+       "The rules are broken in a number of places here.": "trusts-the-list-alone"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "On the last page of a form, “Send” wipes out all that was typed. It happens to every user.",
+      "a": "4: must be mended before anyone uses it",
+      "no": {
+       "1: mend it if there is time left": "judges-by-looks",
+       "0: it is no problem of use": "trusts-the-list-alone"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "One of the forty help pages has a gap that is slightly too wide.",
+      "a": "1: cosmetic only",
+      "no": {
+       "3: major, mend it soon": "judges-by-looks",
+       "4: a catastrophe": "judges-by-looks"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Problem A: a dull gray line on the start page.\nProblem B: half of all users cannot find “Cancel”.",
+      "a": "B, for it stops people",
+      "no": {
+       "A, for it is on the first page": "judges-by-looks",
+       "whichever is quicker to mend": "judges-by-looks"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“Do people learn to avoid it after the first time, or are they caught again and again?”",
+      "a": "whether it lasts",
+      "no": {
+       "how often it occurs": "names-another-rule",
+       "how hard it is to get past": "names-another-rule"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Nielsen compared checkers in six projects. On average, one checker found 35 percent of the known problems.",
+      "a": "Every checker finds exactly 35 percent.",
+      "no": {
+       "One checker alone misses a good deal.": "trusts-the-list-alone",
+       "Several checkers are better than one.": "trusts-the-list-alone"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A drawing on paper of a new app is ready. Testers are hard to find and can come only once, next month.",
+      "a": "check the drawing by the list and mend what turns up",
+      "no": {
+       "wait, for a list is of no use before the test": "trusts-the-list-alone",
+       "let the testers find everything, since that is their job": "trusts-the-list-alone"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Old: “Error 0x80F.”\nNew: “The date is missing. Type it like this: 5 March.”",
+      "a": "say errors plainly and help to mend them",
+      "no": {
+       "offer shortcuts to practiced users": "names-another-rule",
+       "leave out what is not needed": "names-another-rule"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A drawing app lets skilled users press Z for “undo”. The button stays for everybody else.",
+      "a": "offer shortcuts to the practiced",
+      "no": {
+       "prevent errors": "names-another-rule",
+       "show what is going on": "names-another-rule"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A heating panel says: “Set delta-T for circuit 2.” It hangs in a family’s hall.",
+      "a": "speak the user’s language",
+      "no": {
+       "give a way back": "names-another-rule",
+       "offer shortcuts": "names-another-rule"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "On five screens a check mark means “done”. On the sixth it means “choose all”.",
+      "a": "be consistent",
+      "no": {
+       "leave out what is not needed": "names-another-rule",
+       "offer help that can be found": "names-another-rule"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“I don’t like green, so screen 4 breaks a rule.”",
+      "a": "It gives a taste, not a rule.",
+      "no": {
+       "It does not say which screen.": "judges-by-looks",
+       "It should come from five people and not from one.": "trusts-the-list-alone"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "All ten rules were met. Then a woman who uses a screen reader tried the page: each picture was read out as “image, image, image”.",
+      "a": "how the page sounds",
+      "no": {
+       "how the page looks when it is printed": "judges-by-looks",
+       "whether the pictures are beautiful": "judges-by-looks"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Two checkers disagree: one gives a problem a 2, the other a 4.",
+      "a": "each says who is hit and how hard",
+      "no": {
+       "take the 3 and move on": "joins-too-early",
+       "the older checker decides": "joins-too-early"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A game hides a secret door on purpose. Players look for it, and that is the fun.",
+      "a": "no: here searching is the aim",
+      "no": {
+       "yes: everything must be shown": "trusts-the-list-alone",
+       "yes: games need ten rules as well": "trusts-the-list-alone"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“Heuristic” means rule of thumb: helpful in most cases, and quick to use.",
+      "a": "There can be cases where a rule does not fit.",
+      "no": {
+       "They have been proved like rules in geometry.": "trusts-the-list-alone",
+       "They were made by users who voted on them.": "trusts-the-list-alone"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Check by list: 20 possible problems. Test with five users: 6 of the 20 hit somebody, and 4 new ones turned up.",
+      "a": "Each way saw things that the other did not.",
+      "no": {
+       "The list was wrong in 14 cases, for sure.": "trusts-the-list-alone",
+       "The users were careless and missed 14.": "judges-by-looks"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Check by list: 20 possible problems. Test with five users: 6 of the 20 hit somebody, and 4 new ones turned up.",
+      "a": "24",
+      "no": {
+       "26": "counts-twice",
+       "30": "counts-twice"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Mira drew the screens herself and has looked at them for weeks.",
+      "a": "She knows where everything is.",
+      "no": {
+       "She is not allowed to say a word about her own work.": "joins-too-early",
+       "She cannot know any of the ten rules.": "trusts-the-list-alone"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“Rule: prevent errors. Severity: 3.”",
+      "a": "the place, and what goes wrong there",
+      "no": {
+       "the name of whoever made the page, and the date": "judges-by-looks",
+       "a second rule, to make it stronger": "names-another-rule"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A page shows the three steps still to go. Someone wants to delete the line “to make the page prettier”.",
+      "a": "show what is going on",
+      "no": {
+       "speak the user’s language": "names-another-rule",
+       "offer shortcuts": "names-another-rule"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A weather page shows today’s rain. Around it are a horoscope, a quiz and six stickers.",
+      "a": "leave out what is not needed",
+      "no": {
+       "give a way back": "names-another-rule",
+       "say errors plainly": "names-another-rule"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "check-a-screen-of-words",
+   "can": "audit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "[ Book a court ]\nDay (number): [   ]\nCourt code (see entrance hall): [   ]\n[ OK ]  [ Delete my account ]"
+     },
+     {
+      "x": "[ Tea machine ]\nMode: 1  2  3  4\n[ Start ]\n(after Start: the screen goes dark)"
+     },
+     {
+      "x": "[ Lost and found ]\nDescribe the item: [        ]\n“Error 12”\n[ Next ]"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "screen, as a text drawing:\n{x}",
+   "ask": "copy the screen on paper | go through it once for each of these five rules: show what is going on; give a way back; recognize, not remember; prevent errors; say errors plainly | for each problem write three things: place, rule, what happens to the user | give each a number from 0 (none) to 4 (catastrophe) and say why | draw the screen again with the two worst problems mended | with a partner: both check alone first, then lay the lists side by side and count the different problems",
+   "watch": [
+    {
+     "see": "you wrote only that it looks bad",
+     "means": "looks are the first thing one sees",
+     "next": "What can a user not do, or do wrong?"
+    },
+    {
+     "see": "one problem seems to break two rules",
+     "means": "that happens; the rules overlap",
+     "next": "Choose the rule that points to the repair."
+    },
+    {
+     "see": "every problem got a 3 or a 4",
+     "means": "each fault feels large when you have just found it",
+     "next": "Who is hit, how often, and can they get around it?"
+    },
+    {
+     "see": "your partner found other problems",
+     "means": "two pairs of eyes see different things",
+     "next": "Join the lists; count shared ones once."
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "from-grumble-to-finding",
+   "can": "note",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a library machine",
+      "g": "“It swallowed my card and said nothing.”\n“Beige is a sad color.”\n“What on earth is a patron ID?”"
+     },
+     {
+      "x": "a school timetable page",
+      "g": "“I hate round corners.”\n“I must know the class code by heart.”\n“I tapped the wrong week and could not get back.”"
+     },
+     {
+      "x": "a recipe app",
+      "g": "“I tapped once and my list was gone.”\n“It says: value out of range.”\n“Cats would be nicer than dogs.”"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "three grumbles by users of {x}:\n{g}",
+   "ask": "for each grumble ask: what was the person trying to do? what stopped them? | write a finding: place, what goes wrong, which of Nielsen’s rules | one of the three is only a matter of taste: which one, and how can you tell? | write for one finding a repair that costs nothing but words | say what you still do not know, and whom you would watch to find out",
+   "watch": [
+    {
+     "see": "the finding repeats the grumble",
+     "means": "a feeling is easier to write than a place",
+     "next": "Name the screen, the button or the word."
+    },
+    {
+     "see": "you turned the taste into a rule",
+     "means": "it can sound like one",
+     "next": "Would another person fail at the task because of it?"
+    },
+    {
+     "see": "your repair is a whole new machine",
+     "means": "big ideas come easily",
+     "next": "Which three words on the screen would help already?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the test with users itself": "design-iteration-testing-methods",
+  "signs and actions in detail": "affordance-signifiers-usability",
+  "talk about a work in progress": "design-critique-and-feedback"
+ },
+ "sources": [
+  "https://www.nngroup.com/articles/ten-usability-heuristics/",
+  "https://www.nngroup.com/articles/how-to-conduct-a-heuristic-evaluation/theory-heuristic-evaluations/",
+  "https://www.nngroup.com/articles/how-to-rate-the-severity-of-usability-problems/"
+ ],
+ "lines": {
+  "rule": "Which of Nielsen’s rules of thumb is broken here?",
+  "rule.s": "The user cannot tell what the system is doing or whether it has done it.",
+  "rule.c": "The user has made a step and cannot undo it or leave.",
+  "rule.m": "The user has to keep something in mind that the screen could show.",
+  "rule.p": "The design lets people walk into a mistake that it could have headed off.",
+  "method.i1": "How many different problems have they found together?",
+  "method.i1.why": "Each number counts once, however many people noted it.",
+  "method.i2": "How many different problems have they found together?",
+  "method.i2.why": "Write the numbers in one row and cross out repeats.",
+  "method.i3": "How many different problems have they found together?",
+  "method.i3.why": "Problem 2 was noted by all three and counts once.",
+  "method.i4": "How many problems did only one of the two see?",
+  "method.i4.why": "Problems 4 and 5 are on both lists. The other five are on one list only.",
+  "method.i5": "What would you say about problem 5?",
+  "method.i5.why": "Each looked alone. Being seen by all makes it easy to notice; how bad it is, is another question.",
+  "method.i6": "What is lost by this plan?",
+  "method.i6.why": "The first remark steers all eyes. Look alone first, then join the lists.",
+  "method.i7": "What may the team say now?",
+  "method.i7.why": "No fault found is not the same as no fault there. Nobody has watched a user yet.",
+  "method.i8": "Who is most likely to find this?",
+  "method.i8.why": "How words are taken in one place shows when people from there use them.",
+  "method.i9": "Which note can be used best?",
+  "method.i9.why": "It names the place, what is wrong and the rule.",
+  "method.i10": "How severe is it on the scale from 0 to 4?",
+  "method.i10.why": "It hits everyone, costs them everything, and they cannot get around it.",
+  "method.i11": "How severe is it on the scale from 0 to 4?",
+  "method.i11.why": "It can be seen, but it stops nobody from doing anything.",
+  "method.i12": "Which of the two should be mended first?",
+  "method.i12.why": "Severity asks how often it happens and what it costs the user.",
+  "method.i13": "Which of the three questions about severity is this?",
+  "method.i13.why": "Nielsen names three: frequency, impact and persistence. This is persistence.",
+  "method.i14": "Which claim goes too far?",
+  "method.i14.why": "35 is an average. Single people and projects lie above and below it.",
+  "method.i15": "What comes first?",
+  "method.i15.why": "The list works on paper too. Then the testers’ time is not spent on faults that anybody could foresee.",
+  "method.i16": "Which rule does the new version serve?",
+  "method.i16.why": "It names the problem and the next step in words that anybody knows.",
+  "method.i17": "Which rule speaks for this change?",
+  "method.i17.why": "The practiced get faster, and nobody else is disturbed.",
+  "method.i18": "Which rule is broken?",
+  "method.i18.why": "The words belong to the engineer, not to the people who live there.",
+  "method.i19": "Which rule is broken?",
+  "method.i19.why": "One sign has two jobs, so people must guess.",
+  "method.i20": "What is wrong with this finding?",
+  "method.i20.why": "A finding says what a user cannot do or may get wrong, and by which rule.",
+  "method.i21": "What did the checkers’ list not cover?",
+  "method.i21.why": "The ten rules are broad. Access for all needs its own check, and people who use such tools.",
+  "method.i22": "What should they do with this?",
+  "method.i22.why": "The number is only as good as the reasons behind it. One may know a case that the other has not seen.",
+  "method.i23": "Is that a broken rule?",
+  "method.i23.why": "Rules of thumb serve an aim. In a fire exit plan the same hiding would be a grave fault.",
+  "method.i24": "What does the word “heuristic” tell you about the ten rules?",
+  "method.i24.why": "A rule of thumb guides your eye. It does not decide by itself.",
+  "method.i25": "What can you tell from these numbers?",
+  "method.i25.why": "The other 14 may hit someone else later. The 4 new ones no checker had foreseen.",
+  "method.i26": "How many problems are known now?",
+  "method.i26.why": "The 6 are among the 20 already. Only the 4 are new: 20 + 4 = 24.",
+  "method.i27": "Why would you not choose her as the only checker?",
+  "method.i27.why": "What you know by heart you no longer stumble over.",
+  "method.i28": "What would you add to the finding?",
+  "method.i28.why": "Without place and case nobody can find it or mend it.",
+  "method.i29": "Which rule would the change break?",
+  "method.i29.why": "The line tells people where they are. A line that helps is no clutter.",
+  "method.i30": "Which rule asks for this change?",
+  "method.i30.why": "Every extra item competes with the one thing people came for."
+ }
+}

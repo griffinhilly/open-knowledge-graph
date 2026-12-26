@@ -1,0 +1,838 @@
+{
+ "topic": "icon-and-symbol-design",
+ "learner": "self",
+ "understand": {
+  "job": "an icon in a program or on a sign is a small drawing that stands for a thing or an action and must be known at a glance",
+  "three": "it can show the thing (camera), suggest it (shield for safety), or rest on habit alone (three lines for “menu”); the habit ones must be learned",
+  "few": "at a small size thin parts and narrow gaps vanish; keep the parts by which it is known",
+  "set": "icons in a set share line thickness, corners, detail and filled or open style, so that no difference looks like a message; still each must differ clearly from its neighbors",
+  "word": "few icons are known nearly everywhere; Nielsen Norman Group advises a visible word beside each",
+  "test": "show it without the word to people who do not know it, ask what they think it does; the maker is a poor judge",
+  "access": "a name in the program for screen readers; size and contrast; never color alone; left and right may swap in right-to-left languages"
+ },
+ "can": {
+  "fault": {
+   "claim": "recognize",
+   "does": "names what is wrong with an icon"
+  },
+  "decide": {
+   "claim": "explain",
+   "does": "decides with numbers, small text pictures and test notes"
+  },
+  "set": {
+   "claim": "produce",
+   "does": "draws a small set by shared rules and tests it"
+  },
+  "grid": {
+   "claim": "transfer",
+   "does": "reduces a thing to a few squares"
+  }
+ },
+ "errors": {
+  "adds-more-detail": {
+   "looks": "mends an unclear icon with more lines",
+   "suggests": "a good drawing seems to need detail",
+   "next": "what is left at the size of a pea?"
+  },
+  "trusts-own-eye": {
+   "looks": "thinks that others see what the maker sees",
+   "suggests": "the maker knows the answer",
+   "next": "who has seen it without the word?"
+  },
+  "mixes-up-two-faults": {
+   "looks": "takes one fault for another",
+   "suggests": "several can come together",
+   "next": "is it unclear alone, or only beside its neighbor?"
+  },
+  "forgets-the-other-reader": {
+   "looks": "leaves out people who do not see it, or see it otherwise",
+   "suggests": "the picture seems to be enough",
+   "next": "what does the program say aloud?"
+  },
+  "slips-with-the-scale": {
+   "looks": "takes away instead of dividing",
+   "suggests": "smaller sounds like minus",
+   "next": "how many times smaller is it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-wrong-with-it",
+   "can": "fault",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "fault",
+    "groups": {
+     "d": "too much detail for its size",
+     "n": "too much like its neighbor",
+     "s": "does not match the set",
+     "l": "cannot be known without learning it"
+    },
+    "items": [
+     {
+      "t": "A castle with 40 windows, shown as wide as a pencil.",
+      "g": "d",
+      "e": {
+       "n": "mixes-up-two-faults",
+       "s": "mixes-up-two-faults",
+       "l": "mixes-up-two-faults"
+      }
+     },
+     {
+      "t": "At 16 pixels the bicycle turns into a gray cloud.",
+      "g": "d",
+      "e": {
+       "n": "mixes-up-two-faults",
+       "s": "mixes-up-two-faults",
+       "l": "mixes-up-two-faults"
+      }
+     },
+     {
+      "t": "The recipe icon has a pot, a spoon, steam, a cook and a cat.",
+      "g": "d",
+      "e": {
+       "n": "mixes-up-two-faults",
+       "s": "mixes-up-two-faults",
+       "l": "mixes-up-two-faults"
+      }
+     },
+     {
+      "t": "Up close one sees each hair of the brush; in the menu, a smudge.",
+      "g": "d",
+      "e": {
+       "n": "mixes-up-two-faults",
+       "s": "mixes-up-two-faults",
+       "l": "mixes-up-two-faults"
+      }
+     },
+     {
+      "t": "A map with real street names, as large as a fingernail.",
+      "g": "d",
+      "e": {
+       "n": "mixes-up-two-faults",
+       "s": "mixes-up-two-faults",
+       "l": "mixes-up-two-faults"
+      }
+     },
+     {
+      "t": "The gears have 30 teeth each. On a watch they look like coins.",
+      "g": "d",
+      "e": {
+       "n": "mixes-up-two-faults",
+       "s": "mixes-up-two-faults",
+       "l": "mixes-up-two-faults"
+      }
+     },
+     {
+      "t": "A photo of the team was shrunk to make the button “People”.",
+      "g": "d",
+      "e": {
+       "n": "mixes-up-two-faults",
+       "s": "mixes-up-two-faults",
+       "l": "mixes-up-two-faults"
+      }
+     },
+     {
+      "t": "The lace on the wedding cake icon fills in and becomes a black block.",
+      "g": "d",
+      "e": {
+       "n": "mixes-up-two-faults",
+       "s": "mixes-up-two-faults",
+       "l": "mixes-up-two-faults"
+      }
+     },
+     {
+      "t": "“Copy” is two sheets; “Files”, right beside it, is two sheets as well.",
+      "g": "n",
+      "e": {
+       "d": "mixes-up-two-faults",
+       "s": "mixes-up-two-faults",
+       "l": "mixes-up-two-faults"
+      }
+     },
+     {
+      "t": "Clock for “alarm”, clock for “timer”: testers tap the wrong one half the time.",
+      "g": "n",
+      "e": {
+       "d": "mixes-up-two-faults",
+       "s": "mixes-up-two-faults",
+       "l": "mixes-up-two-faults"
+      }
+     },
+     {
+      "t": "“Mail” and “Newsletter” differ by one short line.",
+      "g": "n",
+      "e": {
+       "d": "mixes-up-two-faults",
+       "s": "mixes-up-two-faults",
+       "l": "mixes-up-two-faults"
+      }
+     },
+     {
+      "t": "The pencil and the crayon point the same way and have the same outline.",
+      "g": "n",
+      "e": {
+       "d": "mixes-up-two-faults",
+       "s": "mixes-up-two-faults",
+       "l": "mixes-up-two-faults"
+      }
+     },
+     {
+      "t": "Heart and leaf share one shape; only the stem is longer.",
+      "g": "n",
+      "e": {
+       "d": "mixes-up-two-faults",
+       "s": "mixes-up-two-faults",
+       "l": "mixes-up-two-faults"
+      }
+     },
+     {
+      "t": "Users look for the cup of tea and end up at the soup.",
+      "g": "n",
+      "e": {
+       "d": "mixes-up-two-faults",
+       "s": "mixes-up-two-faults",
+       "l": "mixes-up-two-faults"
+      }
+     },
+     {
+      "t": "Zoom in and zoom out look the same unless you hold the phone close to your eye.",
+      "g": "n",
+      "e": {
+       "d": "mixes-up-two-faults",
+       "s": "mixes-up-two-faults",
+       "l": "mixes-up-two-faults"
+      }
+     },
+     {
+      "t": "A cloud for “weather” stands next to a cloud for “backup”.",
+      "g": "n",
+      "e": {
+       "d": "mixes-up-two-faults",
+       "s": "mixes-up-two-faults",
+       "l": "mixes-up-two-faults"
+      }
+     },
+     {
+      "t": "Seven icons are outlines; “Help” is solid black for no reason.",
+      "g": "s",
+      "e": {
+       "d": "mixes-up-two-faults",
+       "n": "mixes-up-two-faults",
+       "l": "mixes-up-two-faults"
+      }
+     },
+     {
+      "t": "All corners are round, but the camera has sharp ones.",
+      "g": "s",
+      "e": {
+       "d": "mixes-up-two-faults",
+       "n": "mixes-up-two-faults",
+       "l": "mixes-up-two-faults"
+      }
+     },
+     {
+      "t": "One sign is drawn in slanting view, the others flat from the front.",
+      "g": "s",
+      "e": {
+       "d": "mixes-up-two-faults",
+       "n": "mixes-up-two-faults",
+       "l": "mixes-up-two-faults"
+      }
+     },
+     {
+      "t": "The line of the bell is twice as thick as that of the rest.",
+      "g": "s",
+      "e": {
+       "d": "mixes-up-two-faults",
+       "n": "mixes-up-two-faults",
+       "l": "mixes-up-two-faults"
+      }
+     },
+     {
+      "t": "Nine of them fill the square; the tenth is lost in its middle.",
+      "g": "s",
+      "e": {
+       "d": "mixes-up-two-faults",
+       "n": "mixes-up-two-faults",
+       "l": "mixes-up-two-faults"
+      }
+     },
+     {
+      "t": "The new icon has a shadow. No other has.",
+      "g": "s",
+      "e": {
+       "d": "mixes-up-two-faults",
+       "n": "mixes-up-two-faults",
+       "l": "mixes-up-two-faults"
+      }
+     },
+     {
+      "t": "Eleven calm drawings and one laughing tomato with arms.",
+      "g": "s",
+      "e": {
+       "d": "mixes-up-two-faults",
+       "n": "mixes-up-two-faults",
+       "l": "mixes-up-two-faults"
+      }
+     },
+     {
+      "t": "Everything is drawn by hand except for “Print”, which was made with a ruler.",
+      "g": "s",
+      "e": {
+       "d": "mixes-up-two-faults",
+       "n": "mixes-up-two-faults",
+       "l": "mixes-up-two-faults"
+      }
+     },
+     {
+      "t": "A plain square stands for “invite a friend”.",
+      "g": "l",
+      "e": {
+       "d": "mixes-up-two-faults",
+       "n": "mixes-up-two-faults",
+       "s": "mixes-up-two-faults"
+      }
+     },
+     {
+      "t": "Three dots, and nobody new can say what waits behind them.",
+      "g": "l",
+      "e": {
+       "d": "mixes-up-two-faults",
+       "n": "mixes-up-two-faults",
+       "s": "mixes-up-two-faults"
+      }
+     },
+     {
+      "t": "A blue wave means “change the language”.",
+      "g": "l",
+      "e": {
+       "d": "mixes-up-two-faults",
+       "n": "mixes-up-two-faults",
+       "s": "mixes-up-two-faults"
+      }
+     },
+     {
+      "t": "For “save” the app has a drawing of a snail.",
+      "g": "l",
+      "e": {
+       "d": "mixes-up-two-faults",
+       "n": "mixes-up-two-faults",
+       "s": "mixes-up-two-faults"
+      }
+     },
+     {
+      "t": "A triangle with a line under it. It is for “lend”, says the maker.",
+      "g": "l",
+      "e": {
+       "d": "mixes-up-two-faults",
+       "n": "mixes-up-two-faults",
+       "s": "mixes-up-two-faults"
+      }
+     },
+     {
+      "t": "The sign for “quiet hours” is the letter Q lying on its back.",
+      "g": "l",
+      "e": {
+       "d": "mixes-up-two-faults",
+       "n": "mixes-up-two-faults",
+       "s": "mixes-up-two-faults"
+      }
+     },
+     {
+      "t": "Two circles that touch: you are meant to think of “undo”.",
+      "g": "l",
+      "e": {
+       "d": "mixes-up-two-faults",
+       "n": "mixes-up-two-faults",
+       "s": "mixes-up-two-faults"
+      }
+     },
+     {
+      "t": "A zigzag stands for “sort by age”; not one of ten testers came close.",
+      "g": "l",
+      "e": {
+       "d": "mixes-up-two-faults",
+       "n": "mixes-up-two-faults",
+       "s": "mixes-up-two-faults"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "small-size-and-other-eyes",
+   "can": "decide",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "small",
+    "items": [
+     {
+      "id": "i1",
+      "show": "An icon is 48 pixels wide. A gap in it is 2 pixels. It is shown at 16 pixels.",
+      "a": "about two thirds of a pixel",
+      "no": {
+       "minus 30 pixels, so it is gone": "slips-with-the-scale",
+       "2 pixels, for a gap stays a gap": "slips-with-the-scale"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "An icon is 48 pixels wide, its lines are 6 pixels thick. It is shown at 16 pixels.",
+      "a": "2 pixels",
+      "no": {
+       "6 pixels": "slips-with-the-scale",
+       "18 pixels": "slips-with-the-scale"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The icon is drawn 32 pixels wide and used at 16. The line must still be 1 pixel thick then.",
+      "a": "2 pixels",
+      "no": {
+       "1 pixel": "slips-with-the-scale",
+       "17 pixels": "slips-with-the-scale"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "□□■□□\n□□■□□\n■■■■■\n□□■□□\n□□■□□\n\n□□□□□\n□□□□□\n■■■■■\n□□□□□\n□□□□□",
+      "a": "4",
+      "no": {
+       "5": "slips-with-the-scale",
+       "9": "slips-with-the-scale"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "House icon: roof, walls, door, a curtain in each window.",
+      "a": "the curtains",
+      "no": {
+       "the roof": "adds-more-detail",
+       "the walls": "adds-more-detail"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "□□■□□\n□■■■□\n■■■■■\n■□□□■\n■□□□■",
+      "a": "itself: left and right are alike",
+      "no": {
+       "an arrow that points to the left": "mixes-up-two-faults",
+       "a house that lies on its side": "mixes-up-two-faults"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "□□■□□\n□□□■□\n■■■■■\n□□□■□\n□□■□□",
+      "a": "It turns around and points the other way.",
+      "no": {
+       "It stays: left and right are alike.": "forgets-the-other-reader",
+       "It becomes a plus sign.": "mixes-up-two-faults"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Eight people see an icon without its word. Two say “bag”, three say “bucket”, three say “basket”. It is meant to be a basket.",
+      "a": "show the weave or the handle more clearly",
+      "no": {
+       "draw every straw of the basket": "adds-more-detail",
+       "tell the next eight what it is": "trusts-own-eye"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The maker asks: “This is a printer, isn’t it?” Nine of nine say yes.",
+      "a": "hardly anything: the question gave the answer",
+      "no": {
+       "the icon is known by everybody": "trusts-own-eye",
+       "people like printers": "trusts-own-eye"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Without words, 10 people were asked.\nBell: 9 right. Shield: 4 right. Star: 8 right.",
+      "a": "the shield, or give it a word",
+      "no": {
+       "the bell, for one person missed it": "trusts-own-eye",
+       "the star, for stars are too common": "mixes-up-two-faults"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Four of ten testers do not know what the three lines in the corner are for.",
+      "a": "put the word “Menu” beside them",
+      "no": {
+       "use four lines and not three": "adds-more-detail",
+       "make the lines wavy": "adds-more-detail"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "An icon of a bin has no name in the program. The file is called “img_22”.",
+      "a": "perhaps “img 22”, and no hint of a bin",
+      "no": {
+       "“Delete”, as it is a bin": "forgets-the-other-reader",
+       "a sound like a falling lid": "forgets-the-other-reader"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A magnifying glass starts the search.",
+      "a": "“Search”",
+      "no": {
+       "“Magnifying glass, gray, round”": "forgets-the-other-reader",
+       "“Icon”": "forgets-the-other-reader"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“On” is a green dot, “off” is a red dot of the same size.",
+      "a": "some people with color blindness",
+      "no": {
+       "people who read from right to left": "mixes-up-two-faults",
+       "people with small hands": "mixes-up-two-faults"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Five icons of equal rank: four are open outlines, one is a filled shape.",
+      "a": "It is the darkest spot in the row.",
+      "no": {
+       "It is the last one that was drawn.": "mixes-up-two-faults",
+       "It is the most important one.": "trusts-own-eye"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "In a row of open outlines, one icon is filled.",
+      "a": "if it shows where the user is now",
+      "no": {
+       "if the maker likes that icon best": "trusts-own-eye",
+       "if there is a lot of ink left": "mixes-up-two-faults"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A set for a farm app: “cow”, “calf”, “bull”, each as a tiny cow’s head.",
+      "a": "At a small size they look alike.",
+      "no": {
+       "Animals must not be used as signs.": "mixes-up-two-faults",
+       "Three icons are too few for a set.": "adds-more-detail"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Rules: lines 2 pixels thick, round corners, seen from the front.\nIcon 1 fills its square. Icon 2 is half as large.",
+      "a": "how much of the square to fill",
+      "no": {
+       "which color the lines should have": "mixes-up-two-faults",
+       "how many icons there will be": "mixes-up-two-faults"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Set of a house app: lamp, door, power, water tap.",
+      "a": "One cannot see power itself.",
+      "no": {
+       "One needs a very thin pencil.": "adds-more-detail",
+       "It has nothing to do with houses.": "mixes-up-two-faults"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "An hourglass means “please wait”.",
+      "a": "It suggests waiting by a thing that measures time.",
+      "no": {
+       "It shows exactly what the computer is doing just now.": "mixes-up-two-faults",
+       "It has no link with time at all.": "trusts-own-eye"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Icons on a panel in a hospital hall.",
+      "a": "three dots in a circle",
+      "no": {
+       "a drawn telephone": "mixes-up-two-faults",
+       "an arrow to the left": "mixes-up-two-faults"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“Everybody knows the house icon means ‘start page’. My grandmother needs no word.”",
+      "a": "It is a guess: ask her what she thinks it does.",
+      "no": {
+       "It is wrong: no icon is known by anybody.": "trusts-own-eye",
+       "It is true: a house looks like a house.": "trusts-own-eye"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "On Monday six people learn eight icons. Two weeks later they are asked again: two of the icons are forgotten by all.",
+      "a": "which icons do not stay in mind",
+      "no": {
+       "that people should come each week": "trusts-own-eye",
+       "that eight icons are too few": "mixes-up-two-faults"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You may use only three lines.",
+      "a": "an oval, a tail, a dot for the eye",
+      "no": {
+       "three waves of water above each other": "mixes-up-two-faults",
+       "three scales, drawn very exactly": "adds-more-detail"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "An icon is not understood. The team makes it three times as large.",
+      "a": "A sign without a clue stays without a clue.",
+      "no": {
+       "Large icons are against the rules of the web.": "mixes-up-two-faults",
+       "People see small things better.": "slips-with-the-scale"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“Bus” and “train” were mixed up by 7 of 10. Alone, each was known by all.",
+      "a": "They are too close to each other in shape.",
+      "no": {
+       "They are too hard to understand.": "mixes-up-two-faults",
+       "They are not as pretty as they could be.": "trusts-own-eye"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "You want to know whether an icon can be guessed.",
+      "a": "ask “What will happen if you tap this?”",
+      "no": {
+       "ask “Do you like the icon with the drum?”": "trusts-own-eye",
+       "ask “Is it the drum or the violin?”": "trusts-own-eye"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A tool has 12 icons. Tests without words: 9 icons were known by everyone, 3 were not.",
+      "a": "12 are best; at least the 3",
+      "no": {
+       "none, for most were known": "trusts-own-eye",
+       "9, for the icons that were known": "mixes-up-two-faults"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "An apple. “In films, pupils give one to the teacher.”",
+      "a": "Many readers do not know that custom.",
+      "no": {
+       "Apples are too round to be drawn small.": "adds-more-detail",
+       "Teachers may not take any gifts.": "trusts-own-eye"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You turn the drawing of a cactus into an icon. It has 60 spines, two arms, a pot and a flower.",
+      "a": "the outline with the two arms",
+      "no": {
+       "the 60 spines, for a cactus stings": "adds-more-detail",
+       "the flower, for it is the prettiest part": "trusts-own-eye"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "four-icons-one-family",
+   "can": "set",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a garden app",
+      "f": "water, sow, harvest, ask for advice"
+     },
+     {
+      "x": "a swimming pool",
+      "f": "showers, lockers, deep water, lost things"
+     },
+     {
+      "x": "a radio program",
+      "f": "news, music, stories, listen again"
+     },
+     {
+      "x": "a shared kitchen",
+      "f": "wash up, cold storage, hot surface, waste"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "a set for {x}: {f}",
+   "ask": "write the rules of the set first: one thickness of line, round or sharp corners, open or filled, how much of the square is used | draw four squares, each as wide as two fingers, and one icon in each | draw them again as small as a fingernail; take away what runs together | lay the four side by side: which two could be mixed up? change one | write the word that belongs beside each, and the name a screen reader should say | show the small ones without words to a partner, or cover the words and look again tomorrow; ask only: what do you think this does?",
+   "watch": [
+    {
+     "see": "one cannot be guessed",
+     "means": "some jobs cannot be shown; “ask for advice” is one",
+     "next": "Take something linked with it, and keep the word."
+    },
+    {
+     "see": "you explain while your partner guesses",
+     "means": "it is hard to wait",
+     "next": "Say nothing, and write down the first word."
+    },
+    {
+     "see": "the small ones are gray spots",
+     "means": "lines too thin or too many",
+     "next": "Halve the number of lines."
+    },
+    {
+     "see": "they look as if four people had drawn them",
+     "means": "the rules were not kept",
+     "next": "Which rule is broken most often?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "twenty-five-squares",
+   "can": "grid",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a key"
+     },
+     {
+      "x": "a cup"
+     },
+     {
+      "x": "an umbrella"
+     },
+     {
+      "x": "a fish"
+     },
+     {
+      "x": "a chair"
+     }
+    ]
+   },
+   "materials": "squared paper, pencil",
+   "setup": "thing: {x}",
+   "ask": "draw a grid of 5 by 5 squares | fill whole squares only; no half ones, no colors | make the thing so that it can be known; then make it again with three squares fewer | in the second grid, try the same thing from another side or show only one part of it | read your drawing out row by row: # for full, a dot for empty; could someone draw it from your words? | compare: which squares can never be missing?",
+   "watch": [
+    {
+     "see": "nothing can be made out",
+     "means": "25 squares are very few",
+     "next": "Look at the outline only and leave out the inside."
+    },
+    {
+     "see": "it might be two things",
+     "means": "a cup and a bucket have one outline",
+     "next": "Add the one part that only this thing has."
+    },
+    {
+     "see": "taking away three squares did no harm",
+     "means": "then they were ornament",
+     "next": "Try three more."
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the three kinds of sign by Peirce": "visual-semiotics-in-design",
+  "size of things to tap": "affordance-signifiers-usability",
+  "states of a button": "ui-design-fundamentals"
+ },
+ "sources": [
+  "https://www.nngroup.com/articles/icon-usability/",
+  "plain reasoning"
+ ],
+ "lines": {
+  "fault": "What is the main fault of this icon?",
+  "fault.d": "Parts are so fine that they run together when it is small.",
+  "fault.n": "Each is clear alone, but side by side they are taken for each other.",
+  "fault.s": "It breaks the shared style, so it seems to matter more or to come from elsewhere.",
+  "fault.l": "Nothing in it hints at the job; without a word, a newcomer has to guess.",
+  "small.i1": "How wide is the gap on the small one?",
+  "small.i1.why": "16 is a third of 48. A third of 2 is about 0.67, less than one dot on the screen.",
+  "small.i2": "How thick is the line on the small one?",
+  "small.i2.why": "16 is a third of 48, and a third of 6 is 2. That can be seen.",
+  "small.i3": "How thick must the line be on the large drawing?",
+  "small.i3.why": "At half the size each part is halved. So start with twice the thickness.",
+  "small.i4": "How many squares tell these two apart?",
+  "small.i4.why": "The middle row is the same in both. The two squares above and the two below make the difference.",
+  "small.i5": "What would you take away first at a tiny size?",
+  "small.i5.why": "Roof and walls make it a house. The curtains only fill in and turn gray.",
+  "small.i6": "What does this icon become in a mirror?",
+  "small.i6.why": "Each row reads the same from both ends.",
+  "small.i7": "What happens to its meaning in a mirror?",
+  "small.i7.why": "In an app for a language that is read from right to left, “forward” often points to the left. So plan for both.",
+  "small.i8": "What would help most here?",
+  "small.i8.why": "They know that it holds something. One telling part is missing, not forty more lines.",
+  "small.i9": "What does this result tell you?",
+  "small.i9.why": "Ask “What do you think this does?” and wait.",
+  "small.i10": "Which of them would you change?",
+  "small.i10.why": "Six of ten did not know the shield. A visible word may be all it needs.",
+  "small.i11": "What is the simplest repair?",
+  "small.i11.why": "The sign rests on habit. The word brings in those who have not learned it.",
+  "small.i12": "What will a listener hear?",
+  "small.i12.why": "A screen reader cannot guess. Write the name “Delete” into the program.",
+  "small.i13": "What should the hidden name say?",
+  "small.i13.why": "A listener needs the job of the button, not its drawing.",
+  "small.i14": "Who cannot tell these apart?",
+  "small.i14.why": "Give them two shapes as well, such as a filled dot and an empty ring.",
+  "small.i15": "Why does one of them jump out?",
+  "small.i15.why": "A filled shape weighs more to the eye. If nothing is meant by it, draw it like the others.",
+  "small.i16": "When is that a good idea?",
+  "small.i16.why": "Then the difference has a job: “you are here”.",
+  "small.i17": "What is the trouble with the plan?",
+  "small.i17.why": "Use one thing that differs in outline for each, such as the whole calf beside its mother.",
+  "small.i18": "Which rule for a set is missing?",
+  "small.i18.why": "Without it the icons seem near and far. A frame drawn inside the square helps.",
+  "small.i19": "What makes “power” hard to draw?",
+  "small.i19.why": "So the designer takes something linked with it: a bolt or a plug.",
+  "small.i20": "Which way does this icon work?",
+  "small.i20.why": "No sand runs in the computer. The picture only hints at time that passes.",
+  "small.i21": "Which one needs a word most?",
+  "small.i21.why": "Dots show nothing by themselves, and here a wrong guess costs time.",
+  "small.i22": "What is wrong with this claim?",
+  "small.i22.why": "That it is a house is easy. That it means “start page” is a habit of screens.",
+  "small.i23": "What did they learn from the second test?",
+  "small.i23.why": "To be guessed at once and to be remembered later are two tests.",
+  "small.i24": "Which drawing keeps the most of a fish?",
+  "small.i24.why": "Outline and tail make the fish. Scales alone could be roof tiles.",
+  "small.i25": "What speaks against this step?",
+  "small.i25.why": "Size helps when it cannot be seen. It does not help when it cannot be guessed.",
+  "small.i26": "What was the real fault?",
+  "small.i26.why": "Test icons beside their neighbors, not only one at a time.",
+  "small.i27": "Which test is fair?",
+  "small.i27.why": "The others give the answer away or ask for taste.",
+  "small.i28": "How many words does the set need?",
+  "small.i28.why": "The advice is a word beside each. If room is short, the 3 come first, and even then all 12 need a name for listeners.",
+  "small.i29": "Why not use this picture for “message to the teacher”?",
+  "small.i29.why": "What seems clear to you may be a custom of one country or one time.",
+  "small.i30": "What would you keep?",
+  "small.i30.why": "Squint: what you still see is what makes it a cactus."
+ }
+}

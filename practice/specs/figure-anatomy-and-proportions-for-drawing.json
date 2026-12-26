@@ -1,0 +1,854 @@
+{
+ "topic": "figure-anatomy-and-proportions-for-drawing",
+ "learner": "self",
+ "understand": {
+  "units": "the head, top to chin, is the ruler: a drawn adult is about seven and a half heads tall, a classical statue often eight, a young child fewer; an average, not a law",
+  "marks": "guide for a standing adult: the middle of the height lies about where the legs begin; the knees lie about a quarter of the way up; elbows about at the waist; finger tips about at the middle of the thigh; arms stretched out sideways reach about as far as the person is tall",
+  "weight": "weight on one leg: the hip on that side is higher, the other knee is loose, and the pit of the neck stands about over the carrying foot; the shoulder line often tips the other way",
+  "balance": "nobody can lift the foot that carries them without tipping or shifting first",
+  "vary": "arms, legs and trunks differ from person to person, and many people use a wheelchair, a cane or a prosthesis; none is a wrong body; a style may change every measure on purpose"
+ },
+ "can": {
+  "weight": {
+   "claim": "explain",
+   "does": "tells from words which leg carries a standing figure"
+  },
+  "reach": {
+   "claim": "transfer",
+   "does": "uses the head as a ruler and finds the measure that does not fit"
+  },
+  "strip": {
+   "claim": "produce",
+   "does": "builds a standing figure from marks on a strip"
+  },
+  "shift": {
+   "claim": "produce",
+   "does": "shifts the weight of a paper figure and lets hips and shoulders answer"
+  }
+ },
+ "errors": {
+  "mixes-the-sides": {
+   "looks": "names the wrong leg",
+   "suggests": "may mix up the person’s own side with the side on the paper",
+   "next": "say first: do I see them from the front or from behind?"
+  },
+  "thinks-weight-is-always-shared": {
+   "looks": "says that both legs carry the same",
+   "suggests": "may expect every figure to stand like a post",
+   "next": "ask: which foot could be lifted at once?"
+  },
+  "counts-wrong": {
+   "looks": "the number does not fit the guide",
+   "suggests": "may have used another guide or halved once too often",
+   "next": "write the guide beside the number, then work it out"
+  },
+  "takes-the-guide-for-a-law": {
+   "looks": "mends a person to fit the guide",
+   "suggests": "may think that an average is a rule",
+   "next": "measure the picture; the picture wins"
+  },
+  "looks-at-the-surface": {
+   "looks": "blames clothes, faces or shading",
+   "suggests": "may not have checked the big lengths",
+   "next": "cover the details and compare lengths first"
+  },
+  "expects-one-carrying-leg": {
+   "looks": "may be looking for one carrying leg although nothing has tipped",
+   "suggests": "You may be looking for one carrying leg although nothing has tipped",
+   "next": "Ask: is the belt level, and does the head stand over the gap?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-leg-carries",
+   "can": "weight",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "carry",
+    "groups": {
+     "l": "mostly the left leg",
+     "r": "mostly the right leg",
+     "b": "the two legs alike"
+    },
+    "items": [
+     {
+      "t": "The right foot dangles in the air.",
+      "g": "l",
+      "e": {
+       "r": "mixes-the-sides",
+       "b": "thinks-weight-is-always-shared"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The belt slopes down toward the right side, and the right knee is bent.",
+      "g": "l",
+      "e": {
+       "r": "mixes-the-sides",
+       "b": "thinks-weight-is-always-shared"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The person faces us. The foot on our right stands straight under the head.",
+      "g": "l",
+      "e": {
+       "r": "mixes-the-sides",
+       "b": "thinks-weight-is-always-shared"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "One foot swings back to kick a ball. It is the right one.",
+      "g": "l",
+      "e": {
+       "r": "mixes-the-sides",
+       "b": "thinks-weight-is-always-shared"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A string from the pit of the neck ends at the left heel. The other foot rests on its toes.",
+      "g": "l",
+      "e": {
+       "r": "mixes-the-sides",
+       "b": "thinks-weight-is-always-shared"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The person faces us. The leg on our left is bent, and only its toes touch.",
+      "g": "l",
+      "e": {
+       "r": "mixes-the-sides",
+       "b": "thinks-weight-is-always-shared"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "We see the back. The leg on our left is a straight post under the head, the other one hangs loose.",
+      "g": "l",
+      "e": {
+       "r": "mixes-the-sides",
+       "b": "thinks-weight-is-always-shared"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The left hip juts out to the side, and the right knee sags forward.",
+      "g": "l",
+      "e": {
+       "r": "mixes-the-sides",
+       "b": "thinks-weight-is-always-shared"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The right foot rests on a low step, light as a feather.",
+      "g": "l",
+      "e": {
+       "r": "mixes-the-sides",
+       "b": "thinks-weight-is-always-shared"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The right foot could be lifted at once, and nothing would tip.",
+      "g": "l",
+      "e": {
+       "r": "mixes-the-sides",
+       "b": "thinks-weight-is-always-shared"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Like a stork: the left foot is drawn up against the calf.",
+      "g": "r",
+      "e": {
+       "l": "mixes-the-sides",
+       "b": "thinks-weight-is-always-shared"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The belt slopes down toward the left side, where the knee is loose.",
+      "g": "r",
+      "e": {
+       "l": "mixes-the-sides",
+       "b": "thinks-weight-is-always-shared"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The person faces us. Straight under the head stands the foot on our left.",
+      "g": "r",
+      "e": {
+       "l": "mixes-the-sides",
+       "b": "thinks-weight-is-always-shared"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "One toe draws a line in the sand. It is a toe of the left foot.",
+      "g": "r",
+      "e": {
+       "l": "mixes-the-sides",
+       "b": "thinks-weight-is-always-shared"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "A string from the pit of the neck ends at the right ankle.",
+      "g": "r",
+      "e": {
+       "l": "mixes-the-sides",
+       "b": "thinks-weight-is-always-shared"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The person faces us. The leg on our right is bent, with the heel off the floor.",
+      "g": "r",
+      "e": {
+       "l": "mixes-the-sides",
+       "b": "thinks-weight-is-always-shared"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "We see the back. The leg on our left is bent, with the heel up.",
+      "g": "r",
+      "e": {
+       "l": "mixes-the-sides",
+       "b": "thinks-weight-is-always-shared"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The right hip sits higher than the left and juts out.",
+      "g": "r",
+      "e": {
+       "l": "mixes-the-sides",
+       "b": "thinks-weight-is-always-shared"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The left foot rests on a ball and does not press it flat.",
+      "g": "r",
+      "e": {
+       "l": "mixes-the-sides",
+       "b": "thinks-weight-is-always-shared"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Rub out the left foot, and the figure still looks steady.",
+      "g": "r",
+      "e": {
+       "l": "mixes-the-sides",
+       "b": "thinks-weight-is-always-shared"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A string from the pit of the neck ends midway between the heels.",
+      "g": "b",
+      "e": {
+       "l": "expects-one-carrying-leg",
+       "r": "expects-one-carrying-leg"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The belt is level, and the knees are straight, side by side.",
+      "g": "b",
+      "e": {
+       "l": "expects-one-carrying-leg",
+       "r": "expects-one-carrying-leg"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A guard stands with feet apart, like the letter A, head over the middle.",
+      "g": "b",
+      "e": {
+       "l": "expects-one-carrying-leg",
+       "r": "expects-one-carrying-leg"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Two footprints in wet sand, equally deep.",
+      "g": "b",
+      "e": {
+       "l": "expects-one-carrying-leg",
+       "r": "expects-one-carrying-leg"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Neither foot can be lifted until the figure leans over first.",
+      "g": "b",
+      "e": {
+       "l": "expects-one-carrying-leg",
+       "r": "expects-one-carrying-leg"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The person squats with a box held in front of the middle, belt level, heels down.",
+      "g": "b",
+      "e": {
+       "l": "expects-one-carrying-leg",
+       "r": "expects-one-carrying-leg"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "We see the back. Shoulders and belt are level, and the heels press flat.",
+      "g": "b",
+      "e": {
+       "l": "expects-one-carrying-leg",
+       "r": "expects-one-carrying-leg"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Fold the drawing down the middle: the halves match, leg on leg.",
+      "g": "b",
+      "e": {
+       "l": "expects-one-carrying-leg",
+       "r": "expects-one-carrying-leg"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A goalkeeper waits, knees bent alike, ready to jump to the left or to the right.",
+      "g": "b",
+      "e": {
+       "l": "expects-one-carrying-leg",
+       "r": "expects-one-carrying-leg"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The person faces us. The gap between the shoes lies straight under the nose.",
+      "g": "b",
+      "e": {
+       "l": "expects-one-carrying-leg",
+       "r": "expects-one-carrying-leg"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "head-by-head",
+   "can": "reach",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "reach",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A standing adult in your drawing has finger tips that reach the knees.",
+      "a": "the length of the arms",
+      "no": {
+       "the size of the hands": "looks-at-the-surface",
+       "the shading of the sleeves": "looks-at-the-surface"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The elbows of a standing figure lie as high as the armpits.",
+      "a": "The upper arms are too short.",
+      "no": {
+       "The forearms are too thin.": "looks-at-the-surface",
+       "The hands are too low.": "counts-wrong"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "You put the middle of an adult figure at the belly button.",
+      "a": "They get too short.",
+      "no": {
+       "They get too long.": "counts-wrong",
+       "Nothing, that is the middle.": "counts-wrong"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A statue is eight heads tall. The guide says seven and a half.",
+      "a": "chose a smaller head for the height",
+      "no": {
+       "made a mistake of half a head": "takes-the-guide-for-a-law",
+       "copied a very tall child": "counts-wrong"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A comic hero is nine heads tall and has very long legs.",
+      "a": "It is a style, and it may break the guide.",
+      "no": {
+       "It is wrong, for no one has nine heads.": "takes-the-guide-for-a-law",
+       "It is right, for heroes are taller.": "takes-the-guide-for-a-law"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The model’s arms reach a little lower than the guide says. You draw the model standing, in a coat.",
+      "a": "where you see them",
+      "no": {
+       "at the middle of the thigh, as the guide says": "takes-the-guide-for-a-law",
+       "between the two places": "takes-the-guide-for-a-law"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A drawn child and a drawn adult have the same height on paper. The child is about five heads tall, the adult seven and a half.",
+      "a": "the child’s",
+      "no": {
+       "the adult’s": "counts-wrong",
+       "neither, as the height is equal": "counts-wrong"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A person sits upright on a stool. You count heads from the seat to the top.",
+      "a": "how tall the person is when standing",
+      "no": {
+       "how long the back is in heads": "counts-wrong",
+       "where the shoulders are": "looks-at-the-surface"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A figure stands on the left leg only. In your drawing the left foot is far out to the side of the head.",
+      "a": "It is about to tip over.",
+      "no": {
+       "It is in deep thought.": "looks-at-the-surface",
+       "It is very strong.": "looks-at-the-surface"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Weight on the right leg. You drew the right hip lower than the left.",
+      "a": "tip the hip line the other way",
+      "no": {
+       "make the left foot larger": "looks-at-the-surface",
+       "turn the head to the right": "looks-at-the-surface"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "In many statues the hips tip one way and the shoulders the other.",
+      "a": "It keeps the balance on one leg.",
+      "no": {
+       "It makes both legs carry the same.": "thinks-weight-is-always-shared",
+       "It makes the figure taller.": "counts-wrong"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A soldier stands stiff, both feet flat. You tip the hip line strongly.",
+      "a": "the two straight legs",
+      "no": {
+       "the row of buttons": "looks-at-the-surface",
+       "the raised chin": "looks-at-the-surface"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“To draw people you must know the names of all muscles.”",
+      "a": "Lengths and tilts help you first.",
+      "no": {
+       "Yes, all of the more than 600.": "takes-the-guide-for-a-law",
+       "No, a body has no muscles that show.": "looks-at-the-surface"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A person bends the arm and tightens it. The front of the upper arm bulges.",
+      "a": "A muscle gets shorter and thicker.",
+      "no": {
+       "The bone gets thicker in the bend.": "looks-at-the-surface",
+       "The skin is pushed up by the elbow.": "looks-at-the-surface"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A man uses a wheelchair. You draw him with your head ruler.",
+      "a": "use only the parts that you can see",
+      "no": {
+       "leave the chair out so that it fits": "takes-the-guide-for-a-law",
+       "draw him standing in your mind first": "takes-the-guide-for-a-law"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Plan: 1 buttons and hair. 2 height and head marks. 3 hips, knees. 4 arms.",
+      "a": "step 1",
+      "no": {
+       "step 2": "looks-at-the-surface",
+       "step 3": "looks-at-the-surface"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A friend says, “Your figure looks odd.” You do not know why.",
+      "a": "count heads with a paper strip",
+      "no": {
+       "shade the coat more darkly": "looks-at-the-surface",
+       "add a background with a house": "looks-at-the-surface"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You trace a figure and make only the head larger. The rest stays.",
+      "a": "It looks younger.",
+      "no": {
+       "It looks farther away.": "looks-at-the-surface",
+       "It looks older.": "counts-wrong"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Your sheet shall hold a standing adult. The head is 3 cm high.",
+      "a": "22.5 cm",
+      "no": {
+       "18 cm": "counts-wrong",
+       "15 cm": "counts-wrong"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "On a poster the head of a grown-up measures 4 cm from top to chin.",
+      "a": "30 cm",
+      "no": {
+       "24 cm": "counts-wrong",
+       "36 cm": "counts-wrong"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You begin a grown-up with the head: 2 cm, top to chin.",
+      "a": "15 cm",
+      "no": {
+       "12 cm": "counts-wrong",
+       "10 cm": "counts-wrong"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A wall painting: each adult head is 6 cm high.",
+      "a": "45 cm",
+      "no": {
+       "36 cm": "counts-wrong",
+       "54 cm": "counts-wrong"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A drawn adult stands 24 cm tall.",
+      "a": "12 cm",
+      "no": {
+       "8 cm": "counts-wrong",
+       "16 cm": "counts-wrong"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "From the soles to the top of the head it is 18 cm. The figure is an adult and stands straight.",
+      "a": "9 cm",
+      "no": {
+       "12 cm": "counts-wrong",
+       "6 cm": "counts-wrong"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You mark the ground at 0 and the top of the head at 32 cm for an adult.",
+      "a": "16 cm",
+      "no": {
+       "20 cm": "counts-wrong",
+       "22 cm": "counts-wrong"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A drawn adult is 28 cm tall and stands straight.",
+      "a": "7 cm",
+      "no": {
+       "9 cm": "counts-wrong",
+       "14 cm": "counts-wrong"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "On a big sheet an adult stands 40 cm tall.",
+      "a": "10 cm",
+      "no": {
+       "20 cm": "counts-wrong",
+       "13 cm": "counts-wrong"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Your small adult figure measures 16 cm.",
+      "a": "4 cm",
+      "no": {
+       "8 cm": "counts-wrong",
+       "5 cm": "counts-wrong"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A figure 20 cm tall stretches both arms out sideways.",
+      "a": "20 cm",
+      "no": {
+       "15 cm": "counts-wrong",
+       "10 cm": "counts-wrong"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "An adult with arms spread like a scarecrow. The figure is 26 cm tall.",
+      "a": "26 cm",
+      "no": {
+       "13 cm": "counts-wrong",
+       "39 cm": "counts-wrong"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-person-on-a-strip",
+   "can": "strip",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a grown-up, 7 1/2 heads tall; one head is 2 cm, so the strip is 15 cm",
+      "m": "legs begin at 7.5 cm, knees at about 3.75 cm",
+      "p": "arms hanging down"
+     },
+     {
+      "a": "a statue, 8 heads tall; one head is 2 cm, so the strip is 16 cm",
+      "m": "legs begin at 8 cm, knees at about 4 cm",
+      "p": "arms stretched out sideways"
+     },
+     {
+      "a": "a cartoon figure, 4 heads tall; one head is 4 cm, so the strip is 16 cm",
+      "m": "choose the marks yourself and write them down",
+      "p": "one arm up"
+     }
+    ]
+   },
+   "materials": "paper strip, ruler, pencil, paper",
+   "setup": "a made-up figure in everyday clothes: {a}",
+   "ask": "mark the heads on the strip; number them from the ground up | marks for this one, measured from the ground: {m} | lay the strip on the paper and copy the marks | draw head, trunk, legs and arms as simple shapes between the marks; pose: {p} | check alone: do the arms fit the guide or your own plan? hanging finger tips reach about mid-thigh; stretched out they reach about as wide as the figure is tall | clothes last | then change one length on purpose and write what it does",
+   "watch": [
+    {
+     "see": "the legs came out too short",
+     "means": "the middle was put at the belly button",
+     "next": "half the strip: here the legs begin"
+    },
+    {
+     "see": "the arms do not fit any more when they swing up",
+     "means": "the length changed with the pose",
+     "next": "measure shoulder to elbow and elbow to wrist in both poses"
+    },
+    {
+     "see": "your figure is not like the guide, and you wanted that",
+     "means": "then it is a style",
+     "next": "write down which length you changed"
+    },
+    {
+     "see": "the figure looks like nobody you know",
+     "means": "that is right; it is made up",
+     "next": "give it a name"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade | made-up faces and people only; nobody’s real face or body is judged, copied, measured or photographed"
+  },
+  {
+   "id": "two-bars-and-a-foot",
+   "can": "shift",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "the left leg",
+      "f": "left",
+      "o": "right"
+     },
+     {
+      "l": "the right leg",
+      "f": "right",
+      "o": "left"
+     }
+    ]
+   },
+   "materials": "stiff paper, blunt scissors, a thread with a paper clip as a weight, pencil, ruler",
+   "setup": "cut an oval for the head, a long bar for the shoulders, a shorter bar for the hips, four strips for arms and legs; lay them flat like a figure that faces you",
+   "ask": "first: both bars level, both legs straight, head over the gap | now let {l} carry: slide this foot under the head | tip the hip bar: higher on the {f} side of the figure | bend the {o} knee; without the bend that leg is now too long | tip the shoulder bar a little the other way | lay the thread straight down from the pit of the neck: does it end near the carrying foot? | trace the figure and dress it | alone: write one sentence: the hip sinks where ...",
+   "watch": [
+    {
+     "see": "both legs are still straight, and the hip bar is tipped",
+     "means": "one foot now hangs lower than the other",
+     "next": "bend the knee on the lower side"
+    },
+    {
+     "see": "the thread ends between the feet",
+     "means": "the weight is still shared",
+     "next": "slide the whole upper part toward the carrying foot"
+    },
+    {
+     "see": "the wrong side is tipped",
+     "means": "the figure faces you, so its left is on your right",
+     "next": "write L and R on its feet"
+    },
+    {
+     "see": "the shoulders stayed level",
+     "means": "that can be; not everybody stands alike",
+     "next": "look whether the head is still over the foot"
+    }
+   ],
+   "safety": "blunt scissors, sitting down | do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade | the clip is a small part: put it away after"
+  }
+ ],
+ "left_out": {
+  "joints and which way they bend": "figure-anatomy-skeletal-structure",
+  "which spots to use as anchors": "figure-anatomical-landmarks",
+  "hands and feet": "hand-and-foot-proportions",
+  "names of muscles": "only three on the page; no list to learn"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Body_proportions (opened: about seven and a half heads on average, eight in classical figures; the middle of the body lies about where the thighs begin)",
+  "https://en.wikipedia.org/wiki/Contrapposto (opened)",
+  "https://en.wikipedia.org/wiki/Arm_span (opened: arm span is usually very close to height)",
+  "https://scienceinsights.org/how-to-proportion-a-body-for-figure-drawing/ (opened: knees about 2 of 8 heads up, elbows at the waist, finger tips about mid-thigh, legs begin at the middle, arm span about the height)",
+  "https://en.wikipedia.org/wiki/Muscle_contraction (opened: a muscle shortens as it pulls; the biceps bends the elbow)"
+ ],
+ "lines": {
+  "carry": "a standing figure in a drawing. nobody holds it. which leg carries the weight? left and right are the person’s own sides",
+  "carry.l": "the left leg stands under the body, the right one is free",
+  "carry.r": "the right leg stands under the body, the left one is free",
+  "carry.b": "the body stands over the gap between the feet",
+  "carry.w1": "a foot in the air carries nothing",
+  "carry.w2": "the hip sinks on the side of the loose leg",
+  "carry.w3": "facing us, our right is the person’s left",
+  "carry.w4": "the kicking leg is free, so the other one carries",
+  "carry.w5": "the body stands over the left foot",
+  "carry.w6": "facing us, our left is the person’s right, and that leg is loose",
+  "carry.w7": "from behind, our left is the person’s left",
+  "carry.w8": "the hip pushes out over the carrying leg",
+  "carry.w9": "a foot that only rests carries little",
+  "carry.w10": "only the free foot can be lifted at once",
+  "carry.w11": "the drawn-up foot carries nothing",
+  "carry.w12": "the hip sinks on the side of the loose leg",
+  "carry.w13": "facing us, our left is the person’s right",
+  "carry.w14": "the drawing foot must be free to move",
+  "carry.w15": "the body stands over the right foot",
+  "carry.w16": "facing us, our right is the person’s left, and that leg is loose",
+  "carry.w17": "from behind, our left is the person’s left, and that leg is loose",
+  "carry.w18": "the hip is higher over the carrying leg",
+  "carry.w19": "the ball would show the weight",
+  "carry.w20": "a carrying foot could not be left out",
+  "carry.w21": "the body stands over the gap",
+  "carry.w22": "no hip has sunk, so no leg is loose",
+  "carry.w23": "the middle of the A lies between the feet",
+  "carry.w24": "equal weight presses equally deep",
+  "carry.w25": "each foot holds its half",
+  "carry.w26": "the load lies between the feet",
+  "carry.w27": "nothing has tipped to one side",
+  "carry.w28": "equal halves have no loose leg",
+  "carry.w29": "from the middle one can start either way",
+  "carry.w30": "the head stands over the gap",
+  "reach.i1": "What do you check first, if no style is meant?",
+  "reach.i1.why": "By the guide the finger tips reach about the middle of the thigh.",
+  "reach.i2": "What is odd by the guide?",
+  "reach.i2.why": "The elbows lie about at the waist, so the upper arm is as long as from shoulder to waist.",
+  "reach.i3": "What happens to the legs?",
+  "reach.i3.why": "The middle lies lower, about where the legs begin. The belly button is higher.",
+  "reach.i4": "What did the maker do?",
+  "reach.i4.why": "Many classical figures are eight heads tall on purpose.",
+  "reach.i5": "What do you say about it?",
+  "reach.i5.why": "A guide helps to notice the change. It does not forbid it.",
+  "reach.i6": "Where do the hands go?",
+  "reach.i6.why": "The guide is an average. The person in front of you is not.",
+  "reach.i7": "Whose head is drawn larger?",
+  "reach.i7.why": "The same height divided by fewer heads gives larger heads.",
+  "reach.i8": "What can this count not tell you?",
+  "reach.i8.why": "The legs are folded, so a part of the height is missing.",
+  "reach.i9": "What will viewers feel?",
+  "reach.i9.why": "The carrying foot must stand about under the body.",
+  "reach.i10": "What do you mend?",
+  "reach.i10.why": "The hip is higher over the carrying leg.",
+  "reach.i11": "What does that do for the figure?",
+  "reach.i11.why": "The upper body answers the tilt below, so the head stays over the foot.",
+  "reach.i12": "What no longer fits?",
+  "reach.i12.why": "When a hip sinks, that knee must bend. Two straight legs keep the belt level.",
+  "reach.i13": "What do you answer?",
+  "reach.i13.why": "A few big forms show under the skin. The names are no condition.",
+  "reach.i14": "What causes the bulge?",
+  "reach.i14.why": "A muscle pulls by getting shorter, and then it is thicker in the middle.",
+  "reach.i15": "What do you do with the guide for standing adults?",
+  "reach.i15.why": "Trunk and arms can be compared. The seated legs are drawn as they are.",
+  "reach.i16": "Which step belongs at the end?",
+  "reach.i16.why": "Details sit on lengths. If a length changes, the details would have to go.",
+  "reach.i17": "Which check is quickest?",
+  "reach.i17.why": "A strip shows at once which length does not fit your plan.",
+  "reach.i18": "What will most viewers say?",
+  "reach.i18.why": "Children have larger heads for their height, so fewer heads tall reads as younger.",
+  "reach.i19": "How tall is the whole figure by the guide of seven and a half heads?",
+  "reach.i19.why": "3 times seven and a half is 22.5.",
+  "reach.i20": "How tall is the whole figure by the guide of seven and a half heads?",
+  "reach.i20.why": "4 times seven and a half is 30.",
+  "reach.i21": "How tall is the whole figure by the guide of seven and a half heads?",
+  "reach.i21.why": "2 times seven and a half is 15.",
+  "reach.i22": "How tall is the whole figure by the guide of seven and a half heads?",
+  "reach.i22.why": "6 times seven and a half is 45.",
+  "reach.i23": "At which height above the ground do the legs begin, by the guide?",
+  "reach.i23.why": "The middle of the height lies about where the legs begin: half of 24.",
+  "reach.i24": "At which height above the ground do the legs begin, by the guide?",
+  "reach.i24.why": "The middle of the height lies about where the legs begin: half of 18.",
+  "reach.i25": "At which height above the ground do the legs begin, by the guide?",
+  "reach.i25.why": "The middle of the height lies about where the legs begin: half of 32.",
+  "reach.i26": "How high above the ground are the knees, by the guide?",
+  "reach.i26.why": "The knees lie about a quarter of the way up: 28 divided by 4.",
+  "reach.i27": "How high above the ground are the knees, by the guide?",
+  "reach.i27.why": "The knees lie about a quarter of the way up: 40 divided by 4.",
+  "reach.i28": "How high above the ground are the knees, by the guide?",
+  "reach.i28.why": "The knees lie about a quarter of the way up: 16 divided by 4.",
+  "reach.i29": "How far is it from finger tips to finger tips, by the guide?",
+  "reach.i29.why": "Arms stretched out sideways reach about as far as the person is tall.",
+  "reach.i30": "How far is it from finger tips to finger tips, by the guide?",
+  "reach.i30.why": "Arms stretched out sideways reach about as far as the person is tall."
+ }
+}

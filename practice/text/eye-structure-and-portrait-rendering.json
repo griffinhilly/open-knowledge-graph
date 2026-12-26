@@ -1,0 +1,197 @@
+{
+ "title": "The eye: parts and drawing",
+ "intro": "You are learning what the parts of an eye are, which part covers which and how to draw it from large forms to small. Eyes differ, and all these kinds are normal.",
+ "errors": {
+  "mixes-the-parts": {
+   "means": "You may be giving a job to the wrong part.",
+   "next": "Say them from outside in: lid, window, ring, hole."
+  },
+  "draws-a-flat-disk": {
+   "means": "You may be treating the eye as a flat sticker.",
+   "next": "Think of a ball in a hollow, with covers."
+  },
+  "details-first": {
+   "means": "You may be beginning with lashes or iris lines.",
+   "next": "Ask what they hang on."
+  },
+  "forgets-what-covers-what": {
+   "means": "You may be showing a part that lies behind another one.",
+   "next": "Ask what is in front."
+  },
+  "one-eye-for-all": {
+   "means": "You may be mending an eye that only differs from a model eye.",
+   "next": "Draw the eye that is there."
+  },
+  "gets-the-size-wrong": {
+   "means": "Your number may not fit the ball.",
+   "next": "Remember that the iris is about half as wide as the ball."
+  }
+ },
+ "tasks": {
+  "which-part-of-the-eye": {
+   "title": "Which part of the eye",
+   "about": "This checks that you can name a part of the eye from what it does or how it looks."
+  },
+  "mend-the-eye": {
+   "title": "Mend the eye",
+   "about": "This checks that you can find mistakes of order, size and cover in a drawn eye."
+  },
+  "an-eye-in-four-layers": {
+   "title": "An eye in four layers",
+   "materials": "Paper, blunt scissors, pencil, two round lids to draw round, a ruler.",
+   "setup": "Cut four layers. 1: a circle 12 cm wide, the ball. 2: a disk 6 cm wide with a dark dot, the iris and pupil. 3: a sheet with a slit 10 cm long and 5 cm high, pointed at both ends, the lids. 4: a tiny white paper dot, the highlight.",
+   "say": "1. Lay ball, disk, lid sheet and dot on each other.\n2. Move the disk so that the eye looks {g}.\n3. Check: {c}.\n4. Draw what you see, half as large.\n5. Now lay the disk on top of the lid sheet. What looks wrong?\n6. Put it back and draw a second look.\n7. Write the layers from front to back.",
+   "watch": [
+    {
+     "see": "If white shows above the disk:",
+     "means": "That is a wide-open eye.",
+     "next": "Push the lid sheet down until it hides a thin slice of the disk."
+    },
+    {
+     "see": "If the dot moved along with the disk:",
+     "means": "The light belongs to the lamp.",
+     "next": "Put the dot back and move only the disk."
+    },
+    {
+     "see": "If the disk fills the slit:",
+     "means": "The slit is too short, or the disk is too large.",
+     "next": "Make the disk half as wide as the ball."
+    },
+    {
+     "see": "If it looks like a cartoon:",
+     "means": "Flat layers do.",
+     "next": "Shade the ball under the upper lid and at the corners."
+    }
+   ],
+   "safety": "Cut with blunt scissors, sitting down.\nClear the paper bits off the table after.\nNobody touches an eye.\nDo not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade."
+  },
+  "from-hollow-to-lash": {
+   "title": "From hollow to lash",
+   "materials": "Two pencils, one of them soft, or one pencil with light and hard pressure; paper, an eraser.",
+   "setup": "Draw a made-up eye, palm-sized. 1 is white paper, 9 your darkest. Your tones: {i}; {s}.",
+   "say": "1. Sketch lightly and write the numbers beside it. Highlight 1. White of the eye: 2 in the middle, 4 at corners and under the upper lid.\n2. Shade the hollow under the brow and beside the nose.\n3. Draw the ball lightly, then the lids with their rim.\n4. Draw iris and pupil, and leave the highlight free.\n5. Add a few lashes last, from the rim outward.\n6. Through a hole in a sheet, check: is the white darker than bare paper? Is the pupil darkest?\n7. Turn the sheet upside down. Does the ball still look round?",
+   "watch": [
+    {
+     "see": "If the white of the eye is as light as the highlight:",
+     "means": "Then nothing shines.",
+     "next": "Shade the white lightly up to its corners."
+    },
+    {
+     "see": "If the lashes look like a comb:",
+     "means": "They are equally long and straight.",
+     "next": "Rub some out and bend the rest."
+    },
+    {
+     "see": "If iris and pupil run together:",
+     "means": "The tones lie too close.",
+     "next": "Lift the iris a little with the eraser."
+    },
+    {
+     "see": "If the eye looks different from one in a book:",
+     "means": "There are many kinds of eyes.",
+     "next": "Keep it."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade.\nUse made-up faces and people only. Nobody’s real face or body is judged, copied, measured or photographed.\nNever shine a light into eyes."
+  }
+ },
+ "lines": {
+  "part": "Which part of the eye is meant? Tap one. Then tap the check mark.",
+  "part.l": "The lids are the covers, and their rim has a thickness.",
+  "part.w": "The white is the tough coat of the ball.",
+  "part.i": "The iris is the colored ring, the pupil the hole in it.",
+  "part.c": "The clear window is called the cornea.",
+  "part.w1": "The edge is the rim of the lid.",
+  "part.w2": "They grow on the rim, not on the ball.",
+  "part.w3": "Covers lie in front of the ball.",
+  "part.w4": "The upper cover keeps some light off.",
+  "part.w5": "In a blink the cover wipes the ball.",
+  "part.w6": "The fold is in the skin of the cover.",
+  "part.w7": "The upper one does most of the way.",
+  "part.w8": "Then you see only the round form below it.",
+  "part.w9": "Most of the coat is hidden in the head.",
+  "part.w10": "The ball turns away from the light there.",
+  "part.w11": "They are small blood vessels.",
+  "part.w12": "The ring moves away and uncovers it.",
+  "part.w13": "It has shade like the rest of the ball.",
+  "part.w14": "Ring and lids cut it into two corners.",
+  "part.w15": "It is not clear.",
+  "part.w16": "The pane is set into it.",
+  "part.w17": "The ring carries the color.",
+  "part.w18": "The ring pulls back.",
+  "part.w19": "Light goes in here and hardly any comes out.",
+  "part.w20": "The colored ring keeps light out, the opening lets it in.",
+  "part.w21": "They belong to the colored ring.",
+  "part.w22": "About 1 to 2 millimeters when looking ahead.",
+  "part.w23": "A round disk seen at a slant.",
+  "part.w24": "There is water between them.",
+  "part.w25": "It has no color of its own.",
+  "part.w26": "It is more strongly curved than the rest.",
+  "part.w27": "It is smooth, wet and curved.",
+  "part.w28": "That mark is a mirrored light.",
+  "part.w29": "The lens lies right on the tear film.",
+  "part.w30": "It is the first part that light meets.",
+  "part.w31": "Clear and domed.",
+  "part.w32": "It lies in front of them.",
+  "mend.i1": "What makes it calmer? Tap one. Then tap the check mark.",
+  "mend.i1.why": "Looking straight ahead, most eyes have the top of the iris behind the lid.",
+  "mend.i2": "Where do they belong? Tap one. Then tap the check mark.",
+  "mend.i2.why": "Lashes grow along the rim, in front.",
+  "mend.i3": "What is odd? Tap one. Then tap the check mark.",
+  "mend.i3.why": "The spot is a mirrored light on the outer surface, so it lies over everything there.",
+  "mend.i4": "Which plan is better? Tap one. Then tap the check mark.",
+  "mend.i4.why": "Lids lie on the ball, the iris sits between them, and lashes grow on the lids.",
+  "mend.i5": "What was the reason? Tap one. Then tap the check mark.",
+  "mend.i5.why": "From large to small: a small part cannot carry a large one.",
+  "mend.i6": "What would show that the lid is thick? Tap one. Then tap the check mark.",
+  "mend.i6.why": "Between ball and lashes lies the edge of the lid, and it catches light.",
+  "mend.i7": "What do you draw? Tap one. Then tap the check mark.",
+  "mend.i7.why": "It is a normal part of the eye, called the caruncle (KAIR-ung-kul).",
+  "mend.i8": "What do you draw? Tap one. Then tap the check mark.",
+  "mend.i8.why": "Many people have no fold there. Draw what you see.",
+  "mend.i9": "What is missing round it? Tap one. Then tap the check mark.",
+  "mend.i9.why": "The ball sits back in the head. Shade between brow and nose shows the hollow.",
+  "mend.i10": "Which strip of the ball gets a thin shade? Tap one. Then tap the check mark.",
+  "mend.i10.why": "The upper lid stands out in front of the ball and keeps light off.",
+  "mend.i11": "What makes the closed eye round? Tap one. Then tap the check mark.",
+  "mend.i11.why": "The ball is still there. The lid lies over it like a cloth over an orange.",
+  "mend.i12": "What form fits better? Tap one. Then tap the check mark.",
+  "mend.i12.why": "A round disk seen from the side gets narrow from left to right.",
+  "mend.i13": "In which order do the things lie, front to back? Tap one. Then tap the check mark.",
+  "mend.i13.why": "What is in front may cover what lies behind.",
+  "mend.i14": "How do you show both? Tap one. Then tap the check mark.",
+  "mend.i14.why": "Even a dark iris is mostly a little lighter than the hole, above all on the side away from the lamp.",
+  "mend.i15": "What do you shade first to make the ball round? Tap one. Then tap the check mark.",
+  "mend.i15.why": "The corners turn away from you and from the light.",
+  "mend.i16": "What changes in both? Tap one. Then tap the check mark.",
+  "mend.i16.why": "The opening lets in more light. Its form differs in cat and human, but both open.",
+  "mend.i17": "What do you answer? Tap one. Then tap the check mark.",
+  "mend.i17.why": "Lids and corners differ from person to person.",
+  "mend.i18": "Where do the first three go? Tap one. Then tap the check mark.",
+  "mend.i18.why": "If the large forms sit right, the rest can stay simple.",
+  "mend.i19": "Which one is right? Tap one. Then tap the check mark.",
+  "mend.i19.why": "Compare the corners with a level pencil and draw what you see.",
+  "mend.i20": "What does the second drawing show better? Tap one. Then tap the check mark.",
+  "mend.i20.why": "Overlapping lines tell what lies in front.",
+  "mend.i21": "What do you draw? Tap one. Then tap the check mark.",
+  "mend.i21.why": "A portrait shows this person as they are.",
+  "mend.i22": "Why is it lighter there? Tap one. Then tap the check mark.",
+  "mend.i22.why": "Light enters from the lamp’s side and brightens the far side of the iris.",
+  "mend.i23": "What happens to the eye? Tap one. Then tap the check mark.",
+  "mend.i23.why": "Without the mirrored light the surface no longer looks wet.",
+  "mend.i24": "How wide is the iris, by the rule of half? Tap one. Then tap the check mark.",
+  "mend.i24.why": "The iris is about half as wide as the ball: half of 6.",
+  "mend.i25": "How wide is the iris, by the rule of half? Tap one. Then tap the check mark.",
+  "mend.i25.why": "The iris is about half as wide as the ball: half of 10.",
+  "mend.i26": "How wide is the iris, by the rule of half? Tap one. Then tap the check mark.",
+  "mend.i26.why": "The iris is about half as wide as the ball: half of 5.",
+  "mend.i27": "How wide is the ball behind the lids? Tap one. Then tap the check mark.",
+  "mend.i27.why": "The ball is about twice as wide as the iris.",
+  "mend.i28": "How wide is the ball behind the lids? Tap one. Then tap the check mark.",
+  "mend.i28.why": "The ball is about twice as wide as the iris.",
+  "mend.i29": "How many times as large is your drawing? Tap one. Then tap the check mark.",
+  "mend.i29.why": "6 cm are 60 mm, and 60 divided by 12 is 5.",
+  "mend.i30": "How much does it cover in the drawing? Tap one. Then tap the check mark.",
+  "mend.i30.why": "Every length is taken 5 times."
+ }
+}

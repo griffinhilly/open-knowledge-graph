@@ -1,0 +1,265 @@
+{
+ "title": "Two sheets about money",
+ "intro": "You are learning what two money sheets tell. One is about a stretch of time, the other about one day.",
+ "errors": {
+  "whichsheetansw-as-i": {
+   "means": "You may have thought of anything with money in it.",
+   "next": "Does it happen over time, or is it there on one day?"
+  },
+  "whichsheetansw-as-b": {
+   "means": "You may have taken a flow for a thing that is there.",
+   "next": "Could you count it on one evening?"
+  },
+  "whichsheetansw-as-n": {
+   "means": "You may have missed that this is a sum of money on one of the sheets.",
+   "next": "Which line holds it?"
+  },
+  "forgets-what-goes-out": {
+   "means": "You may have left the expenses out.",
+   "next": "Take the expenses off first."
+  },
+  "adds-what-goes-out": {
+   "means": "You may have added the expenses to the net worth.",
+   "next": "What goes out makes less, not more."
+  },
+  "gives-the-difference": {
+   "means": "You may have given what was left over.",
+   "next": "What did the question ask for?"
+  },
+  "takes-all-for-spent": {
+   "means": "You may have taken the whole income for spent.",
+   "next": "Part of it is still there."
+  },
+  "one-thing-only": {
+   "means": "You may have counted only one thing that is owned.",
+   "next": "Add up all that is owned first."
+  },
+  "takes-both-off": {
+   "means": "You may have taken off the debt and the next payment too.",
+   "next": "The payment is a part of the debt, not on top of it."
+  },
+  "gives-the-period-only": {
+   "means": "You may have answered for the period and not for the day.",
+   "next": "Add it to what was there on the first day."
+  },
+  "forgets-the-start": {
+   "means": "You may have missed the first day.",
+   "next": "What was there before the period began?"
+  },
+  "adds-the-debt": {
+   "means": "You may have added the debt to what is owned.",
+   "next": "What is owed comes off."
+  },
+  "forgets-a-debt": {
+   "means": "You may have left a debt out.",
+   "next": "Tick each line as you use it."
+  },
+  "takes-off-the-rest": {
+   "means": "You may have taken off what is left over.",
+   "next": "What is left over is added."
+  },
+  "adds-the-rise": {
+   "means": "You may have added the rise to the income.",
+   "next": "What is left over was not spent."
+  },
+  "payment-for-debt": {
+   "means": "You may have taken one payment for the whole debt.",
+   "next": "The sheet of one day asks what is still owed."
+  },
+  "income-is-wealth": {
+   "means": "You may take a high income for a high net worth.",
+   "next": "What was left over, and what is owed?"
+  },
+  "mixes-up-the-sheets": {
+   "means": "You may have taken one sheet for the other.",
+   "next": "Does the number belong to a stretch of time or to one day?"
+  },
+  "reads-too-much": {
+   "means": "You may have read more into the sheet than it says.",
+   "next": "Which line says so?"
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again. What follows from it?"
+  }
+ },
+ "tasks": {
+  "which-sheet-answers": {
+   "title": "Which sheet answers?",
+   "about": "This checks that you can tell what belongs to a period and what to one day."
+  },
+  "from-one-sheet-to-the-other": {
+   "title": "From sheet to sheet",
+   "about": "This checks that you can use what is left over to link the two sheets."
+  },
+  "what-does-the-sheet-not-say": {
+   "title": "What can you not see?",
+   "about": "This checks that you know what a sheet can tell and what it cannot."
+  },
+  "two-sheets-for-one-life": {
+   "title": "Two sheets for one life",
+   "materials": "Paper and pencil.",
+   "setup": "An invented life:\n{p}",
+   "say": "1. Write “one month” over one half of a page, “one day” over the other.\n2. Put each number where it belongs.\n3. What is left over in the month?\n4. What is owned less owed on the day?\n5. Now this happens:\n{e}\n6. Change only the lines that it touches.\n7. Finish: “The first sheet cannot tell me ...”",
+   "watch": [
+    {
+     "see": "If the loan stands in both halves with its full sum:",
+     "means": "The payment and the debt are two things.",
+     "next": "Put the payment in the month, the debt in the day."
+    },
+    {
+     "see": "If a paid bill stands under owed:",
+     "means": "Once paid it is not owed.",
+     "next": "Move it to the month."
+    },
+    {
+     "see": "If the event changed one half only:",
+     "means": "Many events touch both.",
+     "next": "Ask what moved this month, and what is there tonight."
+    },
+    {
+     "see": "If your last sentence says why something was spent:",
+     "means": "The sheet cannot tell reasons.",
+     "next": "Ask what a stranger could read from the numbers."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home.",
+   "values": {
+    "Mira, 30: pay 2,100, rent 800, food 350, loan payment 100; account 1,500, bicycle 300, loan still owed 1,900": "Mira, 30: pay 2,100, rent 800, food 350, loan payment 100.\nAccount 1,500, bicycle 300, loan still owed 1,900.",
+    "she sells the bicycle for 300": "She sells the bicycle for 300.",
+    "Joon, 45: pay 2,600, rent 950, food 500, bus 90; account 700, piano 1,200, no loan": "Joon, 45: pay 2,600, rent 950, food 500, bus 90.\nAccount 700, piano 1,200, no loan.",
+    "he borrows 500 and buys a used stove worth 500": "He borrows 500 and buys a used stove worth 500.",
+    "Two sisters with one home: pay 3,400, rent 1,200, food 700, loan payment 200; account 2,400, car 4,000, loan still owed 3,000": "Two sisters with one home: pay 3,400, rent 1,200, food 700, loan payment 200.\nAccount 2,400, car 4,000, loan still owed 3,000.",
+    "the car loses 500 in value": "The car loses 500 in value.",
+    "A school band: shows 600, hall 250, strings 80; cash box 400, drum set 900, owed to a parent 150": "A school band: shows 600, hall 250, strings 80.\nCash box 400, drum set 900, owed to a parent 150.",
+    "the band pays the parent back": "The band pays the parent back."
+   }
+  }
+ },
+ "lines": {
+  "whichsheetansw": "An invented household keeps two sheets. Where does this belong? Tap one. Then tap the check mark.",
+  "whichsheetansw.i": "It tells what came in or went out in a stretch of time.",
+  "whichsheetansw.b": "It tells what is owned or owed on that day.",
+  "whichsheetansw.n": "It is no sum that came in, went out, is owned or is owed.",
+  "fromonesheetto.i1": "What is the net worth at the end of the year? Tap one. Then tap the check mark.",
+  "fromonesheetto.i1.why": "2,100 less 1,900 is 200.\n3,400 plus 200 is 3,600.",
+  "fromonesheetto.i2": "How much was spent? Tap one. Then tap the check mark.",
+  "fromonesheetto.i2.why": "1,600 less 1,500 is 100: so much was left over.\n3,500 less 100 is 3,400.",
+  "fromonesheetto.i3": "What is the net worth on that day? Tap one. Then tap the check mark.",
+  "fromonesheetto.i3.why": "2,700 plus 300 is 3,000. 3,000 less 1,800 is 1,200. The payment of 275 belongs to the month.",
+  "fromonesheetto.i4": "Which net worth stands on the next balance sheet? Tap one. Then tap the check mark.",
+  "fromonesheetto.i4.why": "2,200 less 1,400 is 800.\n1,300 plus 800 is 2,100.",
+  "fromonesheetto.i5": "What must the expenses have been? Tap one. Then tap the check mark.",
+  "fromonesheetto.i5.why": "1,200 less 1,000 is 200: so much was left over.\n1,600 less 200 is 1,400.",
+  "fromonesheetto.i6": "What does the balance sheet show as net worth? Tap one. Then tap the check mark.",
+  "fromonesheetto.i6.why": "3,700 plus 300 is 4,000. 4,000 less 1,300 is 2,700. The payment of 175 belongs to the month.",
+  "fromonesheetto.i7": "What does the sheet say when the summer is over? Tap one. Then tap the check mark.",
+  "fromonesheetto.i7.why": "3,500 less 3,300 is 200.\n4,000 plus 200 is 4,200.",
+  "fromonesheetto.i8": "How much went out? Tap one. Then tap the check mark.",
+  "fromonesheetto.i8.why": "4,900 less 4,300 is 600: so much was left over.\n2,100 less 600 is 1,500.",
+  "fromonesheetto.i9": "What is owned less owed on Sunday? Tap one. Then tap the check mark.",
+  "fromonesheetto.i9.why": "3,600 plus 700 is 4,300. 4,300 less 700 is 3,600. The payment of 225 belongs to the month.",
+  "fromonesheetto.i10": "What is the net worth at the end of the year? Tap one. Then tap the check mark.",
+  "fromonesheetto.i10.why": "2,700 less 2,100 is 600.\n5,800 plus 600 is 6,400.",
+  "fromonesheetto.i11": "How much was spent? Tap one. Then tap the check mark.",
+  "fromonesheetto.i11.why": "1,500 less 800 is 700: so much was left over.\n1,700 less 700 is 1,000.",
+  "fromonesheetto.i12": "What is the net worth on that day? Tap one. Then tap the check mark.",
+  "fromonesheetto.i12.why": "2,600 plus 400 is 3,000. 3,000 less 1,200 is 1,800. The payment of 150 belongs to the month.",
+  "fromonesheetto.i13": "Which net worth stands on the next balance sheet? Tap one. Then tap the check mark.",
+  "fromonesheetto.i13.why": "3,400 less 3,100 is 300.\n3,800 plus 300 is 4,100.",
+  "fromonesheetto.i14": "What must the expenses have been? Tap one. Then tap the check mark.",
+  "fromonesheetto.i14.why": "3,600 less 3,400 is 200: so much was left over.\n3,800 less 200 is 3,600.",
+  "fromonesheetto.i15": "What does the balance sheet show as net worth? Tap one. Then tap the check mark.",
+  "fromonesheetto.i15.why": "2,900 plus 800 is 3,700. 3,700 less 1,100 is 2,600. The payment of 225 belongs to the month.",
+  "fromonesheetto.i16": "What does the sheet say when the summer is over? Tap one. Then tap the check mark.",
+  "fromonesheetto.i16.why": "2,000 less 1,300 is 700.\n2,200 plus 700 is 2,900.",
+  "fromonesheetto.i17": "How much went out? Tap one. Then tap the check mark.",
+  "fromonesheetto.i17.why": "4,700 less 4,400 is 300: so much was left over.\n1,800 less 300 is 1,500.",
+  "fromonesheetto.i18": "What is owned less owed on Sunday? Tap one. Then tap the check mark.",
+  "fromonesheetto.i18.why": "2,600 plus 600 is 3,200. 3,200 less 1,300 is 1,900. The payment of 125 belongs to the month.",
+  "fromonesheetto.i19": "What is the net worth at the end of the year? Tap one. Then tap the check mark.",
+  "fromonesheetto.i19.why": "2,700 less 1,900 is 800.\n4,500 plus 800 is 5,300.",
+  "fromonesheetto.i20": "How much was spent? Tap one. Then tap the check mark.",
+  "fromonesheetto.i20.why": "2,300 less 2,200 is 100: so much was left over.\n3,300 less 100 is 3,200.",
+  "fromonesheetto.i21": "What is the net worth on that day? Tap one. Then tap the check mark.",
+  "fromonesheetto.i21.why": "1,400 plus 800 is 2,200. 2,200 less 1,000 is 1,200. The payment of 100 belongs to the month.",
+  "fromonesheetto.i22": "Which net worth stands on the next balance sheet? Tap one. Then tap the check mark.",
+  "fromonesheetto.i22.why": "3,600 less 3,200 is 400.\n5,000 plus 400 is 5,400.",
+  "fromonesheetto.i23": "What must the expenses have been? Tap one. Then tap the check mark.",
+  "fromonesheetto.i23.why": "4,700 less 4,100 is 600: so much was left over.\n3,800 less 600 is 3,200.",
+  "fromonesheetto.i24": "What does the balance sheet show as net worth? Tap one. Then tap the check mark.",
+  "fromonesheetto.i24.why": "3,100 plus 500 is 3,600. 3,600 less 1,500 is 2,100. The payment of 100 belongs to the month.",
+  "fromonesheetto.i25": "What does the sheet say when the summer is over? Tap one. Then tap the check mark.",
+  "fromonesheetto.i25.why": "2,400 less 1,800 is 600.\n5,500 plus 600 is 6,100.",
+  "fromonesheetto.i26": "How much went out? Tap one. Then tap the check mark.",
+  "fromonesheetto.i26.why": "3,900 less 3,600 is 300: so much was left over.\n3,500 less 300 is 3,200.",
+  "fromonesheetto.i27": "What is owned less owed on Sunday? Tap one. Then tap the check mark.",
+  "fromonesheetto.i27.why": "1,000 plus 700 is 1,700. 1,700 less 500 is 1,200. The payment of 175 belongs to the month.",
+  "fromonesheetto.i28": "What is the net worth at the end of the year? Tap one. Then tap the check mark.",
+  "fromonesheetto.i28.why": "3,700 less 3,500 is 200.\n600 plus 200 is 800.",
+  "fromonesheetto.i29": "How much was spent? Tap one. Then tap the check mark.",
+  "fromonesheetto.i29.why": "3,600 less 3,100 is 500: so much was left over.\n2,300 less 500 is 1,800.",
+  "fromonesheetto.i30": "What is the net worth on that day? Tap one. Then tap the check mark.",
+  "fromonesheetto.i30.why": "2,000 plus 600 is 2,600. 2,600 less 700 is 1,900. The payment of 175 belongs to the month.",
+  "fromonesheetto.i31": "Which net worth stands on the next balance sheet? Tap one. Then tap the check mark.",
+  "fromonesheetto.i31.why": "2,300 less 2,100 is 200.\n600 plus 200 is 800.",
+  "fromonesheetto.i32": "What must the expenses have been? Tap one. Then tap the check mark.",
+  "fromonesheetto.i32.why": "4,700 less 4,500 is 200: so much was left over.\n3,400 less 200 is 3,200.",
+  "fromonesheetto.i33": "What does the balance sheet show as net worth? Tap one. Then tap the check mark.",
+  "fromonesheetto.i33.why": "1,400 plus 600 is 2,000. 2,000 less 1,300 is 700. The payment of 175 belongs to the month.",
+  "fromonesheetto.i34": "What does the sheet say when the summer is over? Tap one. Then tap the check mark.",
+  "fromonesheetto.i34.why": "3,500 less 2,700 is 800.\n2,100 plus 800 is 2,900.",
+  "fromonesheetto.i35": "How much went out? Tap one. Then tap the check mark.",
+  "fromonesheetto.i35.why": "2,300 less 1,900 is 400: so much was left over.\n2,800 less 400 is 2,400.",
+  "fromonesheetto.i36": "What is owned less owed on Sunday? Tap one. Then tap the check mark.",
+  "fromonesheetto.i36.why": "1,800 plus 800 is 2,600. 2,600 less 1,800 is 800. The payment of 275 belongs to the month.",
+  "whatdoestheshe.i1": "What does he not know from this? Tap one. Then tap the check mark.",
+  "whatdoestheshe.i1.why": "Pay is a line for the period. Wealth is owned less owed.",
+  "whatdoestheshe.i2": "What can you not see? Tap one. Then tap the check mark.",
+  "whatdoestheshe.i2.why": "The sheet has sums and no reasons.",
+  "whatdoestheshe.i3": "What is wrong? Tap one. Then tap the check mark.",
+  "whatdoestheshe.i3.why": "On that day nothing of it is owned or owed any more.",
+  "whatdoestheshe.i4": "What was mixed up? Tap one. Then tap the check mark.",
+  "whatdoestheshe.i4.why": "100 is only what the month added.",
+  "whatdoestheshe.i5": "What is certain? Tap one. Then tap the check mark.",
+  "whatdoestheshe.i5.why": "An illness, a repair or a lower value can all be behind it.",
+  "whatdoestheshe.i6": "Can that be? Tap one. Then tap the check mark.",
+  "whatdoestheshe.i6.why": "Student loans after school are a usual reason.",
+  "whatdoestheshe.i7": "Which sheet helps? Tap one. Then tap the check mark.",
+  "whatdoestheshe.i7.why": "Costs stand on the sheet for the period.",
+  "whatdoestheshe.i8": "Where does she look? Tap one. Then tap the check mark.",
+  "whatdoestheshe.i8.why": "What is owned and owed on one day answers it.",
+  "whatdoestheshe.i9": "What stands on the balance sheet? Tap one. Then tap the check mark.",
+  "whatdoestheshe.i9.why": "What is still owed that day.",
+  "whatdoestheshe.i10": "What stands among the money that went out in May? Tap one. Then tap the check mark.",
+  "whatdoestheshe.i10.why": "Only what was paid in the period.",
+  "whatdoestheshe.i11": "What does its income statement show for the period? Tap one. Then tap the check mark.",
+  "whatdoestheshe.i11.why": "3,000 less 2,600 is 400.",
+  "whatdoestheshe.i12": "What is the slip? Tap one. Then tap the check mark.",
+  "whatdoestheshe.i12.why": "It is a photo, not a film.",
+  "whatdoestheshe.i13": "What does this do to her net worth that day? Tap one. Then tap the check mark.",
+  "whatdoestheshe.i13.why": "1,000 more is owned and 1,000 more is owed.",
+  "whatdoestheshe.i14": "What happens on the balance sheet? Tap one. Then tap the check mark.",
+  "whatdoestheshe.i14.why": "Money is less, the bicycle is there, the sum is the same.",
+  "whatdoestheshe.i15": "What should stand there? Tap one. Then tap the check mark.",
+  "whatdoestheshe.i15.why": "The sheet speaks of one day, so it needs the value of that day.",
+  "whatdoestheshe.i16": "What can you not tell? Tap one. Then tap the check mark.",
+  "whatdoestheshe.i16.why": "That needs a balance sheet.",
+  "whatdoestheshe.i17": "What could be behind it? Tap one. Then tap the check mark.",
+  "whatdoestheshe.i17.why": "A value can rise without any money coming in.",
+  "whatdoestheshe.i18": "What must he know for his net worth? Tap one. Then tap the check mark.",
+  "whatdoestheshe.i18.why": "The start plus what was left over gives the end.",
+  "whatdoestheshe.i19": "Where does it show? Tap one. Then tap the check mark.",
+  "whatdoestheshe.i19.why": "It came in during the year, and it is there that evening.",
+  "whatdoestheshe.i20": "What is right? Tap one. Then tap the check mark.",
+  "whatdoestheshe.i20.why": "Zero left over changes nothing. It does not empty the house.",
+  "whatdoestheshe.i21": "What is the question to ask? Tap one. Then tap the check mark.",
+  "whatdoestheshe.i21.why": "A line that hides much tells little.",
+  "whatdoestheshe.i22": "What do you know of their pay? Tap one. Then tap the check mark.",
+  "whatdoestheshe.i22.why": "Wealth on a day does not tell what comes in.",
+  "whatdoestheshe.i23": "How much is it off? Tap one. Then tap the check mark.",
+  "whatdoestheshe.i23.why": "1,000 less 300 is 700.",
+  "whatdoestheshe.i24": "What would tell more? Tap one. Then tap the check mark.",
+  "whatdoestheshe.i24.why": "Several days show a direction."
+ }
+}

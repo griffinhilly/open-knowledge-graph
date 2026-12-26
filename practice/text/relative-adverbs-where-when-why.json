@@ -1,0 +1,184 @@
+{
+ "title": "Where, when and why after a noun",
+ "intro": "You are learning to link a clause to a noun with “where,” “when” or “why,” or with “that” or “which.”",
+ "errors": {
+  "place-word-so-where": {
+   "means": "You chose “where” because the noun is a place. You may be looking at the noun, not at the clause.",
+   "next": "Read the clause alone and see whether it lacks “there” or “it.”"
+  },
+  "time-word-so-when": {
+   "means": "You chose “when” because the noun is a time. You may be looking at the noun, not at the clause.",
+   "next": "Read the clause alone and see whether it lacks “then” or “it.”"
+  },
+  "reason-so-why": {
+   "means": "You chose “why” because the noun is “reason.” You may be looking at the noun, not at the clause.",
+   "next": "Read the clause alone and see whether it lacks “for this reason” or “it.”"
+  },
+  "which-in-an-adverb-gap": {
+   "means": "You chose “which” though nothing is missing for it. “Which” can sound formal.",
+   "next": "Try “there,” “then” or “for that reason” at the end of the clause."
+  },
+  "mixes-the-three": {
+   "means": "You mixed up “where,” “when” and “why.” You may have read fast.",
+   "next": "Ask whether the noun is a place, a time or a reason. Then see whether the clause lacks “it.”"
+  },
+  "another-preposition": {
+   "means": "You chose a preposition that does not fit. Each noun and verb has its own.",
+   "next": "Make a full sentence of the clause, such as “The cups stand … the shelf.”"
+  }
+ },
+ "tasks": {
+  "there-then-or-it": {
+   "title": "There, then or it?",
+   "about": "This checks that you can look into a clause and choose “where,” “when,” “why” or “which.”"
+  },
+  "say-it-with-which": {
+   "title": "Say it with “which”",
+   "about": "This checks that you can turn “where,” “when” or “why” into a preposition and “which.”"
+  },
+  "a-map-in-sentences": {
+   "title": "A map in sentences",
+   "materials": "paper, pencil",
+   "setup": "Draw a simple map of {p}.",
+   "say": "Write six labels, each a noun and a clause, for example {x}. Use “where,” “when” and “why”: {n}, and also “which” or “that.” Test each label by putting “there,” “then” or “for that reason” into the clause. If it stands, your word is right. If you had to put in “it,” use “that” or “which.” Turn one label into a sentence for a sign.",
+   "safety": "If you draw your own home, leave out names and the address.",
+   "watch": [
+    {
+     "see": "If you write “the bay where we discovered”:",
+     "means": "“Discover” needs a thing, as in “we discovered it.”",
+     "next": "Change to “the bay that we discovered,” or add what you found there."
+    },
+    {
+     "see": "If all your labels are whole sentences:",
+     "means": "The noun is missing.",
+     "next": "Begin with the noun, as in “the cave where …”"
+    },
+    {
+     "see": "If you leave out “when,” as in “the day it snowed”:",
+     "means": "That is good English.",
+     "next": "Keep it, and put “when” in once to compare."
+    },
+    {
+     "see": "If “why” follows a place or a time:",
+     "means": "“Why” goes with “reason.”",
+     "next": "Write “the reason why …”"
+    }
+   ]
+  },
+  "one-word-four-jobs": {
+   "title": "One word, four jobs",
+   "materials": "paper, pencil",
+   "setup": "One word in four sentences:\n1. {a}\n2. {b}\n3. {c}\n4. {d}",
+   "say": "In which one does the word hang on a noun right before it? Name its job in the others in your own words. Then compare, in the same order:\n{n}\nSomebody claims, “‘Where’ always tells about a place noun.” Which sentence with “where” breaks that claim? Write four sentences of your own with another word.",
+   "watch": [
+    {
+     "see": "If you go by the word alone:",
+     "means": "It looks the same in all four.",
+     "next": "Ask which word stands right before it, and whether the clause tells about that word."
+    },
+    {
+     "see": "If you cannot name the third one:",
+     "means": "Its clause tells about the verb.",
+     "next": "Ask what is done, and where or when."
+    },
+    {
+     "see": "If you call the last one a question:",
+     "means": "A question is inside it, but the sentence tells or orders.",
+     "next": "Look at the end mark."
+    },
+    {
+     "see": "If your own sentence has two jobs at once:",
+     "means": "That can happen, as in “I remember when we met.”",
+     "next": "Put “the time” before “when” and see whether it still says the same."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "gap": "Which word fits the gap in school English? Tap one. Then tap the check mark.",
+  "gap.w": "Put “there” into the clause, and it is complete.",
+  "gap.t": "Put “then” into the clause, and it is complete.",
+  "gap.y": "Put “for this reason” into the clause, and it is complete.",
+  "gap.c": "The clause lacks a thing, so put “it” into it.",
+  "gap.w1": "She was born there.",
+  "gap.t1": "We lived on a boat then.",
+  "gap.y1": "The show was canceled for this reason.",
+  "gap.c1": "We visited it, and “visit” needs a thing.",
+  "gap.w2": "Bats sleep there.",
+  "gap.t2": "The owls wake then.",
+  "gap.y2": "I should wait for this reason.",
+  "gap.c2": "Her sister designed it.",
+  "gap.w3": "The accident happened there.",
+  "gap.t3": "The harvest failed then.",
+  "gap.y3": "Cats purr for this reason.",
+  "gap.c3": "The year itself did the changing.",
+  "gap.w4": "Nobody knows us there.",
+  "gap.t4": "The dog stays in bed then.",
+  "gap.y4": "I chose the drum for these reasons.",
+  "gap.c4": "Nobody believed it.",
+  "gap.w5": "We keep the string there.",
+  "gap.t5": "The bridge opened then.",
+  "gap.y5": "The light is still on for some reason.",
+  "gap.c5": "The city wants to sell it.",
+  "gap.w6": "Trams once ran there.",
+  "gap.t6": "Letters took weeks then.",
+  "gap.y6": "Bread rises for this reason.",
+  "gap.c6": "It is the hour itself that is not enough.",
+  "gap.w7": "I can buy stamps there.",
+  "gap.t7": "My father cooks then.",
+  "gap.y7": "We came in here for this reason.",
+  "gap.c7": "It is the station itself that burned down.",
+  "gap.w8": "They play chess there.",
+  "gap.t8": "I understood the joke then.",
+  "gap.y8": "The plan failed for this reason.",
+  "gap.c8": "It is the reason itself that surprised me.",
+  "prep.i1": "Which formal version says the same as the words in capital letters? Tap one. Then tap the check mark.",
+  "prep.i1.why": "The cups stand on the shelf.",
+  "prep.i2": "Which formal version says the same as the words in capital letters? Tap one. Then tap the check mark.",
+  "prep.i2.why": "She hides her letters in the box.",
+  "prep.i3": "Which formal version says the same as the words in capital letters? Tap one. Then tap the check mark.",
+  "prep.i3.why": "The ship sank on that morning.",
+  "prep.i4": "Which formal version says the same as the words in capital letters? Tap one. Then tap the check mark.",
+  "prep.i4.why": "They married in that year.",
+  "prep.i5": "Which formal version says the same as the words in capital letters? Tap one. Then tap the check mark.",
+  "prep.i5.why": "The lake is red for this reason.",
+  "prep.i6": "Which formal version says the same as the words in capital letters? Tap one. Then tap the check mark.",
+  "prep.i6.why": "The baker gets up at that hour.",
+  "prep.i7": "Which formal version says the same as the words in capital letters? Tap one. Then tap the check mark.",
+  "prep.i7.why": "The map hangs on the wall.",
+  "prep.i8": "Which formal version says the same as the words in capital letters? Tap one. Then tap the check mark.",
+  "prep.i8.why": "The tower was built in that century.",
+  "prep.i9": "Which formal version says the same as the words in capital letters? Tap one. Then tap the check mark.",
+  "prep.i9.why": "He knocked at the door.",
+  "prep.i10": "Which formal version says the same as the words in capital letters? Tap one. Then tap the check mark.",
+  "prep.i10.why": "The schools close on that day.",
+  "prep.i11": "Which formal version says the same as the words in capital letters? Tap one. Then tap the check mark.",
+  "prep.i11.why": "The rivers meet under the bridge.",
+  "prep.i12": "Which formal version says the same as the words in capital letters? Tap one. Then tap the check mark.",
+  "prep.i12.why": "She learned to sail for this reason.",
+  "prep.i13": "Which formal version says the same as the words in capital letters? Tap one. Then tap the check mark.",
+  "prep.i13.why": "He feels at home in the city.",
+  "prep.i14": "Which formal version says the same as the words in capital letters? Tap one. Then tap the check mark.",
+  "prep.i14.why": "The goats live on the island.",
+  "prep.i15": "Which formal version says the same as the words in capital letters? Tap one. Then tap the check mark.",
+  "prep.i15.why": "The lights went out at that moment.",
+  "prep.i16": "Which formal version says the same as the words in capital letters? Tap one. Then tap the check mark.",
+  "prep.i16.why": "Nothing went right in that week.",
+  "prep.i17": "Which formal version says the same as the words in capital letters? Tap one. Then tap the check mark.",
+  "prep.i17.why": "The bikes leaned against the tree.",
+  "prep.i18": "Which formal version says the same as the words in capital letters? Tap one. Then tap the check mark.",
+  "prep.i18.why": "The trains stopped for this reason.",
+  "prep.i19": "Which formal version says the same as the words in capital letters? Tap one. Then tap the check mark.",
+  "prep.i19.why": "A cat may sleep on a table or under it. Here only “under” is offered.",
+  "prep.i20": "Which formal version says the same as the words in capital letters? Tap one. Then tap the check mark.",
+  "prep.i20.why": "The choir sang on that evening.",
+  "prep.i21": "Which formal version says the same as the words in capital letters? Tap one. Then tap the check mark.",
+  "prep.i21.why": "The path leads into the forest.",
+  "prep.i22": "Which formal version says the same as the words in capital letters? Tap one. Then tap the check mark.",
+  "prep.i22.why": "The town doubled in that decade.",
+  "prep.i23": "Which formal version says the same as the words in capital letters? Tap one. Then tap the check mark.",
+  "prep.i23.why": "My aunt reads on the bench.",
+  "prep.i24": "Which formal version says the same as the words in capital letters? Tap one. Then tap the check mark.",
+  "prep.i24.why": "Owls fly silently for this reason."
+ }
+}

@@ -1,0 +1,1210 @@
+{
+ "topic": "texture-monophonic-and-homophonic",
+ "learner": "self",
+ "understand": {
+  "terms": "school terms: texture, monophonic (one line), homophonic (a melody with support), heterophonic (one tune varied by several players at once), polyphonic (independent lines)",
+  "test": "ask two questions: how many different lines are there? is one of them the leader?",
+  "lines": "count lines, not people: a hundred singers on one tune are still monophonic, also an octave apart",
+  "hetero": "heterophony: the same tune at the same time, each player with their own turns and extra notes, as in much Arabic, Chinese, Thai and Javanese music",
+  "many": "many pieces change texture from part to part; the label belongs to a passage, not to a style or a country",
+  "border": "borderline cases exist (a melody over one long drone, a tune over drums): writers label them differently, so they are not scored",
+  "value": "no texture is better or more advanced than another"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "names the texture of a described passage"
+  },
+  "count": {
+   "claim": "produce",
+   "does": "reads a plan of a piece and counts the bars with one texture"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "tells a sound reason from one that counts people or judges by loudness"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "sets one tune in three textures"
+  }
+ },
+ "errors": {
+  "counts-people-not-lines": {
+   "looks": "goes by the number of players",
+   "suggests": "may think one line means one person",
+   "next": "ask: do they have the same notes or different ones?"
+  },
+  "mixes-up-support-and-equal-lines": {
+   "looks": "takes a tune with chords for equal lines, or the other way round",
+   "suggests": "the leader has not been looked for",
+   "next": "ask: if all but one part stopped, would that part still be the tune?"
+  },
+  "misses-the-varied-tune": {
+   "looks": "does not see that everybody plays the same tune in their own way",
+   "suggests": "heterophony is a new idea",
+   "next": "write both parts one above the other: do they meet on the main notes?"
+  },
+  "misses-one-section": {
+   "looks": "leaves out or adds one part of the plan",
+   "suggests": "may have read too fast",
+   "next": "go line by line and write m or h beside each"
+  },
+  "counts-the-other-texture": {
+   "looks": "counts the bars of the other kind",
+   "suggests": "may have swapped the two words",
+   "next": "mono means one; one line"
+  },
+  "counts-everything": {
+   "looks": "gives the length of the whole piece",
+   "suggests": "the question asks for one texture only",
+   "next": "cross out the parts that do not fit"
+  },
+  "judges-by-something-else": {
+   "looks": "lets loudness, speed, sound color or taste decide",
+   "suggests": "texture is only about lines",
+   "next": "leave out every word about sound color and read again"
+  },
+  "doubts-a-sound-reason": {
+   "looks": "rejects a reason that counts lines",
+   "suggests": "may expect a harder argument",
+   "next": "check: does it say how many lines, and who leads?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "name-the-texture",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tex",
+    "groups": {
+     "m": "one line: monophonic",
+     "h": "a melody with support: homophonic",
+     "v": "one tune, varied at once: heterophonic",
+     "p": "equal, independent lines: polyphonic"
+    },
+    "items": [
+     {
+      "t": "A shepherd plays a flute alone on a hill.",
+      "g": "m",
+      "e": {
+       "h": "counts-people-not-lines",
+       "v": "counts-people-not-lines",
+       "p": "counts-people-not-lines"
+      }
+     },
+     {
+      "t": "Two hundred fans sing the same tune, note for note.",
+      "g": "m",
+      "e": {
+       "h": "counts-people-not-lines",
+       "v": "counts-people-not-lines",
+       "p": "counts-people-not-lines"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A violin and a cello play the same melody an octave apart.",
+      "g": "m",
+      "e": {
+       "h": "counts-people-not-lines",
+       "v": "counts-people-not-lines",
+       "p": "counts-people-not-lines"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A soprano practices her part with the piano lid closed.",
+      "g": "m",
+      "e": {
+       "h": "counts-people-not-lines",
+       "v": "counts-people-not-lines",
+       "p": "counts-people-not-lines"
+      }
+     },
+     {
+      "t": "Four trumpets blow the same fanfare, all on the same notes.",
+      "g": "m",
+      "e": {
+       "h": "counts-people-not-lines",
+       "v": "counts-people-not-lines",
+       "p": "counts-people-not-lines"
+      }
+     },
+     {
+      "t": "Women and men sing one tune, the men eight notes lower.",
+      "g": "m",
+      "e": {
+       "h": "counts-people-not-lines",
+       "v": "counts-people-not-lines",
+       "p": "counts-people-not-lines"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A troubadour song, sung with no instrument at all.",
+      "g": "m",
+      "e": {
+       "h": "counts-people-not-lines",
+       "v": "counts-people-not-lines",
+       "p": "counts-people-not-lines"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The whole band stops, and the singer finishes the verse alone.",
+      "g": "m",
+      "e": {
+       "h": "counts-people-not-lines",
+       "v": "counts-people-not-lines",
+       "p": "counts-people-not-lines"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The guitar drops its chords; voice and flute go on with one tune in unison.",
+      "g": "m",
+      "e": {
+       "h": "counts-people-not-lines",
+       "v": "counts-people-not-lines",
+       "p": "counts-people-not-lines"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "An orchestra of eighty plays one tune in octaves and nothing else.",
+      "g": "m",
+      "e": {
+       "h": "counts-people-not-lines",
+       "v": "counts-people-not-lines",
+       "p": "counts-people-not-lines"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A singer strums chords under her own song.",
+      "g": "h",
+      "e": {
+       "m": "counts-people-not-lines",
+       "v": "misses-the-varied-tune",
+       "p": "mixes-up-support-and-equal-lines"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A clarinet has the tune; three horns hold long chords below it.",
+      "g": "h",
+      "e": {
+       "m": "counts-people-not-lines",
+       "v": "misses-the-varied-tune",
+       "p": "mixes-up-support-and-equal-lines"
+      }
+     },
+     {
+      "t": "A pianist’s right hand has the melody, the left hand broken chords.",
+      "g": "h",
+      "e": {
+       "m": "counts-people-not-lines",
+       "v": "misses-the-varied-tune",
+       "p": "mixes-up-support-and-equal-lines"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Four singers move in the same rhythm; the top voice has the tune.",
+      "g": "h",
+      "e": {
+       "m": "counts-people-not-lines",
+       "v": "misses-the-varied-tune",
+       "p": "mixes-up-support-and-equal-lines"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The accordion pumps “oom-pah” chords while the fiddle plays the dance tune.",
+      "g": "h",
+      "e": {
+       "m": "counts-people-not-lines",
+       "v": "misses-the-varied-tune",
+       "p": "mixes-up-support-and-equal-lines"
+      }
+     },
+     {
+      "t": "A rock band plays power chords behind the lead singer.",
+      "g": "h",
+      "e": {
+       "m": "counts-people-not-lines",
+       "v": "misses-the-varied-tune",
+       "p": "mixes-up-support-and-equal-lines"
+      }
+     },
+     {
+      "t": "A cellist plays the melody, and the harp fills in the harmony.",
+      "g": "h",
+      "e": {
+       "m": "counts-people-not-lines",
+       "v": "misses-the-varied-tune",
+       "p": "mixes-up-support-and-equal-lines"
+      }
+     },
+     {
+      "t": "One voice sings the words; the rest of the choir hums chords.",
+      "g": "h",
+      "e": {
+       "m": "counts-people-not-lines",
+       "v": "misses-the-varied-tune",
+       "p": "mixes-up-support-and-equal-lines"
+      }
+     },
+     {
+      "t": "A ukulele keeps the chords going as everybody sings the same song in unison.",
+      "g": "h",
+      "e": {
+       "m": "counts-people-not-lines",
+       "v": "misses-the-varied-tune",
+       "p": "mixes-up-support-and-equal-lines"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "An oud and a violin play one melody together; the violin adds its own turns.",
+      "g": "v",
+      "e": {
+       "m": "misses-the-varied-tune",
+       "h": "misses-the-varied-tune",
+       "p": "misses-the-varied-tune"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "In a Thai ensemble all follow one main melody, some in quick notes, some in slow ones.",
+      "g": "v",
+      "e": {
+       "m": "misses-the-varied-tune",
+       "h": "misses-the-varied-tune",
+       "p": "misses-the-varied-tune"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Two fiddlers play the same reel at once, each with other little extra notes.",
+      "g": "v",
+      "e": {
+       "m": "misses-the-varied-tune",
+       "h": "misses-the-varied-tune",
+       "p": "misses-the-varied-tune"
+      }
+     },
+     {
+      "t": "A singer holds the plain tune while the flute decorates that very tune.",
+      "g": "v",
+      "e": {
+       "m": "misses-the-varied-tune",
+       "h": "misses-the-varied-tune",
+       "p": "misses-the-varied-tune"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Every player knows the song and shades it differently, all at the same moment.",
+      "g": "v",
+      "e": {
+       "m": "misses-the-varied-tune",
+       "h": "misses-the-varied-tune",
+       "p": "misses-the-varied-tune"
+      }
+     },
+     {
+      "t": "A psalm is sung by a whole church, each person with their own small slides and turns.",
+      "g": "v",
+      "e": {
+       "m": "misses-the-varied-tune",
+       "h": "misses-the-varied-tune",
+       "p": "misses-the-varied-tune"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A zither and a bamboo flute start together on one tune; now and then their notes part and meet again.",
+      "g": "v",
+      "e": {
+       "m": "misses-the-varied-tune",
+       "h": "misses-the-varied-tune",
+       "p": "misses-the-varied-tune"
+      }
+     },
+     {
+      "t": "Three lutes follow the same melody; one leaves notes out, one fills the gaps.",
+      "g": "v",
+      "e": {
+       "m": "misses-the-varied-tune",
+       "h": "misses-the-varied-tune",
+       "p": "misses-the-varied-tune"
+      }
+     },
+     {
+      "t": "A gong-chime plays the tune in bare long notes while a xylophone runs through it in quick ones.",
+      "g": "v",
+      "e": {
+       "m": "misses-the-varied-tune",
+       "h": "misses-the-varied-tune",
+       "p": "misses-the-varied-tune"
+      }
+     },
+     {
+      "t": "Two flutes play two different tunes that fit together, neither one leading.",
+      "g": "p",
+      "e": {
+       "m": "counts-people-not-lines",
+       "h": "mixes-up-support-and-equal-lines",
+       "v": "misses-the-varied-tune"
+      }
+     },
+     {
+      "t": "Three voices enter in turn, and each keeps its own melody going.",
+      "g": "p",
+      "e": {
+       "m": "counts-people-not-lines",
+       "h": "mixes-up-support-and-equal-lines",
+       "v": "misses-the-varied-tune"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The left hand has a tune as busy as the right hand’s, and quite different.",
+      "g": "p",
+      "e": {
+       "m": "counts-people-not-lines",
+       "h": "mixes-up-support-and-equal-lines",
+       "v": "misses-the-varied-tune"
+      }
+     },
+     {
+      "t": "Four singers in Georgia each hold a melody of their own; none is only support.",
+      "g": "p",
+      "e": {
+       "m": "counts-people-not-lines",
+       "h": "mixes-up-support-and-equal-lines",
+       "v": "misses-the-varied-tune"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The bass line is a melody in its own right and moves when the upper one rests.",
+      "g": "p",
+      "e": {
+       "m": "counts-people-not-lines",
+       "h": "mixes-up-support-and-equal-lines",
+       "v": "misses-the-varied-tune"
+      }
+     },
+     {
+      "t": "Aka singers in the Central African Republic weave several different tunes at once.",
+      "g": "p",
+      "e": {
+       "m": "counts-people-not-lines",
+       "h": "mixes-up-support-and-equal-lines",
+       "v": "misses-the-varied-tune"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "No chords here: two guitars pick two tunes that answer each other all the time.",
+      "g": "p",
+      "e": {
+       "m": "counts-people-not-lines",
+       "h": "mixes-up-support-and-equal-lines",
+       "v": "misses-the-varied-tune"
+      }
+     },
+     {
+      "t": "You follow the viola, then the oboe: each one alone would make a good tune.",
+      "g": "p",
+      "e": {
+       "m": "counts-people-not-lines",
+       "h": "mixes-up-support-and-equal-lines",
+       "v": "misses-the-varied-tune"
+      }
+     },
+     {
+      "t": "Two dancers sing at the same time, he his song, she another, and both fit.",
+      "g": "p",
+      "e": {
+       "m": "counts-people-not-lines",
+       "h": "mixes-up-support-and-equal-lines",
+       "v": "misses-the-varied-tune"
+      }
+     },
+     {
+      "t": "A fugue: every voice has the theme at some time, and goes on with a line of its own.",
+      "g": "p",
+      "e": {
+       "m": "counts-people-not-lines",
+       "h": "mixes-up-support-and-equal-lines",
+       "v": "misses-the-varied-tune"
+      },
+      "w": "w19"
+     }
+    ]
+   }
+  },
+  {
+   "id": "count-the-bars",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "bars",
+    "items": [
+     {
+      "id": "i1",
+      "a": "24",
+      "no": {
+       "12": "counts-the-other-texture",
+       "48": "counts-everything"
+      },
+      "show": "A plan of a song. \nBars 1 to 12: tune in the piano’s right hand, chords in the left.\nBars 13 to 28: one trumpet.\nBars 29 to 36: flute and violin in octaves.\nBars 37 to 48: two flutes with two equal tunes."
+     },
+     {
+      "id": "i2",
+      "a": "6",
+      "no": {
+       "4": "mixes-up-support-and-equal-lines",
+       "16": "counts-the-other-texture"
+      },
+      "show": "A listener’s notes, bar by bar. \nBars 1 to 4: three voices, three melodies.\nBars 5 to 14: voice alone.\nBars 15 to 20: one trumpet.\nBars 21 to 26: tune in the piano’s right hand, chords in the left."
+     },
+     {
+      "id": "i3",
+      "a": "14",
+      "no": {
+       "12": "counts-the-other-texture",
+       "4": "misses-one-section"
+      },
+      "show": "You draw a map of a piece. \nBars 1 to 12: voice with guitar chords.\nBars 13 to 16: voice alone.\nBars 17 to 26: all the singers on the same tune."
+     },
+     {
+      "id": "i4",
+      "a": "28",
+      "no": {
+       "6": "counts-the-other-texture",
+       "34": "counts-everything"
+      },
+      "show": "The conductor explains the score. \nBars 1 to 6: all the singers on the same tune.\nBars 7 to 18: tune in the piano’s right hand, chords in the left.\nBars 19 to 34: one singer, the choir humming chords."
+     },
+     {
+      "id": "i5",
+      "a": "30",
+      "no": {
+       "10": "counts-the-other-texture",
+       "40": "counts-everything"
+      },
+      "show": "A film cue is built like this. \nBars 1 to 4: one trumpet.\nBars 5 to 14: voice alone.\nBars 15 to 30: all the singers on the same tune.\nBars 31 to 40: one singer, the choir humming chords."
+     },
+     {
+      "id": "i6",
+      "a": "6",
+      "no": {
+       "8": "counts-the-other-texture",
+       "30": "counts-everything"
+      },
+      "show": "An arranger writes to a friend. \nBars 1 to 10: two flutes with two equal tunes.\nBars 11 to 18: voice alone.\nBars 19 to 24: three voices, three melodies.\nBars 25 to 30: tune in the piano’s right hand, chords in the left."
+     },
+     {
+      "id": "i7",
+      "a": "32",
+      "no": {
+       "16": "counts-the-other-texture",
+       "48": "counts-everything"
+      },
+      "show": "A deaf student reads the score and lists who has notes. \nBars 1 to 16: all the singers on the same tune.\nBars 17 to 32: flute and violin in octaves.\nBars 33 to 48: fiddle tune over accordion chords."
+     },
+     {
+      "id": "i8",
+      "a": "12",
+      "no": {
+       "16": "counts-the-other-texture",
+       "6": "misses-one-section"
+      },
+      "show": "The band plans its encore. \nBars 1 to 6: one singer, the choir humming chords.\nBars 7 to 22: all the singers on the same tune.\nBars 23 to 28: voice with guitar chords.\nBars 29 to 36: three voices, three melodies."
+     },
+     {
+      "id": "i9",
+      "a": "16",
+      "no": {
+       "12": "counts-the-other-texture",
+       "44": "counts-everything"
+      },
+      "show": "A plan of a song. \nBars 1 to 12: fiddle tune over accordion chords.\nBars 13 to 28: all the singers on the same tune.\nBars 29 to 44: one singer, the choir humming chords."
+     },
+     {
+      "id": "i10",
+      "a": "10",
+      "no": {
+       "8": "counts-the-other-texture",
+       "34": "counts-everything"
+      },
+      "show": "A listener’s notes, bar by bar. \nBars 1 to 16: two flutes with two equal tunes.\nBars 17 to 26: tune in the piano’s right hand, chords in the left.\nBars 27 to 34: one trumpet."
+     },
+     {
+      "id": "i11",
+      "a": "8",
+      "no": {
+       "20": "counts-the-other-texture",
+       "28": "counts-everything"
+      },
+      "show": "You draw a map of a piece. \nBars 1 to 4: voice with guitar chords.\nBars 5 to 20: fiddle tune over accordion chords.\nBars 21 to 28: one trumpet."
+     },
+     {
+      "id": "i12",
+      "a": "22",
+      "no": {
+       "10": "misses-one-section",
+       "12": "misses-one-section"
+      },
+      "show": "The conductor explains the score. \nBars 1 to 12: fiddle tune over accordion chords.\nBars 13 to 22: one singer, the choir humming chords.\nBars 23 to 34: one trumpet.\nBars 35 to 44: voice alone."
+     },
+     {
+      "id": "i13",
+      "a": "18",
+      "no": {
+       "12": "misses-one-section",
+       "6": "misses-one-section"
+      },
+      "show": "A film cue is built like this. \nBars 1 to 6: flute and violin in octaves.\nBars 7 to 16: one singer, the choir humming chords.\nBars 17 to 26: voice with guitar chords.\nBars 27 to 38: voice alone."
+     },
+     {
+      "id": "i14",
+      "a": "4",
+      "no": {
+       "18": "counts-the-other-texture",
+       "28": "counts-everything"
+      },
+      "show": "An arranger writes to a friend. \nBars 1 to 4: tune in the piano’s right hand, chords in the left.\nBars 5 to 10: three voices, three melodies.\nBars 11 to 16: flute and violin in octaves.\nBars 17 to 28: one trumpet."
+     },
+     {
+      "id": "i15",
+      "a": "4",
+      "no": {
+       "8": "counts-the-other-texture",
+       "10": "misses-one-section"
+      },
+      "show": "A deaf student reads the score and lists who has notes. \nBars 1 to 4: voice alone.\nBars 5 to 10: two flutes with two equal tunes.\nBars 11 to 18: fiddle tune over accordion chords."
+     },
+     {
+      "id": "i16",
+      "a": "12",
+      "no": {
+       "20": "counts-the-other-texture",
+       "32": "counts-everything"
+      },
+      "show": "The band plans its encore. \nBars 1 to 12: fiddle tune over accordion chords.\nBars 13 to 20: flute and violin in octaves.\nBars 21 to 32: voice alone."
+     },
+     {
+      "id": "i17",
+      "a": "8",
+      "no": {
+       "4": "counts-the-other-texture",
+       "22": "counts-everything"
+      },
+      "show": "A plan of a song. \nBars 1 to 4: one singer, the choir humming chords.\nBars 5 to 12: voice alone.\nBars 13 to 22: voice with guitar chords."
+     },
+     {
+      "id": "i18",
+      "a": "12",
+      "no": {
+       "8": "misses-one-section",
+       "4": "misses-one-section"
+      },
+      "show": "A listener’s notes, bar by bar. \nBars 1 to 4: one singer, the choir humming chords.\nBars 5 to 12: tune in the piano’s right hand, chords in the left.\nBars 13 to 22: flute and violin in octaves.\nBars 23 to 30: voice alone."
+     },
+     {
+      "id": "i19",
+      "a": "12",
+      "no": {
+       "4": "counts-the-other-texture",
+       "24": "counts-everything"
+      },
+      "show": "You draw a map of a piece. \nBars 1 to 4: flute and violin in octaves.\nBars 5 to 8: voice with guitar chords.\nBars 9 to 16: three voices, three melodies.\nBars 17 to 24: voice alone."
+     },
+     {
+      "id": "i20",
+      "a": "22",
+      "no": {
+       "10": "counts-the-other-texture",
+       "42": "counts-everything"
+      },
+      "show": "The conductor explains the score. \nBars 1 to 10: two flutes with two equal tunes.\nBars 11 to 22: voice with guitar chords.\nBars 23 to 32: tune in the piano’s right hand, chords in the left.\nBars 33 to 42: all the singers on the same tune."
+     },
+     {
+      "id": "i21",
+      "a": "20",
+      "no": {
+       "4": "counts-the-other-texture",
+       "12": "misses-one-section"
+      },
+      "show": "A film cue is built like this. \nBars 1 to 4: three voices, three melodies.\nBars 5 to 12: flute and violin in octaves.\nBars 13 to 24: one trumpet.\nBars 25 to 28: fiddle tune over accordion chords."
+     },
+     {
+      "id": "i22",
+      "a": "10",
+      "no": {
+       "12": "counts-the-other-texture",
+       "22": "misses-one-section"
+      },
+      "show": "An arranger writes to a friend. \nBars 1 to 10: voice with guitar chords.\nBars 11 to 22: three voices, three melodies.\nBars 23 to 34: flute and violin in octaves."
+     },
+     {
+      "id": "i23",
+      "a": "16",
+      "no": {
+       "36": "counts-the-other-texture",
+       "52": "counts-everything"
+      },
+      "show": "A deaf student reads the score and lists who has notes. \nBars 1 to 16: one trumpet.\nBars 17 to 26: tune in the piano’s right hand, chords in the left.\nBars 27 to 36: fiddle tune over accordion chords.\nBars 37 to 52: voice with guitar chords."
+     },
+     {
+      "id": "i24",
+      "a": "4",
+      "no": {
+       "20": "counts-the-other-texture",
+       "12": "misses-one-section"
+      },
+      "show": "The band plans its encore. \nBars 1 to 12: one trumpet.\nBars 13 to 20: voice alone.\nBars 21 to 24: voice with guitar chords."
+     },
+     {
+      "id": "i25",
+      "a": "4",
+      "no": {
+       "28": "counts-the-other-texture",
+       "8": "misses-one-section"
+      },
+      "show": "A plan of a song. \nBars 1 to 12: fiddle tune over accordion chords.\nBars 13 to 16: all the singers on the same tune.\nBars 17 to 32: one singer, the choir humming chords.\nBars 33 to 36: three voices, three melodies."
+     },
+     {
+      "id": "i26",
+      "a": "16",
+      "no": {
+       "4": "mixes-up-support-and-equal-lines",
+       "8": "mixes-up-support-and-equal-lines"
+      },
+      "show": "A listener’s notes, bar by bar. \nBars 1 to 16: all the singers on the same tune.\nBars 17 to 20: two flutes with two equal tunes.\nBars 21 to 24: three voices, three melodies.\nBars 25 to 40: fiddle tune over accordion chords."
+     },
+     {
+      "id": "i27",
+      "a": "16",
+      "no": {
+       "6": "counts-the-other-texture",
+       "12": "counts-the-other-texture"
+      },
+      "show": "You draw a map of a piece. \nBars 1 to 6: fiddle tune over accordion chords.\nBars 7 to 18: three voices, three melodies.\nBars 19 to 30: voice with guitar chords.\nBars 31 to 46: voice alone."
+     },
+     {
+      "id": "i28",
+      "a": "36",
+      "no": {
+       "4": "counts-the-other-texture",
+       "40": "counts-everything"
+      },
+      "show": "The conductor explains the score. \nBars 1 to 8: fiddle tune over accordion chords.\nBars 9 to 24: tune in the piano’s right hand, chords in the left.\nBars 25 to 36: one singer, the choir humming chords.\nBars 37 to 40: all the singers on the same tune."
+     },
+     {
+      "id": "i29",
+      "a": "16",
+      "no": {
+       "8": "misses-one-section",
+       "32": "counts-everything"
+      },
+      "show": "A film cue is built like this. \nBars 1 to 16: voice with guitar chords.\nBars 17 to 24: one trumpet.\nBars 25 to 32: flute and violin in octaves."
+     },
+     {
+      "id": "i30",
+      "a": "8",
+      "no": {
+       "20": "counts-the-other-texture",
+       "28": "counts-everything"
+      },
+      "show": "An arranger writes to a friend. \nBars 1 to 8: tune in the piano’s right hand, chords in the left.\nBars 9 to 14: one trumpet.\nBars 15 to 20: flute and violin in octaves.\nBars 21 to 28: all the singers on the same tune."
+     },
+     {
+      "id": "i31",
+      "a": "16",
+      "no": {
+       "20": "misses-one-section",
+       "44": "counts-everything"
+      },
+      "show": "A deaf student reads the score and lists who has notes. \nBars 1 to 16: all the singers on the same tune.\nBars 17 to 20: three voices, three melodies.\nBars 21 to 28: two flutes with two equal tunes.\nBars 29 to 44: voice with guitar chords."
+     },
+     {
+      "id": "i32",
+      "a": "10",
+      "no": {
+       "6": "counts-the-other-texture",
+       "16": "counts-everything"
+      },
+      "show": "The band plans its encore. \nBars 1 to 6: one trumpet.\nBars 7 to 10: voice with guitar chords.\nBars 11 to 16: tune in the piano’s right hand, chords in the left."
+     }
+    ]
+   }
+  },
+  {
+   "id": "is-that-a-reason",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "why",
+    "groups": {
+     "r": "a sound reason: it looks at the lines",
+     "p": "it counts people, not lines",
+     "o": "it judges by something else"
+    },
+    "items": [
+     {
+      "t": "“Monophonic, because all nine singers have the very same notes.”",
+      "g": "r",
+      "e": {
+       "p": "doubts-a-sound-reason",
+       "o": "doubts-a-sound-reason"
+      }
+     },
+     {
+      "t": "“Homophonic: the guitar only plays chords under her tune.”",
+      "g": "r",
+      "e": {
+       "p": "doubts-a-sound-reason",
+       "o": "doubts-a-sound-reason"
+      }
+     },
+     {
+      "t": "“One line. The flute just doubles the voice an octave up.”",
+      "g": "r",
+      "e": {
+       "p": "doubts-a-sound-reason",
+       "o": "doubts-a-sound-reason"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“If the chords stopped, the tune would still make sense. If the tune stopped, little would be left. So one part leads.”",
+      "g": "r",
+      "e": {
+       "p": "doubts-a-sound-reason",
+       "o": "doubts-a-sound-reason"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“I took away the piano, and what stayed was a single tune.”",
+      "g": "r",
+      "e": {
+       "p": "doubts-a-sound-reason",
+       "o": "doubts-a-sound-reason"
+      }
+     },
+     {
+      "t": "“Homophonic from bar 9 on, for that is where the chords come in.”",
+      "g": "r",
+      "e": {
+       "p": "doubts-a-sound-reason",
+       "o": "doubts-a-sound-reason"
+      }
+     },
+     {
+      "t": "“Both hands play the same notes, so I call it monophonic.”",
+      "g": "r",
+      "e": {
+       "p": "doubts-a-sound-reason",
+       "o": "doubts-a-sound-reason"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "“The three horns hold a chord while the oboe sings out above them.”",
+      "g": "r",
+      "e": {
+       "p": "doubts-a-sound-reason",
+       "o": "doubts-a-sound-reason"
+      }
+     },
+     {
+      "t": "“No part has anything different from the others, so there is one line.”",
+      "g": "r",
+      "e": {
+       "p": "doubts-a-sound-reason",
+       "o": "doubts-a-sound-reason"
+      }
+     },
+     {
+      "t": "“Melody on top, support below: homophonic.”",
+      "g": "r",
+      "e": {
+       "p": "doubts-a-sound-reason",
+       "o": "doubts-a-sound-reason"
+      }
+     },
+     {
+      "t": "“It is a solo, so it must be monophonic.” (She plays tune and chords on a piano.)",
+      "g": "p",
+      "e": {
+       "r": "counts-people-not-lines",
+       "o": "counts-people-not-lines"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "“Thirty children sing, so it cannot be monophonic.”",
+      "g": "p",
+      "e": {
+       "r": "counts-people-not-lines",
+       "o": "counts-people-not-lines"
+      }
+     },
+     {
+      "t": "“Two people play, so there are two lines.” (They play in unison.)",
+      "g": "p",
+      "e": {
+       "r": "counts-people-not-lines",
+       "o": "counts-people-not-lines"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "“A choir always has a rich texture, since it is so many.”",
+      "g": "p",
+      "e": {
+       "r": "counts-people-not-lines",
+       "o": "counts-people-not-lines"
+      }
+     },
+     {
+      "t": "“One guitarist, therefore one line.” (He picks a tune over bass notes and chords.)",
+      "g": "p",
+      "e": {
+       "r": "counts-people-not-lines",
+       "o": "counts-people-not-lines"
+      }
+     },
+     {
+      "t": "“An orchestra can never be monophonic: count the chairs!”",
+      "g": "p",
+      "e": {
+       "r": "counts-people-not-lines",
+       "o": "counts-people-not-lines"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "“Mono means one, so I looked for one performer.”",
+      "g": "p",
+      "e": {
+       "r": "counts-people-not-lines",
+       "o": "counts-people-not-lines"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "“With a duo it has to be homophonic: one leads, one follows.” (Both sing the same tune.)",
+      "g": "p",
+      "e": {
+       "r": "counts-people-not-lines",
+       "o": "counts-people-not-lines"
+      }
+     },
+     {
+      "t": "“There were four names on the poster, so four parts.”",
+      "g": "p",
+      "e": {
+       "r": "counts-people-not-lines",
+       "o": "counts-people-not-lines"
+      }
+     },
+     {
+      "t": "“She sings without a partner, so nothing else can be going on.” (She plays the harp to it.)",
+      "g": "p",
+      "e": {
+       "r": "counts-people-not-lines",
+       "o": "counts-people-not-lines"
+      }
+     },
+     {
+      "t": "“It is monophonic, because it is so quiet.”",
+      "g": "o",
+      "e": {
+       "r": "judges-by-something-else",
+       "p": "judges-by-something-else"
+      }
+     },
+     {
+      "t": "“Homophonic. You can tell by the warm sound of the cello.”",
+      "g": "o",
+      "e": {
+       "r": "judges-by-something-else",
+       "p": "judges-by-something-else"
+      }
+     },
+     {
+      "t": "“This is old music, so it has only one line.”",
+      "g": "o",
+      "e": {
+       "r": "judges-by-something-else",
+       "p": "judges-by-something-else"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "“It moves me, so it must have harmony.”",
+      "g": "o",
+      "e": {
+       "r": "judges-by-something-else",
+       "p": "judges-by-something-else"
+      }
+     },
+     {
+      "t": "“Too fast for chords, I would say.” (The band plays a chord on each beat.)",
+      "g": "o",
+      "e": {
+       "r": "judges-by-something-else",
+       "p": "judges-by-something-else"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "“Monophonic, for the tune is boring.”",
+      "g": "o",
+      "e": {
+       "r": "judges-by-something-else",
+       "p": "judges-by-something-else"
+      }
+     },
+     {
+      "t": "“It comes from another continent, so there cannot be any chords in it.”",
+      "g": "o",
+      "e": {
+       "r": "judges-by-something-else",
+       "p": "judges-by-something-else"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "“The trumpet is loud, so it is the only line.” (Horns play chords below.)",
+      "g": "o",
+      "e": {
+       "r": "judges-by-something-else",
+       "p": "judges-by-something-else"
+      }
+     },
+     {
+      "t": "“It is a sad song, and sad songs have one voice.”",
+      "g": "o",
+      "e": {
+       "r": "judges-by-something-else",
+       "p": "judges-by-something-else"
+      }
+     },
+     {
+      "t": "“Homophonic music is better, and this is good.”",
+      "g": "o",
+      "e": {
+       "r": "judges-by-something-else",
+       "p": "judges-by-something-else"
+      },
+      "w": "w11"
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-tune-three-textures",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "C C G G A A G",
+      "n": "“Twinkle, Twinkle, Little Star”",
+      "c": "C, then F, then C"
+     },
+     {
+      "t": "E D C D E E E",
+      "n": "“Mary Had a Little Lamb”",
+      "c": "C, then G under the second D, then C"
+     },
+     {
+      "t": "C D E C C D E C",
+      "n": "“Frère Jacques”",
+      "c": "C all the way"
+     },
+     {
+      "t": "E E F G G F E D",
+      "n": "Beethoven’s “Ode to Joy”",
+      "c": "C, then G at the last note"
+     }
+    ]
+   },
+   "materials": "paper, pencil; your voice, any instrument or a free keyboard app; or only paper",
+   "setup": "the first notes of {n}: {t}",
+   "ask": "version 1, one line: write the letters in a row; if several play, all have the same row | version 2, melody with support: under the row write the letters of the chords: {c}; C is C E G, F is F A C, G is G B D | version 3, one tune varied at once: copy the row twice; in the second copy add small extra notes between the main ones | perform what you can: hum over a keyboard, record one part and play it back, or let a partner take one | without sound: lay the three sheets side by side; the picture shows the texture | write one sentence for each: how many lines, and who leads?",
+   "watch": [
+    {
+     "see": "your second row has notes of its own that fit no main note",
+     "means": "then it may have become a second tune",
+     "next": "let both rows meet on the first and the last note at least"
+    },
+    {
+     "see": "you call version 2 polyphonic",
+     "means": "the chords only support; they would make no tune alone",
+     "next": "cover the tune and read the chords as a melody"
+    },
+    {
+     "see": "you work alone and cannot play two parts",
+     "means": "that is no obstacle",
+     "next": "record one, or show both on paper with two colors"
+    },
+    {
+     "see": "you like one version best",
+     "means": "that is taste, and all three are used all over the world",
+     "next": "say which lines make the difference for you"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over; headphones low, or none"
+  }
+ ],
+ "left_out": {
+  "a melody over a drone, a tune over unpitched drums": "writers label these differently",
+  "hearing the textures on the screen": "the engine plays one note at a time, never two parts together",
+  "rounds and drones in singing": "singing in harmony covers them"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Monophony",
+  "https://en.wikipedia.org/wiki/Homophony",
+  "https://en.wikipedia.org/wiki/Heterophony",
+  "https://en.wikipedia.org/wiki/Texture_(music)"
+ ],
+ "lines": {
+  "tex": "which texture is it?",
+  "tex.m": "there is only one line of notes, however many people share it",
+  "tex.h": "one part leads and the others support it",
+  "tex.v": "all play the same tune at the same time, each in their own version",
+  "tex.p": "each line could stand alone, and none is only support",
+  "tex.w1": "two hundred people, one tune: still one line",
+  "tex.w2": "an octave apart counts as the same line",
+  "tex.w3": "eight notes lower is an octave: the same line, doubled",
+  "tex.w4": "most troubadour songs were one line of melody",
+  "tex.w5": "the band has stopped: one line is left",
+  "tex.w6": "without the chords nothing supports the tune",
+  "tex.w7": "eighty players, but nobody has other notes",
+  "tex.w8": "one person, but two layers: the tune and the chords",
+  "tex.w9": "broken chords are still support",
+  "tex.w10": "same rhythm, different notes, one leader: a hymn in four parts is often like this",
+  "tex.w11": "the crowd is one line; the ukulele adds the support",
+  "tex.w12": "oud and violin share the tune and differ in the detail, as often in Arabic music",
+  "tex.w13": "the versions run at different densities and meet on the main notes",
+  "tex.w14": "the flute has no tune of its own: it varies the singer’s",
+  "tex.w15": "this is how Gaelic psalms are sung in the Outer Hebrides",
+  "tex.w16": "after the entries nobody only accompanies",
+  "tex.w17": "not every Georgian song is like this; this passage is",
+  "tex.w18": "the source calls it polyphonic singing: several lines, each with its own path",
+  "tex.w19": "in a fugue the voices are partners",
+  "bars.i1": "how many bars are one-line (monophonic)?",
+  "bars.i1.why": "the bars that fit: 16 + 8 = 24",
+  "bars.i2": "how many bars are melody-with-support (homophonic)?",
+  "bars.i2.why": "only one part fits, and it has 6 bars",
+  "bars.i3": "how many bars are one-line (monophonic)?",
+  "bars.i3.why": "the bars that fit: 4 + 10 = 14",
+  "bars.i4": "how many bars are melody-with-support (homophonic)?",
+  "bars.i4.why": "the bars that fit: 12 + 16 = 28",
+  "bars.i5": "how many bars are one-line (monophonic)?",
+  "bars.i5.why": "the bars that fit: 4 + 10 + 16 = 30",
+  "bars.i6": "how many bars are melody-with-support (homophonic)?",
+  "bars.i6.why": "only one part fits, and it has 6 bars",
+  "bars.i7": "how many bars are one-line (monophonic)?",
+  "bars.i7.why": "the bars that fit: 16 + 16 = 32",
+  "bars.i8": "how many bars are melody-with-support (homophonic)?",
+  "bars.i8.why": "the bars that fit: 6 + 6 = 12",
+  "bars.i9": "how many bars are one-line (monophonic)?",
+  "bars.i9.why": "only one part fits, and it has 16 bars",
+  "bars.i10": "how many bars are melody-with-support (homophonic)?",
+  "bars.i10.why": "only one part fits, and it has 10 bars",
+  "bars.i11": "how many bars are one-line (monophonic)?",
+  "bars.i11.why": "only one part fits, and it has 8 bars",
+  "bars.i12": "how many bars are melody-with-support (homophonic)?",
+  "bars.i12.why": "the bars that fit: 12 + 10 = 22",
+  "bars.i13": "how many bars are one-line (monophonic)?",
+  "bars.i13.why": "the bars that fit: 6 + 12 = 18",
+  "bars.i14": "how many bars are melody-with-support (homophonic)?",
+  "bars.i14.why": "only one part fits, and it has 4 bars",
+  "bars.i15": "how many bars are one-line (monophonic)?",
+  "bars.i15.why": "only one part fits, and it has 4 bars",
+  "bars.i16": "how many bars are melody-with-support (homophonic)?",
+  "bars.i16.why": "only one part fits, and it has 12 bars",
+  "bars.i17": "how many bars are one-line (monophonic)?",
+  "bars.i17.why": "only one part fits, and it has 8 bars",
+  "bars.i18": "how many bars are melody-with-support (homophonic)?",
+  "bars.i18.why": "the bars that fit: 4 + 8 = 12",
+  "bars.i19": "how many bars are one-line (monophonic)?",
+  "bars.i19.why": "the bars that fit: 4 + 8 = 12",
+  "bars.i20": "how many bars are melody-with-support (homophonic)?",
+  "bars.i20.why": "the bars that fit: 12 + 10 = 22",
+  "bars.i21": "how many bars are one-line (monophonic)?",
+  "bars.i21.why": "the bars that fit: 8 + 12 = 20",
+  "bars.i22": "how many bars are melody-with-support (homophonic)?",
+  "bars.i22.why": "only one part fits, and it has 10 bars",
+  "bars.i23": "how many bars are one-line (monophonic)?",
+  "bars.i23.why": "only one part fits, and it has 16 bars",
+  "bars.i24": "how many bars are melody-with-support (homophonic)?",
+  "bars.i24.why": "only one part fits, and it has 4 bars",
+  "bars.i25": "how many bars are one-line (monophonic)?",
+  "bars.i25.why": "only one part fits, and it has 4 bars",
+  "bars.i26": "how many bars are melody-with-support (homophonic)?",
+  "bars.i26.why": "only one part fits, and it has 16 bars",
+  "bars.i27": "how many bars are one-line (monophonic)?",
+  "bars.i27.why": "only one part fits, and it has 16 bars",
+  "bars.i28": "how many bars are melody-with-support (homophonic)?",
+  "bars.i28.why": "the bars that fit: 8 + 16 + 12 = 36",
+  "bars.i29": "how many bars are one-line (monophonic)?",
+  "bars.i29.why": "the bars that fit: 8 + 8 = 16",
+  "bars.i30": "how many bars are melody-with-support (homophonic)?",
+  "bars.i30.why": "only one part fits, and it has 8 bars",
+  "bars.i31": "how many bars are one-line (monophonic)?",
+  "bars.i31.why": "only one part fits, and it has 16 bars",
+  "bars.i32": "how many bars are melody-with-support (homophonic)?",
+  "bars.i32.why": "the bars that fit: 4 + 6 = 10",
+  "why": "somebody gives a reason for calling music monophonic or homophonic: what is the matter with it, if anything?",
+  "why.r": "it asks how many lines there are and who leads",
+  "why.p": "the number of people does not decide; the number of different lines does",
+  "why.o": "texture is only about the lines, not about loudness, speed, color, age or taste",
+  "why.w1": "doubling at the octave adds no new line",
+  "why.w2": "this is a good test for homophony",
+  "why.w3": "two hands, one line",
+  "why.w4": "one pianist can play a tune and its support",
+  "why.w5": "in unison means the same notes",
+  "why.w6": "an orchestra in unison has one line",
+  "why.w7": "mono means one line here",
+  "why.w8": "old music comes in every texture",
+  "why.w9": "speed says nothing about support",
+  "why.w10": "textures are not tied to continents; listen to the passage",
+  "why.w11": "no texture is better than another"
+ }
+}

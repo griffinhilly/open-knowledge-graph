@@ -20,60 +20,82 @@ status: validated
 # Kerning and Letter Spacing
 
 ## Core Idea
-Kerning adjusts space between specific letter pairs to achieve optical balance, while letter spacing adjusts overall spacing uniformly. Proper kerning is critical for professional typography—letters that appear poorly spaced create visual friction even if technically equidistant.
+Letters have different shapes, so equal distances do not look equal. Between A and V there is much white, and between H and I little. Kerning changes the gap between two certain letters until the word looks even. Letter spacing, also called tracking, changes all gaps by the same amount. Use kerning for one bad gap, and tracking for a whole word that is too tight or too loose.
 
 ## How It's Best Learned
-Practice with font pairs that have obvious kerning issues (e.g., AV, To, Yo). Compare kerned vs. unkerned text at body and display sizes to develop a trained eye.
+Work alone or with any partner. You need paper, scissors, a ruler and a light pencil.
+
+1. Write LAVA in large capitals and cut out the letters.
+2. Lay them with equal distances, measured with the ruler.
+3. Look at the white shapes. Which is the largest?
+4. Slide the letters until the white looks alike.
+5. Check three letters at a time.
+6. Now add the same gap everywhere. That is tracking.
+7. Count the gaps: a word of 4 letters has 3.
+
+If you are stuck, color the white between two letters lightly. The larger patch needs less room.
 
 ## Common Misconceptions
-- Thinking all letters should be equally spaced; kerning is about visual, not mathematical, balance.
-- Assuming automatic kerning tables are always correct—they often need manual refinement for professional results.
+- “Equal distances look equal.” Slanted and open letters leave more white.
+- “Kerning always means closer.” Some pairs need more room, for example r and n when they look like m.
+- “Tracking mends one bad gap.” It moves all gaps and leaves the bad one as uneven as before.
+- “Wide letters are easier for everyone.” In one test they helped young readers, those with dyslexia more. In another they slowed fast adult readers.
 
 ## Questions
 
 ```yaml
-- question: "A designer sets the word 'AVOCADO' with mathematically equal spacing between every letter. The result looks wrong — the 'AV' gap appears larger than the other spaces. What is the cause?"
+- question: "In LAVA all letters have the same smallest distance. Why does the gap between A and V look wide?"
   type: multiple-choice
   options:
-    - "The font file is corrupted and the spacing data is incorrect"
-    - "The angled strokes of A and V create a visual pocket of whitespace that appears larger than the spaces between straighter letter combinations"
-    - "Equal mathematical spacing is always visually correct; the designer is misperceiving the spacing"
-    - "The letter V has a wider character box that forces extra space after it"
-  answer: 1
-  explanation: "Different letter shapes create different apparent whitespace even when technically equidistant. The diagonal strokes of A and V create an open triangular pocket between them that visually reads as more space than, say, the gap between two vertical strokes. Kerning compensates for this optical illusion by tightening specific pairs. Equal math does not produce equal optics — that is the foundational insight of kerning."
+    - "The V is printed smaller."
+    - "Capitals never need any kerning at all."
+    - "The ruler was wrong."
+    - "Their slanted sides leave much white."
+  answer: 3
+  explanation: "The distance is the same only at the narrowest place. Above or below it the letters lean away from each other."
 
-- question: "A typographer needs to set a headline in all-uppercase letters and notices the letters feel cramped and dense. What adjustment is most appropriate?"
+- question: "All the letters of a word stand too close together. What do you change?"
   type: multiple-choice
   options:
-    - "Increase kerning on specific problem pairs like 'LT' and 'WA'"
-    - "Increase letter spacing (tracking) uniformly across the entire headline"
-    - "Switch to a different font with naturally wider letters"
-    - "Reduce the font size until the density looks correct"
-  answer: 1
-  explanation: "Uppercase letters have more uniform heights than mixed-case text, which makes tighter spacing feel cramped and crowded. The solution is tracking — increasing uniform spacing across the whole word or line — not pair-specific kerning. This is a standard typographic rule: uppercase and small caps text typically benefits from added tracking to breathe properly."
+    - "the gap between the first two letters"
+    - "the space between the lines"
+    - "all the gaps by the same amount"
+    - "the size of the last letter"
+  answer: 2
+  explanation: "All gaps are too tight, so tracking is the tool. Kerning would mend only one pair."
 
-- question: "Mathematically equal spacing between letters will always appear optically equal to a trained eye."
+- question: "If all gaps in a word measure the same, the word also looks evenly spaced."
   type: true-false
   answer: false
-  explanation: "False — this is the central misconception kerning corrects. Different letter shapes create different amounts of apparent whitespace even when the measured gap is identical. Straight-sided letters (like H and I) feel closer than combinations with angled or overhanging strokes (like A and V, or T and o). Good typography requires optical equality, not mathematical equality."
+  explanation: "Letters such as L, T, A and V leave more white than H or I. So the measured gaps must differ a little."
 
-- question: "Kerning errors are most noticeable and most damaging at headline and display sizes rather than at body text sizes."
+- question: "An uneven gap is noticed sooner on a poster than in small print."
   type: true-false
   answer: true
-  explanation: "True. At body text sizes (10–14pt), small kerning imperfections are rarely noticed by readers — the text is read as a whole. But at display sizes used in headlines, logos, and posters, the enlarged whitespace between letters makes optical imbalances visible and signals a lack of craft. This is why professional typographers invest the most kerning effort in large-format text."
+  explanation: "On the poster the hole is as large as a finger or a hand. In small print the program’s own kerning is mostly enough."
 
-- question: "What is the difference between kerning and letter spacing (tracking), and when would you use each?"
+- question: "The word WATER has a wide hole between W and A, and all its other letters are fine. Which tool do you use? Then all gaps grow by 3 px: how much wider is the word?"
   type: short-answer
-  answer: "Kerning adjusts the space between specific letter pairs to achieve optical balance where individual letterform shapes create visual gaps. Tracking adjusts the overall spacing uniformly across an entire word, line, or block of text. Use kerning to fix pair-specific optical problems (AV, To); use tracking to adjust the overall density of a word or passage (e.g., adding tracking to uppercase headlines)."
-  explanation: "The two tools operate at different scales and solve different problems. Kerning is surgical — it targets the optical problem created by two specific adjacent shapes. Tracking is systemic — it shifts the overall rhythm of a typeset passage. A designer working on a logo might do both: add tracking to the whole word to open it up, then fine-tune specific problem pairs with kerning."
+  answer: "Kerning for W and A. Then tracking: 5 letters have 4 gaps, and 4 × 3 = 12, so the word is 12 px wider."
+  explanation: "The gap after the last letter does not count, since the word ends there."
 ```
 
 ## Explainer
 
-From typography fundamentals, you know that typefaces are designed with careful attention to the shapes and proportions of individual characters. But letters do not exist in isolation — they sit next to each other, and the spaces between them are as important to readability as the letterforms themselves. **Kerning** is the adjustment of space between specific pairs of letters to achieve even *optical* spacing, while **letter spacing** (also called **tracking**) adjusts the uniform spacing across an entire block of text. Both are essential to professional typography, but they solve different problems.
+Letters are not bricks. H has straight sides. A and V lean. L and T have open places.
 
-The need for kerning arises because letters have different shapes — and different shapes create different amounts of apparent whitespace. Place a capital T next to a lowercase o, and the overhanging crossbar of the T creates a visual gap that makes the two letters look farther apart than they are. Place two vertical strokes next to each other (like H and I) and the uniform edges make the spacing feel tighter by comparison. Without kerning adjustments, mathematically equal spacing produces optically uneven results. The classic problem pairs — **AV**, **To**, **Yo**, **LT**, **WA** — all involve letters whose angled or overhanging forms create pockets of whitespace that must be reduced to match the perceived spacing of straighter combinations.
+Here is an example on squared paper, with letters five rows high. H and I stand one square apart. In each row there is one white square, so there are 5 white squares between them.
 
-**Letter spacing** operates at a different scale. Rather than adjusting individual pairs, tracking increases or decreases the overall spacing uniformly across a word, line, or paragraph. The most common application is in **uppercase text and small caps**, which typically need increased letter spacing to feel balanced — because uppercase letters are more uniform in height, tighter spacing creates a dense, crowded feeling. Conversely, body text at standard sizes usually needs no tracking adjustment (the font designer has already optimized it), but display text set at very large sizes often benefits from tighter tracking because the enlarged whitespace between letters becomes disproportionately visible.
+Now put L and T so that the bar of T begins one square after the foot of L ends. L leaves two empty squares in its upper rows. T leaves one empty square under its bar. From the top row down, you count 3, 4, 4, 4 and 2. That is 17 white squares. By the ruler the distance is the same, but the white is more than three times as much.
 
-Developing a kerning eye takes practice, but there is a reliable method: instead of looking at letter pairs in isolation, look at groups of three. For any three consecutive letters, the space on the left side of the middle letter should feel equal to the space on the right. Work through the word three letters at a time, overlapping by one letter each step. When you can no longer detect unevenness, the kerning is correct. At body text sizes (10–14pt), kerning imperfections are rarely noticed by readers. But at display sizes — headlines, logos, posters — even small kerning errors create visible awkwardness that signals a lack of craft. The line between amateur and professional typography often runs directly through the quality of the kerning.
+So the T must move closer. That is called kerning. Other pairs that often need it are AV, To, WA and LT. Some pairs need more room instead. Close together, r and n can look like m, and L and I like U.
+
+Most programs kern by a table inside the font. Kerning by hand is work for large words.
+
+Tracking changes all gaps by the same amount. A word of 6 letters has 5 gaps. If each grows by 2 px, the word grows by 10 px.
+
+To check a word, look at three letters at a time. Compare the white to the left and right of the middle one. Then move on by one letter.
+
+Does wide spacing help reading? In one test with readers about 13 years old, very wide spacing raised the speed. It did so more for readers with dyslexia, a lasting difficulty with reading words. In another test it slowed fast adult readers.
+
+So a good page lets readers set the spacing themselves, and nothing on it gets cut off.

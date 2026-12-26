@@ -1,0 +1,802 @@
+{
+ "topic": "direct-quotation-punctuation-dialogue",
+ "learner": "self",
+ "understand": {
+  "exact": "quotation marks promise: these are the exact words; told speech has other words and no marks: Lina said that she might come",
+  "piece": "you may quote a piece and build the rest yourself: Lina called the hall “cold and echoing”; the piece must keep its sense",
+  "own": "a question mark or exclamation point goes with the words it belongs to: He asked, “Who is there?” Did he say, “I am here”?",
+  "both": "when both ask, one mark is enough, inside: Did he ask, “Who is there?”",
+  "american": "American books put commas and periods inside, whoever they belong to; many British books go by whose they are; the rule for question marks is the same in both",
+  "cut": "three dots show that words are left out; nothing may be left out that turns the sense round"
+ },
+ "can": {
+  "own": {
+   "claim": "explain",
+   "does": "decides whether the quoted words ask, the whole sentence asks, or both"
+  },
+  "exact": {
+   "claim": "explain",
+   "does": "compares a quotation with the recording"
+  },
+  "interview": {
+   "claim": "produce",
+   "does": "writes up a short interview with exact, partly quoted and told speech"
+  },
+  "country": {
+   "claim": "explain",
+   "does": "sets one line by American and by British custom and finds what stays the same"
+  }
+ },
+ "errors": {
+  "takes-it-for-the-speaker": {
+   "looks": "gives the question to the quoted words",
+   "suggests": "may think that the mark always goes inside",
+   "next": "read only the words in the marks: is that a question?"
+  },
+  "takes-it-for-the-sentence": {
+   "looks": "gives the question to the whole sentence",
+   "suggests": "a question word in the quotation can pull the eye",
+   "next": "cover the quoted words: does the rest ask?"
+  },
+  "overlooks-the-second-question": {
+   "looks": "sees only one of the two questions",
+   "suggests": "one of them is easy to see and hides the other",
+   "next": "test each part alone: the frame, then the quoted words"
+  },
+  "sees-two-questions": {
+   "looks": "thinks that both parts ask",
+   "suggests": "may take a statement for a question",
+   "next": "test each part alone"
+  },
+  "changes-the-words": {
+   "looks": "accepts words in the marks that nobody said",
+   "suggests": "the sense is close, so it feels the same",
+   "next": "lay the recording beside it, word by word"
+  },
+  "marks-on-told-speech": {
+   "looks": "puts marks round told speech",
+   "suggests": "may think that every report needs marks",
+   "next": "did the person say “she” or “I”?"
+  },
+  "turns-the-sense": {
+   "looks": "accepts a cut that turns the sense round",
+   "suggests": "each word is exact, so it looks honest",
+   "next": "would the speaker nod?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "whose-question-is-it",
+   "can": "own",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "own",
+    "groups": {
+     "i": "Only the quoted words: the mark goes inside",
+     "o": "Only the whole sentence: the mark goes outside",
+     "b": "Both: one mark, inside"
+    },
+    "items": [
+     {
+      "t": "Farah asked, “Which bus goes to the harbor”",
+      "g": "i",
+      "w": "i1",
+      "e": {
+       "o": "takes-it-for-the-sentence",
+       "b": "sees-two-questions"
+      }
+     },
+     {
+      "t": "Did the guard really say, “The bridge is safe”",
+      "g": "o",
+      "w": "o1",
+      "e": {
+       "i": "takes-it-for-the-speaker",
+       "b": "sees-two-questions"
+      }
+     },
+     {
+      "t": "Did she ask, “Are you hungry”",
+      "g": "b",
+      "w": "b1",
+      "e": {
+       "i": "overlooks-the-second-question",
+       "o": "overlooks-the-second-question"
+      }
+     },
+     {
+      "t": "The parrot kept shouting, “Who took my nut”",
+      "g": "i",
+      "w": "i2",
+      "e": {
+       "o": "takes-it-for-the-sentence",
+       "b": "sees-two-questions"
+      }
+     },
+     {
+      "t": "Who shouted, “Close the gate”",
+      "g": "o",
+      "w": "o2",
+      "e": {
+       "i": "takes-it-for-the-speaker",
+       "b": "sees-two-questions"
+      }
+     },
+     {
+      "t": "Who called out, “Is there a doctor here”",
+      "g": "b",
+      "w": "b2",
+      "e": {
+       "i": "overlooks-the-second-question",
+       "o": "overlooks-the-second-question"
+      }
+     },
+     {
+      "t": "On the wall somebody had written, “Is anybody listening”",
+      "g": "i",
+      "w": "i3",
+      "e": {
+       "o": "takes-it-for-the-sentence",
+       "b": "sees-two-questions"
+      }
+     },
+     {
+      "t": "Why does the sign say “Wet paint”",
+      "g": "o",
+      "w": "o3",
+      "e": {
+       "i": "takes-it-for-the-speaker",
+       "b": "sees-two-questions"
+      }
+     },
+     {
+      "t": "Why do children always ask, “Are we there yet”",
+      "g": "b",
+      "w": "b3",
+      "e": {
+       "i": "overlooks-the-second-question",
+       "o": "overlooks-the-second-question"
+      }
+     },
+     {
+      "t": "My uncle always wonders, “Where did the summer go”",
+      "g": "i",
+      "w": "i4",
+      "e": {
+       "o": "takes-it-for-the-sentence",
+       "b": "sees-two-questions"
+      }
+     },
+     {
+      "t": "Have you ever heard him say, “I was wrong”",
+      "g": "o",
+      "w": "o4",
+      "e": {
+       "i": "takes-it-for-the-speaker",
+       "b": "sees-two-questions"
+      }
+     },
+     {
+      "t": "Have you ever wondered, “What do fish dream of”",
+      "g": "b",
+      "w": "b4",
+      "e": {
+       "i": "overlooks-the-second-question",
+       "o": "overlooks-the-second-question"
+      }
+     },
+     {
+      "t": "He opened the door a crack and whispered, “Are they gone”",
+      "g": "i",
+      "w": "i5",
+      "e": {
+       "o": "takes-it-for-the-sentence",
+       "b": "sees-two-questions"
+      }
+     },
+     {
+      "t": "Which of you wrote, “Tigers can swim”",
+      "g": "o",
+      "w": "o5",
+      "e": {
+       "i": "takes-it-for-the-speaker",
+       "b": "sees-two-questions"
+      }
+     },
+     {
+      "t": "When did the judge ask, “Where were you”",
+      "g": "b",
+      "w": "b5",
+      "e": {
+       "i": "overlooks-the-second-question",
+       "o": "overlooks-the-second-question"
+      }
+     },
+     {
+      "t": "What a letter! It began, “Do you remember me”",
+      "g": "i",
+      "w": "i6",
+      "e": {
+       "o": "takes-it-for-the-sentence",
+       "b": "sees-two-questions"
+      }
+     },
+     {
+      "t": "When did Grandpa first say, “This town is too loud”",
+      "g": "o",
+      "w": "o6",
+      "e": {
+       "i": "takes-it-for-the-speaker",
+       "b": "sees-two-questions"
+      }
+     },
+     {
+      "t": "Which guide said, “Shall we turn back”",
+      "g": "b",
+      "w": "b6",
+      "e": {
+       "i": "overlooks-the-second-question",
+       "o": "overlooks-the-second-question"
+      }
+     },
+     {
+      "t": "I don’t know why she asked, “Is it Thursday”",
+      "g": "i",
+      "w": "i7",
+      "e": {
+       "o": "takes-it-for-the-sentence",
+       "b": "sees-two-questions"
+      }
+     },
+     {
+      "t": "Was it Tariq who whispered, “I know what you did”",
+      "g": "o",
+      "w": "o7",
+      "e": {
+       "i": "takes-it-for-the-speaker",
+       "b": "sees-two-questions"
+      }
+     },
+     {
+      "t": "Did anyone think to ask, “How will we get home”",
+      "g": "b",
+      "w": "b7",
+      "e": {
+       "i": "overlooks-the-second-question",
+       "o": "overlooks-the-second-question"
+      }
+     },
+     {
+      "t": "The form asks, “Have you moved in the last year”",
+      "g": "i",
+      "w": "i8",
+      "e": {
+       "o": "takes-it-for-the-sentence",
+       "b": "sees-two-questions"
+      }
+     },
+     {
+      "t": "Do they still greet you with “Good morning, captain”",
+      "g": "o",
+      "w": "o8",
+      "e": {
+       "i": "takes-it-for-the-speaker",
+       "b": "sees-two-questions"
+      }
+     },
+     {
+      "t": "Was it you who wrote, “Can I have the blue one”",
+      "g": "b",
+      "w": "b8",
+      "e": {
+       "i": "overlooks-the-second-question",
+       "o": "overlooks-the-second-question"
+      }
+     },
+     {
+      "t": "Whoever calls first gets asked, “How did you hear of us”",
+      "g": "i",
+      "w": "i9",
+      "e": {
+       "o": "takes-it-for-the-sentence",
+       "b": "sees-two-questions"
+      }
+     },
+     {
+      "t": "Can a robot mean it when it says, “I am sorry”",
+      "g": "o",
+      "w": "o9",
+      "e": {
+       "i": "takes-it-for-the-speaker",
+       "b": "sees-two-questions"
+      }
+     },
+     {
+      "t": "Do you want me to answer when they say, “Who is it”",
+      "g": "b",
+      "w": "b9",
+      "e": {
+       "i": "overlooks-the-second-question",
+       "o": "overlooks-the-second-question"
+      }
+     },
+     {
+      "t": "Tell me when the clerk says, “Who is next”",
+      "g": "i",
+      "w": "i10",
+      "e": {
+       "o": "takes-it-for-the-sentence",
+       "b": "sees-two-questions"
+      }
+     },
+     {
+      "t": "How many people answered, “I have no idea”",
+      "g": "o",
+      "w": "o10",
+      "e": {
+       "i": "takes-it-for-the-speaker",
+       "b": "sees-two-questions"
+      }
+     },
+     {
+      "t": "How often does he ask, “What time is it”",
+      "g": "b",
+      "w": "b10",
+      "e": {
+       "i": "overlooks-the-second-question",
+       "o": "overlooks-the-second-question"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-promise-of-the-marks",
+   "can": "exact",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "exact",
+    "items": [
+     {
+      "id": "i1",
+      "show": "On the recording: “I may come on Friday.”",
+      "a": "Lina said that she might come on Friday.",
+      "no": {
+       "Lina said, “I will come on Friday.”": "changes-the-words",
+       "Lina said that “she may come on Friday.”": "marks-on-told-speech"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "On the recording: “The hall was cold, and it echoed.”",
+      "a": "Amir found the hall “cold.”",
+      "no": {
+       "Amir found the hall “cold and empty.”": "changes-the-words",
+       "Amir found that “he was cold in the hall.”": "marks-on-told-speech"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "On the recording: “The film is great if you want to sleep.”",
+      "a": "“The film is great if you want to sleep,” wrote Noor.",
+      "no": {
+       "“The film is great,” wrote Noor.": "turns-the-sense",
+       "Noor called the film “great.”": "turns-the-sense"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "On the recording: “We have never lost a dog.”",
+      "a": "The keeper said, “We have never lost a dog.”",
+      "no": {
+       "The keeper said, “We never lose dogs.”": "changes-the-words",
+       "The keeper said that “they had never lost a dog.”": "marks-on-told-speech"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "On the recording: “I did not say that the mayor lied.”",
+      "a": "Ms. Okoro denies having said it.",
+      "no": {
+       "Ms. Okoro said “that the mayor lied.”": "turns-the-sense",
+       "Ms. Okoro said, “The mayor did not lie.”": "changes-the-words"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "On the recording: “My knee hurts, so I will watch.”",
+      "a": "Jonas said he would watch because of his knee.",
+      "no": {
+       "Jonas said, “I will watch because of my knee.”": "changes-the-words",
+       "Jonas said “he would watch.”": "marks-on-told-speech"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "On the recording: “The old bridge, which my father built, still stands.”",
+      "a": "“The old bridge … still stands,” she said.",
+      "no": {
+       "“The old bridge still is standing,” she said.": "changes-the-words",
+       "“My father built … still,” she said.": "turns-the-sense"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "On the recording: “Nobody is allowed in the tower after dark.”",
+      "a": "The guide said that nobody may go up after dark.",
+      "no": {
+       "The guide said that “nobody may go up after dark.”": "marks-on-told-speech",
+       "The guide said, “… allowed in the tower after dark.”": "turns-the-sense"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "On the recording: “I like most of the plan.”",
+      "a": "Hana likes “most of the plan.”",
+      "no": {
+       "Hana says, “I like the plan.”": "changes-the-words",
+       "Hana likes “… the plan.”": "turns-the-sense"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "On the recording: “Bring boots. The path is all mud.”",
+      "a": "“Bring boots,” she warned. “The path is all mud.”",
+      "no": {
+       "“Bring boots, because the path is all mud,” she warned.": "changes-the-words",
+       "She warned us “to bring boots.”": "marks-on-told-speech"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "On the recording: “It was not the worst meal of my life.”",
+      "a": "He called it “not the worst meal of my life.”",
+      "no": {
+       "He called it “the worst meal of my life.”": "turns-the-sense",
+       "He called it “a fairly good meal.”": "changes-the-words"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "On the recording: “We lost, but we played well.”",
+      "a": "The captain admitted, “We lost, but we played well.”",
+      "no": {
+       "The captain admitted, “We lost, but played well.”": "changes-the-words",
+       "The captain admitted that “they had lost.”": "marks-on-told-speech"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "In a letter: “I hope to see you in the spring.”",
+      "a": "He hopes for a visit in the spring.",
+      "no": {
+       "He hopes “for a visit in the spring.”": "marks-on-told-speech",
+       "He writes, “I will see you in the spring.”": "changes-the-words"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "In a letter: “The soup was salty, the bread was old, the view was fine.”",
+      "a": "She praised only the view, which was “fine.”",
+      "no": {
+       "She wrote, “The soup … was fine.”": "turns-the-sense",
+       "She wrote, “The view was very fine.”": "changes-the-words"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "On the recording: “Who left the gate open?”",
+      "a": "The farmer asked who had left the gate open.",
+      "no": {
+       "The farmer asked “who had left the gate open.”": "marks-on-told-speech",
+       "The farmer asked, “Who opened the gate?”": "changes-the-words"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "On the recording: “I would buy it again, but only at half the price.”",
+      "a": "The buyer would buy it again, “but only at half the price.”",
+      "no": {
+       "The buyer says, “I would buy it again.”": "turns-the-sense",
+       "The buyer says, “I would pay half.”": "changes-the-words"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "On the recording: “Seven people helped, maybe eight.”",
+      "a": "According to Rafael, “seven people helped, maybe eight.”",
+      "no": {
+       "According to Rafael, “eight people helped.”": "changes-the-words",
+       "According to Rafael, “he saw seven or eight helpers.”": "marks-on-told-speech"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "On the recording: “The answer is no.”",
+      "a": "The answer was no.",
+      "no": {
+       "The answer was “no way.”": "changes-the-words",
+       "She said “that the answer was no.”": "marks-on-told-speech"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "In an e-mail: “I cannot promise anything, but I will try.”",
+      "a": "The coach will try, but “cannot promise anything.”",
+      "no": {
+       "The coach writes, “I … promise.”": "turns-the-sense",
+       "The coach writes, “I will do my best.”": "changes-the-words"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "On the recording: “This is the last time I climb a tree for a cat.”",
+      "a": "She swore it was “the last time.”",
+      "no": {
+       "She swore, “I will never climb a tree again.”": "changes-the-words",
+       "She swore that “she was done with cats.”": "marks-on-told-speech"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "In a review: “A brave book, though a dull one.”",
+      "a": "The critic finds it brave but dull.",
+      "no": {
+       "The critic calls it “a brave book.”": "turns-the-sense",
+       "The critic calls it “brave but dull.”": "changes-the-words"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "On the recording: “Good question. I have to think about it.”",
+      "a": "“Good question,” said Imani. “I have to think about it.”",
+      "no": {
+       "“Good question,” said Imani, “but I must think about it.”": "changes-the-words",
+       "Imani said it was “a good question, and she would think.”": "marks-on-told-speech"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "On the recording: “We might open on Sunday if we find staff.”",
+      "a": "The café “might open on Sunday if we find staff,” says the owner.",
+      "no": {
+       "The café “might open on Sunday,” says the owner.": "turns-the-sense",
+       "The café “will open on Sunday,” says the owner.": "changes-the-words"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "In a diary: “Rain. No mail. Read all day.”",
+      "a": "That day she “read all day,” as the diary says.",
+      "no": {
+       "That day she wrote, “I read all day in the rain.”": "changes-the-words",
+       "That day, she writes, “she read and it rained.”": "marks-on-told-speech"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-questions-on-paper",
+   "can": "interview",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "“What did you eat yesterday that you would eat again?”",
+      "p": "one full sentence, one single word, one sentence told in your words"
+     },
+     {
+      "q": "“What sound do you hear first in the morning?”",
+      "p": "one tag in front, one in the middle, one at the end"
+     },
+     {
+      "q": "“Which rule of a game would you change?”",
+      "p": "one question of yours, one answer, one half sentence"
+     },
+     {
+      "q": "“What do you know how to repair?”",
+      "p": "two exact sentences and one told one"
+     }
+    ]
+   },
+   "materials": "paper, pencil; a partner, or a page of your own diary or an old letter of yours",
+   "setup": "ask a partner: {q} no partner? answer it aloud and write down your exact words",
+   "ask": "write down the exact words, also “um” and half sentences | write a report of five or six sentences with: {p} | lay the notes beside it: is every word in the marks on your notes? | test each question mark: who asks? | let your partner read it: would they nod?",
+   "watch": [
+    {
+     "see": "you tidied the words inside the marks",
+     "means": "then they are no longer the exact words",
+     "next": "take the marks away, or put the exact words back"
+    },
+    {
+     "see": "there are marks round “that she …”",
+     "means": "this is told speech",
+     "next": "take the marks out, or go back to “I”"
+    },
+    {
+     "see": "a mark stands on both sides at the end",
+     "means": "one is enough",
+     "next": "whose question is it?"
+    },
+    {
+     "see": "your partner says: I did not mean that",
+     "means": "the words may be exact and the cut unfair",
+     "next": "add what came before or after"
+    }
+   ],
+   "safety": "ask only about small daily things, and show the page to your partner before anyone else reads it"
+  },
+  {
+   "id": "two-countries-one-line",
+   "can": "country",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "He called the boat “lucky”",
+      "a": "He called the boat “lucky.”",
+      "b": "He called the boat ‘lucky’."
+     },
+     {
+      "l": "“Lucky” she said “is not the word”",
+      "a": "“Lucky,” she said, “is not the word.”",
+      "b": "‘Lucky’, she said, ‘is not the word.’"
+     },
+     {
+      "l": "Did he say “We sail at six”",
+      "a": "Did he say, “We sail at six”?",
+      "b": "Did he say, ‘We sail at six’?"
+     },
+     {
+      "l": "The song is called “Rain” and it is sad",
+      "a": "The song is called “Rain,” and it is sad.",
+      "b": "The song is called ‘Rain’, and it is sad."
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a line with marks missing: {l}",
+   "ask": "set it for an American book, then for a British one | compare: American {a} | British, as many publishers do it: {b} | what differs? what is the same in both? | open two or three books at home or in a library: which custom do they follow? | explain to a friend in two sentences why neither is a mistake",
+   "watch": [
+    {
+     "see": "you mix both in one line",
+     "means": "readers trip over it",
+     "next": "choose one country and check every mark"
+    },
+    {
+     "see": "you put the American period outside",
+     "means": "goes by whose mark it is; many British books do it",
+     "next": "American custom: comma and period inside, always"
+    },
+    {
+     "see": "you find a British book with double marks",
+     "means": "publishers there differ too",
+     "next": "note it: a custom, not a law"
+    },
+    {
+     "see": "the question mark moves in your two versions",
+     "means": "here both countries agree",
+     "next": "ask only: who asks?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "commas and periods at the joint, new lines for new speakers": "quotation-and-dialogue-mechanics",
+  "single marks inside double ones": "named on the page, not scored",
+  "citing sources": "other topics",
+  "spaces around the three dots": "style books differ"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/punctuation/quotation_marks/more_quotation_mark_rules.html",
+  "https://owl.purdue.edu/owl/general_writing/punctuation/quotation_marks/index.html"
+ ],
+ "lines": {
+  "own": "The question mark is missing at the end. Who asks here?",
+  "own.i": "the frame only tells; the quoted words are the question",
+  "own.o": "the frame is the question; the quoted words are no question",
+  "own.b": "the frame asks, and the quoted words ask too",
+  "own.i1": "“Farah asked” only reports",
+  "own.o1": "“The bridge is safe” is a statement",
+  "own.b1": "she asked a question, and you ask about it",
+  "own.i2": "the parrot asks; the frame reports",
+  "own.o2": "“Close the gate” is an order",
+  "own.b2": "“Who” asks, and the call asks too",
+  "own.i3": "the frame says where it was written",
+  "own.o3": "“Wet paint” asks nothing",
+  "own.b3": "“Why” asks, and so do the children",
+  "own.i4": "the frame reports a habit",
+  "own.o4": "“I was wrong” is a statement",
+  "own.b4": "you are asked, and the thought is a question",
+  "own.i5": "the frame tells what he did",
+  "own.o5": "“Tigers can swim” is a statement",
+  "own.b5": "both the frame and the judge ask",
+  "own.i6": "“What a letter!” is a call, not a question",
+  "own.o6": "his words are a statement",
+  "own.b6": "“Shall we” asks inside, “Which guide” outside",
+  "own.i7": "“I don’t know why” is a statement",
+  "own.o7": "“I know what you did” has a “what,” but it tells",
+  "own.b7": "both parts ask",
+  "own.i8": "the form asks inside the marks",
+  "own.o8": "a greeting is no question",
+  "own.b8": "the frame asks, and the note asked",
+  "own.i9": "“whoever” does not ask here",
+  "own.o9": "“I am sorry” is a statement",
+  "own.b9": "both parts ask",
+  "own.i10": "“Tell me” is an order",
+  "own.o10": "“I have no idea” is a statement",
+  "own.b10": "“How often” asks, and he asks too",
+  "exact.i1": "Which sentence reports it honestly?",
+  "exact.i1.why": "told speech without marks may use other words; “will” and “she” are not on the recording",
+  "exact.i2": "Which sentence reports it honestly?",
+  "exact.i2.why": "one exact word may be quoted; nobody said “empty”",
+  "exact.i3": "Which sentence reports it honestly?",
+  "exact.i3.why": "the cut turns a joke into praise",
+  "exact.i4": "Which sentence reports it honestly?",
+  "exact.i4.why": "word for word",
+  "exact.i5": "Which sentence reports it honestly?",
+  "exact.i5.why": "the cut leaves out the “not”; the honest report has no marks and keeps the sense",
+  "exact.i6": "Which sentence reports it honestly?",
+  "exact.i6.why": "told speech may join the parts anew, but then it has no marks",
+  "exact.i7": "Which sentence reports it honestly?",
+  "exact.i7.why": "the dots show a cut, and the sense stays",
+  "exact.i8": "Which sentence reports it honestly?",
+  "exact.i8.why": "other words with the same sense, and no marks",
+  "exact.i9": "Which sentence reports it honestly?",
+  "exact.i9.why": "“most of” matters; it must stay",
+  "exact.i10": "Which sentence reports it honestly?",
+  "exact.i10.why": "a tag may stand between two sentences; not a word is new",
+  "exact.i11": "Which sentence reports it honestly?",
+  "exact.i11.why": "without “not” the sense turns round",
+  "exact.i12": "Which sentence reports it honestly?",
+  "exact.i12.why": "even one “we” belongs to the exact words",
+  "exact.i13": "Which sentence reports it honestly?",
+  "exact.i13.why": "“visit” is your word, not his; so no marks",
+  "exact.i14": "Which sentence reports it honestly?",
+  "exact.i14.why": "the first cut joins the soup to the praise of the view",
+  "exact.i15": "Which sentence reports it honestly?",
+  "exact.i15.why": "a told question has no marks and no question mark",
+  "exact.i16": "Which sentence reports it honestly?",
+  "exact.i16.why": "the “but” is part of the judgment",
+  "exact.i17": "Which sentence reports it honestly?",
+  "exact.i17.why": "he was unsure, and the quotation keeps that",
+  "exact.i18": "Which sentence reports it honestly?",
+  "exact.i18.why": "without marks you may report it in short",
+  "exact.i19": "Which sentence reports it honestly?",
+  "exact.i19.why": "the quoted piece is exact, and the limit stays",
+  "exact.i20": "Which sentence reports it honestly?",
+  "exact.i20.why": "three exact words; the rest is told",
+  "exact.i21": "Which sentence reports it honestly?",
+  "exact.i21.why": "told in your own words, both halves are kept; “but” is not in the review",
+  "exact.i22": "Which sentence reports it honestly?",
+  "exact.i22.why": "the tag stands between two sentences, and no word is added",
+  "exact.i23": "Which sentence reports it honestly?",
+  "exact.i23.why": "the “if” is half of the message; without it the owner promises more",
+  "exact.i24": "Which sentence reports it honestly?",
+  "exact.i24.why": "three exact words fitted into your sentence"
+ }
+}

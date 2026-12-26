@@ -1,0 +1,1066 @@
+{
+ "topic": "music-notation-history",
+ "learner": "self",
+ "understand": {
+  "terms": "school terms: notation, neume, staff, clef, tablature, number notation, oral tradition",
+  "what": "each system writes down what its players need and leaves out the rest: pitch, length, or where to put the fingers",
+  "line": "a rough line of dates: clay tablets of Ugarit about 1400 BCE; the Seikilos stone, 1st or 2nd century; neumes from about the 9th century; Guido of Arezzo and the staff in the 11th; Petrucci’s printed part-music 1501",
+  "world": "other peoples made their own: guqin tablature and gongche in China, jeongganbo in Korea, number notation in China and Java, sargam in India",
+  "oral": "many musics were and are taught by ear, with long and exact training",
+  "no": "no system replaced all others; guitar tablature, number notation, braille music and neumes are read today"
+ },
+ "can": {
+  "match": {
+   "claim": "recognize",
+   "does": "links a system of writing with what marks it"
+  },
+  "sign": {
+   "claim": "explain",
+   "does": "says what a sign tells the player"
+  },
+  "order": {
+   "claim": "recognize",
+   "does": "puts finds and inventions in order"
+  },
+  "read": {
+   "claim": "produce",
+   "does": "reads number notation and guitar tablature"
+  },
+  "invent": {
+   "claim": "transfer",
+   "does": "invents a notation and tests it"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "chooses a related system",
+   "suggests": "may know the family but not the difference",
+   "next": "ask: does it show notes, or fingers?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses a system of another kind",
+   "suggests": "the name may be new",
+   "next": "read the list of systems on the page once more"
+  },
+  "mixes-up-what-a-sign-tells": {
+   "looks": "takes height for length, or a finger place for a note name",
+   "suggests": "one sign answers one question",
+   "next": "ask: how high? how long? where do I put my hand?"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in reverse order",
+   "suggests": "may have read the question the other way round",
+   "next": "the oldest comes first; BCE years count down"
+  },
+  "swaps-two-steps": {
+   "looks": "puts two steps in the wrong order",
+   "suggests": "may be sure of the ends but not of the middle",
+   "next": "take only two of them and ask which comes before"
+  },
+  "counts-from-the-wrong-note": {
+   "looks": "reads the number from another key",
+   "suggests": "number 1 is the first note of the key",
+   "next": "write the scale of the key and number it"
+  },
+  "misreads-the-length": {
+   "looks": "gives another length",
+   "suggests": "a line under a number halves it, a dash adds a beat",
+   "next": "start from one beat and change it step by step"
+  },
+  "counts-frets-wrong": {
+   "looks": "lands one or two frets off",
+   "suggests": "an open string is fret 0",
+   "next": "count half steps from the open string: fret 1 is one half step up"
+  },
+  "confuses-the-octave-dot": {
+   "looks": "reads a dot above or below as length",
+   "suggests": "in number notation this dot shifts the octave",
+   "next": "a dot above is up an octave, below is down"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-system-is-it",
+   "can": "match",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "sys",
+    "flip": true,
+    "pairs": [
+     {
+      "q": "signs above the words of a chant; the first ones show only the shape of the tune",
+      "a": "early neumes",
+      "near": [
+       "the four-line staff",
+       "gongche notation"
+      ],
+      "w": "p1"
+     },
+     {
+      "q": "Guido of Arezzo taught singers with it in the 11th century",
+      "a": "the four-line staff",
+      "near": [
+       "early neumes",
+       "sargam"
+      ],
+      "w": "p2"
+     },
+     {
+      "q": "numbers on six lines tell you at which fret to press",
+      "a": "guitar tablature",
+      "near": [
+       "number notation (jianpu)",
+       "guqin tablature"
+      ],
+      "w": "p3"
+     },
+     {
+      "q": "the figures 1 to 7 stand for the steps of the scale; popular in China today",
+      "a": "number notation (jianpu)",
+      "near": [
+       "guitar tablature",
+       "gongche notation"
+      ],
+      "w": "p4"
+     },
+     {
+      "q": "Chinese characters name the notes; it is called after two of them",
+      "a": "gongche notation",
+      "near": [
+       "number notation (jianpu)",
+       "guqin tablature"
+      ],
+      "w": "p5"
+     },
+     {
+      "q": "one packed character tells string, finger and stroke for a seven-string zither",
+      "a": "guqin tablature",
+      "near": [
+       "gongche notation",
+       "guitar tablature"
+      ],
+      "w": "p6"
+     },
+     {
+      "q": "clay tablets from about 1400 BCE, found in a palace in Syria",
+      "a": "the songs of Ugarit",
+      "near": [
+       "the Seikilos stone",
+       "the rock of Kudumiyanmalai"
+      ],
+      "w": "p7"
+     },
+     {
+      "q": "a short complete song, cut into a pillar in Greek letters and signs",
+      "a": "the Seikilos stone",
+      "near": [
+       "the songs of Ugarit",
+       "the rock of Kudumiyanmalai"
+      ],
+      "w": "p8"
+     },
+     {
+      "q": "note signs cut into a rock in South India, 7th or 8th century",
+      "a": "the rock of Kudumiyanmalai",
+      "near": [
+       "the songs of Ugarit",
+       "sargam"
+      ],
+      "w": "p9"
+     },
+     {
+      "q": "Sa, Re, Ga, Ma, Pa, Dha, Ni",
+      "a": "sargam",
+      "near": [
+       "the four-line staff",
+       "number notation (jianpu)"
+      ],
+      "w": "p10"
+     },
+     {
+      "q": "raised dots in cells of six, read with the fingertips",
+      "a": "braille music",
+      "near": [
+       "guitar tablature",
+       "sargam"
+      ],
+      "w": "p11"
+     },
+     {
+      "q": "made in Korea in the time of King Sejong; it shows time as well as pitch",
+      "a": "jeongganbo",
+      "near": [
+       "gongche notation",
+       "number notation (jianpu)"
+      ],
+      "w": "p12"
+     },
+     {
+      "q": "chords are numbered 1 to 7, so a studio band can change key at once",
+      "a": "the Nashville number system",
+      "near": [
+       "number notation (jianpu)",
+       "guitar tablature"
+      ],
+      "w": "p13"
+     },
+     {
+      "q": "Petrucci’s book of songs in several voices, from Venice in 1501",
+      "a": "the first part-music from movable type",
+      "near": [
+       "the four-line staff",
+       "the songs of Ugarit"
+      ],
+      "w": "p14"
+     },
+     {
+      "q": "the player works from shapes and drawings, and much is left free",
+      "a": "graphic notation",
+      "near": [
+       "early neumes",
+       "guitar tablature"
+      ],
+      "w": "p15"
+     },
+     {
+      "q": "no paper at all: a teacher sings, the pupil answers, for years",
+      "a": "learning by ear",
+      "near": [
+       "early neumes",
+       "graphic notation"
+      ],
+      "w": "p16"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-sign-tell",
+   "can": "sign",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tells",
+    "groups": {
+     "p": "how high or low the note is",
+     "l": "how long the note or silence is",
+     "f": "where or how to use the hands"
+    },
+    "items": [
+     {
+      "t": "Staff: a note head sits on a higher line than the one before.",
+      "g": "p",
+      "e": {
+       "l": "mixes-up-what-a-sign-tells",
+       "f": "mixes-up-what-a-sign-tells"
+      }
+     },
+     {
+      "t": "Staff: a sharp stands in front of a note.",
+      "g": "p",
+      "e": {
+       "l": "mixes-up-what-a-sign-tells",
+       "f": "mixes-up-what-a-sign-tells"
+      }
+     },
+     {
+      "t": "Neumes: one sign is set higher above the text than its neighbor.",
+      "g": "p",
+      "e": {
+       "l": "mixes-up-what-a-sign-tells",
+       "f": "mixes-up-what-a-sign-tells"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Number notation: the figure 5 instead of the figure 3.",
+      "g": "p",
+      "e": {
+       "l": "mixes-up-what-a-sign-tells",
+       "f": "mixes-up-what-a-sign-tells"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Number notation: a dot over the figure.",
+      "g": "p",
+      "e": {
+       "l": "mixes-up-what-a-sign-tells",
+       "f": "mixes-up-what-a-sign-tells"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Number notation: two dots below the figure.",
+      "g": "p",
+      "e": {
+       "l": "mixes-up-what-a-sign-tells",
+       "f": "mixes-up-what-a-sign-tells"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Gongche: another character is written in the column.",
+      "g": "p",
+      "e": {
+       "l": "mixes-up-what-a-sign-tells",
+       "f": "mixes-up-what-a-sign-tells"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Sargam: “Pa” follows “Sa”.",
+      "g": "p",
+      "e": {
+       "l": "mixes-up-what-a-sign-tells",
+       "f": "mixes-up-what-a-sign-tells"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Staff: a clef at the left edge.",
+      "g": "p",
+      "e": {
+       "l": "mixes-up-what-a-sign-tells",
+       "f": "mixes-up-what-a-sign-tells"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Staff: two flats at the start of each line.",
+      "g": "p",
+      "e": {
+       "l": "mixes-up-what-a-sign-tells",
+       "f": "mixes-up-what-a-sign-tells"
+      }
+     },
+     {
+      "t": "Letters: “G” is written after “E”.",
+      "g": "p",
+      "e": {
+       "l": "mixes-up-what-a-sign-tells",
+       "f": "mixes-up-what-a-sign-tells"
+      }
+     },
+     {
+      "t": "Staff: a hollow head with no stem instead of a black one with a stem.",
+      "g": "l",
+      "e": {
+       "p": "mixes-up-what-a-sign-tells",
+       "f": "mixes-up-what-a-sign-tells"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Staff: a flag is added to the stem.",
+      "g": "l",
+      "e": {
+       "p": "mixes-up-what-a-sign-tells",
+       "f": "mixes-up-what-a-sign-tells"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Staff: a small dot to the right of the head.",
+      "g": "l",
+      "e": {
+       "p": "mixes-up-what-a-sign-tells",
+       "f": "mixes-up-what-a-sign-tells"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Staff: a curved line joins two heads of the same pitch.",
+      "g": "l",
+      "e": {
+       "p": "mixes-up-what-a-sign-tells",
+       "f": "mixes-up-what-a-sign-tells"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Number notation: a line is drawn under the figure.",
+      "g": "l",
+      "e": {
+       "p": "mixes-up-what-a-sign-tells",
+       "f": "mixes-up-what-a-sign-tells"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Number notation: two dashes follow the figure.",
+      "g": "l",
+      "e": {
+       "p": "mixes-up-what-a-sign-tells",
+       "f": "mixes-up-what-a-sign-tells"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Number notation: the figure 0.",
+      "g": "l",
+      "e": {
+       "p": "mixes-up-what-a-sign-tells",
+       "f": "mixes-up-what-a-sign-tells"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Staff: a small black block hangs from a line.",
+      "g": "l",
+      "e": {
+       "p": "mixes-up-what-a-sign-tells",
+       "f": "mixes-up-what-a-sign-tells"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Jeongganbo: a syllable fills one box, and the next box stays empty.",
+      "g": "l",
+      "e": {
+       "p": "mixes-up-what-a-sign-tells",
+       "f": "mixes-up-what-a-sign-tells"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Two sixteenth notes are written instead of one eighth note.",
+      "g": "l",
+      "e": {
+       "p": "mixes-up-what-a-sign-tells",
+       "f": "mixes-up-what-a-sign-tells"
+      }
+     },
+     {
+      "t": "Staff: a squiggle that means one beat of nothing.",
+      "g": "l",
+      "e": {
+       "p": "mixes-up-what-a-sign-tells",
+       "f": "mixes-up-what-a-sign-tells"
+      }
+     },
+     {
+      "t": "Tablature: a 3 on the lowest line.",
+      "g": "f",
+      "e": {
+       "p": "mixes-up-what-a-sign-tells",
+       "l": "mixes-up-what-a-sign-tells"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Tablature: a 0 on the second line.",
+      "g": "f",
+      "e": {
+       "p": "mixes-up-what-a-sign-tells",
+       "l": "mixes-up-what-a-sign-tells"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Guqin: a sign for “pluck outward with the middle finger”.",
+      "g": "f",
+      "e": {
+       "p": "mixes-up-what-a-sign-tells",
+       "l": "mixes-up-what-a-sign-tells"
+      }
+     },
+     {
+      "t": "Guqin: a number for the string.",
+      "g": "f",
+      "e": {
+       "p": "mixes-up-what-a-sign-tells",
+       "l": "mixes-up-what-a-sign-tells"
+      }
+     },
+     {
+      "t": "Piano: a small 1 over a note, for the thumb.",
+      "g": "f",
+      "e": {
+       "p": "mixes-up-what-a-sign-tells",
+       "l": "mixes-up-what-a-sign-tells"
+      }
+     },
+     {
+      "t": "Violin: a sign for “bow down”.",
+      "g": "f",
+      "e": {
+       "p": "mixes-up-what-a-sign-tells",
+       "l": "mixes-up-what-a-sign-tells"
+      }
+     },
+     {
+      "t": "Recorder: a chart of black and white holes.",
+      "g": "f",
+      "e": {
+       "p": "mixes-up-what-a-sign-tells",
+       "l": "mixes-up-what-a-sign-tells"
+      }
+     },
+     {
+      "t": "A chord box: six lines with three black dots on them.",
+      "g": "f",
+      "e": {
+       "p": "mixes-up-what-a-sign-tells",
+       "l": "mixes-up-what-a-sign-tells"
+      }
+     },
+     {
+      "t": "Piano: “L.H.” under a note in the upper staff.",
+      "g": "f",
+      "e": {
+       "p": "mixes-up-what-a-sign-tells",
+       "l": "mixes-up-what-a-sign-tells"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Drum book: R L R R.",
+      "g": "f",
+      "e": {
+       "p": "mixes-up-what-a-sign-tells",
+       "l": "mixes-up-what-a-sign-tells"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Lute: a letter on a line, a for the open string, b for the first fret.",
+      "g": "f",
+      "e": {
+       "p": "mixes-up-what-a-sign-tells",
+       "l": "mixes-up-what-a-sign-tells"
+      },
+      "w": "w21"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-came-first",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 8,
+   "params": {
+    "lines": [
+     {
+      "id": "dates",
+      "steps": [
+       "clay tablets with a hymn, Ugarit",
+       "a song on a Greek pillar, the Seikilos stone",
+       "a guqin piece written out in words, in a surviving Chinese scroll",
+       "neumes above the words of European chant",
+       "Guido teaches with lines at Arezzo",
+       "songs in several voices from movable type, Venice",
+       "raised dots for blind musicians, Louis Braille"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-numbers-and-tabs",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "read",
+    "items": [
+     {
+      "id": "i1",
+      "a": "A",
+      "no": {
+       "D": "counts-from-the-wrong-note",
+       "B": "counts-from-the-wrong-note"
+      },
+      "show": "Number notation. Key: 1 = G. You read the figure 2."
+     },
+     {
+      "id": "i2",
+      "a": "A",
+      "no": {
+       "E": "counts-from-the-wrong-note",
+       "B♭": "counts-from-the-wrong-note"
+      },
+      "show": "A Chinese song sheet says “1 = F”. The next figure is 3."
+     },
+     {
+      "id": "i3",
+      "a": "C♯",
+      "no": {
+       "B": "counts-from-the-wrong-note",
+       "D": "counts-from-the-wrong-note"
+      },
+      "show": "A choir sings from numbers in the key of D major. The altos stop on 7."
+     },
+     {
+      "id": "i4",
+      "a": "C",
+      "no": {
+       "D": "counts-from-the-wrong-note",
+       "B♭": "counts-from-the-wrong-note"
+      },
+      "show": "Your friend sends a tune in figures and writes: do is B♭. It ends on 2."
+     },
+     {
+      "id": "i5",
+      "a": "E",
+      "no": {
+       "B": "counts-from-the-wrong-note",
+       "F": "counts-from-the-wrong-note"
+      },
+      "show": "Number notation. Key: 1 = C. You read the figure 3."
+     },
+     {
+      "id": "i6",
+      "a": "F♯",
+      "no": {
+       "B": "counts-from-the-wrong-note",
+       "G": "counts-from-the-wrong-note"
+      },
+      "show": "A Chinese song sheet says “1 = G”. The next figure is 7."
+     },
+     {
+      "id": "i7",
+      "a": "A",
+      "no": {
+       "G": "counts-from-the-wrong-note",
+       "B": "counts-from-the-wrong-note"
+      },
+      "show": "A choir sings from numbers in the key of D major. The altos stop on 5."
+     },
+     {
+      "id": "i8",
+      "a": "D",
+      "no": {
+       "A": "counts-from-the-wrong-note",
+       "E": "counts-from-the-wrong-note"
+      },
+      "show": "Your friend sends a tune in figures and writes: do is F. It ends on 6."
+     },
+     {
+      "id": "i9",
+      "a": "D",
+      "no": {
+       "E": "counts-from-the-wrong-note",
+       "E♭": "counts-from-the-wrong-note"
+      },
+      "show": "Number notation. Key: 1 = B♭. You read the figure 3."
+     },
+     {
+      "id": "i10",
+      "a": "C",
+      "no": {
+       "F": "counts-from-the-wrong-note",
+       "D": "counts-from-the-wrong-note"
+      },
+      "show": "A Chinese song sheet says “1 = G”. The next figure is 4."
+     },
+     {
+      "id": "i11",
+      "a": "C",
+      "no": {
+       "G": "counts-from-the-wrong-note",
+       "D": "counts-from-the-wrong-note"
+      },
+      "show": "A choir sings from numbers in the key of F major. The altos stop on 5."
+     },
+     {
+      "id": "i12",
+      "a": "F♯",
+      "no": {
+       "E": "counts-from-the-wrong-note",
+       "G": "counts-from-the-wrong-note"
+      },
+      "show": "Your friend sends a tune in figures and writes: do is D. It ends on 3."
+     },
+     {
+      "id": "i13",
+      "a": "G",
+      "no": {
+       "G♯/A♭": "counts-frets-wrong",
+       "F♯/G♭": "counts-frets-wrong"
+      },
+      "show": "Guitar tablature. The string is tuned to E; the number on it is 3."
+     },
+     {
+      "id": "i14",
+      "a": "B",
+      "no": {
+       "C": "counts-frets-wrong",
+       "A♯/B♭": "counts-frets-wrong"
+      },
+      "show": "A tab for bass guitar shows 2 on the A string."
+     },
+     {
+      "id": "i15",
+      "a": "F♯/G♭",
+      "no": {
+       "G": "counts-frets-wrong",
+       "F": "counts-frets-wrong"
+      },
+      "show": "Ukulele or guitar, it is the same idea: open string D, finger at fret 4."
+     },
+     {
+      "id": "i16",
+      "a": "A",
+      "no": {
+       "A♯/B♭": "counts-frets-wrong",
+       "G♯/A♭": "counts-frets-wrong"
+      },
+      "show": "Guitar tablature. The string is tuned to G; the number on it is 2."
+     },
+     {
+      "id": "i17",
+      "a": "C",
+      "no": {
+       "C♯/D♭": "counts-frets-wrong",
+       "B": "counts-frets-wrong"
+      },
+      "show": "A tab for bass guitar shows 1 on the B string."
+     },
+     {
+      "id": "i18",
+      "a": "A",
+      "no": {
+       "A♯/B♭": "counts-frets-wrong",
+       "G♯/A♭": "counts-frets-wrong"
+      },
+      "show": "Ukulele or guitar, it is the same idea: open string E, finger at fret 5."
+     },
+     {
+      "id": "i19",
+      "a": "E",
+      "no": {
+       "F": "counts-frets-wrong",
+       "D♯/E♭": "counts-frets-wrong"
+      },
+      "show": "Guitar tablature. The string is tuned to A; the number on it is 7."
+     },
+     {
+      "id": "i20",
+      "a": "G",
+      "no": {
+       "G♯/A♭": "counts-frets-wrong",
+       "F♯/G♭": "counts-frets-wrong"
+      },
+      "show": "A tab for bass guitar shows 5 on the D string."
+     },
+     {
+      "id": "i21",
+      "a": "C",
+      "no": {
+       "C♯/D♭": "counts-frets-wrong",
+       "B": "counts-frets-wrong"
+      },
+      "show": "Ukulele or guitar, it is the same idea: open string G, finger at fret 5."
+     },
+     {
+      "id": "i22",
+      "a": "1 beat",
+      "no": {
+       "2 beats": "misreads-the-length",
+       "1/2 beat": "misreads-the-length"
+      },
+      "show": "Number notation: the figure 6 and nothing else."
+     },
+     {
+      "id": "i23",
+      "a": "1/2 beat",
+      "no": {
+       "2 beats": "misreads-the-length",
+       "1/4 beat": "misreads-the-length"
+      },
+      "show": "You read the figure 6 with one line under it."
+     },
+     {
+      "id": "i24",
+      "a": "1/4 beat",
+      "no": {
+       "1/2 beat": "misreads-the-length",
+       "4 beats": "misreads-the-length"
+      },
+      "show": "On the sheet stands the figure 6 with two lines under it."
+     },
+     {
+      "id": "i25",
+      "a": "2 beats",
+      "no": {
+       "1 beat": "misreads-the-length",
+       "1/2 beat": "misreads-the-length"
+      },
+      "show": "Number notation: the figure 3 and one dash after it."
+     },
+     {
+      "id": "i26",
+      "a": "4 beats",
+      "no": {
+       "3 beats": "misreads-the-length",
+       "1/4 beat": "misreads-the-length"
+      },
+      "show": "You read the figure 3 and three dashes after it."
+     },
+     {
+      "id": "i27",
+      "a": "1 1/2 beats",
+      "no": {
+       "2 beats": "misreads-the-length",
+       "1 beat": "misreads-the-length"
+      },
+      "show": "On the sheet stands the figure 5 with a dot at its right side."
+     },
+     {
+      "id": "i28",
+      "a": "3 beats",
+      "no": {
+       "2 beats": "misreads-the-length",
+       "1/4 beat": "misreads-the-length"
+      },
+      "show": "Number notation: the figure 2 and two dashes after it."
+     },
+     {
+      "id": "i29",
+      "a": "an octave higher",
+      "no": {
+       "half a beat longer": "confuses-the-octave-dot",
+       "an octave lower": "confuses-the-octave-dot"
+      },
+      "show": "Key 1 = C. The figure 1 has a dot above it."
+     },
+     {
+      "id": "i30",
+      "a": "an octave lower",
+      "no": {
+       "an octave higher": "confuses-the-octave-dot",
+       "half a beat longer": "confuses-the-octave-dot"
+      },
+      "show": "A song sheet in figures: the last 6 has a dot below it."
+     },
+     {
+      "id": "i31",
+      "a": "an octave higher",
+      "no": {
+       "played short": "confuses-the-octave-dot",
+       "an octave lower": "confuses-the-octave-dot"
+      },
+      "show": "One 5 is plain. The next has a dot straight over it."
+     },
+     {
+      "id": "i32",
+      "a": "two octaves lower",
+      "no": {
+       "two beats longer": "confuses-the-octave-dot",
+       "two notes lower": "confuses-the-octave-dot"
+      },
+      "show": "A figure has two dots below it."
+     }
+    ]
+   }
+  },
+  {
+   "id": "invent-your-own-signs",
+   "can": "invent",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "j": "five hand sounds on a table: tap, knock, rub, flat hand, silence",
+      "x": "which sound, and when"
+     },
+     {
+      "j": "a tune hummed on three heights: low, middle, high",
+      "x": "how high, and how long"
+     },
+     {
+      "j": "a dance for two hands with no sound at all",
+      "x": "which hand, where, and when"
+     },
+     {
+      "j": "the sounds of one minute at your window",
+      "x": "what, how loud, and when"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "write down {j}; no letters, no numbers and no notes that you know",
+   "ask": "make up eight to twelve seconds of it | write it with signs of your own; show {x} | draw a key: each sign and what it means | give the sheet and the key to a partner, or put them away and read them yourself tomorrow; no hints | compare: what came back, and what was lost? | change one sign so that this part survives | then say which real system yours is most like, and what it leaves out on purpose",
+   "watch": [
+    {
+     "see": "the reader gets the order but not the speed",
+     "means": "your signs may show what, not how long",
+     "next": "use distance on the paper for time"
+    },
+    {
+     "see": "the reader asks what a sign means",
+     "means": "the key has a gap",
+     "next": "add it to the key, not by word of mouth"
+    },
+    {
+     "see": "you need more than eight signs",
+     "means": "that is hard to read at speed",
+     "next": "combine two signs, one for what and one for how"
+    },
+    {
+     "see": "something is lost that you never wrote",
+     "means": "every system leaves things out; players learn them by ear",
+     "next": "decide: must it be on paper?"
+    }
+   ],
+   "safety": "light taps only; sing, do not shout; nothing loud close to an ear; music at a volume you can talk over; headphones low, or none"
+  }
+ ],
+ "left_out": {
+  "pictures of old manuscripts": "the engine shows words only; the lesson says what to search for",
+  "lines and spaces of the staff": "reading simple staff notation covers them",
+  "the first writer of each system": "often unknown or disputed"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Musical_notation",
+  "https://en.wikipedia.org/wiki/Hurrian_songs",
+  "https://en.wikipedia.org/wiki/Seikilos_epitaph",
+  "https://en.wikipedia.org/wiki/Neume",
+  "https://en.wikipedia.org/wiki/Guido_of_Arezzo",
+  "https://en.wikipedia.org/wiki/Ottaviano_Petrucci",
+  "https://en.wikipedia.org/wiki/Numbered_musical_notation",
+  "https://en.wikipedia.org/wiki/Tablature",
+  "https://en.wikipedia.org/wiki/Guqin_notation",
+  "https://en.wikipedia.org/wiki/Gongche_notation",
+  "https://en.wikipedia.org/wiki/Braille_music"
+ ],
+ "lines": {
+  "sys": "which way of writing music, or which find, is this?",
+  "sys.flip": "what is true of this?",
+  "sys.why": "each system was made for certain players and their needs",
+  "sys.p1": "early neumes remind you of a tune you have already heard",
+  "sys.p2": "lines fix the height of each note, so singers can learn an unknown song faster",
+  "sys.p3": "tablature shows the place of the finger, not the name of the note",
+  "sys.p4": "in number notation 1 is do, whatever the key",
+  "sys.p5": "gong and che are two of the note characters",
+  "sys.p6": "it describes what the hands do; players must work out the rhythm",
+  "sys.p7": "one of them, a hymn to Nikkal, is the oldest nearly complete written song",
+  "sys.p8": "it is the oldest song that survives whole, from the 1st or 2nd century",
+  "sys.p9": "the signs stand in the Pallava-Grantha script",
+  "sys.p10": "these syllables name the seven notes in Indian music",
+  "sys.p11": "it uses the cells of braille writing with other meanings; Louis Braille began it",
+  "sys.p12": "it was the first in East Asia to show rhythm as well as pitch",
+  "sys.p13": "the numbers stand for chords of the key, not for single notes",
+  "sys.p14": "music had been printed before, but not in several voices from movable type",
+  "sys.p15": "some composers of the 20th and 21st centuries use it",
+  "sys.p16": "this is a method with its own exact training, not a lack of one",
+  "tells": "what does this sign tell the player above all?",
+  "tells.p": "it answers the question: how high?",
+  "tells.l": "it answers the question: how long?",
+  "tells.f": "it answers the question: what do my hands do?",
+  "tells.w1": "later neumes were set at different heights to show up and down",
+  "tells.w2": "the figures are steps of the scale",
+  "tells.w3": "here a dot over or under a figure shifts it by an octave; it has nothing to do with length",
+  "tells.w4": "two octaves lower",
+  "tells.w5": "each character names a note",
+  "tells.w6": "Pa lies a fifth above Sa",
+  "tells.w7": "it says which line stands for which note",
+  "tells.w8": "that is a whole note instead of a quarter note",
+  "tells.w9": "one flag halves the note",
+  "tells.w10": "beside the head it adds half the length",
+  "tells.w11": "that is a tie: the two become one long note",
+  "tells.w12": "one line under it halves the note",
+  "tells.w13": "each dash adds one beat",
+  "tells.w14": "0 is a silence there",
+  "tells.w15": "that is a rest of four beats",
+  "tells.w16": "the boxes are units of time",
+  "tells.w17": "press the third fret of that string",
+  "tells.w18": "0 is the open string: press nothing",
+  "tells.w19": "L.H. means left hand.",
+  "tells.w20": "right hand, left hand",
+  "tells.w21": "the letters are frets here, not note names",
+  "dates": "put them in order of time, the oldest at the top",
+  "dates.why": "Ugarit about 1400 BCE, Seikilos 1st or 2nd century, the guqin scroll 7th century, neumes about the 9th, Guido about 1025, Venice 1501, Braille 19th century",
+  "read.i1": "which note is that?",
+  "read.i1.why": "the scale: G A B C D E F♯; number 2 is A",
+  "read.i2": "which note is that?",
+  "read.i2.why": "the scale: F G A B♭ C D E; number 3 is A",
+  "read.i3": "which note is that?",
+  "read.i3.why": "the scale: D E F♯ G A B C♯; number 7 is C♯",
+  "read.i4": "which note is that?",
+  "read.i4.why": "the scale: B♭ C D E♭ F G A; number 2 is C",
+  "read.i5": "which note is that?",
+  "read.i5.why": "the scale: C D E F G A B; number 3 is E",
+  "read.i6": "which note is that?",
+  "read.i6.why": "the scale: G A B C D E F♯; number 7 is F♯",
+  "read.i7": "which note is that?",
+  "read.i7.why": "the scale: D E F♯ G A B C♯; number 5 is A",
+  "read.i8": "which note is that?",
+  "read.i8.why": "the scale: F G A B♭ C D E; number 6 is D",
+  "read.i9": "which note is that?",
+  "read.i9.why": "the scale: B♭ C D E♭ F G A; number 3 is D",
+  "read.i10": "which note is that?",
+  "read.i10.why": "the scale: G A B C D E F♯; number 4 is C",
+  "read.i11": "which note is that?",
+  "read.i11.why": "the scale: F G A B♭ C D E; number 5 is C",
+  "read.i12": "which note is that?",
+  "read.i12.why": "the scale: D E F♯ G A B C♯; number 3 is F♯",
+  "read.i13": "which note sounds? (fret 1 is one half step up)",
+  "read.i13.why": "3 half steps above E: F F♯/G♭ G",
+  "read.i14": "which note sounds? (fret 1 is one half step up)",
+  "read.i14.why": "2 half steps above A: A♯/B♭ B",
+  "read.i15": "which note sounds? (fret 1 is one half step up)",
+  "read.i15.why": "4 half steps above D: D♯/E♭ E F F♯/G♭",
+  "read.i16": "which note sounds? (fret 1 is one half step up)",
+  "read.i16.why": "2 half steps above G: G♯/A♭ A",
+  "read.i17": "which note sounds? (fret 1 is one half step up)",
+  "read.i17.why": "1 half steps above B: C",
+  "read.i18": "which note sounds? (fret 1 is one half step up)",
+  "read.i18.why": "5 half steps above E: F F♯/G♭ G G♯/A♭ A",
+  "read.i19": "which note sounds? (fret 1 is one half step up)",
+  "read.i19.why": "7 half steps above A: A♯/B♭ B C C♯/D♭ D D♯/E♭ E",
+  "read.i20": "which note sounds? (fret 1 is one half step up)",
+  "read.i20.why": "5 half steps above D: D♯/E♭ E F F♯/G♭ G",
+  "read.i21": "which note sounds? (fret 1 is one half step up)",
+  "read.i21.why": "5 half steps above G: G♯/A♭ A A♯/B♭ B C",
+  "read.i22": "how long does it last?",
+  "read.i22.why": "a plain figure lasts one beat",
+  "read.i23": "how long does it last?",
+  "read.i23.why": "one line under it halves the beat",
+  "read.i24": "how long does it last?",
+  "read.i24.why": "two lines halve it twice",
+  "read.i25": "how long does it last?",
+  "read.i25.why": "one beat and one more for the dash",
+  "read.i26": "how long does it last?",
+  "read.i26.why": "one beat and three more for the dashes",
+  "read.i27": "how long does it last?",
+  "read.i27.why": "a dot at the side adds half the length",
+  "read.i28": "how long does it last?",
+  "read.i28.why": "one beat and two more",
+  "read.i29": "how does it differ from the plain figure?",
+  "read.i29.why": "a dot above lifts the note by an octave",
+  "read.i30": "how does it differ from the plain figure?",
+  "read.i30.why": "a dot below drops the note by an octave",
+  "read.i31": "how does it differ from the plain figure?",
+  "read.i31.why": "over a figure the dot is not a staccato sign; it lifts the note by an octave",
+  "read.i32": "how does it differ from the plain figure?",
+  "read.i32.why": "each dot below is one octave down"
+ }
+}

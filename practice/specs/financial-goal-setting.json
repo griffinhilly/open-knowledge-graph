@@ -1,0 +1,1153 @@
+{
+ "topic": "financial-goal-setting",
+ "learner": "self",
+ "understand": {
+  "three": "a goal says what for, how much, and by when; without one of these it is a wish",
+  "sum": "what is missing, shared by the months, is the amount for each month",
+  "fit": "compare it with what is left over each month; if it does not fit, change the date, the amount or the budget",
+  "change": "a goal may be changed; that is no failure",
+  "many": "two goals share the same money; an order is needed",
+  "value": "which goal is worth it is for the person to say and is not scored"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "sees what a goal still lacks"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "works out the monthly amount, the time and the gap"
+  },
+  "fit": {
+   "claim": "explain",
+   "does": "finds why a goal does not hold and what can be changed"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "turns an invented wish into a goal that fits and mends it"
+  }
+ },
+ "errors": {
+  "goalorwhatismi-as-c": {
+   "looks": "puts something else under \"complete\"",
+   "suggests": "may have filled in what is not there",
+   "next": "find the dollars, then find the date"
+  },
+  "goalorwhatismi-as-a": {
+   "looks": "puts something else under \"the amount is missing\"",
+   "suggests": "may have looked for something else first",
+   "next": "is there a number of dollars?"
+  },
+  "goalorwhatismi-as-d": {
+   "looks": "puts something else under \"the date is missing\"",
+   "suggests": "may have looked for something else first",
+   "next": "is there an end in time?"
+  },
+  "forgets-the-start": {
+   "looks": "leaves out what is already there",
+   "suggests": "may have read past it",
+   "next": "take off first what is saved"
+  },
+  "adds-the-start": {
+   "looks": "adds what is there to the target",
+   "suggests": "may have lost the direction",
+   "next": "what is there makes the rest smaller"
+  },
+  "shares-by-the-costs": {
+   "looks": "shares the goal by what goes out",
+   "suggests": "the numbers stand close together",
+   "next": "only what is left over goes to the goal"
+  },
+  "one-month-off": {
+   "looks": "counts one month too many or too few",
+   "suggests": "may have slipped while counting",
+   "next": "the last month counts too"
+  },
+  "gives-what-is-left": {
+   "looks": "gives what is left over each month",
+   "suggests": "may have answered another question",
+   "next": "how much is needed, and how much is there?"
+  },
+  "small-slip": {
+   "looks": "is off by a little",
+   "suggests": "may have slipped in sharing or taking away",
+   "next": "check: amount for one month times the months"
+  },
+  "gives-what-is-needed": {
+   "looks": "gives the amount needed each month",
+   "suggests": "may have stopped one step early",
+   "next": "compare it with what is left over"
+  },
+  "takes-the-start-off-twice": {
+   "looks": "takes off twice what is there",
+   "suggests": "may have done the first step again",
+   "next": "once is enough"
+  },
+  "adds-the-gap-wrongly": {
+   "looks": "adds what is left over where it comes off",
+   "suggests": "may have lost the direction",
+   "next": "needed each month, less what is there each month"
+  },
+  "adds-the-weeks": {
+   "looks": "gives what is missing for the whole time",
+   "suggests": "may have stopped one step early",
+   "next": "share it by the months"
+  },
+  "never-change": {
+   "looks": "thinks that a goal is fixed for good",
+   "suggests": "giving up and changing look alike",
+   "next": "what has changed since, the date or the money?"
+  },
+  "blames-the-will": {
+   "looks": "puts it down to a weak will",
+   "suggests": "it is often said like that",
+   "next": "do the numbers work at all?"
+  },
+  "date-is-no-matter": {
+   "looks": "leaves the date out",
+   "suggests": "the amount draws the eye",
+   "next": "by when, and how many months is that?"
+  },
+  "sum-does-not-fit": {
+   "looks": "does not compare the goal with what is left over",
+   "suggests": "the wish is strong",
+   "next": "what is left over each month?"
+  },
+  "amount-is-no-matter": {
+   "looks": "leaves the amount out",
+   "suggests": "a date sounds like a plan",
+   "next": "how much is it?"
+  },
+  "does-not-fit-the-scene": {
+   "looks": "picks something that sounds possible",
+   "suggests": "may have gone by what sounds right",
+   "next": "read the scene again: what follows from it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "goal-or-what-is-missing",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "goalorwhatismi",
+    "groups": {
+     "c": "complete",
+     "a": "the amount is missing",
+     "d": "the date is missing"
+    },
+    "items": [
+     {
+      "t": "420 dollars for a used cello by June 1",
+      "g": "c",
+      "e": {
+       "a": "goalorwhatismi-as-a",
+       "d": "goalorwhatismi-as-d"
+      }
+     },
+     {
+      "t": "By Christmas I want 90 dollars for gifts",
+      "g": "c",
+      "e": {
+       "a": "goalorwhatismi-as-a",
+       "d": "goalorwhatismi-as-d"
+      }
+     },
+     {
+      "t": "A tent for 150 dollars, ten months from now",
+      "g": "c",
+      "e": {
+       "a": "goalorwhatismi-as-a",
+       "d": "goalorwhatismi-as-d"
+      }
+     },
+     {
+      "t": "I pay back 75 dollars to Ana before school starts",
+      "g": "c",
+      "e": {
+       "a": "goalorwhatismi-as-a",
+       "d": "goalorwhatismi-as-d"
+      }
+     },
+     {
+      "t": "In two years: 1,200 dollars for a class trip",
+      "g": "c",
+      "e": {
+       "a": "goalorwhatismi-as-a",
+       "d": "goalorwhatismi-as-d"
+      }
+     },
+     {
+      "t": "By my birthday in May, 60 dollars for skates",
+      "g": "c",
+      "e": {
+       "a": "goalorwhatismi-as-a",
+       "d": "goalorwhatismi-as-d"
+      }
+     },
+     {
+      "t": "200 dollars for a vet, in savings by fall",
+      "g": "c",
+      "e": {
+       "a": "goalorwhatismi-as-a",
+       "d": "goalorwhatismi-as-d"
+      }
+     },
+     {
+      "t": "Eight weeks from now I need 48 dollars for the fair",
+      "g": "c",
+      "e": {
+       "a": "goalorwhatismi-as-a",
+       "d": "goalorwhatismi-as-d"
+      }
+     },
+     {
+      "t": "A 35-dollar chess clock, bought by the end of March",
+      "g": "c",
+      "e": {
+       "a": "goalorwhatismi-as-a",
+       "d": "goalorwhatismi-as-d"
+      }
+     },
+     {
+      "t": "By next summer, 300 dollars for a language course",
+      "g": "c",
+      "e": {
+       "a": "goalorwhatismi-as-a",
+       "d": "goalorwhatismi-as-d"
+      }
+     },
+     {
+      "t": "I want a new bicycle by April",
+      "g": "a",
+      "e": {
+       "c": "goalorwhatismi-as-c",
+       "d": "goalorwhatismi-as-d"
+      }
+     },
+     {
+      "t": "By fall there will be money for a trip",
+      "g": "a",
+      "e": {
+       "c": "goalorwhatismi-as-c",
+       "d": "goalorwhatismi-as-d"
+      }
+     },
+     {
+      "t": "Something for bad days, saved by December",
+      "g": "a",
+      "e": {
+       "c": "goalorwhatismi-as-c",
+       "d": "goalorwhatismi-as-d"
+      }
+     },
+     {
+      "t": "In one year I will pay for a camera",
+      "g": "a",
+      "e": {
+       "c": "goalorwhatismi-as-c",
+       "d": "goalorwhatismi-as-d"
+      }
+     },
+     {
+      "t": "Before summer I want to have saved a lot",
+      "g": "a",
+      "e": {
+       "c": "goalorwhatismi-as-c",
+       "d": "goalorwhatismi-as-d"
+      }
+     },
+     {
+      "t": "By next Friday I pay back what I owe Tom",
+      "g": "a",
+      "e": {
+       "c": "goalorwhatismi-as-c",
+       "d": "goalorwhatismi-as-d"
+      }
+     },
+     {
+      "t": "A bigger tank for the fish by New Year",
+      "g": "a",
+      "e": {
+       "c": "goalorwhatismi-as-c",
+       "d": "goalorwhatismi-as-d"
+      }
+     },
+     {
+      "t": "In six months I will afford the course",
+      "g": "a",
+      "e": {
+       "c": "goalorwhatismi-as-c",
+       "d": "goalorwhatismi-as-d"
+      }
+     },
+     {
+      "t": "By my cousin's wedding I want a good gift",
+      "g": "a",
+      "e": {
+       "c": "goalorwhatismi-as-c",
+       "d": "goalorwhatismi-as-d"
+      }
+     },
+     {
+      "t": "More in my jar by the end of the month",
+      "g": "a",
+      "e": {
+       "c": "goalorwhatismi-as-c",
+       "d": "goalorwhatismi-as-d"
+      }
+     },
+     {
+      "t": "250 dollars for a drum kit",
+      "g": "d",
+      "e": {
+       "c": "goalorwhatismi-as-c",
+       "a": "goalorwhatismi-as-a"
+      }
+     },
+     {
+      "t": "Someday I will have 1,000 dollars",
+      "g": "d",
+      "e": {
+       "c": "goalorwhatismi-as-c",
+       "a": "goalorwhatismi-as-a"
+      }
+     },
+     {
+      "t": "I will pay back the 40 dollars soon",
+      "g": "d",
+      "e": {
+       "c": "goalorwhatismi-as-c",
+       "a": "goalorwhatismi-as-a"
+      }
+     },
+     {
+      "t": "A microscope, it costs 180 dollars",
+      "g": "d",
+      "e": {
+       "c": "goalorwhatismi-as-c",
+       "a": "goalorwhatismi-as-a"
+      }
+     },
+     {
+      "t": "500 dollars in savings, as fast as I can",
+      "g": "d",
+      "e": {
+       "c": "goalorwhatismi-as-c",
+       "a": "goalorwhatismi-as-a"
+      }
+     },
+     {
+      "t": "120 dollars for new running shoes",
+      "g": "d",
+      "e": {
+       "c": "goalorwhatismi-as-c",
+       "a": "goalorwhatismi-as-a"
+      }
+     },
+     {
+      "t": "When I can, I put 60 dollars aside for a kite",
+      "g": "d",
+      "e": {
+       "c": "goalorwhatismi-as-c",
+       "a": "goalorwhatismi-as-a"
+      }
+     },
+     {
+      "t": "A 90-dollar ticket to the big match",
+      "g": "d",
+      "e": {
+       "c": "goalorwhatismi-as-c",
+       "a": "goalorwhatismi-as-a"
+      }
+     },
+     {
+      "t": "75 dollars for paint and canvas",
+      "g": "d",
+      "e": {
+       "c": "goalorwhatismi-as-c",
+       "a": "goalorwhatismi-as-a"
+      }
+     },
+     {
+      "t": "At some point, 2,000 dollars for a used piano",
+      "g": "d",
+      "e": {
+       "c": "goalorwhatismi-as-c",
+       "a": "goalorwhatismi-as-a"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-each-month-take",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatdoeseachmo",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Emre wants $600 in 10 months. $50 are there already.",
+      "a": "$55",
+      "no": {
+       "$60": "forgets-the-start",
+       "$65": "adds-the-start"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Each month $300 come in and $240 go out. Yara saves the rest for a goal of $840.",
+      "a": "14 months",
+      "no": {
+       "4 months": "shares-by-the-costs",
+       "15 months": "one-month-off"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Ben wants $550 in 10 months and has $20 left over each month.",
+      "a": "$35",
+      "no": {
+       "$20": "gives-what-is-left",
+       "$30": "small-slip"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A used canoe costs $350. In the jar: $110. The canoe trip starts in 4 months.",
+      "a": "$60",
+      "no": {
+       "$115": "adds-the-start",
+       "$48": "one-month-off"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Goal $1,500. Income $410 a month, costs $260 a month, and nothing is there yet.",
+      "a": "10 months",
+      "no": {
+       "6 months": "shares-by-the-costs",
+       "9 months": "one-month-off"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A trip costs $990 and is 11 months away. $70 a month can be saved.",
+      "a": "$20",
+      "no": {
+       "$90": "gives-what-is-needed",
+       "$70": "gives-what-is-left"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Goal: $260. Start: $80. Time: 4 months, the same amount each month.",
+      "a": "$45",
+      "no": {
+       "$25": "takes-the-start-off-twice",
+       "$36": "one-month-off"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Ben earns $230 a month by walking dogs, needs $80 of it, and saves for a $1,200 telescope.",
+      "a": "8 months",
+      "no": {
+       "15 months": "shares-by-the-costs",
+       "9 months": "one-month-off"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Goal: $675 in 9 months. Left over: $50 a month.",
+      "a": "$25",
+      "no": {
+       "$125": "adds-the-gap-wrongly",
+       "$20": "small-slip"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Kira wants $70 in 4 months. $10 are there already.",
+      "a": "$15",
+      "no": {
+       "$20": "adds-the-start",
+       "$12": "one-month-off"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Each month $270 come in and $210 go out. Emre saves the rest for a goal of $900.",
+      "a": "15 months",
+      "no": {
+       "4 months": "shares-by-the-costs",
+       "14 months": "one-month-off"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Oren wants $1,250 in 10 months and has $100 left over each month.",
+      "a": "$25",
+      "no": {
+       "$125": "gives-what-is-needed",
+       "$225": "adds-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A used canoe costs $340. In the jar: $40. The canoe trip starts in 4 months.",
+      "a": "$75",
+      "no": {
+       "$65": "takes-the-start-off-twice",
+       "$60": "one-month-off"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Goal $1,320. Income $220 a month, costs $100 a month, and nothing is there yet.",
+      "a": "11 months",
+      "no": {
+       "13 months": "shares-by-the-costs",
+       "12 months": "one-month-off"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A trip costs $460 and is 4 months away. $100 a month can be saved.",
+      "a": "$15",
+      "no": {
+       "$60": "adds-the-weeks",
+       "$10": "small-slip"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Goal: $455. Start: $70. Time: 7 months, the same amount each month.",
+      "a": "$55",
+      "no": {
+       "$65": "forgets-the-start",
+       "$75": "adds-the-start"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Nia earns $180 a month by walking dogs, needs $160 of it, and saves for a $60 telescope.",
+      "a": "3 months",
+      "no": {
+       "4 months": "one-month-off",
+       "2 months": "one-month-off"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Goal: $450 in 9 months. Left over: $20 a month.",
+      "a": "$30",
+      "no": {
+       "$20": "gives-what-is-left",
+       "$25": "small-slip"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Mateo wants $240 in 5 months. $90 are there already.",
+      "a": "$30",
+      "no": {
+       "$12": "takes-the-start-off-twice",
+       "$25": "one-month-off"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Each month $210 come in and $90 go out. Mateo saves the rest for a goal of $1,800.",
+      "a": "15 months",
+      "no": {
+       "20 months": "shares-by-the-costs",
+       "16 months": "one-month-off"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Chloe wants $630 in 6 months and has $90 left over each month.",
+      "a": "$15",
+      "no": {
+       "$195": "adds-the-gap-wrongly",
+       "$10": "small-slip"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A used canoe costs $345. In the jar: $70. The canoe trip starts in 5 months.",
+      "a": "$55",
+      "no": {
+       "$69": "forgets-the-start",
+       "$83": "adds-the-start"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Goal $240. Income $90 a month, costs $50 a month, and nothing is there yet.",
+      "a": "6 months",
+      "no": {
+       "5 months": "shares-by-the-costs",
+       "7 months": "one-month-off"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A trip costs $495 and is 9 months away. $20 a month can be saved.",
+      "a": "$35",
+      "no": {
+       "$20": "gives-what-is-left",
+       "$30": "small-slip"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Goal: $130. Start: $30. Time: 5 months, the same amount each month.",
+      "a": "$20",
+      "no": {
+       "$14": "takes-the-start-off-twice",
+       "$32": "adds-the-start"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Farah earns $300 a month by walking dogs, needs $230 of it, and saves for a $700 telescope.",
+      "a": "10 months",
+      "no": {
+       "3 months": "shares-by-the-costs",
+       "9 months": "one-month-off"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Goal: $420 in 7 months. Left over: $30 a month.",
+      "a": "$30",
+      "no": {
+       "$60": "gives-what-is-needed",
+       "$90": "adds-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Ivo wants $680 in 8 months. $80 are there already.",
+      "a": "$75",
+      "no": {
+       "$85": "forgets-the-start",
+       "$95": "adds-the-start"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Each month $160 come in and $100 go out. Chloe saves the rest for a goal of $180.",
+      "a": "3 months",
+      "no": {
+       "2 months": "shares-by-the-costs",
+       "4 months": "one-month-off"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Goran wants $720 in 12 months and has $20 left over each month.",
+      "a": "$40",
+      "no": {
+       "$20": "gives-what-is-left",
+       "$35": "small-slip"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "A used canoe costs $730. In the jar: $30. The canoe trip starts in 10 months.",
+      "a": "$70",
+      "no": {
+       "$67": "takes-the-start-off-twice",
+       "$76": "adds-the-start"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Goal $1,440. Income $310 a month, costs $190 a month, and nothing is there yet.",
+      "a": "12 months",
+      "no": {
+       "8 months": "shares-by-the-costs",
+       "11 months": "one-month-off"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "A trip costs $300 and is 3 months away. $80 a month can be saved.",
+      "a": "$20",
+      "no": {
+       "$100": "gives-what-is-needed",
+       "$60": "adds-the-weeks"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Goal: $300. Start: $20. Time: 4 months, the same amount each month.",
+      "a": "$70",
+      "no": {
+       "$65": "takes-the-start-off-twice",
+       "$56": "one-month-off"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Emre earns $250 a month by walking dogs, needs $110 of it, and saves for an $840 telescope.",
+      "a": "6 months",
+      "no": {
+       "8 months": "shares-by-the-costs",
+       "7 months": "one-month-off"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Goal: $450 in 6 months. Left over: $40 a month.",
+      "a": "$35",
+      "no": {
+       "$115": "adds-the-gap-wrongly",
+       "$30": "small-slip"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-the-plan-hold",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "doestheplanhol",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Marisol needs 250 a month for her goal. 180 are left over each month.",
+      "a": "the date, the amount or the budget",
+      "no": {
+       "nothing, the goal is lost": "never-change",
+       "only how much she wants it": "blames-the-will"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“I want to save more.”",
+      "a": "a sum and a date",
+      "no": {
+       "a much stronger wish": "blames-the-will",
+       "a second jar": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "600 dollars in 6 months. In month 3 a repair takes 120 of it.",
+      "a": "work out the months again",
+      "no": {
+       "give up, the plan is broken": "never-change",
+       "save nothing until it is made up": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Two goals: 40 a month for a trip, 50 a month for a loan. Left over: 70.",
+      "a": "Together they need 90.",
+      "no": {
+       "Two goals are never allowed.": "does-not-fit-the-scene",
+       "70 is enough for either one, so all is well.": "sum-does-not-fit"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Ben writes: “900 dollars for a computer by May.” It is March, and he saves 60 a month.",
+      "a": "The date is far too near.",
+      "no": {
+       "The computer is a bad wish.": "does-not-fit-the-scene",
+       "The amount is missing.": "amount-is-no-matter"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Hana reaches her goal two months late.",
+      "a": "She got there by a new date.",
+      "no": {
+       "Nothing, late means failed.": "never-change",
+       "It showed that she is weak.": "blames-the-will"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“By June I want to be better with money.”",
+      "a": "You could not, there is no number.",
+      "no": {
+       "By how proud I feel.": "blames-the-will",
+       "By the date, it is a good one.": "amount-is-no-matter"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Sam puts 20 aside when something is left at the end of the month. Often nothing is left.",
+      "a": "putting it aside when the pay comes",
+      "no": {
+       "waiting for a much better month to come": "does-not-fit-the-scene",
+       "wanting it more": "blames-the-will"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A family has 15 dollars left over in a month. A page tells them to save 400.",
+      "a": "The number does not fit their month.",
+      "no": {
+       "The family lacks a strong enough will.": "blames-the-will",
+       "Nothing, 400 is a good number.": "sum-does-not-fit"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "480 dollars in 12 months.",
+      "a": "40",
+      "no": {
+       "480": "does-not-fit-the-scene",
+       "12": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A game costs 60 now. In three weeks it may cost 40.",
+      "a": "which price counts",
+      "no": {
+       "whether games are good": "does-not-fit-the-scene",
+       "nothing at all": "date-is-no-matter"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Diego saves for a bicycle. Then his sister gives him hers.",
+      "a": "He may drop it or choose another.",
+      "no": {
+       "He has to go on, a goal is a goal.": "never-change",
+       "He has failed.": "blames-the-will"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The goal is 1,000 in a year. After six months 450 are there.",
+      "a": "a little behind",
+      "no": {
+       "far ahead of the plan": "sum-does-not-fit",
+       "lost": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“Shoes by May” and “80 dollars someday.”",
+      "a": "the first a sum, the second a date",
+      "no": {
+       "a date for both, for they have the sums": "amount-is-no-matter",
+       "both a sum": "date-is-no-matter"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A class wants 360 dollars for a trip and has nine bake sales.",
+      "a": "40",
+      "no": {
+       "9": "does-not-fit-the-scene",
+       "360": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Uma has to choose: a dentist's bill due in May, or a tablet. Money is there for one.",
+      "a": "what happens if each one waits",
+      "no": {
+       "which one is more fun to plan": "does-not-fit-the-scene",
+       "which one she wrote down first": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Emre works out: 45 a month for his goal. His budget shows 45 left over, down to the last dollar.",
+      "a": "One surprise breaks the plan.",
+      "no": {
+       "45 is an unlucky number.": "does-not-fit-the-scene",
+       "There is none, for it fits to the dollar.": "sum-does-not-fit"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A goal is ten years away.",
+      "a": "smaller marks on the way",
+      "no": {
+       "not looking at it again": "does-not-fit-the-scene",
+       "telling oneself to be strong": "blames-the-will"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Leo told everybody: 500 by summer. His hours at work were cut in half.",
+      "a": "a later date or a smaller sum",
+      "no": {
+       "the same line, written larger": "never-change",
+       "a line about his bad luck": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“I will save half of my pay.” Rent takes 60% of it.",
+      "a": "It cannot work now.",
+      "no": {
+       "It works with a strong will.": "blames-the-will",
+       "It works from next week on.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Kira has 100 for a goal of 340 in 8 months. She writes 340 shared by 8.",
+      "a": "the 100 she has",
+      "no": {
+       "the 8 months": "does-not-fit-the-scene",
+       "the reason for the goal": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Two people save 30 a month. One hardly feels it, one goes without lunch.",
+      "a": "that their months are not alike",
+      "no": {
+       "that one of them does not want it": "blames-the-will",
+       "that 30 is the right sum for all": "sum-does-not-fit"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Oren's goal: “100 dollars.” Farah's goal: “100 dollars for a rainy day, by March 1.”",
+      "a": "plan the amount for each month",
+      "no": {
+       "spend it when the rainy day comes": "does-not-fit-the-scene",
+       "be sure to reach it": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The goal needs 55 a month. 70 are left over.",
+      "a": "It fits, and 15 are spare.",
+      "no": {
+       "It fails by 15.": "sum-does-not-fit",
+       "The goal is too small to count.": "does-not-fit-the-scene"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "from-wish-to-line",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper and pencil",
+   "setup": "an invented person: {p}",
+   "ask": "write the wish as one line: what for, how much, by when | work out what each month takes | compare it with what is left over | if it does not fit, write two ways to fix it: a new date, a new amount or a new budget line | choose one and say why | then this happens: {e} | write the line again",
+   "watch": [
+    {
+     "see": "your line has no date",
+     "means": "then no month can be planned",
+     "next": "choose one, it may be changed later"
+    },
+    {
+     "see": "the sum for each month is larger than what is left over",
+     "means": "that happens often on the first try",
+     "next": "move the date and work it out again"
+    },
+    {
+     "see": "you cut food or medicine to make it fit",
+     "means": "a goal must not cost what is needed",
+     "next": "take the date or the amount instead"
+    },
+    {
+     "see": "after the event you wrote “failed”",
+     "means": "a new line is not a failure",
+     "next": "share what is missing by the months that are left"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "Tia wants a used guitar for 160 dollars; 25 are left over each month; 10 are in the jar",
+      "e": "in month two her brother needs 20 for shoes, and she lends it"
+     },
+     {
+      "p": "Rafi wants to pay back 270 dollars; 30 are left over each month; nothing is there",
+      "e": "from month four on only 20 are left over"
+     },
+     {
+      "p": "Two friends want a tent for 240 dollars before July, six months from now; each has 15 left over a month",
+      "e": "the tent is on sale for 200 in month five"
+     },
+     {
+      "p": "Lin wants 600 dollars for a course in ten months; 45 are left over each month; 100 are there",
+      "e": "the course is moved, and starts three months earlier"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "how sturdy a household stands": "financial-foundation-assessment",
+  "what a growing account could bring": "saving-versus-investing-fundamental-distinction",
+  "whether a goal is a good one": "never scored"
+ },
+ "sources": [
+  "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/",
+  "https://www.consumerfinance.gov/ask-cfpb/what-is-an-overdraft-en-1035/"
+ ],
+ "lines": {
+  "goalorwhatismi": "invented people write down goals for their money; what is this one like?",
+  "goalorwhatismi.c": "it says what for, how much, and by when",
+  "goalorwhatismi.a": "nobody can work out a sum for each month",
+  "goalorwhatismi.d": "nobody can tell for how many months to share it",
+  "whatdoeseachmo.i1": "How much has to be put aside each month?",
+  "whatdoeseachmo.i1.why": "600 less 50 is 550; 550 shared by 10 is 55",
+  "whatdoeseachmo.i2": "After how many months is it reached?",
+  "whatdoeseachmo.i2.why": "300 less 240 is 60; 840 shared by 60 is 14",
+  "whatdoeseachmo.i3": "How much is missing each month?",
+  "whatdoeseachmo.i3.why": "550 shared by 10 is 55; 55 less 20 is 35",
+  "whatdoeseachmo.i4": "What does each month have to bring?",
+  "whatdoeseachmo.i4.why": "350 less 110 is 240; 240 shared by 4 is 60",
+  "whatdoeseachmo.i5": "How long does it take?",
+  "whatdoeseachmo.i5.why": "410 less 260 is 150; 1,500 shared by 150 is 10",
+  "whatdoeseachmo.i6": "By how much is that too little, each month?",
+  "whatdoeseachmo.i6.why": "990 shared by 11 is 90; 90 less 70 is 20",
+  "whatdoeseachmo.i7": "Which amount is it?",
+  "whatdoeseachmo.i7.why": "260 less 80 is 180; 180 shared by 4 is 45",
+  "whatdoeseachmo.i8": "How long until the telescope can be paid?",
+  "whatdoeseachmo.i8.why": "230 less 80 is 150; 1,200 shared by 150 is 8",
+  "whatdoeseachmo.i9": "How much more would have to be left over each month?",
+  "whatdoeseachmo.i9.why": "675 shared by 9 is 75; 75 less 50 is 25",
+  "whatdoeseachmo.i10": "How much has to be put aside each month?",
+  "whatdoeseachmo.i10.why": "70 less 10 is 60; 60 shared by 4 is 15",
+  "whatdoeseachmo.i11": "After how many months is it reached?",
+  "whatdoeseachmo.i11.why": "270 less 210 is 60; 900 shared by 60 is 15",
+  "whatdoeseachmo.i12": "How much is missing each month?",
+  "whatdoeseachmo.i12.why": "1,250 shared by 10 is 125; 125 less 100 is 25",
+  "whatdoeseachmo.i13": "What does each month have to bring?",
+  "whatdoeseachmo.i13.why": "340 less 40 is 300; 300 shared by 4 is 75",
+  "whatdoeseachmo.i14": "How long does it take?",
+  "whatdoeseachmo.i14.why": "220 less 100 is 120; 1,320 shared by 120 is 11",
+  "whatdoeseachmo.i15": "By how much is that too little, each month?",
+  "whatdoeseachmo.i15.why": "460 shared by 4 is 115; 115 less 100 is 15",
+  "whatdoeseachmo.i16": "Which amount is it?",
+  "whatdoeseachmo.i16.why": "455 less 70 is 385; 385 shared by 7 is 55",
+  "whatdoeseachmo.i17": "How long until the telescope can be paid?",
+  "whatdoeseachmo.i17.why": "180 less 160 is 20; 60 shared by 20 is 3",
+  "whatdoeseachmo.i18": "How much more would have to be left over each month?",
+  "whatdoeseachmo.i18.why": "450 shared by 9 is 50; 50 less 20 is 30",
+  "whatdoeseachmo.i19": "How much has to be put aside each month?",
+  "whatdoeseachmo.i19.why": "240 less 90 is 150; 150 shared by 5 is 30",
+  "whatdoeseachmo.i20": "After how many months is it reached?",
+  "whatdoeseachmo.i20.why": "210 less 90 is 120; 1,800 shared by 120 is 15",
+  "whatdoeseachmo.i21": "How much is missing each month?",
+  "whatdoeseachmo.i21.why": "630 shared by 6 is 105; 105 less 90 is 15",
+  "whatdoeseachmo.i22": "What does each month have to bring?",
+  "whatdoeseachmo.i22.why": "345 less 70 is 275; 275 shared by 5 is 55",
+  "whatdoeseachmo.i23": "How long does it take?",
+  "whatdoeseachmo.i23.why": "90 less 50 is 40; 240 shared by 40 is 6",
+  "whatdoeseachmo.i24": "By how much is that too little, each month?",
+  "whatdoeseachmo.i24.why": "495 shared by 9 is 55; 55 less 20 is 35",
+  "whatdoeseachmo.i25": "Which amount is it?",
+  "whatdoeseachmo.i25.why": "130 less 30 is 100; 100 shared by 5 is 20",
+  "whatdoeseachmo.i26": "How long until the telescope can be paid?",
+  "whatdoeseachmo.i26.why": "300 less 230 is 70; 700 shared by 70 is 10",
+  "whatdoeseachmo.i27": "How much more would have to be left over each month?",
+  "whatdoeseachmo.i27.why": "420 shared by 7 is 60; 60 less 30 is 30",
+  "whatdoeseachmo.i28": "How much has to be put aside each month?",
+  "whatdoeseachmo.i28.why": "680 less 80 is 600; 600 shared by 8 is 75",
+  "whatdoeseachmo.i29": "After how many months is it reached?",
+  "whatdoeseachmo.i29.why": "160 less 100 is 60; 180 shared by 60 is 3",
+  "whatdoeseachmo.i30": "How much is missing each month?",
+  "whatdoeseachmo.i30.why": "720 shared by 12 is 60; 60 less 20 is 40",
+  "whatdoeseachmo.i31": "What does each month have to bring?",
+  "whatdoeseachmo.i31.why": "730 less 30 is 700; 700 shared by 10 is 70",
+  "whatdoeseachmo.i32": "How long does it take?",
+  "whatdoeseachmo.i32.why": "310 less 190 is 120; 1,440 shared by 120 is 12",
+  "whatdoeseachmo.i33": "By how much is that too little, each month?",
+  "whatdoeseachmo.i33.why": "300 shared by 3 is 100; 100 less 80 is 20",
+  "whatdoeseachmo.i34": "Which amount is it?",
+  "whatdoeseachmo.i34.why": "300 less 20 is 280; 280 shared by 4 is 70",
+  "whatdoeseachmo.i35": "How long until the telescope can be paid?",
+  "whatdoeseachmo.i35.why": "250 less 110 is 140; 840 shared by 140 is 6",
+  "whatdoeseachmo.i36": "How much more would have to be left over each month?",
+  "whatdoeseachmo.i36.why": "450 shared by 6 is 75; 75 less 40 is 35",
+  "doestheplanhol.i1": "What can she change?",
+  "doestheplanhol.i1.why": "with 180 a month it takes longer, or less has to be enough",
+  "doestheplanhol.i2": "What makes a goal of it?",
+  "doestheplanhol.i2.why": "without them no month can be planned",
+  "doestheplanhol.i3": "What is a sound step?",
+  "doestheplanhol.i3.why": "the rest is shared by the months that are left, or the date moves",
+  "doestheplanhol.i4": "What is the trouble?",
+  "doestheplanhol.i4.why": "40 plus 50 is 90, and 70 are there",
+  "doestheplanhol.i5": "What does he see when he does the sum?",
+  "doestheplanhol.i5.why": "two or three months bring 120 to 180",
+  "doestheplanhol.i6": "What did the goal do for her?",
+  "doestheplanhol.i6.why": "a changed goal is still a goal",
+  "doestheplanhol.i7": "How could you tell in June?",
+  "doestheplanhol.i7.why": "something has to be counted",
+  "doestheplanhol.i8": "What could he try?",
+  "doestheplanhol.i8.why": "what is moved first is not spent by chance",
+  "doestheplanhol.i9": "What is wrong?",
+  "doestheplanhol.i9.why": "a plan starts from what is left over",
+  "doestheplanhol.i10": "What does one month take?",
+  "doestheplanhol.i10.why": "480 shared by 12 is 40",
+  "doestheplanhol.i11": "What does the date of the goal decide?",
+  "doestheplanhol.i11.why": "waiting can lower the amount",
+  "doestheplanhol.i12": "What about the goal?",
+  "doestheplanhol.i12.why": "the reason for it is gone",
+  "doestheplanhol.i13": "How does it stand?",
+  "doestheplanhol.i13.why": "half of 1,000 is 500; 500 less 450 is 50",
+  "doestheplanhol.i14": "What do the two lines need?",
+  "doestheplanhol.i14.why": "each lacks something else",
+  "doestheplanhol.i15": "What must one sale bring?",
+  "doestheplanhol.i15.why": "360 shared by 9 is 40",
+  "doestheplanhol.i16": "What helps to put them in order?",
+  "doestheplanhol.i16.why": "the bill has a date set by somebody else",
+  "doestheplanhol.i17": "What is the risk?",
+  "doestheplanhol.i17.why": "a little room keeps a plan alive",
+  "doestheplanhol.i18": "What makes it easier to keep going?",
+  "doestheplanhol.i18.why": "each mark shows that something moves",
+  "doestheplanhol.i19": "What is the honest new line?",
+  "doestheplanhol.i19.why": "what is left over has changed, so the plan has to change too",
+  "doestheplanhol.i20": "What does the sum say?",
+  "doestheplanhol.i20.why": "half and 60% are more than the whole",
+  "doestheplanhol.i21": "What did she forget?",
+  "doestheplanhol.i21.why": "340 less 100 is 240; 240 shared by 8 is 30",
+  "doestheplanhol.i22": "What does the equal number hide?",
+  "doestheplanhol.i22.why": "what is easy depends on what is left over",
+  "doestheplanhol.i23": "What can only Farah do?",
+  "doestheplanhol.i23.why": "only she knows for how many months to share it",
+  "doestheplanhol.i24": "What does this tell?",
+  "doestheplanhol.i24.why": "70 less 55 is 15"
+ }
+}

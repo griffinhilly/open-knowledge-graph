@@ -1,0 +1,170 @@
+{
+ "title": "Depth and layers",
+ "intro": "You are learning how a flat page or screen can show what lies on what. You also learn what each layer is for.",
+ "errors": {
+  "behind-or-on": {
+   "means": "Both are always there, so what carries and what lies on it can blur.",
+   "next": "Take it away in your mind. Does anything still lie on it?"
+  },
+  "quiet-or-urgent": {
+   "means": "Both can be seen at the same time, so they can seem alike.",
+   "next": "Ask whether it goes away when it is done."
+  },
+  "forgets-the-last-step": {
+   "means": "The start of the stack may still be in your mind.",
+   "next": "Write the stack down again after each step."
+  },
+  "turns-the-stack-around": {
+   "means": "In a list the first one stands at the top, so it is easy to flip the order.",
+   "next": "Remember that the newest window covers the others."
+  },
+  "blur-is-height": {
+   "means": "Many guides say that a softer shadow means a higher thing.",
+   "next": "Look at how far the shadow has moved away."
+  },
+  "looks-only": {
+   "means": "Shadows look nice, so they can seem to be decoration.",
+   "next": "Ask what the layer tells you to do."
+  },
+  "more-layers-is-clearer": {
+   "means": "Each new layer may look sensible on its own.",
+   "next": "Ask whether a viewer can say what each layer means."
+  },
+  "covered-means-gone": {
+   "means": "What you cannot see can seem to be gone.",
+   "next": "Ask whether it was closed or only covered."
+  }
+ },
+ "tasks": {
+  "what-lies-on-top": {
+   "title": "What lies on top?",
+   "about": "This checks that you can follow a stack of windows and judge claims about depth."
+  },
+  "ground-content-or-now": {
+   "title": "Ground, content or now?",
+   "about": "This checks that you can tell the job of each layer."
+  },
+  "shadow-tells-height": {
+   "title": "Shadows and height",
+   "materials": "white paper, a small card, small boxes or books as supports, ruler, a flashlight that lies still on a pile of books",
+   "setup": "Lift a small card to two heights: {a}, then {b}.",
+   "say": "Let a flashlight that lies still on books shine from one side onto white paper. Lay the card flat. Is there a shadow? Rest it on boxes or books at the first height and mark the shadow’s edge. Then do the second height. How far did the shadow move each time, and how sharp is its edge?\nDraw two equal boxes with shadows so that one seems to float higher. Ask somebody which is higher and why. Alone, decide again tomorrow.",
+   "watch": [
+    {
+     "see": "If you can see no shift:",
+     "means": "The light comes from straight above.",
+     "next": "Let the light come more from the side."
+    },
+    {
+     "see": "If the edge also gets softer:",
+     "means": "This happens with a broad light.",
+     "next": "Write down both the distance and the softness."
+    },
+    {
+     "see": "If both drawn boxes seem equally high:",
+     "means": "The shadows are too much alike.",
+     "next": "Move one shadow three times as far."
+    }
+   ],
+   "safety": "Do not look into the light."
+  },
+  "paper-screen-in-layers": {
+   "title": "A paper screen in layers",
+   "materials": "one sheet, slips, pencil, scissors",
+   "setup": "Your screen: {p}.\nIts question: “{q}”",
+   "say": "Use a sheet as the ground and leave it nearly empty. Write the contents on slips and lay them on. Cut a slip for the question and a small one for a hint that fades. Lay the question on top.\nWhat does it cover? Is that needed for the answer? Move it until nothing needed is hidden. Read the screen aloud as a computer voice would. What comes first? Write one sentence for each layer: “This layer means …”",
+   "watch": [
+    {
+     "see": "If the question hides what it asks about:",
+     "means": "Nobody can check it then.",
+     "next": "Move the question, or repeat the name inside it."
+    },
+    {
+     "see": "If two layers get the same sentence:",
+     "means": "They are one layer.",
+     "next": "Put them together."
+    },
+    {
+     "see": "If there are more than four layers:",
+     "means": "Some of them may have no job.",
+     "next": "Take one away and see what is lost."
+    }
+   ],
+   "safety": "Scissors: cut at a table, away from your fingers."
+  }
+ },
+ "lines": {
+  "stack.i1": "Which one is on top? Tap one. Then tap the check mark.",
+  "stack.i1.why": "From back to front the stack is now: map, clock, chat, notes.",
+  "stack.i2": "Which one is right behind the top one? Tap one. Then tap the check mark.",
+  "stack.i2.why": "From back to front the stack is now: mail, music, photo, radar.",
+  "stack.i3": "Which one is at the very back? Tap one. Then tap the check mark.",
+  "stack.i3.why": "From back to front the stack is now: game, atlas, movie.",
+  "stack.i4": "Which one is on top? Tap one. Then tap the check mark.",
+  "stack.i4.why": "From back to front the stack is now: gold card, red card, blue card, gray card.",
+  "stack.i5": "Which one is right behind the top one? Tap one. Then tap the check mark.",
+  "stack.i5.why": "From back to front the stack is now: map, notes, clock, chat.",
+  "stack.i6": "Which one is at the very back? Tap one. Then tap the check mark.",
+  "stack.i6.why": "From back to front the stack is now: mail, radar, photo, music.",
+  "stack.i7": "Which one is on top? Tap one. Then tap the check mark.",
+  "stack.i7.why": "From back to front the stack is now: game, movie, diary.",
+  "stack.i8": "Which one is right behind the top one? Tap one. Then tap the check mark.",
+  "stack.i8.why": "From back to front the stack is now: red card, gray card, gold card, blue card.",
+  "stack.i9": "Which one is at the very back? Tap one. Then tap the check mark.",
+  "stack.i9.why": "From back to front the stack is now: notes, clock, chat, map.",
+  "stack.i10": "Which one is on top? Tap one. Then tap the check mark.",
+  "stack.i10.why": "From back to front the stack is now: photo, music, radar, mail.",
+  "stack.i11": "Which one is right behind the top one? Tap one. Then tap the check mark.",
+  "stack.i11.why": "From back to front the stack is now: diary, game, movie, atlas.",
+  "stack.i12": "Which one is at the very back? Tap one. Then tap the check mark.",
+  "stack.i12.why": "From back to front the stack is now: gold card, blue card, gray card, red card.",
+  "stack.i13": "Which one is on top? Tap one. Then tap the check mark.",
+  "stack.i13.why": "From back to front the stack is now: map, chat, notes, clock.",
+  "stack.i14": "Which one is right behind the top one? Tap one. Then tap the check mark.",
+  "stack.i14.why": "From back to front the stack is now: radar, mail, photo.",
+  "stack.i15": "Which one is at the very back? Tap one. Then tap the check mark.",
+  "stack.i15.why": "From back to front the stack is now: diary, movie, atlas, game.",
+  "stack.i16": "Which one is on top? Tap one. Then tap the check mark.",
+  "stack.i16.why": "From back to front the stack is now: red card, gray card, blue card, gold card.",
+  "stack.i17": "Which one is right behind the top one? Tap one. Then tap the check mark.",
+  "stack.i17.why": "From back to front the stack is now: chat, notes, clock, map.",
+  "stack.i18": "Which one is at the very back? Tap one. Then tap the check mark.",
+  "stack.i18.why": "From back to front the stack is now: music, photo, mail.",
+  "stack.i19": "Which one is on top? Tap one. Then tap the check mark.",
+  "stack.i19.why": "From back to front the stack is now: movie, atlas, diary, game.",
+  "stack.i20": "Which one is right behind the top one? Tap one. Then tap the check mark.",
+  "stack.i20.why": "From back to front the stack is now: red card, gray card, blue card, gold card.",
+  "stack.i21": "What does the dimming tell you? Tap one. Then tap the check mark.",
+  "stack.i21.why": "The page waits behind. It comes back when you answer or close the question.",
+  "stack.i22": "Where is the covered half? Tap one. Then tap the check mark.",
+  "stack.i22.why": "Covered is not gone. Close the menu and the message is whole again.",
+  "stack.i23": "Which one will most people see floating higher? Tap one. Then tap the check mark.",
+  "stack.i23.why": "In one study the distance of the shadow mattered most, the blur hardly at all.",
+  "stack.i24": "What will probably work better? Tap one. Then tap the check mark.",
+  "stack.i24.why": "In one study people judged the height mostly by the distance between thing and shadow. The blur hardly counted.",
+  "stack.i25": "What would you try first? Tap one. Then tap the check mark.",
+  "stack.i25.why": "A layer helps only if its meaning can be learned. Few are learned sooner.",
+  "stack.i26": "What other sign can show that a word is a button? Tap one. Then tap the check mark.",
+  "stack.i26.why": "Depth is one sign of several. Form, place and wording can do it too.",
+  "stack.i27": "What may you conclude? Tap one. Then tap the check mark.",
+  "stack.i27.why": "The test was about clear signs, and shadows are only one of them. On some pages there was no difference.",
+  "stack.i28": "What is the best repair? Tap one. Then tap the check mark.",
+  "stack.i28.why": "What covers something hides it. A help box must leave its subject in sight.",
+  "stack.i29": "What do you ask first? Tap one. Then tap the check mark.",
+  "stack.i29.why": "The form is probably behind it. Look before you do the work twice.",
+  "stack.i30": "How do you know which is in front, without a shadow? Tap one. Then tap the check mark.",
+  "stack.i30.why": "The one whose edge is whole covers the other. Size and color do not decide.",
+  "stack.i31": "What must the voice do? Tap one. Then tap the check mark.",
+  "stack.i31.why": "The eye sees at once what is on top. For the ear the order must say it.",
+  "stack.i32": "What gets confused? Tap one. Then tap the check mark.",
+  "stack.i32.why": "If ordinary cards look as urgent as the question, the sign loses its meaning.",
+  "stack.i33": "Why are stops drawn last? Tap one. Then tap the check mark.",
+  "stack.i33.why": "A small dot under a thick line would be lost. So small things go on top.",
+  "stack.i34": "What did the shadow tell you? Tap one. Then tap the check mark.",
+  "stack.i34.why": "It looks lifted as long as it is in your hand. The layer shows a state, and does not just decorate.",
+  "layer": "Which layer does this belong on? Tap one. Then tap the check mark.",
+  "layer.g": "It carries the rest and asks for nothing.",
+  "layer.c": "It stays there, and you read it or work with it.",
+  "layer.t": "It is needed now and goes away when it is done."
+ }
+}

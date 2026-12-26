@@ -1,0 +1,1162 @@
+{
+ "topic": "financial-optionality-and-flexibility-value",
+ "learner": "self",
+ "understand": {
+  "idea": "flexibility: being able to change a plan later without a great loss",
+  "ties": "long contracts, high set costs and debts tie; ready money, short notice and skills that fit many jobs keep doors open",
+  "price": "keeping a door open often costs something: a higher price per month, less interest",
+  "both": "being tied is not wrong: a long contract can be cheaper and safer; the question is how likely the plan will change",
+  "sum": "compare for the time the thing is really used",
+  "luck": "not everybody can pay for flexibility"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells what keeps a later change possible"
+  },
+  "cost": {
+   "claim": "produce",
+   "does": "compares a tied and a flexible offer for the time of use"
+  },
+  "weigh": {
+   "claim": "explain",
+   "does": "weighs what being tied and being free each cost"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "compares a tied and an open offer for an uncertain plan"
+  }
+ },
+ "errors": {
+  "dooropenortied-as-o": {
+   "looks": "puts something else under \"keeps doors open\"",
+   "suggests": "may look at the price and not at the change",
+   "next": "could the person still do otherwise in three months?"
+  },
+  "dooropenortied-as-t": {
+   "looks": "puts something else under \"ties for a while\"",
+   "suggests": "may see a tie where leaving is easy",
+   "next": "what happens if the person wants out in month three?"
+  },
+  "dooropenortied-as-n": {
+   "looks": "puts something else under \"changes neither\"",
+   "suggests": "may have missed that something lasts, a promise or a way out later",
+   "next": "is anything still owed or promised tomorrow?"
+  },
+  "pays-only-while-used": {
+   "looks": "stops paying when it is no longer used",
+   "suggests": "that would be the flexible one",
+   "next": "does the contract stop, too?"
+  },
+  "forgets-the-fee": {
+   "looks": "leaves the fee out",
+   "suggests": "it stands at the end",
+   "next": "what does leaving cost?"
+  },
+  "fee-only": {
+   "looks": "gives the fee alone",
+   "suggests": "may have stopped early",
+   "next": "the months in use cost, too"
+  },
+  "sees-the-low-price": {
+   "looks": "looks at the price for one month only",
+   "suggests": "the small number is printed large",
+   "next": "how many months must be paid?"
+  },
+  "adds-the-used-months": {
+   "looks": "adds the months in use once more",
+   "suggests": "both numbers of months are there",
+   "next": "the months in use are part of the contract"
+  },
+  "one-month-off": {
+   "looks": "counts one month too many or too few",
+   "suggests": "may have slipped in multiplying",
+   "next": "check with ten months first"
+  },
+  "takes-the-fee-off": {
+   "looks": "takes the fee off",
+   "suggests": "may have lost the direction",
+   "next": "leaving costs something on top"
+  },
+  "fee-every-month": {
+   "looks": "counts the fee each time",
+   "suggests": "may have misread how often it is due",
+   "next": "the fee comes once"
+  },
+  "compares-used-months": {
+   "looks": "compares both for the months of use only",
+   "suggests": "that would be fair if both could be ended",
+   "next": "the long one has to be paid for 12 months"
+  },
+  "gives-a-full-year": {
+   "looks": "compares both for a full year",
+   "suggests": "twelve is the number that stands there",
+   "next": "the short one ends when it is no longer needed"
+  },
+  "gives-one-price": {
+   "looks": "gives what one of the two costs",
+   "suggests": "may have stopped one step early",
+   "next": "now compare it with the other"
+  },
+  "fee-twice": {
+   "looks": "counts the fee two times",
+   "suggests": "may have added it in two steps",
+   "next": "the fee comes once"
+  },
+  "tied-is-always-best": {
+   "looks": "takes the cheaper long deal as always better",
+   "suggests": "the price is clear, the change is not",
+   "next": "what if the plan changes in month three?"
+  },
+  "sees-no-exit": {
+   "looks": "takes a tie for something that can never be ended",
+   "suggests": "a contract feels final",
+   "next": "what does the contract say about leaving?"
+  },
+  "all-is-free": {
+   "looks": "thinks that open doors cost nothing",
+   "suggests": "the word free is near",
+   "next": "what is paid for being able to change?"
+  },
+  "open-is-always-best": {
+   "looks": "takes the flexible way as always better",
+   "suggests": "freedom sounds good",
+   "next": "how likely is a change, and what does it cost?"
+  },
+  "does-not-fit-the-scene": {
+   "looks": "picks something that sounds possible",
+   "suggests": "may have gone by what sounds right",
+   "next": "read the scene again: what follows from it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "door-open-or-tied",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "dooropenortied",
+    "groups": {
+     "o": "keeps doors open",
+     "t": "ties for a while",
+     "n": "changes neither"
+    },
+    "items": [
+     {
+      "t": "A room that can be given up with a month's notice",
+      "g": "o",
+      "e": {
+       "t": "dooropenortied-as-t",
+       "n": "dooropenortied-as-n"
+      }
+     },
+     {
+      "t": "Savings that can be used the same day",
+      "g": "o",
+      "e": {
+       "t": "dooropenortied-as-t",
+       "n": "dooropenortied-as-n"
+      }
+     },
+     {
+      "t": "A ticket that can be changed for free",
+      "g": "o",
+      "e": {
+       "t": "dooropenortied-as-t",
+       "n": "dooropenortied-as-n"
+      }
+     },
+     {
+      "t": "A driver's license, useful in many jobs",
+      "g": "o",
+      "e": {
+       "t": "dooropenortied-as-t",
+       "n": "dooropenortied-as-n"
+      }
+     },
+     {
+      "t": "A gym that is paid by the visit",
+      "g": "o",
+      "e": {
+       "t": "dooropenortied-as-t",
+       "n": "dooropenortied-as-n"
+      }
+     },
+     {
+      "t": "A tent rented and not bought",
+      "g": "o",
+      "e": {
+       "t": "dooropenortied-as-t",
+       "n": "dooropenortied-as-n"
+      }
+     },
+     {
+      "t": "A phone plan that ends whenever one wants",
+      "g": "o",
+      "e": {
+       "t": "dooropenortied-as-t",
+       "n": "dooropenortied-as-n"
+      }
+     },
+     {
+      "t": "A deposit that comes back if the course is not taken",
+      "g": "o",
+      "e": {
+       "t": "dooropenortied-as-t",
+       "n": "dooropenortied-as-n"
+      }
+     },
+     {
+      "t": "Learning to weld, a skill many firms look for",
+      "g": "o",
+      "e": {
+       "t": "dooropenortied-as-t",
+       "n": "dooropenortied-as-n"
+      }
+     },
+     {
+      "t": "Costs so low that half of the pay is enough",
+      "g": "o",
+      "e": {
+       "t": "dooropenortied-as-t",
+       "n": "dooropenortied-as-n"
+      }
+     },
+     {
+      "t": "A two-year contract for a phone",
+      "g": "t",
+      "e": {
+       "o": "dooropenortied-as-o",
+       "n": "dooropenortied-as-n"
+      }
+     },
+     {
+      "t": "A car loan with four years to go",
+      "g": "t",
+      "e": {
+       "o": "dooropenortied-as-o",
+       "n": "dooropenortied-as-n"
+      }
+     },
+     {
+      "t": "A lease with a fee for leaving early",
+      "g": "t",
+      "e": {
+       "o": "dooropenortied-as-o",
+       "n": "dooropenortied-as-n"
+      }
+     },
+     {
+      "t": "Money locked at the bank until next May, with a penalty",
+      "g": "t",
+      "e": {
+       "o": "dooropenortied-as-o",
+       "n": "dooropenortied-as-n"
+      }
+     },
+     {
+      "t": "A course that must be paid even if one stops",
+      "g": "t",
+      "e": {
+       "o": "dooropenortied-as-o",
+       "n": "dooropenortied-as-n"
+      }
+     },
+     {
+      "t": "A ticket that cannot be returned",
+      "g": "t",
+      "e": {
+       "o": "dooropenortied-as-o",
+       "n": "dooropenortied-as-n"
+      }
+     },
+     {
+      "t": "A furnace rented for ten years",
+      "g": "t",
+      "e": {
+       "o": "dooropenortied-as-o",
+       "n": "dooropenortied-as-n"
+      }
+     },
+     {
+      "t": "A bonus to be paid back if one quits this year",
+      "g": "t",
+      "e": {
+       "o": "dooropenortied-as-o",
+       "n": "dooropenortied-as-n"
+      }
+     },
+     {
+      "t": "A gym for 24 months, at a low price",
+      "g": "t",
+      "e": {
+       "o": "dooropenortied-as-o",
+       "n": "dooropenortied-as-n"
+      }
+     },
+     {
+      "t": "A promise to buy a farmer's whole harvest",
+      "g": "t",
+      "e": {
+       "o": "dooropenortied-as-o",
+       "n": "dooropenortied-as-n"
+      }
+     },
+     {
+      "t": "A sandwich for lunch",
+      "g": "n",
+      "e": {
+       "o": "dooropenortied-as-o",
+       "t": "dooropenortied-as-t"
+      }
+     },
+     {
+      "t": "A haircut",
+      "g": "n",
+      "e": {
+       "o": "dooropenortied-as-o",
+       "t": "dooropenortied-as-t"
+      }
+     },
+     {
+      "t": "A bus ride across town",
+      "g": "n",
+      "e": {
+       "o": "dooropenortied-as-o",
+       "t": "dooropenortied-as-t"
+      }
+     },
+     {
+      "t": "A birthday card for an uncle",
+      "g": "n",
+      "e": {
+       "o": "dooropenortied-as-o",
+       "t": "dooropenortied-as-t"
+      }
+     },
+     {
+      "t": "An hour of bowling",
+      "g": "n",
+      "e": {
+       "o": "dooropenortied-as-o",
+       "t": "dooropenortied-as-t"
+      }
+     },
+     {
+      "t": "A stamp on a letter",
+      "g": "n",
+      "e": {
+       "o": "dooropenortied-as-o",
+       "t": "dooropenortied-as-t"
+      }
+     },
+     {
+      "t": "An ice cream at the beach",
+      "g": "n",
+      "e": {
+       "o": "dooropenortied-as-o",
+       "t": "dooropenortied-as-t"
+      }
+     },
+     {
+      "t": "Washing the car at the corner",
+      "g": "n",
+      "e": {
+       "o": "dooropenortied-as-o",
+       "t": "dooropenortied-as-t"
+      }
+     },
+     {
+      "t": "A pencil from the school store",
+      "g": "n",
+      "e": {
+       "o": "dooropenortied-as-o",
+       "t": "dooropenortied-as-t"
+      }
+     },
+     {
+      "t": "A ride on the Ferris wheel",
+      "g": "n",
+      "e": {
+       "o": "dooropenortied-as-o",
+       "t": "dooropenortied-as-t"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "tied-or-free-what-does-it-cost",
+   "can": "cost",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tiedorfreewhat",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A plan for 24 months at $10 each. It cannot be ended. Wen uses it for 8 months.",
+      "a": "$240",
+      "no": {
+       "$320": "adds-the-used-months",
+       "$250": "one-month-off"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A lease costs $25 a week. Leaving early costs $160. Goran leaves after 5 weeks.",
+      "a": "$285",
+      "no": {
+       "$35": "takes-the-fee-off",
+       "$925": "fee-every-month"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Long: $40 a month, 12 months fixed. Short: $45 a month, ends any time. Oren needs it for 5 months.",
+      "a": "$255",
+      "no": {
+       "$25": "compares-used-months",
+       "$60": "gives-a-full-year"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Diego signs for 12 months, $30 a month, and moves away after 4. The contract runs on.",
+      "a": "$360",
+      "no": {
+       "$120": "pays-only-while-used",
+       "$480": "adds-the-used-months"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Storage: $65 a month, and a fee of $60 for ending it early. Diego ends it early, after 5 months.",
+      "a": "$385",
+      "no": {
+       "$325": "forgets-the-fee",
+       "$265": "takes-the-fee-off"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Rosa will use a workshop for 8 months. Fixed for a year: $45 a month. Month by month: $65.",
+      "a": "$20",
+      "no": {
+       "$240": "gives-a-full-year",
+       "$540": "gives-one-price"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Offer: $25 a month, 12 months fixed. After 5 months it is no longer needed.",
+      "a": "$300",
+      "no": {
+       "$125": "pays-only-while-used",
+       "$275": "one-month-off"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Ben rents a stall for $65 a day and stops after 3 days. The contract asks $120 for that.",
+      "a": "$315",
+      "no": {
+       "$555": "fee-every-month",
+       "$435": "fee-twice"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "For 2 months of use: A costs $35 each month of use, B costs $15 in each of 12 months.",
+      "a": "$110",
+      "no": {
+       "$40": "compares-used-months",
+       "$240": "gives-a-full-year"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A plan for 12 months at $25 each. It cannot be ended. Goran uses it for 4 months.",
+      "a": "$300",
+      "no": {
+       "$400": "adds-the-used-months",
+       "$275": "one-month-off"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A lease costs $50 a week. Leaving early costs $60. Hana leaves after 5 weeks.",
+      "a": "$310",
+      "no": {
+       "$250": "forgets-the-fee",
+       "$60": "fee-only"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Long: $35 a month, 12 months fixed. Short: $50 a month, ends any time. Nia needs it for 5 months.",
+      "a": "$170",
+      "no": {
+       "$180": "gives-a-full-year",
+       "$250": "gives-one-price"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Nia signs for 24 months, $35 a month, and moves away after 16. The contract runs on.",
+      "a": "$840",
+      "no": {
+       "$560": "pays-only-while-used",
+       "$805": "one-month-off"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Storage: $20 a month, and a fee of $40 for ending it early. Tia ends it early, after 7 months.",
+      "a": "$180",
+      "no": {
+       "$420": "fee-every-month",
+       "$220": "fee-twice"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Jamal will use a workshop for 7 months. Fixed for a year: $30 a month. Month by month: $35.",
+      "a": "$115",
+      "no": {
+       "$35": "compares-used-months",
+       "$360": "gives-one-price"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Offer: $35 a month, 24 months fixed. After 10 months it is no longer needed.",
+      "a": "$840",
+      "no": {
+       "$1,190": "adds-the-used-months",
+       "$875": "one-month-off"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Priya rents a stall for $40 a day and stops after 7 days. The contract asks $160 for that.",
+      "a": "$440",
+      "no": {
+       "$120": "takes-the-fee-off",
+       "$1,400": "fee-every-month"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "For 5 months of use: A costs $55 each month of use, B costs $40 in each of 12 months.",
+      "a": "$205",
+      "no": {
+       "$75": "compares-used-months",
+       "$180": "gives-a-full-year"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A plan for 12 months at $15 each. It cannot be ended. Leo uses it for 6 months.",
+      "a": "$180",
+      "no": {
+       "$90": "pays-only-while-used",
+       "$165": "one-month-off"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A lease costs $30 a week. Leaving early costs $100. Hana leaves after 3 weeks.",
+      "a": "$190",
+      "no": {
+       "$390": "fee-every-month",
+       "$290": "fee-twice"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Long: $30 a month, 12 months fixed. Short: $35 a month, ends any time. Priya needs it for 4 months.",
+      "a": "$220",
+      "no": {
+       "$60": "gives-a-full-year",
+       "$360": "gives-one-price"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Hana signs for 24 months, $15 a month, and moves away after 5. The contract runs on.",
+      "a": "$360",
+      "no": {
+       "$435": "adds-the-used-months",
+       "$375": "one-month-off"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Storage: $60 a month, and a fee of $180 for ending it early. Hana ends it early, after 5 months.",
+      "a": "$480",
+      "no": {
+       "$180": "fee-only",
+       "$1,200": "fee-every-month"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Jamal will use a workshop for 2 months. Fixed for a year: $15 a month. Month by month: $25.",
+      "a": "$130",
+      "no": {
+       "$20": "compares-used-months",
+       "$50": "gives-one-price"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Offer: $35 a month, 24 months fixed. After 12 months it is no longer needed.",
+      "a": "$840",
+      "no": {
+       "$1,260": "adds-the-used-months",
+       "$805": "one-month-off"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Ivo rents a stall for $40 a day and stops after 7 days. The contract asks $100 for that.",
+      "a": "$380",
+      "no": {
+       "$280": "forgets-the-fee",
+       "$180": "takes-the-fee-off"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "For 6 months of use: A costs $55 each month of use, B costs $35 in each of 12 months.",
+      "a": "$90",
+      "no": {
+       "$120": "compares-used-months",
+       "$330": "gives-one-price"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A plan for 24 months at $40 each. It cannot be ended. Zoe uses it for 14 months.",
+      "a": "$960",
+      "no": {
+       "$1,520": "adds-the-used-months",
+       "$1,000": "one-month-off"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A lease costs $25 a week. Leaving early costs $180. Oren leaves after 7 weeks.",
+      "a": "$355",
+      "no": {
+       "$5": "takes-the-fee-off",
+       "$1,435": "fee-every-month"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Long: $45 a month, 12 months fixed. Short: $65 a month, ends any time. Leo needs it for 2 months.",
+      "a": "$410",
+      "no": {
+       "$40": "compares-used-months",
+       "$240": "gives-a-full-year"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Leo signs for 12 months, $40 a month, and moves away after 8. The contract runs on.",
+      "a": "$480",
+      "no": {
+       "$40": "sees-the-low-price",
+       "$520": "one-month-off"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Storage: $50 a month, and a fee of $160 for ending it early. Farah ends it early, after 4 months.",
+      "a": "$360",
+      "no": {
+       "$200": "forgets-the-fee",
+       "$40": "takes-the-fee-off"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Goran will use a workshop for 7 months. Fixed for a year: $20 a month. Month by month: $35.",
+      "a": "$5",
+      "no": {
+       "$180": "gives-a-full-year",
+       "$245": "gives-one-price"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Offer: $40 a month, 12 months fixed. After 5 months it is no longer needed.",
+      "a": "$480",
+      "no": {
+       "$40": "sees-the-low-price",
+       "$440": "one-month-off"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Kira rents a stall for $40 a day and stops after 8 days. The contract asks $140 for that.",
+      "a": "$460",
+      "no": {
+       "$1,440": "fee-every-month",
+       "$600": "fee-twice"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "For 7 months of use: A costs $60 each month of use, B costs $45 in each of 12 months.",
+      "a": "$120",
+      "no": {
+       "$105": "compares-used-months",
+       "$420": "gives-one-price"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-the-open-door-worth",
+   "can": "weigh",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatistheopend",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Kai is sure to stay two years. The two-year lease costs 50 less each month.",
+      "a": "It is cheaper, and no change is planned.",
+      "no": {
+       "A long lease is always the better one to take.": "tied-is-always-best",
+       "A short lease may never be ended.": "sees-no-exit"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Ada may be sent to another city this spring. A yearly plan saves 60; ending it costs 200.",
+      "a": "the likely move",
+      "no": {
+       "the 60 saved": "tied-is-always-best",
+       "neither, both are free": "all-is-free"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Two friends earn the same. One has costs of 1,900 a month, one of 1,200. A course asks for two months without pay.",
+      "a": "the one with 1,200",
+      "no": {
+       "the one with 1,900": "does-not-fit-the-scene",
+       "both the same, since the pay is equal": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“Renting is always better, for you stay free.”",
+      "a": "Freedom can cost more than it is worth.",
+      "no": {
+       "Nothing, for free is always the better way.": "open-is-always-best",
+       "Renting can never be ended.": "sees-no-exit"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Money in a jar brings no interest, but it is there tonight.",
+      "a": "the interest it could have brought",
+      "no": {
+       "nothing at all": "all-is-free",
+       "a fee to the jar for holding the money": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A ticket costs 80 fixed, or 95 if it may be changed.",
+      "a": "for being able to change",
+      "no": {
+       "for a better seat by the window": "does-not-fit-the-scene",
+       "for nothing, a trick": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Rina signs for a gym: 24 months at 10. She stops after two months.",
+      "a": "the length of the contract",
+      "no": {
+       "the low number of machines": "does-not-fit-the-scene",
+       "a fee each time she comes": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A job pays 300 more, but asks to pay back the training if one leaves within three years.",
+      "a": "the training money",
+      "no": {
+       "the higher pay": "does-not-fit-the-scene",
+       "the long way to work": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“I signed, so I can never get out.” The contract says: 30 days' notice and a fee of 40.",
+      "a": "Leaving costs 40 and 30 days.",
+      "no": {
+       "Leaving is not possible.": "sees-no-exit",
+       "Leaving costs nothing.": "forgets-the-fee"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A person has no savings and takes the contract with the small first payment.",
+      "a": "They were too lazy to compare.",
+      "no": {
+       "The small payment was all they could pay.": "does-not-fit-the-scene",
+       "The long contract costs more in the end.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Learning to type, or learning a game of one single company's old machine.",
+      "a": "typing",
+      "no": {
+       "the old machine": "does-not-fit-the-scene",
+       "both the same": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Two offers for a camp bus: 300 fixed now, or 340 with the right to cancel until June. Half of the class is still unsure.",
+      "a": "time to find out who comes",
+      "no": {
+       "a larger bus": "does-not-fit-the-scene",
+       "a promise that all will come": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Ola buys a used bicycle and can sell it for nearly the same price.",
+      "a": "hardly at all",
+      "no": {
+       "for ten years": "sees-no-exit",
+       "as much as a loan would": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A family keeps two months of costs ready and pays off a loan more slowly for it.",
+      "a": "some interest on the loan",
+      "no": {
+       "nothing, it is free": "all-is-free",
+       "the whole loan two times over": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“Never sign anything for longer than a month.”",
+      "a": "when a long deal is cheaper and fits",
+      "no": {
+       "when one plans to leave next week": "open-is-always-best",
+       "never, it is always right": "open-is-always-best"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A phone is “free” with a plan of 24 months at 45. The same plan without a phone costs 25.",
+      "a": "480 dollars",
+      "no": {
+       "0 dollars": "sees-the-low-price",
+       "45 dollars": "sees-the-low-price"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Mo gets a raise of 200 and takes on a car payment of 200.",
+      "a": "none of it",
+      "no": {
+       "all 200 of it": "all-is-free",
+       "half of it": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A bakery rents its oven for a month to try a new bread.",
+      "a": "The bread may not sell.",
+      "no": {
+       "A rented oven is always cheaper.": "open-is-always-best",
+       "Ovens cannot be sold.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Both plans cost 120 in all for the time of use. One may be ended any day.",
+      "a": "The free one offers more for the same price.",
+      "no": {
+       "The tied one must be better, since it is fixed.": "tied-is-always-best",
+       "There is no difference.": "all-is-free"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The two-year plan ends today. A letter says: “Do nothing, and it runs for two more years.”",
+      "a": "being tied again",
+      "no": {
+       "being free from today on": "does-not-fit-the-scene",
+       "paying a fee today": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Lars plans three years at school. He keeps his costs low on purpose.",
+      "a": "He can live on part-time work.",
+      "no": {
+       "He will be rich for sure.": "does-not-fit-the-scene",
+       "Nothing at all, for low costs are a loss.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A clause says: “The price may be changed by us at any time. You may leave after 12 months.”",
+      "a": "the company",
+      "no": {
+       "the customer": "does-not-fit-the-scene",
+       "both, in the same way": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Priya pays 5 more a month for a plan without a fixed end. After 20 months she still has it.",
+      "a": "100 dollars",
+      "no": {
+       "5 dollars": "does-not-fit-the-scene",
+       "nothing, since she never left": "all-is-free"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Next year is unknown: a job here, or one far away.",
+      "a": "What does it cost to get out?",
+      "no": {
+       "Which color does the contract have?": "does-not-fit-the-scene",
+       "Who else has signed it?": "does-not-fit-the-scene"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-the-exit",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper and pencil",
+   "setup": "two invented offers for {p}",
+   "ask": "write down for each: the price, how long it runs, what leaving costs | work out both for the time in the first plan: {a} | work out both for the second plan: {b} | draw a line with the two plans at its ends, and mark where you would change your choice | write one sentence for somebody who is sure to stay, and one for somebody who is not",
+   "watch": [
+    {
+     "see": "the same offer wins in both plans",
+     "means": "that can be",
+     "next": "make the time shorter until the other one wins"
+    },
+    {
+     "see": "you forgot the fee for leaving",
+     "means": "it is easy to miss",
+     "next": "read the offer again and look for the word early"
+    },
+    {
+     "see": "you wrote that the open offer is always better",
+     "means": "for a firm plan it may only cost more",
+     "next": "write when its extra price is wasted"
+    },
+    {
+     "see": "you wrote which offer is right for everybody",
+     "means": "it depends on how sure the plan is",
+     "next": "start the sentence with “If”"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a room. A: 400 a month, 12 months fixed. B: 460 a month, may be left any month",
+      "a": "4 months",
+      "b": "12 months"
+     },
+     {
+      "p": "a music studio. A: 30 a month, 24 months, leaving early costs 100. B: 45 a month, no fixed end",
+      "a": "6 months",
+      "b": "24 months"
+     },
+     {
+      "p": "a bicycle. A: buy for 240, sell later for about 150. B: rent for 20 a month",
+      "a": "3 months",
+      "b": "10 months"
+     },
+     {
+      "p": "internet. A: 35 a month for a year, leaving early costs 90. B: 50 a month, ends any time",
+      "a": "5 months",
+      "b": "12 months"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "the best other thing given up": "opportunity-cost-in-financial-decisions",
+  "how long savings last": "financial-foundation-assessment",
+  "financial options as an investment, early retirement": "left out: investing"
+ },
+ "sources": [
+  "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/",
+  "https://consumer.ftc.gov/articles/getting-and-out-free-trials-auto-renewals-and-negative-option-subscriptions"
+ ],
+ "lines": {
+  "dooropenortied": "an invented person may want to change plans in a year; what does this do?",
+  "dooropenortied.o": "a later change stays cheap or easy with it",
+  "dooropenortied.t": "leaving early costs money or breaks a promise",
+  "dooropenortied.n": "it is settled the same day and leaves nothing behind",
+  "tiedorfreewhat.i1": "What does Wen pay in all?",
+  "tiedorfreewhat.i1.why": "24 times 10 is 240; the contract runs on, also after it is no longer used",
+  "tiedorfreewhat.i2": "What did it cost in all?",
+  "tiedorfreewhat.i2.why": "5 times 25 is 125; 125 plus 160 is 285",
+  "tiedorfreewhat.i3": "How far apart are the two in cost?",
+  "tiedorfreewhat.i3.why": "5 times 45 is 225; 12 times 40 is 480; the two are 255 apart",
+  "tiedorfreewhat.i4": "What is the whole cost?",
+  "tiedorfreewhat.i4.why": "12 times 30 is 360; the contract runs on, also after it is no longer used",
+  "tiedorfreewhat.i5": "How much was paid?",
+  "tiedorfreewhat.i5.why": "5 times 65 is 325; 325 plus 60 is 385",
+  "tiedorfreewhat.i6": "By how many dollars do the two differ?",
+  "tiedorfreewhat.i6.why": "8 times 65 is 520; 12 times 45 is 540; the two are 20 apart",
+  "tiedorfreewhat.i7": "How much will have been paid at the end?",
+  "tiedorfreewhat.i7.why": "12 times 25 is 300; the contract runs on, also after it is no longer used",
+  "tiedorfreewhat.i8": "What is the sum of all payments?",
+  "tiedorfreewhat.i8.why": "3 times 65 is 195; 195 plus 120 is 315",
+  "tiedorfreewhat.i9": "What is the difference in all?",
+  "tiedorfreewhat.i9.why": "2 times 35 is 70; 12 times 15 is 180; the two are 110 apart",
+  "tiedorfreewhat.i10": "What does Goran pay in all?",
+  "tiedorfreewhat.i10.why": "12 times 25 is 300; the contract runs on, also after it is no longer used",
+  "tiedorfreewhat.i11": "What did it cost in all?",
+  "tiedorfreewhat.i11.why": "5 times 50 is 250; 250 plus 60 is 310",
+  "tiedorfreewhat.i12": "How far apart are the two in cost?",
+  "tiedorfreewhat.i12.why": "5 times 50 is 250; 12 times 35 is 420; the two are 170 apart",
+  "tiedorfreewhat.i13": "What is the whole cost?",
+  "tiedorfreewhat.i13.why": "24 times 35 is 840; the contract runs on, also after it is no longer used",
+  "tiedorfreewhat.i14": "How much was paid?",
+  "tiedorfreewhat.i14.why": "7 times 20 is 140; 140 plus 40 is 180",
+  "tiedorfreewhat.i15": "By how many dollars do the two differ?",
+  "tiedorfreewhat.i15.why": "7 times 35 is 245; 12 times 30 is 360; the two are 115 apart",
+  "tiedorfreewhat.i16": "How much will have been paid at the end?",
+  "tiedorfreewhat.i16.why": "24 times 35 is 840; the contract runs on, also after it is no longer used",
+  "tiedorfreewhat.i17": "What is the sum of all payments?",
+  "tiedorfreewhat.i17.why": "7 times 40 is 280; 280 plus 160 is 440",
+  "tiedorfreewhat.i18": "What is the difference in all?",
+  "tiedorfreewhat.i18.why": "5 times 55 is 275; 12 times 40 is 480; the two are 205 apart",
+  "tiedorfreewhat.i19": "What does Leo pay in all?",
+  "tiedorfreewhat.i19.why": "12 times 15 is 180; the contract runs on, also after it is no longer used",
+  "tiedorfreewhat.i20": "What did it cost in all?",
+  "tiedorfreewhat.i20.why": "3 times 30 is 90; 90 plus 100 is 190",
+  "tiedorfreewhat.i21": "How far apart are the two in cost?",
+  "tiedorfreewhat.i21.why": "4 times 35 is 140; 12 times 30 is 360; the two are 220 apart",
+  "tiedorfreewhat.i22": "What is the whole cost?",
+  "tiedorfreewhat.i22.why": "24 times 15 is 360; the contract runs on, also after it is no longer used",
+  "tiedorfreewhat.i23": "How much was paid?",
+  "tiedorfreewhat.i23.why": "5 times 60 is 300; 300 plus 180 is 480",
+  "tiedorfreewhat.i24": "By how many dollars do the two differ?",
+  "tiedorfreewhat.i24.why": "2 times 25 is 50; 12 times 15 is 180; the two are 130 apart",
+  "tiedorfreewhat.i25": "How much will have been paid at the end?",
+  "tiedorfreewhat.i25.why": "24 times 35 is 840; the contract runs on, also after it is no longer used",
+  "tiedorfreewhat.i26": "What is the sum of all payments?",
+  "tiedorfreewhat.i26.why": "7 times 40 is 280; 280 plus 100 is 380",
+  "tiedorfreewhat.i27": "What is the difference in all?",
+  "tiedorfreewhat.i27.why": "6 times 55 is 330; 12 times 35 is 420; the two are 90 apart",
+  "tiedorfreewhat.i28": "What does Zoe pay in all?",
+  "tiedorfreewhat.i28.why": "24 times 40 is 960; the contract runs on, also after it is no longer used",
+  "tiedorfreewhat.i29": "What did it cost in all?",
+  "tiedorfreewhat.i29.why": "7 times 25 is 175; 175 plus 180 is 355",
+  "tiedorfreewhat.i30": "How far apart are the two in cost?",
+  "tiedorfreewhat.i30.why": "2 times 65 is 130; 12 times 45 is 540; the two are 410 apart",
+  "tiedorfreewhat.i31": "What is the whole cost?",
+  "tiedorfreewhat.i31.why": "12 times 40 is 480; the contract runs on, also after it is no longer used",
+  "tiedorfreewhat.i32": "How much was paid?",
+  "tiedorfreewhat.i32.why": "4 times 50 is 200; 200 plus 160 is 360",
+  "tiedorfreewhat.i33": "By how many dollars do the two differ?",
+  "tiedorfreewhat.i33.why": "7 times 35 is 245; 12 times 20 is 240; the two are 5 apart",
+  "tiedorfreewhat.i34": "How much will have been paid at the end?",
+  "tiedorfreewhat.i34.why": "12 times 40 is 480; the contract runs on, also after it is no longer used",
+  "tiedorfreewhat.i35": "What is the sum of all payments?",
+  "tiedorfreewhat.i35.why": "8 times 40 is 320; 320 plus 140 is 460",
+  "tiedorfreewhat.i36": "What is the difference in all?",
+  "tiedorfreewhat.i36.why": "7 times 60 is 420; 12 times 45 is 540; the two are 120 apart",
+  "whatistheopend.i1": "What speaks for the long lease?",
+  "whatistheopend.i1.why": "being tied costs little when nothing is likely to change",
+  "whatistheopend.i2": "What weighs more here?",
+  "whatistheopend.i2.why": "if she moves, 200 are lost to save 60",
+  "whatistheopend.i3": "Who can take it more easily?",
+  "whatistheopend.i3.why": "two months cost 3,800 for one and 2,400 for the other",
+  "whatistheopend.i4": "What is wrong with this?",
+  "whatistheopend.i4.why": "whoever stays for many years may not need the open door",
+  "whatistheopend.i5": "What is paid for the open door?",
+  "whatistheopend.i5.why": "flexibility often costs a little each month",
+  "whatistheopend.i6": "What are the 15 for?",
+  "whatistheopend.i6.why": "95 less 80 is 15",
+  "whatistheopend.i7": "What did the low price hide?",
+  "whatistheopend.i7.why": "24 times 10 is 240, used or not",
+  "whatistheopend.i8": "What is it that ties?",
+  "whatistheopend.i8.why": "leaving early would cost",
+  "whatistheopend.i9": "What is true?",
+  "whatistheopend.i9.why": "most ties have a price, and it is written down",
+  "whatistheopend.i10": "What is unfair to say?",
+  "whatistheopend.i10.why": "flexibility often needs money that is there at the start",
+  "whatistheopend.i11": "Which skill fits more jobs?",
+  "whatistheopend.i11.why": "a skill that many need moves with you",
+  "whatistheopend.i12": "What does the 340 buy?",
+  "whatistheopend.i12.why": "the 40 more is the price of deciding later",
+  "whatistheopend.i13": "How much does it tie her?",
+  "whatistheopend.i13.why": "what can be sold again is easy to leave",
+  "whatistheopend.i14": "What do they pay for the cushion?",
+  "whatistheopend.i14.why": "the slower loan costs a little more, and the cushion guards them",
+  "whatistheopend.i15": "When is this poor advice?",
+  "whatistheopend.i15.why": "being tied is worth it when the plan is firm",
+  "whatistheopend.i16": "What does the phone really cost?",
+  "whatistheopend.i16.why": "45 less 25 is 20; 24 times 20 is 480",
+  "whatistheopend.i17": "How much of the raise is still free?",
+  "whatistheopend.i17.why": "the raise is tied already",
+  "whatistheopend.i18": "Why not buy at once?",
+  "whatistheopend.i18.why": "trying it small keeps the way back open",
+  "whatistheopend.i19": "What can be said?",
+  "whatistheopend.i19.why": "when the cost is equal, the open door comes on top",
+  "whatistheopend.i20": "What does doing nothing mean here?",
+  "whatistheopend.i20.why": "some contracts go on by themselves",
+  "whatistheopend.i21": "What does he get for it?",
+  "whatistheopend.i21.why": "low set costs make a smaller pay enough",
+  "whatistheopend.i22": "Who has the open door?",
+  "whatistheopend.i22.why": "look at who may change what, and when",
+  "whatistheopend.i23": "What did the open door cost so far?",
+  "whatistheopend.i23.why": "20 times 5 is 100; it guarded her all the time, though she did not use it",
+  "whatistheopend.i24": "Which question helps most before signing?",
+  "whatistheopend.i24.why": "the price of leaving matters when leaving is likely"
+ }
+}

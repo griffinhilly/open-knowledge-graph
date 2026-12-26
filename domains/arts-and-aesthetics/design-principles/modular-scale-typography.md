@@ -22,60 +22,81 @@ status: validated
 # Modular Scale and Type Systems
 
 ## Core Idea
-A modular scale is a sequence of harmoniously related type sizes (typically 12px, 16px, 21px, 28px, etc.) derived from a ratio like the golden ratio or musical intervals. Using a predefined scale ensures visual consistency and reduces decision fatigue when setting headlines, body text, and captions.
+A modular scale is a row of type sizes. You begin with one size and multiply by the same number again and again. For example, 16 times 1.5 is 24, and 24 times 1.5 is 36; to go down, you divide. So you choose from a few sizes instead of guessing each time. The scale does not promise a good page, so you still look and test.
 
 ## How It's Best Learned
-Use tools like Modular Scale (modularscale.com) to generate a scale, then apply it to a web or print project. Compare designs using modular scales vs. arbitrary type sizes.
+Work alone or with any partner. You need paper, a ruler and a pencil.
+
+1. Choose a base, for example 16, and a ratio, for example 1.5.
+2. Multiply three times and divide once. Write the row.
+3. Write a second row, adding 8 each time. Compare the last steps of both.
+4. Give each size a job: caption, text, heading, title.
+5. Letter a short notice. For heights in millimeters, use a quarter or half of each number.
+6. Look from across the room. Which two sizes look the same? Drop one.
+
+If you are stuck, divide each size by the one before it. If you always get about the same number, the row is right.
 
 ## Common Misconceptions
-- A modular scale must follow one specific ratio; any consistent ratio (including custom ones) works.
-- Modular scales are rigid; they should adapt based on context and device breakpoints.
+- “There is one right ratio.” Any number above 1 gives a scale; it only changes how far the sizes lie apart.
+- “The next size is base plus ratio.” 16 with ratio 1.5 leads to 24, not to 17.5.
+- “A ratio from music or art makes a page beautiful.” The names tell you the number; no name proves that readers like it.
+- “You must use every size.” The scale is a list to choose from, and you may leave it for a reason.
 
 ## Questions
 
 ```yaml
-- question: "A designer uses a base size of 16px and a ratio of 1.5 to create a modular scale. What is the correct next size up from the base?"
+- question: "The base is 16 px and the ratio is 1.5. Which size comes next on the scale?"
   type: multiple-choice
   options:
-    - "17.5px — you add the ratio to the base size"
-    - "24px — you multiply the base by the ratio"
-    - "32px — you double the base size"
-    - "20px — you use standard screen size increments"
+    - "17.5 px"
+    - "24 px"
+    - "32 px"
+    - "20 px"
   answer: 1
-  explanation: "A modular scale works by multiplying: 16 × 1.5 = 24px. Adding (16 + 1.5 = 17.5) confuses the ratio with an increment. Doubling (32px) corresponds to a ratio of 2.0, not 1.5. Using standard increments like 20px has no mathematical relationship to the other scale values, defeating the system's purpose. Each step multiplies by the ratio going up, and divides by it going down."
+  explanation: "16 × 1.5 = 24. With 17.5 the ratio was added, with 32 the size was doubled, and with 20 it was multiplied by 1.25."
 
-- question: "A designer wants to build a modular scale using a custom ratio of 1.4 based on the proportions of a client's logo. Which statement best describes whether this is valid?"
+- question: "Someone takes 1.4 as the ratio because it fits the shape of the page. Is that a modular scale?"
   type: multiple-choice
   options:
-    - "It is not valid — modular scales must use the golden ratio (1.618) or a standard musical interval to achieve visual harmony"
-    - "It is valid — any consistent ratio generates proportionally related sizes, and the specific ratio can be chosen to suit the project"
-    - "It is valid only if 1.4 is close to an established ratio like the perfect fourth (1.333) or perfect fifth (1.5)"
-    - "It is not valid — custom ratios create inconsistency and defeat the purpose of a modular system"
-  answer: 1
-  explanation: "A modular scale works because all sizes are mathematically related through a single ratio — this consistency is what creates visual harmony. The specific ratio can be anything: the golden ratio, musical intervals, or a custom value. What matters is that all sizes in the scale derive from the same base and ratio. The misconception that only 'approved' ratios produce harmony reflects a misunderstanding of the mechanism — the harmony comes from the mathematical relationship itself, not from any particular ratio being special."
+    - "Yes, as long as every step uses 1.4."
+    - "No, only 1.5 and 1.618 are allowed for type."
+    - "Only if 1.4 is a step in music."
+    - "No, a ratio must be a whole number."
+  answer: 0
+  explanation: "The rule is one base and one ratio, kept for all steps. Which ratio you take is your choice."
 
-- question: "Using a modular scale guarantees visual harmony in typography because all sizes share a mathematical relationship through the same ratio."
-  type: true-false
-  answer: true
-  explanation: "This is the core principle: when every type size is produced by multiplying or dividing the same base by the same ratio, all sizes are proportionally related — the same way musical notes in a scale sound harmonious because they share mathematical frequency ratios. Ad hoc sizing (14px here, 17px there, 36px headline) produces sizes with no mathematical relationship to each other, which is why they feel subtly inconsistent even when no single size is obviously wrong."
-
-- question: "A designer should always use the exact sizes their modular scale generates, even when a size falls awkwardly close to the one above or below it."
+- question: "A page set in sizes from a modular scale is sure to look good."
   type: true-false
   answer: false
-  explanation: "A modular scale is scaffolding, not law. If a scale step produces a size too similar to an adjacent step, or doesn't work at a specific breakpoint, it should be adjusted. The goal is proportional harmony and visual coherence, not mathematical purity. The scale provides a principled starting point and a shared language; the designer's eye and the content's needs do the final tuning. Treating it as rigid produces designs that feel mechanically correct but visually wrong."
+  explanation: "The scale only fixes how the sizes grow. Spacing, contrast and the order of the parts matter too, and you find out by looking and testing."
 
-- question: "What problem does a modular scale solve that ad hoc type size selection does not, and what is the minimum information needed to generate one?"
+- question: "If two sizes on your scale are too close to tell apart, you must still use both."
+  type: true-false
+  answer: false
+  explanation: "The scale is a list to choose from. Leave out one of the two, or take a larger ratio."
+
+- question: "Work out a scale with base 20 and ratio 1.2: two steps up and one step down. Then say what the row 20, 24, 28 does differently."
   type: short-answer
-  answer: "A modular scale solves visual inconsistency: when type sizes are chosen arbitrarily, the proportions between them often feel subtly off even when no single choice is obviously wrong. A modular scale ensures every size is mathematically related to every other through a single ratio, producing proportional coherence throughout the design. The minimum needed to generate one is two values: a base size (often 16px) and a ratio. Multiply the base by the ratio to step up; divide to step down; repeat in both directions to produce the full scale."
-  explanation: "The elegance of the system is that two decisions — base and ratio — replace dozens of independent size decisions and eliminate the need to debate individual values. This compounds in multi-designer teams and multi-platform projects: everyone drawing from the same scale produces consistent results without negotiation. The scale converts an aesthetic judgment (how big should subheadings be?) into a structural one (which step on the scale serves this role?)."
+  answer: "Up: 20 × 1.2 = 24, and 24 × 1.2 = 28.8. Down: 20 ÷ 1.2 is about 16.7. The row 20, 24, 28 adds 4 each time and does not multiply."
+  explanation: "Both rows begin alike. Dividing shows the difference: 28 ÷ 24 is about 1.17, not 1.2."
 ```
 
 ## Explainer
 
-You already know from typography fundamentals that type size choices affect readability, mood, and visual rhythm. The problem is that choosing sizes ad hoc — 14px here, 17px there, 36px for the headline — quickly produces a design that feels subtly off, even if no single choice is obviously wrong. A **modular scale** solves this by generating all your type sizes from a single base size and a consistent ratio, the same way musical intervals produce notes that sound harmonious together.
+Picking sizes by eye may give you 14 here, 17 there and 36 for the title. The next person picks others.
 
-The mechanics are straightforward. Pick a base size (often 16px, the browser default) and a ratio. The **golden ratio** (1.618) is a popular choice — you've encountered it in design already — but other ratios work just as well: the perfect fourth (1.333), the perfect fifth (1.5), or the major third (1.25). Multiply the base by the ratio to get the next size up; multiply again to get the size above that; divide to get sizes below. With a 16px base and a 1.5 ratio, your scale becomes roughly 7px, 11px, 16px, 24px, 36px, 54px. Every size on the scale is mathematically related to every other, which is why the proportions feel cohesive when applied to a layout.
+A modular scale is a row of sizes made by one rule. You choose one size, the base, and one number, the ratio. To go up, you multiply by the ratio. To go down, you divide.
 
-In practice, you assign scale steps to roles: body text sits at the base, subheadings one or two steps up, main headings further up, and captions or labels one step down. This creates a **type system** — a reusable set of decisions rather than one-off choices. The benefit compounds as a project grows: when every designer and developer draws from the same scale, the design stays visually consistent without anyone needing to debate whether 18px or 20px is the right subheading size. The scale has already decided.
+Here is an example with a base of 16 and a ratio of 1.5. Going up gives 16 × 1.5 = 24, then 36, then 54. Going down, 16 ÷ 1.5 is about 10.7. So the row is 10.7, 16, 24, 36 and 54.
 
-One common stumbling point is treating the scale as law rather than scaffolding. If a particular step on your scale produces a size that's too close to the one above or below it, adjust. If your design needs an intermediate size for a specific context — a pull quote, a navigation label — you can interpolate or round to the nearest half-step. The goal is proportional harmony, not rigid obedience. The scale gives you a starting point and a shared language; your eye and the content's needs do the final tuning.
+Now give the steps jobs. A caption gets 10.7, rounded to 11. The text gets 16. A heading gets 24, and the title 36. The size 54 stays unused.
+
+To check a row, divide neighbors. Both 24 ÷ 16 and 36 ÷ 24 are 1.5.
+
+Compare this with adding 8 each time: 16, 24, 32, 40. The first step makes the size grow by a half. From 32 to 40 it grows only by a quarter. So with adding, the steps look smaller at the top. With multiplying, they keep their proportion.
+
+The ratio decides how far apart the sizes lie. A small one such as 1.1 gives sizes that are hard to tell apart. A large one such as 2 gives only a few sizes that fit a page.
+
+Some ratios have names from music. Three to two is called a fifth, and four to three a fourth. A name is no proof that anybody will like the page.
+
+Leave the scale when a reader needs it. A title on a phone may have to be smaller. Round your numbers only at the end.

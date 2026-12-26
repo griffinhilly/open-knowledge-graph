@@ -23,59 +23,87 @@ status: validated
 # Sentence Construction for Emphasis and Effect
 
 ## Core Idea
-Writers control reader emphasis through syntax: short sentences create punch, long sentences build complexity, periodic sentences delay the main idea for suspense, and cumulative sentences add layers of detail. Varying sentence structure maintains rhythm and prevents monotony. Strategic sentence construction is a tool for rhetoric itself, not just clarity—it directs reader attention and controls pacing.
+How you build a sentence decides what the reader keeps. The end carries weight, so put the news there. A short sentence after long ones stands out. A word that comes back on purpose is heard, and “it was … who” points at one part.
 
 ## How It's Best Learned
-Rewrite a passage converting all sentences to the same structure, then convert them back using varied structures. Read each version aloud and discuss how syntax shapes emphasis and effect.
+1. Write a fact in one sentence.
+2. Ask what the reader should keep.
+3. Put that part last.
+4. Read it and cover all but the last three words.
+5. Write a second version with another end, and compare.
+6. Now try a short sentence after a long one, then a word that returns.
+7. Choose one tool and leave the others out.
+
+Take this one: “The pump works, although it is sixty years old.” It can become “Although it is sixty years old, the pump works.” If you are stuck, say the sentence to somebody in a hurry. The last thing you say is what you want. Read it aloud, or tap the weight with your hand.
 
 ## Common Misconceptions
-All sentences should be roughly the same length for consistency. / Complex sentences are always more sophisticated. / Emphasis comes from word choice alone, not structure.
+- “All sentences should have the same length.” Then nothing stands out.
+- “Long sentences are cleverer.” They carry more, and whether they are clear is another matter.
+- On strong words as the only way to give weight: the place in the sentence gives weight too.
+- “More emphasis is better.” If everything is loud, nothing is.
+- “The end is always the news.” It is a habit of many writers, not a law. The front can stress as well.
 
 ## Questions
 
 ```yaml
-- question: "A science journalist wants readers to walk away focused on a surprising finding, not on the methodology. Which sentence construction best achieves this?"
+- question: "The writer wants the reader to keep the price in mind. Which version puts it last?"
   type: multiple-choice
   options:
-    - "The treatment, which worked against all expectations, was administered in small doses."
-    - "Despite our low expectations, small doses of the treatment produced results."
-    - "Against all expectations, the study showed that small doses of the treatment produced results."
-    - "The treatment worked, despite our low expectations about small doses."
+    - "Ninety dollars is what ticket and meal cost."
+    - "Ticket and meal together cost ninety dollars."
+    - "For ninety dollars you get ticket and meal."
+    - "The ninety dollars cover ticket and meal."
   answer: 1
-  explanation: "The stress position is the end of the sentence — what appears last is what the reader registers most forcefully. Option B places 'produced results' (the finding) in the final position. Option A ends with 'in small doses,' emphasizing methodology. Option C ends with 'produced results' but buries it after a long setup that may foreground the expectation contrast. Option D ends with 'about small doses,' again emphasizing methodology. The key principle: whatever you want the reader to remember should go last."
+  explanation: "“Ninety dollars” are the last words. When they stand at the front, the reader is left with the meal or the ticket."
 
-- question: "An author has written five consecutive complex, multi-clause sentences. What is the most likely effect of following them with one short declarative sentence?"
+- question: "“They had planned the surprise for weeks, with music, lanterns and forty people behind the sofa. She knew.” What gives the end its weight?"
   type: multiple-choice
   options:
-    - "It will confuse readers by breaking the established pattern"
-    - "It will draw immediate attention because change from the prevailing pattern creates emphasis"
-    - "It will weaken the passage because short sentences are less sophisticated"
-    - "It will speed up the reader unnecessarily, disrupting the complex ideas"
-  answer: 1
-  explanation: "Contrast creates emphasis. A short sentence following several long ones draws attention precisely because it breaks the rhythm the reader has settled into. This is why the technique works — not because short sentences are inherently better, but because the change signals: pay attention here. The same short sentence at the beginning of a passage, before any pattern is established, would not have the same emphatic effect. Emphasis is contextual and structural, not inherent to the sentence itself."
+    - "a word that returns"
+    - "a very loud word"
+    - "a pointer such as “it was”"
+    - "the change of length"
+  answer: 3
+  explanation: "Two words follow a long line, and the pattern breaks."
 
-- question: "In the sentence 'The treatment worked, despite our low expectations,' the phrase 'despite our low expectations' receives the most emphasis because it comes at the end."
+- question: "“Although it is sixty years old, the pump works” and “The pump works, although it is sixty years old” tell the same facts with a different end."
   type: true-false
   answer: true
-  explanation: "Yes — the stress position is the end. 'Despite our low expectations' is the last thing the reader processes, so it receives the most emphasis. If the writer wants the finding ('the treatment worked') to land with force, this construction undercuts that goal by placing the modifying phrase in the stress position. The revision 'Despite our low expectations, the treatment worked' moves the finding into the stress position, where it belongs if it is the point."
+  explanation: "The first leaves you with a working pump, the second with its age."
 
-- question: "Longer, more complex sentences always convey ideas more precisely than short ones and should be preferred when communicating complex content."
+- question: "A line with four stressed parts is stronger than a line with one."
   type: true-false
   answer: false
-  explanation: "This conflates sentence length with precision or sophistication. Long sentences accumulate detail and model complexity; short sentences deliver single claims with force. Neither is inherently superior — they create different effects and suit different purposes. A short sentence after a complex chain creates emphasis through contrast; a long sentence can carry the reader through sustained reasoning that mirrors the complexity it describes. Monotony — all sentences the same length — flattens prose regardless of whether they are long or short."
+  explanation: "A stressed part needs plain parts around it."
 
-- question: "How does the stress position principle help writers make deliberate choices about sentence construction rather than just writing the first grammatically correct version that comes to mind?"
+- question: "Build two sentences from these facts, one that ends with the helpers, one that ends with the distance: two strangers, my grandmother, nine floors."
   type: short-answer
-  answer: "The stress position principle gives writers a concrete diagnostic: whatever appears last is what the reader will emphasize. Before finalizing a sentence, the writer can ask 'what do I want the reader to walk away thinking?' and check whether that information is in the final position. If not, the sentence can be restructured — moving the target information to the end, or subordinating information that should be background. This converts sentence revision from vague intuition into a principled choice."
-  explanation: "Most first-draft sentences are written in the order ideas occur to the writer, not in the order best suited to the reader. The writer knows the context and importance of each clause; the reader does not. By applying the stress position principle — and its corollary that the first position is the second strongest — writers can calibrate exactly where to put each piece of information relative to its desired importance. The technique applies equally to restructuring subordinate clauses, deciding where to break a long sentence, and choosing between periodic and cumulative sentence structures."
+  answer: "My grandmother was carried down nine floors by two strangers. Two strangers carried my grandmother down nine floors."
+  explanation: "The last words change what the reader keeps."
 ```
 
 ## Explainer
 
-You already know from sentence variety and rhythm that prose needs structural variation to stay alive. This topic goes further: sentence structure doesn't just keep prose interesting — it *directs* the reader's attention. The position of information within a sentence determines what the reader registers most forcefully. The last position is the strongest, the first position is the second strongest, and the middle is the weakest. This is called the **stress position** principle, and it explains why the same information can land differently depending entirely on how the sentence is built.
+The way you build a sentence decides what your reader keeps. You can give one part more weight without a louder word.
 
-Consider: "The treatment worked, despite our low expectations." Now reverse the architecture: "Despite our low expectations, the treatment worked." Both sentences contain identical information. But in the first, "low expectations" gets the stress position; in the second, "the treatment worked" does. Which version is correct depends entirely on what you want the reader to walk away thinking. If the finding is the news, end with it. If the contrast with expectations is the point, end there. Writers who don't understand syntax tend to arrange sentences for how they happened to write them, not for what they want to emphasize.
+Try it with these facts: two strangers, my grandmother, nine floors and no elevator.
 
-**Sentence length** is the other primary lever. Short sentences stop the reader. They deliver single claims with force. Long sentences, by contrast, accumulate detail, qualify and nuance a claim, carry the reader through a sustained chain of reasoning that models complexity — they work best when the complexity itself is the point. **Periodic sentences** build toward a main clause that arrives only at the end, creating suspense and resolution: the reader is held in a state of incompletion until the verb arrives. **Cumulative sentences** declare the main clause first and then heap on modifying phrases, creating the feeling of thought expanding outward. Neither is superior — they create different effects and different reading experiences.
+1. To thank the helpers, end with them: “With no elevator, my grandmother was carried down nine floors by two strangers.”
+2. To show the effort, end with the distance: “Two strangers carried my grandmother down nine floors.”
+3. To blame, use a short end: “Two strangers carried my grandmother down nine floors. The elevator had been broken since May.”
 
-A sentence that breaks the prevailing pattern will always draw attention. If you've written five medium-length complex sentences in a row, a short one hits like a period at the end of a long speech. This is the principle behind the "short sentence for impact" technique — not that short sentences are inherently better, but that *change* creates emphasis. The most sophisticated use of syntax is to vary it purposefully: build tension with accumulating clauses, then release it with a short declarative; use periodic structure when the payoff matters, cumulative when you want to create the feeling of expanding thought.
+Cover all but the last three words to test each one.
+
+Look at what happens with a smaller pair. “The pump works, although it is sixty years old” leaves your reader with the pump’s age. “Although it is sixty years old, the pump works” leaves them with the good news. The facts are the same, but the end is different. A reader who has to decide about buying a new pump may care which one you chose.
+
+You have four tools. You can use the end. You can set a short sentence after a long one. You can let a word return. Or you can use a pointer: “It was two strangers who carried her.”
+
+Many writers begin with what the reader knows and end with what is new. That is a habit of many good writers, not a law.
+
+Choose one tool. If every part is stressed, nothing is.
+
+Emphasis chooses what lies in the light. So look also for what lies in the shadow. A strong end proves nothing.
+
+When you read an ad or a notice, ask what its last words leave you with. Then list the plain facts and weigh them yourself.
+
+Before you write, decide what the reader should keep. Then build the sentence for it.

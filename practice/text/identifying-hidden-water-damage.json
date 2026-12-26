@@ -1,0 +1,195 @@
+{
+ "title": "Finding hidden water",
+ "intro": "You are learning the signs of water behind walls and floors. You check whether it is still coming and where from.",
+ "errors": {
+  "waits-too-long": {
+   "means": "This puts off something that gets worse by itself. You may be looking at today only.",
+   "next": "Ask what water, weight or weather will do to this in a year."
+  },
+  "too-careful": {
+   "means": "This stops or hands on something safe and simple. Not every sign in a house is an emergency.",
+   "next": "Write down what was seen and what would really go wrong."
+  },
+  "sure-too-soon": {
+   "means": "This calls something proved that is only possible. One sign may look like the whole story.",
+   "next": "Name one other cause that would leave the same sign."
+  },
+  "old-rule": {
+   "means": "This follows a rule that many people repeat. You may have heard it often and never tested it.",
+   "next": "Ask what would have to be true for this rule to work here."
+  },
+  "reads-past-the-case": {
+   "means": "A word or a number in the case was passed over. You may have read fast.",
+   "next": "Read the case again and put a finger on each number, time and place."
+  },
+  "does-not-know-it-yet": {
+   "means": "This answer does not fit the case. This fact may be new to you.",
+   "next": "Read the reason, then find the word in the case that points to it."
+  },
+  "treats-the-trace": {
+   "means": "This cleans or covers the sign and leaves the cause. What is out of sight is not mended.",
+   "next": "Ask what made this, and whether it is still there."
+  },
+  "stays-in-danger": {
+   "means": "This step leaves somebody in danger. It may not be clear yet who could get hurt.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "goes-by-the-look": {
+   "means": "This goes by how it looks. What matters may not be visible.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "does-too-much": {
+   "means": "This job belongs to a grown-up or a licensed professional. You may want to help or to save money.",
+   "next": "Ask what is the worst thing that could happen, and who is trained for it."
+  },
+  "acts-too-early": {
+   "means": "This starts before one important thing is known. You may want to see progress.",
+   "next": "Ask which single fact could change the plan, and get that first."
+  }
+ },
+ "tasks": {
+  "now-then-or-unknown": {
+   "title": "Now, then or unknown?",
+   "about": "This checks that you can tell a live leak from an old trace or an open question."
+  },
+  "which-check-decides": {
+   "title": "Which check decides?",
+   "about": "This checks that you can pick a check that tells two causes apart."
+  },
+  "how-fast-is-it-lost": {
+   "title": "How fast is it lost?",
+   "about": "This checks that you can work out a rate from an amount and a time."
+  },
+  "trace-it-back": {
+   "title": "Trace the water back",
+   "materials": "Paper, a pencil, a red pencil, a ruler.",
+   "setup": "Draw a house cut open like a doll house, with attic, bathroom, kitchen below and basement. Add the pipes, the tub and the window.\nThe sign: {sign}.",
+   "say": "Mark the sign in red.\nWrite three places from which the water could come.\nFor each: which way would the water run to the sign?\nNow you learn: {more}.\nCross out what no longer fits.\nThen compare:\n{key}\nWrite the next check, who does it, and what you would say in one sentence to a grown-up.",
+   "watch": [
+    {
+     "see": "If all three of your sources are straight above the sign:",
+     "means": "Water runs along beams.",
+     "next": "Shift one source to the side."
+    },
+    {
+     "see": "If you kept a source that no longer fits:",
+     "means": "Read the new fact once more.",
+     "next": "Say: “If it were this, then …”."
+    },
+    {
+     "see": "If your next check is “open the wall”:",
+     "means": "That is the last step, and not yours.",
+     "next": "Find a check that only needs eyes, a clock or the meter."
+    },
+    {
+     "see": "If two sources are left:",
+     "means": "That is honest.",
+     "next": "Name the one thing that would tell them apart."
+    }
+   ],
+   "safety": "Paper only: no tool, no blade, no chemical, no ladder. In a real home you press, lift and open nothing that is wet. Water at an outlet, a cord or the breaker panel: Nobody steps in. Shout, leave the room and fetch a grown-up. The power company cuts the power. If a ceiling sags, bulges or drips: do not touch it, keep everybody out from under it, stay away from lights and switches near the water, and call a grown-up, who calls a professional.",
+   "values": {
+    "roof, window and drain are out. A supply pipe is left; a plumber looks for it": "Roof, window and drain are out. A supply pipe is left; a plumber looks for it.",
+    "pipes are out. Joints of the window or the wall above are left; from outside a professional looks at metal and sealant": "Pipes are out. Joints of the window or the wall above are left; from outside a professional looks at metal and sealant.",
+    "the pipe is whole. Water from the air settles on the cold metal; drier air and a sleeve help": "The pipe is whole. Water from the air settles on the cold metal; drier air and a sleeve help.",
+    "the drain is less likely, since a bath uses it too. Water gets past the curtain, through the joints of the tiles, or out of the pipe up to the shower head; a grown-up looks at the sealant first": "The drain is less likely, since a bath uses it too. Water gets past the curtain, through the joints of the tiles, or out of the pipe up to the shower head. A grown-up looks at the sealant first."
+   }
+  }
+ },
+ "lines": {
+  "hid": "What does this sign tell you? Tap one. Then tap the check mark.",
+  "hid.n": "Something changes, drips or runs while nobody uses water.",
+  "hid.o": "It has been checked and has not changed.",
+  "hid.u": "The sign fits more than one story.",
+  "hid.w1": "Water flows somewhere.",
+  "hid.w2": "It grows.",
+  "hid.w3": "A pipe under pressure lets water out.",
+  "hid.w4": "The valve in the tank does not hold.",
+  "hid.w5": "It keeps coming.",
+  "hid.w6": "Fresh water has come since last night.",
+  "hid.w7": "The meter counts what flows through the pipes.",
+  "hid.w8": "Each rain brings more.",
+  "hid.w9": "It is measured and rising.",
+  "hid.w10": "Water comes up from below.",
+  "hid.w11": "The source is gone.",
+  "hid.w12": "The water no longer comes.",
+  "hid.w13": "Two proofs fit together.",
+  "hid.w14": "The wood kept its shape.",
+  "hid.w15": "No change in three years.",
+  "hid.w16": "The paper would show each drop.",
+  "hid.w17": "The date and the cause are known.",
+  "hid.w18": "Cause known, no damp left.",
+  "hid.w19": "The machine is gone, and nothing feeds them.",
+  "hid.w20": "Only the color remains.",
+  "hid.w21": "A leak, damp air or old shoes?",
+  "hid.w22": "Nobody has said how old it is.",
+  "hid.w23": "Water, heat or bad paint?",
+  "hid.w24": "A leak, or the garden and the pool?",
+  "hid.w25": "A leak, or water from the air?",
+  "hid.w26": "Rot, or a loose board?",
+  "hid.w27": "Damp, dust or a shadow of an old rug?",
+  "hid.w28": "A pipe, the septic field or shade?",
+  "hid.w29": "Old glue, or a damp wall?",
+  "hid.w30": "The next rain will tell more.",
+  "chk.i1": "What do you know? Tap one. Then tap the check mark.",
+  "chk.i1.why": "The meter counts only what flows through the pipes.",
+  "chk.i2": "Where is the source not? Tap one. Then tap the check mark.",
+  "chk.i2.why": "Rain does not pass the meter; look at roof, window, wall.",
+  "chk.i3": "What would show a leak in the toilet? Tap one. Then tap the check mark.",
+  "chk.i3.why": "The EPA describes this test; then flush.",
+  "chk.i4": "Which test tells them apart? Tap one. Then tap the check mark.",
+  "chk.i4.why": "Cold water makes no steam; a stain that still grows comes from pipe or joint.",
+  "chk.i5": "What does the plumber remember? Tap one. Then tap the check mark.",
+  "chk.i5.why": "So the source may be some feet to the side.",
+  "chk.i6": "What does this tell? Tap one. Then tap the check mark.",
+  "chk.i6.why": "Smell collects in shut spaces; a grown-up looks at what lies behind the wall.",
+  "chk.i7": "What does the saying forget? Tap one. Then tap the check mark.",
+  "chk.i7.why": "A pipe under a slab or in the yard may leave no mark in a room.",
+  "chk.i8": "What does that show? Tap one. Then tap the check mark.",
+  "chk.i8.why": "A new washer or valve costs less than the water.",
+  "chk.i9": "What could be under it? Tap one. Then tap the check mark.",
+  "chk.i9.why": "A grown-up reads the meter and calls a plumber.",
+  "chk.i10": "What do you do? Tap one. Then tap the check mark.",
+  "chk.i10.why": "Water and current can be close together in a wall.",
+  "chk.i11": "What comes first? Tap one. Then tap the check mark.",
+  "chk.i11.why": "Water and current together can kill; the power company or an electrician cuts the power.",
+  "chk.i12": "How near do you go? Tap one. Then tap the check mark.",
+  "chk.i12.why": "Wet board can fall all at once.",
+  "chk.i13": "What is a fair question? Tap one. Then tap the check mark.",
+  "chk.i13.why": "New paint may hide a stain, or it may be just new paint.",
+  "chk.i14": "What fits? Tap one. Then tap the check mark.",
+  "chk.i14.why": "The stain follows the rain.",
+  "chk.i15": "What fits? Tap one. Then tap the check mark.",
+  "chk.i15.why": "It follows the use of the tub.",
+  "chk.i16": "What fits best? Tap one. Then tap the check mark.",
+  "chk.i16.why": "Supply pipes push all the time; drains leak only when something runs down.",
+  "chk.i17": "Why is that better than opening the wall? Tap one. Then tap the check mark.",
+  "chk.i17.why": "Find first, open later.",
+  "chk.i18": "Which list fits you? Tap one. Then tap the check mark.",
+  "chk.i18.why": "Eyes, nose and pencil; no crawling, no opening.",
+  "chk.i19": "What can nobody say? Tap one. Then tap the check mark.",
+  "chk.i19.why": "A ruler or a coin beside it gives the size.",
+  "chk.i20": "What do two rings suggest? Tap one. Then tap the check mark.",
+  "chk.i20.why": "Each wetting leaves its own edge.",
+  "chk.i21": "Does a hidden leak follow from that? Tap one. Then tap the check mark.",
+  "chk.i21.why": "Age raises the chance and proves nothing.",
+  "chk.i22": "What has it seen? Tap one. Then tap the check mark.",
+  "chk.i22.why": "A draft or missing insulation looks alike; a moisture meter tells more.",
+  "chk.i23": "Which check comes first? Tap one. Then tap the check mark.",
+  "chk.i23.why": "Drops on cold glass come from the air; more fresh air, fewer drops.",
+  "chk.i24": "Why is a plumber called soon? Tap one. Then tap the check mark.",
+  "chk.i24.why": "Each flush may send a little under the floor.",
+  "chk.i25": "Why does nobody see it for months? Tap one. Then tap the check mark.",
+  "chk.i25.why": "Wood that gets wet daily rots; a look with a light each month helps.",
+  "chk.i26": "Why may the slow one have done more? Tap one. Then tap the check mark.",
+  "chk.i26.why": "The loud one was noticed at once.",
+  "chk.i27": "Who opens it? Tap one. Then tap the check mark.",
+  "chk.i27.why": "There may be mold, old paint, asbestos and cables.",
+  "chk.i28": "What helps you most? Tap one. Then tap the check mark.",
+  "chk.i28.why": "Two pictures show whether it moves.",
+  "chk.i29": "What do you shout? Tap one. Then tap the check mark.",
+  "chk.i29.why": "Leave if water is near outlets; a grown-up shuts the main valve if the way there is dry.",
+  "chk.i30": "What is the test worth? Tap one. Then tap the check mark.",
+  "chk.i30.why": "Nothing may draw water for two hours: ice maker, sprinkler, toilet."
+ }
+}

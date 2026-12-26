@@ -92,7 +92,7 @@
   }
  },
  "lines": {
-  "end": "How does this search end?",
+  "end": "How does this search end? Tap one. Then tap the check mark.",
   "end.k": "The seeker has what was sought at the end.",
   "end.l": "It was in the seeker’s hands and does not stay there.",
   "end.n": "The search stops or goes on without it.",
@@ -129,7 +129,7 @@
   "end.w30": "The picture shows what matters to them now.",
   "end.w31": "The year is what they keep.",
   "end.w32": "She sought a place and found people.",
-  "part": "What does this scene mainly do in the search?",
+  "part": "What does this scene mainly do in the search? Tap one. Then tap the check mark.",
   "part.g": "From here on we know what is sought, and why.",
   "part.b": "Somebody or something stops, delays or tempts the seeker.",
   "part.a": "The seeker gets or learns something useful.",

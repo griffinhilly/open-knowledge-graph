@@ -1,0 +1,191 @@
+{
+ "title": "What commas are for",
+ "intro": "You are learning the four main jobs of the comma. You find each job by looking at what stands on both sides.",
+ "errors": {
+  "sees-an-opening-where-none-is": {
+   "means": "You saw an opening, perhaps because something stands before the comma.",
+   "next": "Check whether that part could stand alone, or is one of several items."
+  },
+  "sees-a-list-where-none-is": {
+   "means": "You saw a list, perhaps because there are several commas.",
+   "next": "Check whether the parts are of the same kind."
+  },
+  "takes-two-clauses-for-something-else": {
+   "means": "You missed that there are two clauses. The second one may be short.",
+   "next": "Look for a new subject and its verb after the joining word."
+  },
+  "sees-two-clauses-where-none-are": {
+   "means": "You saw two clauses, perhaps because of “and” or “but.”",
+   "next": "Check whether each side has its own subject and verb."
+  },
+  "sees-an-extra-where-none-is": {
+   "means": "You saw an extra part. Commas often work in pairs, but not always.",
+   "next": "Take the part out and see whether anything is broken."
+  },
+  "reads-over-the-comma": {
+   "means": "You read as if the comma were not there. Commas are small.",
+   "next": "Say the sentence with a wall at the comma."
+  },
+  "reads-in-a-comma": {
+   "means": "You read as if there were a comma. The other message may seem more likely.",
+   "next": "Look at which words stand together with no mark between them."
+  },
+  "adds-a-fact": {
+   "means": "You added something that the sentence does not say, though it may be likely.",
+   "next": "Ask which word says so."
+  }
+ },
+ "tasks": {
+  "four-jobs": {
+   "title": "Four jobs",
+   "about": "This checks that you can name the job of a comma or a pair of commas."
+  },
+  "what-the-comma-changes": {
+   "title": "The comma changes it",
+   "about": "This checks that you can read what a comma, or a missing comma, tells."
+  },
+  "take-them-out-put-them-back": {
+   "title": "Put the commas back",
+   "materials": "paper, pencil",
+   "setup": "A text without commas:\n{t}",
+   "say": "Put the commas in. Write the job over each one: opening, list, two clauses or extra. Then compare:\n{k}\nWhere did you stumble on your first reading? Is a comma missing there? Find one comma that books do not agree on. Write four sentences without commas for a partner, one for each job. Keep the key on the back.",
+   "watch": [
+    {
+     "see": "If you put a comma wherever you took a breath:",
+     "means": "Breath and grammar often meet, but not always.",
+     "next": "Name the job, and leave out a comma that has none."
+    },
+    {
+     "see": "If an extra part in the middle has only one comma:",
+     "means": "It needs a second comma.",
+     "next": "Lift the part out and see where the gap ends."
+    },
+    {
+     "see": "If you set no comma before “and we”:",
+     "means": "A new subject begins there.",
+     "next": "Compare it with a sentence where one subject does two things."
+    },
+    {
+     "see": "If your key differs before the last “and” of a list:",
+     "means": "Both customs are fine.",
+     "next": "Stay with one of them on the page."
+    }
+   ]
+  },
+  "no-job-no-comma": {
+   "title": "The comma with no job",
+   "materials": "paper, pencil",
+   "setup": "A sentence with one comma too many:\n{l}",
+   "say": "Ask of each comma: which of the four jobs does it do? Find the one without a job, and say what it cuts apart. Then compare:\n{w}\nWhy may the writer have put it there? Find a kind reason. Write the owner two sentences: what to take out, and why.",
+   "watch": [
+    {
+     "see": "If you take out all the commas:",
+     "means": "One of them may have a job.",
+     "next": "Test each one."
+    },
+    {
+     "see": "If you say that there is no pause:",
+     "means": "Some people do pause there.",
+     "next": "Say what stands on both sides."
+    },
+    {
+     "see": "If you say that a comma never stands before “and”:",
+     "means": "One does when two whole clauses meet.",
+     "next": "Look for a new subject."
+    },
+    {
+     "see": "If your note only says “wrong”:",
+     "means": "The owner learns nothing from it.",
+     "next": "Name the two parts that belong together."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "job": "What is the job of the comma, or the pair of commas? Tap one. Then tap the check mark.",
+  "job.o": "The main clause begins right after the comma.",
+  "job.l": "The parts are of the same kind, and “and” could stand in place of a comma.",
+  "job.c": "After the joining word come a new subject and its verb.",
+  "job.x": "Lift the part out, and a whole sentence is left.",
+  "job.o1": "The main clause is “the tent gave up.”",
+  "job.l1": "The list has three things.",
+  "job.c1": "“The bulb” is a new subject.",
+  "job.x1": "Without the extra part, you have “Our street has two bakeries.”",
+  "job.o2": "The main clause is “we ate on the pier.”",
+  "job.l2": "The list has three actions.",
+  "job.c2": "“A child” is a new subject.",
+  "job.x2": "Without the extra part, you have “Mr. Lindqvist bought a drum.”",
+  "job.o3": "The main clause begins with “Ivan.”",
+  "job.l3": "The list has three descriptions.",
+  "job.c3": "“We” is a new subject.",
+  "job.x3": "Without the extra part, you have “The answer is seven.”",
+  "job.o4": "One word can be an opening.",
+  "job.l4": "The list has three things to choose from.",
+  "job.c4": "“They” is a new subject.",
+  "job.x4": "The extra part stands at the end, so the period closes it.",
+  "job.o5": "The main clause begins with “the village.”",
+  "job.l5": "The list has three places.",
+  "job.c5": "“I” comes again, with its own verb.",
+  "job.x5": "Without the extra part, you have “My grandmother learned to dive.”",
+  "job.o6": "The main clause begins with “the baker.”",
+  "job.l6": "The list has three questions in a row.",
+  "job.c6": "“Her cousin” is a new subject.",
+  "job.x6": "Without the extra part, you have “The twins did not agree.”",
+  "job.o7": "The main clause begins with “two sisters.”",
+  "job.l7": "The list has three colors.",
+  "job.c7": "“Somebody” is a new subject, and “for” means because.",
+  "job.x7": "The extra part tells how he came.",
+  "job.o8": "The main clause begins with “a grown-up.”",
+  "job.l8": "The list has three descriptions.",
+  "job.c8": "“He” comes again, with its own verb.",
+  "job.x8": "Without the extra part, you have “The bridge is still strong.”",
+  "sense.i1": "What does this sentence say, just as it stands? Tap one. Then tap the check mark.",
+  "sense.i1.why": "“No” answers somebody. Then the sentence says that cats are allowed.",
+  "sense.i2": "What does this sentence say, just as it stands? Tap one. Then tap the check mark.",
+  "sense.i2.why": "Here “no” belongs to “cats.”",
+  "sense.i3": "What does this sentence say, just as it stands? Tap one. Then tap the check mark.",
+  "sense.i3.why": "The comma shows that Grandpa is spoken to.",
+  "sense.i4": "What does this sentence say, just as it stands? Tap one. Then tap the check mark.",
+  "sense.i4.why": "Without a comma, Grandpa is what they paint.",
+  "sense.i5": "What does this sentence say, just as it stands? Tap one. Then tap the check mark.",
+  "sense.i5.why": "The comma and “and” make a list of three things.",
+  "sense.i6": "What does this sentence say, just as it stands? Tap one. Then tap the check mark.",
+  "sense.i6.why": "The comma ends the opening after “time.”",
+  "sense.i7": "What does this sentence say, just as it stands? Tap one. Then tap the check mark.",
+  "sense.i7.why": "The comma ends the opening “inside.”",
+  "sense.i8": "What does this sentence say, just as it stands? Tap one. Then tap the check mark.",
+  "sense.i8.why": "The two commas show who is spoken to.",
+  "sense.i9": "What does this sentence say, just as it stands? Tap one. Then tap the check mark.",
+  "sense.i9.why": "Lift out “said the driver,” and you have “The guide was lost.”",
+  "sense.i10": "What does this sentence say, just as it stands? Tap one. Then tap the check mark.",
+  "sense.i10.why": "With no commas, the guide is the one who said it.",
+  "sense.i11": "What does this sentence say, just as it stands? Tap one. Then tap the check mark.",
+  "sense.i11.why": "The comma closes “he did not leave.” Then comes the reason.",
+  "sense.i12": "What does this sentence say, just as it stands? Tap one. Then tap the check mark.",
+  "sense.i12.why": "The comma ties “slowly” to the filling, not to “moving.”",
+  "sense.i13": "What does this sentence say, just as it stands? Tap one. Then tap the check mark.",
+  "sense.i13.why": "Without a comma, “slowly” belongs to “moving.”",
+  "sense.i14": "What does this sentence say, just as it stands? Tap one. Then tap the check mark.",
+  "sense.i14.why": "The part between the commas says who “we” are.",
+  "sense.i15": "What does this sentence say, just as it stands? Tap one. Then tap the check mark.",
+  "sense.i15.why": "The comma shows who is spoken to.",
+  "sense.i16": "What does this sentence say, just as it stands? Tap one. Then tap the check mark.",
+  "sense.i16.why": "It is usually read as a list of three. If the aunt were the pilot, a second comma would follow “pilot.”",
+  "sense.i17": "What does this sentence say, just as it stands? Tap one. Then tap the check mark.",
+  "sense.i17.why": "For this writer, the pair of commas sets off “the pilot.” So the pilot is the aunt.",
+  "sense.i18": "What does this sentence say, just as it stands? Tap one. Then tap the check mark.",
+  "sense.i18.why": "The commas show who is spoken to.",
+  "sense.i19": "What does this sentence say, just as it stands? Tap one. Then tap the check mark.",
+  "sense.i19.why": "The comma ends the opening after “left.”",
+  "sense.i20": "What does this sentence say, just as it stands? Tap one. Then tap the check mark.",
+  "sense.i20.why": "“Sir” is the person spoken to.",
+  "sense.i21": "What does this sentence say, just as it stands? Tap one. Then tap the check mark.",
+  "sense.i21.why": "The comma ends the opening “above.”",
+  "sense.i22": "What does this sentence say, just as it stands? Tap one. Then tap the check mark.",
+  "sense.i22.why": "The comma ends the opening “outside.” It tells where, not which people.",
+  "sense.i23": "What does this sentence say, just as it stands? Tap one. Then tap the check mark.",
+  "sense.i23.why": "The pair of commas says who the winners are.",
+  "sense.i24": "What does this sentence say, just as it stands? Tap one. Then tap the check mark.",
+  "sense.i24.why": "The comma ends the opening, which means a short time after."
+ }
+}

@@ -1,0 +1,955 @@
+{
+ "topic": "definition-and-conceptual-clarity",
+ "learner": "self",
+ "understand": {
+  "job": "a definition says what falls under a word and what does not",
+  "broad": "too broad: it lets in things that do not belong; something is missing in it (what it names is needed but not enough)",
+  "narrow": "too narrow: it shuts out things that do belong; it asks for too much (what it names is not needed by all)",
+  "circle": "circular: it uses the word, or a word that one understands only through it",
+  "test": "the test is a case: a thing inside that should be out, or one outside that should be in",
+  "build": "how to build one: name the larger family, then what sets it apart: a triangle is a flat shape, with three straight sides",
+  "two": "a dictionary reports how people use a word; one can also fix a word for a purpose: “in our game a grown bird means ...”",
+  "edge": "many everyday words have soft edges; then a definition for a purpose is enough",
+  "quarrel": "some quarrels are only about a word: ask what each means, and look whether anything is left to quarrel about"
+ },
+ "can": {
+  "fault": {
+   "claim": "recognize",
+   "does": "says whether a definition is too broad, too narrow or circular"
+  },
+  "case": {
+   "claim": "explain",
+   "does": "finds the case that breaks a definition"
+  },
+  "verbal": {
+   "claim": "transfer",
+   "does": "finds out whether a quarrel is about the word or the thing"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "builds a definition for a purpose, and attacks it"
+  }
+ },
+ "errors": {
+  "swaps-broad-and-narrow": {
+   "looks": "says too broad for too narrow, or the other way",
+   "suggests": "the words are easily swapped",
+   "next": "does something wrong get in (broad), or is something right left out (narrow)?"
+  },
+  "overlooks-the-circle": {
+   "looks": "does not see that the word explains itself",
+   "suggests": "it sounds complete",
+   "next": "would somebody who does not know the word be any wiser?"
+  },
+  "overlooks-the-fault": {
+   "looks": "finds a poor definition good",
+   "suggests": "it fits the first example that comes to mind",
+   "next": "look for the oddest one of its kind"
+  },
+  "doubts-a-good-one": {
+   "looks": "finds a fault in a good one",
+   "suggests": "may look for a trap",
+   "next": "name the thing that is wrongly in or out"
+  },
+  "takes-a-fitting-case": {
+   "looks": "names a case on which word and definition agree",
+   "suggests": "it is a good example, and examples come to mind first",
+   "next": "does the definition say yes, and we too? then nothing breaks"
+  },
+  "takes-something-far-off": {
+   "looks": "names a thing that neither of them means",
+   "suggests": "it is not one of them, after all",
+   "next": "does the definition say no, and we too? then nothing breaks"
+  }
+ },
+ "tasks": [
+  {
+   "id": "broad-narrow-or-a-circle",
+   "can": "fault",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "def",
+    "silent": true,
+    "groups": {
+     "br": "too broad: something gets in that does not belong",
+     "na": "too narrow: something is left out that belongs",
+     "ci": "it goes in a circle",
+     "ok": "it fits"
+    },
+    "items": [
+     {
+      "t": "A chair is a piece of furniture.",
+      "g": "br",
+      "e": {
+       "na": "swaps-broad-and-narrow",
+       "ci": "overlooks-the-fault",
+       "ok": "overlooks-the-fault"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A square is a shape with four equal sides.",
+      "g": "br",
+      "e": {
+       "na": "swaps-broad-and-narrow",
+       "ci": "overlooks-the-fault",
+       "ok": "overlooks-the-fault"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A bird is an animal that lays eggs.",
+      "g": "br",
+      "e": {
+       "na": "swaps-broad-and-narrow",
+       "ci": "overlooks-the-fault",
+       "ok": "overlooks-the-fault"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A clock is a thing with which one measures.",
+      "g": "br",
+      "e": {
+       "na": "swaps-broad-and-narrow",
+       "ci": "overlooks-the-fault",
+       "ok": "overlooks-the-fault"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A bachelor is a man.",
+      "g": "br",
+      "e": {
+       "na": "swaps-broad-and-narrow",
+       "ci": "overlooks-the-fault",
+       "ok": "overlooks-the-fault"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A novel is a book with many pages.",
+      "g": "br",
+      "e": {
+       "na": "swaps-broad-and-narrow",
+       "ci": "overlooks-the-fault",
+       "ok": "overlooks-the-fault"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "An island is a piece of land beside water.",
+      "g": "br",
+      "e": {
+       "na": "swaps-broad-and-narrow",
+       "ci": "overlooks-the-fault",
+       "ok": "overlooks-the-fault"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A bike is something that one rides.",
+      "g": "br",
+      "e": {
+       "na": "swaps-broad-and-narrow",
+       "ci": "overlooks-the-fault",
+       "ok": "overlooks-the-fault"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A teacher is somebody who knows a lot.",
+      "g": "br",
+      "e": {
+       "na": "swaps-broad-and-narrow",
+       "ci": "overlooks-the-fault",
+       "ok": "overlooks-the-fault"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A chair is a wooden seat with four legs and a back, for one person.",
+      "g": "na",
+      "e": {
+       "br": "swaps-broad-and-narrow",
+       "ci": "overlooks-the-fault",
+       "ok": "overlooks-the-fault"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A bird is an animal that flies and has feathers.",
+      "g": "na",
+      "e": {
+       "br": "swaps-broad-and-narrow",
+       "ci": "overlooks-the-fault",
+       "ok": "overlooks-the-fault"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A clock is a round thing with two hands that shows the time.",
+      "g": "na",
+      "e": {
+       "br": "swaps-broad-and-narrow",
+       "ci": "overlooks-the-fault",
+       "ok": "overlooks-the-fault"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A novel is a long made-up story in book form about love.",
+      "g": "na",
+      "e": {
+       "br": "swaps-broad-and-narrow",
+       "ci": "overlooks-the-fault",
+       "ok": "overlooks-the-fault"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A sport is a contest with a ball.",
+      "g": "na",
+      "e": {
+       "br": "swaps-broad-and-narrow",
+       "ci": "overlooks-the-fault",
+       "ok": "overlooks-the-fault"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A pet is a dog or a cat that lives with people.",
+      "g": "na",
+      "e": {
+       "br": "swaps-broad-and-narrow",
+       "ci": "overlooks-the-fault",
+       "ok": "overlooks-the-fault"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "An instrument is something with strings on which one makes music.",
+      "g": "na",
+      "e": {
+       "br": "swaps-broad-and-narrow",
+       "ci": "overlooks-the-fault",
+       "ok": "overlooks-the-fault"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A shoe is a covering of leather for the foot.",
+      "g": "na",
+      "e": {
+       "br": "swaps-broad-and-narrow",
+       "ci": "overlooks-the-fault",
+       "ok": "overlooks-the-fault"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A letter is a message on paper, put in an envelope and sent by a friend.",
+      "g": "na",
+      "e": {
+       "br": "swaps-broad-and-narrow",
+       "ci": "overlooks-the-fault",
+       "ok": "overlooks-the-fault"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A clock is what a clockmaker makes.",
+      "g": "ci",
+      "e": {
+       "br": "overlooks-the-circle",
+       "na": "overlooks-the-circle",
+       "ok": "overlooks-the-circle"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A brave person is a person who shows bravery.",
+      "g": "ci",
+      "e": {
+       "br": "overlooks-the-circle",
+       "na": "overlooks-the-circle",
+       "ok": "overlooks-the-circle"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A cause is what brings about an effect. An effect is what a cause brings about.",
+      "g": "ci",
+      "e": {
+       "br": "overlooks-the-circle",
+       "na": "overlooks-the-circle",
+       "ok": "overlooks-the-circle"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Art is what artists make.",
+      "g": "ci",
+      "e": {
+       "br": "overlooks-the-circle",
+       "na": "overlooks-the-circle",
+       "ok": "overlooks-the-circle"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A question is what one asks when one asks a question.",
+      "g": "ci",
+      "e": {
+       "br": "overlooks-the-circle",
+       "na": "overlooks-the-circle",
+       "ok": "overlooks-the-circle"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "To be fair is not to be unfair.",
+      "g": "ci",
+      "e": {
+       "br": "overlooks-the-circle",
+       "na": "overlooks-the-circle",
+       "ok": "overlooks-the-circle"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A fact is something that is in fact so.",
+      "g": "ci",
+      "e": {
+       "br": "overlooks-the-circle",
+       "na": "overlooks-the-circle",
+       "ok": "overlooks-the-circle"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Heavy things are things with much heaviness.",
+      "g": "ci",
+      "e": {
+       "br": "overlooks-the-circle",
+       "na": "overlooks-the-circle",
+       "ok": "overlooks-the-circle"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A winner is the one who wins.",
+      "g": "ci",
+      "e": {
+       "br": "overlooks-the-circle",
+       "na": "overlooks-the-circle",
+       "ok": "overlooks-the-circle"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A square is a shape with four equal straight sides and four right angles.",
+      "g": "ok",
+      "e": {
+       "br": "doubts-a-good-one",
+       "na": "doubts-a-good-one",
+       "ci": "doubts-a-good-one"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "An island is land with water all round it, smaller than a continent.",
+      "g": "ok",
+      "e": {
+       "br": "doubts-a-good-one",
+       "na": "doubts-a-good-one",
+       "ci": "doubts-a-good-one"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A bachelor is a man who has never been married.",
+      "g": "ok",
+      "e": {
+       "br": "doubts-a-good-one",
+       "na": "doubts-a-good-one",
+       "ci": "doubts-a-good-one"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "An even number is a whole number that 2 divides without a rest.",
+      "g": "ok",
+      "e": {
+       "br": "doubts-a-good-one",
+       "na": "doubts-a-good-one",
+       "ci": "doubts-a-good-one"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "A triangle is a closed flat shape with three straight sides.",
+      "g": "ok",
+      "e": {
+       "br": "doubts-a-good-one",
+       "na": "doubts-a-good-one",
+       "ci": "doubts-a-good-one"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "A widow is a woman whose husband or wife has died and who has not married again.",
+      "g": "ok",
+      "e": {
+       "br": "doubts-a-good-one",
+       "na": "doubts-a-good-one",
+       "ci": "doubts-a-good-one"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "An orphan, in this list, is a child both of whose parents have died.",
+      "g": "ok",
+      "e": {
+       "br": "doubts-a-good-one",
+       "na": "doubts-a-good-one",
+       "ci": "doubts-a-good-one"
+      },
+      "w": "r34"
+     },
+     {
+      "t": "A leap year is a year with 366 days.",
+      "g": "ok",
+      "e": {
+       "br": "doubts-a-good-one",
+       "na": "doubts-a-good-one",
+       "ci": "doubts-a-good-one"
+      },
+      "w": "r35"
+     },
+     {
+      "t": "A sibling is a brother or a sister.",
+      "g": "ok",
+      "e": {
+       "br": "doubts-a-good-one",
+       "na": "doubts-a-good-one",
+       "ci": "doubts-a-good-one"
+      },
+      "w": "r36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-case-that-breaks-it",
+   "can": "case",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "break",
+    "silent": true,
+    "items": [
+     {
+      "id": "i1",
+      "show": "A vehicle is something with wheels that carries people.",
+      "a": "a sled, which carries people without wheels",
+      "no": {
+       "a bus full of people on their way to work": "takes-a-fitting-case",
+       "a stone": "takes-something-far-off"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A game is something that two or more people play.",
+      "a": "a card game for one person",
+      "no": {
+       "chess, played by two people at a table": "takes-a-fitting-case",
+       "a thunderstorm": "takes-something-far-off"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A lie is a sentence that is false.",
+      "a": "an honest mistake about the date",
+      "no": {
+       "a made-up excuse to fool somebody": "takes-a-fitting-case",
+       "a true sentence said kindly": "takes-something-far-off"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A mammal is an animal that lives on land.",
+      "a": "a whale",
+      "no": {
+       "a horse": "takes-a-fitting-case",
+       "an oak": "takes-something-far-off"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A mammal is an animal that lives on land.",
+      "a": "a lizard",
+      "no": {
+       "a dog": "takes-a-fitting-case",
+       "a cloud": "takes-something-far-off"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A meal is food that one eats at noon.",
+      "a": "supper",
+      "no": {
+       "a warm lunch": "takes-a-fitting-case",
+       "a plate without food": "takes-something-far-off"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A weapon is something with which one can hurt somebody.",
+      "a": "a frying pan",
+      "no": {
+       "a sword": "takes-a-fitting-case",
+       "a kind word that hurts nobody": "takes-something-far-off"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A city is a place with many people in it.",
+      "a": "a camp of 40,000 for one weekend",
+      "no": {
+       "a town in which a million people have their homes": "takes-a-fitting-case",
+       "an empty valley": "takes-something-far-off"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A song is a text that rhymes.",
+      "a": "a birthday card with a rhyme that nobody sings",
+      "no": {
+       "a folk song that rhymes in every line and has a tune": "takes-a-fitting-case",
+       "a silent stone": "takes-something-far-off"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A song is a text that rhymes.",
+      "a": "a hymn without a single rhyme",
+      "no": {
+       "a rhymed cradle song": "takes-a-fitting-case",
+       "a shopping list without rhymes": "takes-something-far-off"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A present is something one gets without paying.",
+      "a": "a cold that one catches",
+      "no": {
+       "a book from an aunt": "takes-a-fitting-case",
+       "a loaf that one buys": "takes-something-far-off"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A friend is somebody whom you see every day.",
+      "a": "the driver of your school bus",
+      "no": {
+       "a friend who sits beside you daily": "takes-a-fitting-case",
+       "a stranger on the other side of the world": "takes-something-far-off"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A friend is somebody whom you see every day.",
+      "a": "a friend who has moved away",
+      "no": {
+       "a friend in your class": "takes-a-fitting-case",
+       "a person you have never met": "takes-something-far-off"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A dictionary is a book that explains words.",
+      "a": "a dictionary on a screen",
+      "no": {
+       "a thick printed dictionary": "takes-a-fitting-case",
+       "a cookbook that explains nothing": "takes-something-far-off"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A tool is a thing of metal with which one works.",
+      "a": "a wooden mallet",
+      "no": {
+       "a steel saw": "takes-a-fitting-case",
+       "a metal statue in the park": "takes-something-far-off"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A desert is a place that is very hot.",
+      "a": "the icy inland of Antarctica, with hardly any snowfall",
+      "no": {
+       "a wide, hot plain of sand on which it does not rain for years": "takes-a-fitting-case",
+       "a cool rain forest": "takes-something-far-off"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A river is water that flows.",
+      "a": "water from a tap",
+      "no": {
+       "the Nile": "takes-a-fitting-case",
+       "a frozen puddle": "takes-something-far-off"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A photo is a picture of a person.",
+      "a": "a photo of a tree",
+      "no": {
+       "a photo of your aunt": "takes-a-fitting-case",
+       "a tune": "takes-something-far-off"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A photo is a picture of a person.",
+      "a": "a painting of a queen",
+      "no": {
+       "a passport photo": "takes-a-fitting-case",
+       "a map": "takes-something-far-off"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A spice is something that makes food hot.",
+      "a": "cinnamon",
+      "no": {
+       "chili powder": "takes-a-fitting-case",
+       "a spoon": "takes-something-far-off"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A volunteer is somebody who does not get money for work.",
+      "a": "a prisoner who is forced to work unpaid",
+      "no": {
+       "a neighbor who helps out unpaid at the food bank": "takes-a-fitting-case",
+       "a baker who gets good wages for the work at night": "takes-something-far-off"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A plant is a living thing that is green.",
+      "a": "a green frog",
+      "no": {
+       "a fern": "takes-a-fitting-case",
+       "a gray rock": "takes-something-far-off"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A fruit is something sweet.",
+      "a": "a sugar cube",
+      "no": {
+       "a ripe pear": "takes-a-fitting-case",
+       "a salted cracker": "takes-something-far-off"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A twin is a person who looks like the brother or sister.",
+      "a": "twins who do not look alike",
+      "no": {
+       "two who are born together and look the same": "takes-a-fitting-case",
+       "a stranger who looks like nobody": "takes-something-far-off"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A secret is something that only one person knows.",
+      "a": "what you and one friend know and tell nobody",
+      "no": {
+       "what you have told nobody": "takes-a-fitting-case",
+       "what all the papers print": "takes-something-far-off"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A bridge is something over a river.",
+      "a": "a bridge over a railway",
+      "no": {
+       "a stone bridge over the Rhine": "takes-a-fitting-case",
+       "a tunnel under a hill": "takes-something-far-off"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A bridge is something over a river.",
+      "a": "a cloud that hangs over the Rhine",
+      "no": {
+       "a wooden bridge over a river": "takes-a-fitting-case",
+       "a boat on dry land": "takes-something-far-off"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A holiday is a day without school.",
+      "a": "an ordinary Saturday",
+      "no": {
+       "New Year’s Day, when schools are shut": "takes-a-fitting-case",
+       "an ordinary school day": "takes-something-far-off"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "An uncle is the brother of your mother.",
+      "a": "the brother of your father",
+      "no": {
+       "your mother’s only brother": "takes-a-fitting-case",
+       "your grandmother": "takes-something-far-off"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A sandwich is two slices of bread with cheese between them.",
+      "a": "one with egg between the slices",
+      "no": {
+       "a toasted one with cheese": "takes-a-fitting-case",
+       "a bowl of soup": "takes-something-far-off"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "about-the-word-or-the-thing",
+   "can": "verbal",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "A: “The tree is in front of the house.” B: “No, behind it!” A stands on the street, B in the garden.",
+      "g": "about the word: each means “seen from me”; about the tree they agree"
+     },
+     {
+      "q": "A: “I was first.” B: “No, I was.” A came first through the gate, B reached the bench first.",
+      "g": "about the word, until they say what counts; then perhaps about the thing: which should count?"
+     },
+     {
+      "q": "A: “The lake is deeper than 20 meters.” B: “No, it is not even 15.”",
+      "g": "about the thing: both mean the same by “deep”; one can measure"
+     },
+     {
+      "q": "A: “A tomato is a fruit.” B: “A tomato is a vegetable.” A thinks of the plant, B of the kitchen.",
+      "g": "about the word: both are right in their own field; the tomato stays the same"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "two people quarrel: {q}",
+   "ask": "underline the word on which it hangs | write for each what they mean by it | put the two meanings in place of the word and read the quarrel again: do they still say opposite things? | compare: {g} | if something is left: what could one measure, look up or decide? | write the sentence with which you would end the quarrel | think up a new one of the other kind: if this was about a word, make one about a thing",
+   "watch": [
+    {
+     "see": "says “only about words, so it does not matter”",
+     "means": "sometimes much hangs on a word: who counts as a child on the bus?",
+     "next": "what follows from the word here?"
+    },
+    {
+     "see": "decides who is right before asking what they mean",
+     "means": "then one may give a prize for a misunderstanding",
+     "next": "first the two meanings"
+    },
+    {
+     "see": "finds both right in every case",
+     "means": "at the lake one of them, at least, is wrong",
+     "next": "put the meanings in: still opposite?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "build-it-and-attack-it",
+   "can": "build",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "“late”",
+      "f": "the rules of a chess club",
+      "c": "somebody comes on time and has forgotten the board; the bus broke down; the clock in the hall is slow"
+     },
+     {
+      "w": "“home-made”",
+      "f": "a cake contest",
+      "c": "dough from a shop, filling by you; made at Grandma’s house; decorated by your brother"
+     },
+     {
+      "w": "“a book read”",
+      "f": "a reading contest",
+      "c": "heard as audio; the last chapter left out; read twice; a comic"
+     },
+     {
+      "w": "“trash”",
+      "f": "a cleaning day at the lake",
+      "c": "an apple core; a lost glove; an old boat with a name on it"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "you need a definition of {w} for {f}",
+   "ask": "write the larger family first, then what sets it apart | attack it with these cases: {c}; is each in or out, and is that what you want? | mend it; change as little as you can | look for a new case that should be out and is in, and one that should be in and is out | read it to somebody and let them decide a case by it: do they decide as you do? | say in one sentence what the definition is for; would it do for other purposes, too?",
+   "watch": [
+    {
+     "see": "it gets longer with each case",
+     "means": "then it can no longer be used",
+     "next": "could one say who decides in doubtful cases?"
+    },
+    {
+     "see": "it uses the word itself",
+     "means": "a circle",
+     "next": "cover the word and read on: is it clear?"
+    },
+    {
+     "see": "looks for the one true definition",
+     "means": "here it is one for a purpose",
+     "next": "what should it do in this contest?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "necessary and sufficient as terms": "one line in understand; the lessons on conditions",
+  "words with several meanings in an argument": "the lessons on ambiguity",
+  "who is a person, a nation, a faith": "left out",
+  "find the error": "the card build-it-and-attack-it"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/definitions/ (reporting and fixing definitions; testing by cases; circles)",
+  "cold desert, whales, frogs and snakes that lay eggs, leap year: from memory, common knowledge",
+  "whether an orphan has lost one or both parents: usage differs, so it is fixed “in this list”"
+ ],
+ "lines": {
+  "def": "what do you say to this definition?",
+  "def.br": "it lets in too much",
+  "def.na": "it shuts out too much",
+  "def.ci": "one must know the word already",
+  "def.ok": "nothing is wrongly in or out",
+  "def.r1": "Tables and beds are furniture, too.",
+  "def.r2": "A slanted diamond has them as well. The right angles are missing.",
+  "def.r3": "So do frogs and most snakes.",
+  "def.r4": "Rulers and scales measure, too.",
+  "def.r5": "Married men would be bachelors then.",
+  "def.r6": "A phone book has many pages.",
+  "def.r7": "Every coast would be one. Water must be all round.",
+  "def.r8": "One rides horses, too.",
+  "def.r9": "Many know a lot and teach nobody.",
+  "def.r10": "A steel chair with three legs falls outside.",
+  "def.r11": "The penguin has been forgotten.",
+  "def.r12": "Clocks with numbers only are clocks as well.",
+  "def.r13": "Novels about ships or crimes are shut out.",
+  "def.r14": "Swimming and running would be out.",
+  "def.r15": "The hamster protests.",
+  "def.r16": "Drum and flute have none.",
+  "def.r17": "Shoes of cloth exist, and wooden ones.",
+  "def.r18": "The bank sends letters, too.",
+  "def.r19": "And a clockmaker is a person who makes clocks. One goes round.",
+  "def.r20": "Whoever does not know “brave” does not know “bravery”.",
+  "def.r21": "Each leans on the other, and nothing carries both.",
+  "def.r22": "Who is an artist? Somebody who makes art.",
+  "def.r23": "The word to be explained stands on both sides.",
+  "def.r24": "“Unfair” already has “fair” in it.",
+  "def.r25": "The word to be explained stands in the explanation.",
+  "def.r26": "It only bends the word.",
+  "def.r27": "And what does it take to win? That is what one wanted to know.",
+  "def.r28": "No shape too many and none too few.",
+  "def.r29": "It lets in every island and leaves the coast outside.",
+  "def.r30": "For the common use of the word it fits.",
+  "def.r31": "4, 0 and 100 are in, 7 is out.",
+  "def.r32": "Every triangle has them, and nothing else does.",
+  "def.r33": "It covers those we call so, and no others.",
+  "def.r34": "“In this list” says that it is fixed for this use. Elsewhere one parent may be enough.",
+  "def.r35": "Exactly these have the extra day.",
+  "def.r36": "Two known words, and all are covered.",
+  "break.i1": "which case shows that the definition is not good?",
+  "break.i1.why": "We call a sled a vehicle, and the definition shuts it out.",
+  "break.i2": "which case shows that the definition is not good?",
+  "break.i2.why": "One can play alone.",
+  "break.i3": "which case shows that the definition is not good?",
+  "break.i3.why": "It is false, but nobody meant to deceive.",
+  "break.i4": "which case shows that the definition is not good?",
+  "break.i4.why": "Whales feed their young with milk and live in the sea.",
+  "break.i5": "which case shows that the definition is not good?",
+  "break.i5.why": "It lives on land and is no mammal.",
+  "break.i6": "which case shows that the definition is not good?",
+  "break.i6.why": "Supper is a meal as well.",
+  "break.i7": "which case shows that the definition is not good?",
+  "break.i7.why": "A frying pan can hurt somebody, and we do not call it a weapon.",
+  "break.i8": "which case shows that the definition is not good?",
+  "break.i8.why": "Many are there, but it is no city.",
+  "break.i9": "which case shows that the definition is not good?",
+  "break.i9.why": "It rhymes, and there is no tune.",
+  "break.i10": "which case shows that the definition is not good?",
+  "break.i10.why": "It is sung, and it is a song.",
+  "break.i11": "which case shows that the definition is not good?",
+  "break.i11.why": "One pays nothing for the cold. Yet nobody has given it as a present.",
+  "break.i12": "which case shows that the definition is not good?",
+  "break.i12.why": "You meet daily and hardly know each other.",
+  "break.i13": "which case shows that the definition is not good?",
+  "break.i13.why": "You see them seldom, and they are still your friend.",
+  "break.i14": "which case shows that the definition is not good?",
+  "break.i14.why": "It is no book, and we call it a dictionary.",
+  "break.i15": "which case shows that the definition is not good?",
+  "break.i15.why": "It is made of wood, and one works with it.",
+  "break.i16": "which case shows that the definition is not good?",
+  "break.i16.why": "Deserts are defined by how dry they are, and this one is cold.",
+  "break.i17": "which case shows that the definition is not good?",
+  "break.i17.why": "It flows and is no river.",
+  "break.i18": "which case shows that the definition is not good?",
+  "break.i18.why": "It is a photo with nobody in it.",
+  "break.i19": "which case shows that the definition is not good?",
+  "break.i19.why": "It shows a person and is no photo.",
+  "break.i20": "which case shows that the definition is not good?",
+  "break.i20.why": "It is a spice and not hot at all.",
+  "break.i21": "which case shows that the definition is not good?",
+  "break.i21.why": "No money, but no free will either.",
+  "break.i22": "which case shows that the definition is not good?",
+  "break.i22.why": "It lives and is green, and it hops.",
+  "break.i23": "which case shows that the definition is not good?",
+  "break.i23.why": "It is sweet, and it is no fruit.",
+  "break.i24": "which case shows that the definition is not good?",
+  "break.i24.why": "What counts is one birth, not the face.",
+  "break.i25": "which case shows that the definition is not good?",
+  "break.i25.why": "Two people know it, and it is still a secret.",
+  "break.i26": "which case shows that the definition is not good?",
+  "break.i26.why": "It spans rails and no river.",
+  "break.i27": "which case shows that the definition is not good?",
+  "break.i27.why": "It is over a river and carries nobody.",
+  "break.i28": "which case shows that the definition is not good?",
+  "break.i28.why": "There is no school, and it is no holiday.",
+  "break.i29": "which case shows that the definition is not good?",
+  "break.i29.why": "He is an uncle just as much.",
+  "break.i30": "which case shows that the definition is not good?",
+  "break.i30.why": "Without cheese it is a sandwich still."
+ }
+}

@@ -24,59 +24,86 @@ status: validated
 # Home Maintenance Routine and Scheduling
 
 ## Core Idea
-Consistent preventive maintenance through monthly checks, seasonal tasks, and annual inspections prevents costly emergency repairs and keeps homes functioning well. Creating regular maintenance habits reduces unexpected problems and extends system lifespan.
+Small looks at fixed times find trouble while it is small. A good line says when, who and what to look for. Fast things are checked monthly, weather jobs before the season and slow parts once a year. Gas, smoke, sparks, water near power and a hanging ceiling are never list items. For them, get out or away, and get help now.
 
 ## How It's Best Learned
-Create a checklist based on your home's systems and climate zone. Perform walks through quarterly, complete seasonal tasks before weather changes, and schedule annual inspections. Track what you've done to avoid missing tasks.
+1. Walk through your home once and write what is there.
+2. Strike everything that your home does not have.
+3. Choose six lines for one month.
+4. Write when, who and what to look for.
+5. Tie the round to something that happens anyway.
+6. Do it once with a clock; it should fit into ten minutes.
+7. Write what you saw, and not only a check mark.
+8. After three months, change one line.
+
+If you are stuck, begin with two lines: alarm and sink.
+
+Gas, a smell of rotten eggs or a hiss: Everyone goes out at once. Touch no switch, light no flame, use no phone inside. Call 911 or the gas company from well away outside. Go back only when they say so.
 
 ## Common Misconceptions
-Maintenance is expensive (preventing problems is far cheaper than emergency repairs); you need professionals for everything (many routine tasks are DIY-friendly); annual maintenance is sufficient (monthly and seasonal tasks matter significantly).
+- “Care is expensive.” A look costs ten minutes; a leak found late costs more.
+- “You need a professional for everything.” Looking and noting are yours; furnace, roof and power are theirs.
+- “Once a year is enough.” Alarms are tested monthly.
+- “A check mark means it is fine.” It means that somebody looked.
+- “A long list is a good list.” A short one that gets done is better.
 
 ## Questions
 
 ```yaml
-- question: "A homeowner skips changing their HVAC filter for several years to save money. According to the preventive maintenance principle, what is the most likely long-term outcome?"
+- question: "A furnace filter has not been changed for years. What is most likely?"
   type: multiple-choice
   options:
-    - "Nothing significant — filters rarely affect overall system performance"
-    - "A small performance dip correctable with one thorough cleaning"
-    - "Potential system damage requiring repairs far more expensive than all the filter changes combined would have cost"
-    - "The manufacturer warranty will cover damage from filter neglect"
-  answer: 2
-  explanation: "This is the core asymmetry of preventive maintenance: small, predictable costs prevent large, unpredictable ones. A neglected filter forces the system to run hot, stressing the heat exchanger until it cracks — a repair that can cost as much as a new furnace. The filter itself costs a few dollars. 'Saving money' by skipping routine maintenance is an illusion: you're borrowing against a much larger future expense."
+    - "Nothing, because filters are only for smell"
+    - "Less air gets through, and it may overheat"
+    - "The furnace blows harder and warms faster"
+  answer: 1
+  explanation: "A clogged filter holds air back. The furnace runs hotter and longer and can wear out early. A grown-up changes the filter with the system off."
 
-- question: "A homeowner smells gas (rotten eggs) near the furnace. What comes first?"
+- question: "You smell rotten eggs near the furnace. What comes first?"
   type: multiple-choice
   options:
-    - "Put a gas check on next month's maintenance list, along with the filter change and the other routine monthly jobs"
-    - "Wait for the yearly furnace service, and have the technician look into the smell during that visit"
-    - "Everyone goes out now: no switch, flame or phone inside; call 911 or the gas company from well away outside"
-    - "Make an appointment with a repair company to come and look at the furnace later in the week"
-  answer: 2
-  explanation: "A gas smell is an emergency, not a maintenance task: gas can explode from a spark, also from a switch or a phone. Everyone goes out at once. Touch no switch, light no flame, use no phone inside. Call 911 or the gas company from well away outside. Nobody looks for the leak. Go back only when the responders say so. Only the gas company or a trained person repairs it and turns gas on again."
+    - "Write it down on the list for the yearly furnace check"
+    - "Everybody goes out now and calls from well away outside"
+    - "Open the furnace door and look for where the leak is"
+  answer: 1
+  explanation: "Everyone goes out at once. Touch no switch, light no flame, use no phone inside. Call 911 or the gas company from well away outside. Go back only when they say so."
 
-- question: "Annual inspections are sufficient for maintaining a home — monthly and seasonal checks are optional extras mainly useful for older properties."
+- question: "One big check a year is enough for a home."
   type: true-false
   answer: false
-  explanation: "Different systems degrade on different timescales, and that is exactly why the cadence structure matters. Monthly checks target fast-degrading items — HVAC filters, smoke detector batteries — that cannot wait a year without consequences. Seasonal tasks address environmental transitions: gutters before winter, the AC system before summer. Annual inspections cover slow-degrading systems like the roof and foundation. Skipping monthly and seasonal cadences means problems accumulate unnoticed until they become expensive failures."
+  explanation: "Alarms are tested every month. Weather jobs come before the season. Only slow parts, such as the roof, can wait for a yearly look by a professional."
 
-- question: "The primary benefit of a home maintenance calendar is that it converts large, unpredictable emergency repair costs into small, predictable routine costs."
+- question: "A line with a time, a name and a sign to look for is done more surely than “check the basement”."
   type: true-false
   answer: true
-  explanation: "This is the fundamental logic of preventive maintenance. Emergency repairs are expensive for multiple reasons: they arrive at the worst time, require urgent service calls at premium rates, and often involve secondary damage from delayed discovery. Routine maintenance catches the same issues early, when they are cheap. A furnace filter costs a few dollars; a cracked heat exchanger can cost thousands. The calendar is what makes prevention systematic rather than haphazard."
+  explanation: "Everybody knows when, who and what. An open line waits for somebody else."
 
-- question: "Why is the cost of an emergency repair typically so much larger than the cost of the preventive maintenance that would have avoided it?"
+- question: "A log says: “Sink dry, sink dry, drop on the valve March 3.” What good were the two dry looks?"
   type: short-answer
-  answer: "Preventive maintenance addresses a problem when it is small and cheap — replacing a worn filter before it causes overheating, sealing a small roof crack before it lets in water. Emergency repairs must fix the failed component itself plus any secondary damage it caused, often at urgent service rates with no time to compare prices. A small issue also compounds when neglected: a dirty filter stresses the entire HVAC system; a minor roof leak becomes insulation damage, drywall damage, and mold. Preventive maintenance interrupts this compounding before the cascade begins."
-  explanation: "The asymmetry is structural, not accidental. Small problems become large ones over time, and urgency raises costs. The homeowner who maintains proactively controls both variables; the one who waits loses control of both."
+  answer: "They show that the leak is new. It began after the last dry look, so there has been little time for damage."
+  explanation: "One look is a point. Several looks with dates show since when something has changed."
 ```
 
 ## Explainer
 
-Home maintenance operates on the same logic as personal health: small, regular attention prevents large, expensive crises. A furnace filter changed every two months costs a few dollars and keeps the system running efficiently for years. A furnace filter neglected for five years causes the heat exchanger to overheat repeatedly, eventually cracking it — a repair that costs as much as a new furnace, and a crack that can let carbon monoxide into the home. The asymmetry is enormous: the cost of prevention is predictable and small, while the cost of failure is unpredictable and large. **Preventive maintenance** is essentially insurance you perform yourself, converting costly emergencies into cheap routine tasks.
+A home routine is a short list of looks and jobs at fixed times. Small, regular looks find trouble that one big cleaning day would miss.
 
-The cadence structure matters because different systems fail on different timescales. **Monthly checks** target fast-degrading items: smoke detector and carbon monoxide detector batteries, HVAC filters (monthly in dusty homes or with pets, every two to three months otherwise), and a quick visual scan of visible plumbing under sinks and around the water heater. **Seasonal tasks** align with environmental transitions — before winter, insulate pipes, have the furnace serviced by a professional, and have the gutters cleaned; before summer, check the air conditioning system, look over the roof from the ground after winter storms, and reverse ceiling fans with the fan switched off and still. **Annual inspections** cover systems that degrade slowly: the roof, chimney, foundation for cracks, and major appliances like the water heater.
+A good line says when, who and what to look for. “Check the basement” is only a wish. “First Saturday, Dad, basement: damp or smell?” can be done.
 
-The scheduling challenge is that most homeowners have no system — they perform maintenance reactively, when something breaks, rather than proactively on a calendar. The solution is to build a **home maintenance calendar** tied to real dates, not vague reminders. A practical approach: create a simple spreadsheet or use a notes app with twelve months. Populate each month with the tasks specific to your home — your climate zone, your systems, your age of construction. First fall in a new home, spend two hours walking every system with this list. That initial investment saves many hours of emergency response later.
+Different things need different rhythms. Fast things are looked at monthly. Weather jobs are done before the season. Slow parts are checked once a year.
 
-The DIY versus hire-professional distinction follows a simple principle: **DIY tasks are typically low-voltage, low-pressure, and reversible**. Replacing an HVAC filter, caulking a window from inside at floor level, and lubricating door hinges are good jobs for a beginner. Gutter cleaning is not: it is ladder work, and falls from ladders kill. Hire someone for high gutters; low gutters are only for an adult who knows the ladder rules, with a second adult there. Work on the electrical panel, gas lines and structural parts is for licensed professionals only, since a mistake can kill. Every adult in the home should know where the main water shutoff is; repairing it is a job for a plumber. A smell of gas is an emergency. Everyone goes out at once. Touch no switch, light no flame, use no phone inside. Call 911 or the gas company from well away outdoors, and go back only when the responders say so. Most homeowners find that learning basic maintenance saves several thousand dollars per year once they build the habit and the confidence to distinguish which category a given task falls into.
+Here is one example from start to end. A family walks through their small house and writes a first list. It has 25 lines, and they do all of it once. Then they choose six lines for the first Saturday, right after breakfast. Dad presses the alarm buttons that hang high, and Eva writes it down. Eva takes two sinks. You press only a button that you can reach from the floor: no chair, no ladder. Leo takes the washing machine and looks at the roof from the lawn. Dad takes the basement. Everybody adds to the log. The round takes 10 minutes. In the third month, there is a drop on a valve. The log says that it was dry four weeks ago. A plumber comes in the same week.
+
+Two rhythms can meet. Jobs every 3 months and every 4 months fall together after 12 months.
+
+A grown-up changes filters, with the system off. Furnace, chimney, roof, electrical panel and gas are for professionals. Every grown-up should know where the main water valve is.
+
+If you rent, you can still look and take notes, and a grown-up writes to the landlord. A routine makes trouble rarer, but never zero.
+
+Gas, a smell of rotten eggs or a hiss: Everyone goes out at once. Touch no switch, light no flame, use no phone inside. Call 911 or the gas company from well away outside. Go back only when they say so.
+
+Carbon monoxide alarm: Everyone goes out to fresh air at once, also when nobody feels ill. Then call 911 from outside. Go back only when the responders say so.
+
+Look from the ground only. Ladders are for grown-ups, with no child on them or under them; the roof is for trained people.
+
+If you rent: tell the landlord in writing, with a dated photo; change nothing yourself.

@@ -1,0 +1,190 @@
+{
+ "title": "Cast shadows and form shadows",
+ "intro": "You are learning to tell two shadows apart. One belongs to the thing, and one falls where something blocks the light.",
+ "errors": {
+  "mixes-the-two-kinds": {
+   "means": "You may be giving one kind of shadow the other one’s name.",
+   "next": "Ask: does this place look away from the lamp, or is something in the way?"
+  },
+  "takes-paint-for-shadow": {
+   "means": "You may be taking a dark surface for a shadow, or a shadow for dark paint.",
+   "next": "Move the lamp in your mind and see whether the dark moves."
+  },
+  "forgets-the-ground": {
+   "means": "You may be drawing the cast shadow as if the ground were flat.",
+   "next": "Follow the ground step by step."
+  },
+  "edges-all-alike": {
+   "means": "You may be making every edge equally sharp or equally soft.",
+   "next": "Ask how far the edge is from the thing that blocks the light."
+  },
+  "fixed-darkness": {
+   "means": "You may be saying that one kind of shadow is always darker.",
+   "next": "Look for white or black things nearby."
+  }
+ },
+ "tasks": {
+  "two-shadows-or-paint": {
+   "title": "Form, cast or paint",
+   "about": "This checks that you can tell a form shadow, a cast shadow and dark paint apart."
+  },
+  "edges-bends-and-faults": {
+   "title": "Edges, bends and faults",
+   "about": "This checks that you can predict how shadow edges look and find what is wrong."
+  },
+  "one-pencil-three-grounds": {
+   "title": "One pencil, three grounds",
+   "materials": "A flashlight, a pencil in a lump of clay or an eraser, three sheets of paper, tape, a colored pencil.",
+   "setup": "Put the light at one side, one arm’s length away. Stand the pencil upright. Switch the other lamps off.",
+   "say": "1. Lay a flat sheet. Bet where the shadow will lie. Switch on and trace its edge.\n2. Change the ground to {g}. Do not move the pencil or the lamp.\n3. Trace again. Answer: {q}\n4. Go back to the flat sheet. Move the pencil nearer to the lamp. Is the far end sharper or softer now? It should be softer.\n5. Look at the pencil. Which side is dark? That is its form shadow.\n6. Color form shadow in one color and cast shadow in another.\n7. For each, write: “It is dark here because …”",
+   "watch": [
+    {
+     "see": "If both traces are straight:",
+     "means": "The second ground is nearly flat.",
+     "next": "Fold the steps higher."
+    },
+    {
+     "see": "If your hand throws a shadow on the paper:",
+     "means": "That is a third cast shadow.",
+     "next": "Trace from the other side."
+    },
+    {
+     "see": "If you can see two edges:",
+     "means": "A second lamp is on.",
+     "next": "Switch it off."
+    },
+    {
+     "see": "If the pencil has no dark side:",
+     "means": "It is thin, and light comes back from the paper.",
+     "next": "Look at a thicker thing, such as a roll of tape."
+    }
+   ],
+   "safety": "Use a flashlight or a cool LED lamp, never into eyes. Use no candle and no bulb that gets hot. Lay no cloth or paper over a lamp. Clear the floor before you darken the room, and put the cord where nobody trips.\nDo not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade."
+  },
+  "round-and-on-the-ground": {
+   "title": "Round and on the ground",
+   "materials": "Pencil, paper.",
+   "setup": "Draw the outline of {a} four times in a row. For all four, the lamp is at the upper left.",
+   "say": "1. Leave the first as an outline.\n2. On the second, draw only the form shadow, with {f}.\n3. On the third, draw only the cast shadow, to the lower right, touching the foot. Make it sharp near the foot and softer farther off.\n4. On the fourth, draw both.\n5. Under each write: round or flat? Standing or floating?\n6. Draw number 4 once more with a gap between thing and cast shadow. Where is the thing now?\n7. Show the row to a partner, or turn it upside down. Does the light come from one side in all of them?",
+   "watch": [
+    {
+     "see": "If number 2 floats:",
+     "means": "That is what it should show.",
+     "next": "Go on to number 3."
+    },
+    {
+     "see": "If number 4 has a black ring round it:",
+     "means": "An outline took over.",
+     "next": "Rub it out on the lit side."
+    },
+    {
+     "see": "If the cast shadow looks the same all along:",
+     "means": "Its edge tells nothing.",
+     "next": "Soften the far end."
+    },
+    {
+     "see": "If the cast shadow lies on the lamp’s side:",
+     "means": "Light and shadow were swapped.",
+     "next": "Draw a small lamp first and an arrow through the thing."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade."
+  }
+ },
+ "lines": {
+  "kind": "One lamp, and somewhere it is dark. What is it? Tap one. Then tap the check mark.",
+  "kind.f": "This part of the thing looks away from the lamp.",
+  "kind.c": "Something stands between lamp and surface.",
+  "kind.p": "The dark stays when the lamp moves.",
+  "kind.w1": "This half looks away from the lamp.",
+  "kind.w2": "One slope looks at the Sun, one away.",
+  "kind.w3": "The column turns away slowly.",
+  "kind.w4": "This face looks into the room.",
+  "kind.w5": "It looks at the floor.",
+  "kind.w6": "It looks away from the Sun.",
+  "kind.w7": "The Sun stands in the west.",
+  "kind.w8": "The crust bends away.",
+  "kind.w9": "Round forms turn slowly.",
+  "kind.w10": "Nothing blocks the light but the statue’s own turn.",
+  "kind.w11": "The jug is in the way of the light.",
+  "kind.w12": "You stand between lamp and wall.",
+  "kind.w13": "The pole blocks the light.",
+  "kind.w14": "The peak stops the light from above.",
+  "kind.w15": "The seat is in the way.",
+  "kind.w16": "The spot goes with the bird.",
+  "kind.w17": "One part can shade another part.",
+  "kind.w18": "The broom blocks the light, and the shape follows the stairs.",
+  "kind.w19": "The Earth is in the way.",
+  "kind.w20": "The leaves block the light here and there.",
+  "kind.w21": "They stay when the Sun moves.",
+  "kind.w22": "Half of its squares are painted dark.",
+  "kind.w23": "Water makes stone darker.",
+  "kind.w24": "Rubber is black on every side.",
+  "kind.w25": "It keeps its tone in full light.",
+  "kind.w26": "The iron is long gone.",
+  "kind.w27": "They do not move with the hours.",
+  "kind.w28": "Nothing blocks the light there.",
+  "kind.w29": "The ring stays when the cup is gone.",
+  "kind.w30": "A shadow would stay on the side away from the lamp.",
+  "edge.i1": "Where is the edge of its shadow sharpest? Tap one. Then tap the check mark.",
+  "edge.i1.why": "Near the post the light is blocked cleanly. Farther off the edge gets wider and softer.",
+  "edge.i2": "What happens to the edge of its shadow? Tap one. Then tap the check mark.",
+  "edge.i2.why": "The gap between pen and table has grown.",
+  "edge.i3": "What changes in the cast shadows? Tap one. Then tap the check mark.",
+  "edge.i3.why": "From some points only a part of the wide lamp is hidden, so there is half-light.",
+  "edge.i4": "How do you draw it? Tap one. Then tap the check mark.",
+  "edge.i4.why": "The shadow lies on the ground wherever the ground goes.",
+  "edge.i5": "What does the shadow look like? Tap one. Then tap the check mark.",
+  "edge.i5.why": "It takes the bends of the cloth.",
+  "edge.i6": "How do the edges differ? Tap one. Then tap the check mark.",
+  "edge.i6.why": "A ball turns slowly away from the light, a box in one step.",
+  "edge.i7": "What does that tell you? Tap one. Then tap the check mark.",
+  "edge.i7.why": "The edge shows how fast the form turns.",
+  "edge.i8": "How does it look? Tap one. Then tap the check mark.",
+  "edge.i8.why": "The dark side makes it round. The shadow on the table sets it down.",
+  "edge.i9": "How does it look? Tap one. Then tap the check mark.",
+  "edge.i9.why": "The shape on the table shows the place. The form is missing.",
+  "edge.i10": "Where is the ball? Tap one. Then tap the check mark.",
+  "edge.i10.why": "Where a thing touches the ground, its shadow begins at that spot.",
+  "edge.i11": "Which may be lighter, the dark side or the shadow on the ground? Tap one. Then tap the check mark.",
+  "edge.i11.why": "The wall sends light onto the dark side.",
+  "edge.i12": "What do you answer? Tap one. Then tap the check mark.",
+  "edge.i12.why": "Sky, walls and ground send light into shadows. How much differs.",
+  "edge.i13": "What looks odd? Tap one. Then tap the check mark.",
+  "edge.i13.why": "A little light still gets there, so it is a dark red.",
+  "edge.i14": "What is the dark on the flank? Tap one. Then tap the check mark.",
+  "edge.i14.why": "The flank turns away from the Sun, and nothing stands in between.",
+  "edge.i15": "Which kinds are they, in this order? Tap one. Then tap the check mark.",
+  "edge.i15.why": "One side of the nose turns away. On the cheek the nose blocks the light.",
+  "edge.i16": "How could you find out whether it is paint or shadow, if you were there? Tap one. Then tap the check mark.",
+  "edge.i16.why": "A shadow changes when the light changes. Paint stays.",
+  "edge.i17": "How many cast shadows does it have? Tap one. Then tap the check mark.",
+  "edge.i17.why": "Each lamp makes its own.",
+  "edge.i18": "Where does the lamp stand? Tap one. Then tap the check mark.",
+  "edge.i18.why": "The lightest faces look at the lamp.",
+  "edge.i19": "What do you mend? Tap one. Then tap the check mark.",
+  "edge.i19.why": "Each face looks another way and gets another share of the light.",
+  "edge.i20": "What do you see on the right page? Tap one. Then tap the check mark.",
+  "edge.i20.why": "The right page of an open book leans toward the left. Always ask which way the surface looks.",
+  "edge.i21": "Which marks do you draw? Tap one. Then tap the check mark.",
+  "edge.i21.why": "The whole sky is the lamp, a very wide one.",
+  "edge.i22": "What do finger and shadow do? Tap one. Then tap the check mark.",
+  "edge.i22.why": "Contact is where thing and shadow meet.",
+  "edge.i23": "Which form does the shadow have, seen from above? Tap one. Then tap the check mark.",
+  "edge.i23.why": "With the lamp above its middle, a level plate throws a round shadow on level ground.",
+  "edge.i24": "Which form can the shadow have? Tap one. Then tap the check mark.",
+  "edge.i24.why": "The plate shows the lamp its edge, so little light is blocked.",
+  "edge.i25": "What would make it more like a real one? Tap one. Then tap the check mark.",
+  "edge.i25.why": "The edge gets wider with distance.",
+  "edge.i26": "What happens? Tap one. Then tap the check mark.",
+  "edge.i26.why": "Paint sticks to the surface. A real form shadow stays on the side away from the lamp.",
+  "edge.i27": "Soft edge = lamp width × (thing to wall) ÷ (lamp to thing). How wide is it? Tap one. Then tap the check mark.",
+  "edge.i27.why": "4 × 10 ÷ 40 = 1, so the soft edge is 1 cm.",
+  "edge.i28": "Soft edge = lamp width × (thing to wall) ÷ (lamp to thing). How wide is it? Tap one. Then tap the check mark.",
+  "edge.i28.why": "4 × 20 ÷ 40 = 2, so the soft edge is 2 cm.",
+  "edge.i29": "Soft edge = lamp width × (thing to wall) ÷ (lamp to thing). How wide is it? Tap one. Then tap the check mark.",
+  "edge.i29.why": "6 × 10 ÷ 60 = 1, so the soft edge is 1 cm.",
+  "edge.i30": "Soft edge = lamp width × (thing to wall) ÷ (lamp to thing). How wide is it? Tap one. Then tap the check mark.",
+  "edge.i30.why": "6 × 30 ÷ 60 = 3, so the soft edge is 3 cm."
+ }
+}

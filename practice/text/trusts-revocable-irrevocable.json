@@ -1,0 +1,285 @@
+{
+ "title": "Trusts and who does what",
+ "intro": "You are learning how one person can look after things for another by written rules. You tell apart the two kinds of trust.",
+ "errors": {
+  "whodoesthis-as-m": {
+   "means": "You may take the one who follows the rules for the one who wrote them.",
+   "next": "Who decided this in the first place?"
+  },
+  "whodoesthis-as-t": {
+   "means": "You may take the maker or the receiver for the one who does the work.",
+   "next": "Who holds the money and follows the rules?"
+  },
+  "whodoesthis-as-b": {
+   "means": "You may take one who gives or works for the one who receives.",
+   "next": "Who is better off in the end?"
+  },
+  "whichkind-as-r": {
+   "means": "You may think that every trust can be changed.",
+   "next": "What did the maker give up?"
+  },
+  "whichkind-as-i": {
+   "means": "You may think that the maker always gives up control.",
+   "next": "Can the maker still take it back?"
+  },
+  "whichkind-as-b": {
+   "means": "You may think that the two kinds are alike here.",
+   "next": "Would this change if the maker gave up control?"
+  },
+  "counts-all-owned": {
+   "means": "You may have counted everything the person owns.",
+   "next": "Which things were put into the name of the trust?"
+  },
+  "counts-the-left-out": {
+   "means": "You may have given what is outside.",
+   "next": "Look at the other pile."
+  },
+  "one-thing-only": {
+   "means": "You may have counted one thing only.",
+   "next": "Go through the list once more."
+  },
+  "one-inside": {
+   "means": "You may have given one of the things inside.",
+   "next": "What was never moved?"
+  },
+  "forgets-the-cost": {
+   "means": "You may have shared before the cost came off.",
+   "next": "The cost comes off first."
+  },
+  "whole-pot": {
+   "means": "You may have given the whole amount.",
+   "next": "How many shares are there?"
+  },
+  "one-share-too-many": {
+   "means": "You may have counted one person too many.",
+   "next": "Who receives?"
+  },
+  "intent-is-enough": {
+   "means": "You may have counted what was only planned.",
+   "next": "Was the paper for it changed?"
+  },
+  "counts-the-inside": {
+   "means": "You may have given what is inside.",
+   "next": "Look at the other pile."
+  },
+  "one-share-too-few": {
+   "means": "You may have left one person out.",
+   "next": "Read the names again."
+  },
+  "signed-is-done": {
+   "means": "You may think that signing is all it takes.",
+   "next": "What does the trust hold?"
+  },
+  "trustee-owns": {
+   "means": "You may take the trustee for the owner.",
+   "next": "For whom is it looked after?"
+  },
+  "trust-is-a-shield": {
+   "means": "You may take every trust for a shield.",
+   "next": "Can the maker take it back?"
+  },
+  "can-always-change": {
+   "means": "You may think that a trust can always be changed.",
+   "next": "Which kind is it?"
+  },
+  "must-have-one": {
+   "means": "You may think that everybody needs a trust.",
+   "next": "Would a will or a form do?"
+  },
+  "only-for-the-rich": {
+   "means": "You may think that trusts are only for the rich.",
+   "next": "What problem would it solve here?"
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again. What follows from it?"
+  }
+ },
+ "tasks": {
+  "who-does-this": {
+   "title": "Whose part is it?",
+   "about": "This checks that you can tell the maker, the trustee and the beneficiary apart."
+  },
+  "which-kind": {
+   "title": "Which kind of trust?",
+   "about": "This checks that you know which trust can be changed and which cannot."
+  },
+  "what-does-the-trust-hold": {
+   "title": "What is inside?",
+   "about": "This checks that you count only what was put into the trust."
+  },
+  "what-is-missing-here": {
+   "title": "What was overlooked?",
+   "about": "This checks that you can find what a person missed about a trust."
+  },
+  "write-the-rules": {
+   "title": "Write the rules",
+   "materials": "Paper, a pencil, a box and slips of paper as money.",
+   "setup": "An invented case:\n{p}",
+   "say": "1. Name a maker, a trustee and a beneficiary.\n2. Write four rules: what for, how much, when it ends, who steps in.\n3. May the maker change it? Write one good and one bad side.\n4. Put slips in the box. Only they belong to the trust.\n5. Be the trustee. Which may be paid?\n{e}\n6. Point to the rule for each yes and no.\n7. Change one rule that did not work.",
+   "watch": [
+    {
+     "see": "If the trustee decided by feeling:",
+     "means": "The rule was not clear.",
+     "next": "Write the rule so that a stranger could use it."
+    },
+    {
+     "see": "If something is on your list and not in the box:",
+     "means": "That is how it is with real trusts.",
+     "next": "Put it in, or cross it out."
+    },
+    {
+     "see": "If two roles were mixed up:",
+     "means": "One person can hold both.",
+     "next": "Say which hat is on right now."
+    },
+    {
+     "see": "If the talk turns sad:",
+     "means": "Death is part of this topic.",
+     "next": "Stop, or go on with the case of the club."
+    }
+   ],
+   "safety": "Use invented people only. Nobody has to talk about a death or an illness in the family. You may leave this topic for another day.",
+   "values": {
+    "a grandmother gives 1,000 dollars for the music lessons of a grandchild who is nine": "A grandmother gives 1,000 dollars for the music lessons of a grandchild who is nine.",
+    "a violin string; a phone; a concert ticket": "A violin string.\nA phone.\nA concert ticket.",
+    "a club gives its old boat into good hands, for all children of the town": "A club gives its old boat into good hands, for all children of the town.",
+    "new paint; a party for grown-ups; life jackets": "New paint.\nA party for grown-ups.\nLife jackets.",
+    "a mother wants her sister to look after 5,000 dollars until the children are 21": "A mother wants her sister to look after 5,000 dollars until the children are 21.",
+    "school books; a car at 17; new glasses": "School books.\nA car at 17.\nNew glasses.",
+    "an old man wants his dog to be cared for as long as it lives": "An old man wants his dog to be cared for as long as it lives.",
+    "food; the vet; a golden bowl": "Food.\nThe vet.\nA golden bowl."
+   }
+  }
+ },
+ "lines": {
+  "whodoesthis": "Rosa makes a trust, Omar looks after it, and it is meant for little Ida. Whose part is this? Tap one. Then tap the check mark.",
+  "whodoesthis.m": "The maker sets the rules and puts things in.",
+  "whodoesthis.t": "The trustee looks after what is inside, by the rules.",
+  "whodoesthis.b": "The trust is there for this person.",
+  "whichkind": "In most cases, is this true of a trust that can be changed, one that cannot, or both? Tap one. Then tap the check mark.",
+  "whichkind.r": "The maker keeps the last word.",
+  "whichkind.i": "The maker has truly given it away.",
+  "whichkind.b": "It belongs to every trust.",
+  "whatdoesthetru.i1": "How much does the trust hold? Tap one. Then tap the check mark.",
+  "whatdoesthetru.i1.why": "16,000 plus 4,000 is 20,000. The 37,000 were never put into its name.",
+  "whatdoesthetru.i2": "How much is still outside? Tap one. Then tap the check mark.",
+  "whatdoesthetru.i2.why": "38,000 plus 10,000 is 48,000.\n64,000 less 48,000 is 16,000.",
+  "whatdoesthetru.i3": "How much is one share? Tap one. Then tap the check mark.",
+  "whatdoesthetru.i3.why": "3,400 less 800 is 2,600.\n2,600 shared by 2 is 1,300.",
+  "whatdoesthetru.i4": "What is in the trust today? Tap one. Then tap the check mark.",
+  "whatdoesthetru.i4.why": "14,000 plus 24,000 is 38,000. The 28,000 were never put into its name.",
+  "whatdoesthetru.i5": "What did the trust not get? Tap one. Then tap the check mark.",
+  "whatdoesthetru.i5.why": "3,000 plus 23,000 is 26,000.\n59,000 less 26,000 is 33,000.",
+  "whatdoesthetru.i6": "What does each one get? Tap one. Then tap the check mark.",
+  "whatdoesthetru.i6.why": "1,200 less 800 is 400.\n400 shared by 2 is 200.",
+  "whatdoesthetru.i7": "What does it hold? Tap one. Then tap the check mark.",
+  "whatdoesthetru.i7.why": "32,000 plus 31,000 is 63,000. The 34,000 were never put into its name.",
+  "whatdoesthetru.i8": "How large is the rest? Tap one. Then tap the check mark.",
+  "whatdoesthetru.i8.why": "21,000 plus 24,000 is 45,000.\n65,000 less 45,000 is 20,000.",
+  "whatdoesthetru.i9": "How large is a share? Tap one. Then tap the check mark.",
+  "whatdoesthetru.i9.why": "8,100 less 600 is 7,500.\n7,500 shared by 5 is 1,500.",
+  "whatdoesthetru.i10": "How much does the trust hold? Tap one. Then tap the check mark.",
+  "whatdoesthetru.i10.why": "28,000 plus 27,000 is 55,000. The 16,000 were never put into its name.",
+  "whatdoesthetru.i11": "How much is still outside? Tap one. Then tap the check mark.",
+  "whatdoesthetru.i11.why": "12,000 plus 9,000 is 21,000.\n60,000 less 21,000 is 39,000.",
+  "whatdoesthetru.i12": "How much is one share? Tap one. Then tap the check mark.",
+  "whatdoesthetru.i12.why": "7,700 less 1,200 is 6,500.\n6,500 shared by 5 is 1,300.",
+  "whatdoesthetru.i13": "What is in the trust today? Tap one. Then tap the check mark.",
+  "whatdoesthetru.i13.why": "16,000 plus 21,000 is 37,000. The 24,000 were never put into its name.",
+  "whatdoesthetru.i14": "What did the trust not get? Tap one. Then tap the check mark.",
+  "whatdoesthetru.i14.why": "25,000 plus 36,000 is 61,000.\n81,000 less 61,000 is 20,000.",
+  "whatdoesthetru.i15": "What does each one get? Tap one. Then tap the check mark.",
+  "whatdoesthetru.i15.why": "5,400 less 400 is 5,000.\n5,000 shared by 5 is 1,000.",
+  "whatdoesthetru.i16": "What does it hold? Tap one. Then tap the check mark.",
+  "whatdoesthetru.i16.why": "29,000 plus 27,000 is 56,000. The 38,000 were never put into its name.",
+  "whatdoesthetru.i17": "How large is the rest? Tap one. Then tap the check mark.",
+  "whatdoesthetru.i17.why": "5,000 plus 4,000 is 9,000.\n15,000 less 9,000 is 6,000.",
+  "whatdoesthetru.i18": "How large is a share? Tap one. Then tap the check mark.",
+  "whatdoesthetru.i18.why": "6,000 less 600 is 5,400.\n5,400 shared by 3 is 1,800.",
+  "whatdoesthetru.i19": "How much does the trust hold? Tap one. Then tap the check mark.",
+  "whatdoesthetru.i19.why": "33,000 plus 12,000 is 45,000. The 19,000 were never put into its name.",
+  "whatdoesthetru.i20": "How much is still outside? Tap one. Then tap the check mark.",
+  "whatdoesthetru.i20.why": "4,000 plus 12,000 is 16,000.\n54,000 less 16,000 is 38,000.",
+  "whatdoesthetru.i21": "How much is one share? Tap one. Then tap the check mark.",
+  "whatdoesthetru.i21.why": "5,600 less 800 is 4,800.\n4,800 shared by 4 is 1,200.",
+  "whatdoesthetru.i22": "What is in the trust today? Tap one. Then tap the check mark.",
+  "whatdoesthetru.i22.why": "35,000 plus 15,000 is 50,000. The 21,000 were never put into its name.",
+  "whatdoesthetru.i23": "What did the trust not get? Tap one. Then tap the check mark.",
+  "whatdoesthetru.i23.why": "31,000 plus 13,000 is 44,000.\n78,000 less 44,000 is 34,000.",
+  "whatdoesthetru.i24": "What does each one get? Tap one. Then tap the check mark.",
+  "whatdoesthetru.i24.why": "2,400 less 800 is 1,600.\n1,600 shared by 4 is 400.",
+  "whatdoesthetru.i25": "What does it hold? Tap one. Then tap the check mark.",
+  "whatdoesthetru.i25.why": "14,000 plus 27,000 is 41,000. The 23,000 were never put into its name.",
+  "whatdoesthetru.i26": "How large is the rest? Tap one. Then tap the check mark.",
+  "whatdoesthetru.i26.why": "32,000 plus 9,000 is 41,000.\n76,000 less 41,000 is 35,000.",
+  "whatdoesthetru.i27": "How large is a share? Tap one. Then tap the check mark.",
+  "whatdoesthetru.i27.why": "9,700 less 200 is 9,500.\n9,500 shared by 5 is 1,900.",
+  "whatdoesthetru.i28": "How much does the trust hold? Tap one. Then tap the check mark.",
+  "whatdoesthetru.i28.why": "18,000 plus 9,000 is 27,000. The 26,000 were never put into its name.",
+  "whatdoesthetru.i29": "How much is still outside? Tap one. Then tap the check mark.",
+  "whatdoesthetru.i29.why": "29,000 plus 23,000 is 52,000.\n86,000 less 52,000 is 34,000.",
+  "whatdoesthetru.i30": "How much is one share? Tap one. Then tap the check mark.",
+  "whatdoesthetru.i30.why": "3,600 less 400 is 3,200.\n3,200 shared by 4 is 800.",
+  "whatdoesthetru.i31": "What is in the trust today? Tap one. Then tap the check mark.",
+  "whatdoesthetru.i31.why": "28,000 plus 38,000 is 66,000. The 25,000 were never put into its name.",
+  "whatdoesthetru.i32": "What did the trust not get? Tap one. Then tap the check mark.",
+  "whatdoesthetru.i32.why": "7,000 plus 3,000 is 10,000.\n38,000 less 10,000 is 28,000.",
+  "whatdoesthetru.i33": "What does each one get? Tap one. Then tap the check mark.",
+  "whatdoesthetru.i33.why": "6,400 less 400 is 6,000.\n6,000 shared by 5 is 1,200.",
+  "whatdoesthetru.i34": "What does it hold? Tap one. Then tap the check mark.",
+  "whatdoesthetru.i34.why": "26,000 plus 30,000 is 56,000. The 22,000 were never put into its name.",
+  "whatdoesthetru.i35": "How large is the rest? Tap one. Then tap the check mark.",
+  "whatdoesthetru.i35.why": "3,000 plus 22,000 is 25,000.\n58,000 less 25,000 is 33,000.",
+  "whatdoesthetru.i36": "How large is a share? Tap one. Then tap the check mark.",
+  "whatdoesthetru.i36.why": "2,700 less 1,200 is 1,500.\n1,500 shared by 3 is 500.",
+  "whatismissingh.i1": "What does the trust hold? Tap one. Then tap the check mark.",
+  "whatismissingh.i1.why": "Things have to be put into its name.",
+  "whatismissingh.i2": "What is wrong? Tap one. Then tap the check mark.",
+  "whatismissingh.i2.why": "A trustee must act only for those it is meant for.",
+  "whatismissingh.i3": "What was overlooked? Tap one. Then tap the check mark.",
+  "whatismissingh.i3.why": "Control and protection do not come together.",
+  "whatismissingh.i4": "What is the trouble? Tap one. Then tap the check mark.",
+  "whatismissingh.i4.why": "One kind keeps control, the other gives it up.",
+  "whatismissingh.i5": "Why could a trust still help? Tap one. Then tap the check mark.",
+  "whatismissingh.i5.why": "The size of the money is not the only reason.",
+  "whatismissingh.i6": "What is a fair answer? Tap one. Then tap the check mark.",
+  "whatismissingh.i6.why": "Whoever sells something is no neutral source.",
+  "whatismissingh.i7": "What is likely? Tap one. Then tap the check mark.",
+  "whatismissingh.i7.why": "He gave up that right.",
+  "whatismissingh.i8": "What changes in her daily life? Tap one. Then tap the check mark.",
+  "whatismissingh.i8.why": "She still decides. A second trustee steps in later.",
+  "whatismissingh.i9": "What is missing? Tap one. Then tap the check mark.",
+  "whatismissingh.i9.why": "One of the reasons for a trust is that somebody can go on.",
+  "whatismissingh.i10": "Is that mean? Tap one. Then tap the check mark.",
+  "whatismissingh.i10.why": "Leo can ask what the rules allow.",
+  "whatismissingh.i11": "Why not simply give Sam all the money? Tap one. Then tap the check mark.",
+  "whatismissingh.i11.why": "A large sum can also change which public help he gets. A lawyer knows more.",
+  "whatismissingh.i12": "What is the will still good for? Tap one. Then tap the check mark.",
+  "whatismissingh.i12.why": "Each paper takes care of its own part.",
+  "whatismissingh.i13": "Is the house inside? Tap one. Then tap the check mark.",
+  "whatismissingh.i13.why": "A trust has to be kept up to date.",
+  "whatismissingh.i14": "What do people with small savings use them for? Tap one. Then tap the check mark.",
+  "whatismissingh.i14.why": "The reasons are ordinary. The cost has to be worth it.",
+  "whatismissingh.i15": "What is missing? Tap one. Then tap the check mark.",
+  "whatismissingh.i15.why": "The word alone protects nobody.",
+  "whatismissingh.i16": "What can they do? Tap one. Then tap the check mark.",
+  "whatismissingh.i16.why": "Those it is meant for have the right to know.",
+  "whatismissingh.i17": "Who pays the bills of the trust now? Tap one. Then tap the check mark.",
+  "whatismissingh.i17.why": "That is what the second name is for.",
+  "whatismissingh.i18": "What was mixed up? Tap one. Then tap the check mark.",
+  "whatismissingh.i18.why": "Decisions about her health need another paper.",
+  "whatismissingh.i19": "What does the trustee do now? Tap one. Then tap the check mark.",
+  "whatismissingh.i19.why": "The rules name the age.",
+  "whatismissingh.i20": "What would you ask? Tap one. Then tap the check mark.",
+  "whatismissingh.i20.why": "The forms may do the job already.",
+  "whatismissingh.i21": "What needs care? Tap one. Then tap the check mark.",
+  "whatismissingh.i21.why": "One person can have two roles, and still has to follow the rules.",
+  "whatismissingh.i22": "What is more exact? Tap one. Then tap the check mark.",
+  "whatismissingh.i22.why": "It is hard and rare, and differs by state.",
+  "whatismissingh.i23": "What is the slip? Tap one. Then tap the check mark.",
+  "whatismissingh.i23.why": "In 2026 it begins above 15 million dollars a person. Some states have their own.",
+  "whatismissingh.i24": "What must she do? Tap one. Then tap the check mark.",
+  "whatismissingh.i24.why": "Others look after it for her."
+ }
+}

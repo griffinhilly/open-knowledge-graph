@@ -1,0 +1,192 @@
+{
+ "title": "Nose and mouth: parts and places",
+ "intro": "You are learning the parts of the nose and mouth, how to place them by measure and how to draw them together. Noses and mouths differ, and there is no right form.",
+ "errors": {
+  "mixes-the-parts": {
+   "means": "You may be giving the wrong name to a part.",
+   "next": "Go down the middle: bridge, ball, groove, lip line, chin."
+  },
+  "draws-the-border-as-a-line": {
+   "means": "You may be putting an outline round lips or nostrils.",
+   "next": "Lighten the line and shade one side."
+  },
+  "measures-from-the-wrong-end": {
+   "means": "Your number may fit another length, counted from the chin or halved.",
+   "next": "Write “bottom of the nose = 0” beside the sketch."
+  },
+  "one-form-for-all": {
+   "means": "You may be mending a mouth or nose that only differs from a model form.",
+   "next": "Let the measured face win."
+  },
+  "draws-one-part-alone": {
+   "means": "You may be finishing one part before the other has a place.",
+   "next": "Set both places first."
+  }
+ },
+ "tasks": {
+  "name-that-part": {
+   "title": "Name that part",
+   "about": "This checks that you can name a part of the nose or mouth from a description."
+  },
+  "set-both-places": {
+   "title": "Set both places",
+   "about": "This checks that you can place nose and mouth by measure and find what is wrong."
+  },
+  "one-measure-at-a-time": {
+   "title": "One measure at a time",
+   "materials": "Pencil, ruler, thin paper to trace on or a window by day.",
+   "setup": "Draw a simple nose and mouth of a made-up person, front view. Make it 9 cm from the bottom of the nose to the chin.",
+   "say": "1. Trace the drawing three times.\n2. Change only this: {c}.\n3. Beside each, write the length in millimeters, or for a line the height of both corners.\n4. Cover the noses. Do the mouths still look different?\n5. Cover the mouths. What stayed the same?\n6. Ask a partner, or yourself after a break: which change did you see first?\n7. Finish: “When I change only …, the face …”",
+   "watch": [
+    {
+     "see": "If you changed two things:",
+     "means": "Then you cannot tell which one did it.",
+     "next": "Trace again."
+    },
+    {
+     "see": "If one sheet looks wrong to you:",
+     "means": "It is far from the average.",
+     "next": "Keep it, and measure how far it is."
+    },
+    {
+     "see": "When somebody names a mood:",
+     "means": "A line can suggest one, but not prove it.",
+     "next": "Ask which line made them say so."
+    },
+    {
+     "see": "If the three look alike:",
+     "means": "The change was smaller than a pencil line.",
+     "next": "Change it by half a centimeter."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade.\nUse made-up faces and people only. Nobody’s real face or body is judged, copied, measured or photographed."
+  },
+  "nose-and-mouth-as-one": {
+   "title": "Nose and mouth as one",
+   "materials": "Pencil, paper, ruler.",
+   "setup": "Your made-up person is {p}. Note the skin: {s}.",
+   "say": "1. Draw a center line. Mark the bottom of the nose, the lip line and the chin.\n2. Mark the widths lightly: wings, corners of the mouth.\n3. Draw the bridge and ball as simple shapes, then the groove.\n4. Draw the lip line, with its own bend.\n5. Draw the lips round it with tones, with no outline.\n6. Add nostrils and corners, small: the darkest places.\n7. Turn the sheet upside down. Are nose and mouth under each other as you planned?\n8. Rub out one part of the lip border. Does the mouth hold together?",
+   "watch": [
+    {
+     "see": "If the nose is finished and the mouth has no room:",
+     "means": "One part was drawn alone.",
+     "next": "Set all marks first."
+    },
+    {
+     "see": "If the lips look like a sticker:",
+     "means": "There is a line all round.",
+     "next": "Lighten it and shade the upper lip instead."
+    },
+    {
+     "see": "If nose and mouth look like two people:",
+     "means": "They were drawn in two sizes.",
+     "next": "Compare the width of the wings with the width of the mouth."
+    },
+    {
+     "see": "If it does not look like the drawing in a book:",
+     "means": "That is fine, because there are many forms.",
+     "next": "Go on."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade.\nUse made-up faces and people only. Nobody’s real face or body is judged, copied, measured or photographed."
+  }
+ },
+ "lines": {
+  "name": "Which part does somebody describe here? Tap one. Then tap the check mark.",
+  "name.b": "It runs from between the eyes toward the tip.",
+  "name.w": "They are the soft sides round the nostrils.",
+  "name.g": "Its name is philtrum.",
+  "name.s": "It is the lip line, or seam.",
+  "name.e": "Lip color ends here.",
+  "name.w1": "They sit on both sides of it.",
+  "name.w2": "Lower down it is cartilage, which bends.",
+  "name.w3": "It is the long ridge.",
+  "name.w4": "All three are common forms.",
+  "name.w5": "Bone does not give way.",
+  "name.w6": "The frame lies across it.",
+  "name.w7": "Small muscles pull them.",
+  "name.w8": "They are a pair.",
+  "name.w9": "The cloth rubs their skin.",
+  "name.w10": "They form the outer rim of the nostrils.",
+  "name.w11": "The bridge is mostly narrower.",
+  "name.w12": "The ball lies in front of it.",
+  "name.w13": "Between them lies a shallow channel.",
+  "name.w14": "It leads from the nose to the upper lip.",
+  "name.w15": "Hair grows on both sides and over it.",
+  "name.w16": "The dip is the lower end of the channel.",
+  "name.w17": "A hollow has two slopes.",
+  "name.w18": "Both are normal.",
+  "name.w19": "There the mouth parts.",
+  "name.w20": "Little light gets in there.",
+  "name.w21": "The straw goes between the lips.",
+  "name.w22": "It says more than the outline.",
+  "name.w23": "The border makes two lines, one above and one below.",
+  "name.w24": "The lips draw apart.",
+  "name.w25": "The color of the lips ends here.",
+  "name.w26": "Tone meets tone.",
+  "name.w27": "Then a small ridge or shine shows it.",
+  "name.w28": "It is a sign, not what you see.",
+  "name.w29": "The upper part is called Cupid’s bow.",
+  "name.w30": "The skin stands up a little there.",
+  "gap.i1": "What would have helped? Tap one. Then tap the check mark.",
+  "gap.i1.why": "Set both places first, then work on each.",
+  "gap.i2": "What makes the lips look softer? Tap one. Then tap the check mark.",
+  "gap.i2.why": "Lip and skin meet in a change of tone.",
+  "gap.i3": "What makes them look different? Tap one. Then tap the check mark.",
+  "gap.i3.why": "The lip line shows how the mouth is held.",
+  "gap.i4": "What do you draw? Tap one. Then tap the check mark.",
+  "gap.i4.why": "“Often” in a book does not mean “here”.",
+  "gap.i5": "What do they look like in most models? Tap one. Then tap the check mark.",
+  "gap.i5.why": "In a level head you look a little past them, so only a part of the openings shows.",
+  "gap.i6": "What does this line do for you? Tap one. Then tap the check mark.",
+  "gap.i6.why": "Groove, dip of the lip and chin lie about on one line. In a crooked nose or mouth you draw the difference.",
+  "gap.i7": "How do you place the mouth? Tap one. Then tap the check mark.",
+  "gap.i7.why": "The distance is still there, though the groove is hidden.",
+  "gap.i8": "What do you mend? Tap one. Then tap the check mark.",
+  "gap.i8.why": "The space between two parts is a length too.",
+  "gap.i9": "How do you show the mouth? Tap one. Then tap the check mark.",
+  "gap.i9.why": "Look for the marks that are really there.",
+  "gap.i10": "What do you do with the lines? Tap one. Then tap the check mark.",
+  "gap.i10.why": "They belong to this face, and they are neither good nor bad.",
+  "gap.i11": "Which part splits into two lines? Tap one. Then tap the check mark.",
+  "gap.i11.why": "Upper and lower lip move apart, and each keeps its own edge.",
+  "gap.i12": "Which tool do you use? Tap one. Then tap the check mark.",
+  "gap.i12.why": "Few lip lines are quite straight.",
+  "gap.i13": "Which order works better? Tap one. Then tap the check mark.",
+  "gap.i13.why": "The lip line is the middle of the mouth. Both lips grow from it.",
+  "gap.i14": "Which statue is right? Tap one. Then tap the check mark.",
+  "gap.i14.why": "Teeth, jaw and lips differ, and so do profiles.",
+  "gap.i15": "Why? Tap one. Then tap the check mark.",
+  "gap.i15.why": "Cartilage is the bendy stuff that is also in the ear.",
+  "gap.i16": "What keeps them from looking like a fence? Tap one. Then tap the check mark.",
+  "gap.i16.why": "Teeth lie in the shade of the lips and close together.",
+  "gap.i17": "How wide is the mouth, roughly? Tap one. Then tap the check mark.",
+  "gap.i17.why": "A little wider than 3 cm.",
+  "gap.i18": "Where does the center line go? Tap one. Then tap the check mark.",
+  "gap.i18.why": "Follow the ridge. Under the nose the line may go on in the middle of the mouth.",
+  "gap.i19": "What often happens? Tap one. Then tap the check mark.",
+  "gap.i19.why": "The eye fills in a border that is only hinted at.",
+  "gap.i20": "What do you do with the third? Tap one. Then tap the check mark.",
+  "gap.i20.why": "The guide is for drawn adults.",
+  "gap.i21": "What do you look for first? Tap one. Then tap the check mark.",
+  "gap.i21.why": "Places first, surface later.",
+  "gap.i22": "How far below the nose does the lip line lie, by the guide of one third? Tap one. Then tap the check mark.",
+  "gap.i22.why": "A third of 9 is 3, counted from the nose.",
+  "gap.i23": "How far below the nose does the lip line lie, by the guide of one third? Tap one. Then tap the check mark.",
+  "gap.i23.why": "A third of 6 is 2, counted from the nose.",
+  "gap.i24": "How far below the nose does the lip line lie, by the guide of one third? Tap one. Then tap the check mark.",
+  "gap.i24.why": "A third of 15 is 5, counted from the nose.",
+  "gap.i25": "How far below the nose does the lip line lie, by the guide of one third? Tap one. Then tap the check mark.",
+  "gap.i25.why": "A third of 12 is 4, counted from the nose.",
+  "gap.i26": "Compare the lip line with the guide of one third. What do you find? Tap one. Then tap the check mark.",
+  "gap.i26.why": "A third would be 2 cm. Draw what you measured.",
+  "gap.i27": "Compare the lip line with the guide of one third. What do you find? Tap one. Then tap the check mark.",
+  "gap.i27.why": "A third would be 2 cm. Draw what you measured.",
+  "gap.i28": "Compare the lip line with the guide of one third. What do you find? Tap one. Then tap the check mark.",
+  "gap.i28.why": "A third would be 3.3 cm. Draw what you measured.",
+  "gap.i29": "How wide is the drawn mouth? Tap one. Then tap the check mark.",
+  "gap.i29.why": "All lengths are doubled.",
+  "gap.i30": "How long is the drawn bridge? Tap one. Then tap the check mark.",
+  "gap.i30.why": "All lengths are halved."
+ }
+}

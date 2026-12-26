@@ -1,0 +1,209 @@
+{
+ "title": "Siding and how water leaves a wall",
+ "intro": "You are learning how an outside wall sends rain down and away. You look, draw and build a model, and grown-ups do the siding work.",
+ "errors": {
+  "mixes-the-jobs": {
+   "means": "This gives one part or step the job of another. You may know the names but not each job.",
+   "next": "Say in one sentence what this thing does. Then compare with the group names."
+  },
+  "goes-by-the-look": {
+   "means": "This goes by how it looks. What matters may not be visible.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "old-rule": {
+   "means": "This follows a rule that many people repeat. You may have heard it often and never tested it.",
+   "next": "Ask what would have to be true for this rule to work here."
+  },
+  "more-is-better": {
+   "means": "This takes more force, more product or a bigger size. More does not always help.",
+   "next": "Ask where the extra goes."
+  },
+  "does-not-know-it-yet": {
+   "means": "This answer does not fit the case. This fact may be new to you.",
+   "next": "Read the reason, then find the word in the case that points to it."
+  },
+  "treats-the-trace": {
+   "means": "This cleans or covers the sign and leaves the cause. What is out of sight is not mended.",
+   "next": "Ask what made this, and whether it is still there."
+  },
+  "wrong-number": {
+   "means": "This number does not fit. You may have used the wrong size, unit or step.",
+   "next": "Write each number with its unit, then do the sum again."
+  },
+  "stays-in-danger": {
+   "means": "This step leaves somebody in danger. It may not be clear yet who could get hurt.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "acts-too-early": {
+   "means": "This starts before one important thing is known. You may want to see progress.",
+   "next": "Ask which single fact could change the plan, and get that first."
+  },
+  "reads-past-the-case": {
+   "means": "A word or a number in the case was passed over. You may have read fast.",
+   "next": "Read the case again and put a finger on each number, time and place."
+  },
+  "sure-too-soon": {
+   "means": "This calls something proved that is only possible. One sign may look like the whole story.",
+   "next": "Name one other cause that would leave the same sign."
+  },
+  "goes-by-price": {
+   "means": "Here the price decided alone. You may be seeing only the number at the bottom.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "does-too-much": {
+   "means": "This job belongs to a grown-up or a licensed professional. You may want to help or to save money.",
+   "next": "Ask what is the worst thing that could happen, and who is trained for it."
+  },
+  "water-as-i": {
+   "means": "Water behind the wall makes you think of a way in. But this detail opens no new way in.",
+   "next": "Ask whether the drop enters here, runs off here, or cannot get out."
+  },
+  "water-as-t": {
+   "means": "Something is closed or covered here, so it sounds shut in. But the water can still move.",
+   "next": "Ask whether the way out of the wall is blocked."
+  },
+  "water-as-o": {
+   "means": "Many parts of a wall lead water out, so this one seems to do it too. But here it stays or gets in.",
+   "next": "Follow one drop and see where it ends."
+  }
+ },
+ "tasks": {
+  "where-does-the-water-go": {
+   "title": "Where does the water go?",
+   "about": "This checks that you can tell whether a detail leads water out, lets it in or shuts it in."
+  },
+  "repair-and-reason": {
+   "title": "Repair and reason",
+   "about": "This checks that you can pick a repair and say why it works."
+  },
+  "a-share-for-waste": {
+   "title": "A share for waste",
+   "about": "This checks that you can add a percent to an amount."
+  },
+  "cardboard-wall": {
+   "title": "The cardboard wall",
+   "materials": "Stiff cardboard about as large as a notebook, four cardboard strips and tape. A sheet of paper towel, a spoon, cold water, a tray and a cloth.",
+   "setup": "Fix the paper towel on the cardboard: it is the wall that has to stay dry.\nToday: {test}.",
+   "say": "Tape each strip only along its upper edge.\nBet: where will the towel get wet?\nStand the wall up in the tray, a little tilted.\nLet ten spoons of water run slowly from the top.\nLift the strips and look.\nCompare: {out}\nWrite one sentence with “because”.\nWhat is the paper towel at a real house, and what are the strips?",
+   "watch": [
+    {
+     "see": "If the towel is wet in the “right” version:",
+     "means": "Cardboard soaks and bends, and tape leaks.",
+     "next": "Tilt the wall less, pour more slowly, or wrap the strips in clear tape."
+    },
+    {
+     "see": "If you cannot say what the paper towel stands for:",
+     "means": "It is the wood behind the siding.",
+     "next": "Name the layers from outside to inside."
+    },
+    {
+     "see": "If your sentence says only “it leaked”:",
+     "means": "The place is missing.",
+     "next": "Write at which edge, and which way that edge points."
+    },
+    {
+     "see": "If you want to look at a real wall now:",
+     "means": "Good, from the lawn.",
+     "next": "Draw what you see and touch nothing."
+    }
+   ],
+   "safety": "Cardboard and cold water in a tray; nothing electric nearby; wipe up drops. At a real wall: Look from the ground only. Ladders are for grown-ups, with no child on them or under them; the roof is for trained people. Hard gray cement siding on an older house may hold asbestos. Nobody can tell by looking. Do not cut, break, drill, sand or wash it with pressure; a trained professional takes a sample."
+  }
+ },
+ "lines": {
+  "wat": "Rain hits the wall. What does this detail do? Tap one. Then tap the check mark.",
+  "wat.o": "Water meets a surface that sends it down and outward.",
+  "wat.i": "An opening or a wrong lap points inward.",
+  "wat.t": "The way out or the drying is blocked.",
+  "wat.w1": "The drop falls from board to board.",
+  "wat.w2": "It throws the water clear of the frame.",
+  "wat.w3": "Water that got behind runs out there.",
+  "wat.w4": "Behind the siding the same rule counts.",
+  "wat.w5": "The water falls into the gutter.",
+  "wat.w6": "Water runs down in the slot, and air dries it.",
+  "wat.w7": "No puddle can stand at the frame.",
+  "wat.w8": "Splashes and wet earth do not reach it.",
+  "wat.w9": "It does not run down behind the siding.",
+  "wat.w10": "Much of the rain never touches the boards.",
+  "wat.w11": "Wind pushes rain through it.",
+  "wat.w12": "The lap catches the water like a pocket.",
+  "wat.w13": "Each one is a small funnel.",
+  "wat.w14": "Rain gets in at the open joint.",
+  "wat.w15": "Water runs behind the trim.",
+  "wat.w16": "The wall behind it is bare.",
+  "wat.w17": "Wind-driven rain finds the ring.",
+  "wat.w18": "Both walls are open at the edge.",
+  "wat.w19": "The piece that covered the joint is gone.",
+  "wat.w20": "Water runs the wrong way, to the house.",
+  "wat.w21": "What got in from above cannot leave.",
+  "wat.w22": "The crack is shut, and the damp behind stays.",
+  "wat.w23": "Leaves keep sun and wind away.",
+  "wat.w24": "The wood stays wet and cannot dry.",
+  "wat.w25": "The drain of the wall is gone.",
+  "wat.w26": "The water pushes out and lifts the paint.",
+  "wat.w27": "It keeps new rain off and old water in.",
+  "wat.w28": "Now they dry very slowly, or not at all.",
+  "wat.w29": "The slot no longer drains.",
+  "wat.w30": "It works like a sponge on the wall.",
+  "rep.i1": "What is closer to the truth? Tap one. Then tap the check mark.",
+  "rep.i1.why": "Wind and gaps bring water behind each kind of siding.",
+  "rep.i2": "What did the sealant do? Tap one. Then tap the check mark.",
+  "rep.i2.why": "The panel is changed, and its way out stays open.",
+  "rep.i3": "Where does it belong? Tap one. Then tap the check mark.",
+  "rep.i3.why": "Side joints are sealed; lower edges and weep holes stay open.",
+  "rep.i4": "What is repaired first? Tap one. Then tap the check mark.",
+  "rep.i4.why": "The next board would rot like the last two.",
+  "rep.i5": "How much is ordered? Tap one. Then tap the check mark.",
+  "rep.i5.why": "A tenth of 200 is 20.",
+  "rep.i6": "Who does the job? Tap one. Then tap the check mark.",
+  "rep.i6.why": "Ladders are for grown-ups, with nobody under them.",
+  "rep.i7": "What do you do? Tap one. Then tap the check mark.",
+  "rep.i7.why": "They may hold asbestos; a trained person takes a sample.",
+  "rep.i8": "What is missing at the start of the plan? Tap one. Then tap the check mark.",
+  "rep.i8.why": "Old paint may hold lead; without a test nobody scrapes.",
+  "rep.i9": "What does a grown-up ask for? Tap one. Then tap the check mark.",
+  "rep.i9.why": "The dust holds silica, which scars the lungs; nobody else is near.",
+  "rep.i10": "Where does a drop go at the lap? Tap one. Then tap the check mark.",
+  "rep.i10.why": "The edge points up and catches it.",
+  "rep.i11": "Which one? Tap one. Then tap the check mark.",
+  "rep.i11.why": "Each edge hands the water on to the outside of the next.",
+  "rep.i12": "Where does a professional look first? Tap one. Then tap the check mark.",
+  "rep.i12.why": "Most water comes in at joints, not through flat boards.",
+  "rep.i13": "What does an honest seller say? Tap one. Then tap the check mark.",
+  "rep.i13.why": "Sun bleaches siding; the new one fades too, but it stays newer.",
+  "rep.i14": "What does the jet do to lapped boards? Tap one. Then tap the check mark.",
+  "rep.i14.why": "Laps protect from water that falls, not from water that shoots up.",
+  "rep.i15": "What does the family ask for? Tap one. Then tap the check mark.",
+  "rep.i15.why": "A firm that sees only the large job should explain why.",
+  "rep.i16": "What does the repair cost? Tap one. Then tap the check mark.",
+  "rep.i16.why": "60 + 25 + 210 (invented prices).",
+  "rep.i17": "What would be better? Tap one. Then tap the check mark.",
+  "rep.i17.why": "A loose cover keeps rain off and lets the wood dry.",
+  "rep.i18": "What does the FTC call this? Tap one. Then tap the check mark.",
+  "rep.i18.why": "Pressure, leftovers and cash go together too often.",
+  "rep.i19": "What is happening? Tap one. Then tap the check mark.",
+  "rep.i19.why": "Vinyl grows in heat and shrinks in cold; it hangs loosely for that reason.",
+  "rep.i20": "What will summer show? Tap one. Then tap the check mark.",
+  "rep.i20.why": "The panels cannot slide, so they buckle.",
+  "rep.i21": "Which one is the real shield against water? Tap one. Then tap the check mark.",
+  "rep.i21.why": "The boards take sun and most rain; the paper leads the rest down.",
+  "rep.i22": "What happens to the plan? Tap one. Then tap the check mark.",
+  "rep.i22.why": "The last shield has a hole; a patch goes under the lap above.",
+  "rep.i23": "What does the helper do? Tap one. Then tap the check mark.",
+  "rep.i23.why": "Old siding is often left below; it may hold asbestos.",
+  "rep.i24": "Which question fits? Tap one. Then tap the check mark.",
+  "rep.i24.why": "Closing the way out does not stop the way in.",
+  "rep.i25": "Which note helps the firm most? Tap one. Then tap the check mark.",
+  "rep.i25.why": "Side, height, size and date.",
+  "rep.i26": "What goes to the landlord today? Tap one. Then tap the check mark.",
+  "rep.i26.why": "The owner has it repaired; nobody stands under loose parts.",
+  "rep.i27": "What is a fairer view? Tap one. Then tap the check mark.",
+  "rep.i27.why": "Wood rots, vinyl cracks and melts, cement board is heavy and dusty to cut.",
+  "rep.i28": "What may the wall look like in fall? Tap one. Then tap the check mark.",
+  "rep.i28.why": "Vinyl softens in heat, and a shiny window can heat it like a mirror. A hot grill does the same.",
+  "rep.i29": "What makes this one all right for him? Tap one. Then tap the check mark.",
+  "rep.i29.why": "No ladder, no old paint, no old boards; the maker's video shows the tool.",
+  "rep.i30": "What do they look at then? Tap one. Then tap the check mark.",
+  "rep.i30.why": "A repair is finished when the water has shown that it works."
+ }
+}

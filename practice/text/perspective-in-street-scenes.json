@@ -1,0 +1,197 @@
+{
+ "title": "Depth in a street drawing",
+ "intro": "You are learning the clues that show depth in a street, and how to place and size things from your eye-level line. You draw from a safe place or from a picture.",
+ "errors": {
+  "ties-size-to-steps": {
+   "means": "You may be taking the same amount off each lamp post.",
+   "next": "Halve the height when the distance doubles."
+  },
+  "puts-all-lines-to-one-point": {
+   "means": "You may be sending every line to one point.",
+   "next": "Ask which direction this edge has, and whether it is level."
+  },
+  "puts-heads-too-high": {
+   "means": "You may be letting far heads rise above or sink below the eye-level line.",
+   "next": "Draw the eye-level line through the heads."
+  },
+  "mixes-the-cues": {
+   "means": "You may be naming the wrong clue for depth, since several work at once.",
+   "next": "Ask: line, size, air or covering?"
+  },
+  "fogs-everything": {
+   "means": "You may be making the end of a short street pale.",
+   "next": "Ask how far it is and how the weather is."
+  },
+  "forgets-the-traffic": {
+   "means": "You may be thinking of the view and not of the cars.",
+   "next": "Choose a photo or a closed window. Never step into a road or kneel beside it."
+  }
+ },
+ "tasks": {
+  "which-clue-for-depth": {
+   "title": "Which clue for depth",
+   "about": "This checks that you can name the clue that shows depth in a street."
+  },
+  "mend-the-street": {
+   "title": "Mend the street",
+   "about": "This checks that you can find sizes, places and points of lines, and mistakes."
+  },
+  "three-posts-and-four-people": {
+   "title": "Three posts and four people",
+   "materials": "Paper, ruler, pencil.",
+   "setup": "Make up a flat, straight street, no cars. Draw the eye-level line. Equal posts stand on the right, 10, 20 and 40 meters off. The first is {a} tall, and {e} of it lie below the line.",
+   "say": "1. Work out first: how tall are the posts at 20 and 40 meters?\n2. Pick a point on the line. Rule to it from the first post’s top and foot.\n3. Set the other two posts where their height fits between these lines.\n4. Check: {b}.\n5. Draw the curbs to the same point.\n6. Add four people your height: feet on the sidewalk, heads at the line.\n7. Add a child, half as tall, beside one of them.\n8. Let one near thing cover a far one.",
+   "watch": [
+    {
+     "see": "If the third post is only a little shorter than the second:",
+     "means": "You took off the same amount.",
+     "next": "Halve it, because 40 meters is twice as far as 20."
+    },
+    {
+     "see": "If a person floats:",
+     "means": "The head was moved instead of the feet.",
+     "next": "Keep the head at the line and set the feet on the sidewalk."
+    },
+    {
+     "see": "If the posts do not fit between the lines:",
+     "means": "The lines go to different points.",
+     "next": "Draw them again to one point."
+    },
+    {
+     "see": "If the street looks empty:",
+     "means": "Nothing covers anything.",
+     "next": "Put a tree in front of a house."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade."
+  },
+  "a-street-from-a-safe-place": {
+   "title": "A street from a safe place",
+   "materials": "A closed window, or a photo or painting of a street; pencil, ruler, paper, thin paper to trace on.",
+   "setup": "Look from inside through a closed window, or use a photo. Go outdoors only with a grown-up, on a bench or in a yard well away from traffic.",
+   "say": "1. Look for: {q}.\n2. Hold the pencil at arm’s length along the edges, or trace them from a photo on thin paper. Draw the lines on until they meet.\n3. What does it tell you about {z}?\n4. Write one thing that follows the rules and one that does not, and why (a slope, a turned house, fog).\n5. Make a small drawing with only the eye-level line, five edges and three things of different size.\n6. Mark the clues you used: lines, size, air, covering.",
+   "watch": [
+    {
+     "see": "If the lines do not meet at one spot:",
+     "means": "They may have different directions or slopes.",
+     "next": "Sort them into groups."
+    },
+    {
+     "see": "If everything is too far away to measure:",
+     "means": "The window looks at a wall or a sky.",
+     "next": "Take a photo or a painting."
+    },
+    {
+     "see": "If the far things are not paler:",
+     "means": "The way is short or the air is clear.",
+     "next": "Write that down, because it is a finding."
+    },
+    {
+     "see": "If your arm bent while measuring:",
+     "means": "Then the lengths do not fit.",
+     "next": "Stretch your arm and shut one eye."
+    }
+   ],
+   "safety": "Keep the window closed. Nobody climbs or leans on it.\nNever stand, sit or kneel in a road, on a curb, a bike path or rails, not even for a moment. Do not walk backward for a better view. Outdoors, do not be alone.\nTake no photos of strangers.\nDo not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade."
+  }
+ },
+ "lines": {
+  "clue": "A drawing of a street. Which clue tells here that something is far away? Tap one. Then tap the check mark.",
+  "clue.l": "Edges that go away from you come closer in the picture.",
+  "clue.s": "We know the real size and compare.",
+  "clue.a": "Air between you and far things lowers the contrast.",
+  "clue.o": "What is covered lies behind.",
+  "clue.w1": "They are parallel in the real street.",
+  "clue.w2": "Both go away from you.",
+  "clue.w3": "The gap between the rails stays the same in reality.",
+  "clue.w4": "Both head for the eye-level line.",
+  "clue.w5": "They are parallel on the ground.",
+  "clue.w6": "Both edges go away from you.",
+  "clue.w7": "The path is equally wide everywhere.",
+  "clue.w8": "They are level and parallel.",
+  "clue.w9": "The posts are equally tall in reality.",
+  "clue.w10": "Mailboxes have about one size.",
+  "clue.w11": "We know how large a bus is.",
+  "clue.w12": "Doors are about equally tall.",
+  "clue.w13": "People do not differ that much.",
+  "clue.w14": "Bikes are about alike.",
+  "clue.w15": "The near one is like a coin.",
+  "clue.w16": "All bricks are alike.",
+  "clue.w17": "Many kilometers of air lie before them.",
+  "clue.w18": "Drops in the air throw light about.",
+  "clue.w19": "Its darks look lighter through the air.",
+  "clue.w20": "The air is full of fine grains.",
+  "clue.w21": "The same black close by is much deeper.",
+  "clue.w22": "Haze lifts the darks.",
+  "clue.w23": "More air lies before the far one.",
+  "clue.w24": "Drops blur and lighten it.",
+  "clue.w25": "The tree stands in front.",
+  "clue.w26": "The hedge stands in front.",
+  "clue.w27": "The kiosk is nearer.",
+  "clue.w28": "The box stands before the table.",
+  "clue.w29": "The whole one is in front.",
+  "clue.w30": "The cyclist is between you and the post.",
+  "clue.w31": "The bakery is nearer.",
+  "clue.w32": "The arch is in front.",
+  "street.i1": "What do you change? Tap one. Then tap the check mark.",
+  "street.i1.why": "The feet rise toward the line, the heads stay at it.",
+  "street.i2": "Where is the top of the head? Tap one. Then tap the check mark.",
+  "street.i2.why": "It reaches about halfway from the feet to the line.",
+  "street.i3": "Where are their heads now? Tap one. Then tap the check mark.",
+  "street.i3.why": "Sitting, your eyes are lower than theirs. The line goes with your eyes.",
+  "street.i4": "Where are the heads of the people? Tap one. Then tap the check mark.",
+  "street.i4.why": "Your eyes are much higher than their heads.",
+  "street.i5": "Where do their level edges run? Tap one. Then tap the check mark.",
+  "street.i5.why": "Each direction has its own point.",
+  "street.i6": "What do you do with the edges of the house? Tap one. Then tap the check mark.",
+  "street.i6.why": "They have another direction than the street.",
+  "street.i7": "Where do its curbs meet? Tap one. Then tap the check mark.",
+  "street.i7.why": "The road slopes up, so its edges aim higher.",
+  "street.i8": "Where do the edges of the road meet? Tap one. Then tap the check mark.",
+  "street.i8.why": "The road slopes down. The windows are level and still aim at the line.",
+  "street.i9": "What is a better way to say it? Tap one. Then tap the check mark.",
+  "street.i9.why": "In the real street the gap stays the same.",
+  "street.i10": "What is odd? Tap one. Then tap the check mark.",
+  "street.i10.why": "Air shows on a clear day over kilometers, in fog over a few meters.",
+  "street.i11": "What would show the fog? Tap one. Then tap the check mark.",
+  "street.i11.why": "In fog the air works over a short way.",
+  "street.i12": "What is wrong? Tap one. Then tap the check mark.",
+  "street.i12.why": "With distance, gaps shrink like heights.",
+  "street.i13": "What do you compare? Tap one. Then tap the check mark.",
+  "street.i13.why": "Things beside each other shrink by the same share. A car is lower than a door.",
+  "street.i14": "What do you do? Tap one. Then tap the check mark.",
+  "street.i14.why": "No picture is worth standing by traffic. Photos taken by others from safe places are fine too.",
+  "street.i15": "What do you add? Tap one. Then tap the check mark.",
+  "street.i15.why": "Covering shows what is in front.",
+  "street.i16": "What do you change? Tap one. Then tap the check mark.",
+  "street.i16.why": "Widths along the wall shrink, too.",
+  "street.i17": "How high are your eyes? Tap one. Then tap the check mark.",
+  "street.i17.why": "At eye level a level surface looks like a line.",
+  "street.i18": "Why? Tap one. Then tap the check mark.",
+  "street.i18.why": "Clouds above the horizon are many kilometers off.",
+  "street.i19": "How far away are they? Tap one. Then tap the check mark.",
+  "street.i19.why": "Feet at one level on flat ground mean the same distance. Then one of the heights is wrong.",
+  "street.i20": "Which part goes wrong first? Tap one. Then tap the check mark.",
+  "street.i20.why": "The ramp is not level, so its edges meet somewhere else.",
+  "street.i21": "Is that a mistake? Tap one. Then tap the check mark.",
+  "street.i21.why": "The frame cuts the view. It even brings the post nearer.",
+  "street.i22": "What comes first? Tap one. Then tap the check mark.",
+  "street.i22.why": "All else hangs on this line.",
+  "street.i23": "How tall is it at 20 meters? Tap one. Then tap the check mark.",
+  "street.i23.why": "It is 2 times as far away, so it is drawn 1/2 as tall.",
+  "street.i24": "How tall is it at 40 meters? Tap one. Then tap the check mark.",
+  "street.i24.why": "It is 4 times as far away, so it is drawn 1/4 as tall.",
+  "street.i25": "How tall do you draw the far one? Tap one. Then tap the check mark.",
+  "street.i25.why": "It is 3 times as far away, so it is drawn 1/3 as tall.",
+  "street.i26": "How tall do you draw the far one? Tap one. Then tap the check mark.",
+  "street.i26.why": "It is 4 times as far away, so it is drawn 1/4 as tall.",
+  "street.i27": "How far away is the other? Tap one. Then tap the check mark.",
+  "street.i27.why": "Half as tall means twice as far.",
+  "street.i28": "How tall are the next three? Tap one. Then tap the check mark.",
+  "street.i28.why": "12 divided by 2, by 3 and by 4. The steps get smaller.",
+  "street.i29": "Where is the top of the head, about? Tap one. Then tap the check mark.",
+  "street.i29.why": "On flat ground, the eyes of people of your height are at your eye level. The top of the head is just above.",
+  "street.i30": "How tall are they in the picture, about? Tap one. Then tap the check mark.",
+  "street.i30.why": "Both heads reach the line at 9: 9 − 1 and 9 − 6."
+ }
+}

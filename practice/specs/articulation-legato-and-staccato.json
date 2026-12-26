@@ -1,0 +1,1164 @@
+{
+ "topic": "articulation-legato-and-staccato",
+ "learner": "self",
+ "understand": {
+  "terms": "school terms: articulation, legato, staccato, slur, tie, dotted note, tonguing",
+  "what": "articulation is how a note starts, how long it is kept and how it is joined to the next one",
+  "time": "staccato shortens the sound, not the time: the next note still comes when it is due",
+  "signs": "a dot over or under the head: staccato; a dot beside it: longer by half; a curve over different pitches: slur; a curve between two notes of one pitch: tie",
+  "how": "each instrument has its own way: one bow, one breath without new tonguing, one finger lifted as the next goes down, one syllable on several notes",
+  "free": "how short staccato is depends on the style, the speed, the room and the player; “half the length” is a rule of thumb for a start",
+  "indep": "short is not soft, legato is not slow",
+  "world": "other traditions name such things too: ringing and damped strokes on the tabla, glides on many string instruments"
+ },
+ "can": {
+  "hear": {
+   "claim": "recognize",
+   "does": "hears which of two notes is held longer"
+  },
+  "sign": {
+   "claim": "recognize",
+   "does": "reads dots and curves"
+  },
+  "time": {
+   "claim": "produce",
+   "does": "works out sound and silence"
+  },
+  "act": {
+   "claim": "explain",
+   "does": "judges what an action does to the joining"
+  },
+  "play": {
+   "claim": "transfer",
+   "does": "performs one line in three articulations"
+  }
+ },
+ "errors": {
+  "mixed-up": {
+   "looks": "taps the other sound",
+   "suggests": "may have mixed up the words, or not heard the difference",
+   "next": "use the games without sound instead; they train the same idea by eye"
+  },
+  "picks-longer-always": {
+   "looks": "always taps the longer sound",
+   "suggests": "may listen for one word only",
+   "next": "read the question again before you tap"
+  },
+  "picks-shorter-always": {
+   "looks": "always taps the shorter sound",
+   "suggests": "may listen for one word only",
+   "next": "read the question again before you tap"
+  },
+  "follows-the-loudness": {
+   "looks": "taps by loudness",
+   "suggests": "the two notes are not equally loud, and that is a trap",
+   "next": "ask only: when does it stop?"
+  },
+  "mixes-up-dots": {
+   "looks": "takes a dot beside the note for staccato, or the other way round",
+   "suggests": "the place of the dot decides",
+   "next": "over or under: shorter; beside: longer"
+  },
+  "mixes-up-curves": {
+   "looks": "takes a tie for a slur, or the other way round",
+   "suggests": "the curves look alike",
+   "next": "same pitch: tie; other pitches: slur"
+  },
+  "shortens-the-time-too": {
+   "looks": "lets the next note come earlier",
+   "suggests": "may think staccato is faster",
+   "next": "the beat goes on; only the sound stops"
+  },
+  "gives-the-other-part": {
+   "looks": "gives the sound for the silence, or the other way round",
+   "suggests": "the question asks for one of them",
+   "next": "sound and silence together are the written length"
+  },
+  "miscounts-the-length": {
+   "looks": "starts from another length",
+   "suggests": "may have mixed up the note values",
+   "next": "quarter note 1 beat, half note 2, eighth 1/2"
+  },
+  "takes-another-change-for-articulation": {
+   "looks": "calls louder, higher or faster a change of articulation",
+   "suggests": "several things often change together",
+   "next": "ask: is there more or less gap between the notes?"
+  },
+  "overlooks-the-joining": {
+   "looks": "does not see that the gap has changed",
+   "suggests": "the words name an action, not the result",
+   "next": "imagine the sound graph: gaps or none?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-note-is-held",
+   "can": "hear",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "soundPair",
+   "items": 8,
+   "params": {
+    "by": "length",
+    "ratio": 1.4
+   }
+  },
+  {
+   "id": "dot-or-curve",
+   "can": "sign",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "dot",
+    "groups": {
+     "s": "short and separate (staccato)",
+     "d": "longer by half (dotted note)",
+     "l": "joined to the next note (slur)",
+     "t": "one long note (tie)"
+    },
+    "items": [
+     {
+      "t": "A dot over the head of a G.",
+      "g": "s",
+      "e": {
+       "d": "mixes-up-dots",
+       "l": "mixes-up-dots",
+       "t": "mixes-up-dots"
+      }
+     },
+     {
+      "t": "A dot under each of four eighth notes.",
+      "g": "s",
+      "e": {
+       "d": "mixes-up-dots",
+       "l": "mixes-up-dots",
+       "t": "mixes-up-dots"
+      }
+     },
+     {
+      "t": "Quarter note C with a dot straight below it.",
+      "g": "s",
+      "e": {
+       "d": "mixes-up-dots",
+       "l": "mixes-up-dots",
+       "t": "mixes-up-dots"
+      }
+     },
+     {
+      "t": "Bass clef, eight notes, each with a dot above its head, away from the stem.",
+      "g": "s",
+      "e": {
+       "d": "mixes-up-dots",
+       "l": "mixes-up-dots",
+       "t": "mixes-up-dots"
+      }
+     },
+     {
+      "t": "A small dot just over a note head that sits on the middle line.",
+      "g": "s",
+      "e": {
+       "d": "mixes-up-dots",
+       "l": "mixes-up-dots",
+       "t": "mixes-up-dots"
+      }
+     },
+     {
+      "t": "The composer writes stacc. and puts dots over the first bar as a model.",
+      "g": "s",
+      "e": {
+       "d": "mixes-up-dots",
+       "l": "mixes-up-dots",
+       "t": "mixes-up-dots"
+      }
+     },
+     {
+      "t": "Choir part: over each syllable of “ha ha ha” stands a dot.",
+      "g": "s",
+      "e": {
+       "d": "mixes-up-dots",
+       "l": "mixes-up-dots",
+       "t": "mixes-up-dots"
+      }
+     },
+     {
+      "t": "A half note, and the dot is not beside it but on top.",
+      "g": "s",
+      "e": {
+       "d": "mixes-up-dots",
+       "l": "mixes-up-dots",
+       "t": "mixes-up-dots"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A chord of three notes; one dot hovers above all of them.",
+      "g": "s",
+      "e": {
+       "d": "mixes-up-dots",
+       "l": "mixes-up-dots",
+       "t": "mixes-up-dots"
+      }
+     },
+     {
+      "t": "A dot to the right of the head of a G.",
+      "g": "d",
+      "e": {
+       "s": "mixes-up-dots",
+       "l": "mixes-up-dots",
+       "t": "mixes-up-dots"
+      }
+     },
+     {
+      "t": "Half note, then a dot at its side, then a quarter note: the bar of four is full.",
+      "g": "d",
+      "e": {
+       "s": "mixes-up-dots",
+       "l": "mixes-up-dots",
+       "t": "mixes-up-dots"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A quarter note with a dot next to it, then an eighth note.",
+      "g": "d",
+      "e": {
+       "s": "mixes-up-dots",
+       "l": "mixes-up-dots",
+       "t": "mixes-up-dots"
+      }
+     },
+     {
+      "t": "The dot stands in the space right after the note head.",
+      "g": "d",
+      "e": {
+       "s": "mixes-up-dots",
+       "l": "mixes-up-dots",
+       "t": "mixes-up-dots"
+      }
+     },
+     {
+      "t": "An eighth note, a dot on its right, a sixteenth note.",
+      "g": "d",
+      "e": {
+       "s": "mixes-up-dots",
+       "l": "mixes-up-dots",
+       "t": "mixes-up-dots"
+      }
+     },
+     {
+      "t": "Three beats in one sign: a hollow note with a stem and a dot behind it.",
+      "g": "d",
+      "e": {
+       "s": "mixes-up-dots",
+       "l": "mixes-up-dots",
+       "t": "mixes-up-dots"
+      }
+     },
+     {
+      "t": "In 6/8 each main beat is written as a quarter note plus a dot beside it.",
+      "g": "d",
+      "e": {
+       "s": "mixes-up-dots",
+       "l": "mixes-up-dots",
+       "t": "mixes-up-dots"
+      }
+     },
+     {
+      "t": "A rest with a dot after it.",
+      "g": "d",
+      "e": {
+       "s": "mixes-up-dots",
+       "l": "mixes-up-dots",
+       "t": "mixes-up-dots"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A whole note, dot at its right side: six beats.",
+      "g": "d",
+      "e": {
+       "s": "mixes-up-dots",
+       "l": "mixes-up-dots",
+       "t": "mixes-up-dots"
+      }
+     },
+     {
+      "t": "A curve over C D E F.",
+      "g": "l",
+      "e": {
+       "s": "mixes-up-curves",
+       "d": "mixes-up-curves",
+       "t": "mixes-up-curves"
+      }
+     },
+     {
+      "t": "One long curve covers two bars of running notes.",
+      "g": "l",
+      "e": {
+       "s": "mixes-up-curves",
+       "d": "mixes-up-curves",
+       "t": "mixes-up-curves"
+      }
+     },
+     {
+      "t": "Violin: D, F and A under a single curve, to be played in one bow.",
+      "g": "l",
+      "e": {
+       "s": "mixes-up-curves",
+       "d": "mixes-up-curves",
+       "t": "mixes-up-curves"
+      }
+     },
+     {
+      "t": "A curve starts at E and ends at the G right after it.",
+      "g": "l",
+      "e": {
+       "s": "mixes-up-curves",
+       "d": "mixes-up-curves",
+       "t": "mixes-up-curves"
+      }
+     },
+     {
+      "t": "Singer: the syllable “lo” has five different notes, with a curve below them.",
+      "g": "l",
+      "e": {
+       "s": "mixes-up-curves",
+       "d": "mixes-up-curves",
+       "t": "mixes-up-curves"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Flute: only the first of six rising notes is tongued; a curve shows it.",
+      "g": "l",
+      "e": {
+       "s": "mixes-up-curves",
+       "d": "mixes-up-curves",
+       "t": "mixes-up-curves"
+      }
+     },
+     {
+      "t": "From the high A down to the low A a curve hangs over eight heads.",
+      "g": "l",
+      "e": {
+       "s": "mixes-up-curves",
+       "d": "mixes-up-curves",
+       "t": "mixes-up-curves"
+      }
+     },
+     {
+      "t": "Clarinet: a curve reaches from the last note of bar 3, a B, to the first of bar 4, a C.",
+      "g": "l",
+      "e": {
+       "s": "mixes-up-curves",
+       "d": "mixes-up-curves",
+       "t": "mixes-up-curves"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Two notes, F and F♯, with a curve between them.",
+      "g": "l",
+      "e": {
+       "s": "mixes-up-curves",
+       "d": "mixes-up-curves",
+       "t": "mixes-up-curves"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A curve links a G to the next G.",
+      "g": "t",
+      "e": {
+       "s": "mixes-up-curves",
+       "d": "mixes-up-curves",
+       "l": "mixes-up-curves"
+      }
+     },
+     {
+      "t": "A half note C at the end of the bar and a quarter note C in the next; a curve crosses the bar line.",
+      "g": "t",
+      "e": {
+       "s": "mixes-up-curves",
+       "d": "mixes-up-curves",
+       "l": "mixes-up-curves"
+      }
+     },
+     {
+      "t": "Quarter note and eighth note, both on E, side by side, a curve from head to head.",
+      "g": "t",
+      "e": {
+       "s": "mixes-up-curves",
+       "d": "mixes-up-curves",
+       "l": "mixes-up-curves"
+      }
+     },
+     {
+      "t": "Three bars of the same low D, each linked to the next by a curve.",
+      "g": "t",
+      "e": {
+       "s": "mixes-up-curves",
+       "d": "mixes-up-curves",
+       "l": "mixes-up-curves"
+      }
+     },
+     {
+      "t": "The pianist strikes B once and holds it for 5 beats: 4 + 1, with a curve.",
+      "g": "t",
+      "e": {
+       "s": "mixes-up-curves",
+       "d": "mixes-up-curves",
+       "l": "mixes-up-curves"
+      }
+     },
+     {
+      "t": "A curve joins two heads on the same line, with nothing between them.",
+      "g": "t",
+      "e": {
+       "s": "mixes-up-curves",
+       "d": "mixes-up-curves",
+       "l": "mixes-up-curves"
+      }
+     },
+     {
+      "t": "All three notes of a chord return in the next bar, and small curves lead from each to itself.",
+      "g": "t",
+      "e": {
+       "s": "mixes-up-curves",
+       "d": "mixes-up-curves",
+       "l": "mixes-up-curves"
+      }
+     },
+     {
+      "t": "“Hold it over”: A in bar 7, curve, A in bar 8.",
+      "g": "t",
+      "e": {
+       "s": "mixes-up-curves",
+       "d": "mixes-up-curves",
+       "l": "mixes-up-curves"
+      }
+     },
+     {
+      "t": "Two eighth notes on F with a curve, in the middle of the bar, to show where beat 3 falls.",
+      "g": "t",
+      "e": {
+       "s": "mixes-up-curves",
+       "d": "mixes-up-curves",
+       "l": "mixes-up-curves"
+      },
+      "w": "w7"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sound-and-silence",
+   "can": "time",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "len",
+    "items": [
+     {
+      "id": "i1",
+      "a": "1/2 second",
+      "no": {
+       "1 second": "gives-the-other-part",
+       "3/4 second": "miscounts-the-length"
+      },
+      "show": "Beat: 60 a minute. A quarter note (quarter note = 1 beat), played staccato; take half of the length as sound."
+     },
+     {
+      "id": "i2",
+      "a": "2 seconds",
+      "no": {
+       "1 second": "shortens-the-time-too",
+       "1/2 second": "miscounts-the-length"
+      },
+      "show": "At 60 beats a minute a drummer lets a half note ring for half of its time and then damps it."
+     },
+     {
+      "id": "i3",
+      "a": "1/2 second",
+      "no": {
+       "1 second": "gives-the-other-part",
+       "1 1/2 seconds": "miscounts-the-length"
+      },
+      "show": "A recorder shows a half note at 120 beats a minute. The player holds it for half of its value."
+     },
+     {
+      "id": "i4",
+      "a": "1 second",
+      "no": {
+       "2 seconds": "gives-the-other-part",
+       "1/2 second": "miscounts-the-length"
+      },
+      "show": "Piano, 30 beats a minute: a quarter note, released at its half."
+     },
+     {
+      "id": "i5",
+      "a": "4 seconds",
+      "no": {
+       "2 seconds": "shortens-the-time-too",
+       "1 second": "miscounts-the-length"
+      },
+      "show": "Beat: 60 a minute. A whole note (quarter note = 1 beat), played staccato; take half of the length as sound."
+     },
+     {
+      "id": "i6",
+      "a": "1 second",
+      "no": {
+       "2 seconds": "gives-the-other-part",
+       "3 seconds": "miscounts-the-length"
+      },
+      "show": "At 120 beats a minute a drummer lets a whole note ring for half of its time and then damps it."
+     },
+     {
+      "id": "i7",
+      "a": "1 1/2 seconds",
+      "no": {
+       "3 seconds": "gives-the-other-part",
+       "2 seconds": "miscounts-the-length"
+      },
+      "show": "A recorder shows a dotted half note at 60 beats a minute. The player holds it for half of its value."
+     },
+     {
+      "id": "i8",
+      "a": "1/2 second",
+      "no": {
+       "1/4 second": "shortens-the-time-too",
+       "1/8 second": "miscounts-the-length"
+      },
+      "show": "Piano, 120 beats a minute: a quarter note, released at its half."
+     },
+     {
+      "id": "i9",
+      "a": "1 1/2 seconds",
+      "no": {
+       "3 seconds": "gives-the-other-part",
+       "4 1/2 seconds": "miscounts-the-length"
+      },
+      "show": "Beat: 80 a minute. A whole note (quarter note = 1 beat), played staccato; take half of the length as sound."
+     },
+     {
+      "id": "i10",
+      "a": "3/4 second",
+      "no": {
+       "1 1/2 seconds": "gives-the-other-part",
+       "3/8 second": "miscounts-the-length"
+      },
+      "show": "At 120 beats a minute a drummer lets a dotted half note ring for half of its time and then damps it."
+     },
+     {
+      "id": "i11",
+      "a": "2 seconds",
+      "no": {
+       "1 second": "shortens-the-time-too",
+       "4 seconds": "miscounts-the-length"
+      },
+      "show": "A recorder shows a dotted half note at 90 beats a minute. The player holds it for half of its value."
+     },
+     {
+      "id": "i12",
+      "a": "1 1/2 seconds",
+      "no": {
+       "3 seconds": "gives-the-other-part",
+       "4 1/2 seconds": "miscounts-the-length"
+      },
+      "show": "Piano, 40 beats a minute: a half note, released at its half."
+     },
+     {
+      "id": "i13",
+      "a": "8 seconds",
+      "no": {
+       "4 seconds": "shortens-the-time-too",
+       "6 seconds": "shortens-the-time-too"
+      },
+      "show": "A line of 8 quarter notes at 60 beats a minute, first legato, then staccato."
+     },
+     {
+      "id": "i14",
+      "a": "8 seconds",
+      "no": {
+       "4 seconds": "shortens-the-time-too",
+       "16 seconds": "miscounts-the-length"
+      },
+      "show": "16 quarter notes, 120 beats a minute. Version 1 joins them, version 2 cuts each in half."
+     },
+     {
+      "id": "i15",
+      "a": "12 seconds",
+      "no": {
+       "6 seconds": "shortens-the-time-too",
+       "9 seconds": "shortens-the-time-too"
+      },
+      "show": "A line of 12 quarter notes at 60 beats a minute, first legato, then staccato."
+     },
+     {
+      "id": "i16",
+      "a": "4 seconds",
+      "no": {
+       "2 seconds": "shortens-the-time-too",
+       "8 seconds": "miscounts-the-length"
+      },
+      "show": "8 quarter notes, 120 beats a minute. Version 1 joins them, version 2 cuts each in half."
+     },
+     {
+      "id": "i17",
+      "a": "10 seconds",
+      "no": {
+       "5 seconds": "shortens-the-time-too",
+       "7 1/2 seconds": "shortens-the-time-too"
+      },
+      "show": "A line of 20 quarter notes at 120 beats a minute, first legato, then staccato."
+     },
+     {
+      "id": "i18",
+      "a": "6 seconds",
+      "no": {
+       "3 seconds": "shortens-the-time-too",
+       "12 seconds": "miscounts-the-length"
+      },
+      "show": "6 quarter notes, 60 beats a minute. Version 1 joins them, version 2 cuts each in half."
+     },
+     {
+      "id": "i19",
+      "a": "3",
+      "no": {
+       "2": "mixes-up-curves",
+       "1": "mixes-up-curves"
+      },
+      "show": "Two notes on one pitch are tied: a half note and a quarter note."
+     },
+     {
+      "id": "i20",
+      "a": "6",
+      "no": {
+       "4": "mixes-up-curves",
+       "7": "miscounts-the-length"
+      },
+      "show": "A bar line lies between a whole note and a half note, both on G, and a curve ties them."
+     },
+     {
+      "id": "i21",
+      "a": "4",
+      "no": {
+       "3": "mixes-up-curves",
+       "1": "mixes-up-curves"
+      },
+      "show": "Two notes on one pitch are tied: a dotted half note and a quarter note."
+     },
+     {
+      "id": "i22",
+      "a": "5",
+      "no": {
+       "4": "mixes-up-curves",
+       "6": "miscounts-the-length"
+      },
+      "show": "A bar line lies between a whole note and a quarter note, both on G, and a curve ties them."
+     },
+     {
+      "id": "i23",
+      "a": "5",
+      "no": {
+       "3": "mixes-up-curves",
+       "2": "mixes-up-curves"
+      },
+      "show": "Two notes on one pitch are tied: a dotted half note and a half note."
+     },
+     {
+      "id": "i24",
+      "a": "2",
+      "no": {
+       "1": "mixes-up-curves",
+       "3": "miscounts-the-length"
+      },
+      "show": "A bar line lies between a quarter note and a quarter note, both on G, and a curve ties them."
+     },
+     {
+      "id": "i25",
+      "a": "yes, but without a gap",
+      "no": {
+       "no, the C is held on": "mixes-up-curves",
+       "yes, after a clear stop": "overlooks-the-joining"
+      },
+      "show": "Notes C C G G, a curve from the second C to the first G."
+     },
+     {
+      "id": "i26",
+      "a": "no, the first one is held",
+      "no": {
+       "yes, but without a gap": "mixes-up-curves",
+       "yes, after a clear stop": "overlooks-the-joining"
+      },
+      "show": "Notes C C G G, a curve from the first C to the second C."
+     },
+     {
+      "id": "i27",
+      "a": "she filled the gaps too early",
+      "no": {
+       "she cut the notes too short": "shortens-the-time-too",
+       "she played too softly": "overlooks-the-joining"
+      },
+      "show": "Mai plays staccato, and the band runs ahead with her."
+     },
+     {
+      "id": "i28",
+      "a": "the notes get shorter, the piece does not",
+      "no": {
+       "right, by about half": "shortens-the-time-too",
+       "only in a piece with fast notes": "overlooks-the-joining"
+      },
+      "show": "“Staccato takes less time, so the piece gets shorter,” says Ivo."
+     },
+     {
+      "id": "i29",
+      "a": "fast and joined",
+      "no": {
+       "slowly and joined": "shortens-the-time-too",
+       "fast and cut apart": "overlooks-the-joining"
+      },
+      "show": "A quick run is marked with one long slur."
+     },
+     {
+      "id": "i30",
+      "a": "very loud and short",
+      "no": {
+       "very soft and short": "takes-another-change-for-articulation",
+       "very loud and joined": "overlooks-the-joining"
+      },
+      "show": "ff and a dot over each note."
+     }
+    ]
+   }
+  },
+  {
+   "id": "joined-or-cut",
+   "can": "act",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "act",
+    "groups": {
+     "c": "they get more separate",
+     "j": "they get more joined",
+     "n": "the joining stays the same"
+    },
+    "items": [
+     {
+      "t": "The violinist lifts the bow after every note.",
+      "g": "c",
+      "e": {
+       "j": "overlooks-the-joining",
+       "n": "overlooks-the-joining"
+      }
+     },
+     {
+      "t": "A guitarist lays the palm on the strings right after each stroke.",
+      "g": "c",
+      "e": {
+       "j": "overlooks-the-joining",
+       "n": "overlooks-the-joining"
+      }
+     },
+     {
+      "t": "The trumpeter says “t” silently at the start of each note, not only the first.",
+      "g": "c",
+      "e": {
+       "j": "overlooks-the-joining",
+       "n": "overlooks-the-joining"
+      }
+     },
+     {
+      "t": "The pianist lets go of each key before pressing the next.",
+      "g": "c",
+      "e": {
+       "j": "overlooks-the-joining",
+       "n": "overlooks-the-joining"
+      }
+     },
+     {
+      "t": "A singer puts a tiny stop between “ha” and “ha”.",
+      "g": "c",
+      "e": {
+       "j": "overlooks-the-joining",
+       "n": "overlooks-the-joining"
+      }
+     },
+     {
+      "t": "The tabla player presses the skin after the stroke where it rang before.",
+      "g": "c",
+      "e": {
+       "j": "overlooks-the-joining",
+       "n": "overlooks-the-joining"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The organist, who has no way to let notes fade, raises every finger early.",
+      "g": "c",
+      "e": {
+       "j": "overlooks-the-joining",
+       "n": "overlooks-the-joining"
+      }
+     },
+     {
+      "t": "A bell ringer catches each bell with the glove as soon as it has sounded.",
+      "g": "c",
+      "e": {
+       "j": "overlooks-the-joining",
+       "n": "overlooks-the-joining"
+      }
+     },
+     {
+      "t": "On the drum pad you shorten each sample to a third and keep the beat.",
+      "g": "c",
+      "e": {
+       "j": "overlooks-the-joining",
+       "n": "overlooks-the-joining"
+      }
+     },
+     {
+      "t": "The harpist places the flat hand on the strings after each chord.",
+      "g": "c",
+      "e": {
+       "j": "overlooks-the-joining",
+       "n": "overlooks-the-joining"
+      }
+     },
+     {
+      "t": "Six notes now go into one bow; before there were six bows.",
+      "g": "j",
+      "e": {
+       "c": "overlooks-the-joining",
+       "n": "overlooks-the-joining"
+      }
+     },
+     {
+      "t": "The flutist tongues only the first note of the group.",
+      "g": "j",
+      "e": {
+       "c": "overlooks-the-joining",
+       "n": "overlooks-the-joining"
+      }
+     },
+     {
+      "t": "The pianist holds each key until the next one is down.",
+      "g": "j",
+      "e": {
+       "c": "overlooks-the-joining",
+       "n": "overlooks-the-joining"
+      }
+     },
+     {
+      "t": "The singer draws one syllable over four notes without a new breath.",
+      "g": "j",
+      "e": {
+       "c": "overlooks-the-joining",
+       "n": "overlooks-the-joining"
+      }
+     },
+     {
+      "t": "A guitarist plucks once and lets the left hand hammer the next two notes.",
+      "g": "j",
+      "e": {
+       "c": "overlooks-the-joining",
+       "n": "overlooks-the-joining"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The pianist holds down the right pedal through the whole bar.",
+      "g": "j",
+      "e": {
+       "c": "overlooks-the-joining",
+       "n": "overlooks-the-joining"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "On the screen of the music program you drag each block until it touches its neighbor.",
+      "g": "j",
+      "e": {
+       "c": "overlooks-the-joining",
+       "n": "overlooks-the-joining"
+      }
+     },
+     {
+      "t": "A sitar player pulls the string sideways and glides from one note into the other.",
+      "g": "j",
+      "e": {
+       "c": "overlooks-the-joining",
+       "n": "overlooks-the-joining"
+      }
+     },
+     {
+      "t": "The clarinet player stops taking a breath in the middle of the line.",
+      "g": "j",
+      "e": {
+       "c": "overlooks-the-joining",
+       "n": "overlooks-the-joining"
+      }
+     },
+     {
+      "t": "The choir runs its “n” and “m” into the next vowel.",
+      "g": "j",
+      "e": {
+       "c": "overlooks-the-joining",
+       "n": "overlooks-the-joining"
+      }
+     },
+     {
+      "t": "All notes are played an octave lower, held just as long.",
+      "g": "n",
+      "e": {
+       "c": "takes-another-change-for-articulation",
+       "j": "takes-another-change-for-articulation"
+      }
+     },
+     {
+      "t": "The conductor asks for forte; the length of the notes is left alone.",
+      "g": "n",
+      "e": {
+       "c": "takes-another-change-for-articulation",
+       "j": "takes-another-change-for-articulation"
+      }
+     },
+     {
+      "t": "The metronome goes from 80 to 92, and each note fills its beat as before.",
+      "g": "n",
+      "e": {
+       "c": "takes-another-change-for-articulation",
+       "j": "takes-another-change-for-articulation"
+      }
+     },
+     {
+      "t": "A mute goes into the trumpet; everything else is as it was.",
+      "g": "n",
+      "e": {
+       "c": "takes-another-change-for-articulation",
+       "j": "takes-another-change-for-articulation"
+      }
+     },
+     {
+      "t": "The singer turns to the other side of the hall.",
+      "g": "n",
+      "e": {
+       "c": "takes-another-change-for-articulation",
+       "j": "takes-another-change-for-articulation"
+      }
+     },
+     {
+      "t": "The violin is replaced by a viola, with the same bowing.",
+      "g": "n",
+      "e": {
+       "c": "takes-another-change-for-articulation",
+       "j": "takes-another-change-for-articulation"
+      }
+     },
+     {
+      "t": "The key changes from G to A; the slurs stay where they are.",
+      "g": "n",
+      "e": {
+       "c": "takes-another-change-for-articulation",
+       "j": "takes-another-change-for-articulation"
+      }
+     },
+     {
+      "t": "You add a second flute that plays exactly what the first one plays.",
+      "g": "n",
+      "e": {
+       "c": "takes-another-change-for-articulation",
+       "j": "takes-another-change-for-articulation"
+      }
+     },
+     {
+      "t": "The drummer hits harder and lets each stroke ring exactly as long as before.",
+      "g": "n",
+      "e": {
+       "c": "takes-another-change-for-articulation",
+       "j": "takes-another-change-for-articulation"
+      }
+     },
+     {
+      "t": "The pianist reads from a tablet and no longer from paper.",
+      "g": "n",
+      "e": {
+       "c": "takes-another-change-for-articulation",
+       "j": "takes-another-change-for-articulation"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-line-three-ways",
+   "can": "play",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "ma – me – mi – mo – mu",
+      "m": "five notes going up",
+      "b": "the letters have no hard start"
+     },
+     {
+      "l": "tap your fingers 1 – 2 – 3 – 4 – 5 on the table",
+      "m": "five finger taps in a row",
+      "b": "let each finger stay down until the next one lands, or lift it at once"
+     },
+     {
+      "l": "la – la – la – la – la",
+      "m": "five notes on one height",
+      "b": "only the tongue separates them"
+     },
+     {
+      "l": "draw five waves on paper, one after another",
+      "m": "five strokes of a pencil",
+      "b": "keep the pencil on the paper, or lift it"
+     }
+    ]
+   },
+   "materials": "voice, fingers or a pencil; paper; a clock with a second hand, or a steady foot",
+   "setup": "your line: {l}\nIt has {m}.",
+   "ask": "keep a steady foot: one step for each part | version 1, legato: no gap at all; note: {b} | version 2, staccato: each part as short as you can, and the next one still waits for the foot | version 3: loud and staccato, then soft and staccato, then loud and legato | draw the three versions as bars: long blocks that touch, short blocks with gaps | a partner, or your own film, checks two things: did the foot stay steady, and did only the asked thing change? | write one sentence each: which version would fit a lullaby, a sneaking thief, a parade, in your view?",
+   "watch": [
+    {
+     "see": "the staccato line speeds up",
+     "means": "the gaps are being eaten",
+     "next": "say “rest” silently in each gap"
+    },
+    {
+     "see": "staccato turns soft by itself",
+     "means": "short and soft are two things",
+     "next": "do it again, short and strong"
+    },
+    {
+     "see": "the legato line gets slower",
+     "means": "joined does not mean slow",
+     "next": "ask the foot, not the voice"
+    },
+    {
+     "see": "your three pictures look the same",
+     "means": "a gap must be seen as white paper",
+     "next": "leave half of each box empty for staccato"
+    }
+   ],
+   "safety": "light taps, no strain in the throat: stop if it scratches; sing, do not shout; nothing loud close to an ear; music at a volume you can talk over; headphones low, or none"
+  }
+ ],
+ "left_out": {
+  "accents, tenuto and portato": "dynamics and expression marks covers the marks",
+  "how short is right": "depends on style and room; not scored"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Staccato",
+  "https://en.wikipedia.org/wiki/Legato",
+  "https://en.wikipedia.org/wiki/Slur_(music)",
+  "https://en.wikipedia.org/wiki/Tie_(music)",
+  "https://en.wikipedia.org/wiki/Tabla"
+ ],
+ "lines": {
+  "dot": "what does the sign ask for?",
+  "dot.s": "a dot over or under the head cuts the note short",
+  "dot.d": "a dot beside the head adds half of its length",
+  "dot.l": "a curve over notes of different pitch joins them",
+  "dot.t": "a curve between two notes of one pitch adds their lengths",
+  "dot.w1": "the place decides, not the kind of note",
+  "dot.w2": "3 beats and 1 beat",
+  "dot.w3": "rests can be dotted too: the silence is longer by half",
+  "dot.w4": "one syllable on many notes is sung without a break",
+  "dot.w5": "it crosses the bar line, but the pitches differ",
+  "dot.w6": "a half step apart is still two pitches",
+  "dot.w7": "written as two so that one can see the beat",
+  "len.i1": "how long is the silence after it?",
+  "len.i1.why": "the quarter note has 1 second; half sounds, half is silent",
+  "len.i2": "how long after its start does the next note come?",
+  "len.i2.why": "the note is cut short, but it keeps its place: 2 seconds go by",
+  "len.i3": "how long does it sound?",
+  "len.i3.why": "written length 1 second; half of it sounds",
+  "len.i4": "how long is the silence after it?",
+  "len.i4.why": "the quarter note has 2 seconds; half sounds, half is silent",
+  "len.i5": "how long after its start does the next note come?",
+  "len.i5.why": "the note is cut short, but it keeps its place: 4 seconds go by",
+  "len.i6": "how long does it sound?",
+  "len.i6.why": "written length 2 seconds; half of it sounds",
+  "len.i7": "how long is the silence after it?",
+  "len.i7.why": "the dotted half note has 3 seconds; half sounds, half is silent",
+  "len.i8": "how long after its start does the next note come?",
+  "len.i8.why": "the note is cut short, but it keeps its place: 1/2 second go by",
+  "len.i9": "how long does it sound?",
+  "len.i9.why": "written length 3 seconds; half of it sounds",
+  "len.i10": "how long is the silence after it?",
+  "len.i10.why": "the dotted half note has 1 1/2 seconds; half sounds, half is silent",
+  "len.i11": "how long after its start does the next note come?",
+  "len.i11.why": "the note is cut short, but it keeps its place: 2 seconds go by",
+  "len.i12": "how long does it sound?",
+  "len.i12.why": "written length 3 seconds; half of it sounds",
+  "len.i13": "how long does the staccato line take, last gap included?",
+  "len.i13.why": "the beat is the same: 8 beats at 60 a minute are 8 seconds",
+  "len.i14": "how long does the staccato line take, last gap included?",
+  "len.i14.why": "the beat is the same: 16 beats at 120 a minute are 8 seconds",
+  "len.i15": "how long does the staccato line take, last gap included?",
+  "len.i15.why": "the beat is the same: 12 beats at 60 a minute are 12 seconds",
+  "len.i16": "how long does the staccato line take, last gap included?",
+  "len.i16.why": "the beat is the same: 8 beats at 120 a minute are 4 seconds",
+  "len.i17": "how long does the staccato line take, last gap included?",
+  "len.i17.why": "the beat is the same: 20 beats at 120 a minute are 10 seconds",
+  "len.i18": "how long does the staccato line take, last gap included?",
+  "len.i18.why": "the beat is the same: 6 beats at 60 a minute are 6 seconds",
+  "len.i19": "for how many beats does the note sound?",
+  "len.i19.why": "a tie adds: 2 + 1 = 3; it is not struck again",
+  "len.i20": "for how many beats does the note sound?",
+  "len.i20.why": "a tie adds: 4 + 2 = 6; it is not struck again",
+  "len.i21": "for how many beats does the note sound?",
+  "len.i21.why": "a tie adds: 3 + 1 = 4; it is not struck again",
+  "len.i22": "for how many beats does the note sound?",
+  "len.i22.why": "a tie adds: 4 + 1 = 5; it is not struck again",
+  "len.i23": "for how many beats does the note sound?",
+  "len.i23.why": "a tie adds: 3 + 2 = 5; it is not struck again",
+  "len.i24": "for how many beats does the note sound?",
+  "len.i24.why": "a tie adds: 1 + 1 = 2; it is not struck again",
+  "len.i25": "is the G played anew?",
+  "len.i25.why": "other pitch, so it is a slur",
+  "len.i26": "is the second C played anew?",
+  "len.i26.why": "same pitch, so it is a tie",
+  "len.i27": "what has gone wrong?",
+  "len.i27.why": "the gap belongs to the note; the next one must wait for its beat",
+  "len.i28": "what do you answer?",
+  "len.i28.why": "sound plus silence still fill the written length",
+  "len.i29": "how is it played?",
+  "len.i29.why": "a slur says nothing about speed",
+  "len.i30": "how is it played?",
+  "len.i30.why": "two signs, two questions: how loud, how short",
+  "act": "a player changes one thing: what happens between the notes?",
+  "act.c": "there is more silence, or a new start, between the notes",
+  "act.j": "there is less silence between the notes",
+  "act.n": "something else changes: loudness, height, speed or color",
+  "act.w1": "a damped stroke is short, a ringing one runs on",
+  "act.w2": "one stroke of the right hand, three notes in a line",
+  "act.w3": "the strings go on sounding after the keys come up"
+ }
+}

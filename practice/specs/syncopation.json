@@ -1,0 +1,850 @@
+{
+ "topic": "syncopation",
+ "learner": "self",
+ "understand": {
+  "terms": "school terms: beat, off-beat (the “&” between two beats), accent, syncopation, backbeat",
+  "what": "syncopation: the stress falls where the pattern of beats does not lead you to expect it: between the beats, on a weak beat, or across a strong beat that stays silent",
+  "need": "there must be a steady pulse, played or felt; without it nothing can be off it",
+  "notsame": "fast, loud, crowded or hard is not the same as syncopated",
+  "where": "ragtime, funk, reggae, son and rumba in Cuba, West and Central African drumming, Bach and Handel: many musics use it, and in many of them it is the normal case",
+  "back": "the backbeat, 2 and 4, is called a kind of syncopation in many books, but in rock it is what everybody expects; books differ, so it is not scored",
+  "study": "in one study with funk drum patterns, a middle amount of syncopation made most listeners want to move; too little or too much did so less"
+ },
+ "can": {
+  "spot": {
+   "claim": "recognize",
+   "does": "finds the syncopated hit in a written bar"
+  },
+  "tell": {
+   "claim": "explain",
+   "does": "decides from a description whether it is syncopated"
+  },
+  "do": {
+   "claim": "transfer",
+   "does": "shifts one hit of a pattern and performs both"
+  }
+ },
+ "errors": {
+  "takes-any-off-beat-hit": {
+   "looks": "picks an off-beat hit that leads straight to a beat",
+   "suggests": "the next beat is struck too, so nothing is held back",
+   "next": "look at the number after it: is it silent?"
+  },
+  "picks-a-hit-on-the-beat": {
+   "looks": "picks a hit on a number",
+   "suggests": "may listen for the loudest or the last hit",
+   "next": "numbers are the beats; look at the & signs"
+  },
+  "counts-the-beats-too": {
+   "looks": "counts all hits",
+   "suggests": "the question asks only for the ones between the beats",
+   "next": "cross out every hit on a number, then count"
+  },
+  "counts-the-silences": {
+   "looks": "counts the empty places",
+   "suggests": "may have read ○ as a hit",
+   "next": "● is a hit, ○ is silence"
+  },
+  "counts-the-other-kind": {
+   "looks": "counts the hits on the beat",
+   "suggests": "may have mixed up number and &",
+   "next": "the & lies between two numbers"
+  },
+  "one-off": {
+   "looks": "is one hit off",
+   "suggests": "may have skipped a sign",
+   "next": "put a finger on each sign"
+  },
+  "takes-fast-or-full-for-syncopated": {
+   "looks": "calls it syncopated because it is fast, loud or crowded",
+   "suggests": "may be going by excitement",
+   "next": "tap the beat: do the stresses land with your tap?"
+  },
+  "misses-the-shift": {
+   "looks": "overlooks a stress off the beat",
+   "suggests": "may hear only that it is regular",
+   "next": "say the count aloud and mark the stressed place"
+  },
+  "says-more-than-it-can-know": {
+   "looks": "decides without knowing where the stress falls",
+   "suggests": "the name of a style or a speed does not tell",
+   "next": "ask: which place in the bar is stressed?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "find-the-shifted-hit",
+   "can": "spot",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "spot",
+    "items": [
+     {
+      "id": "i1",
+      "a": "the & of 3",
+      "no": {
+       "the & of 1": "takes-any-off-beat-hit",
+       "the & of 4": "takes-any-off-beat-hit"
+      },
+      "show": "● is a hit, ○ is silence. The bar repeats.\n1● &● 2● &○ 3○ &● 4○ &●"
+     },
+     {
+      "id": "i2",
+      "a": "the & of 1",
+      "no": {
+       "the & of 3": "takes-any-off-beat-hit",
+       "4": "picks-a-hit-on-the-beat"
+      },
+      "show": "A drum app shows this bar in a loop (● = hit).\n1● &● 2○ &○ 3● &● 4● &○"
+     },
+     {
+      "id": "i3",
+      "a": "the & of 1",
+      "no": {
+       "the & of 2": "takes-any-off-beat-hit",
+       "1": "picks-a-hit-on-the-beat"
+      },
+      "show": "A light flashes at each ●. The bar goes round and round.\n1● &● 2○ &● 3● &○ 4● &○"
+     },
+     {
+      "id": "i4",
+      "a": "the & of 3",
+      "no": {
+       "the & of 2": "takes-any-off-beat-hit",
+       "the & of 4": "takes-any-off-beat-hit"
+      },
+      "show": "You write down a clapping game, bar by bar the same (● = clap).\n1● &○ 2○ &● 3● &● 4○ &●"
+     },
+     {
+      "id": "i5",
+      "a": "the & of 1",
+      "no": {
+       "the & of 4": "takes-any-off-beat-hit",
+       "4": "picks-a-hit-on-the-beat"
+      },
+      "show": "The bass line of a loop; ● is where a note starts.\n1● &● 2○ &○ 3○ &○ 4● &●"
+     },
+     {
+      "id": "i6",
+      "a": "the & of 3",
+      "no": {
+       "the & of 2": "takes-any-off-beat-hit",
+       "3": "picks-a-hit-on-the-beat"
+      },
+      "show": "A dancer stamps at each ● and starts over after the last sign.\n1○ &○ 2○ &● 3● &● 4○ &○"
+     },
+     {
+      "id": "i7",
+      "a": "the & of 4",
+      "no": {
+       "the & of 2": "takes-any-off-beat-hit",
+       "the & of 3": "takes-any-off-beat-hit"
+      },
+      "show": "A producer’s grid, one bar, repeated. Filled circles sound.\n1○ &○ 2○ &● 3● &● 4● &●"
+     },
+     {
+      "id": "i8",
+      "a": "the & of 3",
+      "no": {
+       "the & of 1": "takes-any-off-beat-hit",
+       "2": "picks-a-hit-on-the-beat"
+      },
+      "show": "You feel these taps on your shoulder, again and again (● = tap).\n1○ &● 2● &○ 3○ &● 4○ &○"
+     },
+     {
+      "id": "i9",
+      "a": "the & of 1",
+      "no": {
+       "the & of 2": "takes-any-off-beat-hit",
+       "the & of 3": "takes-any-off-beat-hit"
+      },
+      "show": "● is a hit, ○ is silence. The bar repeats.\n1○ &● 2○ &● 3● &● 4● &○"
+     },
+     {
+      "id": "i10",
+      "a": "the & of 1",
+      "no": {
+       "the & of 2": "takes-any-off-beat-hit",
+       "3": "picks-a-hit-on-the-beat"
+      },
+      "show": "A drum app shows this bar in a loop (● = hit).\n1○ &● 2○ &● 3● &○ 4○ &○"
+     },
+     {
+      "id": "i11",
+      "a": "the & of 4",
+      "no": {
+       "the & of 1": "takes-any-off-beat-hit",
+       "the & of 3": "takes-any-off-beat-hit"
+      },
+      "show": "A light flashes at each ●. The bar goes round and round.\n1○ &● 2● &○ 3○ &● 4● &●"
+     },
+     {
+      "id": "i12",
+      "a": "the & of 3",
+      "no": {
+       "the & of 4": "takes-any-off-beat-hit",
+       "1": "picks-a-hit-on-the-beat"
+      },
+      "show": "You write down a clapping game, bar by bar the same (● = clap).\n1● &○ 2● &○ 3○ &● 4○ &●"
+     },
+     {
+      "id": "i13",
+      "a": "the & of 1",
+      "no": {
+       "the & of 3": "takes-any-off-beat-hit",
+       "the & of 4": "takes-any-off-beat-hit"
+      },
+      "show": "The bass line of a loop; ● is where a note starts.\n1● &● 2○ &○ 3○ &● 4● &●"
+     },
+     {
+      "id": "i14",
+      "a": "the & of 1",
+      "no": {
+       "the & of 2": "takes-any-off-beat-hit",
+       "4": "picks-a-hit-on-the-beat"
+      },
+      "show": "A dancer stamps at each ● and starts over after the last sign.\n1○ &● 2○ &● 3● &○ 4● &○"
+     },
+     {
+      "id": "i15",
+      "a": "the & of 1",
+      "no": {
+       "the & of 3": "takes-any-off-beat-hit",
+       "4": "picks-a-hit-on-the-beat"
+      },
+      "show": "A producer’s grid, one bar, repeated. Filled circles sound.\n1● &● 2○ &○ 3○ &● 4● &○"
+     },
+     {
+      "id": "i16",
+      "a": "the & of 2",
+      "no": {
+       "the & of 3": "takes-any-off-beat-hit",
+       "1": "picks-a-hit-on-the-beat"
+      },
+      "show": "You feel these taps on your shoulder, again and again (● = tap).\n1● &○ 2○ &● 3○ &● 4● &○"
+     },
+     {
+      "id": "i17",
+      "a": "3",
+      "no": {
+       "6": "counts-the-beats-too",
+       "4": "one-off"
+      },
+      "show": "● is a hit, ○ is silence. The bar repeats.\n1● &● 2○ &○ 3● &● 4● &●"
+     },
+     {
+      "id": "i18",
+      "a": "3",
+      "no": {
+       "6": "counts-the-beats-too",
+       "2": "counts-the-silences"
+      },
+      "show": "A drum app shows this bar in a loop (● = hit).\n1● &● 2● &● 3○ &○ 4● &●"
+     },
+     {
+      "id": "i19",
+      "a": "1",
+      "no": {
+       "3": "counts-the-beats-too",
+       "2": "counts-the-other-kind"
+      },
+      "show": "A light flashes at each ●. The bar goes round and round.\n1○ &○ 2○ &○ 3● &○ 4● &●"
+     },
+     {
+      "id": "i20",
+      "a": "1",
+      "no": {
+       "3": "counts-the-beats-too",
+       "2": "counts-the-other-kind"
+      },
+      "show": "You write down a clapping game, bar by bar the same (● = clap).\n1● &○ 2○ &○ 3● &● 4○ &○"
+     },
+     {
+      "id": "i21",
+      "a": "2",
+      "no": {
+       "3": "counts-the-beats-too",
+       "1": "counts-the-other-kind"
+      },
+      "show": "The bass line of a loop; ● is where a note starts.\n1○ &● 2○ &○ 3○ &○ 4● &●"
+     },
+     {
+      "id": "i22",
+      "a": "3",
+      "no": {
+       "1": "counts-the-other-kind",
+       "2": "one-off"
+      },
+      "show": "A dancer stamps at each ● and starts over after the last sign.\n1○ &● 2○ &● 3○ &○ 4● &●"
+     },
+     {
+      "id": "i23",
+      "a": "4",
+      "no": {
+       "6": "counts-the-beats-too",
+       "5": "one-off"
+      },
+      "show": "A producer’s grid, one bar, repeated. Filled circles sound.\n1● &● 2○ &● 3○ &● 4● &●"
+     },
+     {
+      "id": "i24",
+      "a": "3",
+      "no": {
+       "6": "counts-the-beats-too",
+       "2": "counts-the-silences"
+      },
+      "show": "You feel these taps on your shoulder, again and again (● = tap).\n1● &○ 2○ &● 3● &● 4● &●"
+     },
+     {
+      "id": "i25",
+      "a": "2",
+      "no": {
+       "1": "one-off",
+       "0": "one-off"
+      },
+      "show": "● is a hit, ○ is silence. The bar repeats.\n1● &● 2○ &○ 3● &○ 4○ &●"
+     },
+     {
+      "id": "i26",
+      "a": "1",
+      "no": {
+       "3": "counts-the-beats-too",
+       "2": "counts-the-other-kind"
+      },
+      "show": "A drum app shows this bar in a loop (● = hit).\n1● &○ 2○ &○ 3○ &● 4● &○"
+     },
+     {
+      "id": "i27",
+      "a": "2",
+      "no": {
+       "6": "counts-the-beats-too",
+       "1": "one-off"
+      },
+      "show": "A light flashes at each ●. The bar goes round and round.\n1● &● 2● &○ 3● &● 4● &○"
+     },
+     {
+      "id": "i28",
+      "a": "2",
+      "no": {
+       "1": "counts-the-other-kind",
+       "0": "one-off"
+      },
+      "show": "You write down a clapping game, bar by bar the same (● = clap).\n1● &○ 2○ &● 3○ &○ 4○ &●"
+     },
+     {
+      "id": "i29",
+      "a": "2",
+      "no": {
+       "4": "counts-the-beats-too",
+       "3": "one-off"
+      },
+      "show": "The bass line of a loop; ● is where a note starts.\n1● &○ 2○ &● 3● &○ 4○ &●"
+     },
+     {
+      "id": "i30",
+      "a": "2",
+      "no": {
+       "5": "counts-the-beats-too",
+       "1": "one-off"
+      },
+      "show": "A dancer stamps at each ● and starts over after the last sign.\n1○ &● 2● &○ 3● &● 4● &○"
+     },
+     {
+      "id": "i31",
+      "a": "3",
+      "no": {
+       "2": "counts-the-other-kind",
+       "1": "one-off"
+      },
+      "show": "A producer’s grid, one bar, repeated. Filled circles sound.\n1○ &● 2● &● 3○ &● 4● &○"
+     },
+     {
+      "id": "i32",
+      "a": "1",
+      "no": {
+       "3": "counts-the-beats-too",
+       "2": "counts-the-other-kind"
+      },
+      "show": "You feel these taps on your shoulder, again and again (● = tap).\n1○ &○ 2● &● 3● &○ 4○ &○"
+     }
+    ]
+   }
+  },
+  {
+   "id": "syncopated-or-not",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "syn",
+    "groups": {
+     "s": "yes: the stress lands off the expected place",
+     "n": "no: the stress lands where you expect it",
+     "c": "this does not tell us"
+    },
+    "items": [
+     {
+      "t": "The singer starts each word a little before the beat, all through the verse.",
+      "g": "s",
+      "e": {
+       "n": "misses-the-shift",
+       "c": "misses-the-shift"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Ska guitar: a short chord halfway between one beat and the next, every time.",
+      "g": "s",
+      "e": {
+       "n": "misses-the-shift",
+       "c": "misses-the-shift"
+      }
+     },
+     {
+      "t": "You tap your foot, and the loud notes come as your foot goes up.",
+      "g": "s",
+      "e": {
+       "n": "misses-the-shift",
+       "c": "misses-the-shift"
+      }
+     },
+     {
+      "t": "The tune skips beat 1 and comes in right after it, bar after bar.",
+      "g": "s",
+      "e": {
+       "n": "misses-the-shift",
+       "c": "misses-the-shift"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A note begins on the last “and” of the bar and is held over the next beat 1.",
+      "g": "s",
+      "e": {
+       "n": "misses-the-shift",
+       "c": "misses-the-shift"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "In a Cuban son the wooden sticks strike five times over four beats: 1, then late in 1, on 2-and, 3-and, 4.",
+      "g": "s",
+      "e": {
+       "n": "misses-the-shift",
+       "c": "misses-the-shift"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Ragtime: the left hand marches evenly while the right hand puts its accents between the steps.",
+      "g": "s",
+      "e": {
+       "n": "misses-the-shift",
+       "c": "misses-the-shift"
+      }
+     },
+     {
+      "t": "The words say “to-DAY I sing”, and DAY lands between two taps of the foot, louder than the rest.",
+      "g": "s",
+      "e": {
+       "n": "misses-the-shift",
+       "c": "misses-the-shift"
+      }
+     },
+     {
+      "t": "The brass section answers with one sharp stab on the “and” of 3.",
+      "g": "s",
+      "e": {
+       "n": "misses-the-shift",
+       "c": "misses-the-shift"
+      }
+     },
+     {
+      "t": "In a waltz the band suddenly stresses every second beat across the bar lines.",
+      "g": "s",
+      "e": {
+       "n": "misses-the-shift",
+       "c": "misses-the-shift"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Funk bass: the strongest note is a sixteenth before beat 3.",
+      "g": "s",
+      "e": {
+       "n": "misses-the-shift",
+       "c": "misses-the-shift"
+      }
+     },
+     {
+      "t": "All rest on the downbeat; a cymbal crash comes just after.",
+      "g": "s",
+      "e": {
+       "n": "misses-the-shift",
+       "c": "misses-the-shift"
+      }
+     },
+     {
+      "t": "A march: left, right, left, right, with a drum on each step.",
+      "g": "n",
+      "e": {
+       "s": "takes-fast-or-full-for-syncopated",
+       "c": "takes-fast-or-full-for-syncopated"
+      }
+     },
+     {
+      "t": "Very fast piano notes, evenly, the first of every four stressed.",
+      "g": "n",
+      "e": {
+       "s": "takes-fast-or-full-for-syncopated",
+       "c": "takes-fast-or-full-for-syncopated"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The whole choir shouts on beat 1 of each bar.",
+      "g": "n",
+      "e": {
+       "s": "takes-fast-or-full-for-syncopated",
+       "c": "takes-fast-or-full-for-syncopated"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A lullaby in three, stressed on one, one, one.",
+      "g": "n",
+      "e": {
+       "s": "takes-fast-or-full-for-syncopated",
+       "c": "takes-fast-or-full-for-syncopated"
+      }
+     },
+     {
+      "t": "A drum roll with a heavy stroke on each beat.",
+      "g": "n",
+      "e": {
+       "s": "takes-fast-or-full-for-syncopated",
+       "c": "takes-fast-or-full-for-syncopated"
+      }
+     },
+     {
+      "t": "A dance in seven, grouped 2 + 2 + 3, with an accent at the head of each group, as its dancers expect.",
+      "g": "n",
+      "e": {
+       "s": "takes-fast-or-full-for-syncopated",
+       "c": "takes-fast-or-full-for-syncopated"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Techno: the bass drum hits 1, 2, 3 and 4, and the rest is silence.",
+      "g": "n",
+      "e": {
+       "s": "takes-fast-or-full-for-syncopated",
+       "c": "takes-fast-or-full-for-syncopated"
+      }
+     },
+     {
+      "t": "Each syllable of the nursery rhyme falls on a clap.",
+      "g": "n",
+      "e": {
+       "s": "takes-fast-or-full-for-syncopated",
+       "c": "takes-fast-or-full-for-syncopated"
+      }
+     },
+     {
+      "t": "The tune slows down, and the accents slow down with it.",
+      "g": "n",
+      "e": {
+       "s": "takes-fast-or-full-for-syncopated",
+       "c": "takes-fast-or-full-for-syncopated"
+      }
+     },
+     {
+      "t": "Sixteen quick notes a bar, no accent anywhere but on 1.",
+      "g": "n",
+      "e": {
+       "s": "takes-fast-or-full-for-syncopated",
+       "c": "takes-fast-or-full-for-syncopated"
+      }
+     },
+     {
+      "t": "The organist holds one long chord from beat 1 to the end of the bar.",
+      "g": "n",
+      "e": {
+       "s": "takes-fast-or-full-for-syncopated",
+       "c": "takes-fast-or-full-for-syncopated"
+      }
+     },
+     {
+      "t": "The players speed up together and still land on each beat.",
+      "g": "n",
+      "e": {
+       "s": "takes-fast-or-full-for-syncopated",
+       "c": "takes-fast-or-full-for-syncopated"
+      }
+     },
+     {
+      "t": "The song is fast, and people have danced to it at weddings for forty years.",
+      "g": "c",
+      "e": {
+       "s": "says-more-than-it-can-know",
+       "n": "says-more-than-it-can-know"
+      }
+     },
+     {
+      "t": "The drummer plays so loudly that the windows rattle in the back row.",
+      "g": "c",
+      "e": {
+       "s": "says-more-than-it-can-know",
+       "n": "says-more-than-it-can-know"
+      }
+     },
+     {
+      "t": "It is a jazz record from 1959.",
+      "g": "c",
+      "e": {
+       "s": "says-more-than-it-can-know",
+       "n": "says-more-than-it-can-know"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "There are more than twenty notes in each bar, and no two bars are alike.",
+      "g": "c",
+      "e": {
+       "s": "says-more-than-it-can-know",
+       "n": "says-more-than-it-can-know"
+      }
+     },
+     {
+      "t": "The time signature at the start of the page is 4/4, and it never changes.",
+      "g": "c",
+      "e": {
+       "s": "says-more-than-it-can-know",
+       "n": "says-more-than-it-can-know"
+      }
+     },
+     {
+      "t": "The metronome is set to 96 beats a minute.",
+      "g": "c",
+      "e": {
+       "s": "says-more-than-it-can-know",
+       "n": "says-more-than-it-can-know"
+      }
+     },
+     {
+      "t": "The guitarist plays every chord with a pick instead of the bare thumb.",
+      "g": "c",
+      "e": {
+       "s": "says-more-than-it-can-know",
+       "n": "says-more-than-it-can-know"
+      }
+     },
+     {
+      "t": "My cousin says that it has a good groove and plays it every morning.",
+      "g": "c",
+      "e": {
+       "s": "says-more-than-it-can-know",
+       "n": "says-more-than-it-can-know"
+      }
+     },
+     {
+      "t": "The tune uses only five different notes, and it begins on the lowest.",
+      "g": "c",
+      "e": {
+       "s": "says-more-than-it-can-know",
+       "n": "says-more-than-it-can-know"
+      }
+     },
+     {
+      "t": "The band comes from Kingston.",
+      "g": "c",
+      "e": {
+       "s": "says-more-than-it-can-know",
+       "n": "says-more-than-it-can-know"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The piece is so hard to play that few people try it before their third year.",
+      "g": "c",
+      "e": {
+       "s": "says-more-than-it-can-know",
+       "n": "says-more-than-it-can-know"
+      }
+     },
+     {
+      "t": "All you can see on the stage is one drum and one bass.",
+      "g": "c",
+      "e": {
+       "s": "says-more-than-it-can-know",
+       "n": "says-more-than-it-can-know"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "shift-one-tap",
+   "can": "do",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "1● &○ 2● &○ 3● &○ 4● &○",
+      "b": "1● &○ 2○ &● 3○ &○ 4● &○",
+      "w": "the hit on 2 has moved to the & after it; the hit on 3 is gone"
+     },
+     {
+      "a": "1● &○ 2● &○ 3● &○ 4○ &○",
+      "b": "1● &○ 2● &● 3○ &○ 4○ &○",
+      "w": "the hit on 3 comes half a beat early"
+     },
+     {
+      "a": "1● &● 2● &○ 3● &● 4● &○",
+      "b": "1● &● 2○ &● 3○ &● 4● &○",
+      "w": "the hits on 2 and 3 are gone; the one after 2 is new"
+     },
+     {
+      "a": "1● &○ 2○ &○ 3● &○ 4○ &○",
+      "b": "1○ &● 2○ &○ 3● &○ 4○ &○",
+      "w": "the first hit comes half a beat late"
+     }
+    ]
+   },
+   "materials": "a table, paper, pencil",
+   "setup": "● is a tap, ○ is silence. Straight: {a}\nShifted: {b}",
+   "ask": "count aloud, evenly: 1 and 2 and 3 and 4 and | tap your foot on the numbers; it never stops | tap the straight line with a finger four times, then the shifted line four times | what has changed: {w} | without sound: keep the foot going and watch your finger: does it fall with the foot or between two steps? | write a third line of your own with one shifted hit; perform it, or film it, and see whether somebody else can write it down | explain in one sentence why the shifted line needs the foot",
+   "watch": [
+    {
+     "see": "your foot moves over to the new taps",
+     "means": "then the beat has moved too, and the shift is gone",
+     "next": "go slower and say the numbers louder than the “ands”"
+    },
+    {
+     "see": "the shifted line speeds up",
+     "means": "you may be filling the silence too soon",
+     "next": "whisper the silent places"
+    },
+    {
+     "see": "it feels wrong at first",
+     "means": "that pull is what you are looking for",
+     "next": "repeat it eight times; does it start to feel like a groove?"
+    },
+    {
+     "see": "your own line has every hit on an &",
+     "means": "with nothing on the numbers, listeners may hear the & as the beat",
+     "next": "keep at least one hit on a number"
+    }
+   ],
+   "safety": "light taps; stop if a hand or foot hurts; sing, do not shout; nothing loud close to an ear; music at a volume you can talk over; headphones low, or none"
+  }
+ ],
+ "left_out": {
+  "is the backbeat syncopated": "books differ; explained in the lesson",
+  "hearing off-beat taps on the screen": "the engine plays only even rows of beats; a generator is missing",
+  "words for each style of dance music": "not needed to hear it"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Syncopation",
+  "https://en.wikipedia.org/wiki/Clave_(rhythm)",
+  "https://en.wikipedia.org/wiki/Skank_(guitar)",
+  "https://www.eurekalert.org/news-releases/836173"
+ ],
+ "lines": {
+  "spot.i1": "which hit is syncopated: off the beat, with silence on the beat after it?",
+  "spot.i1.why": "the & of 3 is struck, and 4 right after it is silent, so the ear holds on across the beat",
+  "spot.i2": "which hit is syncopated: off the beat, with silence on the beat after it?",
+  "spot.i2.why": "the & of 1 is struck, and 2 right after it is silent, so the ear holds on across the beat",
+  "spot.i3": "which hit is syncopated: off the beat, with silence on the beat after it?",
+  "spot.i3.why": "the & of 1 is struck, and 2 right after it is silent, so the ear holds on across the beat",
+  "spot.i4": "which hit is syncopated: off the beat, with silence on the beat after it?",
+  "spot.i4.why": "the & of 3 is struck, and 4 right after it is silent, so the ear holds on across the beat",
+  "spot.i5": "which hit is syncopated: off the beat, with silence on the beat after it?",
+  "spot.i5.why": "the & of 1 is struck, and 2 right after it is silent, so the ear holds on across the beat",
+  "spot.i6": "which hit is syncopated: off the beat, with silence on the beat after it?",
+  "spot.i6.why": "the & of 3 is struck, and 4 right after it is silent, so the ear holds on across the beat",
+  "spot.i7": "which hit is syncopated: off the beat, with silence on the beat after it?",
+  "spot.i7.why": "the & of 4 is struck, and 1 right after it is silent, so the ear holds on across the beat",
+  "spot.i8": "which hit is syncopated: off the beat, with silence on the beat after it?",
+  "spot.i8.why": "the & of 3 is struck, and 4 right after it is silent, so the ear holds on across the beat",
+  "spot.i9": "which hit is syncopated: off the beat, with silence on the beat after it?",
+  "spot.i9.why": "the & of 1 is struck, and 2 right after it is silent, so the ear holds on across the beat",
+  "spot.i10": "which hit is syncopated: off the beat, with silence on the beat after it?",
+  "spot.i10.why": "the & of 1 is struck, and 2 right after it is silent, so the ear holds on across the beat",
+  "spot.i11": "which hit is syncopated: off the beat, with silence on the beat after it?",
+  "spot.i11.why": "the & of 4 is struck, and 1 right after it is silent, so the ear holds on across the beat",
+  "spot.i12": "which hit is syncopated: off the beat, with silence on the beat after it?",
+  "spot.i12.why": "the & of 3 is struck, and 4 right after it is silent, so the ear holds on across the beat",
+  "spot.i13": "which hit is syncopated: off the beat, with silence on the beat after it?",
+  "spot.i13.why": "the & of 1 is struck, and 2 right after it is silent, so the ear holds on across the beat",
+  "spot.i14": "which hit is syncopated: off the beat, with silence on the beat after it?",
+  "spot.i14.why": "the & of 1 is struck, and 2 right after it is silent, so the ear holds on across the beat",
+  "spot.i15": "which hit is syncopated: off the beat, with silence on the beat after it?",
+  "spot.i15.why": "the & of 1 is struck, and 2 right after it is silent, so the ear holds on across the beat",
+  "spot.i16": "which hit is syncopated: off the beat, with silence on the beat after it?",
+  "spot.i16.why": "the & of 2 is struck, and 3 right after it is silent, so the ear holds on across the beat",
+  "spot.i17": "how many hits fall between the beats?",
+  "spot.i17.why": "between the beats: the & of 1, the & of 3, the & of 4",
+  "spot.i18": "how many hits fall between the beats?",
+  "spot.i18.why": "between the beats: the & of 1, the & of 2, the & of 4",
+  "spot.i19": "how many hits fall between the beats?",
+  "spot.i19.why": "between the beats: the & of 4",
+  "spot.i20": "how many hits fall between the beats?",
+  "spot.i20.why": "between the beats: the & of 3",
+  "spot.i21": "how many hits fall between the beats?",
+  "spot.i21.why": "between the beats: the & of 1, the & of 4",
+  "spot.i22": "how many hits fall between the beats?",
+  "spot.i22.why": "between the beats: the & of 1, the & of 2, the & of 4",
+  "spot.i23": "how many hits fall between the beats?",
+  "spot.i23.why": "between the beats: the & of 1, the & of 2, the & of 3, the & of 4",
+  "spot.i24": "how many hits fall between the beats?",
+  "spot.i24.why": "between the beats: the & of 2, the & of 3, the & of 4",
+  "spot.i25": "how many hits fall between the beats?",
+  "spot.i25.why": "between the beats: the & of 1, the & of 4",
+  "spot.i26": "how many hits fall between the beats?",
+  "spot.i26.why": "between the beats: the & of 3",
+  "spot.i27": "how many hits fall between the beats?",
+  "spot.i27.why": "between the beats: the & of 1, the & of 3",
+  "spot.i28": "how many hits fall between the beats?",
+  "spot.i28.why": "between the beats: the & of 2, the & of 4",
+  "spot.i29": "how many hits fall between the beats?",
+  "spot.i29.why": "between the beats: the & of 2, the & of 4",
+  "spot.i30": "how many hits fall between the beats?",
+  "spot.i30.why": "between the beats: the & of 1, the & of 3",
+  "spot.i31": "how many hits fall between the beats?",
+  "spot.i31.why": "between the beats: the & of 1, the & of 2, the & of 3",
+  "spot.i32": "how many hits fall between the beats?",
+  "spot.i32.why": "between the beats: the & of 2",
+  "syn": "a steady beat runs underneath: is this syncopated?",
+  "syn.s": "a stressed place between the beats, or a held-back strong beat, is the sign",
+  "syn.n": "the stresses stay with the beat, whatever else happens",
+  "syn.c": "to know, we must hear where the stresses fall",
+  "syn.w1": "coming in early on purpose shifts the stress",
+  "syn.w2": "the strong place stays empty",
+  "syn.w3": "the strong beat has no new note of its own",
+  "syn.w4": "three of the five strokes lie off the beat",
+  "syn.w5": "groups of two against bars of three pull the stress away",
+  "syn.w6": "fast and full, but the stress stays on the beat",
+  "syn.w7": "loud is not the same as off the beat",
+  "syn.w8": "seven beats are unusual for some, but the stresses follow the meter",
+  "syn.w9": "jazz often is syncopated, but the date and the label do not show it",
+  "syn.w10": "a place is not a rhythm: listen where the stresses fall"
+ }
+}

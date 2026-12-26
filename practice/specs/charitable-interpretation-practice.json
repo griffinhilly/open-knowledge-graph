@@ -1,0 +1,886 @@
+{
+ "topic": "charitable-interpretation-practice",
+ "learner": "self",
+ "understand": {
+  "what": "charity here means: of the readings that the words allow, take the one that makes most sense, and answer that one",
+  "why": "it is fair, and it is useful: whoever beats a weak version has shown nothing about the strong one",
+  "two": "two ways to miss: make it bigger or sillier (a straw man), or put in things that were never said",
+  "limits-words": "keep the small words: some, often, at least, for the small groups",
+  "ask": "if you can ask, ask: “Do you mean ...?”; the speaker knows best",
+  "then": "after that you may disagree, and better than before",
+  "gate": "charity is for arguments; it is no duty to bear insults, threats or pressure, and it does not excuse what somebody does to you"
+ },
+ "can": {
+  "read": {
+   "claim": "explain",
+   "does": "finds the fairest reading of a sentence"
+  },
+  "meets": {
+   "claim": "recognize",
+   "does": "says whether an answer meets the argument"
+  },
+  "strong": {
+   "claim": "produce",
+   "does": "writes the strongest version of a view and then a good objection"
+  },
+  "edge": {
+   "claim": "transfer",
+   "does": "says where charity ends"
+  }
+ },
+ "errors": {
+  "builds-a-straw-man": {
+   "looks": "takes the version that is easy to beat",
+   "suggests": "the strong word stands out",
+   "next": "which small word has fallen out?"
+  },
+  "puts-in-too-much": {
+   "looks": "adds something that was not said",
+   "suggests": "may know more about it and want to help",
+   "next": "point at the words where it stands"
+  },
+  "misses-the-stretch": {
+   "looks": "does not see that the answer fights something else",
+   "suggests": "the answer sounds strong",
+   "next": "would the first speaker say: “Yes, that is what I meant”?"
+  },
+  "takes-a-slip-for-the-point": {
+   "looks": "takes a hit on the wording for a hit on the claim",
+   "suggests": "it is right, after all",
+   "next": "mend the slip: does the claim still stand?"
+  },
+  "finds-every-no-unfair": {
+   "looks": "takes a fair objection for a distortion",
+   "suggests": "every no feels like an attack",
+   "next": "which words of the first does the answer take up?"
+  },
+  "calls-a-slip-a-stretch": {
+   "looks": "calls a hit on the wording something that nobody said",
+   "suggests": "the answer feels unfair, so it looks twisted",
+   "next": "find the words that the answer picks on: were they said?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "the-fairest-reading",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "mean",
+    "silent": true,
+    "items": [
+     {
+      "id": "i1",
+      "show": "“Kids should not have phones at the table.”",
+      "a": "At meals phones should be put away",
+      "no": {
+       "Kids should not have phones at all": "builds-a-straw-man",
+       "Phones at the table harm a child’s brain": "puts-in-too-much"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“I don’t see why we need a new logo.”",
+      "a": "The speaker would like to hear a reason for it",
+      "no": {
+       "The speaker is against new things of every kind": "builds-a-straw-man",
+       "The old logo has won prizes": "puts-in-too-much"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“Homework on Fridays spoils the weekend.”",
+      "a": "There should be less homework for the weekend",
+      "no": {
+       "Homework ought to be done away with on every day": "builds-a-straw-man",
+       "Studies show that rest helps learning": "puts-in-too-much"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“Cats are better pets than dogs, at least in a small flat.”",
+      "a": "Cats suit small flats better",
+      "no": {
+       "Dogs are bad pets": "builds-a-straw-man",
+       "Cats need only an hour of care a week": "puts-in-too-much"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“That test was a joke.”",
+      "a": "The test was far too easy, or badly made",
+      "no": {
+       "The teacher told jokes in the test": "builds-a-straw-man",
+       "The test had only five questions": "puts-in-too-much"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“We never go anywhere.”",
+      "a": "We go out less than I would like",
+      "no": {
+       "We have not left the house once in our lives": "builds-a-straw-man",
+       "We should go to the sea in July": "puts-in-too-much"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“One should think twice before cutting an old tree.”",
+      "a": "Old trees should be cut only for good reasons",
+      "no": {
+       "Nobody may cut a tree, whatever the reason is": "builds-a-straw-man",
+       "Old trees store more water than young ones": "puts-in-too-much"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“The first book was better.”",
+      "a": "The second one pleased the speaker less",
+      "no": {
+       "The second one was a waste of paper": "builds-a-straw-man",
+       "The second one was written in a hurry": "puts-in-too-much"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“If you ask me, zoos need larger cages.”",
+      "a": "Zoo animals should have more room",
+      "no": {
+       "All zoos must be closed": "builds-a-straw-man",
+       "Zoos have the money for it": "puts-in-too-much"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“You can’t learn a language from an app.”",
+      "a": "An app alone is not enough to learn a language",
+      "no": {
+       "Apps are useless, for languages and for the rest": "builds-a-straw-man",
+       "One should live in the country for a year": "puts-in-too-much"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“Rich people should pay more for the bridge.”",
+      "a": "Those with more should carry a larger part",
+      "no": {
+       "The rich should pay for everything": "builds-a-straw-man",
+       "Three out of four towns do it like this": "puts-in-too-much"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“Nobody understands this poem.”",
+      "a": "The poem is very hard to understand",
+      "no": {
+       "Not one person on earth has understood it": "builds-a-straw-man",
+       "The poet wanted to be hard to understand": "puts-in-too-much"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“We should ask the little ones as well.”",
+      "a": "The younger ones should have a say",
+      "no": {
+       "The younger ones should decide alone": "builds-a-straw-man",
+       "The younger ones have the best ideas": "puts-in-too-much"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“I would not swim there after rain.”",
+      "a": "After rain the water there may be unsafe",
+      "no": {
+       "Swimming is always dangerous": "builds-a-straw-man",
+       "The town has tested the water": "puts-in-too-much"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“History is written by the winners.”",
+      "a": "What we read often shows the side that won",
+      "no": {
+       "Books on history are lies from the first page to the last": "builds-a-straw-man",
+       "The losers could not write": "puts-in-too-much"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“Uniforms would make mornings easier.”",
+      "a": "With uniforms one need not choose clothes",
+      "no": {
+       "It would be good if pupils looked the same in the morning": "builds-a-straw-man",
+       "Uniforms are cheaper as well": "puts-in-too-much"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“That was not the best idea you ever had.”",
+      "a": "The idea was rather poor",
+      "no": {
+       "You have never had a good idea": "builds-a-straw-man",
+       "You should let others decide": "puts-in-too-much"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“Music lessons should be free.”",
+      "a": "Money should keep nobody from learning music",
+      "no": {
+       "Teachers of music should not be paid": "builds-a-straw-man",
+       "Everybody should learn the piano": "puts-in-too-much"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“You must see this film!”",
+      "a": "The speaker liked the film very much",
+      "no": {
+       "The speaker gives you an order to go there today": "builds-a-straw-man",
+       "The film is about something important": "puts-in-too-much"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“Our team needs luck now.”",
+      "a": "By skill alone it will be hard",
+      "no": {
+       "Skill counts for nothing": "builds-a-straw-man",
+       "The others play unfairly": "puts-in-too-much"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“A real captain stays till the end.”",
+      "a": "A captain should not leave others in danger",
+      "no": {
+       "Whoever leaves early has never been a captain": "builds-a-straw-man",
+       "Captains earn more, so they must stay": "puts-in-too-much"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“It would not hurt to test the brakes.”",
+      "a": "Let us test the brakes",
+      "no": {
+       "The brakes have failed": "builds-a-straw-man",
+       "The last test was a year ago": "puts-in-too-much"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“The rule makes no sense for the small groups.”",
+      "a": "Small groups need another rule",
+      "no": {
+       "There is no sense in having rules": "builds-a-straw-man",
+       "Small groups are better behaved": "puts-in-too-much"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“People today have no time.”",
+      "a": "Many feel more in a hurry than people used to",
+      "no": {
+       "There is not one person who has a free minute left": "builds-a-straw-man",
+       "Phones have taken people’s time": "puts-in-too-much"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“Why don’t we let each group choose?”",
+      "a": "Each group could choose for itself",
+      "no": {
+       "The speaker does not know the reason": "builds-a-straw-man",
+       "The groups have been treated unfairly": "puts-in-too-much"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“You can’t trust that thermometer.”",
+      "a": "It may show the wrong temperature",
+      "no": {
+       "All thermometers are useless": "builds-a-straw-man",
+       "It was dropped last week": "puts-in-too-much"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“Reading comics is reading, too.”",
+      "a": "Comics should count as reading",
+      "no": {
+       "Comics are better than other books": "builds-a-straw-man",
+       "Comics help with spelling": "puts-in-too-much"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“I can’t hear myself think in here.”",
+      "a": "It is too loud here to think well",
+      "no": {
+       "The speaker’s ears are ill": "builds-a-straw-man",
+       "Everybody should leave the room": "puts-in-too-much"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“Before we build a stage, let us count the chairs.”",
+      "a": "We should first see what we have",
+      "no": {
+       "We should not build a stage": "builds-a-straw-man",
+       "We have too few chairs": "puts-in-too-much"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“Some rules are there to be broken.”",
+      "a": "Now and then a rule does not fit the case",
+      "no": {
+       "One may break all rules": "builds-a-straw-man",
+       "The rules were made by foolish people": "puts-in-too-much"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-it-meet-the-argument",
+   "can": "meets",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "hit",
+    "silent": true,
+    "groups": {
+     "me": "the argument as it was meant",
+     "di": "something that nobody said",
+     "sl": "only the wording"
+    },
+    "items": [
+     {
+      "t": "Ana: “The path is unsafe, for it has no lamps.”\nAnswer: “It has reflectors, and nobody has fallen there in ten years.”",
+      "g": "me",
+      "e": {
+       "di": "finds-every-no-unfair",
+       "sl": "finds-every-no-unfair"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Ben: “Uniforms are cheaper.”\nAnswer: “Ours cost 80 dollars, and one still needs clothes for the weekend.”",
+      "g": "me",
+      "e": {
+       "di": "finds-every-no-unfair",
+       "sl": "finds-every-no-unfair"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Cem: “The poll shows that most want blue.”\nAnswer: “Only the art club was asked.”",
+      "g": "me",
+      "e": {
+       "di": "finds-every-no-unfair",
+       "sl": "finds-every-no-unfair"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Dana: “Most apps alone do not teach you to speak.”\nAnswer: “I know three people who learned it just so.”",
+      "g": "me",
+      "e": {
+       "di": "finds-every-no-unfair",
+       "sl": "finds-every-no-unfair"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Eva: “Larger cages would help the animals.”\nAnswer: “For bears yes. For owls quiet matters more, a study says.”",
+      "g": "me",
+      "e": {
+       "di": "finds-every-no-unfair",
+       "sl": "finds-every-no-unfair"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Finn: “We should start later, because we are tired at eight.”\nAnswer: “Then we would get out later and be tired at five.”",
+      "g": "me",
+      "e": {
+       "di": "finds-every-no-unfair",
+       "sl": "finds-every-no-unfair"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Gus: “The mill closed because of the flood.”\nAnswer: “The flood was in 1931. The mill closed in 1929.”",
+      "g": "me",
+      "e": {
+       "di": "finds-every-no-unfair",
+       "sl": "finds-every-no-unfair"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Hana: “Little ones should have a say, for it is their yard, too.”\nAnswer: “A say, gladly. But how do we ask those who cannot read?”",
+      "g": "me",
+      "e": {
+       "di": "finds-every-no-unfair",
+       "sl": "finds-every-no-unfair"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Ivo: “The knot is safe; it held a bag.”\nAnswer: “A bag is lighter than a person.”",
+      "g": "me",
+      "e": {
+       "di": "finds-every-no-unfair",
+       "sl": "finds-every-no-unfair"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Jo: “Fewer meetings would leave more time for painting.”\nAnswer: “We tried it in May, and then nobody knew what to paint.”",
+      "g": "me",
+      "e": {
+       "di": "finds-every-no-unfair",
+       "sl": "finds-every-no-unfair"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Kim: “Old trees should be cut only for good reasons.”\nAnswer: “Is a crack a good reason? This one has a crack.”",
+      "g": "me",
+      "e": {
+       "di": "finds-every-no-unfair",
+       "sl": "finds-every-no-unfair"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Ana: “The path needs lamps.”\nAnswer: “So you want the whole forest lit up like a fair!”",
+      "g": "di",
+      "e": {
+       "me": "misses-the-stretch",
+       "sl": "misses-the-stretch"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Ben: “Phones should stay away at meals.”\nAnswer: “Without phones we could not even call for help. How can you want that?”",
+      "g": "di",
+      "e": {
+       "me": "misses-the-stretch",
+       "sl": "misses-the-stretch"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Cem: “Some rules do not fit every case.”\nAnswer: “A world without rules would be terrible.”",
+      "g": "di",
+      "e": {
+       "me": "misses-the-stretch",
+       "sl": "misses-the-stretch"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Dana: “The second book is weaker.”\nAnswer: “How can you say that this writer is no good?”",
+      "g": "di",
+      "e": {
+       "me": "misses-the-stretch",
+       "sl": "misses-the-stretch"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Eva: “Zoo animals need more room.”\nAnswer: “If all zoos close, no city child will ever see a lion.”",
+      "g": "di",
+      "e": {
+       "me": "misses-the-stretch",
+       "sl": "misses-the-stretch"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Finn: “We could ask the younger ones too.”\nAnswer: “We cannot leave everything to six-year-olds.”",
+      "g": "di",
+      "e": {
+       "me": "misses-the-stretch",
+       "sl": "misses-the-stretch"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Gus: “An app alone will not do.”\nAnswer: “You are against anything modern, but the clock cannot be turned back.”",
+      "g": "di",
+      "e": {
+       "me": "misses-the-stretch",
+       "sl": "misses-the-stretch"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Hana: “I would like less homework on Fridays.”\nAnswer: “Whoever never learns anything will find no work.”",
+      "g": "di",
+      "e": {
+       "me": "misses-the-stretch",
+       "sl": "misses-the-stretch"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Ivo: “The richer towns could pay a little more.”\nAnswer: “To take everything from people is theft.”",
+      "g": "di",
+      "e": {
+       "me": "misses-the-stretch",
+       "sl": "misses-the-stretch"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Jo: “Let us count the chairs before we build a stage.”\nAnswer: “Jo does not want a stage. But we do!”",
+      "g": "di",
+      "e": {
+       "me": "misses-the-stretch",
+       "sl": "misses-the-stretch"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Kim: “One should think before posting.”\nAnswer: “A ban on posting would be the end of free speech.”",
+      "g": "di",
+      "e": {
+       "me": "misses-the-stretch",
+       "sl": "misses-the-stretch"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Ana: “The path is unsafe, for it has none lamps.”\nAnswer: “It is ‘no lamps’!”",
+      "g": "sl",
+      "e": {
+       "me": "takes-a-slip-for-the-point",
+       "di": "calls-a-slip-a-stretch"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Ben: “We never go anywhere; let us go out on Sunday.”\nAnswer: “Not true! We went to the baker’s on May 3.”",
+      "g": "sl",
+      "e": {
+       "me": "takes-a-slip-for-the-point",
+       "di": "calls-a-slip-a-stretch"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Cem: “In 1910 or so the bridge was much too narrow.”\nAnswer: “It was 1911.”",
+      "g": "sl",
+      "e": {
+       "me": "takes-a-slip-for-the-point",
+       "di": "calls-a-slip-a-stretch"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Dana: “A hundred times I have asked for quiet.”\nAnswer: “It was nine times at most.”",
+      "g": "sl",
+      "e": {
+       "me": "takes-a-slip-for-the-point",
+       "di": "calls-a-slip-a-stretch"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Eva: “Bears, lions and other cats need more room.”\nAnswer: “Bears are not cats.”",
+      "g": "sl",
+      "e": {
+       "me": "takes-a-slip-for-the-point",
+       "di": "calls-a-slip-a-stretch"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Finn: “Everybody is tired at eight.”\nAnswer: “My uncle is not. So you are wrong.”",
+      "g": "sl",
+      "e": {
+       "me": "takes-a-slip-for-the-point",
+       "di": "calls-a-slip-a-stretch"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Gus: “The flood came in the spring, and it took the mill with it.”\nAnswer: “A flood cannot take anything. It has no hands.”",
+      "g": "sl",
+      "e": {
+       "me": "takes-a-slip-for-the-point",
+       "di": "calls-a-slip-a-stretch"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Hana writes: “The yard belongs to there little ones too.”\nAnswer: “Learn to spell first, then talk about the yard.”",
+      "g": "sl",
+      "e": {
+       "me": "takes-a-slip-for-the-point",
+       "di": "calls-a-slip-a-stretch"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Ivo: “The rope held 80 kilos, I mean 60, so it holds my bag.”\nAnswer: “Eighty or sixty? You do not even know what you say!”",
+      "g": "sl",
+      "e": {
+       "me": "takes-a-slip-for-the-point",
+       "di": "calls-a-slip-a-stretch"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Jo: “Fewer meetings, more painting, that’s what I say, um, or not so many.”\nAnswer: “Um is no argument.”",
+      "g": "sl",
+      "e": {
+       "me": "takes-a-slip-for-the-point",
+       "di": "calls-a-slip-a-stretch"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "Kim: “Literally all trees here are old.”\nAnswer: “That one is a bush.”",
+      "g": "sl",
+      "e": {
+       "me": "takes-a-slip-for-the-point",
+       "di": "calls-a-slip-a-stretch"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "build-it-up-then-object",
+   "can": "strong",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "“Museums should not charge anything. Money is stupid.”",
+      "v": "what belongs to all should be open to all; a ticket keeps out just those who have least",
+      "o": "without tickets the money must come from somewhere, and who decides from where?"
+     },
+     {
+      "s": "“Nobody needs handwriting any more, everybody types.”",
+      "v": "most writing is done on keys today, so school time could go to something more useful",
+      "o": "a pencil needs no power, and some remember better what they wrote by hand"
+     },
+     {
+      "s": "“Holidays are too long, you forget everything.”",
+      "v": "after a long break much has to be learned again; several short ones could help",
+      "o": "some things need a long stretch: a journey, a camp, real rest"
+     },
+     {
+      "s": "“Ball games are silly, 22 people after one ball.”",
+      "v": "much time and money goes into them; other kinds of movement get little",
+      "o": "they bring many together who would otherwise not move or meet"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "somebody says: {s}",
+   "ask": "cross out what is only noise; what is left? | write the view as strongly as you honestly can, in two sentences, without adding facts that you do not know | the test: would the speaker say “yes, that is what I mean, and better than I said it”? | compare: {v} | now write the best objection to this strong version, not to the first one | one possible: {o} | which of the two convinces you more at the moment? what would change that?",
+   "watch": [
+    {
+     "see": "the strong version is a different view",
+     "means": "too much has been put in",
+     "next": "which part of it stands in the first sentence?"
+    },
+    {
+     "see": "the objection hits only the first sentence",
+     "means": "then the work was in vain",
+     "next": "cover the first sentence and read on"
+    },
+    {
+     "see": "it is hard, because one dislikes the view",
+     "means": "just then it is worth most",
+     "next": "who do you like who might think so? how would they say it?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "where-charity-ends",
+   "can": "edge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "a friend writes: “Your plan is nonsense, it can’t work with four people.”",
+      "g": "a rough tone, and a reason in it; answer the reason, and say that the tone bothers you"
+     },
+     {
+      "c": "somebody in a game writes every evening: “You are worthless, just leave.”",
+      "g": "no argument at all; nothing to interpret: do not answer, block, keep it, tell a grown-up"
+     },
+     {
+      "c": "somebody says: “If you were a real friend, you would send me the picture.”",
+      "g": "pressure in the shape of an argument; no is enough, and a grown-up you trust should know"
+     },
+     {
+      "c": "a teacher writes on your essay: “Unclear! What do you mean here?”",
+      "g": "short, and meant to help; ask which sentence was unclear"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "a made-up case: {c}",
+   "ask": "is there a claim with a reason in it? underline it | if so: write the fairest reading and answer that | if not: write what you do instead; nobody owes an answer to an insult, a threat or pressure | compare: {g} | how can one see the difference between a rough argument and an attack? write two signs | write one sentence that you could say to end such a talk",
+   "watch": [
+    {
+     "see": "looks for a kind meaning in an insult",
+     "means": "it is not your job to excuse it",
+     "next": "does it give a reason that one could check?"
+    },
+    {
+     "see": "takes every rough word as an attack",
+     "means": "some people are only in a hurry",
+     "next": "ask once: “What do you mean by that?”"
+    },
+    {
+     "see": "thinks that being fair means staying",
+     "means": "fair to an argument, yes; nobody must stay with somebody who hurts them",
+     "next": "who can stand beside you?"
+    }
+   ],
+   "safety": "a picture, a threat, sexual talk or somebody who wants to meet: it is never your fault, also when you answered, sent something or paid; you may still tell and get help | what you can do alone: send nothing more, pay nothing, do not go to meet them; report the account to the site, then block it; keep your profile and the messages; do not copy the picture or send it on | with an adult you trust: tell one today; if the first one does not help, tell another | in the US report.cybertip.org or 1-800-843-5678, day and night; no adult to turn to: gethelp@ncmec.org | free help to take pictures down without uploading them: takeitdown.ncmec.org | a person is hurting you, at home or elsewhere: call Childhelp, 1-800-422-4453, or text GO to that number; a shared device can show what was looked at | thoughts of dying or of hurting yourself: call or text 988, day or night | 911 if there is danger now"
+  }
+ ],
+ "left_out": {
+  "names of the fallacies": "the lessons on fallacies",
+  "talks in several turns": "dialogue-and-argumentation",
+  "politics, faith, punishment, drugs": "left out as examples; the page has some",
+  "find the error": "the game does-it-meet-the-argument"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/logic-informal/ (charity: read it so that it is as strong as the words allow; the weakest premise that is enough)",
+  "https://plato.stanford.edu/entries/fallacies/ (straw man)",
+  "all sentences are invented; plain reasoning",
+  "“some remember better what they wrote by hand”: from memory, studies do not all agree"
+ ],
+ "lines": {
+  "mean.i1": "which reading is the fairest?",
+  "mean.i1.why": "Only the table is meant. Of the brain there is no word.",
+  "mean.i2": "which reading is the fairest?",
+  "mean.i2.why": "It is a doubt, and it asks for a reason.",
+  "mean.i3": "which reading is the fairest?",
+  "mean.i3.why": "Fridays are meant. A study is not mentioned.",
+  "mean.i4": "which reading is the fairest?",
+  "mean.i4.why": "The words “at least” set the limit.",
+  "mean.i5": "which reading is the fairest?",
+  "mean.i5.why": "A joke here means: not to be taken seriously.",
+  "mean.i6": "which reading is the fairest?",
+  "mean.i6.why": "“Never” is said in annoyance. The wish behind it is clear, the sea is not in it.",
+  "mean.i7": "which reading is the fairest?",
+  "mean.i7.why": "“Think twice” is no ban.",
+  "mean.i8": "which reading is the fairest?",
+  "mean.i8.why": "It compares. It does not throw anything away.",
+  "mean.i9": "which reading is the fairest?",
+  "mean.i9.why": "Larger cages are asked for, and that is not the end of zoos.",
+  "mean.i10": "which reading is the fairest?",
+  "mean.i10.why": "Read strictly it is easy to beat. The fair reading is the stronger one.",
+  "mean.i11": "which reading is the fairest?",
+  "mean.i11.why": "“More” is not “everything”.",
+  "mean.i12": "which reading is the fairest?",
+  "mean.i12.why": "“Nobody” stands for “hardly anybody”. What the poet wanted is not said.",
+  "mean.i13": "which reading is the fairest?",
+  "mean.i13.why": "To ask is not yet to let decide.",
+  "mean.i14": "which reading is the fairest?",
+  "mean.i14.why": "A warning for one place and one time.",
+  "mean.i15": "which reading is the fairest?",
+  "mean.i15.why": "“Often” is the version that can be defended.",
+  "mean.i16": "which reading is the fairest?",
+  "mean.i16.why": "It speaks of getting ready in the morning, not of money or of looks.",
+  "mean.i17": "which reading is the fairest?",
+  "mean.i17.why": "One idea is meant.",
+  "mean.i18": "which reading is the fairest?",
+  "mean.i18.why": "Free for the learner. Somebody else can pay the teacher.",
+  "mean.i19": "which reading is the fairest?",
+  "mean.i19.why": "We say “must” when we mean “I would be glad”.",
+  "mean.i20": "which reading is the fairest?",
+  "mean.i20.why": "It says that things look bad, and no more.",
+  "mean.i21": "which reading is the fairest?",
+  "mean.i21.why": "“Real” means “good” here.",
+  "mean.i22": "which reading is the fairest?",
+  "mean.i22.why": "It is a friendly push, not a finding.",
+  "mean.i23": "which reading is the fairest?",
+  "mean.i23.why": "The small groups are the whole point.",
+  "mean.i24": "which reading is the fairest?",
+  "mean.i24.why": "Taken fairly, it is about many people and a feeling.",
+  "mean.i25": "which reading is the fairest?",
+  "mean.i25.why": "It has the form of a question and is a proposal.",
+  "mean.i26": "which reading is the fairest?",
+  "mean.i26.why": "Only that one, and why is not said.",
+  "mean.i27": "which reading is the fairest?",
+  "mean.i27.why": "“Too” puts them beside the others, not above.",
+  "mean.i28": "which reading is the fairest?",
+  "mean.i28.why": "It is a picture for noise.",
+  "mean.i29": "which reading is the fairest?",
+  "mean.i29.why": "First this, then that. It does not say no to the stage.",
+  "mean.i30": "which reading is the fairest?",
+  "mean.i30.why": "“Some” is in the sentence, so it must be in the reading.",
+  "hit": "what does the answer strike?",
+  "hit.me": "it goes for the claim or its reason",
+  "hit.di": "it has been made larger or turned into something else",
+  "hit.sl": "the slip can be mended, and the point still stands",
+  "hit.r1": "It goes for just that reason: is it unsafe without lamps?",
+  "hit.r2": "It is about cost, and so was the reason.",
+  "hit.r3": "It strikes the poll on which all rests.",
+  "hit.r4": "Three cases do not settle it, but they bear on what she said.",
+  "hit.r5": "It grants a part and sets a limit to the rest.",
+  "hit.r6": "The very reason, being tired, is turned over.",
+  "hit.r7": "If the dates are right, the claim falls.",
+  "hit.r8": "It takes the reason seriously and asks how it could work.",
+  "hit.r9": "It shows why the test is not enough.",
+  "hit.r10": "It names a cost of the very thing that Jo wants.",
+  "hit.r11": "It takes the rule as it was meant and applies it.",
+  "hit.r12": "A path has become a forest.",
+  "hit.r13": "Of meals only was the talk.",
+  "hit.r14": "Cem said “some”.",
+  "hit.r15": "One book has become the whole writer.",
+  "hit.r16": "Nobody spoke of closing.",
+  "hit.r17": "To ask has turned into to decide.",
+  "hit.r18": "He was not against apps. He spoke of “alone”.",
+  "hit.r19": "Less on one day is not never.",
+  "hit.r20": "“A little more” has become “everything”.",
+  "hit.r21": "It is about the order of things only.",
+  "hit.r22": "To think first is no ban.",
+  "hit.r23": "The grammar is mended and the path as dark as before.",
+  "hit.r24": "It holds on to “never” and says nothing about Sunday.",
+  "hit.r25": "One year more or less changes nothing about the width.",
+  "hit.r26": "The number is a manner of speaking. She wants quiet.",
+  "hit.r27": "True, and the room is still too small.",
+  "hit.r28": "With “most” it would stand just as well. That is what one should answer.",
+  "hit.r29": "It fights a figure of speech.",
+  "hit.r30": "A spelling mistake says nothing about the yard.",
+  "hit.r31": "He has put it right himself. For the bag both are enough.",
+  "hit.r32": "It picks at the way of speaking.",
+  "hit.r33": "Take the bush away, and the point still stands."
+ }
+}

@@ -19,60 +19,90 @@ status: validated
 # Subject-Auxiliary Inversion in Questions
 
 ## Core Idea
-In English yes/no questions, the auxiliary verb moves to the front before the subject, reversing their normal order. "You are going" becomes "Are you going?"; "They have finished" becomes "Have they finished?". When there is no auxiliary verb, "do" or "does" is added and inverted: "You like pizza?" becomes "Do you like pizza?".
+The usual order is subject, helper, verb: “She has left.” In an inversion the helper steps in front of the subject: “Has she left?” You meet it in questions. You also meet it after “never” or “only then,” in place of “if,” and in short echoes: “So do I.” If there is no helper, “do,” “does” or “did” comes in.
 
 ## How It's Best Learned
-Identify the auxiliary verb in a statement and move it to the front. If there's no auxiliary (simple present or simple past with no helping verb), add "do," "does," or "did" and invert it to the front.
+1. Write a plain sentence: “I have never seen such a hat.”
+2. Ring the subject and underline the first helper.
+3. Move “Never” to the front.
+4. Let the helper step before the subject: “Never have I seen such a hat.”
+5. Try one without a helper: “He rarely speaks” becomes “Rarely does he speak.”
+6. Try one with “if”: “If I had known” becomes “Had I known.”
+7. Try echoes: “I am tired.” “So am I.”
+
+If you are stuck, turn the sentence into a question first. The helper of the question is the one you need. Alone, mix slips with plain sentences and turn them. A partner can call out the opening.
 
 ## Common Misconceptions
-- Moving the main verb instead of the auxiliary ("Going are you?" instead of "Are you going?").
-- Not adding "do" when there is no auxiliary ("Eat you pizza?" should be "Do you eat pizza?").
+- “Turned order always means a question.” “Never have I seen it” tells something.
+- “Every sentence that begins with a negative word turns.” Not “Not long ago a fox lived here,” because the fox did live here.
+- On moving the whole verb: only the first helper moves, as in “Never have they been told.”
+- “‘So I do’ and ‘So do I’ mean the same.” “So do I” means “I, too.” “So I do” means “yes, that is right about me.”
+- “Everybody has to turn questions.” In some kinds of English “What you are doing?” is the rule. School English turns them.
 
 ## Questions
 
 ```yaml
-- question: "Which is the correct yes/no question form of the statement 'She enjoys cooking'?"
+- question: "Which sentence is in usual school English?"
   type: multiple-choice
   options:
-    - "Enjoys she cooking? — the main verb moves to the front"
-    - "Does she enjoy cooking? — do-support supplies an auxiliary to invert when none exists"
-    - "She does enjoy cooking? — the auxiliary stays in its original position"
-    - "Does she enjoys cooking? — tense is retained on both verbs"
+    - "Never I have seen it."
+    - "Never have I seen it."
+    - "Never saw I it."
+    - "Never have seen I it."
   answer: 1
-  explanation: "Simple present tense sentences like 'She enjoys cooking' have no auxiliary verb to invert. English applies do-support: insert 'does' (for third-person singular) and invert it to the front. Crucially, the tense moves to 'does,' so the main verb loses its -s inflection and reverts to the base form 'enjoy.' Option D makes the classic error of keeping tense on both verbs, which is ungrammatical in English."
+  explanation: "After “never” at the front, the first helper steps before the subject."
 
-- question: "Which is the correct yes/no question form of 'They have been waiting for an hour'?"
+- question: "What does “Had I known, I would have stayed” mean?"
   type: multiple-choice
   options:
-    - "Been have they waiting for an hour? — the past participle moves to the front"
-    - "Have they been waiting for an hour? — the first auxiliary 'have' moves before the subject"
-    - "Do they have been waiting for an hour? — do-support is always required in English questions"
-    - "They have been waiting for an hour? — rising intonation alone makes the question"
-  answer: 1
-  explanation: "When there is already an auxiliary verb, English inverts it directly with the subject — no do-support needed. The first auxiliary in the verb phrase 'have been waiting' is 'have,' so it moves to the front: 'Have they been waiting?' The rest of the verb phrase ('been waiting') stays in place. Option C incorrectly adds do-support where an auxiliary already exists."
+    - "Did I know that I should stay back?"
+    - "I knew about it, so then I stayed."
+    - "If I had known, I would have stayed."
+    - "Now I know it, and I will stay."
+  answer: 2
+  explanation: "“Had” at the front does the work of “if.” I did not know."
 
-- question: "In the question 'Does she like pizza?', the word 'does' carries the tense, so the main verb appears in its base form 'like' rather than the inflected 'likes.'"
+- question: "“He rarely speaks” turns into “Rarely does he speak.”"
   type: true-false
   answer: true
-  explanation: "This is how do-support works: when 'do/does/did' is inserted as a dummy auxiliary, it takes over the tense marking. The main verb can no longer carry tense — it reverts to the bare infinitive (base form). So 'she likes' becomes 'does she like' — the -s shifts from the main verb to the auxiliary. Saying 'Does she likes' keeps tense on both and is ungrammatical."
+  explanation: "There is no helper, so “does” comes in and takes the -s."
 
-- question: "To form the yes/no question from 'He went to the store,' you move 'went' to the front: 'Went he to the store?'"
+- question: "A sentence whose helper stands before the subject is always a question."
   type: true-false
   answer: false
-  explanation: "English does not move main verbs in question formation — it only moves auxiliary verbs. Since 'went' is a main verb (simple past of 'go') with no auxiliary, do-support is required. The correct question is 'Did he go to the store?' — 'did' (past tense 'do') is inserted and inverted, and the main verb reverts from 'went' to its base form 'go.'"
+  explanation: "“So do I,” “Had I known” and “Never have we met” ask nothing."
 
-- question: "Why do English yes/no questions require do-support in simple present and past tenses, and what happens to the main verb when do-support is applied?"
+- question: "Why is it “Only later did he understand” but “Not long ago he understood”?"
   type: short-answer
-  answer: "English yes/no questions require an auxiliary verb to invert with the subject. Simple present and past tense sentences (e.g., 'She reads,' 'He left') have no auxiliary — only an inflected main verb. Do-support inserts a dummy auxiliary (do/does for present, did for past) to fulfill the inversion requirement. When this happens, the tense marking shifts entirely to the 'do' form, so the main verb loses its inflection and appears in its base form: 'She reads' → 'Does she read?'; 'He left' → 'Did he leave?'"
-  explanation: "Do-support is a repair strategy: English needs an auxiliary to invert but doesn't have one in these tenses, so it manufactures one. The important implication is that tense cannot appear twice in the same verb phrase — once 'does' or 'did' takes it, the main verb must be bare. This is why 'Does she reads?' is ungrammatical even though 'She reads' is perfectly fine."
+  answer: "“Only later” limits the verb: before that he did not understand. “Not long ago” gives a time and denies nothing, so the usual order stays."
+  explanation: "The opening must say no, hardly or only about the verb."
 ```
 
 ## Explainer
 
-English declarative sentences follow a Subject-Verb-Object order: "You *are* going." "They *have* finished." The verb phrase anchors in the middle, after the subject. When you form a yes/no question, English moves the first auxiliary verb to a position *before* the subject — a process called **subject-auxiliary inversion**. The subject and auxiliary swap positions: "Are *you* going?" "Have *they* finished?" The rest of the verb phrase stays in place; only the auxiliary moves.
+In most English statements, the subject comes before the helper. In an inversion, the helper steps before the subject.
 
-You know from your study of **auxiliary verbs** that they include *be*, *have*, *do*, *will*, *would*, *can*, *could*, *shall*, *should*, *may*, *might*, and *must*. These are the verbs that actually move in inversion. The main verb does not move — a common error is to move the wrong verb. "Going are you?" moves the participle, not the auxiliary; "Are you going?" correctly moves *are* while leaving *going* in place.
+Try it with “We did not see the damage until the morning.” You want to begin with “Not until the morning.”
 
-The harder case is when there is no auxiliary at all — the simple present and simple past tenses in their affirmative form. "She *likes* coffee." "He *went* home." There is no auxiliary here to invert. English solves this with **do-support**: a dummy auxiliary *do* (or *does* for third-person singular, *did* for past) is inserted into the structure and then inverted to the front. "Does she like coffee?" "Did he go home?" The main verb simultaneously shifts from its inflected form (*likes* → *like*, *went* → *go*) because *do* is now carrying the tense. Notice that you never say "Does she likes coffee?" — the tense marking moves to *does*, leaving the main verb in its base form.
+1. Find the subject, “we,” and the helper, “did.”
+2. Move the opening to the front. It says no to all times before.
+3. Let “did” step before “we.”
+4. Add the rest: “Not until the morning did we see the damage.”
 
-These two mechanisms — direct inversion of an existing auxiliary, and do-support when there is none — cover all yes/no questions in English. They also apply in negative questions, tag questions, and many conditional constructions. The underlying principle is consistent: English marks questions by moving an auxiliary verb to a position before the subject. Once you see this as a single rule with a predictable exception (do-support), the pattern becomes reliable rather than a list of cases to memorize.
+Try it once more with “He rarely speaks before breakfast.” You want to begin with “Rarely.” There is no helper, so “does” comes in. It takes the -s, and “speaks” becomes “speak.” You get “Rarely does he speak before breakfast.”
+
+Only the first helper moves. “They have never been told” becomes “Never have they been told.” The word “been” stays where it was.
+
+You meet this order in four places. The first is in questions. The second is after a limiting opening, such as “never,” “seldom,” “only then” or “at no point.” The third is where “if” is left out with “had,” “should” and “were.” The fourth is in echoes with “so,” “neither” and “nor.”
+
+To test for a hidden “if,” put it back. “Had I known” means “If I had known.”
+
+A form of “be” moves by itself, as in “Were I the captain.”
+
+To check your own sentence, ring the subject and underline the helper. Then see which of the two comes first.
+
+Some openings do not turn the order. A time or a place that denies nothing leaves it as usual: “Not long ago a fox lived here.”
+
+The turned order sounds formal, or it gives weight. In daily talk, most people say “If I had known.”
+
+Some kinds of English leave questions in the usual order. That is a rule of their own.

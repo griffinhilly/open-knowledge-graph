@@ -1,0 +1,148 @@
+{
+ "title": "Brands and identity",
+ "intro": "You are learning to tell what a group wants to be, how it shows itself and what people live through. You also judge identity work by its aim.",
+ "errors": {
+  "takes-the-mark-for-the-brand": {
+   "means": "You may be treating the logo as the whole brand. The logo is what one sees most.",
+   "next": "Ask: what do people know about it when the logo is covered?"
+  },
+  "draws-before-the-aim": {
+   "means": "You may be starting with looks. The aim has to come first.",
+   "next": "Ask: for whom is it, and what is it for?"
+  },
+  "takes-known-for-good": {
+   "means": "You may be taking a familiar name as proof of quality. What we know can feel safe.",
+   "next": "Ask: what do you know about the thing itself?"
+  },
+  "same-for-all": {
+   "means": "You may want every page identical, or let each go its own way. Shared rules are something else.",
+   "next": "Ask: which rule do they share?"
+  },
+  "mixes-the-layers": {
+   "means": "You may be mixing up aim, look and experience. They are often talked about together.",
+   "next": "Ask: could you draw it? Did somebody live through it?"
+  }
+ },
+ "tasks": {
+  "aim-look-or-experience": {
+   "title": "Aim, look or experience",
+   "about": "This checks that you can tell an aim, a look and an experience apart."
+  },
+  "does-it-fit-the-aim": {
+   "title": "Does it fit the aim?",
+   "about": "This checks that you can judge identity work by its aim and spot a misleading one."
+  },
+  "one-page-for-a-made-up-group": {
+   "title": "One page for a group",
+   "materials": "paper, one pencil, two crayons",
+   "setup": "Group (made up): {x}\nAim: {a}",
+   "say": "Write three words for how the group should come across, and one word it should never be. Write one sentence: for whom, and what is different here. Sketch ten thumb-sized marks, one minute each. Take the one that fits your sentence best. With one pencil, draw it as large as a hand and as small as a pea. Choose two colors and check that dark on light can be read. Write two sentences as the group would say them: good news, and “we are closed”. Put it all on one page.",
+   "watch": [
+    {
+     "see": "If all ten marks show the same thing:",
+     "means": "The first idea holds you.",
+     "next": "Draw one with no picture at all."
+    },
+    {
+     "see": "If the pea-sized mark is a blot:",
+     "means": "There is too much in it.",
+     "next": "Take away parts until it is known again."
+    },
+    {
+     "see": "If the page is pretty but the aim is not in it:",
+     "means": "Your eye went ahead of your plan.",
+     "next": "Read your sentence aloud and point to where it shows."
+    }
+   ]
+  },
+  "look-for-the-family-rules": {
+   "title": "Find the family rules",
+   "materials": "pencil and paper",
+   "setup": "A family of things: {x}",
+   "say": "Collect five things from it by looking, taking notes and making small sketches. Buy nothing. Make a table: color, type, mark, pictures, way of speaking. In each column write the rule all five keep, or “no rule”. Find one that breaks a rule. Is there a reason? Cover the marks. Which of the five would you still know? Write one line on what the look promises. Write one on what you do not know about the thing itself.",
+   "watch": [
+    {
+     "see": "If you write “nice” or “ugly” in the table.",
+     "means": "Taste comes quickly.",
+     "next": "Write what could be measured: which color, how large, where."
+    },
+    {
+     "see": "If you find no rule.",
+     "means": "Perhaps there is none, or five things are too few.",
+     "next": "Look at three more."
+    },
+    {
+     "see": "If you know them all with the mark covered.",
+     "means": "Color and type do much of the work.",
+     "next": "Ask yourself which one you would know last."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "layer": "A made-up repair café, “Second Spin”. What is this sentence about? Tap one. Then tap the check mark.",
+  "layer.a": "It says what the café is for, for whom, or how it differs. Nothing is drawn yet.",
+  "layer.l": "It is something that was designed so that people recognize the café.",
+  "layer.x": "It is what really happens to guests. It fills the name with meaning, for good or bad.",
+  "fit.i1": "Why did it change so little? Tap one. Then tap the check mark.",
+  "fit.i1.why": "A mark reminds people of what they already know about the shop.",
+  "fit.i2": "What comes first? Tap one. Then tap the check mark.",
+  "fit.i2.why": "Only then can anybody say which mark fits.",
+  "fit.i3": "Which mark works on a pencil? Tap one. Then tap the check mark.",
+  "fit.i3.why": "Fine parts and soft changes of color are lost at that size in one color.",
+  "fit.i4": "What is broken here? Tap one. Then tap the check mark.",
+  "fit.i4.why": "Words belong to the identity too. This one does not sound like the club.",
+  "fit.i5": "Does it still belong to the family? Tap one. Then tap the check mark.",
+  "fit.i5.why": "A family may look different as long as the shared rules can be seen.",
+  "fit.i6": "Why is that a problem? Tap one. Then tap the check mark.",
+  "fit.i6.why": "It uses trust that somebody else has earned, and it can mislead people.",
+  "fit.i7": "What does the green leaf prove? Tap one. Then tap the check mark.",
+  "fit.i7.why": "A leaf is a picture and “feeling” is no fact. Look for a list of contents or a seal that can be checked.",
+  "fit.i8": "Which reason is a fact about the thing? Tap one. Then tap the check mark.",
+  "fit.i8.why": "Being known tells how often you met the name, not how good the thing is.",
+  "fit.i9": "What would you ask the client? Tap one. Then tap the check mark.",
+  "fit.i9.why": "“Modern” means something else to everyone. The aim gives a measure.",
+  "fit.i10": "Which aim can guide a drawing? Tap one. Then tap the check mark.",
+  "fit.i10.why": "It names people and an effect. You can hold a sketch against it.",
+  "fit.i11": "What will a screen reader say? Tap one. Then tap the check mark.",
+  "fit.i11.why": "It needs a text behind the picture: “Night Owls”.",
+  "fit.i12": "What is the trouble with the mark? Tap one. Then tap the check mark.",
+  "fit.i12.why": "The web standard has no contrast rule for logos. That does not make this one readable.",
+  "fit.i13": "Which test shows whether people know it? Tap one. Then tap the check mark.",
+  "fit.i13.why": "To be recognized is its job. Pretty is another question.",
+  "fit.i14": "What is still missing in this rule book? Tap one. Then tap the check mark.",
+  "fit.i14.why": "Announcements, letters and signs use words all day.",
+  "fit.i15": "What makes them one family? Tap one. Then tap the check mark.",
+  "fit.i15.why": "A shared rule, seen again and again, lets you know the next one too.",
+  "fit.i16": "What will happen? Tap one. Then tap the check mark.",
+  "fit.i16.why": "Each new look starts again at zero.",
+  "fit.i17": "When is a new look worth it? Tap one. Then tap the check mark.",
+  "fit.i17.why": "A change costs people their habit, so it needs a reason that lies in the aim.",
+  "fit.i18": "Which claim can be checked? Tap one. Then tap the check mark.",
+  "fit.i18.why": "A number about the thing can be tested. A heart cannot.",
+  "fit.i19": "What is that called? Tap one. Then tap the check mark.",
+  "fit.i19.why": "Greenwashing means looking kinder to nature than one is.",
+  "fit.i20": "What would you tell him? Tap one. Then tap the check mark.",
+  "fit.i20.why": "A new mark is nearly empty. Use and good or bad days fill it.",
+  "fit.i21": "Which look fits this aim? Tap one. Then tap the check mark.",
+  "fit.i21.why": "Ask the people it is for. A loud look would talk over them.",
+  "fit.i22": "What goes wrong with the aim? Tap one. Then tap the check mark.",
+  "fit.i22.why": "If every sketch fits, the aim is no help in choosing.",
+  "fit.i23": "How many versions must be tried? Tap one. Then tap the check mark.",
+  "fit.i23.why": "3 sizes × 2 kinds of color = 6. The smallest one in one color is the hard test.",
+  "fit.i24": "What may you say about the numbers? Tap one. Then tap the check mark.",
+  "fit.i24.why": "The soap was the same, so the difference came from the pack.",
+  "fit.i25": "Who decides what the brand is, in the end? Tap one. Then tap the check mark.",
+  "fit.i25.why": "The bank can design a promise. It cannot design what people remember.",
+  "fit.i26": "Which one keeps to the rule? Tap one. Then tap the check mark.",
+  "fit.i26.why": "It is short and names the cause. The others hide it, one stiffly and one sweetly.",
+  "fit.i27": "Why is this unfair to the reader? Tap one. Then tap the check mark.",
+  "fit.i27.why": "A borrowed look lends it trust. Ads that dress up as news are a known trick.",
+  "fit.i28": "What did the change cost? Tap one. Then tap the check mark.",
+  "fit.i28.why": "Habit is part of what a name is worth. So explain a change, and show both names for a while.",
+  "fit.i29": "What can this mark not tell you? Tap one. Then tap the check mark.",
+  "fit.i29.why": "To know a mark is not to know the thing. Ask somebody who has worn them, or look for a test.",
+  "fit.i30": "What would you do first with these sketches? Tap one. Then tap the check mark.",
+  "fit.i30.why": "The sentence decides, not the amount of work in a drawing."
+ }
+}

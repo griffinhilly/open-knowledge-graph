@@ -88,7 +88,7 @@
   }
  },
  "lines": {
-  "who": "Who does the deciding thing here?",
+  "who": "Who does the deciding thing here? Tap one. Then tap the check mark.",
   "who.a": "The human could also do otherwise.",
   "who.h": "The human does it, with a gift or with new strength.",
   "who.d": "The god does the deed, and no human decides it.",
@@ -125,7 +125,7 @@
   "who.w30": "A father sees his son’s fear.",
   "who.w31": "He does it out of kindness.",
   "who.w32": "The memory proves who he is.",
-  "motive": "Why does the god step in here?",
+  "motive": "Why does the god step in here? Tap one. Then tap the check mark.",
   "motive.b": "Love, kinship or liking for somebody.",
   "motive.o": "The god has been insulted or harmed.",
   "motive.r": "An oath, the right of guests, fate.",

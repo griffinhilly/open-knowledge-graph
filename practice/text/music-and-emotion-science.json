@@ -1,0 +1,161 @@
+{
+ "title": "Music and feelings: what studies show",
+ "intro": "You are learning how music may move people. You also learn what a study can show and what it cannot.",
+ "errors": {
+  "says-more-than-the-study": {
+   "means": "Findings are often told as if they held for everybody, so a big claim sounds normal.",
+   "next": "Ask who took part and what was measured."
+  },
+  "says-the-opposite": {
+   "means": "You may have read too fast and turned the finding round.",
+   "next": "Read the last sentence of the text once more."
+  },
+  "not-in-the-text": {
+   "means": "It may sound likely, but the text does not say it.",
+   "next": "Put a finger on the words that say it."
+  },
+  "misreads-the-numbers": {
+   "means": "Two numbers stand close together, so the wrong one is easy to take.",
+   "next": "Write the two numbers side by side."
+  },
+  "misses-the-second-change": {
+   "means": "One difference stands out, so the other is easy to miss.",
+   "next": "List all that differs between the two rounds."
+  },
+  "misses-who-took-part": {
+   "means": "A group can look normal from the inside.",
+   "next": "Ask who could have answered differently."
+  },
+  "misses-the-comparison": {
+   "means": "A rise looks like proof, but it may have other reasons.",
+   "next": "Ask what would have happened without music."
+  },
+  "doubts-a-fair-test": {
+   "means": "You may expect a flaw every time.",
+   "next": "Check whether the rounds were alike in all but one thing."
+  },
+  "mixes-up-the-routes": {
+   "means": "The routes often work together, so another one can look right.",
+   "next": "Ask what the example is mainly about: the next note, a memory, a voice or a beat."
+  }
+ },
+ "lines": {
+  "study.i1": "What did the group manage? Tap one. Then tap the check mark.",
+  "study.i1.why": "Doing better than guessing is not the same as always being right.",
+  "study.i2": "Why was it important that they had not heard such music before? Tap one. Then tap the check mark.",
+  "study.i2.why": "People who grew up with this music may just have learned what a sad piece is.",
+  "study.i3": "Which sentence goes too far? Tap one. Then tap the check mark.",
+  "study.i3.why": "Three feelings in one kind of piece are far from a whole language.",
+  "study.i4": "How many did better than guessing, at most? Tap one. Then tap the check mark.",
+  "study.i4.why": "Two of them did not, and 21 − 2 = 19.",
+  "study.i5": "Who liked both kinds of chords the same? Tap one. Then tap the check mark.",
+  "study.i5.why": "The villagers showed no preference, while the towns showed a small one and the United States a clear one.",
+  "study.i6": "What speaks against “they just could not hear the difference”? Tap one. Then tap the check mark.",
+  "study.i6.why": "Hearing a difference and preferring one side are two things.",
+  "study.i7": "What does the result suggest? Tap one. Then tap the check mark.",
+  "study.i7.why": "In this study, less contact with Western music went with a smaller preference.",
+  "study.i8": "What would test the idea further? Tap one. Then tap the check mark.",
+  "study.i8.why": "One village can be a special case; others would show whether it holds.",
+  "study.i9": "On what did the two groups agree more? Tap one. Then tap the check mark.",
+  "study.i9.why": "Naming the feeling was more alike than judging it.",
+  "study.i10": "Which report is fair? Tap one. Then tap the check mark.",
+  "study.i10.why": "Two countries are more than one, and less than the whole world.",
+  "study.i11": "A friend says: “So there are exactly thirteen feelings in music.” What is wrong? Tap one. Then tap the check mark.",
+  "study.i11.why": "With other pieces, words or people the number could come out differently.",
+  "study.i12": "What did the people in this study report? Tap one. Then tap the check mark.",
+  "study.i12.why": "They said what the music made them feel.",
+  "study.i13": "What do these people have trouble with? Tap one. Then tap the check mark.",
+  "study.i13.why": "The text says that hearing and other pleasures are normal.",
+  "study.i14": "A class has 30 students. What follows for this class? Tap one. Then tap the check mark.",
+  "study.i14.why": "One in ten is an average over many; a single class can differ.",
+  "study.i15": "Someone does not like music. What does the text let you say? Tap one. Then tap the check mark.",
+  "study.i15.why": "Their hearing and other joys are normal, so people just differ.",
+  "study.i16": "What happened in the silence? Tap one. Then tap the check mark.",
+  "study.i16.why": "In this small group, the pause seemed to calm the body.",
+  "study.i17": "Why is it too early to say “this holds for everybody”? Tap one. Then tap the check mark.",
+  "study.i17.why": "Children, old people and fans of other music were not asked.",
+  "study.i18": "Which sentence fits the study? Tap one. Then tap the check mark.",
+  "study.i18.why": "It measured heart and blood pressure, not health or joy.",
+  "study.i19": "Which patterns made people want to move most? Tap one. Then tap the check mark.",
+  "study.i19.why": "The middle patterns had some surprise, but also a beat to hold on to.",
+  "study.i20": "What may explain the result? Tap one. Then tap the check mark.",
+  "study.i20.why": "The authors think of a balance between what we can predict and what we cannot.",
+  "study.i21": "What does the study not tell us? Tap one. Then tap the check mark.",
+  "study.i21.why": "Only funk drum patterns were tested.",
+  "study.i22": "What is true? Tap one. Then tap the check mark.",
+  "study.i22.why": "Ali went up by 8 and Bo by 8, while Cem went down by 2.",
+  "study.i23": "Which report is right? Tap one. Then tap the check mark.",
+  "study.i23.why": "22 of 40 is a little over half; 18 people said something else.",
+  "study.i24": "What does this suggest? Tap one. Then tap the check mark.",
+  "study.i24.why": "30 against 9, but 20 people felt none even with their own song.",
+  "study.i25": "Who did clearly better than guessing? Tap one. Then tap the check mark.",
+  "study.i25.why": "11 is close to what luck gives; 21 is far above it.",
+  "study.i26": "What must be true? Tap one. Then tap the check mark.",
+  "study.i26.why": "12 + 15 = 27, more than 20, so at least 7 people said both.",
+  "study.i27": "What do we know about Lea, who was there? Tap one. Then tap the check mark.",
+  "study.i27.why": "An average can rise even if one person’s mood falls.",
+  "study.i28": "What can we say for sure? Tap one. Then tap the check mark.",
+  "study.i28.why": "It could be sun, holidays or music, and the numbers cannot tell which.",
+  "study.i29": "Which report is right? Tap one. Then tap the check mark.",
+  "study.i29.why": "It is 45 against 28, and the text does not tell what the other 22 said.",
+  "study.i30": "By how much did it change? Tap one. Then tap the check mark.",
+  "study.i30.why": "16 − 12 = 4. The number 10 counts the people.",
+  "flaw": "A class plans a test about music and feelings. What is the weak spot, if any? Tap one. Then tap the check mark.",
+  "flaw.t": "If both things change, nobody knows which one worked.",
+  "flaw.w": "The result may not hold for others.",
+  "flaw.n": "Without a second round or group, nobody can tell what the music did.",
+  "flaw.f": "The rounds differ only in the thing being tested, and the people are mixed.",
+  "flaw.w1": "Nobody looked whether plants without a radio grew less.",
+  "route": "By which route does the music work here above all? Tap one. Then tap the check mark.",
+  "route.e": "The ear guesses the next moment, and delay, surprise and arrival do the rest.",
+  "route.m": "The feeling comes from an event, a place or a person tied to the music.",
+  "route.v": "Sighs, sobs, shouts and tender tones are known from speech.",
+  "route.b": "Foot, breath or pulse fall in with a regular beat.",
+  "route.w1": "Such a feeling is real, and nobody has to talk about it.",
+  "route.w2": "Learned ties are one reason, and there may be others.",
+  "route.w3": "Babies move to rhythm long before they can dance."
+ },
+ "tasks": {
+  "what-did-the-study-find": {
+   "title": "What did the study find?",
+   "about": "This checks that you can say what a study found, and no more."
+  },
+  "find-the-weak-spot": {
+   "title": "Find the weak spot",
+   "about": "This checks that you can find what is wrong with a small test."
+  },
+  "which-route": {
+   "title": "Which route?",
+   "about": "This checks that you can link an example with a route from music to feeling."
+  },
+  "a-small-fair-test": {
+   "title": "A small fair test",
+   "materials": "paper, pencil, one short tune or tapped rhythm; two or more people, or only the plan",
+   "setup": "Your question: {q}",
+   "say": "Write what you expect.\nMake two versions that differ only in {c}.\nList what stays the same.\nFor each person, toss a coin to pick which comes first.\nAsk for one word about the sound, not about their own feelings. They may point to one of four words.\nPeople who do not hear can feel a rhythm on a table or watch hands.\nCount, and write one sentence no bigger than your numbers.\nAlone: write the plan and ten made-up answers, marked as made up.",
+   "watch": [
+    {
+     "see": "If everybody heard the same version first:",
+     "means": "The order may have made the difference.",
+     "next": "Toss the coin again and ask more people."
+    },
+    {
+     "see": "If someone says a word you did not expect:",
+     "means": "That is a result, not a mistake.",
+     "next": "Write it down as it was said."
+    },
+    {
+     "see": "If two of three people agree:",
+     "means": "That is too few for a rule.",
+     "next": "Write “two of three people I asked.”"
+    },
+    {
+     "see": "If someone looks upset or does not want to go on:",
+     "means": "No test is worth that.",
+     "next": "Stop and be kind. If it is serious, tell a grown-up you trust."
+    }
+   ],
+   "safety": "Nobody has to take part or say why. Choose neutral tunes. Keep the volume so low that you can talk over it; headphones low, or none; sing, do not shout. Nothing loud close to an ear."
+  }
+ }
+}

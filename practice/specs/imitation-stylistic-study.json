@@ -1,0 +1,783 @@
+{
+ "topic": "imitation-stylistic-study",
+ "learner": "self",
+ "understand": {
+  "what": "imitation as practice: you take the build of a sentence or a passage and fill it with your own content",
+  "build": "the build: length, order of the parts, what is repeated, where the news stands, how it opens and ends",
+  "old": "an old way of learning; Benjamin Franklin tells in his life story how he took notes on essays, laid them by, wrote the essays again from the notes and compared",
+  "honest": "builds are free for all; words, special pictures and ideas of others are not yours; if the text leans on one model so that readers could notice, say so: after a line by ...",
+  "many": "several models, not one: you collect moves and choose",
+  "alone": "copying commas is not enough; ask what each part does"
+ },
+ "can": {
+  "same": {
+   "claim": "explain",
+   "does": "compares a model with a new sentence: same build, copied words, or another build"
+  },
+  "pattern": {
+   "claim": "transfer",
+   "does": "finds the sentence that follows a pattern given in words"
+  },
+  "franklin": {
+   "claim": "transfer",
+   "does": "uses the method that Benjamin Franklin describes: notes, a wait, writing again, comparing"
+  },
+  "range": {
+   "claim": "produce",
+   "does": "tells one small scene after three different builds"
+  }
+ },
+ "errors": {
+  "copies-the-words": {
+   "looks": "takes the build for copied words",
+   "suggests": "small words of the build return",
+   "next": "Cross out the small words and see whether the rest is new."
+  },
+  "overlooks-the-build": {
+   "looks": "does not see that the build is the same",
+   "suggests": "the content is far away",
+   "next": "write the parts of both under one another"
+  },
+  "goes-by-the-subject": {
+   "looks": "goes by the subject",
+   "suggests": "both speak of the same thing",
+   "next": "cross out the nouns and compare what is left"
+  },
+  "overlooks-a-changed-part": {
+   "looks": "overlooks that a part is missing or moved",
+   "suggests": "most of it fits",
+   "next": "check part by part against the pattern"
+  },
+  "takes-an-echo-for-new": {
+   "looks": "does not see that the words are the model’s own",
+   "suggests": "one word is new",
+   "next": "count how many main words are the same"
+  }
+ },
+ "tasks": [
+  {
+   "id": "same-build-new-words",
+   "can": "same",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "same",
+    "groups": {
+     "k": "The build, with new content",
+     "w": "Its words, with little change",
+     "n": "Only the subject, not the build or the words"
+    },
+    "items": [
+     {
+      "t": "Model: “She opened the door, looked at the rain, and closed it again.”\nNew: “He lifted the lid, smelled the soup, and put it down again.”",
+      "g": "k",
+      "w": "k1",
+      "e": {
+       "w": "copies-the-words",
+       "n": "overlooks-the-build"
+      }
+     },
+     {
+      "t": "Model: “She opened the door, looked at the rain, and closed it again.”\nNew: “She opened the door, looked at the snow, and closed it again.”",
+      "g": "w",
+      "w": "w1",
+      "e": {
+       "k": "takes-an-echo-for-new",
+       "n": "takes-an-echo-for-new"
+      }
+     },
+     {
+      "t": "Model: “Nobody spoke. The clock did.”\nNew: “It was so quiet that we heard every tick.”",
+      "g": "n",
+      "w": "n1",
+      "e": {
+       "k": "goes-by-the-subject",
+       "w": "goes-by-the-subject"
+      }
+     },
+     {
+      "t": "Model: “Nobody spoke. The clock did.”\nNew: “Nobody danced. The curtains did.”",
+      "g": "k",
+      "w": "k2",
+      "e": {
+       "w": "copies-the-words",
+       "n": "overlooks-the-build"
+      }
+     },
+     {
+      "t": "Model: “The harbor smelled of tar, rope and goodbye.”\nNew: “The old harbor smelled of rope, tar and goodbye.”",
+      "g": "w",
+      "w": "w2",
+      "e": {
+       "k": "takes-an-echo-for-new",
+       "n": "takes-an-echo-for-new"
+      }
+     },
+     {
+      "t": "Model: “Where the road ends, the sea begins.”\nNew: “You can drive all the way to the beach.”",
+      "g": "n",
+      "w": "n2",
+      "e": {
+       "k": "goes-by-the-subject",
+       "w": "goes-by-the-subject"
+      }
+     },
+     {
+      "t": "Model: “Where the road ends, the sea begins.”\nNew: “Where the lamp fails, the owl wakes.”",
+      "g": "k",
+      "w": "k3",
+      "e": {
+       "w": "copies-the-words",
+       "n": "overlooks-the-build"
+      }
+     },
+     {
+      "t": "Model: “He counted the stairs because he did not trust them.”\nNew: “She counted the stairs, because she could not trust them.”",
+      "g": "w",
+      "w": "w3",
+      "e": {
+       "k": "takes-an-echo-for-new",
+       "n": "takes-an-echo-for-new"
+      }
+     },
+     {
+      "t": "Model: “Old, bent, and proud, the tree leaned over the wall.”\nNew: “Storms have pushed an oak in our yard to one side.”",
+      "g": "n",
+      "w": "n3",
+      "e": {
+       "k": "goes-by-the-subject",
+       "w": "goes-by-the-subject"
+      }
+     },
+     {
+      "t": "Model: “My uncle collects keys, and he has no door.”\nNew: “My teacher collects maps, and she never travels.”",
+      "g": "k",
+      "w": "k4",
+      "e": {
+       "w": "copies-the-words",
+       "n": "overlooks-the-build"
+      }
+     },
+     {
+      "t": "Model: “The town slept with one eye open.”\nNew: “The whole town was sleeping with one eye open.”",
+      "g": "w",
+      "w": "w4",
+      "e": {
+       "k": "takes-an-echo-for-new",
+       "n": "takes-an-echo-for-new"
+      }
+     },
+     {
+      "t": "Model: “It was not the cold that woke me; it was the silence.”\nNew: “I could not sleep, since the room was freezing.”",
+      "g": "n",
+      "w": "n4",
+      "e": {
+       "k": "goes-by-the-subject",
+       "w": "goes-by-the-subject"
+      }
+     },
+     {
+      "t": "Model: “Old, bent, and proud, the tree leaned over the wall.”\nNew: “Wet, late, and happy, the twins fell into the kitchen.”",
+      "g": "k",
+      "w": "k5",
+      "e": {
+       "w": "copies-the-words",
+       "n": "overlooks-the-build"
+      }
+     },
+     {
+      "t": "Model: “Grandma folded the letter as if it could break.”\nNew: “Grandma folded the old letter as if it could break.”",
+      "g": "w",
+      "w": "w5",
+      "e": {
+       "k": "takes-an-echo-for-new",
+       "n": "takes-an-echo-for-new"
+      }
+     },
+     {
+      "t": "Model: “First the birds left. Then the leaves. Then we did.”\nNew: “By November the garden was empty, and so was the house.”",
+      "g": "n",
+      "w": "n5",
+      "e": {
+       "k": "goes-by-the-subject",
+       "w": "goes-by-the-subject"
+      }
+     },
+     {
+      "t": "Model: “It was not the cold that woke me; it was the silence.”\nNew: “It was not the price that stopped her; it was the color.”",
+      "g": "k",
+      "w": "k6",
+      "e": {
+       "w": "copies-the-words",
+       "n": "overlooks-the-build"
+      }
+     },
+     {
+      "t": "Model: “The bell rang, and forty shoes ran for the gate.”\nNew: “The bell rang, and forty shoes raced for the gate.”",
+      "g": "w",
+      "w": "w6",
+      "e": {
+       "k": "takes-an-echo-for-new",
+       "n": "takes-an-echo-for-new"
+      }
+     },
+     {
+      "t": "Model: “In the kitchen, bread; in the yard, bees; in the attic, my brother.”\nNew: “Each of us was busy somewhere in the house.”",
+      "g": "n",
+      "w": "n6",
+      "e": {
+       "k": "goes-by-the-subject",
+       "w": "goes-by-the-subject"
+      }
+     },
+     {
+      "t": "Model: “First the birds left. Then the leaves. Then we did.”\nNew: “First the chairs went. Then the piano. Then the roof did.”",
+      "g": "k",
+      "w": "k7",
+      "e": {
+       "w": "copies-the-words",
+       "n": "overlooks-the-build"
+      }
+     },
+     {
+      "t": "Model: “Winter came in without knocking.”\nNew: “That year, winter came in without knocking.”",
+      "g": "w",
+      "w": "w7",
+      "e": {
+       "k": "takes-an-echo-for-new",
+       "n": "takes-an-echo-for-new"
+      }
+     },
+     {
+      "t": "Model: “You think you know a street until you walk it at night.”\nNew: “After dark, even the way home looks strange.”",
+      "g": "n",
+      "w": "n7",
+      "e": {
+       "k": "goes-by-the-subject",
+       "w": "goes-by-the-subject"
+      }
+     },
+     {
+      "t": "Model: “You think you know a street until you walk it at night.”\nNew: “You think you know a song until you hear it slowed down.”",
+      "g": "k",
+      "w": "k8",
+      "e": {
+       "w": "copies-the-words",
+       "n": "overlooks-the-build"
+      }
+     },
+     {
+      "t": "Model: “His laugh arrived before he did.”\nNew: “Her laugh arrived before she did.”",
+      "g": "w",
+      "w": "w8",
+      "e": {
+       "k": "takes-an-echo-for-new",
+       "n": "takes-an-echo-for-new"
+      }
+     },
+     {
+      "t": "Model: “The kettle, the cat, the clock: everything in the house had a voice.”\nNew: “Our home was never quiet, not even at three in the morning.”",
+      "g": "n",
+      "w": "n8",
+      "e": {
+       "k": "goes-by-the-subject",
+       "w": "goes-by-the-subject"
+      }
+     },
+     {
+      "t": "Model: “In the kitchen, bread; in the yard, bees; in the attic, my brother.”\nNew: “On the shelf, jars; on the floor, sand; on the ladder, the mayor.”",
+      "g": "k",
+      "w": "k9",
+      "e": {
+       "w": "copies-the-words",
+       "n": "overlooks-the-build"
+      }
+     },
+     {
+      "t": "Model: “We ate the soup in silence and the silence for dessert.”\nNew: “We ate our soup in silence, and silence for dessert.”",
+      "g": "w",
+      "w": "w9",
+      "e": {
+       "k": "takes-an-echo-for-new",
+       "n": "takes-an-echo-for-new"
+      }
+     },
+     {
+      "t": "Model: “He left. She laughed. The dog looked from one to the other.”\nNew: “The couple parted that evening, and their pet did not understand why.”",
+      "g": "n",
+      "w": "n9",
+      "e": {
+       "k": "goes-by-the-subject",
+       "w": "goes-by-the-subject"
+      }
+     },
+     {
+      "t": "Model: “If the fox comes, bar the gate; if the wind comes, hold the roof.”\nNew: “If the guests come, light the lamps; if the bill comes, blow them out.”",
+      "g": "k",
+      "w": "k10",
+      "e": {
+       "w": "copies-the-words",
+       "n": "overlooks-the-build"
+      }
+     },
+     {
+      "t": "Model: “The bridge remembers every foot.”\nNew: “The bridge remembers every single foot that crossed it.”",
+      "g": "w",
+      "w": "w10",
+      "e": {
+       "k": "takes-an-echo-for-new",
+       "n": "takes-an-echo-for-new"
+      }
+     },
+     {
+      "t": "Model: “Speak to the horse, not to the cart.”\nNew: “Since animals can hear you and wagons cannot, talk to the animals.”",
+      "g": "n",
+      "w": "n10",
+      "e": {
+       "k": "goes-by-the-subject",
+       "w": "goes-by-the-subject"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-one-fits-the-pattern",
+   "can": "pattern",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "pattern",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Pattern: place first, then the verb, then a surprise.",
+      "a": "Under the piano slept a goat.",
+      "no": {
+       "A goat slept under the piano.": "overlooks-a-changed-part",
+       "The piano was played by a goat.": "goes-by-the-subject"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Pattern: three verbs, the last one undoes the first.",
+      "a": "She packed, called a taxi, and unpacked.",
+      "no": {
+       "She packed, called a taxi, and left.": "overlooks-a-changed-part",
+       "Packing and unpacking is hard.": "goes-by-the-subject"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Pattern: a long sentence, then one of two words.",
+      "a": "We had waited all morning in the hall with our coats on. Nobody came.",
+      "no": {
+       "Nobody came. We had waited all morning in the hall with our coats on.": "overlooks-a-changed-part",
+       "We had waited all morning in the hall, and nobody came.": "overlooks-a-changed-part"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Pattern: “not … but …,” with two people.",
+      "a": "Not the captain but the cook found land.",
+      "no": {
+       "Not the wind but the tide moved us.": "overlooks-a-changed-part",
+       "The captain and the cook found land.": "goes-by-the-subject"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Pattern: a question, then an answer of one word.",
+      "a": "What did we find in the safe? Dust.",
+      "no": {
+       "What did we find in the safe? We found only dust.": "overlooks-a-changed-part",
+       "We found dust in the safe, or did we?": "goes-by-the-subject"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Pattern: each part begins with the last word of the part before.",
+      "a": "The rain brought mud, mud brought boots, boots brought trouble.",
+      "no": {
+       "The rain brought mud, the rain brought boots, the rain brought trouble.": "overlooks-a-changed-part",
+       "Mud and boots brought trouble in the rain.": "goes-by-the-subject"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Pattern: three descriptions, then the name.",
+      "a": "Small, loud and always hungry, Pip ruled the yard.",
+      "no": {
+       "Pip, small, loud and always hungry, ruled the yard.": "overlooks-a-changed-part",
+       "Small and loud, Pip ruled the yard.": "overlooks-a-changed-part"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Pattern: “the more …, the less …”",
+      "a": "The more he explained, the less we knew.",
+      "no": {
+       "The more he explained, the more we knew.": "overlooks-a-changed-part",
+       "He explained a lot, and we knew little.": "goes-by-the-subject"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Pattern: a list of things, then a dash or colon, then what they are.",
+      "a": "Salt, string, a candle: that was all we had.",
+      "no": {
+       "All we had was this: salt, string, a candle.": "overlooks-a-changed-part",
+       "We had salt and string but no candle.": "goes-by-the-subject"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Pattern: speak to a thing as if it could hear.",
+      "a": "Old boots, you have carried me far enough.",
+      "no": {
+       "My old boots have carried me far enough.": "overlooks-a-changed-part",
+       "I told my friend about my old boots.": "goes-by-the-subject"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Pattern: begin and end with the same word.",
+      "a": "Quiet was the house, and we kept it quiet.",
+      "no": {
+       "The house was quiet, and we kept it so.": "overlooks-a-changed-part",
+       "Quiet was the house, and we kept it that way.": "overlooks-a-changed-part"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Pattern: an order, then the reason in a new short sentence.",
+      "a": "Lock the gate. The goats are clever.",
+      "no": {
+       "Lock the gate, because the goats are clever.": "overlooks-a-changed-part",
+       "The goats are clever. They know the gate.": "goes-by-the-subject"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Pattern: two sentences that differ in one word only.",
+      "a": "He asked for bread. He asked for time.",
+      "no": {
+       "He asked for bread. She asked for time.": "overlooks-a-changed-part",
+       "He asked for bread and for time.": "overlooks-a-changed-part"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Pattern: a comparison with something from the kitchen.",
+      "a": "His voice was as flat as an old pancake.",
+      "no": {
+       "His voice was as flat as an old road.": "overlooks-a-changed-part",
+       "His voice came flat from the kitchen.": "goes-by-the-subject"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Pattern: time first, then a short clause, then “and” with a longer one.",
+      "a": "At dawn it stopped, and the whole valley came out to look.",
+      "no": {
+       "It stopped at dawn, and the whole valley came out to look.": "overlooks-a-changed-part",
+       "At dawn the whole valley came out to look, and it stopped.": "overlooks-a-changed-part"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Pattern: say what is not there, three times.",
+      "a": "No lamp, no path, no moon.",
+      "no": {
+       "No lamp, a path, no moon.": "overlooks-a-changed-part",
+       "It was dark, and we had no lamp.": "goes-by-the-subject"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Pattern: a statement, then a sentence that takes part of it back.",
+      "a": "I never eat cake. Except on Sundays.",
+      "no": {
+       "I never eat cake. It is far too sweet for me.": "overlooks-a-changed-part",
+       "I eat cake on days that I like.": "goes-by-the-subject"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Pattern: subject, a pause with extra facts, then the verb as the last word.",
+      "a": "The clock, which nobody had wound since Easter, struck.",
+      "no": {
+       "The clock, which nobody had wound since Easter, struck twelve times.": "overlooks-a-changed-part",
+       "The clock struck, though nobody had wound it.": "overlooks-a-changed-part"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Pattern: three sentences, each longer than the one before.",
+      "a": "It rained. It rained on us. It rained on us and on the cake.",
+      "no": {
+       "It rained on us and on the cake. It rained on us. It rained.": "overlooks-a-changed-part",
+       "It rained on us, on the cake and on the band.": "goes-by-the-subject"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Pattern: “some …, others …, and one …”",
+      "a": "Some sang, others hummed, and one snored.",
+      "no": {
+       "Some sang, others hummed, and all went home.": "overlooks-a-changed-part",
+       "They sang and hummed until one snored.": "goes-by-the-subject"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Pattern: tell the end first, then how it began.",
+      "a": "The barn burned down. It started with a hiccup.",
+      "no": {
+       "It started with a hiccup. The barn burned down.": "overlooks-a-changed-part",
+       "The barn was old, and it burned down.": "goes-by-the-subject"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Pattern: a sound, then who made it.",
+      "a": "Tap, tap. It was my neighbor with her hammer.",
+      "no": {
+       "My neighbor went tap, tap with her hammer.": "overlooks-a-changed-part",
+       "My neighbor has a hammer and is loud.": "goes-by-the-subject"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Pattern: a wish that begins with “if only,” with no result.",
+      "a": "If only the walls could keep a secret.",
+      "no": {
+       "If the walls could keep a secret, I would talk.": "overlooks-a-changed-part",
+       "The walls cannot keep a secret.": "goes-by-the-subject"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Pattern: two numbers, the second one a surprise.",
+      "a": "Nine people ate, and forty plates were dirty.",
+      "no": {
+       "Nine people ate, and the plates were dirty.": "overlooks-a-changed-part",
+       "Many people ate from many plates.": "goes-by-the-subject"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "notes-sleep-rewrite",
+   "can": "franklin",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "the first paragraph of a story that you like",
+      "n": "four or five words for each sentence"
+     },
+     {
+      "p": "a paragraph that explains how something works",
+      "n": "one key word and one small drawing for each sentence"
+     },
+     {
+      "p": "a short speech or a piece of one",
+      "n": "what each sentence does: asks, tells, repeats, turns"
+     },
+     {
+      "p": "a poem of eight to twelve lines",
+      "n": "the picture or thing of each line; then write it as prose, and from the prose as a poem again"
+     }
+    ]
+   },
+   "materials": "a printed text, paper, pencil",
+   "setup": "choose {p}, not longer than eight sentences",
+   "ask": "make short notes: {n} | put the text away for a day or more | write the passage again from your notes alone | lay both side by side; mark three places where they differ | for each: what does the first writer’s way do that yours does not? and is there one where yours is better? | write the first writer’s name on your page, since the thoughts are not yours",
+   "watch": [
+    {
+     "see": "you remember it word for word",
+     "means": "the wait was too short, or you know it well",
+     "next": "take a new text"
+    },
+    {
+     "see": "you see only that yours is worse",
+     "means": "that teaches nothing",
+     "next": "name one move: a short sentence, a word that returns, a late verb"
+    },
+    {
+     "see": "yours is longer",
+     "means": "often, since you explain more",
+     "next": "ask what the writer left to the reader"
+    },
+    {
+     "see": "you want to hand it in as your own",
+     "means": "the thoughts and the order are another person’s",
+     "next": "keep it as practice"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "three-models-one-scene",
+   "can": "range",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "somebody waits for a bus"
+     },
+     {
+      "c": "a pot boils over in a comic"
+     },
+     {
+      "c": "two people carry a sofa up the stairs"
+     },
+     {
+      "c": "a dog sees snow for the first time"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a scene: {c}",
+   "ask": "build 1, short: “He left. She laughed. The dog looked from one to the other.” | build 2, a row: “In the kitchen, bread; in the yard, bees; in the attic, my brother.” | build 3, a turn: “It was not the cold that woke me; it was the silence.” | write your scene three times, two to four sentences each, once after each build; none of the model’s words | which build found something that you had not planned to say? | write it a fourth time, mixing what you want to keep",
+   "watch": [
+    {
+     "see": "your version keeps “it was the silence”",
+     "means": "that is the model’s idea",
+     "next": "keep “not … but …” and fill in your own"
+    },
+    {
+     "see": "all three tell the same facts in the same order",
+     "means": "the build has not reached the content",
+     "next": "let the row name things, let the turn correct a guess"
+    },
+    {
+     "see": "one build does not fit your scene",
+     "means": "good to know",
+     "next": "say what it is made for"
+    },
+    {
+     "see": "it sounds like somebody else",
+     "means": "at this point it should",
+     "next": "the fourth version is yours"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "who wrote it; your own voice": "writer-voice-development",
+  "what a choice does to readers": "rhetorical-analysis",
+  "rules for sources in school work": "ask the teacher; only the honest basis is on the page",
+  "how good an imitation is": "never scored"
+ },
+ "sources": [
+  "https://www.gutenberg.org/files/20203/20203-h/20203-h.htm",
+  "https://www.gutenberg.org/files/98/98-h/98-h.htm",
+  "https://www.gutenberg.org/files/23/23-h/23-h.htm"
+ ],
+ "lines": {
+  "same": "What does the new sentence take from the model?",
+  "same.k": "the parts stand in the same order and do the same work, but the content is new",
+  "same.w": "most of the main words are the model’s own",
+  "same.n": "The subject is close, but the build is another one, and so are the main words.",
+  "same.k1": "three acts, the last one undoes the first",
+  "same.w1": "one word is new",
+  "same.n1": "One sentence about the quiet takes the place of two short ones.",
+  "same.k2": "a short “nobody,” then a thing that does it",
+  "same.w2": "the same words in another order",
+  "same.n2": "It is about a road and the sea, but no end is followed by a beginning.",
+  "same.k3": "“where” with an end, then a beginning",
+  "same.w3": "the special idea is the model’s",
+  "same.n3": "The three descriptions no longer open the sentence.",
+  "same.k4": "a habit, then a fact that does not fit it",
+  "same.w4": "the picture is the model’s",
+  "same.n4": "The turn “not this but that” is gone.",
+  "same.k5": "three descriptions, then the subject and what it does",
+  "same.w5": "Only “old” is new.",
+  "same.n5": "One sentence about an empty garden takes the place of three steps.",
+  "same.k6": "not this but that",
+  "same.w6": "the special picture, “forty shoes ran,” is the model’s",
+  "same.n6": "The row of places is gone.",
+  "same.k7": "three steps, two of them short",
+  "same.w7": "an opening is new, the picture is not",
+  "same.n7": "The turn with “until” is gone.",
+  "same.k8": "“you think you know … until”",
+  "same.w8": "only the person has changed",
+  "same.n8": "No list opens the sentence.",
+  "same.k9": "three places with one thing each, a person last",
+  "same.w9": "the joke is the model’s",
+  "same.n9": "Two short sentences and a longer one have become one.",
+  "same.k10": "two conditions, two orders",
+  "same.w10": "the idea and the words are the model’s",
+  "same.n10": "The short order has become an explanation.",
+  "pattern.i1": "Which sentence follows the whole pattern?",
+  "pattern.i1.why": "under the piano, slept, a goat",
+  "pattern.i2": "Which sentence follows the whole pattern?",
+  "pattern.i2.why": "“unpacked” undoes “packed”",
+  "pattern.i3": "Which sentence follows the whole pattern?",
+  "pattern.i3.why": "long, then two words",
+  "pattern.i4": "Which sentence follows the whole pattern?",
+  "pattern.i4.why": "captain and cook are the two people",
+  "pattern.i5": "Which sentence follows the whole pattern?",
+  "pattern.i5.why": "question; “Dust.”",
+  "pattern.i6": "Which sentence follows the whole pattern?",
+  "pattern.i6.why": "mud, mud; boots, boots",
+  "pattern.i7": "Which sentence follows the whole pattern?",
+  "pattern.i7.why": "three descriptions before “Pip”",
+  "pattern.i8": "Which sentence follows the whole pattern?",
+  "pattern.i8.why": "more, then less",
+  "pattern.i9": "Which sentence follows the whole pattern?",
+  "pattern.i9.why": "the list comes first",
+  "pattern.i10": "Which sentence follows the whole pattern?",
+  "pattern.i10.why": "“you” speaks to the boots",
+  "pattern.i11": "Which sentence follows the whole pattern?",
+  "pattern.i11.why": "“quiet” opens and closes it",
+  "pattern.i12": "Which sentence follows the whole pattern?",
+  "pattern.i12.why": "an order; a short sentence with the reason",
+  "pattern.i13": "Which sentence follows the whole pattern?",
+  "pattern.i13.why": "only “bread” and “time” differ",
+  "pattern.i14": "Which sentence follows the whole pattern?",
+  "pattern.i14.why": "a pancake belongs to the kitchen",
+  "pattern.i15": "Which sentence follows the whole pattern?",
+  "pattern.i15.why": "time; short; longer",
+  "pattern.i16": "Which sentence follows the whole pattern?",
+  "pattern.i16.why": "three times “no”",
+  "pattern.i17": "Which sentence follows the whole pattern?",
+  "pattern.i17.why": "“except” takes it back",
+  "pattern.i18": "Which sentence follows the whole pattern?",
+  "pattern.i18.why": "“struck” is the last word",
+  "pattern.i19": "Which sentence follows the whole pattern?",
+  "pattern.i19.why": "two, four, and eight words",
+  "pattern.i20": "Which sentence follows the whole pattern?",
+  "pattern.i20.why": "some, others, one",
+  "pattern.i21": "Which sentence follows the whole pattern?",
+  "pattern.i21.why": "end, then beginning",
+  "pattern.i22": "Which sentence follows the whole pattern?",
+  "pattern.i22.why": "the sound stands first and alone",
+  "pattern.i23": "Which sentence follows the whole pattern?",
+  "pattern.i23.why": "only the wish, no result",
+  "pattern.i24": "Which sentence follows the whole pattern?",
+  "pattern.i24.why": "nine, then forty"
+ }
+}

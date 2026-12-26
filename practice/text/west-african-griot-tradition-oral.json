@@ -93,7 +93,7 @@
   }
  },
  "lines": {
-  "work": "Which part of the work does this made-up scene show most clearly?",
+  "work": "Which part of the work does this made-up scene show most clearly? Tap one. Then tap the check mark.",
   "work.m": "Who descends from whom, and what happened.",
   "work.p": "A person is honored in words or song and reminded of what is expected.",
   "work.c": "Advice, messages, peace.",
@@ -130,7 +130,7 @@
   "work.w30": "The rules of the craft are explained.",
   "work.w31": "The craft gets a new classroom.",
   "work.w32": "He learns to tell it in his own way.",
-  "use": "Somebody uses a griot’s telling as a source. What is this person doing?",
+  "use": "Somebody uses a griot’s telling as a source. What is this person doing? Tap one. Then tap the check mark.",
   "use.w": "Patron, listeners and occasion are weighed.",
   "use.k": "A second voice, a text or a find is set beside it.",
   "use.e": "Nothing is asked, everything is believed.",

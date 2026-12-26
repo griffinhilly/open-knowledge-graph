@@ -1,0 +1,217 @@
+{
+ "title": "Do it yourself or hire someone",
+ "intro": "You are learning to split a repair into parts and give each part to the right person. You also learn when to stop.",
+ "errors": {
+  "too-careful": {
+   "means": "This stops or hands on something safe and simple. Not every sign in a house is an emergency.",
+   "next": "Write down what was seen and what would really go wrong."
+  },
+  "acts-too-early": {
+   "means": "This starts before one important thing is known. You may want to see progress.",
+   "next": "Ask which single fact could change the plan, and get that first."
+  },
+  "stays-in-danger": {
+   "means": "This step leaves somebody in danger. It may not be clear yet who could get hurt.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "waits-too-long": {
+   "means": "This puts off something that gets worse by itself. You may be looking at today only.",
+   "next": "Ask what water, weight or weather will do to this in a year."
+  },
+  "goes-by-price": {
+   "means": "Here the price decided alone. You may be seeing only the number at the bottom.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "old-rule": {
+   "means": "This follows a rule that many people repeat. You may have heard it often and never tested it.",
+   "next": "Ask what would have to be true for this rule to work here."
+  },
+  "wrong-number": {
+   "means": "This number does not fit. You may have used the wrong size, unit or step.",
+   "next": "Write each number with its unit, then do the sum again."
+  },
+  "reads-past-the-case": {
+   "means": "A word or a number in the case was passed over. You may have read fast.",
+   "next": "Read the case again and put a finger on each number, time and place."
+  },
+  "more-is-better": {
+   "means": "This takes more force, more product or a bigger size. More does not always help.",
+   "next": "Ask where the extra goes."
+  },
+  "sure-too-soon": {
+   "means": "This calls something proved that is only possible. One sign may look like the whole story.",
+   "next": "Name one other cause that would leave the same sign."
+  },
+  "does-not-know-it-yet": {
+   "means": "This answer does not fit the case. This fact may be new to you.",
+   "next": "Read the reason, then find the word in the case that points to it."
+  },
+  "goes-by-the-look": {
+   "means": "This goes by how it looks. What matters may not be visible.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "does-too-much": {
+   "means": "This job belongs to a grown-up or a licensed professional. You may want to help or to save money.",
+   "next": "Ask what is the worst thing that could happen, and who is trained for it."
+  },
+  "starts-at-the-end": {
+   "means": "You tapped the steps from last to first. You may have started from the result.",
+   "next": "Ask which step needs nothing before it."
+  },
+  "swaps-two-steps": {
+   "means": "Two steps changed places. You may not see yet what the later step needs.",
+   "next": "Ask whether this step could be done if the other one were missing."
+  }
+ },
+ "tasks": {
+  "what-now": {
+   "title": "What comes next?",
+   "about": "This checks that you can choose between carrying on, finding out and stopping."
+  },
+  "judge-the-plan": {
+   "title": "Test the plan",
+   "about": "This checks that you can find the weak step in a plan or a sum."
+  },
+  "decide-in-order": {
+   "title": "Decide in order",
+   "about": "This checks that you can put the steps of a decision in order."
+  },
+  "split-the-job": {
+   "title": "Split the job",
+   "materials": "Paper and a pencil.",
+   "setup": "The job: {job}.\nThe home: {home}.",
+   "say": "Write the job as six small parts, each with a verb.\nBehind each part write one of three: you, a grown-up, a professional.\nMark the first fact that must be known before anybody starts.\nWrite one stop sign: “If we find ..., we stop.”\nAsk of each grown-up part: what if the first try fails?\nThen compare:\n{key}",
+   "watch": [
+    {
+     "see": "If one person does all six parts:",
+     "means": "The job has not been split yet.",
+     "next": "Look for a part that is only looking, measuring or asking."
+    },
+    {
+     "see": "If your stop sign is “when we are tired”:",
+     "means": "That is wise, but it says nothing about the job.",
+     "next": "Name something that could come to light behind or below."
+    },
+    {
+     "see": "If your key differs from ours but nobody is in danger:",
+     "means": "There is more than one good split.",
+     "next": "Write the reason for the part that differs."
+    },
+    {
+     "see": "If you gave yourself a tool:",
+     "means": "Your parts are looking, writing, measuring and asking.",
+     "next": "Hand that part to a grown-up and take the note about it."
+    }
+   ],
+   "safety": "Paper only: no tool, no blade, no chemical, no ladder. A grown-up decides, signs and does the work. Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up.",
+   "values": {
+    "You: measure, list, compare prices. First fact: may the old floor and its glue hold asbestos, and the paint lead? A professional takes the samples and does the old floor. Stop sign: soft wood under the floor": "You: measure, list, compare prices. First fact: may the old floor and its glue hold asbestos, and the paint lead? A professional takes the samples and does the old floor. Stop sign: soft wood under the floor.",
+    "You: choose colors, measure, cover furniture. Electrician: the lamp. Grown-up: the paint, from a ladder. First fact: can the ceiling box hold the weight? Stop sign: brown or cracked wires": "You: choose colors, measure, cover furniture. Electrician: the lamp. Grown-up: the paint, from a ladder. First fact: can the ceiling box hold the weight? Stop sign: brown or cracked wires.",
+    "First fact: the landlord decides. You: photo, date, a drawing of the gap, the letter. The landlord sends somebody. Stop sign: any work without a written yes": "First fact: the landlord decides. You: photo, date, a drawing of the gap, the letter. The landlord sends somebody. Stop sign: any work without a written yes.",
+    "You: mark the step, keep people away from it, take a photo. Grown-up: judge from the side. Carpenter: the step, if the side beam is touched. First fact: is the wood below sound? Stop sign: more than one soft step": "You: mark the step, keep people away from it, take a photo. Grown-up: judge from the side. Carpenter: the step, if the side beam is touched. First fact: is the wood below sound? Stop sign: more than one soft step."
+   }
+  }
+ },
+ "lines": {
+  "now": "The home was built in 2005 and the family owns it, unless the case says otherwise. A grown-up is at work. What comes next? Tap one. Then tap the check mark.",
+  "now.go": "A small slip that can be put right.",
+  "now.find": "One missing fact could change the plan.",
+  "now.stop": "Somebody could get hurt or the damage grows.",
+  "now.w1": "A small hole can be filled, and the screw goes in again.",
+  "now.w2": "The second coat is already part of the plan.",
+  "now.w3": "It can be smoothed or wiped off while it is soft.",
+  "now.w4": "The maker's sheet names the cure, and nothing is damaged.",
+  "now.w5": "It is a matter of looks, and two screws put it right.",
+  "now.w6": "Filler shrinks, and the label has planned for it.",
+  "now.w7": "Time is lost, but nothing has gone wrong.",
+  "now.w8": "A small cost that a budget with some reserve can take.",
+  "now.w9": "The list explains them.",
+  "now.w10": "The method works; the second hinge gets the same.",
+  "now.w11": "Before 1978 the paint may hold lead, so age and test come first.",
+  "now.w12": "The wall belongs to somebody else, so the owner is asked first.",
+  "now.w13": "One measurement decides whether a permit is needed.",
+  "now.w14": "The right part has to be found before the old one comes off.",
+  "now.w15": "The maker's sheet settles it.",
+  "now.w16": "Opening it could end a warranty that still pays.",
+  "now.w17": "A cable may run there; what is behind the wall must be known first.",
+  "now.w18": "Without a label nobody knows what it holds or how to use it.",
+  "now.w19": "The area has to be measured before anything is bought.",
+  "now.w20": "A part for another model does not fit.",
+  "now.w21": "The leak cannot be held, so a plumber is needed at once.",
+  "now.w22": "It has been too hot inside; that is work for an electrician.",
+  "now.w23": "Rot in a beam concerns what holds the house up.",
+  "now.w24": "Taking away support can bring the floor down.",
+  "now.w25": "It may hold asbestos; it is left alone and a trained person samples it.",
+  "now.w26": "Lead dust harms, so a lead-safe certified contractor does it.",
+  "now.w27": "Gas work is for licensed people, also when it is one hose.",
+  "now.w28": "A ladder needs level ground; a trained person has other equipment.",
+  "now.w29": "The rule counts for the second half too.",
+  "now.w30": "A pipe has been hit; a grown-up shuts the main water valve and calls a plumber.",
+  "plan.i1": "What is missing here? Tap one. Then tap the check mark.",
+  "plan.i1.why": "A grown-up can clear the room and paint, while a tiler sets the tiles.",
+  "plan.i2": "What does the family's share save? Tap one. Then tap the check mark.",
+  "plan.i2.why": "500 less 380 is 120.",
+  "plan.i3": "What does the job cost if it goes wrong? Tap one. Then tap the check mark.",
+  "plan.i3.why": "The 90 dollars are already spent when the 400 come.",
+  "plan.i4": "What did it cost per family on average? Tap one. Then tap the check mark.",
+  "plan.i4.why": "10 × 60 is 600, 3 × 200 is 600; 1,200 for ten families.",
+  "plan.i5": "Which question is better than “could you”? Tap one. Then tap the check mark.",
+  "plan.i5.why": "A mistake in a wire can start a fire years later; that decides, not the wish.",
+  "plan.i6": "What comes before the sandpaper? Tap one. Then tap the check mark.",
+  "plan.i6.why": "Before 1978 paint often held lead; dust harms wherever it goes.",
+  "plan.i7": "What does the test say about asbestos in the filler? Tap one. Then tap the check mark.",
+  "plan.i7.why": "A lead test looks for lead only; filler needs its own sample.",
+  "plan.i8": "Who is called first? Tap one. Then tap the check mark.",
+  "plan.i8.why": "A repair by somebody else could end the warranty.",
+  "plan.i9": "What may follow? Tap one. Then tap the check mark.",
+  "plan.i9.why": "The walls belong to the owner, and the lease may say how they must look.",
+  "plan.i10": "Which can a beginner learn on? Tap one. Then tap the check mark.",
+  "plan.i10.why": "A knob can be tried ten times; a buzzing panel needs an electrician today, and nobody else touches it.",
+  "plan.i11": "What does the family give up? Tap one. Then tap the check mark.",
+  "plan.i11.why": "An inspector looks for mistakes that a finished wall would hide.",
+  "plan.i12": "How much less does doing it alone cost? Tap one. Then tap the check mark.",
+  "plan.i12.why": "25 plus 70 is 95; 180 less 95 is 85.",
+  "plan.i13": "What changes? Tap one. Then tap the check mark.",
+  "plan.i13.why": "A borrowed tool lowers the cost and leaves the risk as it was.",
+  "plan.i14": "What did the video probably leave out? Tap one. Then tap the check mark.",
+  "plan.i14.why": "Films are cut, and old houses are never as clean as the example.",
+  "plan.i15": "What is the wise next step? Tap one. Then tap the check mark.",
+  "plan.i15.why": "A valve that breaks lets the water run with nothing to stop it.",
+  "plan.i16": "What does the family ask before signing? Tap one. Then tap the check mark.",
+  "plan.i16.why": "“As needed” has no end; the FTC says that work, material, date and price belong in writing.",
+  "plan.i17": "What could still cost a lot? Tap one. Then tap the check mark.",
+  "plan.i17.why": "A roof is for trained, insured people; free work does not pay a hospital.",
+  "plan.i18": "How does the job change? Tap one. Then tap the check mark.",
+  "plan.i18.why": "Everybody stays off until somebody trained has looked at the beam.",
+  "plan.i19": "Where does the list end for them? Tap one. Then tap the check mark.",
+  "plan.i19.why": "Wires and gas do not forgive a first try; closet and nail hole do.",
+  "plan.i20": "What does the lower price not show? Tap one. Then tap the check mark.",
+  "plan.i20.why": "Time without the room is a cost too, and only the family can weigh it.",
+  "plan.i21": "Which question tests this? Tap one. Then tap the check mark.",
+  "plan.i21.why": "Water keeps working on wood, day and night.",
+  "plan.i22": "What does a grown-up do? Tap one. Then tap the check mark.",
+  "plan.i22.why": "An office knows whether a license is real and still valid.",
+  "plan.i23": "What do two failed tries tell you? Tap one. Then tap the check mark.",
+  "plan.i23.why": "The same cure a third time costs the same and teaches nothing.",
+  "plan.i24": "What helps the repair person most? Tap one. Then tap the check mark.",
+  "plan.i24.why": "Time, place and model shorten the search; covers hide moving parts and wires.",
+  "plan.i25": "What is still unknown? Tap one. Then tap the check mark.",
+  "plan.i25.why": "Some thermostats, often for electric heaters, carry full house voltage.",
+  "plan.i26": "What did one hour of painting save? Tap one. Then tap the check mark.",
+  "plan.i26.why": "200 divided by 5 is 40.",
+  "plan.i27": "Which case speaks against this? Tap one. Then tap the check mark.",
+  "plan.i27.why": "For simple work that can be repeated, care counts more than a trade.",
+  "plan.i28": "Which case speaks against this? Tap one. Then tap the check mark.",
+  "plan.i28.why": "A film shows the hands and not the danger around them.",
+  "plan.i29": "How does the FTC see this? Tap one. Then tap the check mark.",
+  "plan.i29.why": "Whoever holds the permit answers for the work; honest firms get it themselves.",
+  "plan.i30": "When does the family pay the rest? Tap one. Then tap the check mark.",
+  "plan.i30.why": "The last payment is the best reminder that a family has.",
+  "order1": "A shelf is to go on the wall. Put the steps in order. Tap them in order. Then tap the check mark.",
+  "order1.why": "Owner, age and what is behind the wall come before the first hole.",
+  "order2": "A job turns out bigger than planned. Put the steps in order. Tap them in order. Then tap the check mark.",
+  "order2.why": "Everybody safe, then the facts, then a professional who can be told something.",
+  "order3": "A family hires somebody. Put the steps in order. Tap them in order. Then tap the check mark.",
+  "order3.why": "The license is checked before signing, the last money goes out after the work."
+ }
+}

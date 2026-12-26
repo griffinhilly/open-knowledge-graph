@@ -1,0 +1,181 @@
+{
+ "title": "Where to put the extra words",
+ "intro": "You are learning to place a word or phrase so that your reader ties it to the right thing.",
+ "errors": {
+  "gives-it-to-the-action": {
+   "means": "You gave the phrase to the action. You may be asking only how it was done.",
+   "next": "Ask whether the noun could have it or be there without the action."
+  },
+  "gives-it-to-the-noun": {
+   "means": "You gave the phrase to the noun, perhaps because the noun stands right before it.",
+   "next": "Ask what was done, and then how, where or when."
+  },
+  "misses-the-second-reading": {
+   "means": "You saw one reading only. The first picture may hide the other.",
+   "next": "Draw it, then try to draw it another way."
+  },
+  "sees-two-where-one-makes-sense": {
+   "means": "You saw two readings, but one makes no sense. The grammar alone allows both.",
+   "next": "Ask whether the second one can really be."
+  },
+  "says-something-else": {
+   "means": "This sentence is clear, but it carries another message.",
+   "next": "Read the note again and check who, what and when."
+  },
+  "leaves-it-open": {
+   "means": "This sentence still has two readings. You know what is meant, so it may seem clear.",
+   "next": "Cover the note and read the sentence like a stranger."
+  }
+ },
+ "tasks": {
+  "what-does-the-phrase-hang-on": {
+   "title": "What does it hang on?",
+   "about": "This checks that you can tell whether a phrase belongs to a noun, to the action, or to either."
+  },
+  "say-exactly-this": {
+   "title": "Say exactly this",
+   "about": "This checks that you can place a phrase so that only the wanted reading is left."
+  },
+  "two-pictures-one-sentence": {
+   "title": "Two pictures",
+   "materials": "paper, pencil",
+   "setup": "A sentence:\n{l}",
+   "say": "Draw it as you first see it. Then draw it as a stubborn reader could see it. Compare:\n{a}\nWrite one sentence for each picture that fits only that picture. Compare:\n{m}\nWho would be misled in real life, and who would only smile?",
+   "watch": [
+    {
+     "see": "If you can draw only one picture:",
+     "means": "Your first idea hides the other.",
+     "next": "Tie the phrase to the noun right before it, then to the action."
+    },
+    {
+     "see": "If your repair still fits both pictures:",
+     "means": "Moving is not always enough.",
+     "next": "Try “who had” or “that lay.”"
+    },
+    {
+     "see": "If you add “which” with no noun near it:",
+     "means": "A new gap then opens.",
+     "next": "Put the clause right after its noun."
+    },
+    {
+     "see": "If you say that everybody knows what is meant:",
+     "means": "This is often true, and then you may leave it.",
+     "next": "Say what tells the reader."
+    }
+   ]
+  },
+  "phrase-on-the-move": {
+   "title": "A phrase on the move",
+   "materials": "paper, scissors or slips, pencil",
+   "setup": "Write each word of this sentence on a slip:\n{s}\nWrite this phrase on one long slip:\n{p}",
+   "say": "Put the phrase at the front, in the middle and at the end. At each place, ask what it tells about. Mark the places: one reading, two readings, or no English. Find a place where it can be read two ways, and write both meanings. Make a rule from what you found: when is the front safe, and when is the end?",
+   "safety": "Use scissors with round tips, or tear the paper.",
+   "watch": [
+    {
+     "see": "If you find that the front is always safe:",
+     "means": "It mostly is, since there the phrase goes with the first verb.",
+     "next": "Try a sentence where the second verb needs it."
+    },
+    {
+     "see": "If you skip the middle:",
+     "means": "Some places there are fine.",
+     "next": "Read them aloud with a small stop on both sides."
+    },
+    {
+     "see": "If you change the words to make it fit:",
+     "means": "Then the test is a new one.",
+     "next": "Move only the long slip."
+    },
+    {
+     "see": "If two places say the same:",
+     "means": "That happens.",
+     "next": "Ask which one is easier to read."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "hang": "What does the phrase in capital letters tell about? Tap one. Then tap the check mark.",
+  "hang.n": "It says which one or what kind.",
+  "hang.v": "It says how, where or when something is done.",
+  "hang.b": "Both pictures make sense, and nothing in the sentence decides.",
+  "hang.n1": "It tells which woman.",
+  "hang.v1": "A can has no spoon, so the phrase tells how he opened it.",
+  "hang.b1": "I may have the flag, or the girl may.",
+  "hang.n2": "It tells what kind of lamp.",
+  "hang.v2": "She was silent, so the phrase tells how she read.",
+  "hang.b2": "Either of them may hold the sponge.",
+  "hang.n3": "It tells which key.",
+  "hang.v3": "It tells how long the painting took.",
+  "hang.b3": "She may have used the phone, or he may have been on it.",
+  "hang.n4": "It tells which soup she dislikes.",
+  "hang.v4": "At the front, it tells how things stood when he found the switch.",
+  "hang.b4": "The birds may come from the north, or we may stand in the north.",
+  "hang.n5": "It tells which letter.",
+  "hang.v5": "It tells how Yusuf eats. Chopsticks are no part of the dish.",
+  "hang.b5": "The queen may be there, or he may sit there and draw.",
+  "hang.n6": "It tells what kind of rope.",
+  "hang.v6": "It tells when she fixed it.",
+  "hang.b6": "The noise may be there, or the talk may take place there.",
+  "hang.n7": "It tells which boy.",
+  "hang.v7": "It tells how things were when we crossed.",
+  "hang.b7": "The ducks may sit there, or the people may stand there.",
+  "hang.n8": "It tells what kind of shop.",
+  "hang.v8": "The care is hers, not the map’s.",
+  "hang.b8": "The friends may live there, or we may have written while there.",
+  "hang.n9": "It tells which houses.",
+  "hang.v9": "The closing made the noise.",
+  "hang.b9": "The boat may be there, or he may sit there and paint.",
+  "hang.n10": "It tells what the song is about.",
+  "hang.v10": "The nurse was in a hurry, not the hand.",
+  "hang.b10": "The thief may sit in the taxi, or she may speak there.",
+  "place.i1": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "place.i1.why": "“My” and the place at the front give the flag to me.",
+  "place.i2": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "place.i2.why": "At the front, the day belongs to the promise.",
+  "place.i3": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "place.i3.why": "The clause with “who” holds the phone fast to the man.",
+  "place.i4": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "place.i4.why": "The opening tells about the subject, “he.”",
+  "place.i5": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "place.i5.why": "“Who held” can only tell about the boy.",
+  "place.i6": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "place.i6.why": "Each adjective stands before its own noun.",
+  "place.i7": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "place.i7.why": "“Often” stands before “nap,” away from “are.”",
+  "place.i8": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "place.i8.why": "At the front, the place belongs to “found.”",
+  "place.i9": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "place.i9.why": "The two places stand at the two ends, each beside its word.",
+  "place.i10": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "place.i10.why": "The adjective stands right before “teacher.”",
+  "place.i11": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "place.i11.why": "“Who lives” ties the city to the cousin.",
+  "place.i12": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "place.i12.why": "“That wore” tells about the dog.",
+  "place.i13": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "place.i13.why": "The time stands at the front, away from the rocks.",
+  "place.i14": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "place.i14.why": "The place stands at the front, and “street” stands right before “noise.”",
+  "place.i15": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "place.i15.why": "The adjective stands before its noun.",
+  "place.i16": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "place.i16.why": "“Today” stands by “told.”",
+  "place.i17": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "place.i17.why": "The adjective stands before its noun.",
+  "place.i18": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "place.i18.why": "The phrase stands right after “the parents.”",
+  "place.i19": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "place.i19.why": "The time of sewing stands at the front.",
+  "place.i20": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "place.i20.why": "The whisper stands beside the guide.",
+  "place.i21": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "place.i21.why": "“Short” stands before “film.”",
+  "place.i22": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "place.i22.why": "“New” stands before “owner.”",
+  "place.i23": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "place.i23.why": "“Quickly” before “decided” cannot reach “leave.”",
+  "place.i24": "Read the note. Which sentence says what the note means, and only that? Tap one. Then tap the check mark.",
+  "place.i24.why": "The opening tells about the subject, the farmer."
+ }
+}

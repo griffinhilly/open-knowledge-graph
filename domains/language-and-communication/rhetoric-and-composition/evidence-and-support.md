@@ -25,43 +25,78 @@ status: validated
 # Evidence, Support, and Development
 
 ## Core Idea
-Claims without evidence are mere assertion; evidence without explanation is mere data. Effective development follows a three-part pattern: state the claim, provide specific evidence (quotation, statistic, example, or anecdote), and explain how the evidence supports the claim. The explanation step — often called the 'warrant' — is where writers do the intellectual work of connecting evidence back to the thesis, and it is the step most frequently omitted by developing writers.
+A claim says what you want the reader to accept. Evidence is something one can check, such as a fact, a count, a case or a quotation. Evidence does not speak for itself, so say how it bears on the claim. Claim only as much as the evidence can carry.
 
 ## How It's Best Learned
-Use the C-E-E frame (Claim → Evidence → Explanation) as a scaffold when drafting body paragraphs. Intentionally over-explain the connection at first; it is easier to trim explanation than to generate it after the fact.
+1. Write the claim in one sentence.
+2. Write one piece of evidence that a reader could check.
+3. Ask how you get from here to there. Write “This shows it because …”
+4. Cross out what only repeats.
+5. Ask whether the evidence could have another reason.
+6. Make the claim as large as the evidence, and no larger.
+
+For example, the claim is that the cellar is damp. The evidence is mold on the boxes. The step is that mold grows only where it is moist.
+
+If you are stuck, explain it to somebody who doubts everything, or play that part yourself. In a finished text, color claim, evidence and step in three colors. Look for a missing color.
 
 ## Common Misconceptions
-- More evidence is always better; three well-explained pieces of evidence outperform eight undeveloped ones.
-- Quotations speak for themselves; every quotation requires a sentence of interpretation that explains what it shows.
+- “The quotation speaks for itself.” Readers may see something else in it, so say what you see and in which word.
+- “More evidence is always better.” Three pieces with no step help less than one with it.
+- On the idea that true evidence is good evidence: it also has to bear on this claim.
+- “The explanation repeats the claim in other words.” It names the step between evidence and claim.
+- “If the evidence does not prove it, the claim is false.” The claim is not shown, and that is all.
 
 ## Questions
 
 ```yaml
-- question: "A student writes: 'The author says the environment is at a tipping point. This shows the issue is serious.' What essential component is missing?"
+- question: "Claim: The tree is about ninety years old. Evidence: The trunk has ninety rings. Which sentence gives the step?"
   type: multiple-choice
-  options: ["A topic sentence", "A source citation", "An explanation connecting the quotation to the claim", "A second piece of evidence for balance"]
-  answer: 2
-  explanation: "The student provides evidence (the quotation) and a claim (the issue is serious), but omits the explanation — the warrant that shows *how* 'tipping point' language demonstrates seriousness. This is the C-E-E pattern's most frequently skipped step. Without explanation, the logical connection between evidence and claim is left for the reader to infer, which means the writer is not doing the intellectual work."
+  options:
+    - "The rings on the trunk can be counted."
+    - "Trees here add about one ring a year."
+    - "The tree is very, very old by now."
+    - "All trees in this wood are ninety."
+  answer: 1
+  explanation: "It says how rings become years. To say that the tree is old only repeats the claim, and “all trees in this wood” is too much."
 
-- question: "A well-chosen quotation from a recognized expert does not require further explanation because the authority of the source makes the connection to the claim self-evident."
+- question: "A true fact always supports the claim beside it."
   type: true-false
   answer: false
-  explanation: "Expert authority makes evidence credible, not self-explanatory. Every quotation requires interpretation that explains *why* this evidence supports *this* claim in *this* context. The explanation step does work the quotation cannot do on its own: it identifies the relevant aspect of the evidence, connects it to the claim, and shows the logical link. Skipping it is one of the most common errors in developing writers' paragraphs, regardless of how authoritative the source is."
+  explanation: "It has to bear on the claim. That the river has fish says nothing about lamps on its path."
 
-- question: "What is the 'warrant' in the C-E-E writing pattern, and why is it the step developing writers most frequently omit?"
+- question: "Claim: The guest left in a hurry. Evidence: On this freezing day, his hat is still here. Write the step, and name one other reading."
   type: short-answer
-  answer: "The warrant (explanation) is the sentence or sentences that explicitly show how the evidence connects to the claim — the logical bridge from data to conclusion. Developing writers omit it because they assume the connection is obvious to the reader, not realizing that making the connection explicit is where their own analysis and thinking becomes visible. The writer who omits the warrant is doing the reader's work for them instead of their own."
-  explanation: "The warrant is the hardest part of C-E-E to write because it requires the writer to articulate their reasoning, not just gather information. A quotation or statistic presents data; the warrant interprets it in relation to the specific claim. Beginning writers often feel that strong evidence speaks for itself, but this misconception produces underdeveloped paragraphs. Deliberately over-explaining at first — stating the connection as explicitly as possible — trains the skill of making analytical reasoning visible."
+  answer: "It was cold, and nobody leaves a hat behind on purpose in the cold. But he may just be forgetful."
+  explanation: "The step says what the hat shows. The other reading shows how sure you can be."
 ```
 
 ## Explainer
 
-You have already worked on building thesis statements and keeping paragraphs unified around a single topic. The next challenge is development: how do you turn a claim into a persuasive, intellectually satisfying paragraph? The answer is the three-part pattern: Claim → Evidence → Explanation (C-E-E). Each part is necessary, and skipping any one of them produces a different kind of failure.
+A claim is what you want your reader to accept. Evidence is something a reader could check. It may be a count, a measurement, a find, a witness or a line from a text. Between them lies a step, and you have to say it. The step can be a general rule, such as “mold grows only where it is moist.” It can also be a missing fact, such as “the path is swept in the evening.”
 
-The Claim is the point you are making in that paragraph — usually a direct support for your thesis. The Evidence is specific and concrete: a direct quotation from the text, a relevant statistic, a carefully chosen example, or an anecdote. "Evidence" does not mean vague references to what you read; it means the specific words, numbers, or events that a reader can examine. Different kinds of evidence have different strengths — quotations give precision, statistics offer scale, examples make abstract claims concrete, and anecdotes create immediacy. Good writers choose evidence that fits the claim, not just evidence that is easy to find.
+Here is one to try.
 
-The Explanation step — also called the warrant — is where most developing writers stumble. After presenting evidence, they move on to the next point, leaving the reader to infer the logical connection. But that inference is exactly the work the writer should be doing. The explanation answers the questions: What does this evidence show? Which aspect of it matters? Why does it support *this* claim rather than some other? Writing out that reasoning is not obvious or redundant — it is the analytical thinking that distinguishes developed writing from mere summary.
+Claim: “The path is used at night.”
+Evidence: “There are fresh prints each morning.”
 
-Consider the difference between these two passages. Underdeveloped: "Shakespeare writes, 'All the world's a stage.' This shows life is theatrical." Developed: "Shakespeare writes, 'All the world's a stage,' comparing human existence to a performance in which individuals play assigned roles without genuine agency. This theatrical metaphor supports the essay's argument that social identity is constructed and performed rather than discovered, because it frames even the most intimate aspects of life as externally scripted." The second version is longer, but the length is doing intellectual work — it makes the analytical connection explicit.
+1. Ask how prints seen in the morning show use at night.
+2. Notice a gap: the prints could be from the evening before.
+3. Find the missing fact: in the evening the path is swept.
+4. Now the step holds. The prints must be from the night.
+5. Ask how much is shown. Somebody walks there, but you do not know how many, or who.
 
-More evidence is almost never the solution to an underdeveloped paragraph. Eight pieces of evidence with no explanation each leave a reader with raw data and no argument. Three well-explained pieces — each with a clear warrant connecting them to the claim — build a genuinely persuasive case. When revising your own writing, the first question to ask is not "Do I have enough evidence?" but "Have I explained what my evidence actually shows?" That explanation is where your voice as a thinker appears on the page.
+Your reader cannot see what is in your head. Without the step, they have to do your work.
+
+There are three ways to miss the step.
+
+- You repeat the evidence: “Every morning new prints can be seen.”
+- You repeat the claim: “People walk there after dark.”
+- You go too far: “People walk there all night long.”
+
+Ask of your step: what does it say that the other two sentences did not?
+
+Stephen Toulmin called the assumption that carries the step the “warrant.” It can stay unsaid if everybody shares it.
+
+What counts as good evidence depends on the subject. With a line from a story or a poem, point to the word that shows your claim. Remember that a character speaks there, not the author.
+
+A small claim with good support is worth more than a large one with none. So before you finish, ask how far your evidence reaches. Then make your claim that large, and no larger. You may need a word such as “perhaps” or “in this week.”

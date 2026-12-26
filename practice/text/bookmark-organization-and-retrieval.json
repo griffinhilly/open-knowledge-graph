@@ -1,0 +1,194 @@
+{
+ "title": "Bookmarks you can find again",
+ "intro": "You are learning to name, place and repair bookmarks. Then you can get back to a page quickly.",
+ "errors": {
+  "stops-too-early": {
+   "means": "You took a word that fits several names. It does fit the one you want.",
+   "next": "Ask which other names have this word too."
+  },
+  "asks-for-another": {
+   "means": "Your word leads to another bookmark. You may have read across the list.",
+   "next": "Find the word in the name that you want."
+  },
+  "mixes-two-names": {
+   "means": "You joined words that stand in two different names. All the words are on the list.",
+   "next": "Check that both words are in one name."
+  },
+  "overlooks-the-name": {
+   "means": "You did not notice that the name says nothing. The page behind it is good.",
+   "next": "Read only the name. What is it?"
+  },
+  "overlooks-the-place": {
+   "means": "You may be looking at the name only. The bookmark lies in the wrong place.",
+   "next": "Ask where you would look for it first."
+  },
+  "overlooks-the-address": {
+   "means": "The name and the folder look right, but it leads somewhere else.",
+   "next": "Ask what opens when you click."
+  },
+  "keeps-everything": {
+   "means": "You want to keep what has done its work. You may think that you could need it one day.",
+   "next": "Ask when you opened it last."
+  }
+ },
+ "tasks": {
+  "which-words-bring-it-up": {
+   "title": "Which words bring it up?",
+   "about": "This checks that you can find search words that fit one bookmark only."
+  },
+  "four-repairs": {
+   "title": "Four repairs",
+   "about": "This checks that you can tell what a bookmark needs."
+  },
+  "race-back-to-the-page": {
+   "title": "Race back to the page",
+   "materials": "paper, a pencil and a watch; a browser with bookmarks if you have one, or slips of paper",
+   "setup": "You want to get back to: {p}.",
+   "say": "There are four ways: bar, folder, search in the bookmarks, new search. Guess their order from quickest to slowest.\nFor each way, count the steps: every click and every word is one. Or try it and take the time, three times each.\nWas your guess right? One likely winner: {g}.\nWhat changes if you have 20 bookmarks, and what if you have 900?\nWrite a rule for yourself. What goes on the bar or into a folder? What needs only a good name, or nothing?",
+   "watch": [
+    {
+     "see": "If the folder is always slowest:",
+     "means": "It may lie too deep.",
+     "next": "Count its levels. Two are mostly enough."
+    },
+    {
+     "see": "If the search finds nothing:",
+     "means": "The name lacks the word you thought of.",
+     "next": "Put that word into the name now."
+    },
+    {
+     "see": "If your times differ a lot:",
+     "means": "The first try is practice.",
+     "next": "Take the middle one of the three."
+    }
+   ]
+  },
+  "a-shared-shelf": {
+   "title": "A shared shelf",
+   "materials": "paper and a pencil",
+   "setup": "The job: {t}.\nA scheme for names: {c}.\nA name as the page gave it: {x}",
+   "say": "Mend the given name with the scheme, and invent what is missing.\nWrite six more names, two of them nearly alike.\nWith a partner, or a day later, read one wish aloud and find the name. Count the wrong tries.\nImprove the scheme: which part never helped, and which part is missing?\nWrite three lines for a new member: how we name, where we put it, who throws out.\nFor each page that must last, note the title, who made it and the day of your visit.",
+   "watch": [
+    {
+     "see": "If your names have become too long:",
+     "means": "Only the first words may show.",
+     "next": "Put the word that sets each one apart in front."
+    },
+    {
+     "see": "If each person names things differently:",
+     "means": "The scheme leaves too much open.",
+     "next": "Fix the order and the words for the kind."
+    },
+    {
+     "see": "If nobody throws anything out:",
+     "means": "Then the shelf fills up.",
+     "next": "Name a day and a person."
+    }
+   ],
+   "safety": "Share only pages that everyone may see, and no logins."
+  }
+ },
+ "lines": {
+  "find.i1": "You type words into the search field of your bookmarks. It shows every name that has them all. Which words bring up only the one you want? Tap one. Then tap the check mark.",
+  "find.i1.why": "“moss 1911” fits one name only. “moss bridge” brings up 2, and no name has both words of “1911 lake”.",
+  "find.i2": "You type words into the search field of your bookmarks. It shows every name that has them all. Which words bring up only the one you want? Tap one. Then tap the check mark.",
+  "find.i2.why": "“moss bus” fits one name only. “bus times” brings up 2, and no name has both words of “bridge lake”.",
+  "find.i3": "You type words into the search field of your bookmarks. It shows every name that has them all. Which words bring up only the one you want? Tap one. Then tap the check mark.",
+  "find.i3.why": "“lake” fits one name only. “moss” brings up 3, and no name has both words of “lake bus”.",
+  "find.i4": "You type words into the search field of your bookmarks. It shows every name that has them all. Which words bring up only the one you want? Tap one. Then tap the check mark.",
+  "find.i4.why": "“bus airport” fits one name only. “bus times” brings up 2, and no name has both words of “airport 1911”.",
+  "find.i5": "You type words into the search field of your bookmarks. It shows every name that has them all. Which words bring up only the one you want? Tap one. Then tap the check mark.",
+  "find.i5.why": "“pumpkin soup” fits one name only. “soup quick” brings up 2, and no name has both words of “pumpkin tomato”.",
+  "find.i6": "You type words into the search field of your bookmarks. It shows every name that has them all. Which words bring up only the one you want? Tap one. Then tap the check mark.",
+  "find.i6.why": "“pumpkin bread” fits one name only. “pumpkin” brings up 2, and no name has both words of “bread soup”.",
+  "find.i7": "You type words into the search field of your bookmarks. It shows every name that has them all. Which words bring up only the one you want? Tap one. Then tap the check mark.",
+  "find.i7.why": "“tomato soup” fits one name only. “soup quick” brings up 2, and no name has both words of “quick bread”.",
+  "find.i8": "You type words into the search field of your bookmarks. It shows every name that has them all. Which words bring up only the one you want? Tap one. Then tap the check mark.",
+  "find.i8.why": "“bread yeast” fits one name only. “bread” brings up 2, and no name has both words of “yeast pumpkin”.",
+  "find.i9": "You type words into the search field of your bookmarks. It shows every name that has them all. Which words bring up only the one you want? Tap one. Then tap the check mark.",
+  "find.i9.why": "“fractions game” fits one name only. “math fractions” brings up 2, and no name has both words of “math rhythm”.",
+  "find.i10": "You type words into the search field of your bookmarks. It shows every name that has them all. Which words bring up only the one you want? Tap one. Then tap the check mark.",
+  "find.i10.why": "“math film” fits one name only. “fractions” brings up 2, and no name has both words of “film game”.",
+  "find.i11": "You type words into the search field of your bookmarks. It shows every name that has them all. Which words bring up only the one you want? Tap one. Then tap the check mark.",
+  "find.i11.why": "“music rhythm” fits one name only. “game” brings up 3, and no name has both words of “music fractions”.",
+  "find.i12": "You type words into the search field of your bookmarks. It shows every name that has them all. Which words bring up only the one you want? Tap one. Then tap the check mark.",
+  "find.i12.why": "“angles” fits one name only. “math” brings up 3, and no name has both words of “game film”.",
+  "find.i13": "You type words into the search field of your bookmarks. It shows every name that has them all. Which words bring up only the one you want? Tap one. Then tap the check mark.",
+  "find.i13.why": "“owl calls” fits one name only. “listen” brings up 2, and no name has both words of “calls bats”.",
+  "find.i14": "You type words into the search field of your bookmarks. It shows every name that has them all. Which words bring up only the one you want? Tap one. Then tap the check mark.",
+  "find.i14.why": "“owl drawings” fits one name only. “drawings” brings up 2, and no name has both words of “drawings listen”.",
+  "find.i15": "You type words into the search field of your bookmarks. It shows every name that has them all. Which words bring up only the one you want? Tap one. Then tap the check mark.",
+  "find.i15.why": "“bat calls” fits one name only. “listen” brings up 2, and no name has both words of “bat owl”.",
+  "find.i16": "You type words into the search field of your bookmarks. It shows every name that has them all. Which words bring up only the one you want? Tap one. Then tap the check mark.",
+  "find.i16.why": "“drawings bats” fits one name only. “drawings” brings up 2, and no name has both words of “drawings calls”.",
+  "find.i17": "You type words into the search field of your bookmarks. It shows every name that has them all. Which words bring up only the one you want? Tap one. Then tap the check mark.",
+  "find.i17.why": "“chess rules” fits one name only. “rules short” brings up 2, and no name has both words of “rules dates”.",
+  "find.i18": "You type words into the search field of your bookmarks. It shows every name that has them all. Which words bring up only the one you want? Tap one. Then tap the check mark.",
+  "find.i18.why": "“chess club” fits one name only. “club dates” brings up 2, and no name has both words of “club go”.",
+  "find.i19": "You type words into the search field of your bookmarks. It shows every name that has them all. Which words bring up only the one you want? Tap one. Then tap the check mark.",
+  "find.i19.why": "“go rules” fits one name only. “rules” brings up 2, and no name has both words of “go chess”.",
+  "find.i20": "You type words into the search field of your bookmarks. It shows every name that has them all. Which words bring up only the one you want? Tap one. Then tap the check mark.",
+  "find.i20.why": "“swim club” fits one name only. “club dates” brings up 2, and no name has both words of “dates rules”.",
+  "find.i21": "You type words into the search field of your bookmarks. It shows every name that has them all. Which words bring up only the one you want? Tap one. Then tap the check mark.",
+  "find.i21.why": "“mill letters” fits one name only. “history mill” brings up 2, and no name has both words of “letters map”.",
+  "find.i22": "You type words into the search field of your bookmarks. It shows every name that has them all. Which words bring up only the one you want? Tap one. Then tap the check mark.",
+  "find.i22.why": "“history map” fits one name only. “history mill” brings up 2, and no name has both words of “map letters”.",
+  "find.i23": "You type words into the search field of your bookmarks. It shows every name that has them all. Which words bring up only the one you want? Tap one. Then tap the check mark.",
+  "find.i23.why": "“biology mill” fits one name only. “mill map” brings up 2, and no name has both words of “biology history”.",
+  "find.i24": "You type words into the search field of your bookmarks. It shows every name that has them all. Which words bring up only the one you want? Tap one. Then tap the check mark.",
+  "find.i24.why": "“harbor” fits one name only. “history” brings up 3, and no name has both words of “harbor map”.",
+  "find.i25": "You type words into the search field of your bookmarks. It shows every name that has them all. Which words bring up only the one you want? Tap one. Then tap the check mark.",
+  "find.i25.why": "“bike flat” fits one name only. “bike” brings up 2, and no name has both words of “bike boat”.",
+  "find.i26": "You type words into the search field of your bookmarks. It shows every name that has them all. Which words bring up only the one you want? Tap one. Then tap the check mark.",
+  "find.i26.why": "“bike chain” fits one name only. “chain” brings up 2, and no name has both words of “bike anchor”.",
+  "find.i27": "You type words into the search field of your bookmarks. It shows every name that has them all. Which words bring up only the one you want? Tap one. Then tap the check mark.",
+  "find.i27.why": "“boat” fits one name only. “chain” brings up 2, and no name has both words of “boat old”.",
+  "find.i28": "You type words into the search field of your bookmarks. It shows every name that has them all. Which words bring up only the one you want? Tap one. Then tap the check mark.",
+  "find.i28.why": "“swing old” fits one name only. “tire” brings up 2, and no name has both words of “old chain”.",
+  "find.i29": "You type words into the search field of your bookmarks. It shows every name that has them all. Which words bring up only the one you want? Tap one. Then tap the check mark.",
+  "find.i29.why": "“spanish verbs” fits one name only. “verbs table” brings up 2, and no name has both words of “spanish french”.",
+  "find.i30": "You type words into the search field of your bookmarks. It shows every name that has them all. Which words bring up only the one you want? Tap one. Then tap the check mark.",
+  "find.i30.why": "“spanish songs” fits one name only. “spanish” brings up 2, and no name has both words of “songs table”.",
+  "find.i31": "You type words into the search field of your bookmarks. It shows every name that has them all. Which words bring up only the one you want? Tap one. Then tap the check mark.",
+  "find.i31.why": "“french verbs” fits one name only. “verbs table” brings up 2, and no name has both words of “table songs”.",
+  "find.i32": "You type words into the search field of your bookmarks. It shows every name that has them all. Which words bring up only the one you want? Tap one. Then tap the check mark.",
+  "find.i32.why": "“french songs” fits one name only. “french” brings up 2, and no name has both words of “french spanish”.",
+  "fix": "Which repair does this one need most? Tap one. Then tap the check mark.",
+  "fix.na": "Page and place are fine, the name says nothing.",
+  "fix.mo": "Name and page are fine, it lies wrong.",
+  "fix.ad": "Name and place are fine, the wrong page or none opens.",
+  "fix.de": "It has done its work.",
+  "fix.r1": "It works and it lies well. Only the name says nothing.",
+  "fix.r2": "The page gave this name. Give it a better one.",
+  "fix.r3": "So long, and the word “bread” is missing.",
+  "fix.r4": "Good for what? In May nobody will know.",
+  "fix.r5": "They differ, but you cannot see how.",
+  "fix.r6": "Name the song.",
+  "fix.r7": "Thursday is long gone, and the rules are still of use.",
+  "fix.r8": "Half of all pages could be called that.",
+  "fix.r9": "The name is clear. It has landed in the wrong folder.",
+  "fix.r10": "What one needs daily belongs on the bar.",
+  "fix.r11": "There is a folder Recipes, and it is not in it.",
+  "fix.r12": "It is no longer needed daily. An archive is the place for it.",
+  "fix.r13": "It has to do with Spanish but is wanted at school.",
+  "fix.r14": "“New” was only the hall. Now it needs a room.",
+  "fix.r15": "Mom sits there too. Put it where she does not look.",
+  "fix.r16": "You will look for it under the talk.",
+  "fix.r17": "Look for the new address before you give it up.",
+  "fix.r18": "Somebody else has the address now. The club may have a new one.",
+  "fix.r19": "The page exists. This year’s one has its own address.",
+  "fix.r20": "Follow the move and save the new place.",
+  "fix.r21": "The list of calls has an address of its own.",
+  "fix.r22": "The map must be somewhere. Find it and save it anew.",
+  "fix.r23": "The poem begins on page 1. Save that one.",
+  "fix.r24": "Perhaps it comes back, perhaps the drawings now lie elsewhere.",
+  "fix.r25": "There is nothing left to do with it.",
+  "fix.r26": "One of the two is enough.",
+  "fix.r27": "The page has done its work.",
+  "fix.r28": "It saves you no step.",
+  "fix.r29": "What one never opens hides what one needs.",
+  "fix.r30": "The vote is closed.",
+  "fix.r31": "If you ever return, you will find such help again in a minute.",
+  "fix.r32": "It no longer fits, like the shoes."
+ }
+}

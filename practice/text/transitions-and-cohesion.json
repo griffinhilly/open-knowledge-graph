@@ -1,0 +1,191 @@
+{
+ "title": "What ties sentences together",
+ "intro": "You are learning how link words and words that point back hold sentences together.",
+ "errors": {
+  "accepts-a-wrong-link": {
+   "means": "You accepted a link that says something else. The word can sound good in that place.",
+   "next": "Say what the word means: “and so,” “in spite of that” or “for example”?"
+  },
+  "accepts-no-relation": {
+   "means": "You accepted a link between things with no relation. The link word makes it look like one.",
+   "next": "Cover the word and ask what the second has to do with the first."
+  },
+  "doubts-a-good-link": {
+   "means": "You rejected a link that fits. The word may be less common.",
+   "next": "Say it in plain words and try again."
+  },
+  "sees-no-relation-where-one-is": {
+   "means": "You saw no relation, but there is one. A link word that you seldom meet can hide it.",
+   "next": "Cover the word and see whether another one could stand there."
+  },
+  "mends-what-cannot-be-mended": {
+   "means": "You thought that another link word would do. Often one does.",
+   "next": "Try “and,” “but,” “so” and “for example.” Ask whether any makes sense."
+  },
+  "goes-against-the-link": {
+   "means": "You chose an ending that goes against the link word. It fits the first sentence.",
+   "next": "Say the link word in plain words."
+  },
+  "loses-the-thread": {
+   "means": "You chose an ending with no tie to the first sentence. It is a good sentence on its own.",
+   "next": "Ask which thing both sentences share."
+  },
+  "begins-with-the-new": {
+   "means": "You chose a sentence that begins with something new. It says the same.",
+   "next": "Look only at the first three words and ask whether you know them."
+  }
+ },
+ "tasks": {
+  "does-the-link-hold": {
+   "title": "Does the link hold?",
+   "about": "This checks that you can tell whether a link word fits, is wrong or cannot help."
+  },
+  "go-on-from-here": {
+   "title": "Go on from here",
+   "about": "This checks that you can choose the next sentence by the link word or by what you know."
+  },
+  "cut-up-text": {
+   "title": "The cut-up text",
+   "materials": "four slips of paper, pencil",
+   "setup": "Four sentences, cut apart:\n{t}",
+   "say": "Copy each sentence on a slip and mix them. Lay them in order. Underline the word in each that points back, and draw an arrow from it to the thing it points to. Compare:\n{k}\nIs there a second order that works? What changes? Cut up five sentences of your own, or from a book, for a partner.",
+   "watch": [
+    {
+     "see": "If you go by feeling and cannot say why:",
+     "means": "A small word led you.",
+     "next": "Look for “the,” “this,” “it,” “then” and “instead.”"
+    },
+    {
+     "see": "If two orders work:",
+     "means": "That happens.",
+     "next": "Say what each order stresses."
+    },
+    {
+     "see": "If you find no link words:",
+     "means": "Most ties are of other kinds.",
+     "next": "Follow the nouns."
+    },
+    {
+     "see": "If one slip fits nowhere:",
+     "means": "The thing it points to may still be in your hand.",
+     "next": "Ask what “it” or “this” stands for."
+    }
+   ],
+   "values": {
+    "A “Instead, they talk with their feet.” B “Elephants cannot shout across thirty kilometers.” C “Others feel it through the ground.” D “A stamp or a low call makes the earth shake.”": "A “Instead, they talk with their feet.” B “Elephants cannot shout across a wide plain.” C “Others feel it through the ground.” D “A stamp or a low call makes the earth shake.”"
+   }
+  },
+  "strip-the-links": {
+   "title": "Strip the links",
+   "materials": "paper, pencil",
+   "setup": "A text with too many links:\n{t}",
+   "say": "Cross out every link word and read what is left. Where is the relation clear without it? Leave it out. Where does your reader go the wrong way? Put one back. Is it the best one? Join two sentences where that helps, or change their order. Count the links that are left and say what each does. Compare with the first version. What did the many links hide?",
+   "watch": [
+    {
+     "see": "If you leave out every link:",
+     "means": "One turn may now be missing.",
+     "next": "Look where the view changes, since a “but” often has to stay."
+    },
+    {
+     "see": "If you put another word in place of each:",
+     "means": "The text is as heavy as before.",
+     "next": "Try none first."
+    },
+    {
+     "see": "If two sentences have no relation:",
+     "means": "The link word had hidden that.",
+     "next": "Add the missing step, or cut one."
+    },
+    {
+     "see": "If a teacher asks for many links:",
+     "means": "Some tasks do, to make you practice.",
+     "next": "Use the ones that say what is true."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "link": "Look at the link word in capital letters. What is true? Tap one. Then tap the check mark.",
+  "link.k": "The word names the relation that is there.",
+  "link.w": "There is a relation, but the word names a different one.",
+  "link.n": "The two sentences share nothing that a word could name.",
+  "link.k1": "The mail came in spite of the water.",
+  "link.w1": "The word “nevertheless” would fit.",
+  "link.n1": "The cat and the library share nothing.",
+  "link.k2": "It means “if you do not.”",
+  "link.w2": "The word “so” would fit.",
+  "link.n2": "No word can name a relation here.",
+  "link.k3": "Both things happened at the same time.",
+  "link.w3": "The word “but” would fit.",
+  "link.n3": "Soup and trains share nothing here.",
+  "link.k4": "He sent a drawing in place of a call.",
+  "link.w4": "The words “for example” would fit.",
+  "link.n4": "Ferns and a glove share nothing.",
+  "link.k5": "It adds one more thing of the same kind.",
+  "link.w5": "The word “so” would fit.",
+  "link.n5": "The moon and the eggs share nothing.",
+  "link.k6": "The first thing is the cause.",
+  "link.w6": "The word “then” would fit.",
+  "link.n6": "There is nothing to set against the other thing.",
+  "link.k7": "Both animals climb.",
+  "link.w7": "The word “but” would fit.",
+  "link.n7": "There is no likeness.",
+  "link.k8": "The second sentence makes the first one stronger.",
+  "link.w8": "The word “so” would fit.",
+  "link.n8": "The second sentence adds nothing to the first.",
+  "link.k9": "It corrects what was thought.",
+  "link.w9": "The word “yet” would fit.",
+  "link.n9": "There is no contrast without something shared.",
+  "link.k10": "It marks the last step.",
+  "link.w10": "The word “therefore” would fit.",
+  "link.n10": "The one thing is no cause of the other.",
+  "go.i1": "Which sentence goes on in the way that the link word promises? Tap one. Then tap the check mark.",
+  "go.i1.why": "“Nevertheless” promises something that one would not expect.",
+  "go.i2": "Which sentence goes on in the way that the link word promises? Tap one. Then tap the check mark.",
+  "go.i2.why": "“Otherwise” means “if you do not.”",
+  "go.i3": "Which sentence goes on in the way that the link word promises? Tap one. Then tap the check mark.",
+  "go.i3.why": "“Instead” promises what she did in place of it.",
+  "go.i4": "Which sentence goes on in the way that the link word promises? Tap one. Then tap the check mark.",
+  "go.i4.why": "“Moreover” adds one more thing of the same kind.",
+  "go.i5": "Which sentence goes on in the way that the link word promises? Tap one. Then tap the check mark.",
+  "go.i5.why": "“Meanwhile” means at the same time.",
+  "go.i6": "Which sentence goes on in the way that the link word promises? Tap one. Then tap the check mark.",
+  "go.i6.why": "“In fact” makes the first statement stronger.",
+  "go.i7": "Which sentence goes on in the way that the link word promises? Tap one. Then tap the check mark.",
+  "go.i7.why": "“Actually” corrects what was thought.",
+  "go.i8": "Which sentence goes on in the way that the link word promises? Tap one. Then tap the check mark.",
+  "go.i8.why": "The first sentence gives the cause.",
+  "go.i9": "Which sentence goes on in the way that the link word promises? Tap one. Then tap the check mark.",
+  "go.i9.why": "It shows a difference in the same matter.",
+  "go.i10": "Which sentence goes on in the way that the link word promises? Tap one. Then tap the check mark.",
+  "go.i10.why": "It shows a likeness in the same matter.",
+  "go.i11": "Which sentence goes on in the way that the link word promises? Tap one. Then tap the check mark.",
+  "go.i11.why": "It says the same thing again, more plainly.",
+  "go.i12": "Which sentence goes on in the way that the link word promises? Tap one. Then tap the check mark.",
+  "go.i12.why": "It gives one case of the first statement.",
+  "go.i13": "Which sentence goes on in the way that the link word promises? Tap one. Then tap the check mark.",
+  "go.i13.why": "It gives the last step after the others.",
+  "go.i14": "Which sentence goes on in the way that the link word promises? Tap one. Then tap the check mark.",
+  "go.i14.why": "“Even so” promises something that one would not expect.",
+  "go.i15": "Which next sentence begins with something that we know already? Tap one. Then tap the check mark.",
+  "go.i15.why": "“The well” takes up the end of the first sentence.",
+  "go.i16": "Which next sentence begins with something that we know already? Tap one. Then tap the check mark.",
+  "go.i16.why": "“These letters” is known, and the shipwreck is new.",
+  "go.i17": "Which next sentence begins with the lake? Tap one. Then tap the check mark.",
+  "go.i17.why": "“This lake” takes up a thing from the first sentence.",
+  "go.i18": "Which next sentence begins with something that we know already? Tap one. Then tap the check mark.",
+  "go.i18.why": "“The clothes” is known.",
+  "go.i19": "Which next sentence begins with the person that we know already? Tap one. Then tap the check mark.",
+  "go.i19.why": "“He” takes up the man.",
+  "go.i20": "Which next sentence begins with something that we know already? Tap one. Then tap the check mark.",
+  "go.i20.why": "“The brewery” is known, and malt is new.",
+  "go.i21": "Which next sentence begins with something that we know already? Tap one. Then tap the check mark.",
+  "go.i21.why": "“The fire” is known.",
+  "go.i22": "Which next sentence begins by pointing back to a place? Tap one. Then tap the check mark.",
+  "go.i22.why": "“There” takes up the Americas.",
+  "go.i23": "Which next sentence begins with the thing that was named last? Tap one. Then tap the check mark.",
+  "go.i23.why": "“That boot” takes up the last word.",
+  "go.i24": "Which next sentence begins with words that sum up the first? Tap one. Then tap the check mark.",
+  "go.i24.why": "“This plan” sums up the whole first sentence."
+ }
+}

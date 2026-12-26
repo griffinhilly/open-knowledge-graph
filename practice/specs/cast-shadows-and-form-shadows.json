@@ -1,0 +1,847 @@
+{
+ "topic": "cast-shadows-and-form-shadows",
+ "learner": "self",
+ "understand": {
+  "form": "form shadow: the side of a thing that turns away from the lamp; it belongs to the thing",
+  "cast": "cast shadow: the place on another surface, or on another part of the same thing, where the light is blocked",
+  "edge-form": "the edge of a form shadow follows the form: soft on a ball, sharp on the edge of a box",
+  "edge-cast": "the edge of a cast shadow is sharp near the thing that blocks the light and softer farther away; a wider lamp makes it softer",
+  "bend": "a cast shadow takes the bends of the ground it falls on: steps, folds, a wall",
+  "use": "form shadow says: this is round, or has flat faces; cast shadow says: it stands here, and the lamp is there",
+  "dark": "which of the two is darker depends on the light thrown back by things nearby"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells form shadow, cast shadow and dark paint apart"
+  },
+  "edge": {
+   "claim": "explain",
+   "does": "predicts edges, bends and faults"
+  },
+  "trace": {
+   "claim": "transfer",
+   "does": "lets one shadow fall on three grounds and traces it"
+  },
+  "ground": {
+   "claim": "produce",
+   "does": "uses both shadows to make a thing round and to set it down"
+  }
+ },
+ "errors": {
+  "mixes-the-two-kinds": {
+   "looks": "calls one kind by the name of the other",
+   "suggests": "both are dark places",
+   "next": "ask: does this place look away from the lamp, or is something in the way?"
+  },
+  "takes-paint-for-shadow": {
+   "looks": "takes dark paint or a spot for shadow, or the other way round",
+   "suggests": "dark is dark on paper",
+   "next": "move the lamp in your mind"
+  },
+  "forgets-the-ground": {
+   "looks": "draws the cast shadow as if the ground were flat",
+   "suggests": "the form of the thing is in the mind",
+   "next": "follow the ground step by step"
+  },
+  "edges-all-alike": {
+   "looks": "makes every edge equally sharp or soft",
+   "suggests": "may shade by habit",
+   "next": "how far is it from the thing that blocks the light?"
+  },
+  "fixed-darkness": {
+   "looks": "says that one kind is always darker",
+   "suggests": "it is often told",
+   "next": "look for white or black things nearby"
+  }
+ },
+ "tasks": [
+  {
+   "id": "two-shadows-or-paint",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "f": "a form shadow",
+     "c": "a cast shadow",
+     "p": "no shadow: the surface itself is dark"
+    },
+    "items": [
+     {
+      "t": "The half of an orange that faces the wall, while the lamp stands in the room.",
+      "g": "f",
+      "e": {
+       "c": "mixes-the-two-kinds",
+       "p": "takes-paint-for-shadow"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "One slope of a tent is dim at noon, the other is bright.",
+      "g": "f",
+      "e": {
+       "c": "mixes-the-two-kinds",
+       "p": "takes-paint-for-shadow"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A white column gets grayer and grayer round its left side. The lamp is at the right.",
+      "g": "f",
+      "e": {
+       "c": "mixes-the-two-kinds",
+       "p": "takes-paint-for-shadow"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The right face of a carton. The window is on the left.",
+      "g": "f",
+      "e": {
+       "c": "mixes-the-two-kinds",
+       "p": "takes-paint-for-shadow"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The bottom of a balloon on a string, lit from above.",
+      "g": "f",
+      "e": {
+       "c": "mixes-the-two-kinds",
+       "p": "takes-paint-for-shadow"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The dim side of the Moon at half moon.",
+      "g": "f",
+      "e": {
+       "c": "mixes-the-two-kinds",
+       "p": "takes-paint-for-shadow"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "On a hill at sunset, the slope that looks east.",
+      "g": "f",
+      "e": {
+       "c": "mixes-the-two-kinds",
+       "p": "takes-paint-for-shadow"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A loaf on the table: its end away from the lamp gets gradually dimmer.",
+      "g": "f",
+      "e": {
+       "c": "mixes-the-two-kinds",
+       "p": "takes-paint-for-shadow"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A paper cone with a gentle change from light to dark round it.",
+      "g": "f",
+      "e": {
+       "c": "mixes-the-two-kinds",
+       "p": "takes-paint-for-shadow"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The back of a statue in the evening sun, dim on a bare field with nothing near.",
+      "g": "f",
+      "e": {
+       "c": "mixes-the-two-kinds",
+       "p": "takes-paint-for-shadow"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A dark shape like a jug lies across the tablecloth.",
+      "g": "c",
+      "e": {
+       "f": "mixes-the-two-kinds",
+       "p": "takes-paint-for-shadow"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The wall behind you shows your outline.",
+      "g": "c",
+      "e": {
+       "f": "mixes-the-two-kinds",
+       "p": "takes-paint-for-shadow"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A dim stripe runs over a box. A pole stands in front of the lamp.",
+      "g": "c",
+      "e": {
+       "f": "mixes-the-two-kinds",
+       "p": "takes-paint-for-shadow"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A cap’s peak makes the forehead dim.",
+      "g": "c",
+      "e": {
+       "f": "mixes-the-two-kinds",
+       "p": "takes-paint-for-shadow"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "At noon there is a dim patch under a park bench.",
+      "g": "c",
+      "e": {
+       "f": "mixes-the-two-kinds",
+       "p": "takes-paint-for-shadow"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A bird flies over, and a dim spot runs over the grass.",
+      "g": "c",
+      "e": {
+       "f": "mixes-the-two-kinds",
+       "p": "takes-paint-for-shadow"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The handle of a mug makes a bent dim band on the mug itself.",
+      "g": "c",
+      "e": {
+       "f": "mixes-the-two-kinds",
+       "p": "takes-paint-for-shadow"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A dim shape climbs three stairs. At their foot stands a broom.",
+      "g": "c",
+      "e": {
+       "f": "mixes-the-two-kinds",
+       "p": "takes-paint-for-shadow"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The Moon goes dim while the Earth stands between it and the Sun.",
+      "g": "c",
+      "e": {
+       "f": "mixes-the-two-kinds",
+       "p": "takes-paint-for-shadow"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Leaves make a flickering pattern on a white wall.",
+      "g": "c",
+      "e": {
+       "f": "mixes-the-two-kinds",
+       "p": "takes-paint-for-shadow"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The spots of a cow.",
+      "g": "p",
+      "e": {
+       "f": "takes-paint-for-shadow",
+       "c": "takes-paint-for-shadow"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A chessboard in even light.",
+      "g": "p",
+      "e": {
+       "f": "takes-paint-for-shadow",
+       "c": "takes-paint-for-shadow"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A wet patch on a stone floor.",
+      "g": "p",
+      "e": {
+       "f": "takes-paint-for-shadow",
+       "c": "takes-paint-for-shadow"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The tire of a bike, black all round.",
+      "g": "p",
+      "e": {
+       "f": "takes-paint-for-shadow",
+       "c": "takes-paint-for-shadow"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "One face of a die is painted gray. You turn it to the lamp, and it is still gray.",
+      "g": "p",
+      "e": {
+       "f": "takes-paint-for-shadow",
+       "c": "takes-paint-for-shadow"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A burn mark in the shape of an iron on a board.",
+      "g": "p",
+      "e": {
+       "f": "takes-paint-for-shadow",
+       "c": "takes-paint-for-shadow"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A sundial’s printed hour lines.",
+      "g": "p",
+      "e": {
+       "f": "takes-paint-for-shadow",
+       "c": "takes-paint-for-shadow"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A cloth with a printed jug. Take the real jug away, and the shape stays.",
+      "g": "p",
+      "e": {
+       "f": "takes-paint-for-shadow",
+       "c": "takes-paint-for-shadow"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The dark ring that a cup has left on wood.",
+      "g": "p",
+      "e": {
+       "f": "takes-paint-for-shadow",
+       "c": "takes-paint-for-shadow"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A gray stripe on a white ball rolls round with the ball.",
+      "g": "p",
+      "e": {
+       "f": "takes-paint-for-shadow",
+       "c": "takes-paint-for-shadow"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "edges-bends-and-faults",
+   "can": "edge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "edge",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A post in the sunshine.",
+      "a": "at the foot",
+      "no": {
+       "at the far end": "edges-all-alike",
+       "halfway along": "edges-all-alike"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A pen stands on the table under a lamp. You lift it a hand’s breadth.",
+      "a": "It gets softer.",
+      "no": {
+       "It gets sharper.": "edges-all-alike",
+       "It stays as it was.": "edges-all-alike"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "You swap a small lamp for a wide one at the same place.",
+      "a": "Their edges get softer.",
+      "no": {
+       "Their edges get sharper.": "edges-all-alike",
+       "They turn to the other side.": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A shadow falls over a curb: from the street, up the curb, onto the sidewalk.",
+      "a": "with a jog at the curb",
+      "no": {
+       "as one straight stripe": "forgets-the-ground",
+       "with a gap at the curb": "forgets-the-ground"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A straight broomstick throws a shadow on a crumpled cloth.",
+      "a": "wavy",
+      "no": {
+       "straight, like the stick": "forgets-the-ground",
+       "cut off at the first fold": "forgets-the-ground"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A ball and a box, same lamp. You draw the edge between light side and dark side.",
+      "a": "soft on the ball, sharp on the box",
+      "no": {
+       "sharp on the ball, soft on the box": "edges-all-alike",
+       "equally sharp on both": "edges-all-alike"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The edge between light and dark on a vase is soft at the belly and sharp at the rim.",
+      "a": "round belly, thin rim",
+      "no": {
+       "two lamps": "mixes-the-two-kinds",
+       "two kinds of paint": "takes-paint-for-shadow"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "You draw an apple with a fine dark side and nothing on the table.",
+      "a": "round, but floating",
+      "no": {
+       "flat, but standing": "mixes-the-two-kinds",
+       "flat and floating": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "You draw an apple as an outline with a dark shape on the table beside it.",
+      "a": "flat, but standing",
+      "no": {
+       "round, but floating": "mixes-the-two-kinds",
+       "round and standing": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The dark side of a ball does not touch its shadow on the table. A gap of light table lies between.",
+      "a": "above the table",
+      "no": {
+       "on the table": "forgets-the-ground",
+       "behind the table": "forgets-the-ground"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A statue on a pale stone square, with a bright pale wall close by on its dark side.",
+      "a": "the dark side",
+      "no": {
+       "the shadow, always": "fixed-darkness",
+       "neither, both are always black": "fixed-darkness"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Someone says, “A cast shadow is always the darkest place in a picture.”",
+      "a": "Look; it depends on what is nearby.",
+      "no": {
+       "Right, it gets no light at all.": "fixed-darkness",
+       "No, the form shadow is always darkest.": "fixed-darkness"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The table is red, the ball white. You color the shadow on the table pure black.",
+      "a": "It looks like a hole in the table.",
+      "no": {
+       "It looks like a second ball.": "takes-paint-for-shadow",
+       "It looks too soft.": "edges-all-alike"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A gray cat asleep on a gray step. One flank is dark. The Sun is low on the other side.",
+      "a": "a form shadow",
+      "no": {
+       "a cast shadow": "mixes-the-two-kinds",
+       "dark fur": "takes-paint-for-shadow"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "On your drawn face the nose is dark on one side, and a dark shape lies on the cheek next to it.",
+      "a": "form shadow, cast shadow",
+      "no": {
+       "cast shadow, form shadow": "mixes-the-two-kinds",
+       "two form shadows": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You see a dark spot in a photo of a wall.",
+      "a": "block or move the light",
+      "no": {
+       "step back three steps": "takes-paint-for-shadow",
+       "compare it with the sky": "takes-paint-for-shadow"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Two lamps, one left, one right. A ball on the table.",
+      "a": "two",
+      "no": {
+       "one, twice as dark": "mixes-the-two-kinds",
+       "none, they cancel out": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A cube stands so that you see three faces: top light, left middle, right dark.",
+      "a": "high and to the left",
+      "no": {
+       "low and to the right": "mixes-the-two-kinds",
+       "behind the cube": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Three faces of a box have the same gray. A sharp shadow lies beside it.",
+      "a": "give each face its own tone",
+      "no": {
+       "rub the cast shadow out": "mixes-the-two-kinds",
+       "make all edges soft": "edges-all-alike"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A sheet of paper stands half open like a book. The lamp stands at the left.",
+      "a": "light, for it faces the lamp",
+      "no": {
+       "a form shadow, for all right sides are dark": "mixes-the-two-kinds",
+       "paint, for paper throws no shadow": "takes-paint-for-shadow"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "An overcast sky. A mailbox on a lawn.",
+      "a": "soft dim places at its foot",
+      "no": {
+       "one sharp shadow to the left": "edges-all-alike",
+       "no shadow, as there is no Sun": "mixes-the-two-kinds"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A finger touches a wall, its lamp-lit shadow meets it. The finger moves off the wall.",
+      "a": "They part.",
+      "no": {
+       "They stay together.": "forgets-the-ground",
+       "The shadow turns to dark paint.": "takes-paint-for-shadow"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A drawing shows a shadow of a round plate on a flat table, lamp straight above.",
+      "a": "round",
+      "no": {
+       "oval": "forgets-the-ground",
+       "a line": "forgets-the-ground"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The same plate stands on its edge, with its rim turned to a lamp far away, and throws its shadow on the wall behind it.",
+      "a": "a thin line",
+      "no": {
+       "only a circle": "forgets-the-ground",
+       "only a square": "forgets-the-ground"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Your cast shadow on the table is sharp all along, ten hands long.",
+      "a": "let the far end get softer",
+      "no": {
+       "let the near end get softer": "edges-all-alike",
+       "draw a line round it": "edges-all-alike"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A wooden doll under a lamp. You paint its shaded side black for good and turn the doll round.",
+      "a": "The dark side stays dark.",
+      "no": {
+       "The dark goes to the new back.": "takes-paint-for-shadow",
+       "The dark goes away.": "takes-paint-for-shadow"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A lamp 4 cm wide, 40 cm away from a pencil. The wall is 10 cm behind the pencil.",
+      "a": "1 cm",
+      "no": {
+       "4 cm": "edges-all-alike",
+       "10 cm": "edges-all-alike"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The lamp is 4 cm wide. From lamp to stick 40 cm, from stick to wall 20 cm.",
+      "a": "2 cm",
+      "no": {
+       "1 cm": "edges-all-alike",
+       "4 cm": "edges-all-alike"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Lamp: 6 cm across. It stands 60 cm from the edge of a card. The wall is 10 cm behind the card.",
+      "a": "1 cm",
+      "no": {
+       "6 cm": "edges-all-alike",
+       "10 cm": "edges-all-alike"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A round lamp, 6 cm wide. Card 60 cm in front of it, wall 30 cm behind the card.",
+      "a": "3 cm",
+      "no": {
+       "2 cm": "edges-all-alike",
+       "1 cm": "edges-all-alike"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-pencil-three-grounds",
+   "can": "trace",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "a sheet folded like stairs",
+      "q": "where does the edge of the shadow jump?"
+     },
+     {
+      "g": "a sheet rolled into a low hill and taped",
+      "q": "does the shadow bend up or down on the hill?"
+     },
+     {
+      "g": "a crumpled and half-smoothed sheet",
+      "q": "where does the edge zigzag?"
+     }
+    ]
+   },
+   "materials": "a flashlight, a pencil in a lump of clay or eraser, three sheets of paper, tape, colored pencil",
+   "setup": "light at one side, one arm’s length away; the pencil stands upright; other lamps off",
+   "ask": "first ground: a flat sheet; bet where the shadow will lie, then switch on and trace its edge | second ground: {g}; do not move pencil or lamp | trace again: {q} | go back to the flat sheet; move the pencil nearer to the lamp: is the far end sharper or softer now? (it should be softer) | now look at the pencil itself: which side is dark? this is its form shadow | color form shadow in one color, cast shadow in another | write one sentence for each: it is dark here because ...",
+   "watch": [
+    {
+     "see": "both traces are straight",
+     "means": "the second ground is nearly flat",
+     "next": "fold the steps higher"
+    },
+    {
+     "see": "your hand throws a shadow on the paper",
+     "means": "that is a third cast shadow",
+     "next": "trace from the other side"
+    },
+    {
+     "see": "two edges can be seen",
+     "means": "a second lamp is on",
+     "next": "switch it off"
+    },
+    {
+     "see": "the pencil has no dark side",
+     "means": "it is thin, and light comes back from the paper",
+     "next": "look at a thicker thing, such as a roll of tape"
+    }
+   ],
+   "safety": "a flashlight or a cool LED lamp, never into eyes; no candle, no bulb that gets hot; no cloth or paper laid over a lamp; clear the floor before you darken the room; put the cord where nobody trips | do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade"
+  },
+  {
+   "id": "round-and-on-the-ground",
+   "can": "ground",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a ball",
+      "f": "a soft edge on the ball"
+     },
+     {
+      "a": "a box with three faces in sight",
+      "f": "a sharp step from face to face"
+     },
+     {
+      "a": "a can",
+      "f": "a soft edge that runs straight up and down"
+     }
+    ]
+   },
+   "materials": "pencil, paper",
+   "setup": "draw the outline of {a} four times in a row; lamp at the upper left for all",
+   "ask": "1: leave it as an outline | 2: only the form shadow, with {f} | 3: only the cast shadow, to the lower right, touching the foot; sharp near the foot, softer farther off | 4: both | write under each: round or flat? standing or floating? | then draw number 4 once more with a gap between thing and cast shadow: where is it now? | show the row to a partner, or look at it upside down: does the light come from one side in all of them?",
+   "watch": [
+    {
+     "see": "number 2 floats",
+     "means": "that is what it should show",
+     "next": "go on to number 3"
+    },
+    {
+     "see": "number 4 has a black ring round it",
+     "means": "an outline took over",
+     "next": "rub it out on the lit side"
+    },
+    {
+     "see": "the cast shadow is the same all along",
+     "means": "its edge tells nothing",
+     "next": "soften the far end"
+    },
+    {
+     "see": "the cast shadow lies on the lamp’s side",
+     "means": "light and shadow were swapped",
+     "next": "draw a small lamp first and an arrow through the thing"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade"
+  }
+ ],
+ "left_out": {
+  "direction and length of shadows": "directional-light-and-shadow-casting",
+  "light thrown back into shadow": "reflected-light-in-shadow",
+  "lamps for a still life": "still-life-lighting-and-shadow-placement"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Umbra,_penumbra_and_antumbra (opened)",
+  "https://en.wikipedia.org/wiki/Hard_and_soft_light (opened: even direct sunlight gives no perfectly hard shadows)",
+  "width of the soft edge by script: lamp width times (thing to ground) divided by (lamp to thing); sunlight: about 1 for each 108 of distance, from the size and distance of the Sun"
+ ],
+ "lines": {
+  "kind": "one lamp, and somewhere it is dark. what is it?",
+  "kind.f": "this part of the thing looks away from the lamp",
+  "kind.c": "something stands between lamp and surface",
+  "kind.p": "the dark stays when the lamp moves",
+  "kind.w1": "this half looks away from the lamp",
+  "kind.w2": "one slope looks at the Sun, one away",
+  "kind.w3": "the column turns away slowly",
+  "kind.w4": "this face looks into the room",
+  "kind.w5": "it looks at the floor",
+  "kind.w6": "it looks away from the Sun",
+  "kind.w7": "the Sun stands in the west",
+  "kind.w8": "the crust bends away",
+  "kind.w9": "round forms turn slowly",
+  "kind.w10": "nothing blocks the light but the statue’s own turn",
+  "kind.w11": "the jug is in the way of the light",
+  "kind.w12": "you stand between lamp and wall",
+  "kind.w13": "the pole blocks the light",
+  "kind.w14": "the peak stops the light from above",
+  "kind.w15": "the seat is in the way",
+  "kind.w16": "the spot goes with the bird",
+  "kind.w17": "one part can shade another part",
+  "kind.w18": "the broom blocks the light, and the shape follows the stairs",
+  "kind.w19": "the Earth is in the way",
+  "kind.w20": "the leaves block the light here and there",
+  "kind.w21": "they stay when the Sun moves",
+  "kind.w22": "half of its squares are painted dark",
+  "kind.w23": "water makes stone darker",
+  "kind.w24": "rubber is black on every side",
+  "kind.w25": "it keeps its tone in full light",
+  "kind.w26": "the iron is long gone",
+  "kind.w27": "they do not move with the hours",
+  "kind.w28": "nothing blocks the light there",
+  "kind.w29": "the ring stays when the cup is gone",
+  "kind.w30": "a shadow would stay on the side away from the lamp",
+  "edge.i1": "Where is the edge of its shadow sharpest?",
+  "edge.i1.why": "Near the post the light is blocked cleanly. Farther off the edge gets wider and softer.",
+  "edge.i2": "What happens to the edge of its shadow?",
+  "edge.i2.why": "The gap between pen and table has grown.",
+  "edge.i3": "What changes in the cast shadows?",
+  "edge.i3.why": "From some points only a part of the wide lamp is hidden, so there is half-light.",
+  "edge.i4": "How do you draw it?",
+  "edge.i4.why": "The shadow lies on the ground wherever the ground goes.",
+  "edge.i5": "What does the shadow look like?",
+  "edge.i5.why": "It takes the bends of the cloth.",
+  "edge.i6": "How do the edges differ?",
+  "edge.i6.why": "A ball turns slowly away from the light, a box in one step.",
+  "edge.i7": "What does that tell you?",
+  "edge.i7.why": "The edge shows how fast the form turns.",
+  "edge.i8": "How does it look?",
+  "edge.i8.why": "The dark side makes it round. The shadow on the table sets it down.",
+  "edge.i9": "How does it look?",
+  "edge.i9.why": "The shape on the table shows the place. The form is missing.",
+  "edge.i10": "Where is the ball?",
+  "edge.i10.why": "Where a thing touches the ground, its shadow begins at that spot.",
+  "edge.i11": "Which may be lighter, the dark side or the shadow on the ground?",
+  "edge.i11.why": "The wall sends light onto the dark side.",
+  "edge.i12": "What do you answer?",
+  "edge.i12.why": "Sky, walls and ground send light into shadows. How much differs.",
+  "edge.i13": "What looks odd?",
+  "edge.i13.why": "A little light still gets there, so it is a dark red.",
+  "edge.i14": "What is the dark on the flank?",
+  "edge.i14.why": "The flank turns away from the Sun, and nothing stands in between.",
+  "edge.i15": "Which kinds are they, in this order?",
+  "edge.i15.why": "One side of the nose turns away. On the cheek the nose blocks the light.",
+  "edge.i16": "How could you find out whether it is paint or shadow, if you were there?",
+  "edge.i16.why": "A shadow changes when the light changes. Paint stays.",
+  "edge.i17": "How many cast shadows does it have?",
+  "edge.i17.why": "Each lamp makes its own.",
+  "edge.i18": "Where does the lamp stand?",
+  "edge.i18.why": "The lightest faces look at the lamp.",
+  "edge.i19": "What do you mend?",
+  "edge.i19.why": "Each face looks another way and gets another share of the light.",
+  "edge.i20": "What do you see on the right page?",
+  "edge.i20.why": "The right page of an open book leans toward the left. Always ask which way the surface looks.",
+  "edge.i21": "Which marks do you draw?",
+  "edge.i21.why": "The whole sky is the lamp, a very wide one.",
+  "edge.i22": "What do finger and shadow do?",
+  "edge.i22.why": "Contact is where thing and shadow meet.",
+  "edge.i23": "Which form does the shadow have, seen from above?",
+  "edge.i23.why": "With the lamp above its middle, a level plate throws a round shadow on level ground.",
+  "edge.i24": "Which form can the shadow have?",
+  "edge.i24.why": "The plate shows the lamp its edge, so little light is blocked.",
+  "edge.i25": "What would make it more like a real one?",
+  "edge.i25.why": "The edge gets wider with distance.",
+  "edge.i26": "What happens?",
+  "edge.i26.why": "Paint sticks to the surface. A real form shadow stays on the side away from the lamp.",
+  "edge.i27": "Soft edge = lamp width × (thing to wall) ÷ (lamp to thing). How wide is it?",
+  "edge.i27.why": "4 × 10 ÷ 40 = 1, so the soft edge is 1 cm.",
+  "edge.i28": "Soft edge = lamp width × (thing to wall) ÷ (lamp to thing). How wide is it?",
+  "edge.i28.why": "4 × 20 ÷ 40 = 2, so the soft edge is 2 cm.",
+  "edge.i29": "Soft edge = lamp width × (thing to wall) ÷ (lamp to thing). How wide is it?",
+  "edge.i29.why": "6 × 10 ÷ 60 = 1, so the soft edge is 1 cm.",
+  "edge.i30": "Soft edge = lamp width × (thing to wall) ÷ (lamp to thing). How wide is it?",
+  "edge.i30.why": "6 × 30 ÷ 60 = 3, so the soft edge is 3 cm."
+ }
+}

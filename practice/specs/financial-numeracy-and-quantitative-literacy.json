@@ -1,0 +1,1153 @@
+{
+ "topic": "financial-numeracy-and-quantitative-literacy",
+ "learner": "self",
+ "understand": {
+  "whole": "a percent always belongs to a whole: percent of what?",
+  "points": "from 4% to 6% is 2 percentage points, and half as much again: 50% more",
+  "size": "estimate first: tens, hundreds or thousands?",
+  "grow": "the same amount each year makes a straight line; the same percent each year grows faster and faster",
+  "seventy": "72 shared by the percent gives roughly the years until something doubles; it is a rule of thumb",
+  "fee": "a small percent each year adds up over many years",
+  "frame": "the same fact can be told in several ways: 3 dollars a day, 90 a month, 1,095 a year"
+ },
+ "can": {
+  "grow": {
+   "claim": "recognize",
+   "does": "tells steady growth from growth by a percent"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "works out growth on growth, doubling time and the size of a step"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "tests a number or a claim"
+  },
+  "tell": {
+   "claim": "transfer",
+   "does": "tells one number in several ways and shows how each one feels"
+  }
+ },
+ "errors": {
+  "straightorfast-as-l": {
+   "looks": "puts something else under \"by the same amount each time\"",
+   "suggests": "may have seen that it changes, and missed how",
+   "next": "is the step the same in dollars, or in percent?"
+  },
+  "straightorfast-as-p": {
+   "looks": "puts something else under \"by the same percent each time\"",
+   "suggests": "may think that every steady growth is by percent",
+   "next": "is the next step larger than the last one?"
+  },
+  "straightorfast-as-n": {
+   "looks": "puts something else under \"neither, it follows no such rule\"",
+   "suggests": "may have missed the rule in it",
+   "next": "can you work out the next step from the last one?"
+  },
+  "gives-the-growth": {
+   "looks": "gives what was added and not the whole",
+   "suggests": "may have answered another question",
+   "next": "add it to the start"
+  },
+  "one-year-too-many": {
+   "looks": "counts one year too many",
+   "suggests": "may have done a step again",
+   "next": "two years, two steps"
+  },
+  "years-as-percent": {
+   "looks": "gives the percent",
+   "suggests": "both numbers are small",
+   "next": "72 shared by it gives the years"
+  },
+  "points-as-percent": {
+   "looks": "gives the points and not the percent",
+   "suggests": "both are said with the word percent",
+   "next": "compare the step with where it began"
+  },
+  "wrong-whole": {
+   "looks": "compares with the new number",
+   "suggests": "both numbers are there",
+   "next": "where did it begin?"
+  },
+  "one-year-only": {
+   "looks": "stops after one year",
+   "suggests": "may have stopped early",
+   "next": "one more year to go"
+  },
+  "whole-ratio": {
+   "looks": "compares the two numbers only",
+   "suggests": "may have stopped early",
+   "next": "how much is on top of 100%?"
+  },
+  "adds-the-same": {
+   "looks": "adds the same amount each year",
+   "suggests": "that would be interest without interest on it",
+   "next": "the second year starts from more"
+  },
+  "percent-as-dollars": {
+   "looks": "takes the percent for dollars",
+   "suggests": "both are numbers",
+   "next": "work out the percent of the amount first"
+  },
+  "too-long": {
+   "looks": "gives the time for two doublings",
+   "suggests": "may have gone one step too far",
+   "next": "how long until it is twice as much, not four times?"
+  },
+  "divides-hundred": {
+   "looks": "shares 100 and not 72",
+   "suggests": "that would fit if the same amount were added each year",
+   "next": "interest on interest makes it faster"
+  },
+  "percent-of-nothing": {
+   "looks": "takes a percent without its whole",
+   "suggests": "a high percent sounds large",
+   "next": "percent of what?"
+  },
+  "fooled-by-frame": {
+   "looks": "is led by the way it is told",
+   "suggests": "small or large words stay in the ear",
+   "next": "say it once more for a year, in dollars"
+  },
+  "wrong-size": {
+   "looks": "the size cannot be right",
+   "suggests": "a number looks right when it is printed",
+   "next": "is it tens, hundreds or thousands?"
+  },
+  "line-not-curve": {
+   "looks": "thinks in a straight line",
+   "suggests": "a line is easier to picture",
+   "next": "the same percent of a larger number is more"
+  },
+  "does-not-fit-the-scene": {
+   "looks": "picks something that sounds possible",
+   "suggests": "may have gone by what sounds right",
+   "next": "read the scene again: what follows from it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "straight-or-faster",
+   "can": "grow",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "straightorfast",
+    "groups": {
+     "l": "by the same amount each time",
+     "p": "by the same percent each time",
+     "n": "neither, it follows no such rule"
+    },
+    "items": [
+     {
+      "t": "A jar gets 5 dollars every week",
+      "g": "l",
+      "e": {
+       "p": "straightorfast-as-p",
+       "n": "straightorfast-as-n"
+      }
+     },
+     {
+      "t": "A bus pass gets 2 dollars more expensive each year",
+      "g": "l",
+      "e": {
+       "p": "straightorfast-as-p",
+       "n": "straightorfast-as-n"
+      }
+     },
+     {
+      "t": "Rent goes up by 25 dollars each January",
+      "g": "l",
+      "e": {
+       "p": "straightorfast-as-p",
+       "n": "straightorfast-as-n"
+      }
+     },
+     {
+      "t": "A debt falls by 100 dollars each month",
+      "g": "l",
+      "e": {
+       "p": "straightorfast-as-p",
+       "n": "straightorfast-as-n"
+      }
+     },
+     {
+      "t": "Pay rises by 500 dollars a year, by contract",
+      "g": "l",
+      "e": {
+       "p": "straightorfast-as-p",
+       "n": "straightorfast-as-n"
+      }
+     },
+     {
+      "t": "A stamp collection gets three stamps a month",
+      "g": "l",
+      "e": {
+       "p": "straightorfast-as-p",
+       "n": "straightorfast-as-n"
+      }
+     },
+     {
+      "t": "A club fee falls by 10 dollars each year",
+      "g": "l",
+      "e": {
+       "p": "straightorfast-as-p",
+       "n": "straightorfast-as-n"
+      }
+     },
+     {
+      "t": "A sponsor gives 1 dollar more for each lap",
+      "g": "l",
+      "e": {
+       "p": "straightorfast-as-p",
+       "n": "straightorfast-as-n"
+      }
+     },
+     {
+      "t": "A tank loses 4 gallons a day",
+      "g": "l",
+      "e": {
+       "p": "straightorfast-as-p",
+       "n": "straightorfast-as-n"
+      }
+     },
+     {
+      "t": "100, 130, 160, 190",
+      "g": "l",
+      "e": {
+       "p": "straightorfast-as-p",
+       "n": "straightorfast-as-n"
+      }
+     },
+     {
+      "t": "Savings with 3% interest that stays in the account",
+      "g": "p",
+      "e": {
+       "l": "straightorfast-as-l",
+       "n": "straightorfast-as-n"
+      }
+     },
+     {
+      "t": "Prices that rise by 2% each year",
+      "g": "p",
+      "e": {
+       "l": "straightorfast-as-l",
+       "n": "straightorfast-as-n"
+      }
+     },
+     {
+      "t": "A debt at 20% on which nobody pays",
+      "g": "p",
+      "e": {
+       "l": "straightorfast-as-l",
+       "n": "straightorfast-as-n"
+      }
+     },
+     {
+      "t": "A town that loses 1% of its people every year",
+      "g": "p",
+      "e": {
+       "l": "straightorfast-as-l",
+       "n": "straightorfast-as-n"
+      }
+     },
+     {
+      "t": "100, 110, 121, 133.10",
+      "g": "p",
+      "e": {
+       "l": "straightorfast-as-l",
+       "n": "straightorfast-as-n"
+      }
+     },
+     {
+      "t": "A car that loses 15% of its value each year",
+      "g": "p",
+      "e": {
+       "l": "straightorfast-as-l",
+       "n": "straightorfast-as-n"
+      }
+     },
+     {
+      "t": "Pay with a raise of 3% every year",
+      "g": "p",
+      "e": {
+       "l": "straightorfast-as-l",
+       "n": "straightorfast-as-n"
+      }
+     },
+     {
+      "t": "A fund's fee takes 1% of what is there, year after year",
+      "g": "p",
+      "e": {
+       "l": "straightorfast-as-l",
+       "n": "straightorfast-as-n"
+      }
+     },
+     {
+      "t": "A video whose views double each day",
+      "g": "p",
+      "e": {
+       "l": "straightorfast-as-l",
+       "n": "straightorfast-as-n"
+      }
+     },
+     {
+      "t": "800, 400, 200, 100",
+      "g": "p",
+      "e": {
+       "l": "straightorfast-as-l",
+       "n": "straightorfast-as-n"
+      }
+     },
+     {
+      "t": "The price of one share from day to day",
+      "g": "n",
+      "e": {
+       "l": "straightorfast-as-l",
+       "p": "straightorfast-as-p"
+      }
+     },
+     {
+      "t": "What people spend at a yard sale each year",
+      "g": "n",
+      "e": {
+       "l": "straightorfast-as-l",
+       "p": "straightorfast-as-p"
+      }
+     },
+     {
+      "t": "Tips from night to night",
+      "g": "n",
+      "e": {
+       "l": "straightorfast-as-l",
+       "p": "straightorfast-as-p"
+      }
+     },
+     {
+      "t": "The number of visitors at a lake",
+      "g": "n",
+      "e": {
+       "l": "straightorfast-as-l",
+       "p": "straightorfast-as-p"
+      }
+     },
+     {
+      "t": "A farmer's profit over ten summers",
+      "g": "n",
+      "e": {
+       "l": "straightorfast-as-l",
+       "p": "straightorfast-as-p"
+      }
+     },
+     {
+      "t": "Coins found on the street",
+      "g": "n",
+      "e": {
+       "l": "straightorfast-as-l",
+       "p": "straightorfast-as-p"
+      }
+     },
+     {
+      "t": "100, 140, 90, 200",
+      "g": "n",
+      "e": {
+       "l": "straightorfast-as-l",
+       "p": "straightorfast-as-p"
+      }
+     },
+     {
+      "t": "Repairs on an old house, year by year",
+      "g": "n",
+      "e": {
+       "l": "straightorfast-as-l",
+       "p": "straightorfast-as-p"
+      }
+     },
+     {
+      "t": "Prize money from different contests",
+      "g": "n",
+      "e": {
+       "l": "straightorfast-as-l",
+       "p": "straightorfast-as-p"
+      }
+     },
+     {
+      "t": "The heating bill, year by year, with cold and mild winters",
+      "g": "n",
+      "e": {
+       "l": "straightorfast-as-l",
+       "p": "straightorfast-as-p"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "percent-over-time",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "percentovertim",
+    "items": [
+     {
+      "id": "i1",
+      "show": "$100 grow by 5% a year. Nothing is taken out.",
+      "a": "$110.25",
+      "no": {
+       "$10.25": "gives-the-growth",
+       "$115.76": "one-year-too-many"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Prices rise by 12% each year. Use the rule of 72.",
+      "a": "6 years",
+      "no": {
+       "12 years": "years-as-percent",
+       "8 years": "divides-hundred"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The rate of a loan goes from 4% to 5%.",
+      "a": "25%",
+      "no": {
+       "1%": "points-as-percent",
+       "20%": "wrong-whole"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Emre owes $200 at 50% a year and pays nothing back.",
+      "a": "$450",
+      "no": {
+       "$300": "one-year-only",
+       "$675": "one-year-too-many"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A debt of $2,400 grows by 4% a year, and nobody pays. Rule of 72.",
+      "a": "18 years",
+      "no": {
+       "25 years": "divides-hundred",
+       "36 years": "too-long"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Interest was 20%, now it is 30%.",
+      "a": "50%",
+      "no": {
+       "150%": "whole-ratio",
+       "33%": "wrong-whole"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Start: $5,000. Year one: plus 30%. Year two: plus 30% again.",
+      "a": "$8,450",
+      "no": {
+       "$8,000": "adds-the-same",
+       "$5,060": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A town grows by 2% a year. Rule of 72.",
+      "a": "36 years",
+      "no": {
+       "72 years": "too-long",
+       "50 years": "divides-hundred"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A fee rises from 20% to 25%.",
+      "a": "25%",
+      "no": {
+       "5%": "points-as-percent",
+       "20%": "wrong-whole"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "$5,000 grow by 50% a year. Nothing is taken out.",
+      "a": "$11,250",
+      "no": {
+       "$10,000": "adds-the-same",
+       "$16,875": "one-year-too-many"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Prices rise by 3% each year. Use the rule of 72.",
+      "a": "24 years",
+      "no": {
+       "33 years": "divides-hundred",
+       "48 years": "too-long"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The rate of a loan goes from 10% to 18%.",
+      "a": "80%",
+      "no": {
+       "8%": "points-as-percent",
+       "44%": "wrong-whole"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Ben owes $500 at 20% a year and pays nothing back.",
+      "a": "$720",
+      "no": {
+       "$220": "gives-the-growth",
+       "$540": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A debt of $1,100 grows by 18% a year, and nobody pays. Rule of 72.",
+      "a": "4 years",
+      "no": {
+       "18 years": "years-as-percent",
+       "8 years": "too-long"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Interest was 5%, now it is 7%.",
+      "a": "40%",
+      "no": {
+       "2%": "points-as-percent",
+       "140%": "whole-ratio"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Start: $200. Year one: plus 50%. Year two: plus 50% again.",
+      "a": "$450",
+      "no": {
+       "$400": "adds-the-same",
+       "$300": "one-year-only"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A town grows by 9% a year. Rule of 72.",
+      "a": "8 years",
+      "no": {
+       "9 years": "years-as-percent",
+       "11 years": "divides-hundred"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A fee rises from 5% to 8%.",
+      "a": "60%",
+      "no": {
+       "3%": "points-as-percent",
+       "38%": "wrong-whole"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "$200 grow by 30% a year. Nothing is taken out.",
+      "a": "$338",
+      "no": {
+       "$320": "adds-the-same",
+       "$138": "gives-the-growth"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Prices rise by 9% each year. Use the rule of 72.",
+      "a": "8 years",
+      "no": {
+       "9 years": "years-as-percent",
+       "16 years": "too-long"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The rate of a loan goes from 10% to 12%.",
+      "a": "20%",
+      "no": {
+       "2%": "points-as-percent",
+       "120%": "whole-ratio"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Nia owes $800 at 10% a year and pays nothing back.",
+      "a": "$968",
+      "no": {
+       "$960": "adds-the-same",
+       "$880": "one-year-only"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A debt of $2,000 grows by 8% a year, and nobody pays. Rule of 72.",
+      "a": "9 years",
+      "no": {
+       "13 years": "divides-hundred",
+       "18 years": "too-long"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Interest was 4%, now it is 7%.",
+      "a": "75%",
+      "no": {
+       "3%": "points-as-percent",
+       "175%": "whole-ratio"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Start: $2,000. Year one: plus 20%. Year two: plus 20% again.",
+      "a": "$2,880",
+      "no": {
+       "$2,040": "percent-as-dollars",
+       "$3,456": "one-year-too-many"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A town grows by 4% a year. Rule of 72.",
+      "a": "18 years",
+      "no": {
+       "4 years": "years-as-percent",
+       "36 years": "too-long"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A fee rises from 8% to 10%.",
+      "a": "25%",
+      "no": {
+       "125%": "whole-ratio",
+       "20%": "wrong-whole"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "$500 grow by 50% a year. Nothing is taken out.",
+      "a": "$1,125",
+      "no": {
+       "$1,000": "adds-the-same",
+       "$750": "one-year-only"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Prices rise by 6% each year. Use the rule of 72.",
+      "a": "12 years",
+      "no": {
+       "17 years": "divides-hundred",
+       "24 years": "too-long"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The rate of a loan goes from 10% to 13%.",
+      "a": "30%",
+      "no": {
+       "3%": "points-as-percent",
+       "23%": "wrong-whole"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Rosa owes $5,000 at 20% a year and pays nothing back.",
+      "a": "$7,200",
+      "no": {
+       "$7,000": "adds-the-same",
+       "$8,640": "one-year-too-many"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "A debt of $2,600 grows by 3% a year, and nobody pays. Rule of 72.",
+      "a": "24 years",
+      "no": {
+       "3 years": "years-as-percent",
+       "48 years": "too-long"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Interest was 20%, now it is 22%.",
+      "a": "10%",
+      "no": {
+       "110%": "whole-ratio",
+       "9%": "wrong-whole"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Start: $5,000. Year one: plus 10%. Year two: plus 10% again.",
+      "a": "$6,050",
+      "no": {
+       "$5,500": "one-year-only",
+       "$5,020": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "A town grows by 24% a year. Rule of 72.",
+      "a": "3 years",
+      "no": {
+       "24 years": "years-as-percent",
+       "6 years": "too-long"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "A fee rises from 8% to 12%.",
+      "a": "50%",
+      "no": {
+       "4%": "points-as-percent",
+       "150%": "whole-ratio"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "can-that-number-be-right",
+   "can": "claim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "canthatnumberb",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“Prices up only 3 cents!” The cup cost 10 cents before.",
+      "a": "It is 30% more expensive.",
+      "no": {
+       "It is only 3% more expensive.": "percent-of-nothing",
+       "It is cheaper.": "fooled-by-frame"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“Only 2 dollars a day.”",
+      "a": "730 dollars",
+      "no": {
+       "24 dollars": "wrong-size",
+       "about 60 dollars, or a little less": "fooled-by-frame"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“50% more members!” The club had 4.",
+      "a": "6",
+      "no": {
+       "54": "percent-as-dollars",
+       "50": "percent-of-nothing"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A coat: first 20% off, then 20% off the new price. “That makes 40% off.”",
+      "a": "36% off",
+      "no": {
+       "40% off": "adds-the-same",
+       "20% off, for the second one does not count": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Tom sold twice as much as last year. “200% more!”",
+      "a": "100% more",
+      "no": {
+       "200% more": "whole-ratio",
+       "50% more, since half is new": "wrong-whole"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Interest at bank A rose from 1% to 2%, at bank B from 4% to 5%.",
+      "a": "It rose by 1 point.",
+      "no": {
+       "It has become 100% higher.": "points-as-percent",
+       "It rose by 25%.": "points-as-percent"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A bill for one month of phone: 4,500 dollars. It is usually 45.",
+      "a": "The decimal point has slipped.",
+      "no": {
+       "Prices rose a hundred times.": "wrong-size",
+       "Phones cost a lot.": "fooled-by-frame"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A fund grows by 5% before a fee of 1% a year. “The fee is a fifth of the gain.”",
+      "a": "Yes, 1 of 5 is a fifth.",
+      "no": {
+       "No, 1% is one hundredth.": "percent-of-nothing",
+       "No, fees are never that high.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A car: “249 a month!” The contract runs 72 months.",
+      "a": "nearly 18,000 dollars",
+      "no": {
+       "nearly 1,800 dollars": "wrong-size",
+       "249 dollars": "fooled-by-frame"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "100 dollars grow by 10% each year. “After ten years they are 200.”",
+      "a": "Interest on interest is left out.",
+      "no": {
+       "Ten years are too short a time to get to 200.": "wrong-size",
+       "10% can only be counted once.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“Nine out of ten like it.” Ten people were asked.",
+      "a": "Ten people are very few.",
+      "no": {
+       "Nine is less than ten.": "does-not-fit-the-scene",
+       "Nothing, for 90% is a lot of people.": "percent-of-nothing"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A: 3 dollars off a book for 12. B: 5 dollars off a bike for 200.",
+      "a": "at the book",
+      "no": {
+       "at the bike": "fooled-by-frame",
+       "both the same": "percent-of-nothing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Pay fell by 10% and later rose by 10%. “Now it is as before.”",
+      "a": "a little less",
+      "no": {
+       "the same": "line-not-curve",
+       "a little more": "line-not-curve"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A page: “The average gift was 1,000 dollars.” Nine gave 10, one gave 9,910.",
+      "a": "One single gift was very large.",
+      "no": {
+       "Nobody gave anything.": "does-not-fit-the-scene",
+       "Most gave about 1,000.": "fooled-by-frame"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“Risk doubled!” It went from 1 in 10,000 to 2 in 10,000.",
+      "a": "The risk is still very small.",
+      "no": {
+       "It has now reached 200%.": "does-not-fit-the-scene",
+       "It is now as likely as not.": "percent-of-nothing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Loan A: 40 dollars a month for 12 months. Loan B: 25 a month for 24. Same sum borrowed.",
+      "a": "A, with 480",
+      "no": {
+       "B, with 25": "fooled-by-frame",
+       "B, with 480": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A shop writes: “Was 80, now 60: save 33%!”",
+      "a": "25%",
+      "no": {
+       "33%": "wrong-whole",
+       "20%": "points-as-percent"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Rice for one week, one person: a clerk types 150 pounds.",
+      "a": "That is far too much.",
+      "no": {
+       "That is about right.": "wrong-size",
+       "That is far too little.": "wrong-size"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Rents in a town: 800, 850, 900, 5,000. “The usual rent is 1,887.”",
+      "a": "about 875",
+      "no": {
+       "about 1,900": "fooled-by-frame",
+       "about 5,000": "wrong-size"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Debt at 24% a year, nobody pays. “In three years it is 72% higher.”",
+      "a": "twice as high",
+      "no": {
+       "72% higher, as he says": "line-not-curve",
+       "24% higher": "one-year-only"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“Our price went down by 100 percent!” It is 5 dollars now.",
+      "a": "No, then it would be zero.",
+      "no": {
+       "Yes, it was 105.": "percent-as-dollars",
+       "Yes, it was 10.": "wrong-whole"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Two cups: 12 ounces for 3 dollars, 20 ounces for 4 dollars.",
+      "a": "the large one",
+      "no": {
+       "the small one, for it costs less": "fooled-by-frame",
+       "both the same": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "An ad draws two bars: 98 and 100. The second one looks five times as high.",
+      "a": "The bars do not start at zero.",
+      "no": {
+       "100 is five times as much as 98 is.": "fooled-by-frame",
+       "The colors do it.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“I earn 10 an hour, 40 hours a week, so about 20,000 a year.”",
+      "a": "Yes, 400 a week, 52 weeks.",
+      "no": {
+       "No, it is only about 2,000 a year.": "wrong-size",
+       "No, it must be about 200,000 a year.": "wrong-size"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "say-it-three-ways",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper and pencil",
+   "setup": "an invented number: {p}",
+   "ask": "estimate first: tens, hundreds, thousands? write the guess down | say the number for a day, for a month and for a year | say it as a percent of an invented monthly pay of 2,000 dollars | write an ad that makes it sound small, and one that makes it sound large; both must be true | mark the words that do it | write the fairest sentence you can | then test this claim about it: {e}",
+   "watch": [
+    {
+     "see": "your guess was ten times off",
+     "means": "that is what guessing first is for",
+     "next": "count the zeros and go on"
+    },
+    {
+     "see": "one of the ads is not true",
+     "means": "then it is no longer a frame",
+     "next": "change it until each word is right"
+    },
+    {
+     "see": "you gave a percent without a whole",
+     "means": "nobody can check it",
+     "next": "write “of” and what it belongs to"
+    },
+    {
+     "see": "your fairest sentence has no time in it",
+     "means": "for a day or a year is a large difference",
+     "next": "add how long"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a drink for 3 dollars, bought every day",
+      "e": "“That is a third of the pay.”"
+     },
+     {
+      "p": "a fee of 15 dollars a month",
+      "e": "“In five years that is 900 dollars.”"
+     },
+     {
+      "p": "a raise of 50 dollars a month",
+      "e": "“That is 5% more.”"
+     },
+     {
+      "p": "a saving of 1 dollar a day",
+      "e": "“In ten years you are a millionaire.”"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "which debt to pay or what to buy": "no advice",
+  "ups and downs of shares": "saving-versus-investing-fundamental-distinction",
+  "percent of a number, the basic skill": "percent-of-a-number"
+ },
+ "sources": [
+  "https://www.irs.gov/taxtopics/tc751"
+ ],
+ "lines": {
+  "straightorfast": "how does this amount change from year to year?",
+  "straightorfast.l": "the same amount is added or taken each time",
+  "straightorfast.p": "each step is worked out from the new amount, so the steps change in size",
+  "straightorfast.n": "the steps are not the same, in dollars or in percent",
+  "percentovertim.i1": "What is there after two years?",
+  "percentovertim.i1.why": "after one year 105; 5% of 105 is 5.25; 105 plus 5.25 is 110.25",
+  "percentovertim.i2": "After about how many years are they twice as high?",
+  "percentovertim.i2.why": "72 shared by 12 is 6; it is a rule of thumb",
+  "percentovertim.i3": "By how many percent has the rate itself grown?",
+  "percentovertim.i3.why": "the step is 1 point; 1 is 25% of 4",
+  "percentovertim.i4": "How high is the debt after two years?",
+  "percentovertim.i4.why": "after one year 300; 50% of 300 is 150; 300 plus 150 is 450",
+  "percentovertim.i5": "After about how long is it $4,800?",
+  "percentovertim.i5.why": "72 shared by 4 is 18; it is a rule of thumb",
+  "percentovertim.i6": "How much more is that, measured by where it began?",
+  "percentovertim.i6.why": "the step is 10 points; 10 is 50% of 20",
+  "percentovertim.i7": "Where does it stand?",
+  "percentovertim.i7.why": "after one year 6,500; 30% of 6,500 is 1,950; 6,500 plus 1,950 is 8,450",
+  "percentovertim.i8": "How long until it has about twice as many people?",
+  "percentovertim.i8.why": "72 shared by 2 is 36; it is a rule of thumb",
+  "percentovertim.i9": "What is the rise in percent of the old fee?",
+  "percentovertim.i9.why": "the step is 5 points; 5 is 25% of 20",
+  "percentovertim.i10": "What is there after two years?",
+  "percentovertim.i10.why": "after one year 7,500; 50% of 7,500 is 3,750; 7,500 plus 3,750 is 11,250",
+  "percentovertim.i11": "After about how many years are they twice as high?",
+  "percentovertim.i11.why": "72 shared by 3 is 24; it is a rule of thumb",
+  "percentovertim.i12": "By how many percent has the rate itself grown?",
+  "percentovertim.i12.why": "the step is 8 points; 8 is 80% of 10",
+  "percentovertim.i13": "How high is the debt after two years?",
+  "percentovertim.i13.why": "after one year 600; 20% of 600 is 120; 600 plus 120 is 720",
+  "percentovertim.i14": "After about how long is it $2,200?",
+  "percentovertim.i14.why": "72 shared by 18 is 4; it is a rule of thumb",
+  "percentovertim.i15": "How much more is that, measured by where it began?",
+  "percentovertim.i15.why": "the step is 2 points; 2 is 40% of 5",
+  "percentovertim.i16": "Where does it stand?",
+  "percentovertim.i16.why": "after one year 300; 50% of 300 is 150; 300 plus 150 is 450",
+  "percentovertim.i17": "How long until it has about twice as many people?",
+  "percentovertim.i17.why": "72 shared by 9 is 8; it is a rule of thumb",
+  "percentovertim.i18": "What is the rise in percent of the old fee?",
+  "percentovertim.i18.why": "the step is 3 points; 3 is 60% of 5",
+  "percentovertim.i19": "What is there after two years?",
+  "percentovertim.i19.why": "after one year 260; 30% of 260 is 78; 260 plus 78 is 338",
+  "percentovertim.i20": "After about how many years are they twice as high?",
+  "percentovertim.i20.why": "72 shared by 9 is 8; it is a rule of thumb",
+  "percentovertim.i21": "By how many percent has the rate itself grown?",
+  "percentovertim.i21.why": "the step is 2 points; 2 is 20% of 10",
+  "percentovertim.i22": "How high is the debt after two years?",
+  "percentovertim.i22.why": "after one year 880; 10% of 880 is 88; 880 plus 88 is 968",
+  "percentovertim.i23": "After about how long is it $4,000?",
+  "percentovertim.i23.why": "72 shared by 8 is 9; it is a rule of thumb",
+  "percentovertim.i24": "How much more is that, measured by where it began?",
+  "percentovertim.i24.why": "the step is 3 points; 3 is 75% of 4",
+  "percentovertim.i25": "Where does it stand?",
+  "percentovertim.i25.why": "after one year 2,400; 20% of 2,400 is 480; 2,400 plus 480 is 2,880",
+  "percentovertim.i26": "How long until it has about twice as many people?",
+  "percentovertim.i26.why": "72 shared by 4 is 18; it is a rule of thumb",
+  "percentovertim.i27": "What is the rise in percent of the old fee?",
+  "percentovertim.i27.why": "the step is 2 points; 2 is 25% of 8",
+  "percentovertim.i28": "What is there after two years?",
+  "percentovertim.i28.why": "after one year 750; 50% of 750 is 375; 750 plus 375 is 1,125",
+  "percentovertim.i29": "After about how many years are they twice as high?",
+  "percentovertim.i29.why": "72 shared by 6 is 12; it is a rule of thumb",
+  "percentovertim.i30": "By how many percent has the rate itself grown?",
+  "percentovertim.i30.why": "the step is 3 points; 3 is 30% of 10",
+  "percentovertim.i31": "How high is the debt after two years?",
+  "percentovertim.i31.why": "after one year 6,000; 20% of 6,000 is 1,200; 6,000 plus 1,200 is 7,200",
+  "percentovertim.i32": "After about how long is it $5,200?",
+  "percentovertim.i32.why": "72 shared by 3 is 24; it is a rule of thumb",
+  "percentovertim.i33": "How much more is that, measured by where it began?",
+  "percentovertim.i33.why": "the step is 2 points; 2 is 10% of 20",
+  "percentovertim.i34": "Where does it stand?",
+  "percentovertim.i34.why": "after one year 5,500; 10% of 5,500 is 550; 5,500 plus 550 is 6,050",
+  "percentovertim.i35": "How long until it has about twice as many people?",
+  "percentovertim.i35.why": "72 shared by 24 is 3; it is a rule of thumb",
+  "percentovertim.i36": "What is the rise in percent of the old fee?",
+  "percentovertim.i36.why": "the step is 4 points; 4 is 50% of 8",
+  "canthatnumberb.i1": "What does the ad hide?",
+  "canthatnumberb.i1.why": "3 is 30% of 10",
+  "canthatnumberb.i2": "What is it in a year?",
+  "canthatnumberb.i2.why": "2 times 365 is 730",
+  "canthatnumberb.i3": "How many are there now?",
+  "canthatnumberb.i3.why": "50% of 4 is 2; 4 plus 2 is 6",
+  "canthatnumberb.i4": "What is it in truth?",
+  "canthatnumberb.i4.why": "from 100 to 80, then to 64; 100 less 64 is 36",
+  "canthatnumberb.i5": "What is right?",
+  "canthatnumberb.i5.why": "twice as much means: the same again on top",
+  "canthatnumberb.i6": "Which sentence is true for both?",
+  "canthatnumberb.i6.why": "in percent of the start the two are far apart",
+  "canthatnumberb.i7": "What is likely?",
+  "canthatnumberb.i7.why": "45.00 without its point is 4500",
+  "canthatnumberb.i8": "Is that so?",
+  "canthatnumberb.i8.why": "1 percent of the whole can be a large part of the gain",
+  "canthatnumberb.i9": "What do the payments add up to?",
+  "canthatnumberb.i9.why": "249 times 72 is 17,928",
+  "canthatnumberb.i10": "What is wrong?",
+  "canthatnumberb.i10.why": "with interest on interest it is about 259",
+  "canthatnumberb.i11": "What is weak?",
+  "canthatnumberb.i11.why": "one more no would change it by ten points",
+  "canthatnumberb.i12": "Where is the larger share taken off?",
+  "canthatnumberb.i12.why": "3 is 25% of 12; 5 is 2.5% of 200",
+  "canthatnumberb.i13": "What is it?",
+  "canthatnumberb.i13.why": "100, then 90, then 99",
+  "canthatnumberb.i14": "What does the average hide?",
+  "canthatnumberb.i14.why": "nine of ten gave 10 dollars",
+  "canthatnumberb.i15": "What should be said as well?",
+  "canthatnumberb.i15.why": "doubled is true, and says nothing about the size",
+  "canthatnumberb.i16": "Which one costs less in all?",
+  "canthatnumberb.i16.why": "40 times 12 is 480; 25 times 24 is 600",
+  "canthatnumberb.i17": "What is the true share?",
+  "canthatnumberb.i17.why": "80 less 60 is 20; 20 is 25% of 80",
+  "canthatnumberb.i18": "What do you say?",
+  "canthatnumberb.i18.why": "a person eats a few pounds of rice at most",
+  "canthatnumberb.i19": "What fits the usual rent better?",
+  "canthatnumberb.i19.why": "the middle of 850 and 900 is 875; one very high rent pulls the average up",
+  "canthatnumberb.i20": "What is it nearer to?",
+  "canthatnumberb.i20.why": "100, 124, about 154, about 191",
+  "canthatnumberb.i21": "Can that be?",
+  "canthatnumberb.i21.why": "100% of a price is all of it",
+  "canthatnumberb.i22": "Which one is cheaper for an ounce?",
+  "canthatnumberb.i22.why": "3 shared by 12 is 0.25; 4 shared by 20 is 0.20",
+  "canthatnumberb.i23": "How was that done?",
+  "canthatnumberb.i23.why": "the axis begins near 98, so a small step looks large",
+  "canthatnumberb.i24": "Does the size fit?",
+  "canthatnumberb.i24.why": "400 times 52 is 20,800"
+ }
+}

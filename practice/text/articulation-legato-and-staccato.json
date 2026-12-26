@@ -1,0 +1,178 @@
+{
+ "title": "Legato and staccato",
+ "intro": "You are learning how notes are joined or cut apart. This is called articulation, and it leaves the beat alone.",
+ "errors": {
+  "mixed-up": {
+   "means": "You may have mixed up the two words, or not heard the difference.",
+   "next": "Try the games without sound. They train the same idea by eye."
+  },
+  "picks-longer-always": {
+   "means": "You may be listening for one word only.",
+   "next": "Read the question again before you tap."
+  },
+  "picks-shorter-always": {
+   "means": "You may be listening for one word only.",
+   "next": "Read the question again before you tap."
+  },
+  "follows-the-loudness": {
+   "means": "The two notes are not equally loud, and that can trap you.",
+   "next": "Ask only when each note stops."
+  },
+  "mixes-up-dots": {
+   "means": "A dot beside a note and a dot over it look alike. Their places give them different jobs.",
+   "next": "Find the dot first: over or under means shorter, beside means longer."
+  },
+  "mixes-up-curves": {
+   "means": "A slur and a tie are both curves, so they are easy to swap.",
+   "next": "Compare the two notes: the same pitch is a tie, other pitches are a slur."
+  },
+  "shortens-the-time-too": {
+   "means": "You may think staccato makes the music faster.",
+   "next": "Keep the beat going. Only the sound stops early."
+  },
+  "gives-the-other-part": {
+   "means": "You may have given the silence for the sound, or the sound for the silence.",
+   "next": "Sound and silence together fill the written length. Check which one is asked."
+  },
+  "miscounts-the-length": {
+   "means": "You may have started from another note value.",
+   "next": "A quarter note has 1 beat, a half note 2, an eighth note 1/2."
+  },
+  "takes-another-change-for-articulation": {
+   "means": "Loudness, height and speed often change together with the joining.",
+   "next": "Ask whether there is more or less gap between the notes."
+  },
+  "overlooks-the-joining": {
+   "means": "The words name an action, so its result is easy to miss.",
+   "next": "Picture the sound as blocks. Do gaps appear, or do they close?"
+  }
+ },
+ "lines": {
+  "dot": "What does the sign ask for? Tap one. Then tap the check mark.",
+  "dot.s": "A dot over or under the head cuts the note short.",
+  "dot.d": "A dot beside the head adds half of its length.",
+  "dot.l": "A curve over notes of different pitch joins them.",
+  "dot.t": "A curve between two notes of one pitch adds their lengths.",
+  "dot.w1": "The place of the dot decides, not the kind of note.",
+  "dot.w2": "The dotted half note has 3 beats and the quarter note 1, so the bar is full.",
+  "dot.w3": "A rest can be dotted too, and then the silence is longer by half.",
+  "dot.w4": "One syllable on many notes is sung without a break.",
+  "dot.w5": "The curve crosses a bar line, but the pitches differ, so it is a slur.",
+  "dot.w6": "A half step apart is still two pitches, so the curve is a slur.",
+  "dot.w7": "The note is written in two parts so that you can see the beat.",
+  "len.i1": "How long is the silence after it? Tap one. Then tap the check mark.",
+  "len.i1.why": "The quarter note has 1 second. Half of that sounds and half is silent.",
+  "len.i2": "How long after its start does the next note come? Tap one. Then tap the check mark.",
+  "len.i2.why": "The note is cut short but keeps its place, so 2 seconds go by.",
+  "len.i3": "How long does it sound? Tap one. Then tap the check mark.",
+  "len.i3.why": "The written length is 1 second, and half of it sounds.",
+  "len.i4": "How long is the silence after it? Tap one. Then tap the check mark.",
+  "len.i4.why": "The quarter note has 2 seconds. Half of that sounds and half is silent.",
+  "len.i5": "How long after its start does the next note come? Tap one. Then tap the check mark.",
+  "len.i5.why": "The note is cut short but keeps its place, so 4 seconds go by.",
+  "len.i6": "How long does it sound? Tap one. Then tap the check mark.",
+  "len.i6.why": "The written length is 2 seconds, and half of it sounds.",
+  "len.i7": "How long is the silence after it? Tap one. Then tap the check mark.",
+  "len.i7.why": "The dotted half note has 3 seconds. Half of that sounds and half is silent.",
+  "len.i8": "How long after its start does the next note come? Tap one. Then tap the check mark.",
+  "len.i8.why": "The note is cut short but keeps its place, so half a second goes by.",
+  "len.i9": "How long does it sound? Tap one. Then tap the check mark.",
+  "len.i9.why": "The written length is 3 seconds, and half of it sounds.",
+  "len.i10": "How long is the silence after it? Tap one. Then tap the check mark.",
+  "len.i10.why": "The dotted half note has 1 1/2 seconds. Half of that sounds and half is silent.",
+  "len.i11": "How long after its start does the next note come? Tap one. Then tap the check mark.",
+  "len.i11.why": "The note is cut short but keeps its place, so 2 seconds go by.",
+  "len.i12": "How long does it sound? Tap one. Then tap the check mark.",
+  "len.i12.why": "The written length is 3 seconds, and half of it sounds.",
+  "len.i13": "How long does the staccato line take, last gap included? Tap one. Then tap the check mark.",
+  "len.i13.why": "The beat stays the same: 8 beats at 60 a minute take 8 seconds.",
+  "len.i14": "How long does the staccato line take, last gap included? Tap one. Then tap the check mark.",
+  "len.i14.why": "The beat stays the same: 16 beats at 120 a minute take 8 seconds.",
+  "len.i15": "How long does the staccato line take, last gap included? Tap one. Then tap the check mark.",
+  "len.i15.why": "The beat stays the same: 12 beats at 60 a minute take 12 seconds.",
+  "len.i16": "How long does the staccato line take, last gap included? Tap one. Then tap the check mark.",
+  "len.i16.why": "The beat stays the same: 8 beats at 120 a minute take 4 seconds.",
+  "len.i17": "How long does the staccato line take, last gap included? Tap one. Then tap the check mark.",
+  "len.i17.why": "The beat stays the same: 20 beats at 120 a minute take 10 seconds.",
+  "len.i18": "How long does the staccato line take, last gap included? Tap one. Then tap the check mark.",
+  "len.i18.why": "The beat stays the same: 6 beats at 60 a minute take 6 seconds.",
+  "len.i19": "For how many beats does the note sound? Tap one. Then tap the check mark.",
+  "len.i19.why": "A tie adds the lengths: 2 + 1 = 3. The note is not struck again.",
+  "len.i20": "For how many beats does the note sound? Tap one. Then tap the check mark.",
+  "len.i20.why": "A tie adds the lengths: 4 + 2 = 6. The note is not struck again.",
+  "len.i21": "For how many beats does the note sound? Tap one. Then tap the check mark.",
+  "len.i21.why": "A tie adds the lengths: 3 + 1 = 4. The note is not struck again.",
+  "len.i22": "For how many beats does the note sound? Tap one. Then tap the check mark.",
+  "len.i22.why": "A tie adds the lengths: 4 + 1 = 5. The note is not struck again.",
+  "len.i23": "For how many beats does the note sound? Tap one. Then tap the check mark.",
+  "len.i23.why": "A tie adds the lengths: 3 + 2 = 5. The note is not struck again.",
+  "len.i24": "For how many beats does the note sound? Tap one. Then tap the check mark.",
+  "len.i24.why": "A tie adds the lengths: 1 + 1 = 2. The note is not struck again.",
+  "len.i25": "Is the G played anew? Tap one. Then tap the check mark.",
+  "len.i25.why": "The curve joins two different pitches, so it is a slur.",
+  "len.i26": "Is the second C played anew? Tap one. Then tap the check mark.",
+  "len.i26.why": "The curve joins two notes of one pitch, so it is a tie.",
+  "len.i27": "What has gone wrong? Tap one. Then tap the check mark.",
+  "len.i27.why": "The gap belongs to the note; the next one must wait for its beat.",
+  "len.i28": "What do you answer? Tap one. Then tap the check mark.",
+  "len.i28.why": "Sound plus silence still fill the written length.",
+  "len.i29": "How is it played? Tap one. Then tap the check mark.",
+  "len.i29.why": "A slur says to join the notes. It says nothing about speed.",
+  "len.i30": "How is it played? Tap one. Then tap the check mark.",
+  "len.i30.why": "One sign says how loud, and the other says how short.",
+  "act": "A player changes one thing: what happens between the notes? Tap one. Then tap the check mark.",
+  "act.c": "There is more silence, or a new start, between the notes.",
+  "act.j": "There is less silence between the notes.",
+  "act.n": "Something else changes: loudness, height, speed or color.",
+  "act.w1": "A damped stroke is short, while a ringing one runs on.",
+  "act.w2": "One stroke of the right hand gives three notes in a line.",
+  "act.w3": "The strings go on sounding after the keys come up."
+ },
+ "tasks": {
+  "which-note-is-held": {
+   "title": "Which note is held?",
+   "about": "This checks that you can hear which of two notes is held longer."
+  },
+  "dot-or-curve": {
+   "title": "Dot or curve?",
+   "about": "This checks that you can read what a dot or a curve asks for."
+  },
+  "sound-and-silence": {
+   "title": "Sound and silence",
+   "about": "This checks that you can work out how long a note sounds and when the next one comes."
+  },
+  "joined-or-cut": {
+   "title": "Joined or cut?",
+   "about": "This checks that you can tell what an action does to the joining of notes."
+  },
+  "one-line-three-ways": {
+   "title": "One line, three ways",
+   "materials": "voice, fingers or a pencil; paper; a clock with a second hand, or a steady foot",
+   "setup": "Your line:\n{l}\nIt has {m}.",
+   "say": "Tap a steady foot, one step for each part.\nLegato: leave no gap. Remember: {b}.\nStaccato: make each part very short, and let the next one wait for your foot.\nThen try loud and short, soft and short, loud and joined.\nDraw blocks that touch, or short blocks with gaps.\nFilm yourself, or ask a partner: did the foot stay steady?\nWhich version would suit a lullaby, in your view?",
+   "watch": [
+    {
+     "see": "If your staccato line speeds up:",
+     "means": "The gaps are being eaten.",
+     "next": "Say “rest” silently in each gap."
+    },
+    {
+     "see": "If your staccato turns soft by itself:",
+     "means": "Short and soft are two different things.",
+     "next": "Do it again, short and strong."
+    },
+    {
+     "see": "If your legato line gets slower:",
+     "means": "Joined does not mean slow.",
+     "next": "Follow your foot, not your voice."
+    },
+    {
+     "see": "If your three pictures look the same:",
+     "means": "A gap has to show as white paper.",
+     "next": "Leave half of each box empty for staccato."
+    }
+   ],
+   "safety": "Tap lightly and do not strain your throat. Stop if it scratches. Keep the volume so low that you can talk over it; headphones low, or none; sing, do not shout. Nothing loud close to an ear."
+  }
+ }
+}

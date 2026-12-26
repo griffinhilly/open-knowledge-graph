@@ -1,0 +1,906 @@
+{
+ "topic": "eye-structure-and-portrait-rendering",
+ "learner": "self",
+ "understand": {
+  "parts": "white of the eye (sclera), colored ring (iris), dark opening (pupil), clear window in front (cornea), two lids with a rim, lashes on the front of the rim, a small pink knob at the inner corner (caruncle)",
+  "layers": "from front to back: lashes and lids, cornea, iris with the pupil as a hole in it; the lens lies behind and is not seen",
+  "size": "the ball is about 24 mm across, the iris about 12 mm: half as wide; most of the ball is hidden",
+  "cover": "when a person looks straight ahead, the upper lid usually covers a little of the iris, 1 to 2 mm; people differ",
+  "order": "from large to small: hollow and brow, ball, lids with rim, iris and pupil, then highlight and lashes",
+  "tone": "the highlight is the lightest spot, the pupil usually the darkest; the white of the eye is shaded, since the lid shades it and the ball turns away",
+  "vary": "eye colors, folds, lid shapes, lashes, glasses and glass eyes: all are normal"
+ },
+ "can": {
+  "part": {
+   "claim": "recognize",
+   "does": "names the part of the eye from what it does or how it looks"
+  },
+  "build": {
+   "claim": "explain",
+   "does": "finds order, size and cover mistakes in a drawn eye"
+  },
+  "model": {
+   "claim": "transfer",
+   "does": "builds an eye from paper layers and draws from it"
+  },
+  "render": {
+   "claim": "produce",
+   "does": "draws an eye from large to small with a tone plan"
+  }
+ },
+ "errors": {
+  "mixes-the-parts": {
+   "looks": "gives a job to the wrong part",
+   "suggests": "the names are new",
+   "next": "say them from outside in: lid, window, ring, hole"
+  },
+  "draws-a-flat-disk": {
+   "looks": "treats the eye as a sticker",
+   "suggests": "may draw the sign for an eye",
+   "next": "think of a ball in a hollow, with covers"
+  },
+  "details-first": {
+   "looks": "begins with lashes or iris lines",
+   "suggests": "they are tempting",
+   "next": "ask what they hang on"
+  },
+  "forgets-what-covers-what": {
+   "looks": "shows a part that lies behind another",
+   "suggests": "may draw all that they know",
+   "next": "ask: what is in front?"
+  },
+  "one-eye-for-all": {
+   "looks": "mends an eye that only differs",
+   "suggests": "may think of one model eye",
+   "next": "draw the eye that is there"
+  },
+  "gets-the-size-wrong": {
+   "looks": "the number does not fit the ball",
+   "suggests": "may take the slit for the ball",
+   "next": "the iris is about half as wide as the ball"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-part-of-the-eye",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "part",
+    "groups": {
+     "l": "a lid or its rim",
+     "w": "the white of the eye",
+     "i": "the iris or the pupil",
+     "c": "the clear window in front"
+    },
+    "items": [
+     {
+      "t": "It is a cover with a narrow edge that you can see from below.",
+      "g": "l",
+      "e": {
+       "w": "mixes-the-parts",
+       "i": "mixes-the-parts",
+       "c": "mixes-the-parts"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Lashes grow out of its front edge.",
+      "g": "l",
+      "e": {
+       "w": "mixes-the-parts",
+       "i": "mixes-the-parts",
+       "c": "mixes-the-parts"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "It lies nearest to you of these four.",
+      "g": "l",
+      "e": {
+       "w": "mixes-the-parts",
+       "i": "mixes-the-parts",
+       "c": "mixes-the-parts"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "It throws a thin shade on the ball below it.",
+      "g": "l",
+      "e": {
+       "w": "mixes-the-parts",
+       "i": "mixes-the-parts",
+       "c": "mixes-the-parts"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "It comes down for a moment when you blink.",
+      "g": "l",
+      "e": {
+       "w": "mixes-the-parts",
+       "i": "mixes-the-parts",
+       "c": "mixes-the-parts"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "In many people a fold runs above it, in many it does not.",
+      "g": "l",
+      "e": {
+       "w": "mixes-the-parts",
+       "i": "mixes-the-parts",
+       "c": "mixes-the-parts"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Its lower twin hardly moves in a blink.",
+      "g": "l",
+      "e": {
+       "w": "mixes-the-parts",
+       "i": "mixes-the-parts",
+       "c": "mixes-the-parts"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "When somebody sleeps, it hides all the rest.",
+      "g": "l",
+      "e": {
+       "w": "mixes-the-parts",
+       "i": "mixes-the-parts",
+       "c": "mixes-the-parts"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "It is the tough coat that gives the ball its form.",
+      "g": "w",
+      "e": {
+       "l": "mixes-the-parts",
+       "i": "mixes-the-parts",
+       "c": "mixes-the-parts"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "It gets grayer toward the corners in a good drawing.",
+      "g": "w",
+      "e": {
+       "l": "mixes-the-parts",
+       "i": "mixes-the-parts",
+       "c": "mixes-the-parts"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Fine red threads can show on it.",
+      "g": "w",
+      "e": {
+       "l": "mixes-the-parts",
+       "i": "mixes-the-parts",
+       "c": "mixes-the-parts"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "You see more of it on one side when the gaze goes to the other side.",
+      "g": "w",
+      "e": {
+       "l": "mixes-the-parts",
+       "i": "mixes-the-parts",
+       "c": "mixes-the-parts"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Beginners leave it as bare paper.",
+      "g": "w",
+      "e": {
+       "l": "mixes-the-parts",
+       "i": "mixes-the-parts",
+       "c": "mixes-the-parts"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A triangle of it shows on each side of the colored ring.",
+      "g": "w",
+      "e": {
+       "l": "mixes-the-parts",
+       "i": "mixes-the-parts",
+       "c": "mixes-the-parts"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "It is part of the outer coat, but light does not get in through it as through a pane.",
+      "g": "w",
+      "e": {
+       "l": "mixes-the-parts",
+       "i": "mixes-the-parts",
+       "c": "mixes-the-parts"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "It lies all round the clear pane like a shirt round a button.",
+      "g": "w",
+      "e": {
+       "l": "mixes-the-parts",
+       "i": "mixes-the-parts",
+       "c": "mixes-the-parts"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "It is brown in most people on Earth, and gray, green, hazel or blue in others.",
+      "g": "i",
+      "e": {
+       "l": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "c": "mixes-the-parts"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Its opening gets wide in a dim room.",
+      "g": "i",
+      "e": {
+       "l": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "c": "mixes-the-parts"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "It is a hole, though it looks like a black dot.",
+      "g": "i",
+      "e": {
+       "l": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "c": "mixes-the-parts"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "It lets light in only through a round opening in its middle.",
+      "g": "i",
+      "e": {
+       "l": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "c": "mixes-the-parts"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Thin lines run in it from the center outward, like spokes.",
+      "g": "i",
+      "e": {
+       "l": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "c": "mixes-the-parts"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "It gives the eye its color, and the upper cover usually hides a thin slice of it.",
+      "g": "i",
+      "e": {
+       "l": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "c": "mixes-the-parts"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "It is flat, so from far to the side it looks like a narrow oval.",
+      "g": "i",
+      "e": {
+       "l": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "c": "mixes-the-parts"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "It lies a little behind the pane, like a picture behind glass.",
+      "g": "i",
+      "e": {
+       "l": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "c": "mixes-the-parts"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "You can look right through it, so people forget to think of it.",
+      "g": "c",
+      "e": {
+       "l": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "i": "mixes-the-parts"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "From the side it bulges a little out of the ball.",
+      "g": "c",
+      "e": {
+       "l": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "i": "mixes-the-parts"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The bright spot of the window is mirrored here.",
+      "g": "c",
+      "e": {
+       "l": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "i": "mixes-the-parts"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "It has no color, yet it carries the whitest mark of the drawing.",
+      "g": "c",
+      "e": {
+       "l": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "i": "mixes-the-parts"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A contact lens floats on it.",
+      "g": "c",
+      "e": {
+       "l": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "i": "mixes-the-parts"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "It lets the light in and bends it.",
+      "g": "c",
+      "e": {
+       "l": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "i": "mixes-the-parts"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "A photo from the side shows it like a watch glass on a watch.",
+      "g": "c",
+      "e": {
+       "l": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "i": "mixes-the-parts"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "It covers the ring and the hole, and both can be seen through it.",
+      "g": "c",
+      "e": {
+       "l": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "i": "mixes-the-parts"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "mend-the-eye",
+   "can": "build",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mend",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A friend drew the whole round iris, with white above and below it. The person should look calm.",
+      "a": "let the upper lid cover a little of the iris",
+      "no": {
+       "draw a thicker line round the iris": "draws-a-flat-disk",
+       "make the iris larger until it fills the slit": "gets-the-size-wrong"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The lashes grow out of the middle of the upper lid in a drawing.",
+      "a": "on the front edge of the rim",
+      "no": {
+       "on the white of the eye": "mixes-the-parts",
+       "on the fold above the lid": "mixes-the-parts"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The bright spot is drawn as a gray fleck behind the iris.",
+      "a": "It lies on the clear window, in front.",
+      "no": {
+       "It should be behind the pupil.": "forgets-what-covers-what",
+       "It should be as dark as the lid.": "mixes-the-parts"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Plan: 1 lashes, 2 iris lines, 3 ball, 4 lids.",
+      "a": "3, 4, 2, 1",
+      "no": {
+       "2, 1, 3, 4": "details-first",
+       "1, 4, 2, 3": "details-first"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "You drew a perfect iris. Then the lids did not fit round it.",
+      "a": "The ball was missing as a base.",
+      "no": {
+       "The pencil was too soft for lids.": "details-first",
+       "The iris had too few lines.": "details-first"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A pupil draws the lower lid as one thin line that touches the iris.",
+      "a": "a light rim above the lashes",
+      "no": {
+       "a second line round the iris": "mixes-the-parts",
+       "a darker white of the eye": "mixes-the-parts"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "In the inner corner of an eye you see a small pink knob.",
+      "a": "the knob, small, at the corner",
+      "no": {
+       "nothing, it must be an illness": "one-eye-for-all",
+       "a second pupil": "mixes-the-parts"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The model’s upper lid has no fold.",
+      "a": "a smooth lid",
+      "no": {
+       "a fold, since eyes have one": "one-eye-for-all",
+       "a fold, but very light": "one-eye-for-all"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The eye in your drawing sits like a button on the cheek.",
+      "a": "the hollow under the brow",
+      "no": {
+       "much longer, darker lashes": "details-first",
+       "a larger, brighter highlight": "details-first"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Light comes from above.",
+      "a": "the one right under the upper lid",
+      "no": {
+       "the one right above the lower lid": "draws-a-flat-disk",
+       "none, for a ball is white": "draws-a-flat-disk"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A person closes one eye. You draw a flat line.",
+      "a": "shade that follows the ball",
+      "no": {
+       "a white triangle at each corner": "forgets-what-covers-what",
+       "a pupil that shines through": "forgets-what-covers-what"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The iris is a full circle in a face seen half from the side.",
+      "a": "an upright oval",
+      "no": {
+       "an oval lying down": "draws-a-flat-disk",
+       "a triangle": "draws-a-flat-disk"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "You draw an eye with glasses.",
+      "a": "glasses, lid, ball",
+      "no": {
+       "lid, glasses, ball": "forgets-what-covers-what",
+       "ball, glasses, lid": "forgets-what-covers-what"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A dark brown iris and a black pupil look like one dark disk.",
+      "a": "make the iris a bit lighter",
+      "no": {
+       "make the pupil quite white": "mixes-the-parts",
+       "leave out the pupil": "mixes-the-parts"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Pale gray iris, black pupil, white paper for the ball.",
+      "a": "the corners of the white",
+      "no": {
+       "the middle of the iris": "draws-a-flat-disk",
+       "the highlight": "mixes-the-parts"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The room gets darker while you draw a cat’s and your brother’s eyes.",
+      "a": "The pupils get wider.",
+      "no": {
+       "The irises change their color.": "mixes-the-parts",
+       "The balls get larger.": "gets-the-size-wrong"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Every eye is shaped like an almond.”",
+      "a": "Some are, many are not.",
+      "no": {
+       "Yes, if it is drawn well.": "one-eye-for-all",
+       "Yes, only children differ.": "one-eye-for-all"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You have ten minutes for an eye as large as a hand.",
+      "a": "hollow, ball, lids",
+      "no": {
+       "iris lines": "details-first",
+       "lashes, one by one": "details-first"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Two eyes, one drawn with the outer corner a little higher than the inner, one the other way round.",
+      "a": "either one",
+      "no": {
+       "only the first": "one-eye-for-all",
+       "only the second": "one-eye-for-all"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The outer end of the lids: in one drawing they meet edge to edge, in the other the upper lid laps over the lower.",
+      "a": "which lid lies in front",
+      "no": {
+       "where the person looks": "mixes-the-parts",
+       "how large the iris is": "gets-the-size-wrong"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "An actor wears a glass eye. It has an iris, but it does not turn with the other eye.",
+      "a": "both eyes as they stand",
+      "no": {
+       "both turned to the same side": "one-eye-for-all",
+       "only the eye that turns": "one-eye-for-all"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You see a pale half ring at the bottom of a brown iris, opposite the lamp.",
+      "a": "Lamplight lands there.",
+      "no": {
+       "The iris has a hole there.": "mixes-the-parts",
+       "The lower lid is mirrored.": "mixes-the-parts"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A friend rubs a gray smudge over the highlight at the end.",
+      "a": "It looks dry and dull.",
+      "no": {
+       "It looks closer.": "draws-a-flat-disk",
+       "It looks to the side.": "mixes-the-parts"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You draw the ball of an eye 6 cm wide.",
+      "a": "3 cm",
+      "no": {
+       "2 cm": "gets-the-size-wrong",
+       "4 cm": "gets-the-size-wrong"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "On a wall painting the ball is 10 cm wide under the lids.",
+      "a": "5 cm",
+      "no": {
+       "7 cm": "gets-the-size-wrong",
+       "9 cm": "gets-the-size-wrong"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A light circle, 5 cm across, stands for the ball.",
+      "a": "2.5 cm",
+      "no": {
+       "1 cm": "gets-the-size-wrong",
+       "1.5 cm": "gets-the-size-wrong"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "You began with the iris: 4 cm across.",
+      "a": "8 cm",
+      "no": {
+       "4 cm": "gets-the-size-wrong",
+       "6 cm": "gets-the-size-wrong"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The iris in your sketch is 1.5 cm wide.",
+      "a": "3 cm",
+      "no": {
+       "2 cm": "gets-the-size-wrong",
+       "4 cm": "gets-the-size-wrong"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A real iris is about 12 mm across. You draw one 6 cm across.",
+      "a": "5 times",
+      "no": {
+       "6 times": "gets-the-size-wrong",
+       "2 times": "gets-the-size-wrong"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Your eye is drawn 5 times as large as life. On the real eye the lid covers about 2 mm of the iris.",
+      "a": "10 mm",
+      "no": {
+       "2 mm": "gets-the-size-wrong",
+       "7 mm": "gets-the-size-wrong"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "an-eye-in-four-layers",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "straight ahead",
+      "c": "the upper lid covers a thin slice of the iris"
+     },
+     {
+      "g": "to the right",
+      "c": "more white shows on the left"
+     },
+     {
+      "g": "down",
+      "c": "the upper lid comes down with the look"
+     }
+    ]
+   },
+   "materials": "paper, blunt scissors, pencil, two round lids to draw round, ruler",
+   "setup": "layer 1: a circle 12 cm wide, the ball; layer 2: a disk 6 cm wide with a dark dot in it, iris and pupil; layer 3: a sheet with a slit 10 cm long and 5 cm high, pointed at both ends, the lids; layer 4: a tiny white paper dot, the highlight",
+   "ask": "lay ball, disk, lid sheet and dot on each other | move the disk so that the eye looks {g} | check: {c} | draw what you see, half as large | now lay the disk on top of the lid sheet: what looks wrong? | put it back and draw a second look | write the layers from front to back",
+   "watch": [
+    {
+     "see": "white shows above the disk",
+     "means": "that is a wide-open eye",
+     "next": "push the lid sheet down until it hides a thin slice of the disk"
+    },
+    {
+     "see": "the dot moved along with the disk",
+     "means": "the light belongs to the lamp",
+     "next": "put it back and move only the disk"
+    },
+    {
+     "see": "the disk fills the slit",
+     "means": "the slit is too short, or the disk is too large",
+     "next": "the disk is half as wide as the ball"
+    },
+    {
+     "see": "it looks like a cartoon",
+     "means": "flat layers do",
+     "next": "shade the ball under the upper lid and at the corners"
+    }
+   ],
+   "safety": "blunt scissors, sitting down | paper bits off the table after | nobody touches an eye | do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade"
+  },
+  {
+   "id": "from-hollow-to-lash",
+   "can": "render",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "i": "a very dark iris: iris 7, pupil 9",
+      "s": "skin around it 6"
+     },
+     {
+      "i": "a pale iris: iris 3, pupil 9",
+      "s": "skin around it 3"
+     },
+     {
+      "i": "a middle iris: iris 5, pupil 9",
+      "s": "skin around it 8"
+     }
+    ]
+   },
+   "materials": "two pencils, one of them soft, or one pencil and light and hard pressure; paper, eraser",
+   "setup": "one made-up eye, as large as your palm; 1 is white paper, 9 the darkest you can make; tones: {i}; {s}",
+   "ask": "write the numbers beside a light sketch first; highlight 1, white of the eye 2 in the middle and 4 at the corners, 4 under the upper lid | shade the hollow under the brow and beside the nose | ball lightly, then lids with their rim | iris and pupil; leave the highlight free | lashes last, few, from the rim outward | check through a small hole in a sheet: is the white of the eye darker than bare paper? is the pupil the darkest spot? | turn the sheet upside down: does the ball still look round?",
+   "watch": [
+    {
+     "see": "the white of the eye is as light as the highlight",
+     "means": "then nothing shines",
+     "next": "shade the white lightly up to its corners"
+    },
+    {
+     "see": "the lashes look like a comb",
+     "means": "they are equally long and straight",
+     "next": "rub some out and bend the rest"
+    },
+    {
+     "see": "iris and pupil run together",
+     "means": "the tones lie too close",
+     "next": "lift the iris a little with the eraser"
+    },
+    {
+     "see": "the eye looks different from the one in a book",
+     "means": "there are many kinds of eyes",
+     "next": "keep it"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade | made-up faces and people only; nobody’s real face or body is judged, copied, measured or photographed | never a light into eyes"
+  }
+ ],
+ "left_out": {
+  "mood, gaze and the place of the highlight": "portrait-eyes-and-expression",
+  "how the eye sees": "a science topic"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Human_eye (opened: ball about 24 mm, clear window about 11.5 mm across, not a perfect sphere)",
+  "https://eyewiki.aao.org/Upper_Eyelid_Retraction (opened: the upper lid normally rests 1 to 2 mm below the upper rim of the colored part)",
+  "https://en.wikipedia.org/wiki/Lacrimal_caruncle (opened: small pink nodule at the inner corner; not the tear duct itself)",
+  "from memory, please check: a highlight sits on the clear window, over iris or pupil; the lowest point of the lower lid lies a little toward the outer corner in many eyes"
+ ],
+ "lines": {
+  "part": "which part of the eye is meant?",
+  "part.l": "the lids are the covers, and their rim has a thickness",
+  "part.w": "the white is the tough coat of the ball",
+  "part.i": "the iris is the colored ring, the pupil the hole in it",
+  "part.c": "the clear window is called the cornea",
+  "part.w1": "the edge is the rim of the lid",
+  "part.w2": "they grow on the rim, not on the ball",
+  "part.w3": "covers lie in front of the ball",
+  "part.w4": "the upper cover keeps some light off",
+  "part.w5": "in a blink the cover wipes the ball",
+  "part.w6": "the fold is in the skin of the cover",
+  "part.w7": "the upper one does most of the way",
+  "part.w8": "then you see only the round form below it",
+  "part.w9": "most of the coat is hidden in the head",
+  "part.w10": "the ball turns away from the light there",
+  "part.w11": "they are small blood vessels",
+  "part.w12": "the ring moves away and uncovers it",
+  "part.w13": "it has shade like the rest of the ball",
+  "part.w14": "ring and lids cut it into two corners",
+  "part.w15": "it is not clear",
+  "part.w16": "the pane is set into it",
+  "part.w17": "the ring carries the color",
+  "part.w18": "the ring pulls back",
+  "part.w19": "light goes in here and hardly any comes out",
+  "part.w20": "The colored ring keeps light out, the opening lets it in.",
+  "part.w21": "they belong to the colored ring",
+  "part.w22": "about 1 to 2 millimeters when looking ahead",
+  "part.w23": "a round disk seen at a slant",
+  "part.w24": "there is water between them",
+  "part.w25": "it has no color of its own",
+  "part.w26": "it is more strongly curved than the rest",
+  "part.w27": "it is smooth, wet and curved",
+  "part.w28": "that mark is a mirrored light",
+  "part.w29": "the lens lies right on the tear film",
+  "part.w30": "it is the first part that light meets",
+  "part.w31": "clear and domed",
+  "part.w32": "it lies in front of them",
+  "mend.i1": "What makes it calmer?",
+  "mend.i1.why": "Looking straight ahead, most eyes have the top of the iris behind the lid.",
+  "mend.i2": "Where do they belong?",
+  "mend.i2.why": "Lashes grow along the rim, in front.",
+  "mend.i3": "What is odd?",
+  "mend.i3.why": "The spot is a mirrored light on the outer surface, so it lies over everything there.",
+  "mend.i4": "Which plan is better?",
+  "mend.i4.why": "Lids lie on the ball, the iris sits between them, and lashes grow on the lids.",
+  "mend.i5": "What was the reason?",
+  "mend.i5.why": "From large to small: a small part cannot carry a large one.",
+  "mend.i6": "What would show that the lid is thick?",
+  "mend.i6.why": "Between ball and lashes lies the edge of the lid, and it catches light.",
+  "mend.i7": "What do you draw?",
+  "mend.i7.why": "It is a normal part of the eye, called the caruncle (KAIR-ung-kul).",
+  "mend.i8": "What do you draw?",
+  "mend.i8.why": "Many people have no fold there. Draw what you see.",
+  "mend.i9": "What is missing round it?",
+  "mend.i9.why": "The ball sits back in the head. Shade between brow and nose shows the hollow.",
+  "mend.i10": "Which strip of the ball gets a thin shade?",
+  "mend.i10.why": "The upper lid stands out in front of the ball and keeps light off.",
+  "mend.i11": "What makes the closed eye round?",
+  "mend.i11.why": "The ball is still there. The lid lies over it like a cloth over an orange.",
+  "mend.i12": "What form fits better?",
+  "mend.i12.why": "A round disk seen from the side gets narrow from left to right.",
+  "mend.i13": "In which order do the things lie, front to back?",
+  "mend.i13.why": "What is in front may cover what lies behind.",
+  "mend.i14": "How do you show both?",
+  "mend.i14.why": "Even a dark iris is mostly a little lighter than the hole, above all on the side away from the lamp.",
+  "mend.i15": "What do you shade first to make the ball round?",
+  "mend.i15.why": "The corners turn away from you and from the light.",
+  "mend.i16": "What changes in both?",
+  "mend.i16.why": "The opening lets in more light. Its form differs in cat and human, but both open.",
+  "mend.i17": "What do you answer?",
+  "mend.i17.why": "Lids and corners differ from person to person.",
+  "mend.i18": "Where do the first three go?",
+  "mend.i18.why": "If the large forms sit right, the rest can stay simple.",
+  "mend.i19": "Which one is right?",
+  "mend.i19.why": "Compare the corners with a level pencil and draw what you see.",
+  "mend.i20": "What does the second drawing show better?",
+  "mend.i20.why": "Overlapping lines tell what lies in front.",
+  "mend.i21": "What do you draw?",
+  "mend.i21.why": "A portrait shows this person as they are.",
+  "mend.i22": "Why is it lighter there?",
+  "mend.i22.why": "Light enters from the lamp’s side and brightens the far side of the iris.",
+  "mend.i23": "What happens to the eye?",
+  "mend.i23.why": "Without the mirrored light the surface no longer looks wet.",
+  "mend.i24": "How wide is the iris, by the rule of half?",
+  "mend.i24.why": "The iris is about half as wide as the ball: half of 6.",
+  "mend.i25": "How wide is the iris, by the rule of half?",
+  "mend.i25.why": "The iris is about half as wide as the ball: half of 10.",
+  "mend.i26": "How wide is the iris, by the rule of half?",
+  "mend.i26.why": "The iris is about half as wide as the ball: half of 5.",
+  "mend.i27": "How wide is the ball behind the lids?",
+  "mend.i27.why": "The ball is about twice as wide as the iris.",
+  "mend.i28": "How wide is the ball behind the lids?",
+  "mend.i28.why": "The ball is about twice as wide as the iris.",
+  "mend.i29": "How many times as large is your drawing?",
+  "mend.i29.why": "6 cm are 60 mm, and 60 divided by 12 is 5.",
+  "mend.i30": "How much does it cover in the drawing?",
+  "mend.i30.why": "Every length is taken 5 times."
+ }
+}

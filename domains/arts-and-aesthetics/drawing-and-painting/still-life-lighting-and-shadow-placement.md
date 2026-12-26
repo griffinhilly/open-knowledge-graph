@@ -21,53 +21,93 @@ status: validated
 # Still Life Lighting and Shadow Placement
 
 ## Core Idea
-Lighting in still life reveals form, creates mood, and guides the viewer's eye. Single light sources create clear shadows that enhance three-dimensional form. Shadow placement and value are compositional tools. Controlling light direction transforms an ordinary arrangement into compelling imagery.
+In a still life you arrange things, and you also arrange light. One main lamp gives each thing a light side, a dark side and one shadow. A low lamp makes long shadows, and a high lamp makes short ones. Shadows are shapes in the picture: they can lead, join or hide. Choose the light for what your picture should tell.
+
+## How It's Best Learned
+
+Work alone or with any partner. Use a flashlight or a cool LED lamp, never into eyes. Use no candle and no bulb that gets hot. Lay no cloth or paper over a lamp. Clear the floor before you darken the room, and put the cord where nobody trips.
+
+1. Put two or three things that cannot break on a table. Use one flashlight or cool LED lamp, or a window.
+2. Hold the lamp high, then low. Watch the length of the shadows.
+3. Move the lamp round the table. Watch where the shadows point.
+4. Bring the lamp near, then far. Watch the edges.
+5. Stand a white card on the dark side, then a dark cloth.
+6. Decide what the picture should tell. Pick a setup and make a small sketch with three tones.
+7. Write down side, height and distance.
+
+If you get stuck, go back to one lamp at the side, a little higher than the things.
+
+## Common Misconceptions
+
+- “More lamps make a better picture.” Each lamp adds its own shadows, and form gets lost.
+- “A closer lamp makes sharper shadows.” The same lamp close by looks wider from the table, so edges get softer.
+- “A brighter lamp makes longer shadows.” Length comes from height and distance.
+- “Shadows are leftovers.” They are shapes, and you place them.
+- “Light from the upper left is right.” It is common. Another aim may need another light.
 
 ## Questions
 
 ```yaml
-- question: "You set up a still life with two bright lamps on opposite sides of the arrangement. The result looks flat and the objects lack convincing three-dimensional form. What is the likely cause?"
+- question: "You light a pear with two equal lamps, one on each side. It looks flat. What do you try first?"
   type: multiple-choice
   options:
-    - "The lamps are too far away and not bright enough to create clear shadows"
-    - "The objects are too similar in color, creating insufficient tonal variety"
-    - "Multiple light sources create competing shadow systems that cancel each other out and flatten form"
-    - "The arrangement needs more objects to create visual complexity"
-  answer: 2
-  explanation: "A single dominant light source creates a clear division between lit and shadow sides on every object, plus cast shadows that anchor objects to their surfaces — this is what produces the three-dimensional illusion. Multiple sources create competing shadow systems: shadows from the left lamp are filled in by the right lamp, and vice versa. The shadows disappear, the form information they provide is lost, and everything flattens. This is why studio painters and photographers begin with a single dominant source."
+    - "a third lamp in front"
+    - "switching one lamp off"
+    - "brighter bulbs in both"
+    - "a darker pear"
+  answer: 1
+  explanation: "Each lamp lights up the dark side that the other one makes. With one lamp the pear has a clear light side and dark side."
 
-- question: "You want to increase the drama of your still life by deepening the shadows and creating stronger contrast. Which adjustment achieves this?"
+- question: "You want deeper dark in a still life beside a white wall. What helps?"
   type: multiple-choice
   options:
-    - "Move the light source farther from the arrangement"
-    - "Add a white reflector card opposite the light source"
-    - "Remove reflective surfaces near the arrangement and move the light more to the side"
-    - "Use a broader, larger light source to illuminate the arrangement more evenly"
+    - "a white card set up on the dark side"
+    - "a second lamp"
+    - "a dark cloth in front of the wall"
+    - "a lamp closer to the wall"
   answer: 2
-  explanation: "To increase contrast and deepen shadows, reduce fill light — the ambient light that bounces back into the shadow side. Removing reflective surfaces eliminates this fill, allowing shadows to go darker. Moving the light more to the side increases shadow length and contrast. Adding a white reflector card (option B) does the opposite — it bounces fill light into shadows, lifting them and reducing contrast. A broader source (option D) creates softer, more diffused light with less contrast."
+  explanation: "The white wall sends light into the dark side. A dark cloth sends back little."
 
-- question: "In a still life, cast shadows are compositional elements with as much potential visual weight as the objects themselves."
+- question: "A cast shadow counts as a shape in the picture, like a cup or a plate."
   type: true-false
   answer: true
-  explanation: "Cast shadows create dark shapes on the table surface that interact with the composition: a long shadow can lead the viewer's eye across the arrangement, overlapping shadows can link separate objects visually, and the shape of a shadow on another object reveals that object's form. Thinking of shadows only as 'side effects' of where the lamp happens to be misses their active compositional role. Moving the light specifically to improve the shadow patterns is a legitimate and important creative decision."
+  explanation: "It takes up room, it is often dark, and it can lead the eye or join two things. So move the lamp until it lies well."
 
-- question: "Moving a light source closer to a still life arrangement always improves the image by creating sharper, more dramatic shadows."
+- question: "If you move the same lamp closer, the edges of the shadows get sharper."
   type: true-false
   answer: false
-  explanation: "Moving a light source closer creates harder shadow edges — this can increase drama, but it's not universally an improvement. A close, harsh source can create shadows so extreme that they overwhelm the composition or obscure detail. A narrow value range with softer shadows (from diffused or more distant light) can create a quiet, contemplative mood that may be exactly right for the subject. The 'right' position depends on the mood and composition you intend — not on some absolute measure of 'more shadow = better.'"
+  explanation: "Close up, the lamp looks wider from the table. Then more places get half of its light, and edges get softer. Test it with a pencil and paper."
 
-- question: "How does a still life artist deliberately control value range, and why does value range affect the mood of the image?"
+- question: "Your shadows are too short and too soft. What do you change, and why?"
   type: short-answer
-  answer: "Value range — the span from lightest light to darkest dark — is controlled through light placement and reflective surfaces. Moving the light closer creates harder edges and potentially deeper shadows. Adding a white reflector card opposite the light bounces fill light into shadows, lifting them and narrowing the range. Removing reflective surfaces deepens shadows and widens the range. A narrow range (soft, diffused light) creates a quiet, contemplative mood; a wide range (harsh, directed light) creates drama and tension."
-  explanation: "This control is deliberate, not incidental. Choosing to use a fill card or not is a compositional decision with the same intentionality as choosing which objects to include. Artists who understand this can dial the mood of a still life through lighting adjustments alone, transforming the same arrangement from intimate and gentle to stark and dramatic by changing only the light setup."
+  answer: "I lower the lamp, because flat light makes long shadows. I use a smaller lamp or move it farther away, because then the edges get sharper."
+  explanation: "Moving a lamp away at the same height also makes the shadows longer."
 ```
 
 ## Explainer
 
-From your work with still life composition, you know how to arrange objects into a compelling grouping — considering overlap, negative space, and focal hierarchy. From your study of directional light and shadow casting, you understand how a light source creates predictable shadow patterns based on its angle and distance. **Still life lighting** brings these two skills together: you are not just arranging objects, you are arranging *light and shadow* as compositional elements with as much visual weight as the objects themselves.
+The same cup on the same table makes another picture in another light. So you arrange the light, too.
 
-The most important principle is to use a **single dominant light source**. Multiple light sources create competing shadow systems that cancel each other out, flatten forms, and confuse the viewer's eye. A single lamp placed to one side of the arrangement — typically at roughly 45 degrees from the front and slightly above — creates a clear division between a lit side and a shadow side on every object, plus distinct cast shadows that anchor each object to the surface it sits on. This simple setup produces the maximum amount of three-dimensional information with the minimum amount of visual confusion. You can adjust the drama by changing the angle: a light placed more to the side (closer to 90 degrees) creates longer, more dramatic shadows and stronger contrast, while a light placed more frontally (closer to 0 degrees) reduces shadows and flattens the image.
+Begin with one lamp at the side, a little higher than the things. Use a flashlight or a cool LED lamp. Lay nothing over it, and use no flames.
 
-**Shadow placement is a compositional tool**, not just a side effect of where you put the lamp. Cast shadows create dark shapes on the table surface that interact with the objects themselves, forming a secondary layer of composition. A long cast shadow can lead the viewer's eye across the arrangement. Overlapping shadows can link separate objects into a unified group. The shape of a shadow — whether it falls on a flat surface and stretches, or falls on another object and wraps around its form — adds visual complexity and depth. When setting up your still life, move the light and observe how the shadow patterns change before committing. The "right" position is the one where the shadows enhance the composition rather than cluttering it.
+You have three controls.
 
-Pay close attention to the **value range** your lighting setup creates. The lightest light in the scene (usually a highlight on a white or reflective object) and the darkest dark (usually the deepest cast shadow or the interior of a concavity) define the full value range of your painting or drawing. A narrow range — soft, diffused light with gentle shadows — creates a quiet, contemplative mood. A wide range — harsh, directed light with deep blacks and bright highlights — creates drama and visual energy. You control this range by adjusting the light's distance (closer = harder shadows, farther = softer shadows) and by adding or removing reflective surfaces near the arrangement. A white card placed opposite the light source bounces fill light into the shadows, lifting them and narrowing the value range. Removing it deepens the shadows and increases contrast. These are deliberate choices, not accidents — and making them consciously is what transforms a still life from a practice exercise into a considered image.
+The first is height. A low lamp makes long shadows, as in the evening. A high lamp makes short ones, as at noon.
+
+The second is side. Shadows fall away from the lamp. With light from the front, they hide behind the things, and forms look flat.
+
+The third is width and distance. A wide lamp close by gives soft edges. A small or far lamp gives sharp ones. Many people think that closer means harder, but that is a mistake.
+
+Here is one example from start to end. A cup is 10 cm high, and the lamp stands 40 cm to the side. Shadow length is sideways distance times cup height, divided by the height of the lamp above the cup.
+
+1. With the lamp at 30 cm, the shadow is 40 × 10 ÷ (30 − 10) = 20 cm.
+2. With the lamp at 50 cm, it is 40 × 10 ÷ 40 = 10 cm.
+3. You want the shadow to reach a plum 20 cm away. So take the first.
+
+A white card on the dark side makes it lighter. A dark cloth keeps it dark.
+
+A shadow is a shape. It can lead to a thing, join two things or cover something small.
+
+Choose by your aim. For calm, take wide, soft light. For drama, take a small light from the side and a dark cloth. There is no single right setup.
+
+Write down side, height and distance, so that you can go on tomorrow.

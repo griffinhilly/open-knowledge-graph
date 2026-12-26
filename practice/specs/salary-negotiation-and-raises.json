@@ -1,0 +1,1159 @@
+{
+ "topic": "salary-negotiation-and-raises",
+ "learner": "self",
+ "understand": {
+  "ask": "pay can often be talked about; the answer may be no",
+  "fact": "a good reason comes from the work or from what such work is paid nearby; a need of one’s own is true, and gives the employer no measure",
+  "number": "know three numbers before: what similar jobs pay, what one asks for, below what one says no",
+  "raise": "a raise in percent is worked out from the pay now; the next one from the new pay",
+  "real": "if prices rise more than the pay, the pay buys less",
+  "fair": "who may ask safely is not the same for all; in jobs with fixed pay tables there is little to talk about",
+  "law": "US: most workers in private firms may talk with one another about their pay (NLRB)"
+ },
+ "can": {
+  "reason": {
+   "claim": "recognize",
+   "does": "tells a reason from the work from a private need and from pressure"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "works out a raise, two raises, and a raise against prices"
+  },
+  "step": {
+   "claim": "explain",
+   "does": "finds the weak place in a talk about pay"
+  },
+  "play": {
+   "claim": "transfer",
+   "does": "prepares and plays a talk about pay"
+  }
+ },
+ "errors": {
+  "reasonneedorpr-as-w": {
+   "looks": "puts something else under \"a reason from the work\"",
+   "suggests": "may take a true need for a reason about the work",
+   "next": "could the boss check it in the work or in the pay of others?"
+  },
+  "reasonneedorpr-as-n": {
+   "looks": "puts something else under \"a private need\"",
+   "suggests": "may hear a private wish where there is a fact about the job, or a threat",
+   "next": "could the boss check it, or is it meant to frighten?"
+  },
+  "reasonneedorpr-as-p": {
+   "looks": "puts something else under \"pressure\"",
+   "suggests": "may hear a threat where there is none",
+   "next": "what is supposed to make the boss say yes?"
+  },
+  "point-slipped": {
+   "looks": "the digits fit, the size does not",
+   "suggests": "the point may have moved one place",
+   "next": "find 10% first"
+  },
+  "raise-twice": {
+   "looks": "adds the raise twice",
+   "suggests": "may have done a step again",
+   "next": "one raise, one step"
+  },
+  "adds-the-percents": {
+   "looks": "adds the percents and works them out from the first pay",
+   "suggests": "that is nearly right",
+   "next": "the second raise starts from the new pay"
+  },
+  "one-raise-too-many": {
+   "looks": "adds the second raise once more",
+   "suggests": "may have done a step again",
+   "next": "two raises, two steps"
+  },
+  "ignores-the-raise": {
+   "looks": "looks at the prices only",
+   "suggests": "they hurt more",
+   "next": "the pay rose as well"
+  },
+  "percent-as-dollars": {
+   "looks": "takes the percent for dollars",
+   "suggests": "both are numbers",
+   "next": "work out the percent of the pay first"
+  },
+  "gives-the-raise": {
+   "looks": "gives the raise alone",
+   "suggests": "may have stopped one step early",
+   "next": "add it to the pay"
+  },
+  "adds-the-two": {
+   "looks": "adds the raise and the prices",
+   "suggests": "may have lost the direction",
+   "next": "one lifts the pay, the other eats it"
+  },
+  "goes-down": {
+   "looks": "takes the raise off",
+   "suggests": "may have lost the direction",
+   "next": "a raise makes the pay larger"
+  },
+  "first-raise-only": {
+   "looks": "gives the pay after the first raise",
+   "suggests": "may have stopped early",
+   "next": "one more year to go"
+  },
+  "ignores-prices": {
+   "looks": "looks at the raise only",
+   "suggests": "the pay stub shows it, the prices do not",
+   "next": "what does the same basket cost now?"
+  },
+  "threat": {
+   "looks": "puts pressure on",
+   "suggests": "anger wants to be heard",
+   "next": "what stays between you after this sentence?"
+  },
+  "vague": {
+   "looks": "stays vague",
+   "suggests": "a number feels rude",
+   "next": "what exactly is asked for?"
+  },
+  "no-is-the-end": {
+   "looks": "takes a no for the end of it, or for a judgment",
+   "suggests": "a no hurts",
+   "next": "what could be asked next?"
+  },
+  "need-as-reason": {
+   "looks": "gives a need as the reason",
+   "suggests": "it is true and it presses",
+   "next": "what does the employer get for the money?"
+  },
+  "all-can-ask-alike": {
+   "looks": "thinks that everybody can ask in the same way",
+   "suggests": "it worked for one",
+   "next": "who risks more by asking?"
+  },
+  "does-not-fit-the-scene": {
+   "looks": "picks something that sounds possible",
+   "suggests": "may have gone by what sounds right",
+   "next": "read the scene again: what follows from it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "reason-need-or-pressure",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "reasonneedorpr",
+    "groups": {
+     "w": "a reason from the work",
+     "n": "a private need",
+     "p": "pressure"
+    },
+    "items": [
+     {
+      "t": "Since May I have trained three new people.",
+      "g": "w",
+      "e": {
+       "n": "reasonneedorpr-as-n",
+       "p": "reasonneedorpr-as-p"
+      }
+     },
+     {
+      "t": "Four ads for this job nearby offer 19 to 21 dollars.",
+      "g": "w",
+      "e": {
+       "n": "reasonneedorpr-as-n",
+       "p": "reasonneedorpr-as-p"
+      }
+     },
+     {
+      "t": "I now run the late shift alone.",
+      "g": "w",
+      "e": {
+       "n": "reasonneedorpr-as-n",
+       "p": "reasonneedorpr-as-p"
+      }
+     },
+     {
+      "t": "The new list I made saves an hour each day.",
+      "g": "w",
+      "e": {
+       "n": "reasonneedorpr-as-n",
+       "p": "reasonneedorpr-as-p"
+      }
+     },
+     {
+      "t": "My tasks have doubled since the contract was written.",
+      "g": "w",
+      "e": {
+       "n": "reasonneedorpr-as-n",
+       "p": "reasonneedorpr-as-p"
+      }
+     },
+     {
+      "t": "I passed the forklift course in March.",
+      "g": "w",
+      "e": {
+       "n": "reasonneedorpr-as-n",
+       "p": "reasonneedorpr-as-p"
+      }
+     },
+     {
+      "t": "Customers wrote eleven letters of thanks about my repairs.",
+      "g": "w",
+      "e": {
+       "n": "reasonneedorpr-as-n",
+       "p": "reasonneedorpr-as-p"
+      }
+     },
+     {
+      "t": "I have not missed a delivery in two years.",
+      "g": "w",
+      "e": {
+       "n": "reasonneedorpr-as-n",
+       "p": "reasonneedorpr-as-p"
+      }
+     },
+     {
+      "t": "The person before me had two helpers; I have none.",
+      "g": "w",
+      "e": {
+       "n": "reasonneedorpr-as-n",
+       "p": "reasonneedorpr-as-p"
+      }
+     },
+     {
+      "t": "In this town cooks with my papers earn 22 an hour.",
+      "g": "w",
+      "e": {
+       "n": "reasonneedorpr-as-n",
+       "p": "reasonneedorpr-as-p"
+      }
+     },
+     {
+      "t": "My rent went up by 80 dollars.",
+      "g": "n",
+      "e": {
+       "w": "reasonneedorpr-as-w",
+       "p": "reasonneedorpr-as-p"
+      }
+     },
+     {
+      "t": "We are expecting a baby in the fall.",
+      "g": "n",
+      "e": {
+       "w": "reasonneedorpr-as-w",
+       "p": "reasonneedorpr-as-p"
+      }
+     },
+     {
+      "t": "My car is about to give up.",
+      "g": "n",
+      "e": {
+       "w": "reasonneedorpr-as-w",
+       "p": "reasonneedorpr-as-p"
+      }
+     },
+     {
+      "t": "I would love to see the ocean.",
+      "g": "n",
+      "e": {
+       "w": "reasonneedorpr-as-w",
+       "p": "reasonneedorpr-as-p"
+      }
+     },
+     {
+      "t": "The dentist wants 600 dollars from me.",
+      "g": "n",
+      "e": {
+       "w": "reasonneedorpr-as-w",
+       "p": "reasonneedorpr-as-p"
+      }
+     },
+     {
+      "t": "I need money for my sister's wedding.",
+      "g": "n",
+      "e": {
+       "w": "reasonneedorpr-as-w",
+       "p": "reasonneedorpr-as-p"
+      }
+     },
+     {
+      "t": "Food has become so expensive for the five of us.",
+      "g": "n",
+      "e": {
+       "w": "reasonneedorpr-as-w",
+       "p": "reasonneedorpr-as-p"
+      }
+     },
+     {
+      "t": "I still have a loan from school.",
+      "g": "n",
+      "e": {
+       "w": "reasonneedorpr-as-w",
+       "p": "reasonneedorpr-as-p"
+      }
+     },
+     {
+      "t": "My old coat has holes.",
+      "g": "n",
+      "e": {
+       "w": "reasonneedorpr-as-w",
+       "p": "reasonneedorpr-as-p"
+      }
+     },
+     {
+      "t": "We want to move closer to Grandma.",
+      "g": "n",
+      "e": {
+       "w": "reasonneedorpr-as-w",
+       "p": "reasonneedorpr-as-p"
+      }
+     },
+     {
+      "t": "If I do not get it today, I will tell everybody what you are like.",
+      "g": "p",
+      "e": {
+       "w": "reasonneedorpr-as-w",
+       "n": "reasonneedorpr-as-n"
+      }
+     },
+     {
+      "t": "You will be sorry if you say no.",
+      "g": "p",
+      "e": {
+       "w": "reasonneedorpr-as-w",
+       "n": "reasonneedorpr-as-n"
+      }
+     },
+     {
+      "t": "Say yes, or I leave in the middle of the shift.",
+      "g": "p",
+      "e": {
+       "w": "reasonneedorpr-as-w",
+       "n": "reasonneedorpr-as-n"
+      }
+     },
+     {
+      "t": "Everybody says that you are stingy, so prove them wrong.",
+      "g": "p",
+      "e": {
+       "w": "reasonneedorpr-as-w",
+       "n": "reasonneedorpr-as-n"
+      }
+     },
+     {
+      "t": "I have pictures you would not want to see.",
+      "g": "p",
+      "e": {
+       "w": "reasonneedorpr-as-w",
+       "n": "reasonneedorpr-as-n"
+      }
+     },
+     {
+      "t": "Think it over: machines break easily.",
+      "g": "p",
+      "e": {
+       "w": "reasonneedorpr-as-w",
+       "n": "reasonneedorpr-as-n"
+      }
+     },
+     {
+      "t": "Only a coward would say no now.",
+      "g": "p",
+      "e": {
+       "w": "reasonneedorpr-as-w",
+       "n": "reasonneedorpr-as-n"
+      }
+     },
+     {
+      "t": "I will sit here until you sign.",
+      "g": "p",
+      "e": {
+       "w": "reasonneedorpr-as-w",
+       "n": "reasonneedorpr-as-n"
+      }
+     },
+     {
+      "t": "After all I did, you owe me your life.",
+      "g": "p",
+      "e": {
+       "w": "reasonneedorpr-as-w",
+       "n": "reasonneedorpr-as-n"
+      }
+     },
+     {
+      "t": "Give it to me, or the others will hear a story.",
+      "g": "p",
+      "e": {
+       "w": "reasonneedorpr-as-w",
+       "n": "reasonneedorpr-as-n"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-the-raise-worth",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatistheraise",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Zoe earns $3,600 a month and gets a raise of 10%.",
+      "a": "$3,960",
+      "no": {
+       "$7,200": "point-slipped",
+       "$4,320": "raise-twice"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Pay $2,000. This year a raise of 10%, next year one of 10%.",
+      "a": "$2,420",
+      "no": {
+       "$2,400": "adds-the-percents",
+       "$2,640": "one-raise-too-many"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Yara earns and spends $3,000 a month. The pay rises by 6%, the prices of all that is bought by 2%.",
+      "a": "$120",
+      "no": {
+       "$60": "ignores-the-raise",
+       "$4": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Old pay: $3,900. Raise: 5%.",
+      "a": "$4,095",
+      "no": {
+       "$195": "gives-the-raise",
+       "$4,290": "raise-twice"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Wen starts at $1,000. First 4% more, then 5% more.",
+      "a": "$1,092",
+      "no": {
+       "$1,009": "percent-as-dollars",
+       "$92": "gives-the-raise"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Pay $3,400, up 6%. The same life cost $3,400 and is now 4% more expensive.",
+      "a": "$68",
+      "no": {
+       "$340": "adds-the-two",
+       "$136": "ignores-the-raise"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A shop raises the pay of Sam by 6%. Until now it was $1,850.",
+      "a": "$1,961",
+      "no": {
+       "$1,856": "percent-as-dollars",
+       "$1,739": "goes-down"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Two raises in a row on $4,000: 10% and then 5%.",
+      "a": "$4,620",
+      "no": {
+       "$4,600": "adds-the-percents",
+       "$4,400": "first-raise-only"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Raise 8%, prices up 4%, on a pay of $2,300 that was all spent.",
+      "a": "$92",
+      "no": {
+       "$276": "adds-the-two",
+       "$4": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Kira earns $2,800 a month and gets a raise of 10%.",
+      "a": "$3,080",
+      "no": {
+       "$2,810": "percent-as-dollars",
+       "$3,360": "raise-twice"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Pay $4,000. This year a raise of 5%, next year one of 10%.",
+      "a": "$4,620",
+      "no": {
+       "$4,200": "first-raise-only",
+       "$620": "gives-the-raise"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Oren earns and spends $2,600 a month. The pay rises by 8%, the prices of all that is bought by 2%.",
+      "a": "$156",
+      "no": {
+       "$260": "adds-the-two",
+       "$208": "ignores-prices"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Old pay: $1,950. Raise: 3%.",
+      "a": "$2,008.50",
+      "no": {
+       "$58.50": "gives-the-raise",
+       "$1,891.50": "goes-down"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Ben starts at $2,000. First 5% more, then 20% more.",
+      "a": "$2,520",
+      "no": {
+       "$2,500": "adds-the-percents",
+       "$2,100": "first-raise-only"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Pay $3,100, up 5%. The same life cost $3,100 and is now 4% more expensive.",
+      "a": "$31",
+      "no": {
+       "$124": "ignores-the-raise",
+       "$1": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A shop raises the pay of Uma by 2%. Until now it was $3,750.",
+      "a": "$3,825",
+      "no": {
+       "$4,500": "point-slipped",
+       "$3,900": "raise-twice"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Two raises in a row on $3,000: 10% and then 10%.",
+      "a": "$3,630",
+      "no": {
+       "$3,300": "first-raise-only",
+       "$3,960": "one-raise-too-many"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Raise 7%, prices up 3%, on a pay of $3,000 that was all spent.",
+      "a": "$120",
+      "no": {
+       "$90": "ignores-the-raise",
+       "$4": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Zoe earns $2,350 a month and gets a raise of 10%.",
+      "a": "$2,585",
+      "no": {
+       "$235": "gives-the-raise",
+       "$2,360": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Pay $30,000. This year a raise of 20%, next year one of 5%.",
+      "a": "$37,800",
+      "no": {
+       "$37,500": "adds-the-percents",
+       "$36,000": "first-raise-only"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Ana earns and spends $3,400 a month. The pay rises by 8%, the prices of all that is bought by 7%.",
+      "a": "$34",
+      "no": {
+       "$272": "ignores-prices",
+       "$1": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Old pay: $2,600. Raise: 3%.",
+      "a": "$2,678",
+      "no": {
+       "$3,380": "point-slipped",
+       "$2,756": "raise-twice"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Kira starts at $3,000. First 5% more, then 10% more.",
+      "a": "$3,465",
+      "no": {
+       "$3,150": "first-raise-only",
+       "$3,780": "one-raise-too-many"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Pay $3,200, up 8%. The same life cost $3,200 and is now 3% more expensive.",
+      "a": "$160",
+      "no": {
+       "$96": "ignores-the-raise",
+       "$5": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A shop raises the pay of Mina by 6%. Until now it was $1,250.",
+      "a": "$1,325",
+      "no": {
+       "$1,256": "percent-as-dollars",
+       "$2,000": "point-slipped"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Two raises in a row on $20,000: 2% and then 5%.",
+      "a": "$21,420",
+      "no": {
+       "$21,400": "adds-the-percents",
+       "$20,400": "first-raise-only"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Raise 4%, prices up 3%, on a pay of $2,800 that was all spent.",
+      "a": "$28",
+      "no": {
+       "$112": "ignores-prices",
+       "$84": "ignores-the-raise"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Mateo earns $3,050 a month and gets a raise of 4%.",
+      "a": "$3,172",
+      "no": {
+       "$4,270": "point-slipped",
+       "$3,294": "raise-twice"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Pay $1,000. This year a raise of 5%, next year one of 4%.",
+      "a": "$1,092",
+      "no": {
+       "$1,090": "adds-the-percents",
+       "$1,134": "one-raise-too-many"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Diego earns and spends $1,600 a month. The pay rises by 7%, the prices of all that is bought by 3%.",
+      "a": "$64",
+      "no": {
+       "$48": "ignores-the-raise",
+       "$4": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Old pay: $2,950. Raise: 6%.",
+      "a": "$3,127",
+      "no": {
+       "$2,956": "percent-as-dollars",
+       "$4,720": "point-slipped"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Tia starts at $40,000. First 20% more, then 5% more.",
+      "a": "$50,400",
+      "no": {
+       "$48,000": "first-raise-only",
+       "$10,400": "gives-the-raise"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Pay $2,100, up 7%. The same life cost $2,100 and is now 2% more expensive.",
+      "a": "$105",
+      "no": {
+       "$189": "adds-the-two",
+       "$147": "ignores-prices"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "A shop raises the pay of Mateo by 4%. Until now it was $3,250.",
+      "a": "$3,380",
+      "no": {
+       "$130": "gives-the-raise",
+       "$3,254": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Two raises in a row on $4,000: 2% and then 5%.",
+      "a": "$4,284",
+      "no": {
+       "$4,280": "adds-the-percents",
+       "$4,080": "first-raise-only"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Raise 6%, prices up 3%, on a pay of $3,100 that was all spent.",
+      "a": "$93",
+      "no": {
+       "$279": "adds-the-two",
+       "$3": "percent-as-dollars"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-would-be-the-better-step",
+   "can": "step",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatwouldbethe",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“I would like some more, if it is not too much trouble.”",
+      "a": "a number and a reason",
+      "no": {
+       "a louder voice": "does-not-fit-the-scene",
+       "an excuse for asking at all": "vague"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The boss says: “Not this year.”",
+      "a": "“What would have to be there for a yes?”",
+      "no": {
+       "“Then why did you hire me?”": "threat",
+       "none, since a no from the boss is a no forever": "no-is-the-end"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Ines found three ads: 17, 18 and 20 dollars an hour. She has 16. She asks for 40.",
+      "a": "Her number does not fit what she found.",
+      "no": {
+       "She should not have looked at other ads at all.": "does-not-fit-the-scene",
+       "She should ask for 16.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Bo tells his boss about his rent. The boss likes him and says no.",
+      "a": "what Bo's work brings the shop",
+      "no": {
+       "a photo of his small, cold apartment": "need-as-reason",
+       "a second story, sadder than the first one": "need-as-reason"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Two people do the same job. One asked and got 2 dollars more.",
+      "a": "Pay can depend on who asks.",
+      "no": {
+       "The other one works less well.": "does-not-fit-the-scene",
+       "Asking always works, for everybody.": "all-can-ask-alike"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The day the oven broke and three cooks were ill, Mia asked for a raise.",
+      "a": "the moment",
+      "no": {
+       "the wish": "does-not-fit-the-scene",
+       "her cooking": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A clerk in a town office has a printed pay table: step 3, 1,950 dollars.",
+      "a": "when step 4 comes",
+      "no": {
+       "another table only for him": "does-not-fit-the-scene",
+       "a secret payment": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“If I ask, they will throw me out.”",
+      "a": "It seldom happens, and the fear is real.",
+      "no": {
+       "It happens each time that somebody asks.": "does-not-fit-the-scene",
+       "Nobody ever had a reason to be afraid of it.": "all-can-ask-alike"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Coworkers tell each other what they earn. The boss says it is forbidden. US, a private firm.",
+      "a": "They have the right to talk about it.",
+      "no": {
+       "It is a crime.": "does-not-fit-the-scene",
+       "Only the boss is allowed to talk about pay.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Offer A: 15 dollars, 40 hours. Offer B: 17 dollars, 30 hours.",
+      "a": "A, with 600",
+      "no": {
+       "B, with 510": "does-not-fit-the-scene",
+       "both the same": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Leo writes: “I want 4% more, because I now do the ordering, too.”",
+      "a": "It has a number and a reason from the work.",
+      "no": {
+       "It begins with what he wants, and that is honest.": "does-not-fit-the-scene",
+       "It says how much he and his family need the money.": "need-as-reason"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Rana says at once: “I would take 14.” The shop had planned 17.",
+      "a": "She named a number before she knew the usual pay.",
+      "no": {
+       "She was too honest about how well she does her work.": "does-not-fit-the-scene",
+       "The shop broke the law.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A raise of 3%, and prices went up by 5%. “I am richer.”",
+      "a": "The pay buys less than before.",
+      "no": {
+       "The pay buys more than it did a year before.": "ignores-prices",
+       "The pay buys the same.": "ignores-prices"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“I will go if I do not get it.” Tess has no other job and needs this one.",
+      "a": "They may say: then go.",
+      "no": {
+       "They must say yes to her.": "threat",
+       "There is none.": "threat"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The firm cannot pay more. Kim asks for a day of work at home and gets it.",
+      "a": "She asked for something else of worth.",
+      "no": {
+       "She gave up.": "no-is-the-end",
+       "She put pressure on.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Sol was promised a raise in the hallway. In May nothing comes, and nobody remembers.",
+      "a": "a short note on the same day",
+      "no": {
+       "shouting in the hallway so that all hear it": "threat",
+       "forgetting it, too, and never asking again": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Uri's work got a prize. He tells his boss about it a year later.",
+      "a": "the good moment",
+      "no": {
+       "the prize": "does-not-fit-the-scene",
+       "his right to ask": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A raise of 1,000 on 20,000, or one of 1,000 on 50,000.",
+      "a": "the first, with 5%",
+      "no": {
+       "the second, with 2%": "does-not-fit-the-scene",
+       "the two are equal": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Ada practices the talk with a friend. The friend says only: “Great!”",
+      "a": "a friend who asks hard questions",
+      "no": {
+       "a friend who says even less than this one": "does-not-fit-the-scene",
+       "no practice at all, so that it sounds fresh": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“You are paid less because you are a woman,” says a coworker. The work is equal.",
+      "a": "The law forbids this.",
+      "no": {
+       "It is allowed if it is said openly.": "does-not-fit-the-scene",
+       "One may only ask nicely.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Jan gets a yes: 2 dollars more from June 1.",
+      "a": "get it in writing",
+      "no": {
+       "ask for 4 at once": "does-not-fit-the-scene",
+       "tell nobody and wait": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“Never take the first offer. Always ask for more.”",
+      "a": "when the offer is fair and pay is fixed",
+      "no": {
+       "never, it is a law": "all-can-ask-alike",
+       "when one needs the money": "need-as-reason"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A 15-year-old gets 20 dollars for each lawn. Two neighbors pay 30.",
+      "a": "“Others pay 30. Could we make it 25?”",
+      "no": {
+       "“You are cheating a child, and you know it.”": "threat",
+       "“My game costs 60.”": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The boss asks: “What do you earn now?” Mo would rather not say.",
+      "a": "“I would like to talk about this job’s pay.”",
+      "no": {
+       "“That is a secret of the state.”": "does-not-fit-the-scene",
+       "a number that is not true": "does-not-fit-the-scene"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "play-the-talk",
+   "can": "play",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper and pencil",
+   "setup": "an invented talk: {p}",
+   "ask": "write three numbers: usual pay, your request, the number below which you say no | write two reasons that the other side can check | write the request in one sentence with a number | write the hardest question the other side could ask, and your answer | say the talk aloud, alone in two voices or with a partner | the other side now says: {e} | answer without a threat and without giving up at once",
+   "watch": [
+    {
+     "see": "your reason is a need of your own",
+     "means": "it is true, but it is no measure",
+     "next": "say what the work brings"
+    },
+    {
+     "see": "you have no number",
+     "means": "it feels rude at first",
+     "next": "write one that stands near the usual pay"
+    },
+    {
+     "see": "you said yes to the first no",
+     "means": "that is common",
+     "next": "ask what would have to change for a yes"
+    },
+    {
+     "see": "you got loud",
+     "means": "it happens when it matters",
+     "next": "stop, breathe, and say the reason again in one sentence"
+    }
+   ],
+   "safety": "invented people and amounts only | nobody has to say what anybody at home earns | a real job of a learner under 18 is talked over with a parent first",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a baker’s helper earns 16 dollars an hour; nearby 17 to 19 are paid; she now opens the shop alone",
+      "e": "“There is no money for that now.”"
+     },
+     {
+      "p": "a teenager feeds a neighbor’s two horses for 10 dollars a day; now there are three horses",
+      "e": "“But it is only one horse more.”"
+     },
+     {
+      "p": "a driver is offered a new job at 2,100 a month; similar jobs pay 2,200 to 2,500",
+      "e": "“Other people would take it at once.”"
+     },
+     {
+      "p": "a web designer asked for 300 dollars for a page; the customer now wants four pages",
+      "e": "“I thought that was included.”"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "insurance, days off and other parts of the pay": "employer-benefits-evaluation-and-selection",
+  "taxes on a raise": "tax-filing-basics",
+  "pay of real firms or websites by name": "they change; the US labor statistics office is named"
+ },
+ "sources": [
+  "https://www.nlrb.gov/about-nlrb/rights-we-protect/your-rights/your-rights-to-discuss-wages",
+  "https://www.bls.gov/oes/"
+ ],
+ "lines": {
+  "reasonneedorpr": "an invented worker asks for more pay; what kind of sentence is this?",
+  "reasonneedorpr.w": "it can be checked, and it tells what the work is worth",
+  "reasonneedorpr.n": "it is true and human, but it says nothing about the work",
+  "reasonneedorpr.p": "it pushes or threatens instead of giving a measure",
+  "whatistheraise.i1": "What is the new pay?",
+  "whatistheraise.i1.why": "10% of 3,600 is 360; 3,600 plus 360 is 3,960",
+  "whatistheraise.i2": "What is the pay after both?",
+  "whatistheraise.i2.why": "2,000 plus 10% of it is 2,200; 10% of 2,200 is 220; 2,200 plus 220 is 2,420",
+  "whatistheraise.i3": "How many dollars of the raise are left for something new?",
+  "whatistheraise.i3.why": "6% of 3,000 is 180; 2% of 3,000 is 60; 180 less 60 is 120",
+  "whatistheraise.i4": "What does the next pay stub say?",
+  "whatistheraise.i4.why": "5% of 3,900 is 195; 3,900 plus 195 is 4,095",
+  "whatistheraise.i5": "Where does the pay stand then?",
+  "whatistheraise.i5.why": "1,000 plus 4% of it is 1,040; 5% of 1,040 is 52; 1,040 plus 52 is 1,092",
+  "whatistheraise.i6": "How much more can Rosa really buy, in dollars?",
+  "whatistheraise.i6.why": "6% of 3,400 is 204; 4% of 3,400 is 136; 204 less 136 is 68",
+  "whatistheraise.i7": "How much is it from now on?",
+  "whatistheraise.i7.why": "6% of 1,850 is 111; 1,850 plus 111 is 1,961",
+  "whatistheraise.i8": "What is the last pay?",
+  "whatistheraise.i8.why": "4,000 plus 10% of it is 4,400; 5% of 4,400 is 220; 4,400 plus 220 is 4,620",
+  "whatistheraise.i9": "What stays over after the higher prices?",
+  "whatistheraise.i9.why": "8% of 2,300 is 184; 4% of 2,300 is 92; 184 less 92 is 92",
+  "whatistheraise.i10": "What is the new pay?",
+  "whatistheraise.i10.why": "10% of 2,800 is 280; 2,800 plus 280 is 3,080",
+  "whatistheraise.i11": "What is the pay after both?",
+  "whatistheraise.i11.why": "4,000 plus 5% of it is 4,200; 10% of 4,200 is 420; 4,200 plus 420 is 4,620",
+  "whatistheraise.i12": "How many dollars of the raise are left for something new?",
+  "whatistheraise.i12.why": "8% of 2,600 is 208; 2% of 2,600 is 52; 208 less 52 is 156",
+  "whatistheraise.i13": "What does the next pay stub say?",
+  "whatistheraise.i13.why": "3% of 1,950 is 58.50; 1,950 plus 58.50 is 2,008.50",
+  "whatistheraise.i14": "Where does the pay stand then?",
+  "whatistheraise.i14.why": "2,000 plus 5% of it is 2,100; 20% of 2,100 is 420; 2,100 plus 420 is 2,520",
+  "whatistheraise.i15": "How much more can Goran really buy, in dollars?",
+  "whatistheraise.i15.why": "5% of 3,100 is 155; 4% of 3,100 is 124; 155 less 124 is 31",
+  "whatistheraise.i16": "How much is it from now on?",
+  "whatistheraise.i16.why": "2% of 3,750 is 75; 3,750 plus 75 is 3,825",
+  "whatistheraise.i17": "What is the last pay?",
+  "whatistheraise.i17.why": "3,000 plus 10% of it is 3,300; 10% of 3,300 is 330; 3,300 plus 330 is 3,630",
+  "whatistheraise.i18": "What stays over after the higher prices?",
+  "whatistheraise.i18.why": "7% of 3,000 is 210; 3% of 3,000 is 90; 210 less 90 is 120",
+  "whatistheraise.i19": "What is the new pay?",
+  "whatistheraise.i19.why": "10% of 2,350 is 235; 2,350 plus 235 is 2,585",
+  "whatistheraise.i20": "What is the pay after both?",
+  "whatistheraise.i20.why": "30,000 plus 20% of it is 36,000; 5% of 36,000 is 1,800; 36,000 plus 1,800 is 37,800",
+  "whatistheraise.i21": "How many dollars of the raise are left for something new?",
+  "whatistheraise.i21.why": "8% of 3,400 is 272; 7% of 3,400 is 238; 272 less 238 is 34",
+  "whatistheraise.i22": "What does the next pay stub say?",
+  "whatistheraise.i22.why": "3% of 2,600 is 78; 2,600 plus 78 is 2,678",
+  "whatistheraise.i23": "Where does the pay stand then?",
+  "whatistheraise.i23.why": "3,000 plus 5% of it is 3,150; 10% of 3,150 is 315; 3,150 plus 315 is 3,465",
+  "whatistheraise.i24": "How much more can Rosa really buy, in dollars?",
+  "whatistheraise.i24.why": "8% of 3,200 is 256; 3% of 3,200 is 96; 256 less 96 is 160",
+  "whatistheraise.i25": "How much is it from now on?",
+  "whatistheraise.i25.why": "6% of 1,250 is 75; 1,250 plus 75 is 1,325",
+  "whatistheraise.i26": "What is the last pay?",
+  "whatistheraise.i26.why": "20,000 plus 2% of it is 20,400; 5% of 20,400 is 1,020; 20,400 plus 1,020 is 21,420",
+  "whatistheraise.i27": "What stays over after the higher prices?",
+  "whatistheraise.i27.why": "4% of 2,800 is 112; 3% of 2,800 is 84; 112 less 84 is 28",
+  "whatistheraise.i28": "What is the new pay?",
+  "whatistheraise.i28.why": "4% of 3,050 is 122; 3,050 plus 122 is 3,172",
+  "whatistheraise.i29": "What is the pay after both?",
+  "whatistheraise.i29.why": "1,000 plus 5% of it is 1,050; 4% of 1,050 is 42; 1,050 plus 42 is 1,092",
+  "whatistheraise.i30": "How many dollars of the raise are left for something new?",
+  "whatistheraise.i30.why": "7% of 1,600 is 112; 3% of 1,600 is 48; 112 less 48 is 64",
+  "whatistheraise.i31": "What does the next pay stub say?",
+  "whatistheraise.i31.why": "6% of 2,950 is 177; 2,950 plus 177 is 3,127",
+  "whatistheraise.i32": "Where does the pay stand then?",
+  "whatistheraise.i32.why": "40,000 plus 20% of it is 48,000; 5% of 48,000 is 2,400; 48,000 plus 2,400 is 50,400",
+  "whatistheraise.i33": "How much more can Goran really buy, in dollars?",
+  "whatistheraise.i33.why": "7% of 2,100 is 147; 2% of 2,100 is 42; 147 less 42 is 105",
+  "whatistheraise.i34": "How much is it from now on?",
+  "whatistheraise.i34.why": "4% of 3,250 is 130; 3,250 plus 130 is 3,380",
+  "whatistheraise.i35": "What is the last pay?",
+  "whatistheraise.i35.why": "4,000 plus 2% of it is 4,080; 5% of 4,080 is 204; 4,080 plus 204 is 4,284",
+  "whatistheraise.i36": "What stays over after the higher prices?",
+  "whatistheraise.i36.why": "6% of 3,100 is 186; 3% of 3,100 is 93; 186 less 93 is 93",
+  "whatwouldbethe.i1": "What is missing?",
+  "whatwouldbethe.i1.why": "without a number nobody can say yes",
+  "whatwouldbethe.i2": "What is a good next question?",
+  "whatwouldbethe.i2.why": "it turns a no into something one can work on",
+  "whatwouldbethe.i3": "What is weak?",
+  "whatwouldbethe.i3.why": "a number holds when it stands near the facts",
+  "whatwouldbethe.i4": "What would have helped more?",
+  "whatwouldbethe.i4.why": "the need is real; the boss still needs a measure",
+  "whatwouldbethe.i5": "What does this show?",
+  "whatwouldbethe.i5.why": "that is one reason why some firms use open pay tables",
+  "whatwouldbethe.i6": "What was poor?",
+  "whatwouldbethe.i6.why": "the same request may do better on a calm day",
+  "whatwouldbethe.i7": "What can be asked about?",
+  "whatwouldbethe.i7.why": "with a table the steps are the thing to talk about",
+  "whatwouldbethe.i8": "What is fair to say?",
+  "whatwouldbethe.i8.why": "a polite question is ordinary; some people risk more than others",
+  "whatwouldbethe.i9": "What is right in most cases?",
+  "whatwouldbethe.i9.why": "the labor board (NLRB) says so for workers covered by its law",
+  "whatwouldbethe.i10": "Which one brings more in a week?",
+  "whatwouldbethe.i10.why": "15 times 40 is 600; 17 times 30 is 510",
+  "whatwouldbethe.i11": "What is good about this line?",
+  "whatwouldbethe.i11.why": "the boss can check both",
+  "whatwouldbethe.i12": "What happened?",
+  "whatwouldbethe.i12.why": "looking first at what others pay costs an hour",
+  "whatwouldbethe.i13": "What is true?",
+  "whatwouldbethe.i13.why": "5% more is needed only to buy the same things",
+  "whatwouldbethe.i14": "What is the risk?",
+  "whatwouldbethe.i14.why": "only say it if you would really do it",
+  "whatwouldbethe.i15": "What did she do?",
+  "whatwouldbethe.i15.why": "pay is more than the wage",
+  "whatwouldbethe.i16": "What would have helped?",
+  "whatwouldbethe.i16.why": "“Thank you for our talk; as I understood ...” is enough",
+  "whatwouldbethe.i17": "What was lost?",
+  "whatwouldbethe.i17.why": "a reason is strongest when it is fresh",
+  "whatwouldbethe.i18": "Which is the larger share?",
+  "whatwouldbethe.i18.why": "1,000 is 5% of 20,000 and 2% of 50,000",
+  "whatwouldbethe.i19": "What would help more?",
+  "whatwouldbethe.i19.why": "the boss will ask, so an answer should be ready",
+  "whatwouldbethe.i20": "What is true in the US?",
+  "whatwouldbethe.i20.why": "the equal pay law is from 1963; the EEOC, a federal office, takes complaints",
+  "whatwouldbethe.i21": "What is still to do?",
+  "whatwouldbethe.i21.why": "a line in writing helps if somebody forgets",
+  "whatwouldbethe.i22": "When may this be wrong?",
+  "whatwouldbethe.i22.why": "rules with always leave out the case",
+  "whatwouldbethe.i23": "What is a polite line?",
+  "whatwouldbethe.i23.why": "a number and a reason, without blame",
+  "whatwouldbethe.i24": "What can he answer?",
+  "whatwouldbethe.i24.why": "in some states of the US the question is not allowed; a lie can cost trust"
+ }
+}

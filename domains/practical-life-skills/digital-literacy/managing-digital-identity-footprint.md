@@ -25,56 +25,88 @@ status: validated
 # Managing Your Digital Identity and Footprint
 
 ## Core Idea
-Your digital footprint is the trail of information created by your online activities—posts, comments, accounts, and data collected about you. This footprint is searchable and permanent. Managing your digital identity means being intentional about what you share, reviewing platform privacy settings, and understanding what can be found about you. Your digital reputation affects job prospects, relationships, and more.
+Your digital footprint is all that can be found or is stored about you. You make part of it by what you post. Services take notes while you use them, and other people post about you. Copies may stay when you delete something, but deleting still helps. You can shape your footprint: decide what you show, and ask others before you post about them.
 
 ## How It's Best Learned
-Search for yourself on Google and social media platforms. Check privacy settings on your social accounts. Create a plan for what digital identity you want to project.
+Do this with a parent or another grown-up.
+
+1. Write down which pages and apps you use.
+2. Log out and look at your own page. What does a stranger see?
+3. Mark what tells where you are and how somebody can reach you.
+4. Take that out first.
+5. Set old posts to “friends”, or delete them.
+6. Close accounts that you no longer use.
+7. If you want, ask kindly for the removal of what others posted.
+8. Keep what you are proud of.
+
+If you find something that frightens you, or a private picture, tell a grown-up you trust today.
+
+If you are stuck, ask which one fact would help a stranger to find you, and begin with it.
+
+## Common Misconceptions
+- “Deleted is deleted.” Copies can be left.
+- “Once online, always online, so nothing helps.” Most things get harder to find, and many vanish.
+- “I post nothing, so there is nothing.” Services take notes and others post.
+- “A made-up name hides me.” Small facts together can show who you are.
+- “A private window hides me from everybody.” It mainly keeps a list of your pages off this device. The sites can still see the visit.
+- “Private things are only for people with a bad secret.” Everybody may choose who knows what.
+- “An old mistake follows me forever.” You can delete it and say sorry. People change, and most know that.
 
 ## Questions
 
 ```yaml
-- question: "A 22-year-old deletes embarrassing photos from her social media accounts before applying for jobs. A recruiter searches her name. What does the concept of digital footprint permanence suggest about what the recruiter might still find?"
+- question: "Which trace is left although the person writes and presses nothing for others?"
   type: multiple-choice
   options:
-    - "Nothing — deleted content is permanently removed once the platform confirms deletion"
-    - "Only her passive footprint (tracked browsing data) remains; published content is gone"
-    - "Cached versions, archived copies, or screenshots that others saved may still be discoverable"
-    - "The photos will reappear automatically unless she pays a reputation management service"
-  answer: 2
-  explanation: "Digital footprint permanence means that once content is published online, it can be archived, screenshotted, cached, or shared in ways that persist even after the original deletion. Search engine caches, the Wayback Machine, and other users' saves can preserve content indefinitely. This is one of the key insights of digital footprint management: deletion from the original source does not guarantee removal from all copies."
+    - "A comment that somebody writes under a film"
+    - "Three stars that somebody gives to a book"
+    - "A name that somebody puts on an open letter"
+    - "The hour at which a phone was at the station"
+  answer: 3
+  explanation: "The app notes it on the side. The other three are made by choice."
 
-- question: "Which of the following best describes the difference between an active and a passive digital footprint?"
+- question: "Lin deletes a photo that many have seen. What is true?"
   type: multiple-choice
   options:
-    - "Active footprints are created on desktop computers; passive footprints are created on mobile devices"
-    - "Active footprints are from social media; passive footprints are from email and private messages"
-    - "Active footprints are data you deliberately publish; passive footprints are data collected about you without direct action"
-    - "Active footprints are legally public; passive footprints are legally protected from commercial use"
-  answer: 2
-  explanation: "The active/passive distinction is about intentionality and agency. Your active footprint is what you deliberately share — posts, profiles, comments. Your passive footprint is what is collected about you without your direct participation: location data harvested by apps, browsing habits tracked by ad networks, data broker profiles compiled from public records. Both dimensions constitute your overall footprint, but you have more direct control over the active portion."
+    - "Fewer will find it; copies may exist"
+    - "Now nobody can ever have it again"
+    - "Nothing has changed, as copies exist"
+    - "It comes back again after one year"
+  answer: 0
+  explanation: "Deleting clears the main place. What others saved is not touched. It is still worth doing."
 
-- question: "Closing dormant online accounts is a meaningful part of managing your digital footprint, not just routine account hygiene."
-  type: true-false
-  answer: true
-  explanation: "Abandoned accounts extend your attack surface — they can be compromised and used to impersonate you or spread content under your name. They may also contain outdated or unflattering information that is still findable. Digital identity management includes reducing the number of places where old, uncontrolled versions of you exist online, not just managing active accounts."
-
-- question: "The best strategy for managing your digital identity is to minimize your online presence as much as possible."
+- question: "You set your page from “all” to “friends”. That also removes what strangers saved before."
   type: true-false
   answer: false
-  explanation: "A minimal online presence leaves a vacuum that can be filled by whatever others post about you, old unflattering content, or simply a lack of findable information — which can itself raise concerns for employers or professional contacts. Proactive reputation management means building a coherent, positive presence (professional profiles, portfolio sites, public projects) that surfaces in search results and accurately represents who you are. The goal is intentional projection, not invisibility."
+  explanation: "A setting works from now on. What was copied before stays with those who copied it."
 
-- question: "Why is simply deleting content or ignoring your digital footprint insufficient for managing your digital identity? What does effective management actually require?"
+- question: "What you post about a friend is part of the friend’s footprint."
+  type: true-false
+  answer: true
+  explanation: "So ask before you post, and take it down if your friend wishes."
+
+- question: "A page shows somebody’s drawings, the school, the last name and the way home. What would you take out, and what stays?"
   type: short-answer
-  answer: "Deletion is insufficient because content may persist in caches, archives, or screenshots; and the passive footprint — data collected about you by third parties — cannot be deleted at all. Effective management requires both defensive and proactive work: auditing (searching your name, reviewing privacy settings, closing old accounts) and proactive projection (building positive, professional content that surfaces in search results and reflects who you want to be seen as). Defense alone leaves a vacuum; projection alone ignores vulnerabilities."
-  explanation: "The two-dimensional approach — audit and project — addresses both the permanence problem (old content persists) and the identity problem (what do people actually find?). The goal is not just removing negatives but ensuring the most visible version of you is the most accurate one."
+  answer: "Take out the school, the last name and the way home, since together they lead to the person. The drawings stay."
+  explanation: "A page can show what you do without showing where you are."
 ```
 
 ## Explainer
 
-Every action you take online leaves a trace — a post, a comment, a profile, a purchase, a search. This collection of traces is your **digital footprint**, and it has two dimensions. Your **active footprint** is what you deliberately publish: photos you post, accounts you create, things you write publicly. Your **passive footprint** is what is collected about you without direct action: location data harvested by apps, browsing habits tracked by ad networks, and data brokers who compile profiles from public records and third-party sources. You already understand from your work on data privacy that companies collect information about you; the footprint concept extends that into a longer-term picture of how all this data accumulates and persists.
+Your **digital footprint** has three makers. **You** make some of it, such as a comment that you write. **Services** make some, such as a map app that notes where your phone was. **Other people** make the rest, such as a friend who posts a class photo.
 
-The critical property of a digital footprint is its **permanence**. Unlike a spoken conversation that fades, online content can be archived, screenshotted, shared, and indexed. Even deleted posts often persist in caches, archived versions, or on other users' devices. This means the decisions you make today about what to post or where to create accounts have effects that stretch forward in time in ways that feel disproportionate. A recruiter searching your name, a romantic partner Googling you, or an insurance company using social data all draw on whatever your footprint shows — whether you intended to share it or not.
+Here is an example. Gus draws. His page has his full name, his school, twelve drawings and a comment from two years ago.
 
-Managing your digital identity means actively shaping what that footprint looks like. Start by auditing: search your name in several search engines, look through your social media profiles as if you were a stranger, and review which accounts you have created over the years (many are probably dormant). From your work on account security, you know to use unique passwords and strong credentials — but account hygiene also means closing accounts you no longer use, since abandoned profiles can be compromised and they extend your attack surface unnecessarily. **Privacy settings** on active platforms are worth reviewing periodically, because platforms change defaults after policy updates and new features often default to public.
+1. Gus logs out and looks at the page as a stranger would.
+2. His name and school together lead to him, so he takes them out.
+3. The old comment is unkind. He deletes it and says sorry.
+4. A friend has tagged him in a photo. Gus asks, and the tag goes.
+5. The drawings stay, under a made-up name.
 
-The proactive side of digital identity management is about intentional projection rather than just defense. What do you want someone to find when they search you? A professional LinkedIn profile, a GitHub with public projects, or a personal portfolio site creates a positive, findable signal that can outrank older or less flattering content in search results. **Reputation management** is not about hiding — it is about making sure the most visible version of you reflects who you actually are and want to be seen as. People with a coherent, professional online presence are often advantaged in hiring and networking contexts, not because they are performing but because they have made it easy for others to learn accurate things about them.
+What does deleting do? It empties the main place. Copies may be left, but fewer people will find it, so it is worth doing.
+
+You can also ask. Ask the person who posted it, the site and the search engine. One large search engine takes pictures of people under 18 out of its results if they or a parent ask. The page itself must be asked too.
+
+In the US, a site that knows somebody is under 13 needs a parent’s yes before it collects data. Other countries have other rules.
+
+Some things are more serious, such as a private picture or a threat. Pass nothing on, and tell a grown-up you trust today. It is never your fault, also when you answered, sent something or paid. Send nothing more, pay nothing and do not go to meet them. Report the account to the site, then block it, and keep the messages. In the US, use report.cybertip.org or call 1-800-843-5678, day and night. Free help to take pictures down without uploading them is at takeitdown.ncmec.org. Call 911 if there is danger now.

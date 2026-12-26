@@ -1,0 +1,950 @@
+{
+ "topic": "typography-as-hierarchy-element",
+ "learner": "self",
+ "understand": {
+  "means": "letters alone can show rank: size, thickness (weight), light or dark (tone), room around, capitals or slant, and now and then a second typeface",
+  "agree": "differences help when they point the same way; a larger but paler line sends two messages",
+  "clear": "a difference of one point is not seen as a rank; make it clear or leave it out",
+  "few": "one or two differences per level are enough; five kinds of letters for five levels are more to learn",
+  "caps": "capitals are larger than small letters of the same size: in one study very small print was easier to read in capitals; at larger sizes that gain was gone",
+  "links": "on screens underlined words are taken for links; so underline only links there",
+  "ears": "who listens to a page hears no bold and no size; levels must also be marked as headings in the page itself"
+ },
+ "can": {
+  "agree": {
+   "claim": "recognize",
+   "does": "compares two text styles sign by sign and says whether the signs agree"
+  },
+  "rank": {
+   "claim": "explain",
+   "does": "finds levels that look alike and mends them with letters only"
+  },
+  "one": {
+   "claim": "transfer",
+   "does": "compares what each sign can do alone"
+  },
+  "heard": {
+   "claim": "produce",
+   "does": "gives ranks that survive without eyes"
+  }
+ },
+ "errors": {
+  "overlooks-a-sign": {
+   "looks": "misses a sign or credits it to the wrong line",
+   "suggests": "three signs have to be compared",
+   "next": "for size, thickness and tone: A, B or equal?"
+  },
+  "size-decides-all": {
+   "looks": "looks only at the size",
+   "suggests": "size is what you notice first",
+   "next": "compare thickness and tone too"
+  },
+  "tiny-difference-counts": {
+   "looks": "takes one point more for a level",
+   "suggests": "a number is larger, so it must show",
+   "next": "would you see it from arm’s length?"
+  },
+  "two-levels-one-look": {
+   "looks": "does not notice that two levels look the same",
+   "suggests": "the words tell them apart, so it seems clear",
+   "next": "cover the words: what is left?"
+  },
+  "more-means-clearer": {
+   "looks": "adds signs until all is loud",
+   "suggests": "thinks that each sign adds clarity",
+   "next": "which one can go?"
+  },
+  "only-for-eyes": {
+   "looks": "forgets readers who listen, or habits such as underlined links",
+   "suggests": "thinks of the printed page",
+   "next": "what does a voice read out here?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "do-the-signs-agree",
+   "can": "agree",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "agree",
+    "groups": {
+     "y": "one line is clearly stronger",
+     "m": "they pull against each other",
+     "s": "no real difference"
+    },
+    "items": [
+     {
+      "t": "Line A: 12 points, regular, gray\nLine B: 12 points, bold, gray",
+      "g": "y",
+      "e": {
+       "m": "overlooks-a-sign",
+       "s": "overlooks-a-sign"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Line A: 28 points, bold, gray\nLine B: 18 points, bold, black",
+      "g": "m",
+      "e": {
+       "y": "size-decides-all",
+       "s": "overlooks-a-sign"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Line A: 18 points, bold, black\nLine B: 18 points, bold, gray",
+      "g": "y",
+      "e": {
+       "m": "overlooks-a-sign",
+       "s": "overlooks-a-sign"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Line A: 20 points, regular, black\nLine B: 24 points, regular, gray",
+      "g": "m",
+      "e": {
+       "y": "size-decides-all",
+       "s": "overlooks-a-sign"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Line A: 16 points, regular, gray\nLine B: 11 points, regular, gray",
+      "g": "y",
+      "e": {
+       "m": "overlooks-a-sign",
+       "s": "overlooks-a-sign"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Line A: 28 points, bold, black\nLine B: 28 points, bold, black",
+      "g": "s",
+      "e": {
+       "y": "two-levels-one-look",
+       "m": "two-levels-one-look"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Line A: 28 points, bold, gray\nLine B: 9 points, bold, gray",
+      "g": "y",
+      "e": {
+       "m": "overlooks-a-sign",
+       "s": "overlooks-a-sign"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Line A: 18 points, regular, black\nLine B: 28 points, regular, gray",
+      "g": "m",
+      "e": {
+       "y": "size-decides-all",
+       "s": "overlooks-a-sign"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Line A: 9 points, regular, black\nLine B: 28 points, regular, gray",
+      "g": "m",
+      "e": {
+       "y": "size-decides-all",
+       "s": "overlooks-a-sign"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Line A: 24 points, bold, gray\nLine B: 25 points, bold, gray",
+      "g": "s",
+      "e": {
+       "y": "tiny-difference-counts",
+       "m": "tiny-difference-counts"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Line A: 20 points, regular, gray\nLine B: 24 points, regular, gray",
+      "g": "y",
+      "e": {
+       "m": "overlooks-a-sign",
+       "s": "overlooks-a-sign"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Line A: 9 points, bold, gray\nLine B: 20 points, bold, gray",
+      "g": "y",
+      "e": {
+       "m": "overlooks-a-sign",
+       "s": "overlooks-a-sign"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Line A: 11 points, regular, black\nLine B: 14 points, bold, gray",
+      "g": "m",
+      "e": {
+       "y": "size-decides-all",
+       "s": "overlooks-a-sign"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Line A: 14 points, bold, black\nLine B: 15 points, bold, black",
+      "g": "s",
+      "e": {
+       "y": "tiny-difference-counts",
+       "m": "tiny-difference-counts"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Line A: 14 points, regular, black\nLine B: 14 points, bold, gray",
+      "g": "m",
+      "e": {
+       "y": "size-decides-all",
+       "s": "overlooks-a-sign"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Line A: 28 points, bold, black\nLine B: 27 points, bold, black",
+      "g": "s",
+      "e": {
+       "y": "tiny-difference-counts",
+       "m": "tiny-difference-counts"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Line A: 11 points, regular, black\nLine B: 11 points, regular, black",
+      "g": "s",
+      "e": {
+       "y": "two-levels-one-look",
+       "m": "two-levels-one-look"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Line A: 20 points, bold, gray\nLine B: 28 points, regular, gray",
+      "g": "m",
+      "e": {
+       "y": "size-decides-all",
+       "s": "overlooks-a-sign"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Line A: 20 points, regular, black\nLine B: 24 points, bold, gray",
+      "g": "m",
+      "e": {
+       "y": "size-decides-all",
+       "s": "overlooks-a-sign"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Line A: 20 points, regular, gray\nLine B: 9 points, regular, black",
+      "g": "m",
+      "e": {
+       "y": "size-decides-all",
+       "s": "overlooks-a-sign"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Line A: 11 points, regular, black\nLine B: 10 points, regular, black",
+      "g": "s",
+      "e": {
+       "y": "tiny-difference-counts",
+       "m": "tiny-difference-counts"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Line A: 14 points, bold, gray\nLine B: 10 points, bold, gray",
+      "g": "y",
+      "e": {
+       "m": "overlooks-a-sign",
+       "s": "overlooks-a-sign"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Line A: 10 points, regular, black\nLine B: 9 points, regular, black",
+      "g": "s",
+      "e": {
+       "y": "tiny-difference-counts",
+       "m": "tiny-difference-counts"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Line A: 24 points, regular, gray\nLine B: 25 points, regular, gray",
+      "g": "s",
+      "e": {
+       "y": "tiny-difference-counts",
+       "m": "tiny-difference-counts"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Line A: 10 points, bold, black\nLine B: 16 points, regular, gray",
+      "g": "m",
+      "e": {
+       "y": "size-decides-all",
+       "s": "overlooks-a-sign"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Line A: 16 points, bold, black\nLine B: 16 points, bold, gray",
+      "g": "y",
+      "e": {
+       "m": "overlooks-a-sign",
+       "s": "overlooks-a-sign"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Line A: 14 points, regular, black\nLine B: 20 points, regular, gray",
+      "g": "m",
+      "e": {
+       "y": "size-decides-all",
+       "s": "overlooks-a-sign"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Line A: 24 points, bold, gray\nLine B: 23 points, bold, gray",
+      "g": "s",
+      "e": {
+       "y": "tiny-difference-counts",
+       "m": "tiny-difference-counts"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Line A: 24 points, regular, black\nLine B: 18 points, bold, black",
+      "g": "m",
+      "e": {
+       "y": "size-decides-all",
+       "s": "overlooks-a-sign"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Line A: 28 points, bold, black\nLine B: 28 points, bold, gray",
+      "g": "y",
+      "e": {
+       "m": "overlooks-a-sign",
+       "s": "overlooks-a-sign"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Line A: 18 points, bold, gray\nLine B: 19 points, bold, gray",
+      "g": "s",
+      "e": {
+       "y": "tiny-difference-counts",
+       "m": "tiny-difference-counts"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Line A: 18 points, bold, black\nLine B: 11 points, bold, gray",
+      "g": "y",
+      "e": {
+       "m": "overlooks-a-sign",
+       "s": "overlooks-a-sign"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "Line A: 16 points, regular, gray\nLine B: 17 points, regular, gray",
+      "g": "s",
+      "e": {
+       "y": "tiny-difference-counts",
+       "m": "tiny-difference-counts"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "Line A: 9 points, regular, gray\nLine B: 14 points, regular, black",
+      "g": "y",
+      "e": {
+       "m": "overlooks-a-sign",
+       "s": "overlooks-a-sign"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "Line A: 9 points, bold, black\nLine B: 9 points, bold, gray",
+      "g": "y",
+      "e": {
+       "m": "overlooks-a-sign",
+       "s": "overlooks-a-sign"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "Line A: 10 points, regular, gray\nLine B: 10 points, bold, black",
+      "g": "y",
+      "e": {
+       "m": "overlooks-a-sign",
+       "s": "overlooks-a-sign"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "Line A: 28 points, regular, black\nLine B: 10 points, bold, gray",
+      "g": "m",
+      "e": {
+       "y": "size-decides-all",
+       "s": "overlooks-a-sign"
+      },
+      "w": "w37"
+     },
+     {
+      "t": "Line A: 14 points, bold, black\nLine B: 13 points, bold, black",
+      "g": "s",
+      "e": {
+       "y": "tiny-difference-counts",
+       "m": "tiny-difference-counts"
+      },
+      "w": "w38"
+     },
+     {
+      "t": "Line A: 12 points, regular, gray\nLine B: 11 points, regular, gray",
+      "g": "s",
+      "e": {
+       "y": "tiny-difference-counts",
+       "m": "tiny-difference-counts"
+      },
+      "w": "w39"
+     }
+    ]
+   }
+  },
+  {
+   "id": "rank-by-letters-alone",
+   "can": "rank",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "rank",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Title: 28 points, bold\nHeading: 16 points, bold\nText: 11 points, regular\nCaption: 11 points, regular",
+      "a": "Text and caption",
+      "no": {
+       "Title and heading": "two-levels-one-look",
+       "Heading and text": "two-levels-one-look"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Title: 24 points, bold\nHeading: 24 points, bold\nText: 12 points, regular\nCaption: 9 points, regular",
+      "a": "Title and heading",
+      "no": {
+       "Text and caption": "two-levels-one-look",
+       "Title and caption": "two-levels-one-look"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Title: 30 points, regular\nHeading: 13 points, bold\nText: 13 points, regular\nCaption: 13 points, bold",
+      "a": "Heading and caption",
+      "no": {
+       "Title and heading": "two-levels-one-look",
+       "Heading and text": "two-levels-one-look"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Title: 20 points, bold\nHeading: 13 points, regular\nText: 12 points, regular\nCaption: 9 points, regular",
+      "a": "Heading and text",
+      "no": {
+       "Text and caption": "two-levels-one-look",
+       "Title and caption": "two-levels-one-look"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Title: 36 points, bold\nHeading: 18 points, bold\nText: 12 points, bold\nCaption: 11 points, bold",
+      "a": "Text and caption",
+      "no": {
+       "Title and heading": "two-levels-one-look",
+       "Heading and text": "two-levels-one-look"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Title: 19 points, bold\nHeading: 18 points, bold\nText: 10 points, regular\nCaption: 7 points, regular",
+      "a": "Title and heading",
+      "no": {
+       "Text and caption": "two-levels-one-look",
+       "Title and caption": "two-levels-one-look"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A heading must be the same size as the text. The page is printed in one color.",
+      "a": "bold letters and room above",
+      "no": {
+       "one more line of text": "size-decides-all",
+       "nothing: size is the only sign": "size-decides-all"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Web page: all words that matter are underlined. Two of them are links.",
+      "a": "tap the wrong words",
+      "no": {
+       "read the two links first": "only-for-eyes",
+       "take the page for a list": "two-levels-one-look"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A page has a bold title of 30 points. It is only marked as large text, not as a heading. A screen reader reads it aloud.",
+      "a": "that this is a title",
+      "no": {
+       "the words of the title": "only-for-eyes",
+       "nothing at all": "only-for-eyes"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Heading: larger, bold, red, underlined, in capitals, with a star.",
+      "a": "take signs away, one by one",
+      "no": {
+       "add a frame so that it is seen": "more-means-clearer",
+       "give the text the same signs": "more-means-clearer"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Title in large pale gray. Below it, small black bold text.",
+      "a": "Two signs point to two lines.",
+      "no": {
+       "Gray letters are always read last.": "tiny-difference-counts",
+       "Large letters are always read first.": "size-decides-all"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "In a test, tiny words were readable at a smaller size in capitals than in small letters.",
+      "a": "Capitals are taller letters.",
+      "no": {
+       "Capitals carry more important words.": "more-means-clearer",
+       "Readers look at capitals longer.": "only-for-eyes"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A leaflet uses bold for three things: names, prices and warnings.",
+      "a": "what bold stands for",
+      "no": {
+       "the ink for all other words": "tiny-difference-counts",
+       "the right to use large letters": "more-means-clearer"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Heading 13 points regular, text 12 points regular. “But the heading is larger!”",
+      "a": "One point does not look like a level.",
+      "no": {
+       "Then the text must be 13 points too.": "tiny-difference-counts",
+       "Headings must have 30 points or more.": "size-decides-all"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You may use one size and one color. Three levels are needed: title, heading, text.",
+      "a": "bold with room, bold, regular",
+      "no": {
+       "bold, bold, regular": "two-levels-one-look",
+       "regular, regular, bold": "two-levels-one-look"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A word stands alone in the middle of an empty page, in 12 points.",
+      "a": "Nothing competes with it.",
+      "no": {
+       "12 points is a large size.": "size-decides-all",
+       "Single words are printed darker.": "two-levels-one-look"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Four levels, four sizes: 40, 39, 12, 11.",
+      "a": "two",
+      "no": {
+       "four": "tiny-difference-counts",
+       "three": "tiny-difference-counts"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A handout is copied in black and white. Its headings were red, same size and thickness as the text.",
+      "a": "The headings sink into the text.",
+      "no": {
+       "The text turns into headings.": "two-levels-one-look",
+       "Nothing, for red is a strong color.": "only-for-eyes"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Pale gray letters mark “less important”. The line says: “Office closed on May 3.”",
+      "a": "People need it, and it is made weak.",
+      "no": {
+       "Gray letters may never be used.": "more-means-clearer",
+       "It should have a different typeface.": "more-means-clearer"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Every paragraph begins with three bold words. The page has 20 paragraphs.",
+      "a": "if the words say what comes",
+      "no": {
+       "if the words are the longest": "size-decides-all",
+       "if the words are all alike": "two-levels-one-look"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A poem is set wholly in bold.",
+      "a": "nothing, for all is bold",
+      "no": {
+       "that each word is a heading": "more-means-clearer",
+       "that the poem comes first": "size-decides-all"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Style list. Heading: 16 bold. In chapter 4 someone used 18 italic for headings.",
+      "a": "if this is another level",
+      "no": {
+       "whether the text got shorter": "only-for-eyes",
+       "whether 18 is a legal size": "tiny-difference-counts"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A long title is set in capitals over four lines.",
+      "a": "the sign that marks names",
+      "no": {
+       "the order of the words": "only-for-eyes",
+       "the rank of the title": "size-decides-all"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Heading A has 6 mm of room above and 2 mm below. Heading B has 2 mm above and 6 mm below.",
+      "a": "heading A",
+      "no": {
+       "heading B": "two-levels-one-look",
+       "both alike": "tiny-difference-counts"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You have to rank five lines, and your levels are: large bold, bold, regular. Two lines are left over.",
+      "a": "let some lines share a look",
+      "no": {
+       "invent a fourth and a fifth style": "more-means-clearer",
+       "print the two lines larger still": "size-decides-all"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Students, a teacher and a blind reader use the same worksheet file.",
+      "a": "a true heading, set bold",
+      "no": {
+       "bold and large letters alone": "only-for-eyes",
+       "a line drawn with dashes above it": "only-for-eyes"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Price tag: “only” in 40 points, the price in 8 points.",
+      "a": "hide the real price",
+      "no": {
+       "show the price more clearly": "size-decides-all",
+       "save room for a longer text": "only-for-eyes"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Two students set the same recipe. One uses size only, with six sizes. One uses two sizes and bold.",
+      "a": "watch people cook from both",
+      "no": {
+       "count which one has more sizes": "more-means-clearer",
+       "ask which one looks richer": "size-decides-all"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A notice has one line in italic among 30 regular lines. It says “Bring a coat”.",
+      "a": "hardly: slanted letters are a quiet sign",
+      "no": {
+       "surely: every sign is seen": "more-means-clearer",
+       "surely: italic is larger": "size-decides-all"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Words from another language are set in italic in the whole book. On one page a warning is in italic too.",
+      "a": "that it is just another foreign word",
+      "no": {
+       "that it is the title": "size-decides-all",
+       "that it is a caption": "two-levels-one-look"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Menu: dishes in bold, what is in them in regular. Now the prices become bold and larger too.",
+      "a": "the prices, for they have two signs",
+      "no": {
+       "the dishes, for they come first": "only-for-eyes",
+       "the regular lines": "more-means-clearer"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "A long text has headings in bold, but no room above them.",
+      "a": "a clear gap above each heading",
+      "no": {
+       "a gap below each heading": "two-levels-one-look",
+       "italic instead of bold": "more-means-clearer"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-sign-at-a-time",
+   "can": "one",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "Swim test / Friday, 3 o’clock / Bring a towel. / Ask Mr. Oduya."
+     },
+     {
+      "n": "Book table / Take one, leave one / Room 12, all week / No textbooks, please."
+     },
+     {
+      "n": "Night walk / Meet at the gate at 8 / Warm shoes, flashlight / Back by 9:30"
+     }
+    ]
+   },
+   "materials": "four half sheets of paper, soft pencil",
+   "setup": "text:\n{n}",
+   "ask": "copy the text four times | sheet one: rank the lines by size only | sheet two: by thickness only | sheet three: by light and dark only | sheet four: by room only; same letters everywhere | hold each at arm’s length, then across the table | which sheet still shows three ranks? | now combine two signs on a fifth sheet and say why these two",
+   "watch": [
+    {
+     "see": "two signs crept into one sheet",
+     "means": "large letters tend to get thicker",
+     "next": "go over the small ones with the same pressure"
+    },
+    {
+     "see": "by room only, two ranks are all you get",
+     "means": "that is an honest result: room is good for setting one thing apart",
+     "next": "say what room can do and what it cannot"
+    },
+    {
+     "see": "every sheet looks clear to you",
+     "means": "you know the text",
+     "next": "ask somebody which line comes second"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-page-that-is-heard",
+   "can": "heard",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "instructions for a board game you know"
+     },
+     {
+      "p": "a page about how to look after a bicycle or a plant"
+     },
+     {
+      "p": "a program for an afternoon with four events"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "page: {p}",
+   "ask": "write the page with a title, three headings and short texts; ranks by letters only | write a list beside it: which look belongs to which level? | now make it work by ear: read it aloud and say “title”, “heading”, “text” before each part | leave these words out and read again: what gets lost? | change the headings so that each one tells the listener what follows",
+   "watch": [
+    {
+     "see": "a heading says only “Part 2”",
+     "means": "eyes see a level, ears learn nothing",
+     "next": "name the content"
+    },
+    {
+     "see": "one look serves two levels",
+     "means": "the list beside the page shows it",
+     "next": "change one sign, not three"
+    },
+    {
+     "see": "reading “heading” each time sounds odd",
+     "means": "that is what programs for blind readers do",
+     "next": "keep it and listen to how quickly you find your place"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which information comes first": "visual-hierarchy-in-design",
+  "which part is louder than it should be": "emphasis-focal-point-and-hierarchy",
+  "sizes from a ratio": "modular-scale-typography",
+  "two typefaces": "type-pairing-and-hierarchy"
+ },
+ "sources": [
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC2016788&resultType=core (abstract: Arditi and Cho 2007)",
+  "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html (opened for an earlier batch)",
+  "https://www.nngroup.com/articles/flat-ui-less-attention-cause-uncertainty/",
+  "plain reasoning"
+ ],
+ "lines": {
+  "agree": "White paper. Larger, bold and black are the strong signs; one point of size does not count. What do the differences say?",
+  "agree.y": "All differences favor the same line.",
+  "agree.m": "One line is stronger in one sign, the other in another.",
+  "agree.s": "Nothing differs, or only one point of size.",
+  "agree.w1": "Only one line gains: B by thickness.",
+  "agree.w2": "A gains by size, B by tone.",
+  "agree.w3": "Only one line gains: A by tone.",
+  "agree.w4": "A gains by tone, B by size.",
+  "agree.w5": "Only one line gains: A by size.",
+  "agree.w6": "Size, thickness and tone are the same.",
+  "agree.w7": "Only one line gains: A by size.",
+  "agree.w8": "A gains by tone, B by size.",
+  "agree.w9": "A gains by tone, B by size.",
+  "agree.w10": "One point of size is all that differs, and that is hardly seen.",
+  "agree.w11": "Only one line gains: B by size.",
+  "agree.w12": "Only one line gains: B by size.",
+  "agree.w13": "A gains by tone, B by size and thickness.",
+  "agree.w14": "One point of size is all that differs, and that is hardly seen.",
+  "agree.w15": "A gains by tone, B by thickness.",
+  "agree.w16": "One point of size is all that differs, and that is hardly seen.",
+  "agree.w17": "Size, thickness and tone are the same.",
+  "agree.w18": "A gains by thickness, B by size.",
+  "agree.w19": "A gains by tone, B by size and thickness.",
+  "agree.w20": "A gains by size, B by tone.",
+  "agree.w21": "One point of size is all that differs, and that is hardly seen.",
+  "agree.w22": "Only one line gains: A by size.",
+  "agree.w23": "One point of size is all that differs, and that is hardly seen.",
+  "agree.w24": "One point of size is all that differs, and that is hardly seen.",
+  "agree.w25": "A gains by thickness and tone, B by size.",
+  "agree.w26": "Only one line gains: A by tone.",
+  "agree.w27": "A gains by tone, B by size.",
+  "agree.w28": "One point of size is all that differs, and that is hardly seen.",
+  "agree.w29": "A gains by size, B by thickness.",
+  "agree.w30": "Only one line gains: A by tone.",
+  "agree.w31": "One point of size is all that differs, and that is hardly seen.",
+  "agree.w32": "Only one line gains: A by size and tone.",
+  "agree.w33": "One point of size is all that differs, and that is hardly seen.",
+  "agree.w34": "Only one line gains: B by size and tone.",
+  "agree.w35": "Only one line gains: A by tone.",
+  "agree.w36": "Only one line gains: B by thickness and tone.",
+  "agree.w37": "A gains by size and tone, B by thickness.",
+  "agree.w38": "One point of size is all that differs, and that is hardly seen.",
+  "agree.w39": "One point of size is all that differs, and that is hardly seen.",
+  "rank.i1": "Which two levels can hardly be told apart?",
+  "rank.i1.why": "Text has 11 points and caption 11, both regular.",
+  "rank.i2": "Which two levels can hardly be told apart?",
+  "rank.i2.why": "Title has 24 points and heading 24, both bold.",
+  "rank.i3": "Which two levels can hardly be told apart?",
+  "rank.i3.why": "Heading has 13 points and caption 13, both bold.",
+  "rank.i4": "Which two levels can hardly be told apart?",
+  "rank.i4.why": "Heading has 13 points and text 12, both regular. One point is hardly seen.",
+  "rank.i5": "Which two levels can hardly be told apart?",
+  "rank.i5.why": "Text has 12 points and caption 11, both bold. One point is hardly seen.",
+  "rank.i6": "Which two levels can hardly be told apart?",
+  "rank.i6.why": "Title has 19 points and heading 18, both bold. One point is hardly seen.",
+  "rank.i7": "What can still set it off?",
+  "rank.i7.why": "Thickness and room are signs of their own. Size is only one of several.",
+  "rank.i8": "What will readers do?",
+  "rank.i8.why": "On screens people have learned that underlined means link. Use bold for words that matter.",
+  "rank.i9": "What does the listener miss?",
+  "rank.i9.why": "The voice reads the words, not the size. A heading mark in the page lets listeners jump to it.",
+  "rank.i10": "What would you try first?",
+  "rank.i10.why": "Two clear signs do the job. More signs only add noise and use up what you may need for a warning.",
+  "rank.i11": "Why do readers start in different places?",
+  "rank.i11.why": "Size favors the title, tone and thickness favor the text. Let them agree.",
+  "rank.i12": "What explains this best?",
+  "rank.i12.why": "At 8 points a capital is taller than a small x. At large sizes the gain was gone in that study.",
+  "rank.i13": "What is lost?",
+  "rank.i13.why": "One sign for three meanings leaves readers guessing. Keep one for warnings only.",
+  "rank.i14": "What is the best answer?",
+  "rank.i14.why": "A small difference looks like an accident. Make it bold, or clearly larger.",
+  "rank.i15": "Which plan works?",
+  "rank.i15.why": "Each level needs its own look. Room lifts the title above the other bold line.",
+  "rank.i16": "Why is it noticed though it is small?",
+  "rank.i16.why": "Room around a word is a sign of its own. Rank comes from comparing, not from the size alone.",
+  "rank.i17": "How many levels will readers see?",
+  "rank.i17.why": "40 and 39 look alike, and so do 12 and 11.",
+  "rank.i18": "What happens?",
+  "rank.i18.why": "Color was the only sign, and the copier took it away. A second sign, such as bold, survives.",
+  "rank.i19": "What is wrong?",
+  "rank.i19.why": "The look tells readers to skip it. Give the line the rank that it has for them.",
+  "rank.i20": "When does this help?",
+  "rank.i20.why": "Readers who search jump from bold to bold. That works only if these words carry the topic.",
+  "rank.i21": "What does the bold tell the reader?",
+  "rank.i21.why": "A sign works by comparison. If all is strong, no line is stronger than another.",
+  "rank.i22": "What will readers of chapter 4 wonder?",
+  "rank.i22.why": "A new look suggests a new rank. Same level, same look, in all chapters.",
+  "rank.i23": "What do you lose compared with small letters?",
+  "rank.i23.why": "In “TURKEY FARM” you cannot see whether Turkey is a country. Capitals at the start of names are signs too.",
+  "rank.i24": "Which one clings to the text it announces?",
+  "rank.i24.why": "A stands nearer to the text below it. B seems to belong to the text before.",
+  "rank.i25": "What do you do?",
+  "rank.i25.why": "Levels are for ranks, not for lines. Several lines can stand on one level.",
+  "rank.i26": "Which mark for a heading serves all three?",
+  "rank.i26.why": "The eye sees the bold letters, and the voice says “heading”.",
+  "rank.i27": "What does this look try to do?",
+  "rank.i27.why": "The letters rank “only” above the price. A fair tag makes the price easy to read.",
+  "rank.i28": "How could they find out which is easier to cook from?",
+  "rank.i28.why": "Easier is a claim about readers. Seeing where they get lost answers it.",
+  "rank.i29": "Will the line be found from two steps away?",
+  "rank.i29.why": "Italic helps while you read, but it does not call from afar. Bold or a line of its own would.",
+  "rank.i30": "What may a reader think of the warning?",
+  "rank.i30.why": "The sign already has a meaning in this book. The warning needs another one.",
+  "rank.i31": "What will be seen first?",
+  "rank.i31.why": "Size and thickness together beat thickness alone. Ask whether guests should start with the price.",
+  "rank.i32": "What would help readers find where a part begins?",
+  "rank.i32.why": "The gap shows the end of one part, and the bold line the start of the next."
+ }
+}

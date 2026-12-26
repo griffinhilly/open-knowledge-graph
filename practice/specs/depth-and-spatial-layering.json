@@ -1,0 +1,885 @@
+{
+ "topic": "depth-and-spatial-layering",
+ "learner": "self",
+ "understand": {
+  "cover": "what covers something else is in front of it; that is the clearest sign of depth on a flat page",
+  "shadow": "a shadow makes a thing seem to float; in one study people judged the height mostly by how far the shadow was moved away, hardly by how blurred it was",
+  "job": "on a screen, layers tell what is ground, what is content, and what needs you now",
+  "dim": "when a question dims the page behind it, the page must wait; it is still there",
+  "order": "windows form a stack: the one opened or chosen last is on top",
+  "few": "few layers with one meaning each are easier to learn than many",
+  "ear": "depth cannot be heard and is hard to see for some; a button also needs its word"
+ },
+ "can": {
+  "stack": {
+   "claim": "recognize",
+   "does": "follows a stack of windows and reads what depth tells"
+  },
+  "layer": {
+   "claim": "transfer",
+   "does": "puts parts of real pages, desks and games on the layer of their job"
+  },
+  "height": {
+   "claim": "transfer",
+   "does": "measures how the shadow of a card moves when the card is lifted"
+  },
+  "paper": {
+   "claim": "produce",
+   "does": "builds a screen of paper layers and tests what stays in sight"
+  }
+ },
+ "errors": {
+  "behind-or-on": {
+   "looks": "mixes what carries with what lies on it",
+   "suggests": "both are always there",
+   "next": "take it away in your mind: does anything still lie there?"
+  },
+  "quiet-or-urgent": {
+   "looks": "mixes what stays with what is needed only now",
+   "suggests": "both can be seen at the same time",
+   "next": "does it go away when it is done?"
+  },
+  "forgets-the-last-step": {
+   "looks": "forgets the last step",
+   "suggests": "the start of the stack is still in mind",
+   "next": "write the stack down anew after each step"
+  },
+  "turns-the-stack-around": {
+   "looks": "mixes top and bottom",
+   "suggests": "the first in a list stands at the top",
+   "next": "the newest covers the others"
+  },
+  "blur-is-height": {
+   "looks": "reads the height of a thing from the blur of its shadow",
+   "suggests": "it is said so in many guides",
+   "next": "how far has the shadow moved away?"
+  },
+  "looks-only": {
+   "looks": "takes depth for decoration",
+   "suggests": "shadows look nice",
+   "next": "what does the layer tell you to do?"
+  },
+  "more-layers-is-clearer": {
+   "looks": "adds more layers to make things clearer",
+   "suggests": "each one looks plausible",
+   "next": "can a viewer say what each layer means?"
+  },
+  "covered-means-gone": {
+   "looks": "takes covered things for closed or deleted",
+   "suggests": "they cannot be seen",
+   "next": "was it closed, or only covered?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-lies-on-top",
+   "can": "stack",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "stack",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Windows opened, one over the other: chat, map, clock, notes.\nThen: chat to the front; notes to the front.",
+      "a": "notes",
+      "no": {
+       "chat": "forgets-the-last-step",
+       "map": "turns-the-stack-around"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Windows opened, one over the other: photo, music, radar, mail.\nThen: music to the back; mail to the back.",
+      "a": "photo",
+      "no": {
+       "radar": "forgets-the-last-step",
+       "music": "turns-the-stack-around"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Windows opened, one over the other: atlas, movie, diary, game.\nThen: game to the back; diary closed.",
+      "a": "game",
+      "no": {
+       "movie": "turns-the-stack-around",
+       "atlas": "forgets-the-last-step"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Laid down, one over the other: gray card, red card, blue card, gold card.\nThen: gray card to the front; gold card to the back.",
+      "a": "gray card",
+      "no": {
+       "gold card": "turns-the-stack-around",
+       "red card": "forgets-the-last-step"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Windows opened, one over the other: clock, notes, chat, map.\nThen: notes to the back; map to the back.",
+      "a": "clock",
+      "no": {
+       "chat": "forgets-the-last-step",
+       "notes": "turns-the-stack-around"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Windows opened, one over the other: music, mail, radar, photo.\nThen: mail to the back; music to the front.",
+      "a": "mail",
+      "no": {
+       "music": "turns-the-stack-around",
+       "radar": "forgets-the-last-step"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Windows opened, one over the other: atlas, game, movie, diary.\nThen: atlas to the front; atlas closed.",
+      "a": "diary",
+      "no": {
+       "game": "turns-the-stack-around",
+       "movie": "forgets-the-last-step"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Laid down, one over the other: gold card, blue card, gray card, red card.\nThen: gray card to the back; red card to the back.",
+      "a": "gold card",
+      "no": {
+       "blue card": "forgets-the-last-step",
+       "gray card": "turns-the-stack-around"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Windows opened, one over the other: map, notes, clock, chat.\nThen: notes to the back; map to the front.",
+      "a": "notes",
+      "no": {
+       "map": "turns-the-stack-around",
+       "clock": "forgets-the-last-step"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Windows opened, one over the other: radar, mail, photo, music.\nThen: music to the back; photo to the back.",
+      "a": "mail",
+      "no": {
+       "photo": "forgets-the-last-step",
+       "music": "forgets-the-last-step"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Windows opened, one over the other: game, movie, atlas, diary.\nThen: atlas to the front; diary to the back.",
+      "a": "movie",
+      "no": {
+       "diary": "forgets-the-last-step",
+       "game": "turns-the-stack-around"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Laid down, one over the other: gray card, gold card, blue card, red card.\nThen: gray card to the front; red card to the front.",
+      "a": "gold card",
+      "no": {
+       "red card": "turns-the-stack-around",
+       "blue card": "forgets-the-last-step"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Windows opened, one over the other: clock, notes, map, chat.\nThen: notes to the front; clock to the front.",
+      "a": "clock",
+      "no": {
+       "notes": "forgets-the-last-step",
+       "map": "turns-the-stack-around"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Windows opened, one over the other: mail, photo, music, radar.\nThen: radar to the back; music closed.",
+      "a": "mail",
+      "no": {
+       "photo": "forgets-the-last-step",
+       "radar": "forgets-the-last-step"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Windows opened, one over the other: diary, atlas, movie, game.\nThen: movie to the back; diary to the back.",
+      "a": "diary",
+      "no": {
+       "movie": "forgets-the-last-step",
+       "game": "turns-the-stack-around"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Laid down, one over the other: gold card, gray card, blue card, red card.\nThen: red card to the back; gold card to the front.",
+      "a": "gold card",
+      "no": {
+       "blue card": "forgets-the-last-step",
+       "red card": "turns-the-stack-around"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Windows opened, one over the other: map, chat, notes, clock.\nThen: chat to the back; map to the front.",
+      "a": "clock",
+      "no": {
+       "notes": "forgets-the-last-step",
+       "chat": "forgets-the-last-step"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Windows opened, one over the other: photo, mail, radar, music.\nThen: music to the back; radar closed.",
+      "a": "music",
+      "no": {
+       "mail": "turns-the-stack-around",
+       "photo": "forgets-the-last-step"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Windows opened, one over the other: game, atlas, movie, diary.\nThen: movie to the back; game to the front.",
+      "a": "game",
+      "no": {
+       "diary": "forgets-the-last-step",
+       "movie": "turns-the-stack-around"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Laid down, one over the other: gray card, gold card, red card, blue card.\nThen: red card to the back; gold card to the front.",
+      "a": "blue card",
+      "no": {
+       "gold card": "forgets-the-last-step",
+       "gray card": "turns-the-stack-around"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A question opens over your text, and the page behind it turns dim.",
+      "a": "Answer this first.",
+      "no": {
+       "Your text is lost.": "covered-means-gone",
+       "The page looks old.": "looks-only"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You wrote a message. A menu now covers half of it.",
+      "a": "still there, behind the menu",
+      "no": {
+       "deleted by the menu": "covered-means-gone",
+       "moved into the menu itself": "covered-means-gone"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Two equal boxes. Box A has its shadow 2 px away, box B 14 px away. Both shadows have the same blur.",
+      "a": "box B",
+      "no": {
+       "box A": "turns-the-stack-around",
+       "both alike, as the blur is equal": "blur-is-height"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Someone wants a card to seem higher and only blurs its shadow more.",
+      "a": "move the shadow farther away",
+      "no": {
+       "make the shadow blurrier still": "blur-is-height",
+       "give the card a second shadow": "more-layers-is-clearer"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A screen has eleven kinds of shadows. A user cannot say what any of them means.",
+      "a": "three layers with a job each",
+      "no": {
+       "a twelfth kind for the main button": "more-layers-is-clearer",
+       "a page that explains all eleven": "more-layers-is-clearer"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "All buttons, texts and boxes lie flat on one level.",
+      "a": "a frame around a verb like “Send”",
+      "no": {
+       "a longer text beside it": "looks-only",
+       "nothing; without shadow it is lost": "looks-only"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "In a test, 71 people used pages with strong or weak signs for links. With weak signs they needed 22 percent more time on average.",
+      "a": "Clear signs helped here.",
+      "no": {
+       "Every flat page is slow.": "looks-only",
+       "Shadows must be on every page.": "more-layers-is-clearer"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A help box covers the very button that it explains.",
+      "a": "put the box beside the button",
+      "no": {
+       "give the box a softer shadow": "blur-is-height",
+       "put a third box over both": "more-layers-is-clearer"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A user calls: “My form has vanished!” A calendar fills the screen.",
+      "a": "Can you close the calendar?",
+      "no": {
+       "Can you write the form again?": "covered-means-gone",
+       "Can you make the screen brighter?": "looks-only"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Paper on a table: a card lies over a photo and hides its corner.",
+      "a": "The card’s edge goes on unbroken.",
+      "no": {
+       "The photo has more colors.": "looks-only",
+       "The card is the smaller one.": "turns-the-stack-around"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "A screen is read aloud. A question lies over the page.",
+      "a": "read the question first",
+      "no": {
+       "describe the shadow first": "looks-only",
+       "read the page behind it": "turns-the-stack-around"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Three layers: ground, cards, question. A designer gives a plain card the same strong shadow as the question.",
+      "a": "what needs an answer now",
+      "no": {
+       "which card has more text": "looks-only",
+       "which one was made first": "turns-the-stack-around"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "A map shows roads. You switch on “bus lines” and then “stops”. The stops hide some bus lines.",
+      "a": "They are small and must stay visible.",
+      "no": {
+       "They were invented after the buses.": "turns-the-stack-around",
+       "They look better with a shadow.": "looks-only"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "You drag a card. While it moves, it has a shadow; when you let go, the shadow is gone.",
+      "a": "You are holding the card.",
+      "no": {
+       "The card has been deleted.": "covered-means-gone",
+       "The card is worth more now.": "looks-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "ground-content-or-now",
+   "can": "layer",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "layer",
+    "groups": {
+     "g": "the ground: always behind",
+     "c": "the content: stays on it",
+     "t": "on top for a moment"
+    },
+    "items": [
+     {
+      "t": "the plain color behind all the cards of a page",
+      "g": "g",
+      "e": {
+       "c": "behind-or-on",
+       "t": "quiet-or-urgent"
+      }
+     },
+     {
+      "t": "the squares of a chessboard, under the pieces",
+      "g": "g",
+      "e": {
+       "c": "behind-or-on",
+       "t": "quiet-or-urgent"
+      }
+     },
+     {
+      "t": "the land and sea on a weather map",
+      "g": "g",
+      "e": {
+       "c": "behind-or-on",
+       "t": "quiet-or-urgent"
+      }
+     },
+     {
+      "t": "the empty sheet on which slips are laid",
+      "g": "g",
+      "e": {
+       "c": "behind-or-on",
+       "t": "quiet-or-urgent"
+      }
+     },
+     {
+      "t": "the wallpaper of a phone",
+      "g": "g",
+      "e": {
+       "c": "behind-or-on",
+       "t": "quiet-or-urgent"
+      }
+     },
+     {
+      "t": "the tablecloth under plates and cups",
+      "g": "g",
+      "e": {
+       "c": "behind-or-on",
+       "t": "quiet-or-urgent"
+      }
+     },
+     {
+      "t": "the pale lines of a sheet of music, before the notes",
+      "g": "g",
+      "e": {
+       "c": "behind-or-on",
+       "t": "quiet-or-urgent"
+      }
+     },
+     {
+      "t": "the painted sky at the back of a stage",
+      "g": "g",
+      "e": {
+       "c": "behind-or-on",
+       "t": "quiet-or-urgent"
+      }
+     },
+     {
+      "t": "the field in a soccer game on a screen",
+      "g": "g",
+      "e": {
+       "c": "behind-or-on",
+       "t": "quiet-or-urgent"
+      }
+     },
+     {
+      "t": "the gray area around the page in a writing program",
+      "g": "g",
+      "e": {
+       "c": "behind-or-on",
+       "t": "quiet-or-urgent"
+      }
+     },
+     {
+      "t": "the starry picture behind the menu of a game",
+      "g": "g",
+      "e": {
+       "c": "behind-or-on",
+       "t": "quiet-or-urgent"
+      }
+     },
+     {
+      "t": "the cork board under pinned notes",
+      "g": "g",
+      "e": {
+       "c": "behind-or-on",
+       "t": "quiet-or-urgent"
+      }
+     },
+     {
+      "t": "the text of a story",
+      "g": "c",
+      "e": {
+       "g": "behind-or-on",
+       "t": "quiet-or-urgent"
+      }
+     },
+     {
+      "t": "the photos of an album, side by side",
+      "g": "c",
+      "e": {
+       "g": "behind-or-on",
+       "t": "quiet-or-urgent"
+      }
+     },
+     {
+      "t": "the chess pieces in the middle of a game",
+      "g": "c",
+      "e": {
+       "g": "behind-or-on",
+       "t": "quiet-or-urgent"
+      }
+     },
+     {
+      "t": "the list of your messages",
+      "g": "c",
+      "e": {
+       "g": "behind-or-on",
+       "t": "quiet-or-urgent"
+      }
+     },
+     {
+      "t": "the plates and cups on a tablecloth",
+      "g": "c",
+      "e": {
+       "g": "behind-or-on",
+       "t": "quiet-or-urgent"
+      }
+     },
+     {
+      "t": "the notes in a sheet of music",
+      "g": "c",
+      "e": {
+       "g": "behind-or-on",
+       "t": "quiet-or-urgent"
+      }
+     },
+     {
+      "t": "the table with bus times",
+      "g": "c",
+      "e": {
+       "g": "behind-or-on",
+       "t": "quiet-or-urgent"
+      }
+     },
+     {
+      "t": "the actors that play a scene",
+      "g": "c",
+      "e": {
+       "g": "behind-or-on",
+       "t": "quiet-or-urgent"
+      }
+     },
+     {
+      "t": "the recipe on a cooking page",
+      "g": "c",
+      "e": {
+       "g": "behind-or-on",
+       "t": "quiet-or-urgent"
+      }
+     },
+     {
+      "t": "the pinned notes on a cork board",
+      "g": "c",
+      "e": {
+       "g": "behind-or-on",
+       "t": "quiet-or-urgent"
+      }
+     },
+     {
+      "t": "the roads and names on a map",
+      "g": "c",
+      "e": {
+       "g": "behind-or-on",
+       "t": "quiet-or-urgent"
+      }
+     },
+     {
+      "t": "the boxes of a form that you fill in",
+      "g": "c",
+      "e": {
+       "g": "behind-or-on",
+       "t": "quiet-or-urgent"
+      }
+     },
+     {
+      "t": "the question “Delete this photo?”",
+      "g": "t",
+      "e": {
+       "g": "quiet-or-urgent",
+       "c": "quiet-or-urgent"
+      }
+     },
+     {
+      "t": "the menu behind three dots, once they are pressed",
+      "g": "t",
+      "e": {
+       "g": "quiet-or-urgent",
+       "c": "quiet-or-urgent"
+      }
+     },
+     {
+      "t": "the hint “Saved”, fading after two seconds",
+      "g": "t",
+      "e": {
+       "g": "quiet-or-urgent",
+       "c": "quiet-or-urgent"
+      }
+     },
+     {
+      "t": "the keys on a phone while somebody is typing",
+      "g": "t",
+      "e": {
+       "g": "quiet-or-urgent",
+       "c": "quiet-or-urgent"
+      }
+     },
+     {
+      "t": "the warning “Battery nearly empty”",
+      "g": "t",
+      "e": {
+       "g": "quiet-or-urgent",
+       "c": "quiet-or-urgent"
+      }
+     },
+     {
+      "t": "the turning ring while a page loads",
+      "g": "t",
+      "e": {
+       "g": "quiet-or-urgent",
+       "c": "quiet-or-urgent"
+      }
+     },
+     {
+      "t": "the enlarged photo with a cross for closing it",
+      "g": "t",
+      "e": {
+       "g": "quiet-or-urgent",
+       "c": "quiet-or-urgent"
+      }
+     },
+     {
+      "t": "a hand moving a chess piece",
+      "g": "t",
+      "e": {
+       "g": "quiet-or-urgent",
+       "c": "quiet-or-urgent"
+      }
+     },
+     {
+      "t": "the prompter’s sign “Louder!” held up in a rehearsal",
+      "g": "t",
+      "e": {
+       "g": "quiet-or-urgent",
+       "c": "quiet-or-urgent"
+      }
+     },
+     {
+      "t": "the list of words that appears as you type a search",
+      "g": "t",
+      "e": {
+       "g": "quiet-or-urgent",
+       "c": "quiet-or-urgent"
+      }
+     },
+     {
+      "t": "the calendar for picking a day, opened from a form",
+      "g": "t",
+      "e": {
+       "g": "quiet-or-urgent",
+       "c": "quiet-or-urgent"
+      }
+     },
+     {
+      "t": "the name that shows while you point at a sign on a map",
+      "g": "t",
+      "e": {
+       "g": "quiet-or-urgent",
+       "c": "quiet-or-urgent"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "shadow-tells-height",
+   "can": "height",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "1 centimeter",
+      "b": "4 centimeters"
+     },
+     {
+      "a": "2 centimeters",
+      "b": "6 centimeters"
+     },
+     {
+      "a": "1.5 centimeters",
+      "b": "5 centimeters"
+     }
+    ]
+   },
+   "materials": "white paper, a small card, small boxes or books as supports, ruler, a flashlight that lies still on a pile of books",
+   "setup": "heights: {a}, then {b}",
+   "ask": "let the light shine from one side onto the paper; it must not move | lay the card flat: is there a shadow? | raise it to {a} on supports; mark the edge of the shadow | raise it to {b}; mark again | how far did the shadow move each time? and how sharp is its edge? | now draw two equal boxes with shadows so that one seems to float higher | ask somebody which one is higher, and why they think so",
+   "watch": [
+    {
+     "see": "no shift can be seen",
+     "means": "the light comes from straight above",
+     "next": "let it come more from the side"
+    },
+    {
+     "see": "the edge gets softer as well",
+     "means": "this happens with a broad light",
+     "next": "write down both: distance and softness"
+    },
+    {
+     "see": "both drawn boxes seem equally high",
+     "means": "the shadows are too much alike",
+     "next": "move one shadow three times as far"
+    }
+   ],
+   "safety": "do not look into the light"
+  },
+  {
+   "id": "paper-screen-in-layers",
+   "can": "paper",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "an app that reminds you to water plants",
+      "q": "Mark all plants as watered?"
+     },
+     {
+      "p": "a school page for lost things",
+      "q": "Is this yours?"
+     },
+     {
+      "p": "a game menu with three levels",
+      "q": "Leave the game?"
+     }
+    ]
+   },
+   "materials": "one sheet, slips, pencil, scissors",
+   "setup": "your screen: {p}; a question: “{q}”",
+   "ask": "the sheet is the ground: leave it nearly empty | write the contents on slips and lay them on | make a slip for the question and a small one for a hint that fades | lay the question on top: what does it cover? is that needed for the answer? | move it until nothing needed is hidden | read the screen aloud as a voice would: what comes first now? | write one sentence for each layer: this layer means ...",
+   "watch": [
+    {
+     "see": "the question hides what it asks about",
+     "means": "nobody can check it",
+     "next": "move it or repeat the name in the question"
+    },
+    {
+     "see": "two layers have the same sentence",
+     "means": "they are one layer",
+     "next": "put them together"
+    },
+    {
+     "see": "there are more than four layers",
+     "means": "some may have no job",
+     "next": "take one away and see what is lost"
+    }
+   ],
+   "safety": "scissors: cut at a table, away from your fingers"
+  }
+ ],
+ "left_out": {
+  "depth in drawings and photos": "depth-and-spatial-illusion-2d",
+  "does it look like a button": "affordance-signifiers-usability",
+  "design systems of single firms": "no brands",
+  "vivid colors come forward": "depends on ground and picture; not scored"
+ },
+ "sources": [
+  "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8631054/ (read as abstract through Europe PMC)",
+  "https://www.nngroup.com/articles/flat-ui-less-attention-cause-uncertainty/",
+  "plain reasoning about stacks, computed by script"
+ ],
+ "lines": {
+  "stack.i1": "Which one is on top?",
+  "stack.i1.why": "From back to front the stack is now: map, clock, chat, notes.",
+  "stack.i2": "Which one is right behind the top one?",
+  "stack.i2.why": "From back to front the stack is now: mail, music, photo, radar.",
+  "stack.i3": "Which one is at the very back?",
+  "stack.i3.why": "From back to front the stack is now: game, atlas, movie.",
+  "stack.i4": "Which one is on top?",
+  "stack.i4.why": "From back to front the stack is now: gold card, red card, blue card, gray card.",
+  "stack.i5": "Which one is right behind the top one?",
+  "stack.i5.why": "From back to front the stack is now: map, notes, clock, chat.",
+  "stack.i6": "Which one is at the very back?",
+  "stack.i6.why": "From back to front the stack is now: mail, radar, photo, music.",
+  "stack.i7": "Which one is on top?",
+  "stack.i7.why": "From back to front the stack is now: game, movie, diary.",
+  "stack.i8": "Which one is right behind the top one?",
+  "stack.i8.why": "From back to front the stack is now: red card, gray card, gold card, blue card.",
+  "stack.i9": "Which one is at the very back?",
+  "stack.i9.why": "From back to front the stack is now: notes, clock, chat, map.",
+  "stack.i10": "Which one is on top?",
+  "stack.i10.why": "From back to front the stack is now: photo, music, radar, mail.",
+  "stack.i11": "Which one is right behind the top one?",
+  "stack.i11.why": "From back to front the stack is now: diary, game, movie, atlas.",
+  "stack.i12": "Which one is at the very back?",
+  "stack.i12.why": "From back to front the stack is now: gold card, blue card, gray card, red card.",
+  "stack.i13": "Which one is on top?",
+  "stack.i13.why": "From back to front the stack is now: map, chat, notes, clock.",
+  "stack.i14": "Which one is right behind the top one?",
+  "stack.i14.why": "From back to front the stack is now: radar, mail, photo.",
+  "stack.i15": "Which one is at the very back?",
+  "stack.i15.why": "From back to front the stack is now: diary, movie, atlas, game.",
+  "stack.i16": "Which one is on top?",
+  "stack.i16.why": "From back to front the stack is now: red card, gray card, blue card, gold card.",
+  "stack.i17": "Which one is right behind the top one?",
+  "stack.i17.why": "From back to front the stack is now: chat, notes, clock, map.",
+  "stack.i18": "Which one is at the very back?",
+  "stack.i18.why": "From back to front the stack is now: music, photo, mail.",
+  "stack.i19": "Which one is on top?",
+  "stack.i19.why": "From back to front the stack is now: movie, atlas, diary, game.",
+  "stack.i20": "Which one is right behind the top one?",
+  "stack.i20.why": "From back to front the stack is now: red card, gray card, blue card, gold card.",
+  "stack.i21": "What does the dimming tell you?",
+  "stack.i21.why": "The page waits behind. It comes back when you answer or close the question.",
+  "stack.i22": "Where is the covered half?",
+  "stack.i22.why": "Covered is not gone. Close the menu and the message is whole again.",
+  "stack.i23": "Which one will most people see floating higher?",
+  "stack.i23.why": "In one study the distance of the shadow mattered most, the blur hardly at all.",
+  "stack.i24": "What will probably work better?",
+  "stack.i24.why": "In one study people judged the height mostly by the distance between thing and shadow. The blur hardly counted.",
+  "stack.i25": "What would you try first?",
+  "stack.i25.why": "A layer helps only if its meaning can be learned. Few are learned sooner.",
+  "stack.i26": "What other sign can show that a word is a button?",
+  "stack.i26.why": "Depth is one sign of several. Form, place and wording can do it too.",
+  "stack.i27": "What may you conclude?",
+  "stack.i27.why": "The test was about clear signs, and shadows are only one of them. On some pages there was no difference.",
+  "stack.i28": "What is the best repair?",
+  "stack.i28.why": "What covers something hides it. A help box must leave its subject in sight.",
+  "stack.i29": "What do you ask first?",
+  "stack.i29.why": "The form is probably behind it. Look before you do the work twice.",
+  "stack.i30": "How do you know which is in front, without a shadow?",
+  "stack.i30.why": "The one whose edge is whole covers the other. Size and color do not decide.",
+  "stack.i31": "What must the voice do?",
+  "stack.i31.why": "The eye sees at once what is on top. For the ear the order must say it.",
+  "stack.i32": "What gets confused?",
+  "stack.i32.why": "If ordinary cards look as urgent as the question, the sign loses its meaning.",
+  "stack.i33": "Why are stops drawn last?",
+  "stack.i33.why": "A small dot under a thick line would be lost. So small things go on top.",
+  "stack.i34": "What did the shadow tell you?",
+  "stack.i34.why": "It looks lifted as long as it is in your hand. The layer shows a state, and does not just decorate.",
+  "layer": "Which layer does this belong on?",
+  "layer.g": "It carries the rest and asks for nothing.",
+  "layer.c": "It stays there, and you read it or work with it.",
+  "layer.t": "It is needed now and goes away when it is done."
+ }
+}

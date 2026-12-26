@@ -23,59 +23,75 @@ status: validated
 # Design Iteration and Testing Methods
 
 ## Core Idea
-Design iteration grounded in testing—whether through user feedback, A/B testing, or heuristic evaluation—ensures designs are validated against actual user needs rather than designer assumptions. Different testing methods suit different stages: sketches benefit from critique, prototypes from user testing, launched designs from analytics. Iteration without testing is guesswork.
+Testing means finding out how your design works for people, not whether they like it. A talk about the draft, a check by rules, watching people at a task and counting in real use answer different questions. For many questions a rough paper version is enough. People take part only if they agree, and they may stop at any time. Then you change something and test again with new people.
 
 ## How It's Best Learned
-Design something, test it with users, document problems found, iterate. Repeat this cycle and feel how testing focuses your design efforts.
+1. Write your question: how many, or why?
+2. Make the roughest piece that can answer it, such as three sheets of paper.
+3. Write a task without the words that stand on the buttons.
+4. Ask someone you know to help. Say that you test the paper and that they may stop.
+5. Watch, say nothing and write down what they do.
+6. Change the worst thing.
+7. Test with a new person.
+
+If you are stuck, or have no tester today, do the task yourself tomorrow. Read only what is there on the sheets.
 
 ## Common Misconceptions
-That testing delays shipping. Actually, early testing and iteration accelerates final delivery and reduces costly post-launch problems.
+- “If they say it is good, it works.” Look at what they do.
+- “More people are always needed.” For finding troubles, a few people in several rounds go far; for counting small differences you need very many.
+- “A and B: the higher number wins.” With small numbers it may be chance.
+- “I should help when they get stuck.” That is the moment you came to see.
+- “The user did it wrong.” The design let it happen.
 
 ## Questions
 
 ```yaml
-- question: "A designer has finished a rough wireframe showing the navigation structure of a new mobile app — no visual design, no interactivity. Which testing method is most appropriate at this stage?"
+- question: "You have a rough sketch of an app. What is the best first test?"
   type: multiple-choice
   options:
-    - "A/B testing with live users to compare click-through rates between two navigation patterns"
-    - "A design critique or informal usability test with 3-5 users to evaluate the conceptual structure"
-    - "Launch a beta version and analyze drop-off analytics to find problems"
-    - "Commission a professional heuristic evaluation covering all 10 Nielsen heuristics"
+    - "show two finished versions to thousands of people"
+    - "let people try it on paper with a small task"
+    - "wait until it is on every phone"
+    - "count the visitors of last month"
   answer: 1
-  explanation: "Low-fidelity artifacts need low-fidelity testing. A rough wireframe is ideal for a critique (are we solving the right problem structurally?) or a quick informal test (can users understand the intended navigation model?). A/B testing requires live traffic and a finished product. Analytics require a launched product. A formal 10-heuristic evaluation is overkill for a wireframe — the point here is catching conceptual problems early, not polishing details."
+  explanation: "A rough piece can already show whether people understand the idea. Counting needs a finished thing."
 
-- question: "During usability testing, all five users tell you verbally that the checkout flow 'seems fine' and 'easy to use.' However, while completing the purchase task, every user paused at the payment step, re-read the instructions twice, and two failed to complete successfully. What conclusion should you draw?"
+- question: "Five testers say “easy”. All five read step 3 twice, and two do not finish. What do you change first?"
   type: multiple-choice
   options:
-    - "The design is probably acceptable — a majority (3/5) completed the task"
-    - "The behavioral evidence (pausing, re-reading, failures) reveals a real usability problem that verbal self-report missed"
-    - "You need a larger sample size before drawing any conclusions from this test"
-    - "The problem is likely with users' technical skills, not the design"
-  answer: 1
-  explanation: "In usability testing, behavior is the signal and verbal opinions are noise. Users routinely describe a confusing design as 'fine' while their actions reveal hesitation, confusion, and workarounds — this is called the 'say-do gap.' The behavioral data here (universal pausing, re-reading, 40% failure rate on a critical task) is strong evidence of a problem. Five users is sufficient for identifying major usability issues; Nielsen's research shows five users find ~85% of problems."
+    - "nothing, for they liked it"
+    - "the choice of testers"
+    - "step 3"
+    - "the color of the page"
+  answer: 2
+  explanation: "What they did shows the trouble. Kind words do not make it go away."
 
-- question: "Testing a design with users at an early, low-fidelity stage typically accelerates overall delivery compared to waiting until the design is fully developed."
+- question: "A mistake found on paper usually costs less to mend than one found in the finished thing."
   type: true-false
   answer: true
-  explanation: "Early testing catches conceptual flaws before significant investment is made in building them out. Discovering that the core navigation model is broken at the wireframe stage costs a day to fix; discovering the same problem after months of high-fidelity development can cost weeks of rework. The misconception is that testing 'delays' delivery — in practice, it prevents far more costly delays caused by late-stage problem discovery."
+  explanation: "A sheet is redrawn in a minute. A finished thing has to be taken apart."
 
-- question: "Effective usability testing requires at least 20-30 participants to produce reliable results about design problems."
+- question: "To find troubles in a design, you always need hundreds of testers."
   type: true-false
   answer: false
-  explanation: "Jakob Nielsen's research demonstrated that 5 users typically uncover approximately 85% of usability problems. Additional participants reveal diminishing returns — most problems are found quickly once a handful of users encounter them. Large sample sizes are appropriate for A/B testing (where statistical significance matters) or quantitative benchmarking — not for qualitative usability testing where the goal is to observe behavior and identify friction."
+  explanation: "A few people already meet the worst ones; test, mend and test again. Hundreds are needed when you want to count small differences."
 
-- question: "What does it mean to 'match testing fidelity to the stage of design,' and why does this principle make iteration more efficient rather than more burdensome?"
+- question: "You want to watch a neighbor try your paper app. Write two things you tell them first, and one thing you must not say during the test."
   type: short-answer
-  answer: "Fidelity matching means using the simplest testing artifact that can answer your current question. Early in design, when you're validating concepts and structure, a sketch or wireframe is sufficient — you don't need a polished prototype to ask 'does this navigation model make sense?' As the design matures, higher fidelity tests are warranted for interaction patterns and visual refinement. Testing a napkin sketch for visual polish misses the point; building a polished prototype to test a flawed concept wastes the effort. Matching fidelity ensures each test cycle answers the right question with the minimum investment needed."
-  explanation: "Mismatched fidelity is the most common failure mode in design testing. High fidelity too early means investing weeks in something that should be validated in hours. Low fidelity too late means missing the nuances (color, animation, microinteraction) that matter at that stage. The staged approach keeps iteration efficient by right-sizing each test to its question."
+  answer: "For example: “I am testing the paper, not you. You may stop at any time.” During the test I do not say where to press."
+  explanation: "They agree freely, and help would hide the very trouble you want to find."
 ```
 
 ## Explainer
 
-From your study of design process and iteration, you know that design is not a linear path from idea to finished product — it is a cycle of making, evaluating, and revising. Design iteration and testing methods formalize the "evaluating" step, replacing gut feeling with structured feedback. The core principle is simple: **test early, test often, and test with the right method for the stage you are in**. A sketch on a napkin does not need a 50-person usability study; a product about to launch does not benefit from asking a colleague "does this look okay?"
+You ask, “Do you like my sign?” Everyone says yes, and then walks past the door it points to. Testing means finding out how a design works for people.
 
-Different testing methods suit different stages of the design process. In the earliest stages, **design critiques** — structured feedback sessions with other designers — are the fastest way to identify conceptual problems. A critique asks questions like: does this layout communicate the intended hierarchy? Is the navigation model intuitive? These are expert evaluations that catch structural issues before you invest in high-fidelity execution. **Heuristic evaluation**, where reviewers systematically check a design against established usability principles, operates similarly — it uses expert knowledge rather than user data, making it fast and cheap. Both methods are best for catching problems that trained eyes can spot without watching real users struggle.
+There are four ways, and each answers its own question. In a **critique**, people who know design talk about the draft: what seems weak? A **check by rules** goes through a list of rules of thumb: which rule is broken? A **usability test** means watching people try a task: where do they get stuck, and why? **Counting in real use** shows what happens, and how often.
 
-As designs mature into interactive prototypes, **usability testing** becomes essential. In a usability test, you watch real users attempt specific tasks with your design and observe where they succeed, hesitate, or fail. The key insight is that usability testing does not require large sample sizes — research by Jakob Nielsen showed that five users typically uncover about 85% of usability problems. What matters is watching behavior, not collecting opinions. Users will often tell you a design is "fine" while their actions reveal confusion, hesitation, and workarounds. **A/B testing** takes this further by comparing two design variants with real traffic and measuring which performs better on a specific metric (click-through rate, completion rate, conversion). A/B testing is powerful for optimizing existing designs but requires enough traffic to produce statistically meaningful results, making it most useful for launched products.
+Here is one test from start to end. You draw a library app on paper. The task is, “You want to keep a book one more week.” Three people try it. Two of them look under “My books” and stop at a button called “Extension”. Your finding: 2 of 3 stop at that word. You change it to “Keep longer” and test with three new people. All of them find it. You may say that these three found it. You may not say that everybody will.
 
-The discipline of iteration grounded in testing transforms design from an art of personal expression into a **craft of evidence-based problem-solving**. Each test cycle narrows the gap between what the designer intended and what the user actually experiences. The most common failure mode is not testing too little — it is testing at the wrong fidelity. Spending weeks building a polished prototype before testing the basic concept wastes effort if the concept itself is flawed. Conversely, testing a rough wireframe for visual polish misses the point. Match the fidelity of your test artifact to the questions you are trying to answer: low fidelity for concept validation, medium fidelity for interaction patterns, high fidelity for visual refinement and performance. This staged approach makes iteration efficient rather than exhausting.
+Before you start, say what the test is for and ask for a yes. Say that the person may stop at any time without a reason. Put no names or faces in your notes. A child needs a parent’s yes and their own.
+
+In an **A/B test**, chance decides who sees version A and who sees B. Only one thing differs. You fix what to count before you start, and both run at the same time. It tells you which did better, not why. Small numbers can fool you.
+
+You may hear that five testers find 85 percent of problems. That is an average by Jakob Nielsen for users of one kind. Very different groups need testers of their own. Include people with low vision, people who use a screen reader and people with one hand free.

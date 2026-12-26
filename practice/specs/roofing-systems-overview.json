@@ -1,0 +1,920 @@
+{
+ "topic": "roofing-systems-overview",
+ "learner": "self",
+ "understand": {
+  "team": "a roof is a team: covering, metal at the joints, boards and second layer below, gutters and pipes",
+  "weak": "most leaks begin where something meets or sticks out, not in the middle of a slope",
+  "path": "water runs along boards before it drips, so the stain and the hole can be far apart",
+  "slope": "steep roofs shed water; low ones need a skin without gaps",
+  "age": "life spans are ranges, not dates; weather, slope and care move them",
+  "who": "you look from the ground, read and draw; nobody under 18 does roofing work, and the roof is for trained people with safety gear"
+ },
+ "can": {
+  "part": {
+   "claim": "recognize",
+   "does": "names which part of the team does a job"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "follows a cause through the roof"
+  },
+  "slope": {
+   "claim": "produce",
+   "does": "works out the length of a slope"
+  },
+  "draw": {
+   "claim": "transfer",
+   "does": "draws the path of a drop through a described roof"
+  }
+ },
+ "errors": {
+  "sure-too-soon": {
+   "looks": "calls something proved that is only possible",
+   "suggests": "may take one sign for the whole story",
+   "next": "name one other cause that would leave the same sign"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer that does not fit the case",
+   "suggests": "may not have met this fact yet",
+   "next": "read the reason, then find the word in the case that points to it"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "old-rule": {
+   "looks": "uses a rule that many people repeat",
+   "suggests": "may have heard it often and never tested it",
+   "next": "ask: what would have to be true for this rule to work here?"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "reads-past-the-case": {
+   "looks": "overlooks a word or a number in the case",
+   "suggests": "may have read fast",
+   "next": "read the case again and put a finger on each number, time and place"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  },
+  "acts-too-early": {
+   "looks": "starts before one important thing is known",
+   "suggests": "may want to see progress",
+   "next": "ask: which single fact could change the plan? get that first"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "waits-too-long": {
+   "looks": "puts off something that gets worse by itself",
+   "suggests": "may look at today and not at next month",
+   "next": "ask: what does water, weight or weather do to this in a year?"
+  },
+  "part-as-c": {
+   "looks": "chooses this group by mistake",
+   "suggests": "The covering is what you see first. But this belongs to a part below it, at a joint or at the edge.",
+   "next": "Ask whether shingles or tiles could do this."
+  },
+  "part-as-f": {
+   "looks": "chooses this group by mistake",
+   "suggests": "Metal and joints turn up all over a roof. But the roof does not meet a wall, pipe or other slope here.",
+   "next": "Ask which two things meet at this place."
+  },
+  "part-as-d": {
+   "looks": "chooses this group by mistake",
+   "suggests": "The boards below are easy to blame. But this part lies outside, where the rain hits it.",
+   "next": "Ask whether you could see it from the lawn."
+  },
+  "part-as-g": {
+   "looks": "chooses this group by mistake",
+   "suggests": "Water runs nearly everywhere on a roof. But this part does not catch it at the edge and lead it away.",
+   "next": "Ask whether it hangs at the edge or runs down the wall."
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-does-this-job",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "rof",
+    "groups": {
+     "c": "the covering: shingles, metal, tile",
+     "f": "the metal at joints (flashing)",
+     "d": "boards and second layer below",
+     "g": "gutters and downspouts"
+    },
+    "items": [
+     {
+      "t": "It takes hail, sun and most of the weather.",
+      "g": "c",
+      "e": {
+       "f": "part-as-f",
+       "d": "part-as-d",
+       "g": "part-as-g"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Its small stones protect asphalt from sunlight.",
+      "g": "c",
+      "e": {
+       "f": "part-as-f",
+       "d": "part-as-d",
+       "g": "part-as-g"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Its pieces overlap like the scales of a fish.",
+      "g": "c",
+      "e": {
+       "f": "part-as-f",
+       "d": "part-as-d",
+       "g": "part-as-g"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "After the storm, three of its pieces lie on the lawn.",
+      "g": "c",
+      "e": {
+       "f": "part-as-f",
+       "d": "part-as-d",
+       "g": "part-as-g"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "It curls at the edges after twenty hot summers.",
+      "g": "c",
+      "e": {
+       "f": "part-as-f",
+       "d": "part-as-d",
+       "g": "part-as-g"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Moss grows on its shady side and lifts the pieces.",
+      "g": "c",
+      "e": {
+       "f": "part-as-f",
+       "d": "part-as-d",
+       "g": "part-as-g"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Here it is clay, next door it is steel.",
+      "g": "c",
+      "e": {
+       "f": "part-as-f",
+       "d": "part-as-d",
+       "g": "part-as-g"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Bare dark spots show where its grit has gone.",
+      "g": "c",
+      "e": {
+       "f": "part-as-f",
+       "d": "part-as-d",
+       "g": "part-as-g"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "It bends up the side of the chimney.",
+      "g": "f",
+      "e": {
+       "c": "part-as-c",
+       "d": "part-as-d",
+       "g": "part-as-g"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "It lies like a gutter in the valley where two slopes meet.",
+      "g": "f",
+      "e": {
+       "c": "part-as-c",
+       "d": "part-as-d",
+       "g": "part-as-g"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A collar around the vent pipe has a crack.",
+      "g": "f",
+      "e": {
+       "c": "part-as-c",
+       "d": "part-as-d",
+       "g": "part-as-g"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "It climbs the wall in steps beside the porch roof.",
+      "g": "f",
+      "e": {
+       "c": "part-as-c",
+       "d": "part-as-d",
+       "g": "part-as-g"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "It frames the skylight on all four sides.",
+      "g": "f",
+      "e": {
+       "c": "part-as-c",
+       "d": "part-as-d",
+       "g": "part-as-g"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Tar was smeared over it, and the leak at the chimney is back.",
+      "g": "f",
+      "e": {
+       "c": "part-as-c",
+       "d": "part-as-d",
+       "g": "part-as-g"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "It has rusted through where the dormer begins.",
+      "g": "f",
+      "e": {
+       "c": "part-as-c",
+       "d": "part-as-d",
+       "g": "part-as-g"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "It was forgotten when the new pipe went through the roof.",
+      "g": "f",
+      "e": {
+       "c": "part-as-c",
+       "d": "part-as-d",
+       "g": "part-as-g"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The nails of the shingles bite into this.",
+      "g": "d",
+      "e": {
+       "c": "part-as-c",
+       "f": "part-as-f",
+       "g": "part-as-g"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A dip in the roof shows that this has gone soft.",
+      "g": "d",
+      "e": {
+       "c": "part-as-c",
+       "f": "part-as-f",
+       "g": "part-as-g"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A sheet of felt catches what slips through.",
+      "g": "d",
+      "e": {
+       "c": "part-as-c",
+       "f": "part-as-f",
+       "g": "part-as-g"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "From the attic side, a roofer sees dark rings on this.",
+      "g": "d",
+      "e": {
+       "c": "part-as-c",
+       "f": "part-as-f",
+       "g": "part-as-g"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "It rests on the rafters as one stiff plate.",
+      "g": "d",
+      "e": {
+       "c": "part-as-c",
+       "f": "part-as-f",
+       "g": "part-as-g"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "It swells when damp air is trapped in the attic.",
+      "g": "d",
+      "e": {
+       "c": "part-as-c",
+       "f": "part-as-f",
+       "g": "part-as-g"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A sticky sheet is laid at the eaves in snowy places.",
+      "g": "d",
+      "e": {
+       "c": "part-as-c",
+       "f": "part-as-f",
+       "g": "part-as-g"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "When the old shingles are off, a worker replaces two rotten pieces of it.",
+      "g": "d",
+      "e": {
+       "c": "part-as-c",
+       "f": "part-as-f",
+       "g": "part-as-g"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Leaves fill it, and water spills over the front.",
+      "g": "g",
+      "e": {
+       "c": "part-as-c",
+       "f": "part-as-f",
+       "d": "part-as-d"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Its end lets the storm water out six feet from the house.",
+      "g": "g",
+      "e": {
+       "c": "part-as-c",
+       "f": "part-as-f",
+       "d": "part-as-d"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "It hangs on brackets and tilts a little to one side.",
+      "g": "g",
+      "e": {
+       "c": "part-as-c",
+       "f": "part-as-f",
+       "d": "part-as-d"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "It has come loose, and rain digs a ditch along the wall.",
+      "g": "g",
+      "e": {
+       "c": "part-as-c",
+       "f": "part-as-f",
+       "d": "part-as-d"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "It carries all that runs off the slope to one corner.",
+      "g": "g",
+      "e": {
+       "c": "part-as-c",
+       "f": "part-as-f",
+       "d": "part-as-d"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Grit from old shingles collects in it.",
+      "g": "g",
+      "e": {
+       "c": "part-as-c",
+       "f": "part-as-f",
+       "d": "part-as-d"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Two of its pieces have parted, and one corner of the house is always wet.",
+      "g": "g",
+      "e": {
+       "c": "part-as-c",
+       "f": "part-as-f",
+       "d": "part-as-d"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "It keeps a curtain of water away from the front door.",
+      "g": "g",
+      "e": {
+       "c": "part-as-c",
+       "f": "part-as-f",
+       "d": "part-as-d"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "follow-the-water",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fol",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A stain on the bedroom ceiling. Straight above it the shingles are whole.",
+      "a": "Farther up the slope",
+      "no": {
+       "Nowhere near here": "sure-too-soon",
+       "In the ceiling itself, right at the stain": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Ten leaks are looked at. Where will a roofer find most of them?",
+      "a": "At chimney, valley, pipe and wall",
+      "no": {
+       "In the middle of the largest slope": "sure-too-soon",
+       "At the lowest row of shingles": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“The shingles are fine, so the roof is fine.”",
+      "a": "Metal, boards and gutters",
+      "no": {
+       "The color of the shingles": "goes-by-the-look",
+       "Nothing": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Gutters full, rain, and later a wet basement wall.",
+      "a": "Water spills down at the wall and sinks in",
+      "no": {
+       "They are not linked, for the basement is far below": "old-rule",
+       "The basement sends water up": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Bathroom fan blows into the attic. In winter the boards under the roof are wet.",
+      "a": "Not necessarily: steam may have settled there",
+      "no": {
+       "Yes, wet boards always mean a hole in the shingles": "sure-too-soon",
+       "Yes, but only in winter": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Ice hangs at the edge of the roof, and water backs up behind it.",
+      "a": "Warm air from the home below",
+      "no": {
+       "The ice itself, which gives off warmth": "does-not-know-it-yet",
+       "Leaves in the gutter": "old-rule"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A roof with a slope of 1 inch per foot, covered with normal shingles.",
+      "a": "Water moves slowly and creeps under them",
+      "no": {
+       "The shingles slide down over the years": "sure-too-soon",
+       "The shingles dry too quickly there": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A house of 30 by 40 feet, flat plan. One inch of rain falls.",
+      "a": "About 740 gallons",
+      "no": {
+       "About 62 gallons": "wrong-number",
+       "About 74,000 gallons": "wrong-number"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Shingles of this kind last about 20 years by a list. The roof is 21 years old and looks good.",
+      "a": "Have it looked at and start saving",
+      "no": {
+       "Tear it off today, since the list says twenty": "reads-past-the-case",
+       "Forget it, because it looks good from here": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The next-door roof of the same age is worn, yours is not.",
+      "a": "Sun, trees, slope and air below",
+      "no": {
+       "The neighbor’s roof was built first": "does-not-know-it-yet",
+       "One of the two lists is wrong": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A second layer of shingles on top of the first saves the tearing off.",
+      "a": "The boards",
+      "no": {
+       "The new color": "goes-by-the-look",
+       "The brand of the new shingles": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Offer A: “new roof, 9,000”. Offer B: “new roof, 10,500, with metal at chimney and pipes, boards by the piece”.",
+      "a": "The parts where most leaks begin",
+      "no": {
+       "Nothing, for a roof is a roof": "reads-past-the-case",
+       "A lower price": "goes-by-price"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A drone photo of the roof costs nothing with a new contract. The man wants a signature by tonight.",
+      "a": "Take time and ask two others",
+      "no": {
+       "Sign, for the photos would be lost otherwise": "acts-too-early",
+       "Sign for the photos only": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Shingle grit lies in the splash at the downspout. The roof is three months old.",
+      "a": "Loose grit from new shingles, mostly quite normal",
+      "no": {
+       "The roof is at the end of its life already": "sure-too-soon",
+       "It has hailed all night": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You want to see the roof better.",
+      "a": "Binoculars, from the lawn, with the sun behind you",
+      "no": {
+       "A walk around the house at night, with a lamp": "does-not-know-it-yet",
+       "The sound of the rain on it, from the room below": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Three shingles are gone after the storm. Rain is due on Friday, and today is Tuesday.",
+      "a": "Today",
+      "no": {
+       "In fall, with all the other jobs": "waits-too-long",
+       "When the ceiling shows a stain": "waits-too-long"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A cable hangs from the house on to the wet lawn after the storm.",
+      "a": "Not at all: stay 35 feet away and call 911",
+      "no": {
+       "From the other side, very quickly": "stays-in-danger",
+       "From the lawn, as long as you do not touch the cable": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Flat roof of a garage. Four days after the rain a puddle is still there.",
+      "a": "Water that stands finds each small gap",
+      "no": {
+       "Puddles protect the skin from the sun, so it is good": "old-rule",
+       "It shows that the roof is tight, which is good": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Metal on the roof, and it clicks at sunrise.",
+      "a": "It grows a little in the warmth",
+      "no": {
+       "The screws are all falling out, one by one": "sure-too-soon",
+       "It is cracking and must be changed": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Slate can last a hundred years, asphalt twenty to thirty.",
+      "a": "It is heavy and costly",
+      "no": {
+       "It is banned in most of the world": "does-not-know-it-yet",
+       "It lets more rain through than asphalt": "old-rule"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A white roof and a black roof in the desert.",
+      "a": "It sends sunlight back",
+      "no": {
+       "It keeps out more rain than a black one can": "does-not-know-it-yet",
+       "It lasts forever": "old-rule"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Solar panels are planned on a roof that is 19 years old. The panels last about 25.",
+      "a": "The age of the roof below",
+      "no": {
+       "The color of the panels in the evening light": "goes-by-the-look",
+       "The roof will last as long as the panels do": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The gutter is clean. In heavy rain it still runs over at one corner.",
+      "a": "Too few or too narrow downspouts",
+      "no": {
+       "Clean gutters let the water run too fast": "old-rule",
+       "The gutter was cleaned too often": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A vent on the roof is covered with a board, “so that no snow blows in”.",
+      "a": "The way out for damp air or gas is shut",
+      "no": {
+       "The board needs paint": "goes-by-the-look",
+       "Good idea, for snow is only water": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Your 16-year-old cousin is offered pay for a roofing job in summer.",
+      "a": "Not at 16, with rare exceptions",
+      "no": {
+       "Yes, with sneakers and a cap": "stays-in-danger",
+       "Yes, if it is a small roof with little slope": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The stain is at the outside wall, just under the eaves, after a snowy week.",
+      "a": "Ice at the edge has pushed water back",
+      "no": {
+       "The sun has dried out the shingles": "sure-too-soon",
+       "The wall sweats from the warm bed": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A stain shows up in July, without rain, below the attic.",
+      "a": "A water pipe or the air conditioner",
+      "no": {
+       "A gutter that leaks inward on dry days": "does-not-know-it-yet",
+       "Dew that comes through the shingles": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A tree branch rubs on the roof in the wind.",
+      "a": "It wears off the grit",
+      "no": {
+       "It sweeps them clean and helps": "old-rule",
+       "It keeps them from flying off in a storm": "old-rule"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A family rents. The ceiling is dry, but two shingles lie in the yard.",
+      "a": "Yes, tell the landlord with a photo",
+      "no": {
+       "No, since they do not own a single shingle": "old-rule",
+       "Yes, they nail them back on": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The oldest part of the roof is 28, the newest 4, for one side was redone.",
+      "a": "Both, each with its side",
+      "no": {
+       "The average, 16, for the whole roof": "wrong-number",
+       "Only 4, as it is the last date": "reads-past-the-case"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-long-is-the-slope",
+   "can": "slope",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "rightTri",
+   "items": 8,
+   "params": {
+    "forms": [
+     "hyp"
+    ]
+   },
+   "note": "read as: half the width of the house and the height of the roof are given; how long is the slope?"
+  },
+  {
+   "id": "path-of-a-drop",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "roof": "one slope with a chimney near the top",
+      "sign": "a stain on the ceiling, six feet lower than the chimney",
+      "key": "red leaves blue at the metal beside the chimney, runs down along a board and drips far below"
+     },
+     {
+      "roof": "two slopes that meet in a valley",
+      "sign": "a stain in the inner corner of the house, only in heavy rain",
+      "key": "red leaves blue in the valley, where the water of two slopes is too much for the worn metal"
+     },
+     {
+      "roof": "one slope, a gutter full of leaves",
+      "sign": "the basement wall is wet after rain; all ceilings are dry",
+      "key": "red leaves blue at the gutter: over its edge, down the wall, into the ground"
+     },
+     {
+      "roof": "one slope in snow, thin insulation above a warm room",
+      "sign": "a stain at the outside wall, after a week of frost",
+      "key": "snow melts over the warm part, freezes at the cold edge, and red creeps up under the covering behind the ice"
+     }
+    ]
+   },
+   "materials": "paper, a pencil, a blue and a red pencil, a ruler",
+   "setup": "the roof: {roof} | the sign: {sign}",
+   "ask": "draw the house from the side, with slope, attic, ceiling and wall | add covering, second layer, boards, metal at joints, gutter | in blue: the path of a drop when all is well, from roof to lawn | in red: the path that leads to the sign | mark where red leaves blue | compare: {key} | write what a roofer should look at first, and what you could see from the lawn",
+   "watch": [
+    {
+     "see": "If red falls straight down",
+     "means": "Water likes to follow wood.",
+     "next": "Let it run along a board first."
+    },
+    {
+     "see": "If your roof has only a covering",
+     "means": "Three of the four parts are missing.",
+     "next": "Add metal, boards with second layer, and gutter."
+    },
+    {
+     "see": "If red begins in the middle of a whole slope",
+     "means": "That is rare.",
+     "next": "Look for the nearest joint above the sign."
+    },
+    {
+     "see": "If you want to climb to check it",
+     "means": "The drawing is your part.",
+     "next": "Show it to a grown-up, who calls a roofer."
+    }
+   ],
+   "safety": "paper only: no tool, no blade, no chemical, no ladder | Look from the ground only. Ladders are for grown-ups, with no child on them or under them; the roof is for trained people. | never look toward the sun with binoculars | If a ceiling sags, bulges or drips: do not touch it, keep everybody out from under it, stay away from lights and switches near the water, and call a grown-up, who calls a professional. | A fallen wire: stay at least 35 feet away from it and from all it touches, and call 911. If the wire is on the house and you are inside: stay inside, touch no metal, call 911."
+  }
+ ],
+ "lines": {
+  "rof": "Which part of the roof team does this, or has failed to?",
+  "rof.c": "the outer skin sheds rain and takes the sun",
+  "rof.f": "it closes the place where the roof meets something else",
+  "rof.d": "they carry the covering and are the reserve",
+  "rof.g": "they collect the water and lead it away",
+  "rof.w1": "the outermost skin",
+  "rof.w2": "shingles are coated with grit",
+  "rof.w3": "each row sheds on to the next",
+  "rof.w4": "the wind has torn off some of the skin",
+  "rof.w5": "sun has dried the asphalt out",
+  "rof.w6": "moss holds water on the skin",
+  "rof.w7": "the material that everybody sees",
+  "rof.w8": "without grit it ages faster",
+  "rof.w9": "a joint between roof and brick",
+  "rof.w10": "the water of two slopes passes here",
+  "rof.w11": "the ring at the pipe closes the hole",
+  "rof.w12": "roof and wall meet here",
+  "rof.w13": "the window sticks through the roof",
+  "rof.w14": "the joint needs new metal and no tar",
+  "rof.w15": "the joint at the little roof window",
+  "rof.w16": "a hole for a pipe needs a collar",
+  "rof.w17": "the boards hold the covering",
+  "rof.w18": "the boards sag",
+  "rof.w19": "the second line against water",
+  "rof.w20": "damp has reached the wood",
+  "rof.w21": "the boards join the frame",
+  "rof.w22": "wood drinks water from the air too",
+  "rof.w23": "it keeps water out that backs up behind ice",
+  "rof.w24": "the boards are only seen then",
+  "rof.w25": "the channel is blocked",
+  "rof.w26": "the lower end of the downspout",
+  "rof.w27": "the tilt lets water run to the pipe",
+  "rof.w28": "the water is no longer led away",
+  "rof.w29": "collecting is its job",
+  "rof.w30": "rain washes it down there",
+  "rof.w31": "the seam leaks",
+  "rof.w32": "it catches what runs off the edge",
+  "fol.i1": "Where may the hole be?",
+  "fol.i1.why": "water runs down along boards before it drips",
+  "fol.i2": "Which places?",
+  "fol.i2.why": "joints and holes are the weak places",
+  "fol.i3": "What has not been looked at?",
+  "fol.i3.why": "the skin is one part of four",
+  "fol.i4": "How are the two linked?",
+  "fol.i4.why": "the gutter's job is to lead water away from the house",
+  "fol.i5": "Is the roof leaking?",
+  "fol.i5.why": "damp air turns to water on cold wood; the duct has to go outdoors",
+  "fol.i6": "What makes the snow melt higher up?",
+  "fol.i6.why": "so gaps in the attic floor are sealed first, then insulation is added",
+  "fol.i7": "What is the trouble?",
+  "fol.i7.why": "low roofs need a skin without gaps; makers name the lowest slope for shingles",
+  "fol.i8": "About how much water comes down? (1,000 square feet and 1 inch make about 620 gallons.)",
+  "fol.i8.why": "1,200 square feet; 1.2 times 620 is 744",
+  "fol.i9": "What is a fair plan?",
+  "fol.i9.why": "the list gives an average, not an end date",
+  "fol.i10": "What can explain it?",
+  "fol.i10.why": "the same shingle ages faster on a hot south side",
+  "fol.i11": "What does nobody get to see then?",
+  "fol.i11.why": "soft boards stay hidden; weight and local rules count too",
+  "fol.i12": "What is missing in A?",
+  "fol.i12.why": "compare what is in the offers, then the prices",
+  "fol.i13": "What does the family do?",
+  "fol.i13.why": "pressure is a warning sign, says the FTC",
+  "fol.i14": "What does it mean?",
+  "fol.i14.why": "if it goes on for years on an old roof, it is a sign of wear",
+  "fol.i15": "What do you use?",
+  "fol.i15.why": "They show joints and loose pieces from the ground. Never point them toward the sun.",
+  "fol.i16": "How soon is the roofer called?",
+  "fol.i16.why": "the second layer below is only a reserve",
+  "fol.i17": "How do you look at the roof now?",
+  "fol.i17.why": "a fallen wire can be live, and wet ground carries current",
+  "fol.i18": "Why is that a sign?",
+  "fol.i18.why": "roofers often say it should be gone after about two days",
+  "fol.i19": "What is happening?",
+  "fol.i19.why": "metal moves with heat; its fasteners are made for that",
+  "fol.i20": "Why does not everybody take slate?",
+  "fol.i20.why": "the frame must carry it, and few people can lay it",
+  "fol.i21": "What does the white one do better?",
+  "fol.i21.why": "the rooms below stay cooler",
+  "fol.i22": "What should be thought of first?",
+  "fol.i22.why": "taking panels off for a new roof costs extra",
+  "fol.i23": "What may be wrong?",
+  "fol.i23.why": "the pipe has to carry all the water of its slope",
+  "fol.i24": "What do you tell a grown-up?",
+  "fol.i24.why": "some roof pipes carry exhaust gas; none is ever covered",
+  "fol.i25": "What does the law say?",
+  "fol.i25.why": "US rules bar nearly all paid roofing work under 18. Only some training programs are an exception, from 16 on.",
+  "fol.i26": "What fits best?",
+  "fol.i26.why": "it is the season and the place where ice stands",
+  "fol.i27": "What else is up there?",
+  "fol.i27.why": "not all water from above comes through the roof",
+  "fol.i28": "What does it do to the shingles?",
+  "fol.i28.why": "a tree worker cuts it back",
+  "fol.i29": "Is it their business?",
+  "fol.i29.why": "the owner learns of it before the rain gets in",
+  "fol.i30": "Which age goes into the plan?",
+  "fol.i30.why": "the old side comes due long before the other"
+ },
+ "jobs": "counterexample: follow-the-water (whole shingles, list of life spans); find the error: follow-the-water; new place: path-of-a-drop",
+ "left_out": {
+  "signs of wear, gutters by season": "in the roof and gutter topics",
+  "insulation of the attic": "in attic-ventilation-insulation"
+ },
+ "sources": [
+  "https://www.nachi.org/life-expectancy.htm (opened: life spans, given as guidelines and not as guarantees)",
+  "https://extension.umn.edu/protecting-home-rain-and-ice/dealing-and-preventing-ice-dams (opened for the sister topic)",
+  "https://consumer.ftc.gov/articles/how-avoid-home-improvement-scam (opened)",
+  "practice/SAFETY-FACTS.md: fallen wires, ladders, roofing work under 18",
+  "from memory, please check: puddles gone after about two days; grit from new shingles; solar panels about 25 years",
+  "prices are invented"
+ ]
+}

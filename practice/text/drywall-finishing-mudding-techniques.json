@@ -1,0 +1,204 @@
+{
+ "title": "Finishing drywall joints",
+ "intro": "You are learning how the joints between wallboards are hidden. You judge which finish a wall needs and why light shows faults.",
+ "errors": {
+  "more-is-better": {
+   "means": "This takes more force, more product or a bigger size. More does not always help.",
+   "next": "Ask where the extra goes."
+  },
+  "reads-past-the-case": {
+   "means": "A word or a number in the case was passed over. You may have read fast.",
+   "next": "Read the case again and put a finger on each number, time and place."
+  },
+  "does-not-know-it-yet": {
+   "means": "This answer does not fit the case. This fact may be new to you.",
+   "next": "Read the reason, then find the word in the case that points to it."
+  },
+  "sure-too-soon": {
+   "means": "This calls something proved that is only possible. One sign may look like the whole story.",
+   "next": "Name one other cause that would leave the same sign."
+  },
+  "goes-by-price": {
+   "means": "Here the price decided alone. You may be seeing only the number at the bottom.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "does-too-much": {
+   "means": "This job belongs to a grown-up or a licensed professional. You may want to help or to save money.",
+   "next": "Ask what is the worst thing that could happen, and who is trained for it."
+  },
+  "acts-too-early": {
+   "means": "This starts before one important thing is known. You may want to see progress.",
+   "next": "Ask which single fact could change the plan, and get that first."
+  },
+  "waits-too-long": {
+   "means": "This puts off something that gets worse by itself. You may be looking at today only.",
+   "next": "Ask what water, weight or weather will do to this in a year."
+  },
+  "goes-by-the-look": {
+   "means": "This goes by how it looks. What matters may not be visible.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "old-rule": {
+   "means": "This follows a rule that many people repeat. You may have heard it often and never tested it.",
+   "next": "Ask what would have to be true for this rule to work here."
+  },
+  "wrong-number": {
+   "means": "This number does not fit. You may have used the wrong size, unit or step.",
+   "next": "Write each number with its unit, then do the sum again."
+  },
+  "mixes-the-jobs": {
+   "means": "This gives one part or step the job of another. You may know the names but not each job.",
+   "next": "Say in one sentence what this thing does. Then compare with the group names."
+  },
+  "stays-in-danger": {
+   "means": "This step leaves somebody in danger. It may not be clear yet who could get hurt.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  }
+ },
+ "tasks": {
+  "which-level": {
+   "title": "Which finish is enough?",
+   "about": "This checks that you can match a wall to a finish level, as trade guides often number them."
+  },
+  "fault-and-cause": {
+   "title": "Fault and cause",
+   "about": "This checks that you can explain what went wrong with a joint and why."
+  },
+  "what-is-left-after-drying": {
+   "title": "What is left?",
+   "about": "This checks that you can work out a percent taken away."
+  },
+  "edges-you-can-feel": {
+   "title": "Edges you can feel",
+   "materials": "White paper, a flashlight, a ruler, and paper tape or thin paper strips with a glue stick. A partner or a scarf for your eyes.",
+   "setup": "Make a hill on each of two sheets, six layers high.\nToday: {test}.",
+   "say": "Sheet A: {a}.\nSheet B: {b}.\nShut your eyes and run a finger across both: where do you feel an edge?\nMake the room dark, lay the sheets flat and shine the flashlight on both {light}.\nDraw the shadows.\nThen compare:\n{key}\nSay why the same height can jump out or vanish.\nWrite what this means for a wall: {wall}.",
+   "watch": [
+    {
+     "see": "If you feel both hills alike:",
+     "means": "The steps may be too narrow.",
+     "next": "Let each layer stick out by a finger’s width."
+    },
+    {
+     "see": "If you see no shadow:",
+     "means": "The light is too high or the room too bright.",
+     "next": "Lay the flashlight on the table."
+    },
+    {
+     "see": "If you say “B is lower”:",
+     "means": "Count the layers.",
+     "next": "Both have six; only the slope is different."
+    },
+    {
+     "see": "If you want to test your own wall:",
+     "means": "Good: flashlight and eyes only.",
+     "next": "Draw what you find; scrape nothing."
+    }
+   ],
+   "safety": "Paper and flashlight only; never shine it into eyes. No sanding. Drywall dust: a grown-up smooths new filler with a barely damp sponge. Where sanding is needed, a grown-up does it with dust mask and eye protection, windows open, children out of the room; dust is wiped up damp, not swept. Old wall filler, bumpy ceilings, old floor tiles and their glue, and pipe wrap may hold asbestos. Nobody can tell by looking, and a lead test does not show it. Do not sand, scrape, drill, break or sweep it; a trained professional takes the sample.",
+   "values": {
+    "A has a cliff that throws a dark line. B is a slope; the shadow is faint": "A has a cliff that throws a dark line. B is a slope; the shadow is faint.",
+    "from above both look flat; from the side the cliff of A jumps out, and B stays faint": "From above both look flat; from the side the cliff of A jumps out, and B stays faint.",
+    "on the shiny one a bright streak bends at the hill; the dull one hides it": "On the shiny one a bright streak bends at the hill; the dull one hides it.",
+    "the crumples hide the edge from eye and light": "The crumples hide the edge from eye and light."
+   }
+  }
+ },
+ "lines": {
+  "lev": "Which finish is enough for this wall? Tap one. Then tap the check mark.",
+  "lev.a": "Hardly anybody sees it, or tile covers it.",
+  "lev.b": "A coarse texture will hide the rest.",
+  "lev.c": "It is the usual finish under dull paint.",
+  "lev.d": "Shine, dark color or side light would show each joint.",
+  "lev.w1": "Nobody will see it; the tape only has to close the joints.",
+  "lev.w2": "Closed joints are enough here.",
+  "lev.w3": "Tile and its glue cover all.",
+  "lev.w4": "Looks do not count.",
+  "lev.w5": "It only has to be tight.",
+  "lev.w6": "The shelves cover it.",
+  "lev.w7": "Closed joints will do.",
+  "lev.w8": "The cabinets hide it for years.",
+  "lev.w9": "The bumps swallow small marks.",
+  "lev.w10": "Coarse texture hides the joints.",
+  "lev.w11": "Its grain is larger than any ridge.",
+  "lev.w12": "The texture is coarse.",
+  "lev.w13": "The swirls draw the eye.",
+  "lev.w14": "The flat patches break up each line.",
+  "lev.w15": "Sand grains hide what is below.",
+  "lev.w16": "The coarse grains cover the joints.",
+  "lev.w17": "Dull paint scatters the light.",
+  "lev.w18": "Flat paint is kind to small marks.",
+  "lev.w19": "Smooth joints are enough below paper.",
+  "lev.w20": "Light from above in a wide hall is soft.",
+  "lev.w21": "Fine texture needs smooth joints below.",
+  "lev.w22": "Little light, no shine.",
+  "lev.w23": "The usual finish for the usual paint.",
+  "lev.w24": "Dark and shiny shows it all.",
+  "lev.w25": "Side light throws a shadow at each ridge.",
+  "lev.w26": "Gloss works like a mirror.",
+  "lev.w27": "The light grazes the wall.",
+  "lev.w28": "Shine and side light together.",
+  "lev.w29": "The spots draw each joint.",
+  "lev.w30": "Dark, a little shiny, and bright light.",
+  "mud.i1": "What happened during the night? Tap one. Then tap the check mark.",
+  "mud.i1.why": "The more water leaves in one go, the deeper it sinks.",
+  "mud.i2": "What was missing below the tape? Tap one. Then tap the check mark.",
+  "mud.i2.why": "Dry spots under paper do not stick.",
+  "mud.i3": "What has changed? Tap one. Then tap the check mark.",
+  "mud.i3.why": "A low ridge throws a long shadow in low light.",
+  "mud.i4": "Why wider each time? Tap one. Then tap the check mark.",
+  "mud.i4.why": "The eye sees edges and misses slopes.",
+  "mud.i5": "What does that ask for? Tap one. Then tap the check mark.",
+  "mud.i5.why": "The hill stays; it only becomes too gentle to see.",
+  "mud.i6": "What is this dip for? Tap one. Then tap the check mark.",
+  "mud.i6.why": "So the joint ends up level with the wall.",
+  "mud.i7": "What do many finishers do? Tap one. Then tap the check mark.",
+  "mud.i7.why": "A dry side is not hurt by the knife.",
+  "mud.i8": "Is it ready for the next coat? Tap one. Then tap the check mark.",
+  "mud.i8.why": "It is dry when it has one pale color all over.",
+  "mud.i9": "What will be true here? Tap one. Then tap the check mark.",
+  "mud.i9.why": "Damp air takes up little water; fresh air and mild warmth help.",
+  "mud.i10": "Can all its water be gone? Tap one. Then tap the check mark.",
+  "mud.i10.why": "Setting is a reaction with water; drying comes after.",
+  "mud.i11": "What does the helper trade? Tap one. Then tap the check mark.",
+  "mud.i11.why": "Thin coats with clean edges need little sanding.",
+  "mud.i12": "How does a grown-up take it up? Tap one. Then tap the check mark.",
+  "mud.i12.why": "Dry sweeping sends the fine part back up into the air.",
+  "mud.i13": "What comes before the paper touches the wall? Tap one. Then tap the check mark.",
+  "mud.i13.why": "Old joint compound may hold it; a lead test does not show it.",
+  "mud.i14": "What can she ask? Tap one. Then tap the check mark.",
+  "mud.i14.why": "Level 5 is for shine, dark color and side light.",
+  "mud.i15": "What should be in the offer? Tap one. Then tap the check mark.",
+  "mud.i15.why": "Smooth means something else to each person.",
+  "mud.i16": "When can primer go on at the earliest? Tap one. Then tap the check mark.",
+  "mud.i16.why": "3 × 24 hours after coats that follow each other without a break.",
+  "mud.i17": "What explains it? Tap one. Then tap the check mark.",
+  "mud.i17.why": "Bare compound drinks more paint than paper does.",
+  "mud.i18": "What does this say about checking? Tap one. Then tap the check mark.",
+  "mud.i18.why": "Finishers use both.",
+  "mud.i19": "What is the waste? Tap one. Then tap the check mark.",
+  "mud.i19.why": "Level 3 would have been enough.",
+  "mud.i20": "What does the tape do? Tap one. Then tap the check mark.",
+  "mud.i20.why": "Compound alone is brittle and cracks when the boards move.",
+  "mud.i21": "Where do they come from? Tap one. Then tap the check mark.",
+  "mud.i21.why": "Slow stirring and a thin tight pass press them shut.",
+  "mud.i22": "Where did they get in? Tap one. Then tap the check mark.",
+  "mud.i22.why": "Finishers keep rim, lid and knife clean.",
+  "mud.i23": "Which one gets Level 5? Tap one. Then tap the check mark.",
+  "mud.i23.why": "Put the work where the light will look for faults.",
+  "mud.i24": "What is the risk? Tap one. Then tap the check mark.",
+  "mud.i24.why": "Water has to leave evenly; heat only dries the skin.",
+  "mud.i25": "What does a finisher do instead? Tap one. Then tap the check mark.",
+  "mud.i25.why": "Deep sanding cuts the tape and fuzzes the board.",
+  "mud.i26": "What is left? Tap one. Then tap the check mark.",
+  "mud.i26.why": "A quarter of 4 is 1 (numbers chosen for the sum).",
+  "mud.i27": "How deep does it sink? Tap one. Then tap the check mark.",
+  "mud.i27.why": "Less compound, less loss: the next coat has little to fill.",
+  "mud.i28": "How many hours of work, without drying? Tap one. Then tap the check mark.",
+  "mud.i28.why": "8 × 20 × 3 is 480 minutes.",
+  "mud.i29": "Which one fits? Tap one. Then tap the check mark.",
+  "mud.i29.why": "The light shows what is left to do; you come in when the dust is gone.",
+  "mud.i30": "What do finishers put on outside corners? Tap one. Then tap the check mark.",
+  "mud.i30.why": "The strip takes the blow, and compound covers its edges."
+ }
+}

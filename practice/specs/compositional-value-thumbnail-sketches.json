@@ -1,0 +1,847 @@
+{
+ "topic": "compositional-value-thumbnail-sketches",
+ "learner": "self",
+ "understand": {
+  "plan": "a value thumbnail is a tiny frame with two to four flat tones; it shows how light and dark are shared out",
+  "swap": "the same shapes with other tones make another picture: three shapes and three tones can be combined in six ways",
+  "read": "test: half close your eyes or look from across the room; the main thing should still be found, by the strongest contrast",
+  "mass": "one tone takes the largest share; equal shares or all middle grays look dull or restless, unless that is the aim",
+  "keep": "the plan is of use only if the large picture keeps its order of tones",
+  "cannot": "too small for details, exact drawing, texture and color"
+ },
+ "can": {
+  "what": {
+   "claim": "recognize",
+   "does": "tells what a value thumbnail can settle"
+  },
+  "fix": {
+   "claim": "explain",
+   "does": "finds what is wrong with a tone plan, and counts plans"
+  },
+  "six": {
+   "claim": "produce",
+   "does": "makes six tone plans from one drawing"
+  },
+  "far": {
+   "claim": "transfer",
+   "does": "tests plans from afar and keeps the order when enlarging"
+  }
+ },
+ "errors": {
+  "draws-details": {
+   "looks": "puts small things into the thumbnail",
+   "suggests": "small things are fun",
+   "next": "could you see it from across the room?"
+  },
+  "spreads-all-tones-evenly": {
+   "looks": "gives each tone the same share or uses only middle grays",
+   "suggests": "even looks fair",
+   "next": "which tone should win?"
+  },
+  "mixes-up-tone-and-place": {
+   "looks": "moves shapes when the tones are wrong, or the other way round",
+   "suggests": "both change the picture",
+   "next": "ask: is it in the wrong place, or does it have the wrong gray?"
+  },
+  "miscounts": {
+   "looks": "the number of ways or shares does not fit",
+   "suggests": "counts by feel",
+   "next": "write a list, in order"
+  },
+  "takes-one-plan-for-the-rule": {
+   "looks": "calls one plan right for all aims",
+   "suggests": "one example is often shown",
+   "next": "name the aim first"
+  },
+  "thinks-it-is-too-small": {
+   "looks": "may be leaving out something that three grays and a few shapes can show",
+   "suggests": "You may be leaving out something that three grays and a few shapes can show",
+   "next": "Ask: would a stamp-sized plan look different after this change?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "can-the-tone-plan-tell",
+   "can": "what",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "note",
+    "groups": {
+     "v": "how light and dark are shared out",
+     "p": "where and how large the shapes are",
+     "x": "something too small or not shown in such a sketch"
+    },
+    "items": [
+     {
+      "t": "The barn melts into the hill behind it.",
+      "g": "v",
+      "e": {
+       "p": "mixes-up-tone-and-place",
+       "x": "thinks-it-is-too-small"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Nothing stands out, all is middle gray.",
+      "g": "v",
+      "e": {
+       "p": "mixes-up-tone-and-place",
+       "x": "thinks-it-is-too-small"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The eye goes to a black corner, not to the boat.",
+      "g": "v",
+      "e": {
+       "p": "mixes-up-tone-and-place",
+       "x": "thinks-it-is-too-small"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Let the sky be the darkest and the house the lightest.",
+      "g": "v",
+      "e": {
+       "p": "mixes-up-tone-and-place",
+       "x": "thinks-it-is-too-small"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Two thirds of the frame could be light.",
+      "g": "v",
+      "e": {
+       "p": "mixes-up-tone-and-place",
+       "x": "thinks-it-is-too-small"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The cat should be set off from the chair more strongly.",
+      "g": "v",
+      "e": {
+       "p": "mixes-up-tone-and-place",
+       "x": "thinks-it-is-too-small"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Make the road pale so that it leads to the gate.",
+      "g": "v",
+      "e": {
+       "p": "mixes-up-tone-and-place",
+       "x": "thinks-it-is-too-small"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Try it once more as a night scene.",
+      "g": "v",
+      "e": {
+       "p": "mixes-up-tone-and-place",
+       "x": "thinks-it-is-too-small"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The tree and its shadow could join into one dark mass.",
+      "g": "v",
+      "e": {
+       "p": "mixes-up-tone-and-place",
+       "x": "thinks-it-is-too-small"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "White paper is left only where the lamp is.",
+      "g": "v",
+      "e": {
+       "p": "mixes-up-tone-and-place",
+       "x": "thinks-it-is-too-small"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The horizon cuts the frame into two equal halves.",
+      "g": "p",
+      "e": {
+       "v": "mixes-up-tone-and-place",
+       "x": "thinks-it-is-too-small"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The boat bumps against the right edge.",
+      "g": "p",
+      "e": {
+       "v": "mixes-up-tone-and-place",
+       "x": "thinks-it-is-too-small"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The tree is as tall as the frame and looks squeezed.",
+      "g": "p",
+      "e": {
+       "v": "mixes-up-tone-and-place",
+       "x": "thinks-it-is-too-small"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Slide the well to the left third.",
+      "g": "p",
+      "e": {
+       "v": "mixes-up-tone-and-place",
+       "x": "thinks-it-is-too-small"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Two of the houses just touch each other at one corner.",
+      "g": "p",
+      "e": {
+       "v": "mixes-up-tone-and-place",
+       "x": "thinks-it-is-too-small"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Turn the frame upright; the tower needs height.",
+      "g": "p",
+      "e": {
+       "v": "mixes-up-tone-and-place",
+       "x": "thinks-it-is-too-small"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The path leads out of the frame.",
+      "g": "p",
+      "e": {
+       "v": "mixes-up-tone-and-place",
+       "x": "thinks-it-is-too-small"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "There is too much empty table below the bowl.",
+      "g": "p",
+      "e": {
+       "v": "mixes-up-tone-and-place",
+       "x": "thinks-it-is-too-small"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Bring the figure nearer, twice as large.",
+      "g": "p",
+      "e": {
+       "v": "mixes-up-tone-and-place",
+       "x": "thinks-it-is-too-small"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "All three jugs stand in a row, equally far apart.",
+      "g": "p",
+      "e": {
+       "v": "mixes-up-tone-and-place",
+       "x": "thinks-it-is-too-small"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The eyelashes should be longer.",
+      "g": "x",
+      "e": {
+       "v": "draws-details",
+       "p": "draws-details"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The bricks need a rough surface.",
+      "g": "x",
+      "e": {
+       "v": "draws-details",
+       "p": "draws-details"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Is the scarf green or violet?",
+      "g": "x",
+      "e": {
+       "v": "draws-details",
+       "p": "draws-details"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The third button is missing.",
+      "g": "x",
+      "e": {
+       "v": "draws-details",
+       "p": "draws-details"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The hands need better fingers.",
+      "g": "x",
+      "e": {
+       "v": "draws-details",
+       "p": "draws-details"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The window has the wrong number of panes.",
+      "g": "x",
+      "e": {
+       "v": "draws-details",
+       "p": "draws-details"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The wool should look soft and hairy.",
+      "g": "x",
+      "e": {
+       "v": "draws-details",
+       "p": "draws-details"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The letters on the sign are not quite straight.",
+      "g": "x",
+      "e": {
+       "v": "draws-details",
+       "p": "draws-details"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A warmer yellow would suit the lamp.",
+      "g": "x",
+      "e": {
+       "v": "draws-details",
+       "p": "draws-details"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The nose is a little too long for a likeness.",
+      "g": "x",
+      "e": {
+       "v": "draws-details",
+       "p": "draws-details"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "mend-the-tone-plan",
+   "can": "fix",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "plan",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Your main thing, a small lamp, is middle gray on middle gray.",
+      "a": "make the wall behind it dark",
+      "no": {
+       "draw the lamp with more detail": "draws-details",
+       "move the lamp up a little": "mixes-up-tone-and-place"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A plan has one third light, one third middle and one third dark, in stripes of equal width. It looks like a flag.",
+      "a": "let one tone take most of the room",
+      "no": {
+       "add a fourth equal stripe": "spreads-all-tones-evenly",
+       "draw a pattern in each stripe": "draws-details"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "You look at the thumbnail from across the room. You see a dark corner first, and only then the dog.",
+      "a": "The corner is too strong.",
+      "no": {
+       "The dog has too few hairs.": "draws-details",
+       "The frame is too small.": "draws-details"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A pupil works on one thumbnail for 40 minutes. It has leaves, bricks and faces.",
+      "a": "a tiny finished drawing",
+      "no": {
+       "a better tone plan": "draws-details",
+       "a quick study": "draws-details"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Six thumbnails, all with a light sky, a middle field and a dark tree. Only the tree moves.",
+      "a": "other tones for the same shapes",
+      "no": {
+       "other places for the tree": "mixes-up-tone-and-place",
+       "a smaller tree": "mixes-up-tone-and-place"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The two best plans are both good. One is mostly dark, one mostly light. You want a joyful beach.",
+      "a": "what the picture should tell",
+      "no": {
+       "the rule that dark is stronger": "takes-one-plan-for-the-rule",
+       "the rule that light is better": "takes-one-plan-for-the-rule"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“A good plan is always mostly dark with one light spot.”",
+      "a": "It is one of many good plans.",
+      "no": {
+       "Yes, all great pictures do that.": "takes-one-plan-for-the-rule",
+       "No, dark plans never work.": "takes-one-plan-for-the-rule"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Your thumbnail shows a white horse on dark woods. In the large picture you made the woods paler and paler.",
+      "a": "It stands out less.",
+      "no": {
+       "It looks more white.": "mixes-up-tone-and-place",
+       "It moved forward.": "mixes-up-tone-and-place"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The plan is 4 cm wide. You used a sharp hard pencil and began to draw windows.",
+      "a": "a thick soft pencil",
+      "no": {
+       "a sharper pencil": "draws-details",
+       "a magnifying glass": "draws-details"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You turned the photo of a market gray and see thirty tones.",
+      "a": "join tones that are close",
+      "no": {
+       "choose three things and leave out the rest": "mixes-up-tone-and-place",
+       "draw thirty tiny fields": "draws-details"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Everything in your plan is light or middle, with no dark at all.",
+      "a": "Not if you want it gentle.",
+      "no": {
+       "Yes, black must be in each plan.": "takes-one-plan-for-the-rule",
+       "Yes, three tones must be equal.": "spreads-all-tones-evenly"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A black cat on a black sofa. In your plan both are black.",
+      "a": "give the sofa a middle gray",
+      "no": {
+       "draw its whiskers": "draws-details",
+       "move the cat to the left": "mixes-up-tone-and-place"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "In your sketch the house has the right tone, but it sits squeezed in the corner.",
+      "a": "its place",
+      "no": {
+       "its gray": "mixes-up-tone-and-place",
+       "its bricks": "draws-details"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Two dark trees at both edges pull like two loud voices. The well in the middle is pale on pale.",
+      "a": "make one tree paler",
+      "no": {
+       "draw more trees": "draws-details",
+       "cut the frame in half": "mixes-up-tone-and-place"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You show a friend your plan, one second long. They say, “A bird on a roof?” You drew a chimney.",
+      "a": "The dark shape can be misread.",
+      "no": {
+       "The friend needs glasses.": "takes-one-plan-for-the-rule",
+       "A plan needs a title.": "draws-details"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A plan looks good upside down, too.",
+      "a": "the pattern of light and dark",
+      "no": {
+       "the likeness of the people": "draws-details",
+       "the depth of the street": "mixes-up-tone-and-place"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You have time for one more: five plans change the sky, none the ground.",
+      "a": "a dark ground",
+      "no": {
+       "a sixth sky": "mixes-up-tone-and-place",
+       "the best one, drawn neatly": "draws-details"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A classmate writes on the plan: “sky blue, roof red”.",
+      "a": "“sky light, roof dark”",
+      "no": {
+       "“sky large, roof steep”": "mixes-up-tone-and-place",
+       "“sky with ten clouds”": "draws-details"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Three thumbnails are so alike that you cannot choose.",
+      "a": "You changed too little.",
+      "no": {
+       "You have found the rule.": "takes-one-plan-for-the-rule",
+       "You need more detail.": "draws-details"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A poster should be read from a moving bus.",
+      "a": "one strong contrast",
+      "no": {
+       "many fine grays": "spreads-all-tones-evenly",
+       "texture in the dark parts": "draws-details"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You planned a dark door in a light wall. While painting, you gave the wall ten dark cracks.",
+      "a": "The cracks spread the dark about.",
+      "no": {
+       "The door has the wrong place.": "mixes-up-tone-and-place",
+       "The wall has too few cracks.": "draws-details"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The frame has light sky, light sea, light sand. A tiny dark ship.",
+      "a": "at the ship",
+      "no": {
+       "at the sky, as it is largest": "spreads-all-tones-evenly",
+       "at the sand, as it is nearest": "mixes-up-tone-and-place"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A plan in black and white only, no gray.",
+      "a": "testing the big pattern",
+      "no": {
+       "showing soft fog": "spreads-all-tones-evenly",
+       "showing the texture of fur": "draws-details"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Three shapes: sky, house, field. Three tones: light, middle, dark. Each tone is used once.",
+      "a": "6",
+      "no": {
+       "3": "miscounts",
+       "9": "miscounts"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Two shapes, wall and chair, and three tones. The two must differ.",
+      "a": "6",
+      "no": {
+       "5": "miscounts",
+       "3": "miscounts"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Two tones, black and white. Three shapes; each may be black or white, but not all three alike.",
+      "a": "6",
+      "no": {
+       "8": "miscounts",
+       "3": "miscounts"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A frame of 24 squares: 16 light, 6 middle, 2 dark.",
+      "a": "two thirds",
+      "no": {
+       "one half": "miscounts",
+       "one third": "miscounts"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A frame has 20 squares. 5 are dark, 5 middle, 10 light.",
+      "a": "light, one half",
+      "no": {
+       "dark, one quarter": "miscounts",
+       "none; all are equal": "miscounts"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Tones from 1 white to 9 black. Boat 2, water 7, sky 5.",
+      "a": "boat against water",
+      "no": {
+       "boat against sky": "miscounts",
+       "sky against water": "miscounts"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "House 4, hill 5, sky 1, on a scale from 1 white to 9 black.",
+      "a": "house and hill",
+      "no": {
+       "hill and sky": "miscounts",
+       "house and sky": "miscounts"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "six-plans-from-one",
+   "can": "six",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "sky, house, field"
+     },
+     {
+      "s": "wall, table, jug"
+     },
+     {
+      "s": "water, boat, far shore"
+     }
+    ]
+   },
+   "materials": "pencil, ruler, paper",
+   "setup": "rule six frames, 6 cm wide and 4 cm high; draw the same three shapes in each with a few lines: {s}",
+   "ask": "write down all six ways to give light, middle and dark to the three shapes, in an order that shows none is missing | fill the frames with flat tones, one minute each; no details | hold the sheet at arm’s length: what do you see first in each frame? write it below | choose the best one for a quiet picture and the best one for an exciting one | give a reason for each with the words light, dark, contrast | check: did you list all six, none twice?",
+   "watch": [
+    {
+     "see": "one way is there twice",
+     "means": "the list had no order",
+     "next": "begin with: first shape light, then the two ways for the rest"
+    },
+    {
+     "see": "middle and dark look alike",
+     "means": "the tones lie too close",
+     "next": "press harder for the dark"
+    },
+    {
+     "see": "you drew windows and leaves",
+     "means": "the frame has turned into a picture",
+     "next": "cover them with the flat tone"
+    },
+    {
+     "see": "no plan pleases you",
+     "means": "the shapes may be the trouble",
+     "next": "move one shape and try two plans again"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade"
+  },
+  {
+   "id": "across-the-room",
+   "can": "far",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "a bird on a branch",
+      "m": "the bird"
+     },
+     {
+      "b": "a person at a bus stop at night",
+      "m": "the person"
+     },
+     {
+      "b": "a mug on a full table",
+      "m": "the mug"
+     }
+    ]
+   },
+   "materials": "pencil, paper, tape, a timer",
+   "setup": "subject: {b}; the main thing is {m}",
+   "ask": "three plans, two minutes each, three tones; make them very different: one mostly light, one mostly dark, one mostly middle | tape them to a wall; go five big steps back | look for one second at each: can you find {m} at once? | alone: look again after ten minutes, or upside down; with a partner: ask what they see first | mend the best plan in one place | draw it four times as wide; keep the order of the tones | test the large drawing from the same wall, now from farther away",
+   "watch": [
+    {
+     "see": "the main thing cannot be found",
+     "means": "its tone is too near the tone behind it",
+     "next": "change the tone behind it"
+    },
+    {
+     "see": "something else is seen first",
+     "means": "it has the stronger contrast",
+     "next": "make it quieter"
+    },
+    {
+     "see": "the large drawing works less well than the plan",
+     "means": "tones slid toward the middle",
+     "next": "compare the two and darken or lighten"
+    },
+    {
+     "see": "all three are mostly middle",
+     "means": "you were careful",
+     "next": "press harder, leave more paper white"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade | tape at a height you reach with both feet on the floor; clear the way behind you before you step back"
+  }
+ ],
+ "left_out": {
+  "studies of gesture, color, place": "compositional-thumbnails-and-quick-studies",
+  "weights and balance": "balance-in-composition",
+  "full tonal drawings": "value-studies-and-tonal-range"
+ },
+ "sources": [
+  "https://conceptartempire.com/thumbnail-sketching/ (opened: a few minutes each, many ideas, few tones)",
+  "own reasoning; ratios by script"
+ ],
+ "lines": {
+  "note": "you have a frame as large as a big stamp, with outlines of a few shapes and three flat grays. what is this remark about?",
+  "note.v": "you mend it by changing a gray",
+  "note.p": "you mend it by moving or resizing a shape",
+  "note.x": "it waits for the large picture or for another kind of study",
+  "note.w1": "both have the same gray",
+  "note.w2": "the grays are too alike",
+  "note.w3": "the strongest contrast lies in the corner",
+  "note.w4": "grays are being given out",
+  "note.w5": "this is the share of one tone",
+  "note.w6": "a stronger contrast is needed",
+  "note.w7": "the gray of the road changes",
+  "note.w8": "light and dark are swapped, the shapes stay",
+  "note.w9": "two darks become one",
+  "note.w10": "the lightest tone is saved for one place",
+  "note.w11": "a line has to move",
+  "note.w12": "it needs another place",
+  "note.w13": "its size is the trouble",
+  "note.w14": "a shape moves",
+  "note.w15": "move one, so that they overlap or stand apart",
+  "note.w16": "the form of the frame changes",
+  "note.w17": "its direction has to change",
+  "note.w18": "the frame should be cut closer",
+  "note.w19": "the size changes",
+  "note.w20": "the spacing can change",
+  "note.w21": "lashes are far too small here",
+  "note.w22": "surface does not show at this size",
+  "note.w23": "there are only grays",
+  "note.w24": "a button would be a dot",
+  "note.w25": "fingers are too small here",
+  "note.w26": "panes are details",
+  "note.w27": "texture belongs in the large picture",
+  "note.w28": "nobody can read them at this size",
+  "note.w29": "the plan has no color",
+  "note.w30": "a head is only a spot here",
+  "plan.i1": "What do you change in the plan?",
+  "plan.i1.why": "A gray lamp stands out from a dark wall.",
+  "plan.i2": "What gives it more order?",
+  "plan.i2.why": "If one tone rules, the others can stand out.",
+  "plan.i3": "What is wrong?",
+  "plan.i3.why": "Make the corner paler, or the dog stand out more.",
+  "plan.i4": "What has it become?",
+  "plan.i4.why": "A plan needs a few flat tones and a few minutes.",
+  "plan.i5": "What was not tried?",
+  "plan.i5.why": "The grays were the same in all six.",
+  "plan.i6": "What decides?",
+  "plan.i6.why": "Try the light one first for this aim, and say why.",
+  "plan.i7": "What do you answer?",
+  "plan.i7.why": "Mostly light with one dark spot can work just as well.",
+  "plan.i8": "What happened to the horse?",
+  "plan.i8.why": "The plan worked through contrast. Keep the order of the tones when you enlarge.",
+  "plan.i9": "What could stop you?",
+  "plan.i9.why": "A broad tip cannot draw small things.",
+  "plan.i10": "How do you get to three?",
+  "plan.i10.why": "Half close your eyes: near tones run together.",
+  "plan.i11": "Is that a mistake?",
+  "plan.i11.why": "Fog and snow can do without dark. The question is whether you can find the main thing.",
+  "plan.i12": "How can the cat be seen without a line?",
+  "plan.i12.why": "You may choose tones for the picture. A plan is no photo.",
+  "plan.i13": "What do you change?",
+  "plan.i13.why": "Tone is fine here. A shape has to move.",
+  "plan.i14": "What is the smallest change that helps?",
+  "plan.i14.why": "Fewer strong contrasts at the edge, more at the well.",
+  "plan.i15": "What do you learn?",
+  "plan.i15.why": "At a glance only the large shape speaks. Change it.",
+  "plan.i16": "What does the turning test?",
+  "plan.i16.why": "Upside down you see tones and shapes, not things.",
+  "plan.i17": "What is the most useful sixth?",
+  "plan.i17.why": "It tests something new.",
+  "plan.i18": "What belongs there instead?",
+  "plan.i18.why": "A tone plan speaks of light and dark.",
+  "plan.i19": "What does that tell you?",
+  "plan.i19.why": "Make the next one very different, for example with light and dark swapped.",
+  "plan.i20": "What must its tone plan have above all?",
+  "plan.i20.why": "In a second you can take in one clear shape.",
+  "plan.i21": "Why is the door lost?",
+  "plan.i21.why": "The dark was saved for the door. Now it is everywhere.",
+  "plan.i22": "Where do people look first?",
+  "plan.i22.why": "The only dark spot has the strongest contrast.",
+  "plan.i23": "What is it good for?",
+  "plan.i23.why": "Two tones force a clear choice: which shapes join the dark?",
+  "plan.i24": "How many different plans are there?",
+  "plan.i24.why": "Three choices for the sky, two for the house, one for the field: 3 × 2 × 1 = 6.",
+  "plan.i25": "How many plans can you make?",
+  "plan.i25.why": "Three choices for the wall, then two for the chair: 3 × 2 = 6.",
+  "plan.i26": "How many plans remain?",
+  "plan.i26.why": "There are 2 × 2 × 2 = 8 plans. Take away all black and all white.",
+  "plan.i27": "Which share is light?",
+  "plan.i27.why": "16 of 24 is two thirds.",
+  "plan.i28": "Which tone rules, and with what share?",
+  "plan.i28.why": "10 of 20 is a half.",
+  "plan.i29": "Where is the strongest contrast?",
+  "plan.i29.why": "The differences are 5, 3 and 2.",
+  "plan.i30": "Which two shapes are hardest to tell apart?",
+  "plan.i30.why": "They differ by only 1."
+ }
+}

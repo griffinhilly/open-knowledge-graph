@@ -1,0 +1,806 @@
+{
+ "topic": "essay-organization",
+ "learner": "self",
+ "understand": {
+  "parts": "introduction: brings the reader to the question and gives the claim; body: one point in each part, with its support; conclusion: what follows now that it is shown",
+  "order": "the body has an order for a reason: problem before solution, earlier before later, the known before the new, the strongest point last or first",
+  "test": "reverse outline: write the point of each paragraph in one line and read only these lines",
+  "fail": "what the outline can show: two paragraphs with one point; a point that does not serve the claim; a step that needs a later one; a claim that is never supported",
+  "end": "teachers differ on the end: in a long text a short look back helps; in all texts the end should say what follows; new evidence belongs in the body",
+  "customs": "five paragraphs are one school form, not a law"
+ },
+ "can": {
+  "part": {
+   "claim": "explain",
+   "does": "says in which part of an essay a sentence does its work"
+  },
+  "outline": {
+   "claim": "transfer",
+   "does": "finds the fault in an outline, or finds none"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "orders the same points in two ways and gives the reason"
+  },
+  "reverse": {
+   "claim": "explain",
+   "does": "writes the outline of a finished text and judges its order"
+  }
+ },
+ "errors": {
+  "intro-as-body": {
+   "looks": "takes an opening for a point of the body",
+   "suggests": "it holds a fact",
+   "next": "does it lead to the question, or does it support an answer?"
+  },
+  "intro-as-end": {
+   "looks": "takes an opening for an ending",
+   "suggests": "both speak of the whole",
+   "next": "has the reader seen any support yet?"
+  },
+  "body-as-intro": {
+   "looks": "takes a point for an opening",
+   "suggests": "it could catch the reader",
+   "next": "does it carry support for a claim given before?"
+  },
+  "body-as-end": {
+   "looks": "takes a point for an ending",
+   "suggests": "it sounds sure",
+   "next": "does it add new support?"
+  },
+  "end-as-intro": {
+   "looks": "takes an ending for an opening",
+   "suggests": "both speak of the whole",
+   "next": "does it look back on something shown?"
+  },
+  "end-as-body": {
+   "looks": "takes an ending for a point",
+   "suggests": "it holds a thought",
+   "next": "is there new support, or does it say what follows?"
+  },
+  "sees-another-fault": {
+   "looks": "names a fault that the outline does not have",
+   "suggests": "may have read only one line",
+   "next": "compare the lines two by two"
+  },
+  "finds-a-fault-in-order": {
+   "looks": "finds a fault in a sound outline",
+   "suggests": "expects one in each",
+   "next": "say after each line: and this supports the claim, because …"
+  },
+  "overlooks-the-fault": {
+   "looks": "calls a faulty outline sound",
+   "suggests": "each line is fine alone",
+   "next": "read the claim before each line"
+  }
+ },
+ "tasks": [
+  {
+   "id": "front-middle-or-end",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "part",
+    "groups": {
+     "i": "Introduction: it leads to the question or gives the plan",
+     "b": "Body: it gives one point or its support",
+     "c": "Conclusion: it looks back and says what follows"
+    },
+    "items": [
+     {
+      "t": "Every morning, four hundred people cross a bridge that was closed in 1998. This essay asks why.",
+      "g": "i",
+      "w": "i1",
+      "e": {
+       "b": "intro-as-body",
+       "c": "intro-as-end"
+      }
+     },
+     {
+      "t": "A second reason is the cost: a new pump is cheaper than three more years of repairs.",
+      "g": "b",
+      "w": "b1",
+      "e": {
+       "i": "body-as-intro",
+       "c": "body-as-end"
+      }
+     },
+     {
+      "t": "Seen together, the three maps show that a map is always an answer to somebody’s question.",
+      "g": "c",
+      "w": "c1",
+      "e": {
+       "i": "end-as-intro",
+       "b": "end-as-body"
+      }
+     },
+     {
+      "t": "Should a town keep a cinema that loses money? I will argue that it should, for two reasons.",
+      "g": "i",
+      "w": "i2",
+      "e": {
+       "b": "intro-as-body",
+       "c": "intro-as-end"
+      }
+     },
+     {
+      "t": "In the winter of 2019, for example, the bridge was icy on forty-one days.",
+      "g": "b",
+      "w": "b2",
+      "e": {
+       "i": "body-as-intro",
+       "c": "body-as-end"
+      }
+     },
+     {
+      "t": "If all this is right, the town should stop asking what the cinema costs and ask what it holds together.",
+      "g": "c",
+      "w": "c2",
+      "e": {
+       "i": "end-as-intro",
+       "b": "end-as-body"
+      }
+     },
+     {
+      "t": "Before we can judge the new timetable, we need to know what the old one was like.",
+      "g": "i",
+      "w": "i3",
+      "e": {
+       "b": "intro-as-body",
+       "c": "intro-as-end"
+      }
+     },
+     {
+      "t": "Not everybody agrees. The bus company says that nobody uses the last bus, but its own count shows thirty riders.",
+      "g": "b",
+      "w": "b3",
+      "e": {
+       "i": "body-as-intro",
+       "c": "body-as-end"
+      }
+     },
+     {
+      "t": "So the slower way is the better one, and pools might begin by changing the first two lessons.",
+      "g": "c",
+      "w": "c3",
+      "e": {
+       "i": "end-as-intro",
+       "b": "end-as-body"
+      }
+     },
+     {
+      "t": "Most of us think of deserts as empty. The following pages describe who lives there.",
+      "g": "i",
+      "w": "i4",
+      "e": {
+       "b": "intro-as-body",
+       "c": "intro-as-end"
+      }
+     },
+     {
+      "t": "The first map, drawn by sailors, shows the harbor larger than the mountains.",
+      "g": "b",
+      "w": "b4",
+      "e": {
+       "i": "body-as-intro",
+       "c": "body-as-end"
+      }
+     },
+     {
+      "t": "We have seen why the bridge is still in use. What remains open is who will repair it.",
+      "g": "c",
+      "w": "c4",
+      "e": {
+       "i": "end-as-intro",
+       "b": "end-as-body"
+      }
+     },
+     {
+      "t": "This essay compares two ways of teaching swimming and defends the slower one.",
+      "g": "i",
+      "w": "i5",
+      "e": {
+       "b": "intro-as-body",
+       "c": "intro-as-end"
+      }
+     },
+     {
+      "t": "This matters for the question because tired swimmers make more mistakes.",
+      "g": "b",
+      "w": "b5",
+      "e": {
+       "i": "body-as-intro",
+       "c": "body-as-end"
+      }
+     },
+     {
+      "t": "After all these reasons, one thing is clear: the oak can stay only if the road moves.",
+      "g": "c",
+      "w": "c5",
+      "e": {
+       "i": "end-as-intro",
+       "b": "end-as-body"
+      }
+     },
+     {
+      "t": "What makes a map honest? To answer this, I will look at three maps of one island.",
+      "g": "i",
+      "w": "i6",
+      "e": {
+       "b": "intro-as-body",
+       "c": "intro-as-end"
+      }
+     },
+     {
+      "t": "Another case comes from Peru, where farmers planted three kinds of potato in each field.",
+      "g": "b",
+      "w": "b6",
+      "e": {
+       "i": "body-as-intro",
+       "c": "body-as-end"
+      }
+     },
+     {
+      "t": "The street, then, has no name because nobody ever agreed on one, and perhaps that says something about towns.",
+      "g": "c",
+      "w": "c6",
+      "e": {
+       "i": "end-as-intro",
+       "b": "end-as-body"
+      }
+     },
+     {
+      "t": "My street has no name. In what follows I explain how that came about.",
+      "g": "i",
+      "w": "i7",
+      "e": {
+       "b": "intro-as-body",
+       "c": "intro-as-end"
+      }
+     },
+     {
+      "t": "Compare the two rooms: in the one with plants, the air was cooler by two degrees.",
+      "g": "b",
+      "w": "b7",
+      "e": {
+       "i": "body-as-intro",
+       "c": "body-as-end"
+      }
+     },
+     {
+      "t": "None of this proves that short breaks help everywhere, but it is reason enough to try them here.",
+      "g": "c",
+      "w": "c7",
+      "e": {
+       "i": "end-as-intro",
+       "b": "end-as-body"
+      }
+     },
+     {
+      "t": "Few people have heard of the seed bank in our town; this essay argues that it deserves a better roof.",
+      "g": "i",
+      "w": "i8",
+      "e": {
+       "b": "intro-as-body",
+       "c": "intro-as-end"
+      }
+     },
+     {
+      "t": "Besides the noise, there is the light: the lamps burn until two in the morning.",
+      "g": "b",
+      "w": "b8",
+      "e": {
+       "i": "body-as-intro",
+       "c": "body-as-end"
+      }
+     },
+     {
+      "t": "What the desert teaches, in the end, is that “empty” is a word for places we have not looked at.",
+      "g": "c",
+      "w": "c8",
+      "e": {
+       "i": "end-as-intro",
+       "b": "end-as-body"
+      }
+     },
+     {
+      "t": "People have quarreled over the old oak for years. Which side has the better reasons? Let us see.",
+      "g": "i",
+      "w": "i9",
+      "e": {
+       "b": "intro-as-body",
+       "c": "intro-as-end"
+      }
+     },
+     {
+      "t": "The council’s own report gives a third reason: the old pipes leak.",
+      "g": "b",
+      "w": "b9",
+      "e": {
+       "i": "body-as-intro",
+       "c": "body-as-end"
+      }
+     },
+     {
+      "t": "With these three points in mind, the roof of the seed bank looks less like a cost and more like a duty.",
+      "g": "c",
+      "w": "c9",
+      "e": {
+       "i": "end-as-intro",
+       "b": "end-as-body"
+      }
+     },
+     {
+      "t": "I want to show that a short break helps a class more than a long one. First, a word on what I mean by “help.”",
+      "g": "i",
+      "w": "i10",
+      "e": {
+       "b": "intro-as-body",
+       "c": "intro-as-end"
+      }
+     },
+     {
+      "t": "One could object that a cinema is a luxury. Yet the hall also serves as a shelter in storms.",
+      "g": "b",
+      "w": "b10",
+      "e": {
+       "i": "body-as-intro",
+       "c": "body-as-end"
+      }
+     },
+     {
+      "t": "Both sides, as shown above, want the same thing; the next step is to let them say so in one room.",
+      "g": "c",
+      "w": "c10",
+      "e": {
+       "i": "end-as-intro",
+       "b": "end-as-body"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-only-the-outline",
+   "can": "outline",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "outline",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Claim: The library should open on Sundays. 1 Many people work all week. 2 Workers have no time on weekdays. 3 The building is heated anyway.",
+      "a": "Two paragraphs make the same point.",
+      "no": {
+       "One point does not serve the claim.": "sees-another-fault",
+       "None: each does its own work.": "overlooks-the-fault"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Claim: We should replace the old pump. 1 A new pump costs 300 dollars. 2 The money could come from the fair. 3 The old pump has failed nine times.",
+      "a": "The solution comes before the problem.",
+      "no": {
+       "One point does not serve the claim.": "sees-another-fault",
+       "Two paragraphs make the same point.": "sees-another-fault"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Claim: The river path needs lamps. 1 People fell there last winter. 2 Lamps cost little. 3 The river is rich in fish.",
+      "a": "One point does not serve the claim.",
+      "no": {
+       "The solution comes before the problem.": "sees-another-fault",
+       "Two paragraphs make the same point.": "sees-another-fault"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Claim: The old mill is worth saving. 1 It is the last one in the valley. 2 The roof can be mended at low cost. 3 A school would use the rooms.",
+      "a": "None: each does its own work.",
+      "no": {
+       "Two paragraphs make the same point.": "finds-a-fault-in-order",
+       "One point does not serve the claim.": "finds-a-fault-in-order"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Claim: Homework should be shorter and start later in the evening. 1 Long homework tires pupils. 2 Tired pupils learn less. 3 So shorter homework would help.",
+      "a": "Part of the claim is never supported.",
+      "no": {
+       "Two paragraphs make the same point.": "sees-another-fault",
+       "The solution comes before the problem.": "sees-another-fault"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Claim: The bakery changed our street. 1 In 2015 the first guests came by train. 2 In 2009 the shop stood empty. 3 In 2012 a baker moved in.",
+      "a": "The order of time is broken for no reason.",
+      "no": {
+       "One point does not serve the claim.": "sees-another-fault",
+       "Part of the claim is never supported.": "sees-another-fault"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Claim: Bees need more wild corners. 1 Bees feed on wild flowers. 2 Mown lawns have few. 3 One uncut strip in each yard would help.",
+      "a": "None: each does its own work.",
+      "no": {
+       "The solution comes before the problem.": "finds-a-fault-in-order",
+       "Two paragraphs make the same point.": "finds-a-fault-in-order"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Claim: The night bus should stay. 1 Nurses use it after late shifts. 2 Cooks use it after closing. 3 My uncle collects bus tickets.",
+      "a": "One point does not serve the claim.",
+      "no": {
+       "The solution comes before the problem.": "sees-another-fault",
+       "None: each does its own work.": "overlooks-the-fault"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Claim: The market should move to the square. 1 The square has shade. 2 It has water taps. 3 Under the trees it stays cool.",
+      "a": "Two paragraphs make the same point.",
+      "no": {
+       "Part of the claim is never supported.": "sees-another-fault",
+       "None: each does its own work.": "overlooks-the-fault"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Claim: Our choir should sing in the station. 1 We could begin on Friday at six. 2 A guard has agreed. 3 Hardly anyone hears us in the cellar.",
+      "a": "The solution comes before the problem.",
+      "no": {
+       "One point does not serve the claim.": "sees-another-fault",
+       "None: each does its own work.": "overlooks-the-fault"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Claim: Cats and owls hunt in different ways. 1 Cats wait and jump. 2 Cats use their ears. 3 Cats hunt alone.",
+      "a": "Part of the claim is never supported.",
+      "no": {
+       "The order of time is broken for no reason.": "sees-another-fault",
+       "None: each does its own work.": "overlooks-the-fault"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Claim: The new road harmed the village shop. 1 Drivers used to stop there. 2 The road now leads round the village. 3 Sales fell by half in a year.",
+      "a": "None: each does its own work.",
+      "no": {
+       "The order of time is broken for no reason.": "finds-a-fault-in-order",
+       "One point does not serve the claim.": "finds-a-fault-in-order"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Claim: Grandpa’s stove was the center of the house. 1 We dried our boots on it. 2 He told stories beside it. 3 Stoves are made of iron.",
+      "a": "One point does not serve the claim.",
+      "no": {
+       "Two paragraphs make the same point.": "sees-another-fault",
+       "The order of time is broken for no reason.": "sees-another-fault"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Claim: The harbor grew in three steps. 1 Then steamships needed deeper water. 2 At first there was one wooden pier. 3 Last came the cranes.",
+      "a": "The order of time is broken for no reason.",
+      "no": {
+       "Two paragraphs make the same point.": "sees-another-fault",
+       "None: each does its own work.": "overlooks-the-fault"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Claim: School lunches should be cheaper and warmer. 1 Many pupils skip lunch because of the price. 2 A cheaper lunch is possible: here is the sum. 3 The summer fair could pay the rest.",
+      "a": "Part of the claim is never supported.",
+      "no": {
+       "The solution comes before the problem.": "sees-another-fault",
+       "Two paragraphs make the same point.": "sees-another-fault"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Claim: Learning an instrument takes patience. 1 The first sounds are ugly. 2 At the start it sounds bad. 3 Progress comes in jumps, with long waits.",
+      "a": "Two paragraphs make the same point.",
+      "no": {
+       "One point does not serve the claim.": "sees-another-fault",
+       "The solution comes before the problem.": "sees-another-fault"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Claim: The playground needs a fence. 1 It lies beside a busy road. 2 Balls and small children end up on it. 3 A fence would cost less than the new swings.",
+      "a": "None: each does its own work.",
+      "no": {
+       "One point does not serve the claim.": "finds-a-fault-in-order",
+       "Two paragraphs make the same point.": "finds-a-fault-in-order"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Claim: The island’s ferry should run in winter. 1 It could leave at eight and at four. 2 The old captain would come back. 3 In winter the islanders cannot reach a doctor.",
+      "a": "The solution comes before the problem.",
+      "no": {
+       "Part of the claim is never supported.": "sees-another-fault",
+       "None: each does its own work.": "overlooks-the-fault"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Claim: Chess and football train the same skills. 1 In both, you plan ahead. 2 In both, you read the other side. 3 Football was first played on grass.",
+      "a": "One point does not serve the claim.",
+      "no": {
+       "Two paragraphs make the same point.": "sees-another-fault",
+       "None: each does its own work.": "overlooks-the-fault"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Claim: My grandmother’s letters changed over the years. 1 In the 1990s she wrote of the garden. 2 In the 1960s she wrote of work. 3 In the 1970s she wrote of us.",
+      "a": "The order of time is broken for no reason.",
+      "no": {
+       "One point does not serve the claim.": "sees-another-fault",
+       "Two paragraphs make the same point.": "sees-another-fault"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Claim: A small theater can live without a star. 1 Its plays are about the town. 2 Tickets are cheap. 3 The audience knows the actors from the market.",
+      "a": "None: each does its own work.",
+      "no": {
+       "Part of the claim is never supported.": "finds-a-fault-in-order",
+       "The solution comes before the problem.": "finds-a-fault-in-order"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Claim: Our class should grow beans and sell them. 1 Beans grow fast. 2 They need little room. 3 We have pots and soil.",
+      "a": "Part of the claim is never supported.",
+      "no": {
+       "Two paragraphs make the same point.": "sees-another-fault",
+       "One point does not serve the claim.": "sees-another-fault"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Claim: The clock tower should be lit at night. 1 It guides people home. 2 Visitors take photos of it. 3 Those who come home late find their way by it.",
+      "a": "Two paragraphs make the same point.",
+      "no": {
+       "The order of time is broken for no reason.": "sees-another-fault",
+       "None: each does its own work.": "overlooks-the-fault"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Claim: The flood taught our town to plan. 1 Before it, houses stood close to the water. 2 In 2003 the river took six of them. 3 Since then, nobody may build there.",
+      "a": "None: each does its own work.",
+      "no": {
+       "The order of time is broken for no reason.": "finds-a-fault-in-order",
+       "Two paragraphs make the same point.": "finds-a-fault-in-order"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-pile-two-orders",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "The town should keep its night bus.",
+      "p": "nurses need it; it costs 20,000 a year; without it people drive tired; a neighboring town dropped it and brought it back",
+      "r": "a council that worries about money; people who never ride it"
+     },
+     {
+      "c": "The old cinema is worth saving.",
+      "p": "the roof leaks; it is the only hall in town; my grandparents met there; a club would run it for free",
+      "r": "the owner of the house; pupils who have never been inside"
+     },
+     {
+      "c": "Our school should start later.",
+      "p": "buses would have to change; many pupils are tired at eight; parents leave for work at seven; one school nearby has tried it",
+      "r": "parents; the bus company"
+     },
+     {
+      "c": "The park needs a pond.",
+      "p": "it was once a marsh; the lawn is wet anyway; ponds draw frogs and birds; small children need a safe edge",
+      "r": "neighbors with small children; a nature club"
+     }
+    ]
+   },
+   "materials": "slips of paper, pencil",
+   "setup": "a claim, invented: {c} points: {p}",
+   "ask": "write each point on a slip | choose a reader: {r} | lay the slips in the best order for this reader; which question will they ask first? | now for the other reader: what moves? | write a first and a last sentence for one of the two orders | defend your order in two sentences: “This comes before that, because …”",
+   "watch": [
+    {
+     "see": "both orders are the same",
+     "means": "maybe you have your own order in mind, not the reader’s",
+     "next": "write down the first worry of each reader"
+    },
+    {
+     "see": "a slip fits nowhere",
+     "means": "it may not serve the claim",
+     "next": "leave it out or change the claim"
+    },
+    {
+     "see": "your last sentence repeats the claim",
+     "means": "a look back is fine",
+     "next": "add what should happen next, or what stays open"
+    },
+    {
+     "see": "you put the hardest objection last",
+     "means": "then the reader leaves with it",
+     "next": "answer it in the middle, or answer it at the end fully"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "reverse-outline",
+   "can": "reverse",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "an essay or a report that you wrote for school"
+     },
+     {
+      "t": "an opinion piece from a newspaper"
+     },
+     {
+      "t": "a chapter or page from a schoolbook"
+     },
+     {
+      "t": "an encyclopedia article about an animal"
+     }
+    ]
+   },
+   "materials": "the text, paper, pencil",
+   "setup": "take {t}",
+   "ask": "write one line for each paragraph: what does it say or do? | cover the text; read only your lines | where do you stumble? mark: said twice, beside the point, out of order, promised and never done | name the plan of the order: time, problem and solution, part by part, from known to new, or something else | move or drop one line; what becomes better, what worse? | if it is your own text, mend one place now",
+   "watch": [
+    {
+     "see": "your lines name subjects: “the river”",
+     "means": "a subject is not yet a point",
+     "next": "write what the paragraph says about the river"
+    },
+    {
+     "see": "a paragraph needs two lines",
+     "means": "it may do two jobs",
+     "next": "see whether it should be split"
+    },
+    {
+     "see": "you find no fault",
+     "means": "good; then name what holds the order together",
+     "next": "try it with two paragraphs swapped"
+    },
+    {
+     "see": "there is no claim in the text",
+     "means": "an encyclopedia informs and has a subject, not a claim",
+     "next": "ask which question each paragraph answers"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the claim itself": "thesis-statement-development",
+  "one paragraph from inside": "topic-sentences-and-unity",
+  "where to break paragraphs": "paragraphing-strategy",
+  "which opening is best": "taste; not scored"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/common_writing_assignments/argument_papers/conclusions.html",
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/paragraphs_and_paragraphing/index.html"
+ ],
+ "lines": {
+  "part": "Sentences from essays on different subjects. In which part does each most likely stand?",
+  "part.i": "it opens a question or names a claim that is still to be shown",
+  "part.b": "it brings a reason, a case or a number for the claim",
+  "part.c": "it takes the support as given and draws something from it",
+  "part.i1": "it opens a question",
+  "part.b1": "one reason with its support",
+  "part.c1": "it draws one thought from all three",
+  "part.i2": "it names a claim and a plan",
+  "part.b2": "a case with a number",
+  "part.c2": "it takes the support as given and goes one step on",
+  "part.i3": "it prepares the reader for what comes",
+  "part.b3": "an objection and an answer to it",
+  "part.c3": "result and a next step",
+  "part.i4": "it says what will follow",
+  "part.b4": "the first of several cases",
+  "part.c4": "a look back, and what is left",
+  "part.i5": "it names the claim before any support",
+  "part.b5": "it ties support to the claim",
+  "part.c5": "it draws a result from the reasons",
+  "part.i6": "question and plan",
+  "part.b6": "one more case",
+  "part.c6": "“then” gives the answer to the first question",
+  "part.i7": "it says what will follow",
+  "part.b7": "support through a comparison",
+  "part.c7": "it says how far the result reaches",
+  "part.i8": "it introduces the subject and the claim",
+  "part.b8": "one more point is added",
+  "part.c8": "it draws a thought from the whole",
+  "part.i9": "it opens the question",
+  "part.b9": "one reason from a source",
+  "part.c9": "it looks back on the points",
+  "part.i10": "the claim, and a word that must be made clear at the start",
+  "part.b10": "an objection and an answer",
+  "part.c10": "a look back and a next step",
+  "outline.i1": "Claim and outline, one line for each paragraph. What is the main fault?",
+  "outline.i1.why": "1 and 2 say the same in other words",
+  "outline.i2": "Claim and outline, one line for each paragraph. What is the main fault?",
+  "outline.i2.why": "a reader first wants to know what is wrong with the old pump",
+  "outline.i3": "Claim and outline, one line for each paragraph. What is the main fault?",
+  "outline.i3.why": "the fish are true and beside the point",
+  "outline.i4": "Claim and outline, one line for each paragraph. What is the main fault?",
+  "outline.i4.why": "why it matters, that it can be done, what for",
+  "outline.i5": "Claim and outline, one line for each paragraph. What is the main fault?",
+  "outline.i5.why": "nothing is said on starting later",
+  "outline.i6": "Claim and outline, one line for each paragraph. What is the main fault?",
+  "outline.i6.why": "a change over time is easiest to follow in its order",
+  "outline.i7": "Claim and outline, one line for each paragraph. What is the main fault?",
+  "outline.i7.why": "what they need, what is missing, what would help",
+  "outline.i8": "Claim and outline, one line for each paragraph. What is the main fault?",
+  "outline.i8.why": "the uncle’s collection gives no reason for the bus",
+  "outline.i9": "Claim and outline, one line for each paragraph. What is the main fault?",
+  "outline.i9.why": "shade and cool under trees are one point",
+  "outline.i10": "Claim and outline, one line for each paragraph. What is the main fault?",
+  "outline.i10.why": "the reason for the move stands last",
+  "outline.i11": "Claim and outline, one line for each paragraph. What is the main fault?",
+  "outline.i11.why": "the owls are missing, so nothing is compared",
+  "outline.i12": "Claim and outline, one line for each paragraph. What is the main fault?",
+  "outline.i12.why": "before, the change, the effect",
+  "outline.i13": "Claim and outline, one line for each paragraph. What is the main fault?",
+  "outline.i13.why": "iron says nothing about the center of the house",
+  "outline.i14": "Claim and outline, one line for each paragraph. What is the main fault?",
+  "outline.i14.why": "the first step stands second",
+  "outline.i15": "Claim and outline, one line for each paragraph. What is the main fault?",
+  "outline.i15.why": "nothing is said about “warmer”",
+  "outline.i16": "Claim and outline, one line for each paragraph. What is the main fault?",
+  "outline.i16.why": "1 and 2 are one point",
+  "outline.i17": "Claim and outline, one line for each paragraph. What is the main fault?",
+  "outline.i17.why": "the danger, how it shows, what can be paid",
+  "outline.i18": "Claim and outline, one line for each paragraph. What is the main fault?",
+  "outline.i18.why": "the need stands last, after the details of the plan",
+  "outline.i19": "Claim and outline, one line for each paragraph. What is the main fault?",
+  "outline.i19.why": "the grass has nothing to do with skills",
+  "outline.i20": "Claim and outline, one line for each paragraph. What is the main fault?",
+  "outline.i20.why": "a change over the years reads best from early to late",
+  "outline.i21": "Claim and outline, one line for each paragraph. What is the main fault?",
+  "outline.i21.why": "three separate reasons why people come",
+  "outline.i22": "Claim and outline, one line for each paragraph. What is the main fault?",
+  "outline.i22.why": "nothing is said about selling",
+  "outline.i23": "Claim and outline, one line for each paragraph. What is the main fault?",
+  "outline.i23.why": "1 and 3 are one point",
+  "outline.i24": "Claim and outline, one line for each paragraph. What is the main fault?",
+  "outline.i24.why": "before, the event, what changed"
+ }
+}

@@ -1,0 +1,270 @@
+{
+ "title": "Reading a pay stub",
+ "intro": "You are learning how the pay before anything is taken off turns into the money that arrives. You check a stub line by line.",
+ "errors": {
+  "whichpartofthe-as-e": {
+   "means": "You may have taken something else for pay.",
+   "next": "Does the pay of this period grow with it?"
+  },
+  "whichpartofthe-as-l": {
+   "means": "You may think that all that is taken off is tax.",
+   "next": "Did somebody have to sign up for it?"
+  },
+  "whichpartofthe-as-c": {
+   "means": "You may have taken a line set by law or a court for a chosen one.",
+   "next": "Could the worker say no to it?"
+  },
+  "whichpartofthe-as-i": {
+   "means": "You may have missed that this changes the pay of this period.",
+   "next": "Is something added or taken off now?"
+  },
+  "gives-the-gross": {
+   "means": "You may have given the gross pay.",
+   "next": "What arrives after all lines are taken off?"
+  },
+  "forgets-a-line": {
+   "means": "You may have left out one line.",
+   "next": "Tick each line as you use it."
+  },
+  "decimal-point-off": {
+   "means": "You may have moved the decimal point one place.",
+   "next": "Find 10% first and compare."
+  },
+  "takes-the-other-rate": {
+   "means": "You may have taken the number of the other line.",
+   "next": "Which line is asked for?"
+  },
+  "one-period": {
+   "means": "You may have given one pay period only.",
+   "next": "How many periods since January?"
+  },
+  "one-period-off": {
+   "means": "You may have counted one period too many or too few.",
+   "next": "The period on the stub counts, too."
+  },
+  "takes-a-line-twice": {
+   "means": "You may have taken one line off twice.",
+   "next": "Tick each line as you use it."
+  },
+  "all-year": {
+   "means": "You may have counted a whole year.",
+   "next": "Count from January 1 up to this stub."
+  },
+  "gives-what-is-taken": {
+   "means": "You may have given what is taken off.",
+   "next": "Take this sum away from the gross pay."
+  },
+  "takes-both-rates": {
+   "means": "You may have taken both together.",
+   "next": "Which one is asked for?"
+  },
+  "not-my-job": {
+   "means": "You may think that a stub is always right.",
+   "next": "Who would notice a missing hour?"
+  },
+  "estimate-is-final": {
+   "means": "You may take the tax on the stub for the final tax.",
+   "next": "What settles it in spring?"
+  },
+  "net-is-promised": {
+   "means": "You may take the pay in the contract for what arrives.",
+   "next": "Which lines come between?"
+  },
+  "lost-money": {
+   "means": "You may think that all that is taken off is lost.",
+   "next": "What is it for, and for whom?"
+  },
+  "all-by-law": {
+   "means": "You may take a chosen line for one set by law.",
+   "next": "Who said yes to it?"
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again. What follows from it?"
+  }
+ },
+ "tasks": {
+  "which-part-of-the-stub": {
+   "title": "What is this line?",
+   "about": "This checks that you can tell pay, lines taken off and information apart."
+  },
+  "read-the-stub": {
+   "title": "Read the stub",
+   "about": "This checks that you can work out net pay, a percent line and the year so far."
+  },
+  "find-the-slip-on-the-stub": {
+   "title": "Find the slip",
+   "about": "This checks that you can see what is wrong or overlooked on a stub."
+  },
+  "write-and-check-a-stub": {
+   "title": "Write and check a stub",
+   "materials": "Paper, a pencil and a calculator.",
+   "setup": "An invented worker in the US:\n{p}",
+   "say": "1. Draw boxes: earned, by law, by choice, only information.\n2. Work out the gross pay.\n3. Add Social Security at 6.2% and Medicare at 1.45%.\n4. Take the income tax as {x}.\n5. Work out the net pay.\n6. Copy the stub with one slip in it.\n7. A day later, find it.\n8. Now this happens:\n{e}\nWhich lines change?",
+   "watch": [
+    {
+     "see": "If Medicare is larger than Social Security:",
+     "means": "The rates may be swapped.",
+     "next": "1.45% is the smaller one."
+    },
+    {
+     "see": "If the net pay is larger than the gross pay:",
+     "means": "Something was added that comes off.",
+     "next": "Go through the signs."
+    },
+    {
+     "see": "If your planted slip cannot be found:",
+     "means": "Then nobody at work would find it either.",
+     "next": "Write which note of your own would show it."
+    },
+    {
+     "see": "If you changed the income tax yourself:",
+     "means": "It depends on much that is not told here.",
+     "next": "Take the number that is given."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home. A real pay stub shows private numbers; it stays with the person it belongs to.",
+   "values": {
+    "Jo, 30 hours at 16 dollars, no insurance": "Jo, 30 hours at 16 dollars, no insurance.",
+    "22 dollars": "22 dollars.",
+    "Jo works 4 hours more": "Jo works 4 hours more.",
+    "Amal, 40 hours at 21 dollars, insurance 35 dollars": "Amal, 40 hours at 21 dollars, insurance 35 dollars.",
+    "63 dollars": "63 dollars.",
+    "Amal gives 10 dollars a period to a food bank": "Amal gives 10 dollars a period to a food bank.",
+    "Finn, 24 hours at 15 dollars, savings club 12 dollars": "Finn, 24 hours at 15 dollars, savings club 12 dollars.",
+    "11 dollars": "11 dollars.",
+    "Finn leaves the savings club": "Finn leaves the savings club.",
+    "Rosa, 38 hours at 25 dollars, retirement plan 40 dollars": "Rosa, 38 hours at 25 dollars, retirement plan 40 dollars.",
+    "70 dollars": "70 dollars.",
+    "Rosa gets a bonus of 100 dollars": "Rosa gets a bonus of 100 dollars."
+   }
+  }
+ },
+ "lines": {
+  "whichpartofthe": "A line on an invented US pay stub. What is it? Tap one. Then tap the check mark.",
+  "whichpartofthe.e": "This is money for work or time, before anything is taken off.",
+  "whichpartofthe.l": "A law or a court asks for it, not the worker.",
+  "whichpartofthe.c": "The worker signed up for it.",
+  "whichpartofthe.i": "It changes nothing in the pay of this period.",
+  "readthestub.i1": "How much arrives? Tap one. Then tap the check mark.",
+  "readthestub.i1.why": "25 times 13 is 325. The three lines add up to 51. 325 less 51 is 274.",
+  "readthestub.i2": "How many dollars are on that line? Tap one. Then tap the check mark.",
+  "readthestub.i2.why": "1.45% of 1,900 is 27.55.",
+  "readthestub.i3": "What stands under year to date? Tap one. Then tap the check mark.",
+  "readthestub.i3.why": "10 times 450 is 4,500.",
+  "readthestub.i4": "What is the net pay? Tap one. Then tap the check mark.",
+  "readthestub.i4.why": "29 times 27 is 783. The three lines add up to 141. 783 less 141 is 642.",
+  "readthestub.i5": "What amount should stand there? Tap one. Then tap the check mark.",
+  "readthestub.i5.why": "6.2% of 1,050 is 65.10.",
+  "readthestub.i6": "What is the gross pay for the year so far? Tap one. Then tap the check mark.",
+  "readthestub.i6.why": "19 times 900 is 17,100.",
+  "readthestub.i7": "What is left for Farah? Tap one. Then tap the check mark.",
+  "readthestub.i7.why": "37 times 13 is 481. The three lines add up to 81. 481 less 81 is 400.",
+  "readthestub.i8": "Which amount is right? Tap one. Then tap the check mark.",
+  "readthestub.i8.why": "1.45% of 1,700 is 24.65.",
+  "readthestub.i9": "How much gross pay is that since January 1? Tap one. Then tap the check mark.",
+  "readthestub.i9.why": "17 times 400 is 6,800.",
+  "readthestub.i10": "How much arrives? Tap one. Then tap the check mark.",
+  "readthestub.i10.why": "24 times 13 is 312. The three lines add up to 61. 312 less 61 is 251.",
+  "readthestub.i11": "How many dollars are on that line? Tap one. Then tap the check mark.",
+  "readthestub.i11.why": "6.2% of 1,950 is 120.90.",
+  "readthestub.i12": "What stands under year to date? Tap one. Then tap the check mark.",
+  "readthestub.i12.why": "14 times 400 is 5,600.",
+  "readthestub.i13": "What is the net pay? Tap one. Then tap the check mark.",
+  "readthestub.i13.why": "16 times 16 is 256. The three lines add up to 62. 256 less 62 is 194.",
+  "readthestub.i14": "What amount should stand there? Tap one. Then tap the check mark.",
+  "readthestub.i14.why": "1.45% of 950 is 13.78.",
+  "readthestub.i15": "What is the gross pay for the year so far? Tap one. Then tap the check mark.",
+  "readthestub.i15.why": "10 times 1,400 is 14,000.",
+  "readthestub.i16": "What is left for Diego? Tap one. Then tap the check mark.",
+  "readthestub.i16.why": "25 times 19 is 475. The three lines add up to 55. 475 less 55 is 420.",
+  "readthestub.i17": "Which amount is right? Tap one. Then tap the check mark.",
+  "readthestub.i17.why": "1.45% of 450 is 6.53.",
+  "readthestub.i18": "How much gross pay is that since January 1? Tap one. Then tap the check mark.",
+  "readthestub.i18.why": "4 times 800 is 3,200.",
+  "readthestub.i19": "How much arrives? Tap one. Then tap the check mark.",
+  "readthestub.i19.why": "22 times 26 is 572. The three lines add up to 60. 572 less 60 is 512.",
+  "readthestub.i20": "How many dollars are on that line? Tap one. Then tap the check mark.",
+  "readthestub.i20.why": "1.45% of 950 is 13.78.",
+  "readthestub.i21": "What stands under year to date? Tap one. Then tap the check mark.",
+  "readthestub.i21.why": "3 times 650 is 1,950.",
+  "readthestub.i22": "What is the net pay? Tap one. Then tap the check mark.",
+  "readthestub.i22.why": "37 times 22 is 814. The three lines add up to 135. 814 less 135 is 679.",
+  "readthestub.i23": "What amount should stand there? Tap one. Then tap the check mark.",
+  "readthestub.i23.why": "6.2% of 1,350 is 83.70.",
+  "readthestub.i24": "What is the gross pay for the year so far? Tap one. Then tap the check mark.",
+  "readthestub.i24.why": "3 times 850 is 2,550.",
+  "readthestub.i25": "What is left for Chloe? Tap one. Then tap the check mark.",
+  "readthestub.i25.why": "11 times 12 is 132. The three lines add up to 27. 132 less 27 is 105.",
+  "readthestub.i26": "Which amount is right? Tap one. Then tap the check mark.",
+  "readthestub.i26.why": "6.2% of 1,300 is 80.60.",
+  "readthestub.i27": "How much gross pay is that since January 1? Tap one. Then tap the check mark.",
+  "readthestub.i27.why": "19 times 1,300 is 24,700.",
+  "readthestub.i28": "How much arrives? Tap one. Then tap the check mark.",
+  "readthestub.i28.why": "36 times 15 is 540. The three lines add up to 82. 540 less 82 is 458.",
+  "readthestub.i29": "How many dollars are on that line? Tap one. Then tap the check mark.",
+  "readthestub.i29.why": "1.45% of 1,450 is 21.03.",
+  "readthestub.i30": "What stands under year to date? Tap one. Then tap the check mark.",
+  "readthestub.i30.why": "9 times 1,050 is 9,450.",
+  "readthestub.i31": "What is the net pay? Tap one. Then tap the check mark.",
+  "readthestub.i31.why": "32 times 21 is 672. The three lines add up to 87. 672 less 87 is 585.",
+  "readthestub.i32": "What amount should stand there? Tap one. Then tap the check mark.",
+  "readthestub.i32.why": "6.2% of 1,800 is 111.60.",
+  "readthestub.i33": "What is the gross pay for the year so far? Tap one. Then tap the check mark.",
+  "readthestub.i33.why": "3 times 1,050 is 3,150.",
+  "readthestub.i34": "What is left for Kira? Tap one. Then tap the check mark.",
+  "readthestub.i34.why": "32 times 15 is 480. The three lines add up to 90. 480 less 90 is 390.",
+  "readthestub.i35": "Which amount is right? Tap one. Then tap the check mark.",
+  "readthestub.i35.why": "1.45% of 250 is 3.63.",
+  "readthestub.i36": "How much gross pay is that since January 1? Tap one. Then tap the check mark.",
+  "readthestub.i36.why": "17 times 1,150 is 19,550.",
+  "findtheslipont.i1": "What should she do first? Tap one. Then tap the check mark.",
+  "findtheslipont.i1.why": "A short record of one's own hours makes the question easy.",
+  "findtheslipont.i2": "What comes between? Tap one. Then tap the check mark.",
+  "findtheslipont.i2.why": "2,000 is the gross pay.",
+  "findtheslipont.i3": "What does it tell about his stubs? Tap one. Then tap the check mark.",
+  "findtheslipont.i3.why": "The income tax on the stub is an estimate.",
+  "findtheslipont.i4": "What is right? Tap one. Then tap the check mark.",
+  "findtheslipont.i4.why": "A line by choice needs a yes.",
+  "findtheslipont.i5": "How can one see that it is wrong? Tap one. Then tap the check mark.",
+  "findtheslipont.i5.why": "1% of 500 is 5, so 6.2% must be more than 30.",
+  "findtheslipont.i6": "What could be the reason? Tap one. Then tap the check mark.",
+  "findtheslipont.i6.why": "Chosen lines differ from person to person.",
+  "findtheslipont.i7": "What are they for? Tap one. Then tap the check mark.",
+  "findtheslipont.i7.why": "They are paid now and pay people who are old, ill or left behind.",
+  "findtheslipont.i8": "What should he ask? Tap one. Then tap the check mark.",
+  "findtheslipont.i8.why": "In many US jobs, hours above 40 in a week are paid at a higher rate. Leo can ask what holds for his job.",
+  "findtheslipont.i9": "Is that right? Tap one. Then tap the check mark.",
+  "findtheslipont.i9.why": "The sum since January 1.",
+  "findtheslipont.i10": "What may happen in spring? Tap one. Then tap the check mark.",
+  "findtheslipont.i10.why": "Both pays are added up on the return.",
+  "findtheslipont.i11": "What comes first? Tap one. Then tap the check mark.",
+  "findtheslipont.i11.why": "The two numbers should be the same.",
+  "findtheslipont.i12": "Which line disappears? Tap one. Then tap the check mark.",
+  "findtheslipont.i12.why": "The two others are the same in all states.",
+  "findtheslipont.i13": "How much of it is taken from her pay? Tap one. Then tap the check mark.",
+  "findtheslipont.i13.why": "What the employer pays only informs her.",
+  "findtheslipont.i14": "What is the gross pay on a stub? Tap one. Then tap the check mark.",
+  "findtheslipont.i14.why": "39,000 shared by 26 is 1,500.",
+  "findtheslipont.i15": "What is the risk for the worker? Tap one. Then tap the check mark.",
+  "findtheslipont.i15.why": "Without a record it is hard to show what is owed. State labor offices help.",
+  "findtheslipont.i16": "What is overlooked? Tap one. Then tap the check mark.",
+  "findtheslipont.i16.why": "The tax depends on the year, not on the stub.",
+  "findtheslipont.i17": "Why does it matter? Tap one. Then tap the check mark.",
+  "findtheslipont.i17.why": "US: tips are income, and records count for Social Security.",
+  "findtheslipont.i18": "Which share is taken off? Tap one. Then tap the check mark.",
+  "findtheslipont.i18.why": "128 times 5 is 640.",
+  "findtheslipont.i19": "Where should she look first? Tap one. Then tap the check mark.",
+  "findtheslipont.i19.why": "Fewer hours are the most usual reason.",
+  "findtheslipont.i20": "What is more exact? Tap one. Then tap the check mark.",
+  "findtheslipont.i20.why": "Her own part belongs to her. Early use usually costs a penalty.",
+  "findtheslipont.i21": "Is that a mistake? Tap one. Then tap the check mark.",
+  "findtheslipont.i21.why": "A stub covers its own days only.",
+  "findtheslipont.i22": "What is careful? Tap one. Then tap the check mark.",
+  "findtheslipont.i22.why": "False pay messages are a known trick.",
+  "findtheslipont.i23": "What could she no longer do? Tap one. Then tap the check mark.",
+  "findtheslipont.i23.why": "The last stub of the year shows the sum to compare.",
+  "findtheslipont.i24": "What is missing? Tap one. Then tap the check mark.",
+  "findtheslipont.i24.why": "7.65 plus 7.65 is 15.3."
+ }
+}

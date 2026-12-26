@@ -21,57 +21,86 @@ status: validated
 # Evaluating the Relevance of Premises
 
 ## Core Idea
-A premise is relevant if it provides genuine evidence for the conclusion. Relevance fallacies include ad hominem (attacking the arguer rather than the argument), inappropriate appeals to emotion or authority, or distracting from the real issue. True premises don't guarantee relevance to the conclusion.
+A premise is a reason that is given for a claim. It is relevant when it makes the claim more likely or less likely. A reason can be true and still have nothing to do with the claim. So first ask what the question is. Then ask whether the reason touches it.
 
 ## How It's Best Learned
-Ask: 'Does this premise actually address the conclusion being argued?' For instance, 'The CEO says the product is good because she's intelligent' doesn't show the product is good. Identify what issue is being debated, then check if premises address it.
+1. Take a small question from home or school, such as which film or which day.
+2. Write down all the reasons that people give.
+3. Write the question on top, as a question.
+4. Test each reason: if it were false, would the claim be weaker?
+5. If yes, tick it. If no, ask which other question it answers.
+6. Look at the ticked ones together. Are they enough?
+
+If you are stuck, write the missing sentence between reason and claim, and see whether you believe it. You can do this alone or with any partner. Choose a question that is not a quarrel at the moment.
+
+## Common Misconceptions
+- “If it is true, it is a good reason.” True and relevant are two things.
+- “Anything about the person is beside the point.” Not always. That a witness was not there matters.
+- “Many believe it, so it counts.” It counts when we ask what they want, not when we ask what is so.
+- “A relevant reason proves it.” It helps, but it may be too weak alone.
+- “Feelings never count.” They do when the question is what is dear to us.
 
 ## Questions
 
 ```yaml
-- question: "A critic argues: 'The senator's climate bill should be rejected because the senator was convicted of tax fraud in 2015.' Even if the conviction is true, why is this premise problematic as a reason to reject the bill?"
+- question: "Claim: “Ada’s sum is wrong.” Which reason bears on it?"
   type: multiple-choice
   options:
-    - "The premise is false — the conviction doesn't actually exist"
-    - "The premise attacks the person rather than the merits of the bill, making it irrelevant to whether the bill's policy is sound"
-    - "The premise is relevant but insufficient — you'd need more evidence about the senator's character"
-    - "The premise commits a false dichotomy by suggesting only this senator could support such a bill"
-  answer: 1
-  explanation: "This is an ad hominem fallacy of relevance. The conclusion is about the bill's policy merits; the premise is about the senator's character. Even a true premise about a person's past wrongdoing doesn't tell us whether the legislation is good or bad. The bill's value depends on its actual policy effects, not on who sponsors it. Relevance requires that the premise actually bear on the question at issue — and the question here is the bill, not the senator."
+    - "She came late again today"
+    - "She is not good at sports"
+    - "She has been here for two weeks"
+    - "She forgot to carry the 1"
+  answer: 3
+  explanation: "Only this one speaks of the sum. The others speak of Ada."
 
-- question: "An opponent argues: 'Professor Chen, a Nobel laureate in physics, says that the proposed economic policy is fundamentally flawed.' Why might this appeal to authority be considered a relevance problem?"
+- question: "When does it count that somebody is the sister of the man in question?"
   type: multiple-choice
   options:
-    - "Professor Chen is too famous to be objective about economic policy"
-    - "Nobel laureates are prohibited from commenting on topics outside their field"
-    - "Expertise in physics does not constitute relevant expertise for evaluating economic policy"
-    - "This is not a relevance problem — any distinguished expert's opinion strengthens an argument"
-  answer: 2
-  explanation: "Relevance in appeals to authority requires domain-specific expertise. A Nobel Prize in physics is evidence of exceptional competence in physics — it does not transfer to economics. The conclusion is about economic policy; the premise supplies evidence from a domain not connected to that conclusion. The diagnostic question is: would this premise still support the conclusion if we held everything else fixed? No — replacing 'Nobel laureate in physics' with 'brilliant physicist' gives equally weak support. What matters is whether the expertise is in the right domain."
+    - "When she is a witness for him"
+    - "When she explains a rule of chess"
+    - "When she tells us how old he is"
+    - "When she reads out a poem"
+  answer: 0
+  explanation: "People like to protect their family, so look for a second witness. It does not show that she lies."
 
-- question: "A premise can be completely true and still be irrelevant to the conclusion it is offered to support."
+- question: "A reason can be true and have no bearing on the claim."
   type: true-false
   answer: true
-  explanation: "Truth and relevance are independent properties. A premise is true if it accurately describes the world; it is relevant if it actually bears on the question being argued. The statement 'The senator has red hair' might be entirely true but provides zero evidence for or against any policy position. Ad hominem attacks are often factually accurate — the arguer really did behave badly — yet they are irrelevant to whether the argument being made is sound. Confusing truth with relevance is one of the most common errors in informal argument evaluation."
+  explanation: "That it rained in 1912 is true. It says nothing about whether the well was dry in 1911."
 
-- question: "If a premise is irrelevant to a conclusion, pointing out the irrelevance automatically defeats the conclusion and shows it should be false."
+- question: "“All eight said that five o’clock suits them” is a reason beside the point, since it only names a crowd."
   type: true-false
   answer: false
-  explanation: "Irrelevance of a premise defeats that premise as support for the conclusion — it does not establish that the conclusion is false. The conclusion might be true, but for entirely different reasons. If someone argues 'X is true because Y' and Y is irrelevant to X, we have shown that this particular argument fails. But X might still be true based on other evidence. Identifying a relevance fallacy clears away bad support; it doesn't settle the underlying question."
+  explanation: "The question is what suits them, so what they say is just what counts."
 
-- question: "Why is clearly identifying the 'question at issue' the essential first step in evaluating whether a premise is relevant to a conclusion?"
+- question: "Claim: “We should not try Omar’s plan. He is always late.” Say why the reason misses, and write one that would bear on the plan."
   type: short-answer
-  answer: "Relevance is always relative to a specific question — a premise is relevant if it provides evidence about that particular dispute, not just something in the neighborhood. Without first isolating what is actually being debated, you cannot judge whether a premise addresses it or changes the subject. Premises that shift focus to the arguer's motives, emotional associations, or unrelated consequences can feel like engagement while actually dodging the question. The question at issue serves as the anchor for every relevance judgment."
-  explanation: "This is why the same premise can be relevant in one context and irrelevant in another. 'This scientist has a financial conflict of interest' is irrelevant when evaluating the logical validity of their argument, but relevant when evaluating whether to trust their reported observations. The question at issue determines which kind of evidence is appropriate. Mastering relevance evaluation means resisting the pull of emotionally compelling or true-but-misdirected premises and asking: does this actually address what we're debating?"
+  answer: "It speaks of Omar and not of his plan. Better: “The plan needs three hours, and we have one.”"
+  explanation: "Cover the name and see what is left about the thing."
 ```
 
 ## Explainer
 
-From your study of argument structure — premises, conclusions, and the inferential connection between them — you know that a good argument provides reasons *for* its conclusion. But "providing a reason" is not just a formal requirement; it is a substantive one. A premise can be entirely true and yet provide zero support for a particular conclusion. **Relevance** is the property a premise has when it actually bears on the question being argued.
+A **premise** is a reason given for a claim. A premise can be true and still do nothing for the claim.
 
-The clearest way to see this is through the **ad hominem** pattern. Suppose someone argues: "You should not trust the climate data because the scientist who collected it once cheated on a parking ticket." Even if the cheating claim is true, it doesn't address the quality of the data, the methodology of collection, or the reliability of the instruments. The premise is *about the arguer*, not about the argument itself. The conclusion concerns the data; the premise concerns a person's character. There is no inferential bridge between the two. This is why attacking the person rather than the reasoning is a fallacy of relevance — the premise is pointed in the wrong direction.
+Take the question: “Should the path be lit?” Four reasons come up.
 
-A similar structure underlies **appeals to inappropriate authority**: "Professor X is brilliant, so we should accept her claim about vaccine safety." Brilliance is a general property; relevance to a specific domain is what matters for testimony. If Professor X is a philosopher rather than an immunologist, her general intelligence does not make her testimony evidence for a medical claim. Relevance requires that the premise supply reasons *specifically connected* to the type of conclusion being drawn. The diagnostic question is: would this premise still support the conclusion if we held everything else fixed? If the answer is no — if the connection depends on an unexamined assumption — the premise may be irrelevant.
+1. “Three people fell there in the dark.”
+2. “The ones against it are cowards.”
+3. “Everybody wants it.”
+4. “Lamps disturb the bats.”
 
-The key skill is clearly isolating the **question at issue** before evaluating premises. Every argument is made in a context where certain things are in dispute and others are not. A premise is relevant if it provides evidence for or against *that specific dispute*, not just something in the neighborhood. When a premise shifts focus — to the arguer's motives, to emotional associations, to unrelated consequences — it exploits the fact that such shifts can feel like engagement while actually dodging the question. Developing sensitivity to relevance means asking, at each premise: "Does this address what we're actually debating, or does it change the subject?"
+Test each one. If it were false, would the claim be any weaker?
+
+Reason 1: yes. If nobody had fallen, there would be less need for light. Reason 2: no. It is about people, not about the path. Reason 3 counts for the question “Do we want it?”, not for “Is it safer?”. Reason 4 bears on the claim from the other side: it speaks against the lamps.
+
+A reason often rests on an unspoken sentence, a kind of bridge. Under reason 1 lies “Light helps against falling.” Does it hold? Mostly, yes.
+
+Some kinds of reason often miss. They speak of the person, pity, fear, the crowd, habit or a big name from another field. Yet each can count when the question is about just that. “He was not there” matters for a witness. A crowd matters when you ask what suits it.
+
+Keep three questions apart. Is the reason relevant? Is it true? Is it enough? One good reason can be too weak alone.
+
+When a talk drifts, ask: “Which question does that answer?” Then both of you can see whether it fits.
+
+A dislike can feel like an argument. If a name is in the reason, cover it and see what is left about the thing.
 

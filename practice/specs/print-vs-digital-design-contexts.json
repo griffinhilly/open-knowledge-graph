@@ -1,0 +1,879 @@
+{
+ "topic": "print-vs-digital-design-contexts",
+ "learner": "self",
+ "understand": {
+  "px": "pixels have no fixed size: width in inches = pixels ÷ pixels per inch; the same photo can be large and coarse or small and fine",
+  "far": "how many pixels per inch are needed depends on how near people stand; 300 is a common target for things held in the hand, not a law",
+  "bleed": "printing machines cut a little beside the line; so color that should reach the edge goes past it, often by 3 millimeters on each side",
+  "dense": "screens differ: on a dense screen one unit of a web page is two or three dots wide",
+  "light": "screens mix colors from light, printing from ink on paper; some bright screen colors cannot be printed; so make a test print",
+  "flow": "paper has one size; a page on a screen must fit many widths",
+  "fix": "paper cannot be changed after printing, but it needs no power; a screen can be changed, but not everybody has seen the old version or the new one"
+ },
+ "can": {
+  "num": {
+   "claim": "recognize",
+   "does": "works out print widths, bleed and screen dots, and explains typical slips"
+  },
+  "where": {
+   "claim": "explain",
+   "does": "says which medium makes a question necessary"
+  },
+  "two": {
+   "claim": "transfer",
+   "does": "makes one notice for a wall and for a phone and explains each difference"
+  },
+  "cut": {
+   "claim": "explain",
+   "does": "shows with scissors why color goes past the line"
+  }
+ },
+ "errors": {
+  "wrong-medium": {
+   "looks": "gives a question to a medium that does not need it",
+   "suggests": "the same notice may appear on both",
+   "next": "can this happen on paper? can it happen on a screen?"
+  },
+  "forgets-the-reader": {
+   "looks": "ties a question about readers to one medium",
+   "suggests": "one medium is in view",
+   "next": "would a reader ask the same on the other one?"
+  },
+  "pixels-have-a-size": {
+   "looks": "treats pixels as if they were millimeters",
+   "suggests": "on one’s own screen they always look the same",
+   "next": "how many of them share one inch?"
+  },
+  "multiplies-the-wrong-way": {
+   "looks": "multiplies where one must divide, or the other way round",
+   "suggests": "both numbers are large",
+   "next": "finer dots: does the picture get larger or smaller?"
+  },
+  "one-edge-only": {
+   "looks": "adds the bleed on one side only, or not at all",
+   "suggests": "thinks of one edge",
+   "next": "a sheet has a left and a right edge"
+  },
+  "screen-is-paper": {
+   "looks": "treats a screen page like a sheet of fixed size",
+   "suggests": "the draft had one size",
+   "next": "what happens at half the width?"
+  },
+  "rule-without-reason": {
+   "looks": "takes a rule of thumb for a law",
+   "suggests": "it is repeated everywhere",
+   "next": "how near do people stand? what is it for?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "pixels-inches-edges",
+   "can": "num",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "num",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A photo is 1200 pixels wide. It is printed with 300 pixels per inch.",
+      "a": "4 inches",
+      "no": {
+       "8 inches": "multiplies-the-wrong-way",
+       "12 inches": "pixels-have-a-size"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A photo is 3000 pixels wide. It is printed with 150 pixels per inch.",
+      "a": "20 inches",
+      "no": {
+       "10 inches": "multiplies-the-wrong-way",
+       "40 inches": "multiplies-the-wrong-way"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A photo is 900 pixels wide. It is printed with 100 pixels per inch.",
+      "a": "9 inches",
+      "no": {
+       "4.5 inches": "multiplies-the-wrong-way",
+       "2.25 inches": "multiplies-the-wrong-way"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A photo is 2400 pixels wide. It is printed with 300 pixels per inch.",
+      "a": "8 inches",
+      "no": {
+       "4 inches": "multiplies-the-wrong-way",
+       "16 inches": "multiplies-the-wrong-way"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A photo is 1500 pixels wide. It is printed with 250 pixels per inch.",
+      "a": "6 inches",
+      "no": {
+       "12 inches": "multiplies-the-wrong-way",
+       "15 inches": "pixels-have-a-size"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A photo is 4000 pixels wide. It is printed with 200 pixels per inch.",
+      "a": "20 inches",
+      "no": {
+       "10 inches": "multiplies-the-wrong-way",
+       "5 inches": "multiplies-the-wrong-way"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A photo is 1800 pixels wide. It is printed with 150 pixels per inch.",
+      "a": "12 inches",
+      "no": {
+       "6 inches": "multiplies-the-wrong-way",
+       "24 inches": "multiplies-the-wrong-way"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A print should be 4 inches wide, with 300 pixels for each inch.",
+      "a": "1200 pixels",
+      "no": {
+       "600 pixels": "multiplies-the-wrong-way",
+       "300 pixels": "pixels-have-a-size"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A print should be 6 inches wide, with 250 pixels for each inch.",
+      "a": "1500 pixels",
+      "no": {
+       "3000 pixels": "multiplies-the-wrong-way",
+       "1800 pixels": "rule-without-reason"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A print should be 10 inches wide, with 150 pixels for each inch.",
+      "a": "1500 pixels",
+      "no": {
+       "750 pixels": "multiplies-the-wrong-way",
+       "3000 pixels": "multiplies-the-wrong-way"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A print should be 24 inches wide, with 100 pixels for each inch.",
+      "a": "2400 pixels",
+      "no": {
+       "1200 pixels": "multiplies-the-wrong-way",
+       "100 pixels": "pixels-have-a-size"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A print should be 5 inches wide, with 200 pixels for each inch.",
+      "a": "1000 pixels",
+      "no": {
+       "500 pixels": "multiplies-the-wrong-way",
+       "2000 pixels": "multiplies-the-wrong-way"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A print should be 36 inches wide, with 50 pixels for each inch.",
+      "a": "1800 pixels",
+      "no": {
+       "3600 pixels": "multiplies-the-wrong-way",
+       "2100 pixels": "rule-without-reason"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A card will be 210 mm wide after cutting. Its color should run 3 mm past the line on each side.",
+      "a": "216 mm",
+      "no": {
+       "213 mm": "one-edge-only",
+       "210 mm": "one-edge-only"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A card will be 148 mm wide after cutting. Its color should run 3 mm past the line on each side.",
+      "a": "154 mm",
+      "no": {
+       "151 mm": "one-edge-only",
+       "157 mm": "one-edge-only"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A card will be 85 mm wide after cutting. Its color should run 3 mm past the line on each side.",
+      "a": "91 mm",
+      "no": {
+       "94 mm": "one-edge-only",
+       "97 mm": "one-edge-only"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A card will be 100 mm wide after cutting. Its color should run 5 mm past the line on each side.",
+      "a": "110 mm",
+      "no": {
+       "105 mm": "one-edge-only",
+       "100 mm": "one-edge-only"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A card will be 297 mm wide after cutting. Its color should run 3 mm past the line on each side.",
+      "a": "303 mm",
+      "no": {
+       "300 mm": "one-edge-only",
+       "306 mm": "one-edge-only"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A card will be 55 mm wide after cutting. Its color should run 2 mm past the line on each side.",
+      "a": "59 mm",
+      "no": {
+       "61 mm": "one-edge-only",
+       "63 mm": "one-edge-only"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "On a web page an icon is 120 units wide. This phone uses 2 dots for each unit.",
+      "a": "240 dots",
+      "no": {
+       "360 dots": "multiplies-the-wrong-way",
+       "480 dots": "multiplies-the-wrong-way"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "On a web page an icon is 50 units wide. This phone uses 3 dots for each unit.",
+      "a": "150 dots",
+      "no": {
+       "50 dots": "pixels-have-a-size",
+       "200 dots": "multiplies-the-wrong-way"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "On a web page an icon is 200 units wide. This phone uses 2 dots for each unit.",
+      "a": "400 dots",
+      "no": {
+       "200 dots": "pixels-have-a-size",
+       "100 dots": "multiplies-the-wrong-way"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "On a web page an icon is 80 units wide. This phone uses 3 dots for each unit.",
+      "a": "240 dots",
+      "no": {
+       "80 dots": "pixels-have-a-size",
+       "40 dots": "multiplies-the-wrong-way"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "On a web page an icon is 16 units wide. This phone uses 2 dots for each unit.",
+      "a": "32 dots",
+      "no": {
+       "48 dots": "multiplies-the-wrong-way",
+       "64 dots": "multiplies-the-wrong-way"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "On a web page an icon is 24 units wide. This phone uses 3 dots for each unit.",
+      "a": "72 dots",
+      "no": {
+       "24 dots": "pixels-have-a-size",
+       "96 dots": "multiplies-the-wrong-way"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A photo has 600 pixels across. It looks sharp on a phone and coarse on a large poster.",
+      "a": "the size of each pixel",
+      "no": {
+       "the number of pixels": "pixels-have-a-size",
+       "the colors of the pixels": "screen-is-paper"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A banner hangs on a bridge. It has only 30 pixels per inch.",
+      "a": "not if people see it from far away",
+      "no": {
+       "yes, all prints need 300 at least": "rule-without-reason",
+       "no, since pixels do not matter on cloth": "pixels-have-a-size"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A glowing green on the screen looks duller on paper.",
+      "a": "Ink cannot show every screen color.",
+      "no": {
+       "The photo had too few pixels.": "pixels-have-a-size",
+       "The paper was cut a bit too small.": "one-edge-only"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "After cutting, a thin white line shows at the edge of a blue card.",
+      "a": "color past the cutting line",
+      "no": {
+       "more pixels per inch": "pixels-have-a-size",
+       "a brighter blue in the file": "rule-without-reason"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A notice of two columns fits paper well. On a phone you must push it left and right to read.",
+      "a": "one column that fits the width",
+      "no": {
+       "the same page with finer dots": "screen-is-paper",
+       "the same page, made much smaller": "screen-is-paper"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Printed leaflet: “Click here for the program.”",
+      "a": "an address that can be typed or scanned",
+      "no": {
+       "a larger and bluer “Click here”": "screen-is-paper",
+       "a line under the word “here”": "screen-is-paper"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "The printed plan has a wrong time. 500 copies are out. The web page has the same mistake.",
+      "a": "The page can be mended at once.",
+      "no": {
+       "The plan can be mended at once.": "screen-is-paper",
+       "Neither of them can be mended.": "rule-without-reason"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "“Screens have 72 pixels per inch.”",
+      "a": "Screens differ, and many are finer.",
+      "no": {
+       "All screens have exactly 96.": "rule-without-reason",
+       "Screens have no pixels at all.": "pixels-have-a-size"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "A plan for hikers in mountains without reception.",
+      "a": "It works without power.",
+      "no": {
+       "It can be updated on the way.": "screen-is-paper",
+       "It shows brighter colors.": "rule-without-reason"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "paper-screen-or-both",
+   "can": "where",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "where",
+    "groups": {
+     "p": "only for paper",
+     "s": "only for a screen",
+     "b": "for both"
+    },
+    "items": [
+     {
+      "t": "How far must the color go past the cutting line?",
+      "g": "p",
+      "e": {
+       "s": "wrong-medium",
+       "b": "wrong-medium"
+      }
+     },
+     {
+      "t": "Will the staples hide any letters?",
+      "g": "p",
+      "e": {
+       "s": "wrong-medium",
+       "b": "wrong-medium"
+      }
+     },
+     {
+      "t": "How many copies shall we order?",
+      "g": "p",
+      "e": {
+       "s": "wrong-medium",
+       "b": "wrong-medium"
+      }
+     },
+     {
+      "t": "Does the text shine through from the back?",
+      "g": "p",
+      "e": {
+       "s": "wrong-medium",
+       "b": "wrong-medium"
+      }
+     },
+     {
+      "t": "Which part will the fold run through?",
+      "g": "p",
+      "e": {
+       "s": "wrong-medium",
+       "b": "wrong-medium"
+      }
+     },
+     {
+      "t": "Will the ink smear if somebody touches it with wet hands?",
+      "g": "p",
+      "e": {
+       "s": "wrong-medium",
+       "b": "wrong-medium"
+      }
+     },
+     {
+      "t": "Is the sheet thick enough to stand up?",
+      "g": "p",
+      "e": {
+       "s": "wrong-medium",
+       "b": "wrong-medium"
+      }
+     },
+     {
+      "t": "Has somebody checked a test print of the red?",
+      "g": "p",
+      "e": {
+       "s": "wrong-medium",
+       "b": "wrong-medium"
+      }
+     },
+     {
+      "t": "Will it still hang after a rainy night?",
+      "g": "p",
+      "e": {
+       "s": "wrong-medium",
+       "b": "wrong-medium"
+      }
+     },
+     {
+      "t": "Does the number of pages fit into a booklet of folded sheets?",
+      "g": "p",
+      "e": {
+       "s": "wrong-medium",
+       "b": "wrong-medium"
+      }
+     },
+     {
+      "t": "Who takes the old ones down from the walls?",
+      "g": "p",
+      "e": {
+       "s": "wrong-medium",
+       "b": "wrong-medium"
+      }
+     },
+     {
+      "t": "Is there room at the top for the pin?",
+      "g": "p",
+      "e": {
+       "s": "wrong-medium",
+       "b": "wrong-medium"
+      }
+     },
+     {
+      "t": "What happens when the window is only half as wide?",
+      "g": "s",
+      "e": {
+       "p": "wrong-medium",
+       "b": "wrong-medium"
+      }
+     },
+     {
+      "t": "Is the button large enough for a thumb?",
+      "g": "s",
+      "e": {
+       "p": "wrong-medium",
+       "b": "wrong-medium"
+      }
+     },
+     {
+      "t": "What does a visitor see while the photo is loading?",
+      "g": "s",
+      "e": {
+       "p": "wrong-medium",
+       "b": "wrong-medium"
+      }
+     },
+     {
+      "t": "Can it be used with the keyboard alone?",
+      "g": "s",
+      "e": {
+       "p": "wrong-medium",
+       "b": "wrong-medium"
+      }
+     },
+     {
+      "t": "Where does the link lead?",
+      "g": "s",
+      "e": {
+       "p": "wrong-medium",
+       "b": "wrong-medium"
+      }
+     },
+     {
+      "t": "Does it stay readable when a user doubles the size of the letters?",
+      "g": "s",
+      "e": {
+       "p": "wrong-medium",
+       "b": "wrong-medium"
+      }
+     },
+     {
+      "t": "What appears after somebody has sent the form?",
+      "g": "s",
+      "e": {
+       "p": "wrong-medium",
+       "b": "wrong-medium"
+      }
+     },
+     {
+      "t": "Can the moving picture be stopped?",
+      "g": "s",
+      "e": {
+       "p": "wrong-medium",
+       "b": "wrong-medium"
+      }
+     },
+     {
+      "t": "Does it work with a slow connection?",
+      "g": "s",
+      "e": {
+       "p": "wrong-medium",
+       "b": "wrong-medium"
+      }
+     },
+     {
+      "t": "Does a screen reader say what the picture shows?",
+      "g": "s",
+      "e": {
+       "p": "wrong-medium",
+       "b": "wrong-medium"
+      }
+     },
+     {
+      "t": "What if a visitor uses the dark setting?",
+      "g": "s",
+      "e": {
+       "p": "wrong-medium",
+       "b": "wrong-medium"
+      }
+     },
+     {
+      "t": "Does the page keep what somebody typed if the connection drops?",
+      "g": "s",
+      "e": {
+       "p": "wrong-medium",
+       "b": "wrong-medium"
+      }
+     },
+     {
+      "t": "Is the date easy to find?",
+      "g": "b",
+      "e": {
+       "p": "forgets-the-reader",
+       "s": "forgets-the-reader"
+      }
+     },
+     {
+      "t": "Is there enough contrast between letters and ground?",
+      "g": "b",
+      "e": {
+       "p": "forgets-the-reader",
+       "s": "forgets-the-reader"
+      }
+     },
+     {
+      "t": "Do the headings say what follows?",
+      "g": "b",
+      "e": {
+       "p": "forgets-the-reader",
+       "s": "forgets-the-reader"
+      }
+     },
+     {
+      "t": "Who took the photo, and may we use it?",
+      "g": "b",
+      "e": {
+       "p": "forgets-the-reader",
+       "s": "forgets-the-reader"
+      }
+     },
+     {
+      "t": "Which words will a newcomer not know?",
+      "g": "b",
+      "e": {
+       "p": "forgets-the-reader",
+       "s": "forgets-the-reader"
+      }
+     },
+     {
+      "t": "Is the name of the street spelled right?",
+      "g": "b",
+      "e": {
+       "p": "forgets-the-reader",
+       "s": "forgets-the-reader"
+      }
+     },
+     {
+      "t": "What shall readers do after reading?",
+      "g": "b",
+      "e": {
+       "p": "forgets-the-reader",
+       "s": "forgets-the-reader"
+      }
+     },
+     {
+      "t": "Do things that belong together stand together?",
+      "g": "b",
+      "e": {
+       "p": "forgets-the-reader",
+       "s": "forgets-the-reader"
+      }
+     },
+     {
+      "t": "Can somebody who cannot tell red from green understand it?",
+      "g": "b",
+      "e": {
+       "p": "forgets-the-reader",
+       "s": "forgets-the-reader"
+      }
+     },
+     {
+      "t": "Does the notice say whom to ask?",
+      "g": "b",
+      "e": {
+       "p": "forgets-the-reader",
+       "s": "forgets-the-reader"
+      }
+     },
+     {
+      "t": "Is the line with the price large enough to be read?",
+      "g": "b",
+      "e": {
+       "p": "forgets-the-reader",
+       "s": "forgets-the-reader"
+      }
+     },
+     {
+      "t": "Is anything in it that nobody needs?",
+      "g": "b",
+      "e": {
+       "p": "forgets-the-reader",
+       "s": "forgets-the-reader"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-notice-two-places",
+   "can": "two",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "a flea market at school"
+     },
+     {
+      "n": "a lost scarf"
+     },
+     {
+      "n": "a concert of the choir"
+     }
+    ]
+   },
+   "materials": "one large sheet, one slip as small as a phone, pencil",
+   "setup": "notice: {n}",
+   "ask": "write down the four facts that both need | draw it for the wall: people pass by, two steps away | draw it for the phone: near, narrow, can be tapped | lay both side by side and list every difference | write a reason for each: distance, width, tapping, cannot be changed | is there a difference without a reason? make it the same | now the time changes by an hour: what do you do with each?",
+   "watch": [
+    {
+     "see": "the phone version is the wall version made smaller",
+     "means": "the letters are too small",
+     "next": "use one column and let it get longer"
+    },
+    {
+     "see": "the wall version says “tap here”",
+     "means": "paper cannot do that",
+     "next": "write a short address or a room number"
+    },
+    {
+     "see": "the facts differ",
+     "means": "one was forgotten",
+     "next": "check both against the four facts"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "cut-beside-the-line",
+   "can": "cut",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "6 by 4 centimeters",
+      "o": "1 millimeter"
+     },
+     {
+      "w": "8 by 5 centimeters",
+      "o": "2 millimeters"
+     },
+     {
+      "w": "5 by 5 centimeters",
+      "o": "1 millimeter"
+     }
+    ]
+   },
+   "materials": "paper, colored pencil, ruler, scissors",
+   "setup": "two cards of {w}",
+   "ask": "draw both cards; between them leave three fingers of room | card one: color it exactly up to the line | card two: color it 3 millimeters past the line on all sides | now cut both, but {o} outside the line on one side, as a machine might | what do you see on each edge? | how large is the colored area of card two? work it out: width + 3 + 3, height + 3 + 3 | what if the cut were 4 millimeters off?",
+   "watch": [
+    {
+     "see": "no white line on card one",
+     "means": "you cut on the line or inside it",
+     "next": "cut a little outside, on purpose"
+    },
+    {
+     "see": "only 3 was added",
+     "means": "the other side was forgotten",
+     "next": "a card has two edges in each direction"
+    },
+    {
+     "see": "words were cut off",
+     "means": "the same slip in the other direction",
+     "next": "keep words some millimeters inside the line"
+    }
+   ],
+   "safety": "scissors: cut at a table, away from your fingers"
+  }
+ ],
+ "left_out": {
+  "grids for phones": "grid-systems-and-layout",
+  "how much slower one reads on screens": "studies differ; not scored",
+  "names of programs": "no brands"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Dots_per_inch",
+  "https://en.wikipedia.org/wiki/Bleed_(printing)",
+  "https://en.wikipedia.org/wiki/CMYK_color_model",
+  "https://developer.mozilla.org/en-US/docs/Web/API/Window/devicePixelRatio",
+  "https://www.w3.org/WAI/WCAG22/Understanding/reflow.html",
+  "computed by script"
+ ],
+ "lines": {
+  "num.i1": "How wide is the print?",
+  "num.i1.why": "1200 ÷ 300 = 4.",
+  "num.i2": "How wide is the print?",
+  "num.i2.why": "3000 ÷ 150 = 20.",
+  "num.i3": "How wide is the print?",
+  "num.i3.why": "900 ÷ 100 = 9.",
+  "num.i4": "How wide is the print?",
+  "num.i4.why": "2400 ÷ 300 = 8.",
+  "num.i5": "How wide is the print?",
+  "num.i5.why": "1500 ÷ 250 = 6.",
+  "num.i6": "How wide is the print?",
+  "num.i6.why": "4000 ÷ 200 = 20.",
+  "num.i7": "How wide is the print?",
+  "num.i7.why": "1800 ÷ 150 = 12.",
+  "num.i8": "How many pixels must the photo have across?",
+  "num.i8.why": "4 × 300 = 1200.",
+  "num.i9": "How many pixels must the photo have across?",
+  "num.i9.why": "6 × 250 = 1500.",
+  "num.i10": "How many pixels must the photo have across?",
+  "num.i10.why": "10 × 150 = 1500.",
+  "num.i11": "How many pixels must the photo have across?",
+  "num.i11.why": "24 × 100 = 2400.",
+  "num.i12": "How many pixels must the photo have across?",
+  "num.i12.why": "5 × 200 = 1000.",
+  "num.i13": "How many pixels must the photo have across?",
+  "num.i13.why": "36 × 50 = 1800.",
+  "num.i14": "How wide must you make the colored area?",
+  "num.i14.why": "210 + 3 + 3 = 216.",
+  "num.i15": "How wide must you make the colored area?",
+  "num.i15.why": "148 + 3 + 3 = 154.",
+  "num.i16": "How wide must you make the colored area?",
+  "num.i16.why": "85 + 3 + 3 = 91.",
+  "num.i17": "How wide must you make the colored area?",
+  "num.i17.why": "100 + 5 + 5 = 110.",
+  "num.i18": "How wide must you make the colored area?",
+  "num.i18.why": "297 + 3 + 3 = 303.",
+  "num.i19": "How wide must you make the colored area?",
+  "num.i19.why": "55 + 2 + 2 = 59.",
+  "num.i20": "How many dots of the screen does the icon cover across?",
+  "num.i20.why": "120 × 2 = 240. The icon looks as large as before, only finer.",
+  "num.i21": "How many dots of the screen does the icon cover across?",
+  "num.i21.why": "50 × 3 = 150. The icon looks as large as before, only finer.",
+  "num.i22": "How many dots of the screen does the icon cover across?",
+  "num.i22.why": "200 × 2 = 400. The icon looks as large as before, only finer.",
+  "num.i23": "How many dots of the screen does the icon cover across?",
+  "num.i23.why": "80 × 3 = 240. The icon looks as large as before, only finer.",
+  "num.i24": "How many dots of the screen does the icon cover across?",
+  "num.i24.why": "16 × 2 = 32. The icon looks as large as before, only finer.",
+  "num.i25": "How many dots of the screen does the icon cover across?",
+  "num.i25.why": "24 × 3 = 72. The icon looks as large as before, only finer.",
+  "num.i26": "What changed?",
+  "num.i26.why": "The same 600 are spread over a larger width. So each one can be seen.",
+  "num.i27": "Is this a mistake?",
+  "num.i27.why": "From far away the eye cannot part the single dots. For a page in your hand 30 would be coarse.",
+  "num.i28": "Why can this happen?",
+  "num.i28.why": "A screen sends out light, ink only takes some away. Make a test print before you order many.",
+  "num.i29": "What was forgotten?",
+  "num.i29.why": "The cut was a little off. With color past the line nobody would have noticed.",
+  "num.i30": "What does the phone version need?",
+  "num.i30.why": "Paper has one size, screens have many. The parts must be able to move under one another.",
+  "num.i31": "What does a paper reader need instead?",
+  "num.i31.why": "Paper cannot be clicked. Give a short address or a code, and the most needed facts as well.",
+  "num.i32": "What is different?",
+  "num.i32.why": "For the paper you need a note or a new print. That is why one checks paper so carefully before.",
+  "num.i33": "What is wrong with this sentence?",
+  "num.i33.why": "72 comes from early computers. Today many phones have several hundred.",
+  "num.i34": "Which point speaks for paper?",
+  "num.i34.why": "Each medium has its strong side. You could also offer both.",
+  "where": "You plan a notice. Where do you have to ask this?",
+  "where.p": "It has to do with sheets, ink, folding, cutting or hanging up.",
+  "where.s": "Only a page on a screen can load, change its width, move, follow a user’s settings, be tapped, typed into or read out by a program.",
+  "where.b": "It is about the content and its readers, and those are the same in both places."
+ }
+}

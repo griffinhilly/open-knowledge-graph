@@ -1,0 +1,867 @@
+{
+ "topic": "monochromatic-underpainting-and-values",
+ "learner": "self",
+ "understand": {
+  "under": "an underlayer shows the light and dark of the picture in one color; color comes on top",
+  "why": "one problem at a time: tone first, color second; tone makes the form",
+  "keep": "the underlayer still shows only if the color layer is thin or see-through; a thick covering layer hides it",
+  "simple": "three to five tones, large shapes, no lashes and leaves; make it a little lighter than planned if see-through color comes on top, since each layer darkens",
+  "dry": "wait until the underlayer is dry; water paint can loosen again when wet, dry acrylic does not",
+  "names": "grisaille (gree-ZYE): in grays; brown and green underlayers exist too",
+  "choice": "one way of many; painters also start with color at once"
+ },
+ "can": {
+  "where": {
+   "claim": "recognize",
+   "does": "sorts what belongs in the underlayer, in the color layer, or can be left"
+  },
+  "plan": {
+   "claim": "explain",
+   "does": "plans tones and layers and finds the mistake"
+  },
+  "half": {
+   "claim": "transfer",
+   "does": "compares color with and without an underlayer"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "makes an underlayer and puts color over it"
+  }
+ },
+ "errors": {
+  "mixes-tone-and-color": {
+   "looks": "answers with a color when tone is asked",
+   "suggests": "color is louder than tone",
+   "next": "half close your eyes, or think of a gray photo"
+  },
+  "puts-details-below": {
+   "looks": "draws small things into the underlayer",
+   "suggests": "it feels like real progress",
+   "next": "will the next layer cover it?"
+  },
+  "forgets-that-layers-add-up": {
+   "looks": "expects the tone to stay when a layer goes on top",
+   "suggests": "each layer is planned alone",
+   "next": "test on a strip"
+  },
+  "hides-the-underlayer": {
+   "looks": "covers the underlayer with thick paint",
+   "suggests": "wants strong color at once",
+   "next": "can you still see the dark shapes through it?"
+  },
+  "takes-it-for-a-law": {
+   "looks": "says that every picture needs it",
+   "suggests": "one page praises it",
+   "next": "name a picture that does without it"
+  },
+  "does-it-in-the-gray-step": {
+   "looks": "may be putting it into the gray layer although it is about hue, about a small mark or about getting ready",
+   "suggests": "You may be putting it into the gray layer although it is about hue, about a small mark or about getting ready",
+   "next": "Ask: does it set a large light or dark shape?"
+  },
+  "leaves-it-for-the-color-step": {
+   "looks": "may be leaving it for the color step although it must be settled sooner",
+   "suggests": "You may be leaving it for the color step although it must be settled sooner",
+   "next": "Ask: would it still help when the color is already on?"
+  },
+  "does-it-too-soon": {
+   "looks": "may be doing it before the picture has begun, although it is a part of the picture itself",
+   "suggests": "You may be doing it before the picture has begun, although it is a part of the picture itself",
+   "next": "Ask: is this a test or a plan, or is it already the picture?"
+  },
+  "copies-the-video": {
+   "looks": "may be copying the oil and the liquid from the video",
+   "suggests": "You may be copying the oil and the liquid from the video",
+   "next": "Keep the idea, gray first, and take pencil or water-based paint"
+  }
+ },
+ "tasks": [
+  {
+   "id": "below-or-on-top",
+   "can": "where",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "layer",
+    "groups": {
+     "u": "in the underlayer",
+     "c": "in the color step",
+     "b": "before both steps"
+    },
+    "items": [
+     {
+      "t": "Give the whole dark side of the jug one tone.",
+      "g": "u",
+      "e": {
+       "c": "leaves-it-for-the-color-step",
+       "b": "does-it-too-soon"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Join the shadow of the jug with the dark under the table edge.",
+      "g": "u",
+      "e": {
+       "c": "leaves-it-for-the-color-step",
+       "b": "does-it-too-soon"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Leave the paper bare where the lamp shines on the jug.",
+      "g": "u",
+      "e": {
+       "c": "leaves-it-for-the-color-step",
+       "b": "does-it-too-soon"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Make the background a middle gray, all in one go.",
+      "g": "u",
+      "e": {
+       "c": "leaves-it-for-the-color-step",
+       "b": "does-it-too-soon"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Soften the change from light to dark round the belly of the jug.",
+      "g": "u",
+      "e": {
+       "c": "leaves-it-for-the-color-step",
+       "b": "does-it-too-soon"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Set the darkest tone inside the mouth of the jug.",
+      "g": "u",
+      "e": {
+       "c": "leaves-it-for-the-color-step",
+       "b": "does-it-too-soon"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Compare the gray of the wall with the gray of the table and darken one.",
+      "g": "u",
+      "e": {
+       "c": "leaves-it-for-the-color-step",
+       "b": "does-it-too-soon"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Shade the lemon by its shadow, though you do not show that it is yellow.",
+      "g": "u",
+      "e": {
+       "c": "leaves-it-for-the-color-step",
+       "b": "does-it-too-soon"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Turn the sheet upside down and see if the grays alone show round things.",
+      "g": "u",
+      "e": {
+       "c": "leaves-it-for-the-color-step",
+       "b": "does-it-too-soon"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Lift out a light stripe with the eraser between two darks.",
+      "g": "u",
+      "e": {
+       "c": "leaves-it-for-the-color-step",
+       "b": "does-it-too-soon"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Make the shadow of the lemon a little greenish.",
+      "g": "c",
+      "e": {
+       "u": "does-it-in-the-gray-step",
+       "b": "does-it-too-soon"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Put the red stripes on the cloth.",
+      "g": "c",
+      "e": {
+       "u": "does-it-in-the-gray-step",
+       "b": "does-it-too-soon"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Lay thin blue over the gray wall, so that the gray shows through.",
+      "g": "c",
+      "e": {
+       "u": "does-it-in-the-gray-step",
+       "b": "does-it-too-soon"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Lay a thin pink over the lit side of the jug.",
+      "g": "c",
+      "e": {
+       "u": "does-it-in-the-gray-step",
+       "b": "does-it-too-soon"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Set the last bright dot on the glaze of the jug.",
+      "g": "c",
+      "e": {
+       "u": "does-it-in-the-gray-step",
+       "b": "does-it-too-soon"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Draw the fine stem hairs of the pear.",
+      "g": "c",
+      "e": {
+       "u": "does-it-in-the-gray-step",
+       "b": "does-it-too-soon"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Let the orange tint the side of the jug next to it.",
+      "g": "c",
+      "e": {
+       "u": "does-it-in-the-gray-step",
+       "b": "does-it-too-soon"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Tint the gray lemon with a warm yellow.",
+      "g": "c",
+      "e": {
+       "u": "does-it-in-the-gray-step",
+       "b": "does-it-too-soon"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Write your name with a thin brush in the corner.",
+      "g": "c",
+      "e": {
+       "u": "does-it-in-the-gray-step",
+       "b": "does-it-too-soon"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Go over the leaves with green while the gray keeps them round.",
+      "g": "c",
+      "e": {
+       "u": "does-it-in-the-gray-step",
+       "b": "does-it-too-soon"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Try on a strip how much darker one layer of your blue makes a gray.",
+      "g": "b",
+      "e": {
+       "u": "does-it-in-the-gray-step",
+       "c": "leaves-it-for-the-color-step"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Draw four tiny frames and choose one.",
+      "g": "b",
+      "e": {
+       "u": "does-it-in-the-gray-step",
+       "c": "leaves-it-for-the-color-step"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Turn the lamp until the shadows lie well.",
+      "g": "b",
+      "e": {
+       "u": "does-it-in-the-gray-step",
+       "c": "leaves-it-for-the-color-step"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Make a scale of five grays, from paper white to the darkest.",
+      "g": "b",
+      "e": {
+       "u": "does-it-in-the-gray-step",
+       "c": "leaves-it-for-the-color-step"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Tape the sheet to a board.",
+      "g": "b",
+      "e": {
+       "u": "does-it-in-the-gray-step",
+       "c": "leaves-it-for-the-color-step"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Check the label: does the paint have the AP seal and no warning?",
+      "g": "b",
+      "e": {
+       "u": "does-it-in-the-gray-step",
+       "c": "leaves-it-for-the-color-step"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Mark the outline of the jug with a faint line.",
+      "g": "b",
+      "e": {
+       "u": "does-it-in-the-gray-step",
+       "c": "leaves-it-for-the-color-step"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Write a note: lightest: jug; darkest: under the table.",
+      "g": "b",
+      "e": {
+       "u": "does-it-in-the-gray-step",
+       "c": "leaves-it-for-the-color-step"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Test which of your pencils smears when you go over it with a wet brush.",
+      "g": "b",
+      "e": {
+       "u": "does-it-in-the-gray-step",
+       "c": "leaves-it-for-the-color-step"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Look at the things with half-closed eyes and count the large darks.",
+      "g": "b",
+      "e": {
+       "u": "does-it-in-the-gray-step",
+       "c": "leaves-it-for-the-color-step"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "plan-the-layers",
+   "can": "plan",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "plan",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A red ball and a green leaf. In a gray photo both have the same gray.",
+      "a": "Same tone, different color.",
+      "no": {
+       "Same color, different tone.": "mixes-tone-and-color",
+       "The photo is broken.": "mixes-tone-and-color"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "You colored a cube in three reds. In a gray photo its three faces look alike.",
+      "a": "a difference of tone",
+      "no": {
+       "a stronger red": "mixes-tone-and-color",
+       "a fourth red of the same tone": "mixes-tone-and-color"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A painting has pure yellow light and pure violet shadow. A gray copy shows a clear round form.",
+      "a": "Yellow is light, violet is dark.",
+      "no": {
+       "Gray copies add form.": "mixes-tone-and-color",
+       "Violet is always a shadow.": "mixes-tone-and-color"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "You drew each petal vein into the underlayer. Then color went over it.",
+      "a": "They vanish, or you dare not cover them.",
+      "no": {
+       "They make the color darker by a lot.": "forgets-that-layers-add-up",
+       "They turn the gray into brown.": "mixes-tone-and-color"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Your underlayer is done, with fine light and dark. Now you cover it with thick paint that hides everything.",
+      "a": "the tones that should show through",
+      "no": {
+       "the outline on the back": "puts-details-below",
+       "nothing, since color makes form": "mixes-tone-and-color"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "You put wet color on a wet gray layer of water paint.",
+      "a": "a muddy mix",
+      "no": {
+       "a clean see-through layer": "forgets-that-layers-add-up",
+       "a lighter gray": "forgets-that-layers-add-up"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Dry watercolor below, a very wet brush on top. You rub to and fro.",
+      "a": "The gray loosens and runs.",
+      "no": {
+       "The gray turns to stone.": "forgets-that-layers-add-up",
+       "Nothing; dry paint never moves.": "forgets-that-layers-add-up"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A pupil’s underlayer is gray 7 all over. Then thin color goes on top.",
+      "a": "dark all over",
+      "no": {
+       "just as planned": "forgets-that-layers-add-up",
+       "paler than before": "forgets-that-layers-add-up"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Color that you can see through goes over a dark spot that should be light.",
+      "a": "mend the spot below first",
+      "no": {
+       "add more thin layers": "forgets-that-layers-add-up",
+       "choose a brighter hue": "mixes-tone-and-color"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Three tones, large shapes, done in ten minutes. A friend asks when you will finish the underlayer.",
+      "a": "It is ready; color comes next.",
+      "no": {
+       "When each leaf is in it.": "puts-details-below",
+       "When it looks like a photo.": "puts-details-below"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“Every good painting has a gray underlayer.”",
+      "a": "Many have none.",
+      "no": {
+       "Yes, or it looks flat.": "takes-it-for-a-law",
+       "Yes, the rule is very old.": "takes-it-for-a-law"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You want to paint a bright yellow lemon with thin yellow over gray.",
+      "a": "none, or a very light one",
+      "no": {
+       "a middle gray, for form": "forgets-that-layers-add-up",
+       "the darkest gray": "forgets-that-layers-add-up"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Someone paints everything in browns first, someone else in grays, a third in dull greens.",
+      "a": "all three",
+      "no": {
+       "only the one with gray": "takes-it-for-a-law",
+       "only the one with brown": "takes-it-for-a-law"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The word “grisaille” stands under a church picture of statues that are not real.",
+      "a": "grays that look like stone",
+      "no": {
+       "bright reds and blues": "mixes-tone-and-color",
+       "a drawing with colored lines": "mixes-tone-and-color"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Two halves of one apple: left half color over gray, right half color alone.",
+      "a": "what the gray adds to the color",
+      "no": {
+       "which apple tastes better": "takes-it-for-a-law",
+       "how long paint takes to dry": "takes-it-for-a-law"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Your color step is finished. The gray copy of your picture shows two shapes that melt together. In your plan they were apart.",
+      "a": "in the color step",
+      "no": {
+       "in the first pencil line": "puts-details-below",
+       "in the choice of the paper": "puts-details-below"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You use colored pencil over soft pencil. The color looks dirty.",
+      "a": "less graphite",
+      "no": {
+       "more graphite, pressed hard": "forgets-that-layers-add-up",
+       "rubbing with a wet finger": "forgets-that-layers-add-up"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You have an hour. The picture is small and has two colors.",
+      "a": "You can choose.",
+      "no": {
+       "Always, or it fails.": "takes-it-for-a-law",
+       "Never, for it is old-fashioned.": "takes-it-for-a-law"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A bright window, a dark chair, a gray wall.",
+      "a": "“chair 8, wall 5, window 1”",
+      "no": {
+       "“chair brown, wall blue”": "mixes-tone-and-color",
+       "“chair with six carved bars”": "puts-details-below"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You squint at your gray layer from across the room and cannot tell what is lit.",
+      "a": "join small darks into a few big ones",
+      "no": {
+       "add fine lines round all things": "puts-details-below",
+       "start with the color anyway": "mixes-tone-and-color"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Look for the mistake in this plan: “1 thin color, 2 gray for the tones, 3 thin color again.”",
+      "a": "put the gray first",
+      "no": {
+       "leave out the gray, it is always wrong": "takes-it-for-a-law",
+       "make step 1 thicker": "hides-the-underlayer"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A video shows the gray layer in oil, thinned with a strong-smelling liquid.",
+      "a": "use pencil or water-based paint",
+      "no": {
+       "use the liquid by an open window": "copies-the-video",
+       "thin the oil paint with water": "copies-the-video"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "In your gray layer the lit side of a dark blue vase is lighter than the shaded side of a white cup.",
+      "a": "Yes, light and shade can do that.",
+      "no": {
+       "No, blue is always darker.": "mixes-tone-and-color",
+       "No, white is never in shade.": "mixes-tone-and-color"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You want strong, even red that hides all that is below.",
+      "a": "mostly for planning",
+      "no": {
+       "for making the red round": "hides-the-underlayer",
+       "for making the red lighter": "forgets-that-layers-add-up"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A gray layer in pencil took ten minutes, and you see that the light comes from two sides.",
+      "a": "Mending costs little now.",
+      "no": {
+       "Color will hide it later.": "mixes-tone-and-color",
+       "Two lights are always better.": "mixes-tone-and-color"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Rule for this game: each see-through layer makes a tone one step darker (1 white, 9 black). Gray 3, 1 layer of blue.",
+      "a": "value 4",
+      "no": {
+       "value 3": "forgets-that-layers-add-up",
+       "value 2": "forgets-that-layers-add-up"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Each thin layer darkens by one step in this game. Below lies gray 4. 2 layers of red go over it.",
+      "a": "value 6",
+      "no": {
+       "value 5": "forgets-that-layers-add-up",
+       "value 4": "forgets-that-layers-add-up"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Game rule: one layer, one step darker. Underlayer 2, then 3 thin layers of green.",
+      "a": "value 5",
+      "no": {
+       "value 2": "forgets-that-layers-add-up",
+       "value 6": "forgets-that-layers-add-up"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You want tone 6 at the end. 2 thin layers come on top, and each one darkens by one step.",
+      "a": "value 4",
+      "no": {
+       "value 6": "forgets-that-layers-add-up",
+       "value 8": "forgets-that-layers-add-up"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "At the end the shadow should be 8. Plan: 3 thin color layers, one step darker each.",
+      "a": "value 5",
+      "no": {
+       "value 8": "forgets-that-layers-add-up",
+       "value 7": "forgets-that-layers-add-up"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "gray-first-color-second",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "a lemon and its shadow",
+      "c": "yellow, a little brown for the dark side"
+     },
+     {
+      "o": "a closed book, standing",
+      "c": "one blue for all faces"
+     },
+     {
+      "o": "a potato on a cloth",
+      "c": "a light brown for the potato and one color for the cloth"
+     }
+    ]
+   },
+   "materials": "paper, soft pencil or gray colored pencil, colored pencils; or gray and colored watercolor, brush, water",
+   "setup": "subject: {o}; color: {c}; light from the left",
+   "ask": "plan on a corner: lightest place, darkest place, three tones | gray layer: big shapes only, ten minutes; keep the lightest place free | wipe off loose dust, or wait until the paint is dry | color over it in a thin even layer; do not press to make shadows, the gray does that | check: half close your eyes; do light and dark still sit where the plan says? | last: two or three small marks on top",
+   "watch": [
+    {
+     "see": "the color looks dirty",
+     "means": "loose gray mixed with it",
+     "next": "a lighter gray layer, dust tipped off"
+    },
+    {
+     "see": "the form is gone",
+     "means": "the color layer was too thick",
+     "next": "leave the next one thinner"
+    },
+    {
+     "see": "all is too dark",
+     "means": "gray and color added up",
+     "next": "begin with lighter grays"
+    },
+    {
+     "see": "you drew details below",
+     "means": "they are hard to cover",
+     "next": "go over them once and set them again on top"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade | with paint: paint only with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first | brush never in the mouth, never shape its tip with the lips | paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after | wash hands with soap and water, never with thinner | no solvent or thinner at all, also none that is “odorless”; no powder pigments; no spray | real oil paint, also the kind that mixes with water, is not used on this card: only after sixth grade, with a grown-up beside you, the AP seal and no warning on the label, and no solvent"
+  },
+  {
+   "id": "with-and-without",
+   "can": "half",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a green pear",
+      "q": "the round form"
+     },
+     {
+      "p": "a blue box",
+      "q": "the difference between the three faces"
+     },
+     {
+      "p": "a red cloth with one large fold",
+      "q": "the depth of the fold"
+     }
+    ]
+   },
+   "materials": "paper, gray pencil, colored pencils; or water-based paint",
+   "setup": "draw {p} twice, side by side, same light",
+   "ask": "left: three grays first, then one thin layer of color | right: color alone, darker where it is in shade, no gray | give both the same time, ten minutes | compare: which one shows {q} better? which one has the clearer color? | look with half-closed eyes, then from across the room | write: gray below helps when ..., I leave it out when ... | try on a strip how much darker one layer of your color makes a middle gray",
+   "watch": [
+    {
+     "see": "both look the same",
+     "means": "your grays were very light",
+     "next": "make the darkest gray two steps darker"
+    },
+    {
+     "see": "the right one is better",
+     "means": "that happens; you watched the tone while coloring",
+     "next": "write down what you did"
+    },
+    {
+     "see": "the left one looks dull",
+     "means": "gray dulls bright color",
+     "next": "keep the gray away from the lit side"
+    },
+    {
+     "see": "you spent much longer on one of them",
+     "means": "then the trial is not fair",
+     "next": "set a timer"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade | with paint: paint only with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first | brush never in the mouth, never shape its tip with the lips | paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after | wash hands with soap and water, never with thinner | no solvent or thinner at all, also none that is “odorless”; no powder pigments; no spray | real oil paint, also the kind that mixes with water, is not used on this card: only after sixth grade, with a grown-up beside you, the AP seal and no warning on the label, and no solvent"
+  }
+ ],
+ "left_out": {
+  "mixing tones and scales": "value-scale-and-tonal-range",
+  "glazes in general": "glazing-and-layering-in-painting",
+  "oil and thinner": "only a grown-up’s matter here; water-based layers and pencils do the job"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Underpainting (opened)",
+  "https://www.nationalgallery.org.uk/paintings/glossary/grisaille (opened: painted in one color, usually gray, forms shown by tone)",
+  "numbers for layers: our own simple rule for the game, “each see-through layer one step darker”; real paint differs, so test"
+ ],
+ "lines": {
+  "layer": "you make a picture in two steps: first an underlayer in one gray or brown, then see-through color. when does this job belong?",
+  "layer.u": "it is about large shapes of light and dark",
+  "layer.c": "it is about hue or small marks, and it must lie on top",
+  "layer.b": "it is about planning or testing",
+  "layer.w1": "a large dark shape in one color",
+  "layer.w2": "two darks become one large shape",
+  "layer.w3": "the lightest place is kept free",
+  "layer.w4": "a large shape gets its tone",
+  "layer.w5": "this is form in one color",
+  "layer.w6": "the dark places are fixed now",
+  "layer.w7": "tones are set against each other",
+  "layer.w8": "only light and dark count here",
+  "layer.w9": "the check belongs here, while it is all in one color",
+  "layer.w10": "light and dark are still being set",
+  "layer.w11": "this is a question of hue",
+  "layer.w12": "they are colored marks on top",
+  "layer.w13": "see-through color over tone",
+  "layer.w14": "The hue goes over the gray.",
+  "layer.w15": "the last spark lies on top of everything",
+  "layer.w16": "small marks would be covered if they came sooner",
+  "layer.w17": "light with a hue is painted now",
+  "layer.w18": "Yellow comes on top of the tones.",
+  "layer.w19": "on top, so that nothing covers it",
+  "layer.w20": "the gray does the form, green does the hue",
+  "layer.w21": "this is a test",
+  "layer.w22": "this is planning",
+  "layer.w23": "the model is set up first",
+  "layer.w24": "the tool is made first",
+  "layer.w25": "the sheet gets ready",
+  "layer.w26": "a check comes before any paint is opened",
+  "layer.w27": "the place is fixed first",
+  "layer.w28": "the plan is written down",
+  "layer.w29": "a test on scrap comes first",
+  "layer.w30": "you look before you paint",
+  "plan.i1": "What does that tell you?",
+  "plan.i1.why": "Tone is how light or dark something is. Red and green can have the same tone.",
+  "plan.i2": "What is missing?",
+  "plan.i2.why": "Faces with the same tone melt together, however lovely the reds are.",
+  "plan.i3": "Why?",
+  "plan.i3.why": "The colors also differ in tone, and tone makes the form.",
+  "plan.i4": "What is the trouble?",
+  "plan.i4.why": "Small marks belong on top, at the end.",
+  "plan.i5": "What have you lost?",
+  "plan.i5.why": "A covering layer hides what lies below. You would have to set all tones again.",
+  "plan.i6": "What do you get?",
+  "plan.i6.why": "Let it dry first. A hair dryer is not needed, patience is.",
+  "plan.i7": "What can happen?",
+  "plan.i7.why": "Watercolor can be loosened with water again. Go over it once, lightly.",
+  "plan.i8": "How will the picture look?",
+  "plan.i8.why": "See-through color cannot make a dark layer light.",
+  "plan.i9": "What do you do?",
+  "plan.i9.why": "Thin layers only make it darker.",
+  "plan.i10": "What do you answer?",
+  "plan.i10.why": "It carries light and dark. The rest comes on top.",
+  "plan.i11": "What do you say?",
+  "plan.i11.why": "It is one way of working. Others put color down at once and watch the tone while they do.",
+  "plan.i12": "Which gray lies below the lit side?",
+  "plan.i12.why": "Yellow is light. Gray below it would dull and darken it.",
+  "plan.i13": "Who made an underlayer?",
+  "plan.i13.why": "It needs one color with light and dark steps, no matter which.",
+  "plan.i14": "What do you expect to see?",
+  "plan.i14.why": "Painters used it to make painted figures look carved.",
+  "plan.i15": "What do you learn from this trial?",
+  "plan.i15.why": "Only one thing differs, so you can see what it does.",
+  "plan.i16": "Where was the tone lost?",
+  "plan.i16.why": "A layer of color also has a tone. Check in gray after each step.",
+  "plan.i17": "What do you try next time?",
+  "plan.i17.why": "Loose gray dust mixes with the color. A thin or harder layer smears less.",
+  "plan.i18": "Do you need an underlayer?",
+  "plan.i18.why": "Ask whether tone or color gives you trouble in this picture.",
+  "plan.i19": "Which note belongs to an underlayer?",
+  "plan.i19.why": "Numbers for tones, no hues and no small parts.",
+  "plan.i20": "What do you change?",
+  "plan.i20.why": "A few large shapes of light and dark can be read from far away.",
+  "plan.i21": "What would you do?",
+  "plan.i21.why": "The tones are the base, and gray over color dulls it.",
+  "plan.i22": "What do you do instead?",
+  "plan.i22.why": "No solvent is used here. Gray pencil or water paint teaches the same thing. Real oil paint, also the kind that mixes with water, is only for after sixth grade.",
+  "plan.i23": "Can that be right?",
+  "plan.i23.why": "Tone comes from the thing and from the light on it. Compare them with half-closed eyes.",
+  "plan.i24": "What is the gray layer good for here?",
+  "plan.i24.why": "A covering red hides the gray. You must set light and dark in the red itself.",
+  "plan.i25": "Why is this a good moment?",
+  "plan.i25.why": "Mistakes in tone are cheaper to mend before color is on top.",
+  "plan.i26": "What is the tone at the end?",
+  "plan.i26.why": "3 plus 1 is 4 in this simple game model. Real paint differs, so test it on a strip.",
+  "plan.i27": "What is the tone at the end?",
+  "plan.i27.why": "4 plus 2 is 6 in this simple game model. Real paint differs, so test it on a strip.",
+  "plan.i28": "What is the tone at the end?",
+  "plan.i28.why": "2 plus 3 is 5 in this simple game model. Real paint differs, so test it on a strip.",
+  "plan.i29": "Which tone does the underlayer get?",
+  "plan.i29.why": "Count back: 6 minus 2 is 4. This is a simple game model.",
+  "plan.i30": "Which tone does the underlayer get?",
+  "plan.i30.why": "Count back: 8 minus 3 is 5. This is a simple game model."
+ }
+}

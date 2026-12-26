@@ -1,0 +1,194 @@
+{
+ "title": "Figure proportions and balance",
+ "intro": "You are learning a guide for a standing figure, using the head as a ruler, and how the body keeps its balance. The guide is an average, and real bodies differ.",
+ "errors": {
+  "mixes-the-sides": {
+   "means": "You may be mixing the person’s own sides with the sides on the paper.",
+   "next": "Say first: do you see them from the front or from behind?"
+  },
+  "thinks-weight-is-always-shared": {
+   "means": "You may be expecting both legs to carry the same, like a post.",
+   "next": "Ask which foot could be lifted at once."
+  },
+  "counts-wrong": {
+   "means": "Your number may not fit the guide.",
+   "next": "Write the guide beside the number, then work it out."
+  },
+  "takes-the-guide-for-a-law": {
+   "means": "You may be mending a person to fit the guide.",
+   "next": "Measure the picture, and let the picture win."
+  },
+  "looks-at-the-surface": {
+   "means": "You may be looking at clothes, faces or shading first.",
+   "next": "Cover the details and compare the big lengths."
+  },
+  "expects-one-carrying-leg": {
+   "means": "You may be looking for one carrying leg although nothing has tipped.",
+   "next": "Ask: is the belt level, and does the head stand over the gap?"
+  }
+ },
+ "tasks": {
+  "which-leg-carries": {
+   "title": "Which leg carries",
+   "about": "This checks that you can tell from words which leg carries a standing figure."
+  },
+  "head-by-head": {
+   "title": "Head by head",
+   "about": "This checks that you can use the head as a ruler and find the measure that does not fit."
+  },
+  "a-person-on-a-strip": {
+   "title": "A person on a strip",
+   "materials": "Paper strip, ruler, pencil, paper.",
+   "setup": "Your made-up figure wears everyday clothes. It is this one: {a}.",
+   "say": "1. Mark the heads on the strip and number them from the ground up.\n2. Set the marks for this figure, measured from the ground: {m}.\n3. Lay the strip on the paper and copy the marks.\n4. Draw head, trunk, legs and arms as simple shapes between the marks. Pose: {p}.\n5. Check alone: do the arms fit the guide or your own plan? Hanging finger tips reach about mid-thigh. Stretched out, they reach about as wide as the figure is tall.\n6. Draw the clothes last.\n7. Change one length on purpose and write what it does.",
+   "watch": [
+    {
+     "see": "If the legs came out too short:",
+     "means": "The middle was put at the belly button.",
+     "next": "Halve the strip and begin the legs there."
+    },
+    {
+     "see": "If the arms no longer fit when they swing up:",
+     "means": "The length changed with the pose.",
+     "next": "Measure shoulder to elbow and elbow to wrist in both poses."
+    },
+    {
+     "see": "When your figure is not like the guide and you wanted that:",
+     "means": "Then it is a style.",
+     "next": "Write down which length you changed."
+    },
+    {
+     "see": "If the figure looks like nobody you know:",
+     "means": "That is right, because it is made up.",
+     "next": "Give it a name."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade.\nUse made-up faces and people only. Nobody’s real face or body is judged, copied, measured or photographed."
+  },
+  "two-bars-and-a-foot": {
+   "title": "Two bars and a foot",
+   "materials": "Stiff paper, blunt scissors, a thread with a paper clip as a weight, pencil, ruler.",
+   "setup": "Cut a head oval, a long shoulder bar, a shorter hip bar and four limb strips. Lay them flat, as a figure facing you.",
+   "say": "1. Start with bars level, legs straight, head over the gap.\n2. Now let {l} carry: slide this foot under the head.\n3. Tip the hip bar, higher on the {f} side of the figure.\n4. Bend the {o} knee. Without the bend, that leg is now too long.\n5. Tip the shoulder bar a little the other way.\n6. Hang the thread from the neck pit. Does it end near the carrying foot?\n7. Trace the figure and dress it.\n8. Alone, write one sentence: “The hip sinks where …”",
+   "watch": [
+    {
+     "see": "If both legs are still straight and the hip bar is tipped:",
+     "means": "One foot now hangs lower than the other.",
+     "next": "Bend the knee on the lower side."
+    },
+    {
+     "see": "If the thread ends between the feet:",
+     "means": "The weight is still shared.",
+     "next": "Slide the whole upper part toward the carrying foot."
+    },
+    {
+     "see": "If the wrong side is tipped:",
+     "means": "The figure faces you, so its left is on your right.",
+     "next": "Write L and R on its feet."
+    },
+    {
+     "see": "If the shoulders stayed level:",
+     "means": "That can be, since not everybody stands alike.",
+     "next": "Look whether the head is still over the foot."
+    }
+   ],
+   "safety": "Cut with blunt scissors, sitting down.\nDo not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade.\nThe clip is a small part, so put it away after."
+  }
+ },
+ "lines": {
+  "carry": "A standing figure in a drawing. Nobody holds it. Which leg carries the weight? Left and right are the person’s own sides. Tap one. Then tap the check mark.",
+  "carry.l": "The left leg stands under the body, the right one is free.",
+  "carry.r": "The right leg stands under the body, the left one is free.",
+  "carry.b": "The body stands over the gap between the feet.",
+  "carry.w1": "A foot in the air carries nothing.",
+  "carry.w2": "The hip sinks on the side of the loose leg.",
+  "carry.w3": "Facing us, our right is the person’s left.",
+  "carry.w4": "The kicking leg is free, so the other one carries.",
+  "carry.w5": "The body stands over the left foot.",
+  "carry.w6": "Facing us, our left is the person’s right, and that leg is loose.",
+  "carry.w7": "From behind, our left is the person’s left.",
+  "carry.w8": "The hip pushes out over the carrying leg.",
+  "carry.w9": "A foot that only rests carries little.",
+  "carry.w10": "Only the free foot can be lifted at once.",
+  "carry.w11": "The drawn-up foot carries nothing.",
+  "carry.w12": "The hip sinks on the side of the loose leg.",
+  "carry.w13": "Facing us, our left is the person’s right.",
+  "carry.w14": "The drawing foot must be free to move.",
+  "carry.w15": "The body stands over the right foot.",
+  "carry.w16": "Facing us, our right is the person’s left, and that leg is loose.",
+  "carry.w17": "From behind, our left is the person’s left, and that leg is loose.",
+  "carry.w18": "The hip is higher over the carrying leg.",
+  "carry.w19": "The ball would show the weight.",
+  "carry.w20": "A carrying foot could not be left out.",
+  "carry.w21": "The body stands over the gap.",
+  "carry.w22": "No hip has sunk, so no leg is loose.",
+  "carry.w23": "The middle of the A lies between the feet.",
+  "carry.w24": "Equal weight presses equally deep.",
+  "carry.w25": "Each foot holds its half.",
+  "carry.w26": "The load lies between the feet.",
+  "carry.w27": "Nothing has tipped to one side.",
+  "carry.w28": "Equal halves have no loose leg.",
+  "carry.w29": "From the middle one can start either way.",
+  "carry.w30": "The head stands over the gap.",
+  "reach.i1": "What do you check first, if no style is meant? Tap one. Then tap the check mark.",
+  "reach.i1.why": "By the guide the finger tips reach about the middle of the thigh.",
+  "reach.i2": "What is odd by the guide? Tap one. Then tap the check mark.",
+  "reach.i2.why": "The elbows lie about at the waist, so the upper arm is as long as from shoulder to waist.",
+  "reach.i3": "What happens to the legs? Tap one. Then tap the check mark.",
+  "reach.i3.why": "The middle lies lower, about where the legs begin. The belly button is higher.",
+  "reach.i4": "What did the maker do? Tap one. Then tap the check mark.",
+  "reach.i4.why": "Many classical figures are eight heads tall on purpose.",
+  "reach.i5": "What do you say about it? Tap one. Then tap the check mark.",
+  "reach.i5.why": "A guide helps to notice the change. It does not forbid it.",
+  "reach.i6": "Where do the hands go? Tap one. Then tap the check mark.",
+  "reach.i6.why": "The guide is an average. The person in front of you is not.",
+  "reach.i7": "Whose head is drawn larger? Tap one. Then tap the check mark.",
+  "reach.i7.why": "The same height divided by fewer heads gives larger heads.",
+  "reach.i8": "What can this count not tell you? Tap one. Then tap the check mark.",
+  "reach.i8.why": "The legs are folded, so a part of the height is missing.",
+  "reach.i9": "What will viewers feel? Tap one. Then tap the check mark.",
+  "reach.i9.why": "The carrying foot must stand about under the body.",
+  "reach.i10": "What do you mend? Tap one. Then tap the check mark.",
+  "reach.i10.why": "The hip is higher over the carrying leg.",
+  "reach.i11": "What does that do for the figure? Tap one. Then tap the check mark.",
+  "reach.i11.why": "The upper body answers the tilt below, so the head stays over the foot.",
+  "reach.i12": "What no longer fits? Tap one. Then tap the check mark.",
+  "reach.i12.why": "When a hip sinks, that knee must bend. Two straight legs keep the belt level.",
+  "reach.i13": "What do you answer? Tap one. Then tap the check mark.",
+  "reach.i13.why": "A few big forms show under the skin. The names are no condition.",
+  "reach.i14": "What causes the bulge? Tap one. Then tap the check mark.",
+  "reach.i14.why": "A muscle pulls by getting shorter, and then it is thicker in the middle.",
+  "reach.i15": "What do you do with the guide for standing adults? Tap one. Then tap the check mark.",
+  "reach.i15.why": "Trunk and arms can be compared. The seated legs are drawn as they are.",
+  "reach.i16": "Which step belongs at the end? Tap one. Then tap the check mark.",
+  "reach.i16.why": "Details sit on lengths. If a length changes, the details would have to go.",
+  "reach.i17": "Which check is quickest? Tap one. Then tap the check mark.",
+  "reach.i17.why": "A strip shows at once which length does not fit your plan.",
+  "reach.i18": "What will most viewers say? Tap one. Then tap the check mark.",
+  "reach.i18.why": "Children have larger heads for their height, so fewer heads tall reads as younger.",
+  "reach.i19": "How tall is the whole figure by the guide of seven and a half heads? Tap one. Then tap the check mark.",
+  "reach.i19.why": "3 times seven and a half is 22.5.",
+  "reach.i20": "How tall is the whole figure by the guide of seven and a half heads? Tap one. Then tap the check mark.",
+  "reach.i20.why": "4 times seven and a half is 30.",
+  "reach.i21": "How tall is the whole figure by the guide of seven and a half heads? Tap one. Then tap the check mark.",
+  "reach.i21.why": "2 times seven and a half is 15.",
+  "reach.i22": "How tall is the whole figure by the guide of seven and a half heads? Tap one. Then tap the check mark.",
+  "reach.i22.why": "6 times seven and a half is 45.",
+  "reach.i23": "At which height above the ground do the legs begin, by the guide? Tap one. Then tap the check mark.",
+  "reach.i23.why": "The middle of the height lies about where the legs begin: half of 24.",
+  "reach.i24": "At which height above the ground do the legs begin, by the guide? Tap one. Then tap the check mark.",
+  "reach.i24.why": "The middle of the height lies about where the legs begin: half of 18.",
+  "reach.i25": "At which height above the ground do the legs begin, by the guide? Tap one. Then tap the check mark.",
+  "reach.i25.why": "The middle of the height lies about where the legs begin: half of 32.",
+  "reach.i26": "How high above the ground are the knees, by the guide? Tap one. Then tap the check mark.",
+  "reach.i26.why": "The knees lie about a quarter of the way up: 28 divided by 4.",
+  "reach.i27": "How high above the ground are the knees, by the guide? Tap one. Then tap the check mark.",
+  "reach.i27.why": "The knees lie about a quarter of the way up: 40 divided by 4.",
+  "reach.i28": "How high above the ground are the knees, by the guide? Tap one. Then tap the check mark.",
+  "reach.i28.why": "The knees lie about a quarter of the way up: 16 divided by 4.",
+  "reach.i29": "How far is it from finger tips to finger tips, by the guide? Tap one. Then tap the check mark.",
+  "reach.i29.why": "Arms stretched out sideways reach about as far as the person is tall.",
+  "reach.i30": "How far is it from finger tips to finger tips, by the guide? Tap one. Then tap the check mark.",
+  "reach.i30.why": "Arms stretched out sideways reach about as far as the person is tall."
+ }
+}

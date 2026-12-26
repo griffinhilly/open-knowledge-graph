@@ -1,0 +1,207 @@
+{
+ "title": "Keeping the heat in",
+ "intro": "You are learning how heat leaves a home. You find gaps and count layers, and grown-ups and contractors do the sealing.",
+ "errors": {
+  "more-is-better": {
+   "means": "This takes more force, more product or a bigger size. More does not always help.",
+   "next": "Ask where the extra goes."
+  },
+  "does-not-know-it-yet": {
+   "means": "This answer does not fit the case. This fact may be new to you.",
+   "next": "Read the reason, then find the word in the case that points to it."
+  },
+  "goes-by-price": {
+   "means": "Here the price decided alone. You may be seeing only the number at the bottom.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "reads-past-the-case": {
+   "means": "A word or a number in the case was passed over. You may have read fast.",
+   "next": "Read the case again and put a finger on each number, time and place."
+  },
+  "goes-by-the-look": {
+   "means": "This goes by how it looks. What matters may not be visible.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "wrong-number": {
+   "means": "This number does not fit. You may have used the wrong size, unit or step.",
+   "next": "Write each number with its unit, then do the sum again."
+  },
+  "old-rule": {
+   "means": "This follows a rule that many people repeat. You may have heard it often and never tested it.",
+   "next": "Ask what would have to be true for this rule to work here."
+  },
+  "stays-in-danger": {
+   "means": "This step leaves somebody in danger. It may not be clear yet who could get hurt.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "sure-too-soon": {
+   "means": "This calls something proved that is only possible. One sign may look like the whole story.",
+   "next": "Name one other cause that would leave the same sign."
+  },
+  "treats-the-trace": {
+   "means": "This cleans or covers the sign and leaves the cause. What is out of sight is not mended.",
+   "next": "Ask what made this, and whether it is still there."
+  },
+  "does-too-much": {
+   "means": "This job belongs to a grown-up or a licensed professional. You may want to help or to save money.",
+   "next": "Ask what is the worst thing that could happen, and who is trained for it."
+  },
+  "heat-as-c": {
+   "means": "A solid thing is part of this case. But the heat does not pass through it from piece to piece.",
+   "next": "Ask what carries the heat over the last bit of the way."
+  },
+  "heat-as-a": {
+   "means": "There is air around, as nearly everywhere. But here the air is not what carries the heat.",
+   "next": "Ask whether it would still happen if the air stood still."
+  },
+  "heat-as-r": {
+   "means": "Warmth or cold that you feel can seem to shine at you. But here things touch, or air moves.",
+   "next": "Ask whether the heat could cross an empty space."
+  }
+ },
+ "tasks": {
+  "how-does-heat-travel": {
+   "title": "How does the heat travel?",
+   "about": "This checks that you can tell the three ways of heat apart."
+  },
+  "seal-or-stuff": {
+   "title": "Seal or stuff?",
+   "about": "This checks that you can choose between closing a gap and adding a layer, and say why."
+  },
+  "how-much-to-fill": {
+   "title": "How much to fill?",
+   "about": "This checks that you can work out the space inside a box."
+  },
+  "wall-of-100-squares": {
+   "title": "A wall of 100 squares",
+   "materials": "Squared paper, two colored pencils, a calculator if you like.",
+   "setup": "The wall has 100 squares.\n{wall}.",
+   "say": "Draw 10 by 10 squares and color the parts.\nFor each part: squares divided by R; that is its loss.\nWhich part loses most? how much of the wall is it?\nAdd up the losses; 100 divided by the sum is the R of the whole wall.\nThen compare:\n{key}\nWrite one sentence for somebody who says: “The number on the package is the R of my wall.”\nLast: which part would you change first, and who does it?",
+   "watch": [
+    {
+     "see": "If you took the average of the two R numbers:",
+     "means": "That looks fair and comes out too high.",
+     "next": "Divide each area by its own R first."
+    },
+    {
+     "see": "If the small part loses as much as the large one:",
+     "means": "That is the point of this card.",
+     "next": "Say it in one sentence with “although”."
+    },
+    {
+     "see": "If you wrote “more filling” as the first change:",
+     "means": "It cannot cover the wood.",
+     "next": "Look for a layer without breaks."
+    },
+    {
+     "see": "If a real gap with moving air came to your mind:",
+     "means": "This sum does not count air.",
+     "next": "Write below it: gaps first."
+    }
+   ],
+   "safety": "Paper only: no tool, no blade, no chemical, no ladder. Never seal a vent or an air opening of a furnace, water heater or fireplace. Working CO alarms on every floor.",
+   "values": {
+    "5 + 5 = 10, so the whole wall is only R10. A quarter of the wall loses half of the heat": "5 + 5 = 10, so the whole wall is only R10. A quarter of the wall loses half of the heat.",
+    "4 + 4 = 8, so the whole wall is R12.5. A fifth of the wall loses half of the heat": "4 + 4 = 8, so the whole wall is R12.5. A fifth of the wall loses half of the heat.",
+    "3.75 + 2.5 = 6.25, so the whole wall is R16. The board helps the wood most": "3.75 + 2.5 = 6.25, so the whole wall is R16. The board helps the wood most.",
+    "5 + 4 + 5 = 14, so the whole wall is about R7. Five bare squares lose as much as 75 filled ones": "5 + 4 + 5 = 14, so the whole wall is about R7. Five bare squares lose as much as 75 filled ones."
+   }
+  }
+ },
+ "lines": {
+  "heat": "How does most of the heat travel here? Tap one. Then tap the check mark.",
+  "heat.c": "It passes from piece to piece where things touch.",
+  "heat.a": "The air moves and takes the heat along.",
+  "heat.r": "Rays need no touch and no wind.",
+  "heat.w1": "Metal passes heat from the bowl to the handle.",
+  "heat.w2": "Tile takes heat from skin faster than wool.",
+  "heat.w3": "Wood lets heat through faster than the insulation beside it.",
+  "heat.w4": "Steel leads heat out through the wall.",
+  "heat.w5": "Metal joins inside and outside.",
+  "heat.w6": "One slab reaches from the warm room into the cold.",
+  "heat.w7": "Hand and glass touch.",
+  "heat.w8": "Metal brings heat to the ice quickly.",
+  "heat.w9": "The towel is a poor path between pan and wood.",
+  "heat.w10": "The still air that slowed the heat has been squeezed out.",
+  "heat.w11": "Outdoor air streams in.",
+  "heat.w12": "Warm air is lighter and rises through the hole.",
+  "heat.w13": "Moving air takes the warm layer away.",
+  "heat.w14": "A fan pushes hot air at you.",
+  "heat.w15": "Air has passed there for years and left its dust.",
+  "heat.w16": "Cold, heavy air flows out and down.",
+  "heat.w17": "Air rises from the radiator and turns it.",
+  "heat.w18": "Wind pushes in at the edges.",
+  "heat.w19": "Warm air leaves and cold air takes its place.",
+  "heat.w20": "The fan moves the warm air itself.",
+  "heat.w21": "Light passes the glass and turns to heat on your skin.",
+  "heat.w22": "Only the side that sees the fire gets it.",
+  "heat.w23": "Foil mirrors heat rays.",
+  "heat.w24": "Dark cloth takes up more of the sunlight.",
+  "heat.w25": "Its rays go down, while warm air would go up.",
+  "heat.w26": "Glowing wires send out heat rays.",
+  "heat.w27": "The arm sends out more than the pane sends back.",
+  "heat.w28": "White sends more sunlight back.",
+  "heat.w29": "The film turns back part of the heat rays.",
+  "heat.w30": "The leaves stop the sun's rays.",
+  "wall.i1": "What helps most? Tap one. Then tap the check mark.",
+  "wall.i1.why": "Wind goes past the insulation; so it is with a leaky home.",
+  "wall.i2": "What was probably forgotten? Tap one. Then tap the check mark.",
+  "wall.i2.why": "Air passes beside the layer, however thick it is.",
+  "wall.i3": "Why in this order? Tap one. Then tap the check mark.",
+  "wall.i3.why": "A worker can close only what can be seen and reached.",
+  "wall.i4": "Through which does heat pass faster? Tap one. Then tap the check mark.",
+  "wall.i4.why": "A small R means a fast path.",
+  "wall.i5": "What do filling and wood lose? Tap one. Then tap the check mark.",
+  "wall.i5.why": "75 ÷ 15 is 5, and 25 ÷ 5 is 5.",
+  "wall.i6": "What does it do that more filling cannot? Tap one. Then tap the check mark.",
+  "wall.i6.why": "A layer without breaks covers the weak stripes.",
+  "wall.i7": "What is the most this filling can reach? Tap one. Then tap the check mark.",
+  "wall.i7.why": "5 times 3 is 15.",
+  "wall.i8": "What happens to its R? Tap one. Then tap the check mark.",
+  "wall.i8.why": "The still air in the fluff does the work, and half of its depth is gone.",
+  "wall.i9": "Why may flakes fit better? Tap one. Then tap the check mark.",
+  "wall.i9.why": "A mat leaves gaps at each corner; blown flakes flow around them.",
+  "wall.i10": "What do you get for it? Tap one. Then tap the check mark.",
+  "wall.i10.why": "Trained people spray it; people and pets stay out for at least 24 hours.",
+  "wall.i11": "What is wrong? Tap one. Then tap the check mark.",
+  "wall.i11.why": "A tight home needs planned fresh air, for example fans or a machine that saves the heat.",
+  "wall.i12": "What do you say? Tap one. Then tap the check mark.",
+  "wall.i12.why": "Without air the flame makes carbon monoxide, and it has no smell.",
+  "wall.i13": "What is the check looking for? Tap one. Then tap the check mark.",
+  "wall.i13.why": "In a tighter home a fan can pull exhaust back down; Energy Star asks for this check.",
+  "wall.i14": "What do you use? Tap one. Then tap the check mark.",
+  "wall.i14.why": "Flames and embers near curtains and foam start fires.",
+  "wall.i15": "What do you know now? Tap one. Then tap the check mark.",
+  "wall.i15.why": "Without a push from wind or cold, air hardly moves.",
+  "wall.i16": "What does the family do? Tap one. Then tap the check mark.",
+  "wall.i16.why": "It may be vermiculite with asbestos; EPA says leave it, store nothing there, keep children out.",
+  "wall.i17": "Who closes it, and with what? Tap one. Then tap the check mark.",
+  "wall.i17.why": "Foam and cloth can burn there.",
+  "wall.i18": "What do you ask? Tap one. Then tap the check mark.",
+  "wall.i18.why": "R counts the layer; the gaps decide what it is worth.",
+  "wall.i19": "Where do you look first in A? Tap one. Then tap the check mark.",
+  "wall.i19.why": "Below it lies a cold space, so the floor is part of the shell.",
+  "wall.i20": "Which of these can still help? Tap one. Then tap the check mark.",
+  "wall.i20.why": "It can be taken away again. It stays off heaters and never blocks a room’s only air opening for a gas appliance.",
+  "wall.i21": "How many cubic feet of flakes? Tap one. Then tap the check mark.",
+  "wall.i21.why": "20 × 30 × 1.",
+  "wall.i22": "How many cubic feet? Tap one. Then tap the check mark.",
+  "wall.i22.why": "Half the depth, half the amount.",
+  "wall.i23": "How many bags are bought? Tap one. Then tap the check mark.",
+  "wall.i23.why": "300 ÷ 40 is 7.5, so 8 whole bags.",
+  "wall.i24": "After how many years has it paid? Tap one. Then tap the check mark.",
+  "wall.i24.why": "300 divided by 60 (invented prices).",
+  "wall.i25": "Which home may be tight and short of fresh air? Tap one. Then tap the check mark.",
+  "wall.i25.why": "Damp that cannot leave shows on cold surfaces first.",
+  "wall.i26": "Which path does the saying forget? Tap one. Then tap the check mark.",
+  "wall.i26.why": "Warm air rises, but heat goes to every colder side.",
+  "wall.i27": "What follows? Tap one. Then tap the check mark.",
+  "wall.i27.why": "The gas from the can burns; children are out of the room in any case.",
+  "wall.i28": "What has the wall become? Tap one. Then tap the check mark.",
+  "wall.i28.why": "Water settles on the coldest spot; more fresh air and a warmer corner help.",
+  "wall.i29": "Why does it hardly work there? Tap one. Then tap the check mark.",
+  "wall.i29.why": "Foil turns back rays and needs an air space in front of it.",
+  "wall.i30": "What comes first? Tap one. Then tap the check mark.",
+  "wall.i30.why": "The gas has no smell; go back only when the responders say so."
+ }
+}

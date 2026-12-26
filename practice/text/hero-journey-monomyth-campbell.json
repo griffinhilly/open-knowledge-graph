@@ -88,7 +88,7 @@
   }
  },
  "lines": {
-  "stage": "In which part of Campbell’s pattern would this scene stand?",
+  "stage": "In which part of Campbell’s pattern would this scene stand? Tap one. Then tap the check mark.",
   "stage.d": "The hero is still at home or just leaving it.",
   "stage.i": "The hero is in the other world and has to pass something.",
   "stage.r": "The prize is won, and the way home begins or ends.",
@@ -122,7 +122,7 @@
   "stage.w28": "He is at home in two worlds.",
   "stage.w29": "Home has something from the journey.",
   "stage.w30": "She is on the run, and home is near.",
-  "objection": "What would a critic say to this use of Campbell’s pattern?",
+  "objection": "What would a critic say to this use of Campbell’s pattern? Tap one. Then tap the check mark.",
   "objection.p": "Cases that do not fit were left out.",
   "objection.m": "Women are left out or only stand by the road.",
   "objection.c": "Place, language and use of the story are cut away.",

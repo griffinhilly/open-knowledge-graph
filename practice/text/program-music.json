@@ -1,0 +1,161 @@
+{
+ "title": "Program music",
+ "intro": "You are learning about music that a composer ties to a story or a scene. You also learn who says what about a piece.",
+ "errors": {
+  "takes-any-music-for-program-music": {
+   "means": "Moving music, or music for an occasion, can feel as if it has a story.",
+   "next": "Ask whether the composer points to something outside the music."
+  },
+  "overlooks-the-words": {
+   "means": "The story can seem to be in the music, while somebody sings it.",
+   "next": "Take the words away. Is there still a hint?"
+  },
+  "misses-the-hint": {
+   "means": "You may have looked for sung words only.",
+   "next": "Look at the title, a poem and notes in the score."
+  },
+  "does-not-match-the-change": {
+   "means": "You may have gone by the mood.",
+   "next": "Say what changes in the scene: speed, distance, number or height."
+  },
+  "goes-the-wrong-way": {
+   "means": "You may have swapped the start and the end.",
+   "next": "Tell the scene once more, step by step."
+  },
+  "takes-a-picture-for-a-fact": {
+   "means": "A vivid picture can seem like the composer’s word.",
+   "next": "Ask who said so, and where."
+  },
+  "takes-the-notes-for-the-story": {
+   "means": "Sound and story are often told in one breath.",
+   "next": "Ask whether a person who knows no story could find it in the score."
+  }
+ },
+ "lines": {
+  "prog": "What kind of music is this? Tap one. Then tap the check mark.",
+  "prog.p": "The composer points to something outside the music.",
+  "prog.w": "The story is in the words, so the term does not fit.",
+  "prog.a": "Nothing outside the music is named.",
+  "prog.w1": "This is Vivaldi’s Four Seasons of 1725, whose poems name birds, a storm and a sleeping goatherd.",
+  "prog.w2": "This is Smetana’s Vltava, and he described its stages.",
+  "prog.w3": "Mussorgsky wrote them after a show of a friend’s work.",
+  "prog.w4": "This is Beethoven’s Pastoral, though he also wrote that it is more feeling than painting.",
+  "prog.w5": "The headings give a scene, much as in a piece by William Byrd, long before the term program music.",
+  "prog.w6": "The kora carries him, and the story is in what he sings.",
+  "prog.w7": "The piano paints as well, but the text leads.",
+  "prog.w8": "An occasion is not a program.",
+  "prog.w9": "The music is sad, but “adagio” only means slowly.",
+  "prog.w10": "The horses come from the listeners, not from the composer.",
+  "scene.i1": "Which change copies this most directly? Tap one. Then tap the check mark.",
+  "scene.i1.why": "Speed copies speed: a faster beat copies a faster train.",
+  "scene.i2": "Which change copies this most directly? Tap one. Then tap the check mark.",
+  "scene.i2.why": "What is near sounds louder than what is far.",
+  "scene.i3": "What should the instruments do? Tap one. Then tap the check mark.",
+  "scene.i3.why": "Far away means softer, and the speed of the steps need not change.",
+  "scene.i4": "Which line fits its path? Tap one. Then tap the check mark.",
+  "scene.i4.why": "Up in the air is shown by up in pitch, a picture that many composers use.",
+  "scene.i5": "Which line fits its path? Tap one. Then tap the check mark.",
+  "scene.i5.why": "Down in space is shown by down in pitch.",
+  "scene.i6": "What fits best? Tap one. Then tap the check mark.",
+  "scene.i6.why": "A clock is even, short and quiet.",
+  "scene.i7": "How should the melody be played? Tap one. Then tap the check mark.",
+  "scene.i7.why": "Gliding has no gaps, and neither has legato.",
+  "scene.i8": "How should the melody be played? Tap one. Then tap the check mark.",
+  "scene.i8.why": "Each peck is short and has a gap after it.",
+  "scene.i9": "Which change copies this most directly? Tap one. Then tap the check mark.",
+  "scene.i9.why": "Number copies number, so more birds mean more parts.",
+  "scene.i10": "Which change copies this most directly? Tap one. Then tap the check mark.",
+  "scene.i10.why": "Fewer people, fewer parts.",
+  "scene.i11": "What should the beat do? Tap one. Then tap the check mark.",
+  "scene.i11.why": "The walker stops, so the pulse stops as well.",
+  "scene.i12": "How can listeners know it is the same person? Tap one. Then tap the check mark.",
+  "scene.i12.why": "The theme says who it is, and the change says what happened to him.",
+  "scene.i13": "How can listeners know him each time? Tap one. Then tap the check mark.",
+  "scene.i13.why": "A returning theme works like a name; in “Peter and the Wolf” each figure has one.",
+  "scene.i14": "What shows this best? Tap one. Then tap the check mark.",
+  "scene.i14.why": "Two people, two lines, neither gives way.",
+  "scene.i15": "What shows this best? Tap one. Then tap the check mark.",
+  "scene.i15.why": "One voice: the same notes at the same time.",
+  "scene.i16": "How can one tell them apart by sound? Tap one. Then tap the check mark.",
+  "scene.i16.why": "Large things tend to sound lower than small ones.",
+  "scene.i17": "Which change copies this most directly? Tap one. Then tap the check mark.",
+  "scene.i17.why": "The drops get closer together, and so do the notes.",
+  "scene.i18": "What fits best? Tap one. Then tap the check mark.",
+  "scene.i18.why": "Sudden for sudden: a crescendo would warn us.",
+  "scene.i19": "What fits best? Tap one. Then tap the check mark.",
+  "scene.i19.why": "The light grows little by little.",
+  "scene.i20": "Which change copies this most directly? Tap one. Then tap the check mark.",
+  "scene.i20.why": "A mute or a softer tone color, then the open sound; the dance itself does not change.",
+  "scene.i21": "What shows this best? Tap one. Then tap the check mark.",
+  "scene.i21.why": "The echo is the same thing, only weaker.",
+  "scene.i22": "What shows this best? Tap one. Then tap the check mark.",
+  "scene.i22.why": "A wheel does the same thing over and over, and so does a repeated figure.",
+  "scene.i23": "Which change copies this most directly? Tap one. Then tap the check mark.",
+  "scene.i23.why": "Most stays even, and one thing is out of place.",
+  "scene.i24": "How should the piece end? Tap one. Then tap the check mark.",
+  "scene.i24.why": "Less and less sound, then none.",
+  "scene.i25": "Which plan copies this? Tap one. Then tap the check mark.",
+  "scene.i25.why": "From little to much: the number of players copies the water.",
+  "scene.i26": "What do you need for both at once? Tap one. Then tap the check mark.",
+  "scene.i26.why": "Two things happen, so two layers; the violas have the dog.",
+  "scene.i27": "Which plan fits? Tap one. Then tap the check mark.",
+  "scene.i27.why": "A secret is soft and a shout is loud.",
+  "scene.i28": "Which plan of loudness fits? Tap one. Then tap the check mark.",
+  "scene.i28.why": "It comes, is near, and is gone.",
+  "scene.i29": "What changes in the music? Tap one. Then tap the check mark.",
+  "scene.i29.why": "The laps are the same, the time for each grows.",
+  "scene.i30": "What fits best? Tap one. Then tap the check mark.",
+  "scene.i30.why": "Little happens in the scene, so little changes in the music.",
+  "who": "Somebody speaks about a piece. Where does this come from? Tap one. Then tap the check mark.",
+  "who.c": "A title, a poem, a letter or a remark by the composer is the source.",
+  "who.n": "Anybody can check it in the score or a recording.",
+  "who.l": "It is one person’s picture, and other listeners may have another.",
+  "who.w1": "She chose the words herself, and they came out with the music.",
+  "who.w2": "The storm is in the title, and anybody can check where the piccolo enters.",
+  "who.w3": "Not everybody does; people picture very different things.",
+  "who.w4": "You cannot tell that from the sound, and it would need a letter."
+ },
+ "tasks": {
+  "program-or-not": {
+   "title": "Program music or not?",
+   "about": "This checks that you can tell program music from sung stories and other music."
+  },
+  "match-sound-to-scene": {
+   "title": "Match sound to scene",
+   "about": "This checks that you can choose a change in sound that copies a change in a story."
+  },
+  "who-says-so": {
+   "title": "Who says so?",
+   "about": "This checks that you can tell the composer’s words, the notes and a listener’s picture apart."
+  },
+  "a-story-in-thirty-seconds": {
+   "title": "A story in thirty seconds",
+   "materials": "things that make a sound and cannot break, paper, pencil",
+   "setup": "Your program: {p}\nIts shape: {m}",
+   "say": "Draw a line of 30 seconds and mark where the story turns.\nFor each part, choose one tool: speed, loudness, high or low, which object, how many sounds.\nUse no words or noises that give it away.\nPerform it, or film your hands.\nAsk a partner what changed, then what they pictured, or judge your film tomorrow.\nOnly then read the program, and play it again.\nWhat did the sounds show, and what did only the title tell?",
+   "watch": [
+    {
+     "see": "If your partner pictures something quite different:",
+     "means": "That is normal, since sounds show how something moves, not what it is.",
+     "next": "Ask which change they noticed, and compare it with yours."
+    },
+    {
+     "see": "If you copied each noise of the story:",
+     "means": "That is one way, and the shape of the story is another.",
+     "next": "Leave out one noise and show it by speed or loudness."
+    },
+    {
+     "see": "If everything is equally loud:",
+     "means": "The turning point is then hard to notice.",
+     "next": "Make the calm part much softer."
+    },
+    {
+     "see": "If nobody guesses the title:",
+     "means": "No program piece needs that.",
+     "next": "Give the title and ask whether it fits."
+    }
+   ],
+   "safety": "Use nothing made of glass or china. Use no kettle and no heat, only sounds that stand for them. Keep the volume so low that you can talk over it; headphones low, or none; sing, do not shout. Nothing loud close to an ear."
+  }
+ }
+}

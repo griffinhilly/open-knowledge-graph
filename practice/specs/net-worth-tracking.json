@@ -1,0 +1,1151 @@
+{
+ "topic": "net-worth-tracking",
+ "learner": "self",
+ "understand": {
+  "def": "net worth: all that is owned, at what it would bring today, less all that is owed",
+  "neg": "it can be below zero; that is common after paying for school and says nothing about a person",
+  "what-moves": "it moves when more comes in than goes out, when values change, and with interest; swapping one thing for another or paying a debt from savings leaves it as it is",
+  "trend": "several days, listed the same way, show a direction; one day does not",
+  "limit": "it does not show how fast something can be used, nor pay, health or luck"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells what belongs on which side"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "works out net worth, also below zero, and its change"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "says what changes net worth and what the number does not tell"
+  },
+  "track": {
+   "claim": "transfer",
+   "does": "keeps a list over an invented year and draws the line"
+  }
+ },
+ "errors": {
+  "ownedowedornei-as-o": {
+   "looks": "puts something else under \"owned: it adds\"",
+   "suggests": "may have taken something that comes in or goes out for something that is there",
+   "next": "is it there tonight, and does it belong to the person?"
+  },
+  "ownedowedornei-as-d": {
+   "looks": "puts something else under \"owed: it comes off\"",
+   "suggests": "may have taken a cost for a debt",
+   "next": "must it be paid for something already received?"
+  },
+  "ownedowedornei-as-n": {
+   "looks": "puts something else under \"not on the list\"",
+   "suggests": "may have missed that it is owned or owed already",
+   "next": "is it there, or has it been received and not paid?"
+  },
+  "forgets-a-debt": {
+   "looks": "leaves one debt out",
+   "suggests": "may have lost a line",
+   "next": "tick each line as you use it"
+  },
+  "forgets-the-debts": {
+   "looks": "gives all that is owned",
+   "suggests": "may have stopped halfway",
+   "next": "now take off what is owed"
+  },
+  "gives-the-loan": {
+   "looks": "gives what is owed on it",
+   "suggests": "may have answered the other question",
+   "next": "value less loan"
+  },
+  "adds-value-and-loan": {
+   "looks": "adds value and loan",
+   "suggests": "may have lost the direction",
+   "next": "a loan makes the share smaller"
+  },
+  "one-change-only": {
+   "looks": "counts one of the two changes",
+   "suggests": "may have stopped early",
+   "next": "both lines of the sheet have moved"
+  },
+  "adds-the-debt": {
+   "looks": "adds what is owed to what is owned",
+   "suggests": "may treat all numbers alike",
+   "next": "what is owed comes off"
+  },
+  "forgets-a-thing": {
+   "looks": "leaves out one thing that is owned",
+   "suggests": "may have lost a line",
+   "next": "add up everything that is owned first"
+  },
+  "loan-ignored": {
+   "looks": "counts the full value and forgets the loan on it",
+   "suggests": "may think that the thing is paid",
+   "next": "who still has to get money for it?"
+  },
+  "turns-it-around": {
+   "looks": "gives the difference without its sign",
+   "suggests": "may have taken the smaller from the larger",
+   "next": "is more owned or more owed?"
+  },
+  "swap-is-loss": {
+   "looks": "sees a loss or a gain where one thing takes the place of another",
+   "suggests": "the money is gone from one line",
+   "next": "look at the other lines too"
+  },
+  "price-paid": {
+   "looks": "takes the old price",
+   "suggests": "what was paid is easy to remember",
+   "next": "what would somebody pay today?"
+  },
+  "income-counts": {
+   "looks": "counts pay as something owned",
+   "suggests": "both are sums of money",
+   "next": "what is there on that evening?"
+  },
+  "one-day-only": {
+   "looks": "draws too much from one day",
+   "suggests": "a single number looks final",
+   "next": "what did the days before show?"
+  },
+  "judges-the-person": {
+   "looks": "takes the number for a mark",
+   "suggests": "money is often spoken of like that",
+   "next": "what else can be behind it?"
+  },
+  "does-not-fit-the-scene": {
+   "looks": "picks something that sounds possible",
+   "suggests": "may have gone by what sounds right",
+   "next": "read the scene again: what follows from it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "owned-owed-or-neither",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "ownedowedornei",
+    "groups": {
+     "o": "owned: it adds",
+     "d": "owed: it comes off",
+     "n": "not on the list"
+    },
+    "items": [
+     {
+      "t": "Cash in a drawer",
+      "g": "o",
+      "e": {
+       "d": "ownedowedornei-as-d",
+       "n": "ownedowedornei-as-n"
+      }
+     },
+     {
+      "t": "A bicycle that is paid for",
+      "g": "o",
+      "e": {
+       "d": "ownedowedornei-as-d",
+       "n": "ownedowedornei-as-n"
+      }
+     },
+     {
+      "t": "Money in a savings account",
+      "g": "o",
+      "e": {
+       "d": "ownedowedornei-as-d",
+       "n": "ownedowedornei-as-n"
+      }
+     },
+     {
+      "t": "A violin inherited from a grandfather",
+      "g": "o",
+      "e": {
+       "d": "ownedowedornei-as-d",
+       "n": "ownedowedornei-as-n"
+      }
+     },
+     {
+      "t": "20 dollars a friend has to give back",
+      "g": "o",
+      "e": {
+       "d": "ownedowedornei-as-d",
+       "n": "ownedowedornei-as-n"
+      }
+     },
+     {
+      "t": "A deposit the landlord will return",
+      "g": "o",
+      "e": {
+       "d": "ownedowedornei-as-d",
+       "n": "ownedowedornei-as-n"
+      }
+     },
+     {
+      "t": "Shares in a company",
+      "g": "o",
+      "e": {
+       "d": "ownedowedornei-as-d",
+       "n": "ownedowedornei-as-n"
+      }
+     },
+     {
+      "t": "A house, at what it would bring today",
+      "g": "o",
+      "e": {
+       "d": "ownedowedornei-as-d",
+       "n": "ownedowedornei-as-n"
+      }
+     },
+     {
+      "t": "The part of a retirement account that is hers",
+      "g": "o",
+      "e": {
+       "d": "ownedowedornei-as-d",
+       "n": "ownedowedornei-as-n"
+      }
+     },
+     {
+      "t": "A stamp collection a dealer would buy",
+      "g": "o",
+      "e": {
+       "d": "ownedowedornei-as-d",
+       "n": "ownedowedornei-as-n"
+      }
+     },
+     {
+      "t": "The rest of a car loan",
+      "g": "d",
+      "e": {
+       "o": "ownedowedornei-as-o",
+       "n": "ownedowedornei-as-n"
+      }
+     },
+     {
+      "t": "What is unpaid on a credit card",
+      "g": "d",
+      "e": {
+       "o": "ownedowedornei-as-o",
+       "n": "ownedowedornei-as-n"
+      }
+     },
+     {
+      "t": "Money borrowed from a sister",
+      "g": "d",
+      "e": {
+       "o": "ownedowedornei-as-o",
+       "n": "ownedowedornei-as-n"
+      }
+     },
+     {
+      "t": "A dentist's bill for last week, not yet paid",
+      "g": "d",
+      "e": {
+       "o": "ownedowedornei-as-o",
+       "n": "ownedowedornei-as-n"
+      }
+     },
+     {
+      "t": "The rest of the loan on a house",
+      "g": "d",
+      "e": {
+       "o": "ownedowedornei-as-o",
+       "n": "ownedowedornei-as-n"
+      }
+     },
+     {
+      "t": "Taxes for last year that are due and unpaid",
+      "g": "d",
+      "e": {
+       "o": "ownedowedornei-as-o",
+       "n": "ownedowedornei-as-n"
+      }
+     },
+     {
+      "t": "What is left of a student loan",
+      "g": "d",
+      "e": {
+       "o": "ownedowedornei-as-o",
+       "n": "ownedowedornei-as-n"
+      }
+     },
+     {
+      "t": "A phone taken home already, 12 payments to go",
+      "g": "d",
+      "e": {
+       "o": "ownedowedornei-as-o",
+       "n": "ownedowedornei-as-n"
+      }
+     },
+     {
+      "t": "Last month's electric bill, still open",
+      "g": "d",
+      "e": {
+       "o": "ownedowedornei-as-o",
+       "n": "ownedowedornei-as-n"
+      }
+     },
+     {
+      "t": "A library fine that has not been paid",
+      "g": "d",
+      "e": {
+       "o": "ownedowedornei-as-o",
+       "n": "ownedowedornei-as-n"
+      }
+     },
+     {
+      "t": "The pay that next month will bring",
+      "g": "n",
+      "e": {
+       "o": "ownedowedornei-as-o",
+       "d": "ownedowedornei-as-d"
+      }
+     },
+     {
+      "t": "Rent that was paid in full",
+      "g": "n",
+      "e": {
+       "o": "ownedowedornei-as-o",
+       "d": "ownedowedornei-as-d"
+      }
+     },
+     {
+      "t": "A gift she hopes to get",
+      "g": "n",
+      "e": {
+       "o": "ownedowedornei-as-o",
+       "d": "ownedowedornei-as-d"
+      }
+     },
+     {
+      "t": "A concert that is over",
+      "g": "n",
+      "e": {
+       "o": "ownedowedornei-as-o",
+       "d": "ownedowedornei-as-d"
+      }
+     },
+     {
+      "t": "Food that has been eaten",
+      "g": "n",
+      "e": {
+       "o": "ownedowedornei-as-o",
+       "d": "ownedowedornei-as-d"
+      }
+     },
+     {
+      "t": "A rented apartment",
+      "g": "n",
+      "e": {
+       "o": "ownedowedornei-as-o",
+       "d": "ownedowedornei-as-d"
+      }
+     },
+     {
+      "t": "A car borrowed for the weekend",
+      "g": "n",
+      "e": {
+       "o": "ownedowedornei-as-o",
+       "d": "ownedowedornei-as-d"
+      }
+     },
+     {
+      "t": "Next year's vacation, not booked",
+      "g": "n",
+      "e": {
+       "o": "ownedowedornei-as-o",
+       "d": "ownedowedornei-as-d"
+      }
+     },
+     {
+      "t": "A credit limit that is not used",
+      "g": "n",
+      "e": {
+       "o": "ownedowedornei-as-o",
+       "d": "ownedowedornei-as-d"
+      }
+     },
+     {
+      "t": "A library book",
+      "g": "n",
+      "e": {
+       "o": "ownedowedornei-as-o",
+       "d": "ownedowedornei-as-d"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "add-up-the-evening",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "adduptheevenin",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Zoe owns: account $600, car worth $1,500. Owes: card $1,800, loan $3,200.",
+      "a": "-$2,900",
+      "no": {
+       "-$1,100": "forgets-a-debt",
+       "$2,100": "forgets-the-debts"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A car would bring $18,500 today. $8,000 are still owed on it.",
+      "a": "$10,500",
+      "no": {
+       "$8,000": "gives-the-loan",
+       "$26,500": "adds-value-and-loan"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "January: savings $3,700, debt $2,300. June: savings $3,800, debt $1,500.",
+      "a": "$900",
+      "no": {
+       "$100": "one-change-only",
+       "$800": "one-change-only"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Owned: savings $1,900, tools worth $2,900. Owed: a friend $900, a bank $1,600.",
+      "a": "$2,300",
+      "no": {
+       "$7,300": "adds-the-debt",
+       "-$600": "forgets-a-thing"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Oren has a camper worth $13,000 and a loan of $1,500 on it.",
+      "a": "$11,500",
+      "no": {
+       "$13,000": "loan-ignored",
+       "$1,500": "gives-the-loan"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Yara compares two evenings. Savings went from $2,500 to $3,100, the loan from $3,600 to $3,500.",
+      "a": "$700",
+      "no": {
+       "$600": "one-change-only",
+       "$100": "one-change-only"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "List of Emre on December 31: cash $2,300; boat $1,400; dentist not yet paid $1,400; student loan $5,100.",
+      "a": "-$2,800",
+      "no": {
+       "-$4,200": "forgets-a-thing",
+       "-$5,100": "forgets-a-thing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A piece of land is worth $6,500. The loan on it stands at $2,500.",
+      "a": "$4,000",
+      "no": {
+       "$6,500": "loan-ignored",
+       "$9,000": "adds-value-and-loan"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "First list: owned $2,400, owed $2,400. Second list: owned $3,100, owed $2,200.",
+      "a": "$900",
+      "no": {
+       "$700": "one-change-only",
+       "$200": "one-change-only"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Emre owns: account $2,500, car worth $4,000. Owes: card $1,200, loan $4,900.",
+      "a": "$400",
+      "no": {
+       "$12,600": "adds-the-debt",
+       "-$3,600": "forgets-a-thing"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A car would bring $12,000 today. $5,000 are still owed on it.",
+      "a": "$7,000",
+      "no": {
+       "$12,000": "loan-ignored",
+       "$5,000": "gives-the-loan"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "January: savings $1,300, debt $2,300. June: savings $1,600, debt $1,600.",
+      "a": "$1,000",
+      "no": {
+       "$300": "one-change-only",
+       "$700": "one-change-only"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Owned: savings $1,500, tools worth $5,800. Owed: a friend $600, a bank $2,300.",
+      "a": "$4,400",
+      "no": {
+       "-$1,400": "forgets-a-thing",
+       "$2,900": "forgets-a-thing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Mateo has a camper worth $17,500 and a loan of $9,000 on it.",
+      "a": "$8,500",
+      "no": {
+       "$17,500": "loan-ignored",
+       "$26,500": "adds-value-and-loan"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Nia compares two evenings. Savings went from $1,200 to $1,600, the loan from $2,800 to $2,100.",
+      "a": "$1,100",
+      "no": {
+       "$400": "one-change-only",
+       "$700": "one-change-only"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "List of Leo on December 31: cash $2,400; boat $3,900; dentist not yet paid $900; student loan $700.",
+      "a": "$4,700",
+      "no": {
+       "$7,900": "adds-the-debt",
+       "$6,300": "forgets-the-debts"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A piece of land is worth $11,000. The loan on it stands at $2,500.",
+      "a": "$8,500",
+      "no": {
+       "$2,500": "gives-the-loan",
+       "$13,500": "adds-value-and-loan"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "First list: owned $3,200, owed $1,200. Second list: owned $3,700, owed $400.",
+      "a": "$1,300",
+      "no": {
+       "$500": "one-change-only",
+       "$800": "one-change-only"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Wen owns: account $900, car worth $2,000. Owes: card $1,500, loan $5,200.",
+      "a": "-$3,800",
+      "no": {
+       "-$5,800": "forgets-a-thing",
+       "-$4,700": "forgets-a-thing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A car would bring $5,000 today. $2,000 are still owed on it.",
+      "a": "$3,000",
+      "no": {
+       "$5,000": "loan-ignored",
+       "$7,000": "adds-value-and-loan"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "January: savings $1,700, debt $2,000. June: savings $1,900, debt $1,500.",
+      "a": "$700",
+      "no": {
+       "$200": "one-change-only",
+       "$500": "one-change-only"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Owned: savings $1,500, tools worth $3,100. Owed: a friend $1,100, a bank $5,100.",
+      "a": "-$1,600",
+      "no": {
+       "-$500": "forgets-a-debt",
+       "$1,600": "turns-it-around"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Diego has a camper worth $13,500 and a loan of $3,500 on it.",
+      "a": "$10,000",
+      "no": {
+       "$13,500": "loan-ignored",
+       "$3,500": "gives-the-loan"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Mina compares two evenings. Savings went from $3,100 to $3,700, the loan from $1,500 to $700.",
+      "a": "$1,400",
+      "no": {
+       "$600": "one-change-only",
+       "$800": "one-change-only"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "List of Jamal on December 31: cash $1,800; boat $1,100; dentist not yet paid $600; student loan $900.",
+      "a": "$1,400",
+      "no": {
+       "$2,900": "forgets-the-debts",
+       "$300": "forgets-a-thing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A piece of land is worth $14,000. The loan on it stands at $13,000.",
+      "a": "$1,000",
+      "no": {
+       "$14,000": "loan-ignored",
+       "$13,000": "gives-the-loan"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "First list: owned $3,600, owed $3,200. Second list: owned $4,100, owed $3,000.",
+      "a": "$700",
+      "no": {
+       "$500": "one-change-only",
+       "$200": "one-change-only"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Priya owns: account $2,100, car worth $3,600. Owes: card $1,500, loan $5,200.",
+      "a": "-$1,000",
+      "no": {
+       "$12,400": "adds-the-debt",
+       "$1,000": "turns-it-around"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A car would bring $15,500 today. $6,500 are still owed on it.",
+      "a": "$9,000",
+      "no": {
+       "$15,500": "loan-ignored",
+       "$6,500": "gives-the-loan"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "January: savings $1,400, debt $2,500. June: savings $1,900, debt $2,400.",
+      "a": "$600",
+      "no": {
+       "$500": "one-change-only",
+       "$100": "one-change-only"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Owned: savings $2,200, tools worth $1,000. Owed: a friend $1,700, a bank $2,600.",
+      "a": "-$1,100",
+      "no": {
+       "$3,200": "forgets-the-debts",
+       "-$3,300": "forgets-a-thing"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Wen has a camper worth $16,000 and a loan of $11,500 on it.",
+      "a": "$4,500",
+      "no": {
+       "$16,000": "loan-ignored",
+       "$11,500": "gives-the-loan"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Uma compares two evenings. Savings went from $2,000 to $2,300, the loan from $3,700 to $3,500.",
+      "a": "$500",
+      "no": {
+       "$300": "one-change-only",
+       "$200": "one-change-only"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "List of Kira on December 31: cash $800; boat $500; dentist not yet paid $1,000; student loan $3,400.",
+      "a": "-$3,100",
+      "no": {
+       "-$3,600": "forgets-a-thing",
+       "-$3,900": "forgets-a-thing"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "A piece of land is worth $8,500. The loan on it stands at $4,000.",
+      "a": "$4,500",
+      "no": {
+       "$8,500": "loan-ignored",
+       "$12,500": "adds-value-and-loan"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "First list: owned $2,900, owed $1,900. Second list: owned $3,600, owed $1,300.",
+      "a": "$1,300",
+      "no": {
+       "$700": "one-change-only",
+       "$600": "one-change-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-moves-the-number",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatmovesthenu",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Farah has 500 in savings and owes 500. She pays the debt with the savings.",
+      "a": "It stays the same.",
+      "no": {
+       "It falls by 500.": "swap-is-loss",
+       "It rises by 500.": "swap-is-loss"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Oren buys a bicycle for 250. He could sell it for 250.",
+      "a": "His net worth stays as it was.",
+      "no": {
+       "He is 250 poorer.": "swap-is-loss",
+       "He is 250 richer.": "swap-is-loss"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A new car cost 20,000. A year later it would bring 15,000.",
+      "a": "15,000",
+      "no": {
+       "20,000": "price-paid",
+       "35,000": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Net worth: 3,000 in March, 2,600 in April, 3,900 in May, 4,100 in June.",
+      "a": "on the whole it goes up",
+      "no": {
+       "April was the end of all progress for good": "one-day-only",
+       "the person was careless in April": "judges-the-person"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Zoe finished school with a net worth of minus 12,000.",
+      "a": "She has borrowed more than she owns.",
+      "no": {
+       "She is bad with money and careless.": "judges-the-person",
+       "She earns nothing.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Emre earns 60 dollars tomorrow.",
+      "a": "No, it is not there yet.",
+      "no": {
+       "Yes, for he is quite sure to get it.": "income-counts",
+       "Yes, but with half its value.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "In a year the pay of Hana went up by 4,000 and her spending by 4,000.",
+      "a": "nothing",
+      "no": {
+       "It rose by 4,000.": "income-counts",
+       "It fell by 4,000.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "House: worth 200,000, loan 150,000. Prices fall, the house is worth 180,000.",
+      "a": "30,000",
+      "no": {
+       "50,000": "price-paid",
+       "180,000": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Ivo adds up his list each month. In May he leaves out the car, in June he counts it again.",
+      "a": "The lists were not made in the same way.",
+      "no": {
+       "He earned a whole car in the month of June.": "does-not-fit-the-scene",
+       "June is always a better month.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“My old guitar cost 600, so I write 600.” Shops offer 220.",
+      "a": "about 220",
+      "no": {
+       "600": "price-paid",
+       "820": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Two people have a net worth of 40,000. One has it in a house, one in an account.",
+      "a": "how fast they can use it",
+      "no": {
+       "how much they own less owe": "does-not-fit-the-scene",
+       "who has worked harder": "judges-the-person"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Card debt of 1,000 costs 20 dollars of interest a month. Nothing is paid and nothing else changes.",
+      "a": "It falls a little each month.",
+      "no": {
+       "It stays, since nothing was bought.": "does-not-fit-the-scene",
+       "It rises by 20.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Rosa gives 100 dollars to a flood fund.",
+      "a": "It is 100 lower, as she wanted.",
+      "no": {
+       "Nothing, for giving is good.": "does-not-fit-the-scene",
+       "It shows that she plans rather badly.": "judges-the-person"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A list shows only things owned: 9,400.",
+      "a": "the debts",
+      "no": {
+       "the pay of the last month": "income-counts",
+       "the old prices": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Leo's savings rose by 300, his loan fell by 200.",
+      "a": "500",
+      "no": {
+       "300": "does-not-fit-the-scene",
+       "100": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“I look at it every day, and it makes me nervous.” The list holds shares.",
+      "a": "looking less often, on fixed days",
+      "no": {
+       "selling all of them at once": "does-not-fit-the-scene",
+       "changing the numbers": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A family keeps a sofa that nobody would buy.",
+      "a": "with zero, or left out",
+      "no": {
+       "with its price when new": "price-paid",
+       "as a debt": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Person A is 24, person B is 60. Both stand at 5,000.",
+      "a": "how long each has had to save",
+      "no": {
+       "which of the two is the better person": "judges-the-person",
+       "that one of the sums is wrong": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Ben lends his cousin 80 dollars. The cousin will pay it back.",
+      "a": "cash becomes a claim of 80",
+      "no": {
+       "He has lost 80.": "swap-is-loss",
+       "He has earned 80.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Jamal's net worth fell by 900, the year his roof was repaired.",
+      "a": "that it fell, and one likely reason",
+      "no": {
+       "that he cannot plan": "judges-the-person",
+       "that it will go on falling every year": "one-day-only"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Kira's credit card allows 2,000. She has used none of it.",
+      "a": "nothing",
+      "no": {
+       "2,000 owned": "does-not-fit-the-scene",
+       "2,000 owed": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The list says: laptop 1,100 (price), still to pay 700. It would bring 500.",
+      "a": "minus 200",
+      "no": {
+       "400": "price-paid",
+       "500": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Two friends compare their numbers, and one feels ashamed.",
+      "a": "It shows money, not worth as a person.",
+      "no": {
+       "The one with less should hide it from the others.": "judges-the-person",
+       "The higher number has worked more.": "judges-the-person"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Nia wants to see in one number if her plan works.",
+      "a": "make the same list every few months",
+      "no": {
+       "make one list on her best day": "one-day-only",
+       "write down only her pay of each month": "income-counts"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-year-in-four-lists",
+   "can": "track",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper and pencil",
+   "setup": "an invented person on January 1: {p}",
+   "ask": "write the list: owned, owed, net worth | now three months pass: {a} | write the list again with the same lines | three more months: {b} | write it a third time | draw the three numbers as dots over a line of time; leave room below zero | write what moved the line most",
+   "watch": [
+    {
+     "see": "your second list has other lines than the first",
+     "means": "then the two cannot be compared",
+     "next": "use the same lines, also those that did not change"
+    },
+    {
+     "see": "a thing that was bought makes the number fall",
+     "means": "part of the money became a thing",
+     "next": "write down what the thing would bring today"
+    },
+    {
+     "see": "your dots stop at zero",
+     "means": "net worth can go below it",
+     "next": "draw the line of zero in the middle of the page"
+    },
+    {
+     "see": "you wrote that the person did well or badly",
+     "means": "the list does not tell that",
+     "next": "name the event, not the person"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "account 800, bicycle 300, owes a friend 200",
+      "a": "she earns 600 more than she spends, and the bicycle loses 50",
+      "b": "she pays the friend back from the account"
+     },
+     {
+      "p": "account 1,500, car 5,000, car loan 4,000",
+      "a": "the car loses 500, and he pays 600 of the loan from his pay",
+      "b": "a repair costs 700 from the account"
+     },
+     {
+      "p": "account 300, violin 900, student loan 6,000",
+      "a": "400 of the loan are paid from pay",
+      "b": "an aunt gives her 500, and she keeps it"
+     },
+     {
+      "p": "account 2,000, tools 1,000, no debt",
+      "a": "he borrows 1,500 and buys a trailer worth 1,500",
+      "b": "the trailer loses 200, and 300 of the loan are paid from pay"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "period or day, the link to the income statement": "understanding-financial-statements-personal-finance",
+  "how sturdy a household is, ready money": "financial-foundation-assessment",
+  "which investment grows": "no advice"
+ },
+ "sources": [
+  "https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-score-en-315/",
+  "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/"
+ ],
+ "lines": {
+  "ownedowedornei": "an invented person lists everything on one evening; which side?",
+  "ownedowedornei.o": "it belongs to the person that evening and is worth money",
+  "ownedowedornei.d": "somebody has a right to be paid this money",
+  "ownedowedornei.n": "that evening it is neither owned nor owed",
+  "adduptheevenin.i1": "What is the net worth?",
+  "adduptheevenin.i1.why": "600 plus 1,500 is 2,100; 1,800 plus 3,200 is 5,000; owned less owed gives -$2,900",
+  "adduptheevenin.i2": "How much does the car add to the net worth, loan counted?",
+  "adduptheevenin.i2.why": "18,500 less 8,000 is 10,500",
+  "adduptheevenin.i3": "By how much did the net worth rise?",
+  "adduptheevenin.i3.why": "savings grew by 100, the debt shrank by 800; 100 plus 800 is 900",
+  "adduptheevenin.i4": "What is owned less owed?",
+  "adduptheevenin.i4.why": "1,900 plus 2,900 is 4,800; 900 plus 1,600 is 2,500; owned less owed gives $2,300",
+  "adduptheevenin.i5": "What would be left after selling it and paying the loan?",
+  "adduptheevenin.i5.why": "13,000 less 1,500 is 11,500",
+  "adduptheevenin.i6": "What is the change in net worth?",
+  "adduptheevenin.i6.why": "savings grew by 600, the debt shrank by 100; 600 plus 100 is 700",
+  "adduptheevenin.i7": "Which number stands at the bottom?",
+  "adduptheevenin.i7.why": "2,300 plus 1,400 is 3,700; 1,400 plus 5,100 is 6,500; owned less owed gives -$2,800",
+  "adduptheevenin.i8": "Which part of its value belongs to Zoe?",
+  "adduptheevenin.i8.why": "6,500 less 2,500 is 4,000",
+  "adduptheevenin.i9": "How much higher is the second net worth?",
+  "adduptheevenin.i9.why": "what is owned grew by 700, the debt shrank by 200; 700 plus 200 is 900",
+  "adduptheevenin.i10": "What is the net worth?",
+  "adduptheevenin.i10.why": "2,500 plus 4,000 is 6,500; 1,200 plus 4,900 is 6,100; owned less owed gives $400",
+  "adduptheevenin.i11": "How much does the car add to the net worth, loan counted?",
+  "adduptheevenin.i11.why": "12,000 less 5,000 is 7,000",
+  "adduptheevenin.i12": "By how much did the net worth rise?",
+  "adduptheevenin.i12.why": "savings grew by 300, the debt shrank by 700; 300 plus 700 is 1,000",
+  "adduptheevenin.i13": "What is owned less owed?",
+  "adduptheevenin.i13.why": "1,500 plus 5,800 is 7,300; 600 plus 2,300 is 2,900; owned less owed gives $4,400",
+  "adduptheevenin.i14": "What would be left after selling it and paying the loan?",
+  "adduptheevenin.i14.why": "17,500 less 9,000 is 8,500",
+  "adduptheevenin.i15": "What is the change in net worth?",
+  "adduptheevenin.i15.why": "savings grew by 400, the debt shrank by 700; 400 plus 700 is 1,100",
+  "adduptheevenin.i16": "Which number stands at the bottom?",
+  "adduptheevenin.i16.why": "2,400 plus 3,900 is 6,300; 900 plus 700 is 1,600; owned less owed gives $4,700",
+  "adduptheevenin.i17": "Which part of its value belongs to Jamal?",
+  "adduptheevenin.i17.why": "11,000 less 2,500 is 8,500",
+  "adduptheevenin.i18": "How much higher is the second net worth?",
+  "adduptheevenin.i18.why": "what is owned grew by 500, the debt shrank by 800; 500 plus 800 is 1,300",
+  "adduptheevenin.i19": "What is the net worth?",
+  "adduptheevenin.i19.why": "900 plus 2,000 is 2,900; 1,500 plus 5,200 is 6,700; owned less owed gives -$3,800",
+  "adduptheevenin.i20": "How much does the car add to the net worth, loan counted?",
+  "adduptheevenin.i20.why": "5,000 less 2,000 is 3,000",
+  "adduptheevenin.i21": "By how much did the net worth rise?",
+  "adduptheevenin.i21.why": "savings grew by 200, the debt shrank by 500; 200 plus 500 is 700",
+  "adduptheevenin.i22": "What is owned less owed?",
+  "adduptheevenin.i22.why": "1,500 plus 3,100 is 4,600; 1,100 plus 5,100 is 6,200; owned less owed gives -$1,600",
+  "adduptheevenin.i23": "What would be left after selling it and paying the loan?",
+  "adduptheevenin.i23.why": "13,500 less 3,500 is 10,000",
+  "adduptheevenin.i24": "What is the change in net worth?",
+  "adduptheevenin.i24.why": "savings grew by 600, the debt shrank by 800; 600 plus 800 is 1,400",
+  "adduptheevenin.i25": "Which number stands at the bottom?",
+  "adduptheevenin.i25.why": "1,800 plus 1,100 is 2,900; 600 plus 900 is 1,500; owned less owed gives $1,400",
+  "adduptheevenin.i26": "Which part of its value belongs to Oren?",
+  "adduptheevenin.i26.why": "14,000 less 13,000 is 1,000",
+  "adduptheevenin.i27": "How much higher is the second net worth?",
+  "adduptheevenin.i27.why": "what is owned grew by 500, the debt shrank by 200; 500 plus 200 is 700",
+  "adduptheevenin.i28": "What is the net worth?",
+  "adduptheevenin.i28.why": "2,100 plus 3,600 is 5,700; 1,500 plus 5,200 is 6,700; owned less owed gives -$1,000",
+  "adduptheevenin.i29": "How much does the car add to the net worth, loan counted?",
+  "adduptheevenin.i29.why": "15,500 less 6,500 is 9,000",
+  "adduptheevenin.i30": "By how much did the net worth rise?",
+  "adduptheevenin.i30.why": "savings grew by 500, the debt shrank by 100; 500 plus 100 is 600",
+  "adduptheevenin.i31": "What is owned less owed?",
+  "adduptheevenin.i31.why": "2,200 plus 1,000 is 3,200; 1,700 plus 2,600 is 4,300; owned less owed gives -$1,100",
+  "adduptheevenin.i32": "What would be left after selling it and paying the loan?",
+  "adduptheevenin.i32.why": "16,000 less 11,500 is 4,500",
+  "adduptheevenin.i33": "What is the change in net worth?",
+  "adduptheevenin.i33.why": "savings grew by 300, the debt shrank by 200; 300 plus 200 is 500",
+  "adduptheevenin.i34": "Which number stands at the bottom?",
+  "adduptheevenin.i34.why": "800 plus 500 is 1,300; 1,000 plus 3,400 is 4,400; owned less owed gives -$3,100",
+  "adduptheevenin.i35": "Which part of its value belongs to Ana?",
+  "adduptheevenin.i35.why": "8,500 less 4,000 is 4,500",
+  "adduptheevenin.i36": "How much higher is the second net worth?",
+  "adduptheevenin.i36.why": "what is owned grew by 700, the debt shrank by 600; 700 plus 600 is 1,300",
+  "whatmovesthenu.i1": "What happens to her net worth?",
+  "whatmovesthenu.i1.why": "500 less is owned and 500 less is owed",
+  "whatmovesthenu.i2": "What happens that day?",
+  "whatmovesthenu.i2.why": "money became a thing of the same value",
+  "whatmovesthenu.i3": "Which number goes on the list?",
+  "whatmovesthenu.i3.why": "the list asks what it is worth today",
+  "whatmovesthenu.i4": "What do these months show?",
+  "whatmovesthenu.i4.why": "one lower month does not turn the direction",
+  "whatmovesthenu.i5": "What does this tell about her?",
+  "whatmovesthenu.i5.why": "many people borrow for school; the number gives no reason",
+  "whatmovesthenu.i6": "Does it belong on tonight's list?",
+  "whatmovesthenu.i6.why": "the list is about one evening",
+  "whatmovesthenu.i7": "What did that do to her net worth?",
+  "whatmovesthenu.i7.why": "what is left over is the same as before",
+  "whatmovesthenu.i8": "What is left for the owner on paper?",
+  "whatmovesthenu.i8.why": "180,000 less 150,000 is 30,000",
+  "whatmovesthenu.i9": "Why does June look so good?",
+  "whatmovesthenu.i9.why": "only lists with the same lines can be compared",
+  "whatmovesthenu.i10": "What goes on the list?",
+  "whatmovesthenu.i10.why": "what somebody would pay now",
+  "whatmovesthenu.i11": "What is not the same?",
+  "whatmovesthenu.i11.why": "a house cannot be spent next week",
+  "whatmovesthenu.i12": "What does the net worth do?",
+  "whatmovesthenu.i12.why": "the debt grows by the interest",
+  "whatmovesthenu.i13": "What happens to her net worth?",
+  "whatmovesthenu.i13.why": "a lower number can be a good use of money",
+  "whatmovesthenu.i14": "What is missing before it is a net worth?",
+  "whatmovesthenu.i14.why": "without them it is only half of the sum",
+  "whatmovesthenu.i15": "How much did his net worth rise?",
+  "whatmovesthenu.i15.why": "300 plus 200 is 500",
+  "whatmovesthenu.i16": "What may help?",
+  "whatmovesthenu.i16.why": "values of shares jump daily; a few fixed days show the direction",
+  "whatmovesthenu.i17": "How is it best listed?",
+  "whatmovesthenu.i17.why": "it may be loved and still bring no money",
+  "whatmovesthenu.i18": "What does the equal number hide?",
+  "whatmovesthenu.i18.why": "age, health and pay are not on the list",
+  "whatmovesthenu.i19": "What changes on Ben's list?",
+  "whatmovesthenu.i19.why": "what is owed to him belongs to him",
+  "whatmovesthenu.i20": "What do you know?",
+  "whatmovesthenu.i20.why": "a year with a repair is no rule",
+  "whatmovesthenu.i21": "What goes on the list?",
+  "whatmovesthenu.i21.why": "a limit is only permission to borrow",
+  "whatmovesthenu.i22": "What does the laptop add?",
+  "whatmovesthenu.i22.why": "it brings 500, and 700 are still to be paid",
+  "whatmovesthenu.i23": "What is a fair thing to say?",
+  "whatmovesthenu.i23.why": "the word worth is about money here",
+  "whatmovesthenu.i24": "What should she do?",
+  "whatmovesthenu.i24.why": "equal lists on several days show the direction"
+ }
+}

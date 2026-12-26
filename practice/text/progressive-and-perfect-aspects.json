@@ -1,0 +1,192 @@
+{
+ "title": "In the middle, or looking back",
+ "intro": "You are learning how a verb shows where you stand: inside an action, or looking back on it.",
+ "errors": {
+  "middle-as-done": {
+   "means": "You took an action in progress for a finished one. The past form of “be” can sound like the end.",
+   "next": "Ask whether you could still have stopped it at that moment."
+  },
+  "middle-as-since": {
+   "means": "You saw a length that is not told. The action has a beginning, but nobody names it.",
+   "next": "Look for “since,” “for” or “have.”"
+  },
+  "done-as-middle": {
+   "means": "You took a finished action for one in progress. Both speak of the past.",
+   "next": "Look for a form of “have” with a participle."
+  },
+  "done-as-since": {
+   "means": "You took a finished action for one that goes on. Both have a form of “have.”",
+   "next": "Check whether it stops before the moment or reaches it."
+  },
+  "since-as-middle": {
+   "means": "You missed the look back. A small word such as “has” or “been” is easy to miss.",
+   "next": "Find the form of “have.”"
+  },
+  "since-as-done": {
+   "means": "You thought that it was over. The perfect often tells of finished things.",
+   "next": "Check whether “since” or “for” reaches up to the moment."
+  },
+  "takes-the-attempt-for-the-end": {
+   "means": "You took the way for the goal. “Was crossing” sounds like “crossed.”",
+   "next": "Ask whether they arrived, and which word says so."
+  },
+  "closes-an-open-time": {
+   "means": "You ended something that may go on, or the other way round. The forms look alike.",
+   "next": "Ask whether the time named is over or still running."
+  },
+  "adds-a-fact": {
+   "means": "You added something that the form does not tell, though it is likely.",
+   "next": "Ask which word says so."
+  }
+ },
+ "tasks": {
+  "stop-the-clock": {
+   "title": "Stop the clock",
+   "about": "This checks that you can say how an action stands at a named moment."
+  },
+  "what-does-the-form-give-away": {
+   "title": "What the form tells",
+   "about": "This checks that you can draw from a verb what is certain and what stays open."
+  },
+  "one-verb-five-drawings": {
+   "title": "One verb, five drawings",
+   "materials": "paper, pencil",
+   "setup": "An action: {v}.",
+   "say": "Write it in five forms:\n{a}\nDraw a line for each, with an arrow for time. Use a cross for a whole act, a bar for something that lasts, and an eye for the speaker. Mix the drawings. Can a partner, or you tomorrow, match them with the sentences? Which two are easiest to mix up? Change the drawing so that it cannot happen. Explain in one sentence what the eye shows.",
+   "watch": [
+    {
+     "see": "If the bar and the cross mean the same to you:",
+     "means": "The two aspects then look alike.",
+     "next": "Read the cross as seen from outside, whole, and the bar as seen from inside."
+    },
+    {
+     "see": "If your eye always stands at now:",
+     "means": "With “had,” it stands in the past.",
+     "next": "Put it at noon."
+    },
+    {
+     "see": "If your bar for “was painting” ends at a finished door:",
+     "means": "The form does not tell of the end.",
+     "next": "Let the bar fade out."
+    },
+    {
+     "see": "If you draw “has been painting” up to the eye:",
+     "means": "That is what it says.",
+     "next": "Add the start, “noon,” if it is told."
+    }
+   ]
+  },
+  "caption-and-diary": {
+   "title": "Caption and diary",
+   "materials": "paper, pencil",
+   "setup": "Think of {p}.",
+   "say": "Write one or two sentences each for {t}. Underline each verb and name what it does: middle, whole act or look back. Why do captions often say “is jumping” or “jumps” for a moment long gone? In some kinds of English, “She be working” means that she usually works. How do you say that in school English? If you know another language, how does it tell “I am eating” from “I eat”?",
+   "watch": [
+    {
+     "see": "If all three texts have the same form:",
+     "means": "The place of the speaker has not changed.",
+     "next": "Ask whether you stand in the photo or long after it."
+    },
+    {
+     "see": "If you write “has jumped yesterday”:",
+     "means": "A finished time wants the simple past.",
+     "next": "Write “jumped yesterday.”"
+    },
+    {
+     "see": "If you call the dialect form a mistake:",
+     "means": "It follows a rule and says something exact.",
+     "next": "Say what it tells that “she is working” does not."
+    },
+    {
+     "see": "If your other language has no such form:",
+     "means": "Many languages have none.",
+     "next": "Note which word does the work there, such as now, just or usually."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "moment": "Stop the clock at the time in capital letters. How does the action stand? Tap one. Then tap the check mark.",
+  "moment.m": "A form of “be” and “-ing” puts us inside the action.",
+  "moment.d": "A form of “have” and a participle looks back on something done.",
+  "moment.l": "A form of “have” with words like “since” or “for” tells of something from before that is not over.",
+  "moment.m1": "She had begun and was not done.",
+  "moment.d1": "The door was done.",
+  "moment.l1": "It runs from noon up to now.",
+  "moment.m2": "The boiling goes on. Since when, we do not hear.",
+  "moment.d2": "The search is over.",
+  "moment.l2": "It is ten years up to today, and they live there.",
+  "moment.m3": "The game was going on.",
+  "moment.d3": "The bowl was empty by then.",
+  "moment.l3": "We had met a month before and still knew each other.",
+  "moment.m4": "Tomorrow we will be in the middle of it.",
+  "moment.d4": "On Friday the stage will stand.",
+  "moment.l4": "It runs from March to June.",
+  "moment.m5": "The song was going on.",
+  "moment.d5": "The shutters were shut in time.",
+  "moment.l5": "He still has the hat.",
+  "moment.m6": "The twins were still at it.",
+  "moment.d6": "The letter is here.",
+  "moment.l6": "An hour of waiting ran up to then.",
+  "moment.m7": "The ferry was on its way in.",
+  "moment.d7": "The bus was away already.",
+  "moment.l7": "Thirty years will run up to that May.",
+  "moment.m8": "The snow fell during that time.",
+  "moment.d8": "Forty books were done.",
+  "moment.l8": "It runs from Tuesday up to today.",
+  "moment.m9": "The baker is at it.",
+  "moment.d9": "The paint is no longer wet.",
+  "moment.l9": "He had been a widower for years up to that day.",
+  "moment.m10": "The cat was at it.",
+  "moment.d10": "The goat was free by then.",
+  "moment.l10": "It runs from first grade up to now.",
+  "infer.i1": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "infer.i1.why": "“Was crossing” puts him in the middle. How it ended is not told.",
+  "infer.i2": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "infer.i2.why": "“Crossed” tells the whole act.",
+  "infer.i3": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "infer.i3.why": "“Has gone” means that she left and is there or on her way.",
+  "infer.i4": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "infer.i4.why": "“Has been to” tells of visits that are over.",
+  "infer.i5": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "infer.i5.why": "“Has worked … for” reaches up to now.",
+  "infer.i6": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "infer.i6.why": "The simple past closes the time.",
+  "infer.i7": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "infer.i7.why": "“Was writing” does not tell of the end.",
+  "infer.i8": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "infer.i8.why": "“Wrote a letter” tells the whole act.",
+  "infer.i9": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "infer.i9.why": "“Stopped” and “came” happen together.",
+  "infer.i10": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "infer.i10.why": "“Had stopped” lies before “came.”",
+  "infer.i11": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "infer.i11.why": "“Always” with “be” and “-ing” tells of something that happens again and again.",
+  "infer.i12": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "infer.i12.why": "“Is being” shows how she acts for the time being.",
+  "infer.i13": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "infer.i13.why": "With a time to come, “be” and “-ing” tell of a plan.",
+  "infer.i14": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "infer.i14.why": "The longer form looks back on what led to the state.",
+  "infer.i15": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "infer.i15.why": "“Is melting” puts us in the middle, not at the end.",
+  "infer.i16": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "infer.i16.why": "“Has melted” means it is done, and we see the result. When, it does not say.",
+  "infer.i17": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "infer.i17.why": "The morning is still running, so the count is open.",
+  "infer.i18": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "infer.i18.why": "The morning is over.",
+  "infer.i19": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "infer.i19.why": "This “be” is a rule of the dialect: it tells of habits.",
+  "infer.i20": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "infer.i20.why": "“Will have left” lies before the reading.",
+  "infer.i21": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "infer.i21.why": "The short event falls into the longer one.",
+  "infer.i22": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "infer.i22.why": "These are two whole acts in a row.",
+  "infer.i23": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "infer.i23.why": "The perfect reaches up to now and no further.",
+  "infer.i24": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "infer.i24.why": "It reaches from then up to now."
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "title": "Kinds of typefaces",
+ "intro": "You are learning to sort typefaces by what you can see. You also choose one by checking what the job needs.",
+ "errors": {
+  "goes-by-the-feeling": {
+   "means": "It is easy to guess that old means serif and new means sans-serif.",
+   "next": "Look at the end of a stroke."
+  },
+  "mixes-form-and-width": {
+   "means": "Several things can be said about one type, so they blur.",
+   "next": "Ask whether it is about ends, joins or widths."
+  },
+  "skips-the-check": {
+   "means": "A nice sample can seem like enough.",
+   "next": "Set the real words in the real size."
+  },
+  "category-as-rule": {
+   "means": "A rule of thumb can sound like a law for a whole kind.",
+   "next": "Look for one case that breaks it."
+  }
+ },
+ "tasks": {
+  "look-at-the-ends": {
+   "title": "Look at the ends",
+   "about": "This checks that you can sort descriptions of type into four kinds."
+  },
+  "does-it-do-the-job": {
+   "title": "Does it do the job?",
+   "about": "This checks that you can work with equal widths and judge how a typeface is chosen."
+  },
+  "letters-from-the-kitchen": {
+   "title": "Letters around you",
+   "materials": "paper, pencil, things with print on them",
+   "setup": "Choose {w}.",
+   "say": "Copy one capital and one small letter from each, as large as your thumb. Look at the ends first: feet, plain, or like handwriting? Then look at widths: are i and m equally wide? Make a table with a line for each find: ends, joins, widths.\nPick two that give you a feeling, and write it in a separate column. Cover the feelings. Does the table still tell the types apart?",
+   "watch": [
+    {
+     "see": "If a type fits no column:",
+     "means": "Many have a little of two kinds, or are drawn for one name only.",
+     "next": "Write what you see, and leave the kind open."
+    },
+    {
+     "see": "If you find feet on the capital I only:",
+     "means": "Some plain types give I a crossbar so that it is not taken for l.",
+     "next": "Check h, n and T too."
+    },
+    {
+     "see": "If you call all old things serif:",
+     "means": "You may have gone by age.",
+     "next": "Look at the ends once more."
+    }
+   ],
+   "safety": "Leave cans and jars shut."
+  },
+  "one-word-four-hands": {
+   "title": "One word, four hands",
+   "materials": "squared paper, pencil",
+   "setup": "Your word: {w}.",
+   "say": "On squared paper, write it four times, letters at least three squares high: with small feet at the ends, with plain ends, in joined handwriting, and with every letter in a box of equal width. Which letter was hardest to fit into its box?\nAsk someone which one feels most serious, then turn the sheet and ask someone else. Alone, decide again tomorrow. Write one sentence that your four words prove, and one that they do not.",
+   "watch": [
+    {
+     "see": "If you drew feet on a round o:",
+     "means": "Round letters have no ends to carry them.",
+     "next": "Give feet to uprights only."
+    },
+    {
+     "see": "If letters are equally wide in every version:",
+     "means": "The squares pulled you along.",
+     "next": "Let i take one square and m five, except in the box version."
+    },
+    {
+     "see": "If two people feel differently:",
+     "means": "A feeling is not fixed in the form.",
+     "next": "Write down both."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "kind": "Which kind of typeface is described? Tap one. Then tap the check mark.",
+  "kind.s": "Small strokes at the ends of the letters are called serifs.",
+  "kind.n": "The strokes simply stop. “Sans” is French for “without”.",
+  "kind.c": "It follows handwriting: the letters lean, loop or join.",
+  "kind.o": "Every character gets the same width, from the period to the M.",
+  "choose.i1": "How wide is “lily”? Tap one. Then tap the check mark.",
+  "choose.i1.why": "Each character takes 12 ÷ 4 = 3 mm. “lily” has 4 characters.",
+  "choose.i2": "How wide is “mammoth”? Tap one. Then tap the check mark.",
+  "choose.i2.why": "Each character takes 10 ÷ 4 = 2.5 mm. “mammoth” has 7 characters.",
+  "choose.i3": "How wide is “ill”? Tap one. Then tap the check mark.",
+  "choose.i3.why": "Each character takes 15 ÷ 6 = 2.5 mm. “ill” has 3 characters.",
+  "choose.i4": "How wide is “window”? Tap one. Then tap the check mark.",
+  "choose.i4.why": "Each character takes 14 ÷ 4 = 3.5 mm. “window” has 6 characters.",
+  "choose.i5": "How wide is “little”? Tap one. Then tap the check mark.",
+  "choose.i5.why": "Each character takes 5 ÷ 2 = 2.5 mm. “little” has 6 characters.",
+  "choose.i6": "What must the typeface do here? Tap one. Then tap the check mark.",
+  "choose.i6.why": "If 0 and O look alike, people type the wrong code. Serifs can help with I and l, or not; check the letters.",
+  "choose.i7": "What do you check before you choose? Tap one. Then tap the check mark.",
+  "choose.i7.why": "Many fonts lack some letters. Then the computer puts in a strange one, or an empty box.",
+  "choose.i8": "What helps to compare them? Tap one. Then tap the check mark.",
+  "choose.i8.why": "With equal widths, tens stand under tens. Many typefaces offer such digits even if their letters differ in width.",
+  "choose.i9": "Which find breaks this rule? Tap one. Then tap the check mark.",
+  "choose.i9.why": "Printed sans-serif types are more than 200 years old. One case is enough against “always”.",
+  "choose.i10": "What does that show? Tap one. Then tap the check mark.",
+  "choose.i10.why": "Only one feature was tested. Typefaces also differ in width, height and thickness.",
+  "choose.i11": "What may the shop conclude? Tap one. Then tap the check mark.",
+  "choose.i11.why": "Speed was measured, and no difference was found. Sales were not part of this sentence.",
+  "choose.i12": "What is the likely trouble? Tap one. Then tap the check mark.",
+  "choose.i12.why": "Script types are mostly kept for a few words, such as an invitation or a name.",
+  "choose.i13": "What does this word tell you? Tap one. Then tap the check mark.",
+  "choose.i13.why": "The word names the job. A display type can have serifs, none, or look like script.",
+  "choose.i14": "What is going on? Tap one. Then tap the check mark.",
+  "choose.i14.why": "Font can mean the design or one file of it. Many people mix the words, and you ask what is meant.",
+  "choose.i15": "Which is true? Tap one. Then tap the check mark.",
+  "choose.i15.why": "Ends and widths are two questions. Old typewriters often had both.",
+  "choose.i16": "How could it find out if others feel that? Tap one. Then tap the check mark.",
+  "choose.i16.why": "What a type feels like differs from person to person. A class name does not settle it.",
+  "choose.i17": "Which sample tells you most? Tap one. Then tap the check mark.",
+  "choose.i17.why": "Thin strokes and small holes can vanish in small print. Test at the real size.",
+  "choose.i18": "What should you compare next? Tap one. Then tap the check mark.",
+  "choose.i18.why": "A sample shows only its own letters. Compare what your text really uses.",
+  "choose.i19": "What is missing in this argument? Tap one. Then tap the check mark.",
+  "choose.i19.why": "Serifs alone decide little. Size, line length and spacing count too, and readers can be asked.",
+  "choose.i20": "What may happen? Tap one. Then tap the check mark.",
+  "choose.i20.why": "Very thin lines need enough size and smooth paper.",
+  "choose.i21": "What is this group of sans-serif types called? Tap one. Then tap the check mark.",
+  "choose.i21.why": "Its O is almost a circle. Humanist types are closer to letters written with a broad pen.",
+  "choose.i22": "What is this group of serif types called? Tap one. Then tap the check mark.",
+  "choose.i22.why": "A slab is a thick, flat piece. Hairlines would be as thin as a hair.",
+  "choose.i23": "What would make the vote fairer? Tap one. Then tap the check mark.",
+  "choose.i23.why": "With the same words in the same size, the typeface is the only difference.",
+  "choose.i24": "Where is the fault? Tap one. Then tap the check mark.",
+  "choose.i24.why": "If a sign has names with these letters, choose a type in which they differ.",
+  "choose.i25": "Which answer gives a better reason? Tap one. Then tap the check mark.",
+  "choose.i25.why": "Reasons that others can check beat reasons of taste. Liking it is a bonus.",
+  "choose.i26": "What does that tell you? Tap one. Then tap the check mark.",
+  "choose.i26.why": "There is no law about which kind goes where. Look at what each table and headline needs.",
+  "choose.i27": "What does the sample warn you of? Tap one. Then tap the check mark.",
+  "choose.i27.why": "If “rn” reads as m, “modern” turns into “modem”. Choose more open letters, or give them more room.",
+  "choose.i28": "What do they gain? Tap one. Then tap the check mark.",
+  "choose.i28.why": "Equal widths let you compare lines character by character. They often take more room, not less.",
+  "choose.i29": "What does the name prove about its looks? Tap one. Then tap the check mark.",
+  "choose.i29.why": "It is still the name of a whole group of plain, common types. Look at the letters, not at the label.",
+  "choose.i30": "What is the cause? Tap one. Then tap the check mark.",
+  "choose.i30.why": "The box stands for a letter that the font file does not have. Check all signs you need before you choose.",
+  "choose.i31": "How do you decide? Tap one. Then tap the check mark.",
+  "choose.i31.why": "Test at the distance at which it will be read."
+ }
+}

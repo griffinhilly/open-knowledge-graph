@@ -1,0 +1,153 @@
+{
+ "title": "What a custom does",
+ "intro": "You are learning to ask what a custom does for the people who keep it. You also see what that question cannot tell you.",
+ "errors": {
+  "use-for-origin": {
+   "means": "You may be taking a use for the beginning of a custom.",
+   "next": "Ask: what was there first, and who tells us?"
+  },
+  "use-for-good": {
+   "means": "You may be thinking that what is useful is right.",
+   "next": "Ask: useful for whom, and who pays?"
+  },
+  "goes-in-a-circle": {
+   "means": "You may be proving the use by the lasting and the lasting by the use.",
+   "next": "Ask: what could show that it is of no use?"
+  },
+  "only-the-stated-purpose": {
+   "means": "You may be seeing only what people say it is for.",
+   "next": "Ask: what else happens there each time?"
+  },
+  "cannot-be-replaced": {
+   "means": "You may be thinking that only this custom could do the job.",
+   "next": "Ask: what else could do the same?"
+  },
+  "mixes-up-four-questions": {
+   "means": "You may be mixing up purpose, effect, harm and origin.",
+   "next": "Ask: do people name it, does it just happen, who loses, or how did it start?"
+  }
+ },
+ "tasks": {
+  "purpose-effect-harm-origin": {
+   "title": "Purpose, effect, harm, origin",
+   "about": "This checks that you can tell a purpose, an unplanned effect, a harm and an origin apart."
+  },
+  "does-the-explanation-hold": {
+   "title": "Does the explanation hold?",
+   "about": "This checks that you can test an explanation by use and know its limits."
+  },
+  "what-else-does-it-do": {
+   "title": "What else does it do?",
+   "materials": "pencil and paper",
+   "setup": "Custom: {x}",
+   "say": "Write the purpose that people name. Find four effects that are not named. One should be a cost to somebody. For each effect, say who has it and how you could see it. Now think the custom away: it stops tomorrow. Who misses what after a month? Find something quite different that could do the main job as well. Write one sentence you could check, and how it might turn out to be false.",
+   "watch": [
+    {
+     "see": "If all four effects are good.",
+     "means": "Costs are easy to overlook.",
+     "next": "Ask who stays away, waits, pays or cleans up."
+    },
+    {
+     "see": "If you cannot see an effect.",
+     "means": "It is only a guess so far.",
+     "next": "Say what would be different if you were wrong."
+    },
+    {
+     "see": "If you say nothing could replace it.",
+     "means": "That is a strong claim.",
+     "next": "Think about what people do where this custom is not known."
+    }
+   ]
+  },
+  "a-custom-in-court": {
+   "title": "A custom in court",
+   "materials": "pencil and paper",
+   "setup": "Claim: “{c}”",
+   "say": "There are three roles. One speaks for the claim, one against it and one judges. Alone, play all three. For: name who gains, and how that keeps the custom going. Against: name a cost, a rival that could do the same, or the circle. The judge asks each side what could show it is wrong. Give a verdict in two sentences: what holds and what is not shown. Change the claim so both sides could sign it.",
+   "watch": [
+    {
+     "see": "If the side for the claim only says “it is useful”.",
+     "means": "That is half of the circle.",
+     "next": "Say useful for whom, and how you see it."
+    },
+    {
+     "see": "If the side against only says “it is silly”.",
+     "means": "That is a taste.",
+     "next": "Name one person who loses by it."
+    },
+    {
+     "see": "If your verdict is “both are right”.",
+     "means": "That is sometimes true.",
+     "next": "Split the claim and say what each side is right about."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "which": "What does this sentence tell about a custom? Tap one. Then tap the check mark.",
+  "which.m": "It is what the people themselves say the custom is for.",
+  "which.l": "It really happens, but it is not what the custom is said to be for.",
+  "which.d": "Someone loses by it, or something is spoiled.",
+  "which.o": "It is about the past: who started it, when, or what it came from.",
+  "hold.i1": "Where is the circle? Tap one. Then tap the check mark.",
+  "hold.i1.why": "To get out of the circle, show the use in another way: who gains, and how?",
+  "hold.i2": "What would help out of the circle? Tap one. Then tap the check mark.",
+  "hold.i2.why": "Now the tie can be seen apart from the lasting. It might turn out not to be there.",
+  "hold.i3": "What does this not tell you? Tap one. Then tap the check mark.",
+  "hold.i3.why": "A use now is no report on the beginning.",
+  "hold.i4": "Which step is one too many? Tap one. Then tap the check mark.",
+  "hold.i4.why": "A rule can keep the peace and still be unfair to some. Useful and right are two questions.",
+  "hold.i5": "Useful for whom? Tap one. Then tap the check mark.",
+  "hold.i5.why": "Whoever may not speak pays for the short meeting. Critics asked functionalists exactly this.",
+  "hold.i6": "What did Malinowski look for in the kula? Tap one. Then tap the check mark.",
+  "hold.i6.why": "He found partners across the sea, fame, and trade that sailed along with the shells.",
+  "hold.i7": "What is an effect beside the gift itself? Tap one. Then tap the check mark.",
+  "hold.i7.why": "The barter has its own name, gimwali. The solemn exchange opens the door for it.",
+  "hold.i8": "Which one is a latent function? Tap one. Then tap the check mark.",
+  "hold.i8.why": "Lending is the stated purpose. The company is real, though no one founded the library for it.",
+  "hold.i9": "What changes if the effect is noticed? Tap one. Then tap the check mark.",
+  "hold.i9.why": "Manifest and latent depend on what people know and intend. That can change.",
+  "hold.i10": "What could do the same job? Tap one. Then tap the check mark.",
+  "hold.i10.why": "Merton called this a functional alternative. Several things may do one job.",
+  "hold.i11": "Which finding would speak against it? Tap one. Then tap the check mark.",
+  "hold.i11.why": "A claim that can fail says something. Count before and after, or compare with a village without the feast.",
+  "hold.i12": "What is missing in this picture? Tap one. Then tap the check mark.",
+  "hold.i12.why": "People can leave, protest and invent. Organs do not do that.",
+  "hold.i13": "Where does the comparison with a body fail? Tap one. Then tap the check mark.",
+  "hold.i13.why": "Your liver has no opinion. A village has many, and they clash.",
+  "hold.i14": "Why does it go on although it “does not work”? Tap one. Then tap the check mark.",
+  "hold.i14.why": "They meet, remember, hope and show who they are. Besides, for many it is a prayer and not a tool.",
+  "hold.i15": "What would you ask the dancers, not only the clouds? Tap one. Then tap the check mark.",
+  "hold.i15.why": "An unnoticed effect does not make their own reason wrong. Both belong in the picture.",
+  "hold.i16": "What is the most careful sentence? Tap one. Then tap the check mark.",
+  "hold.i16.why": "One wedding shows one case. “In order to” claims a plan that nobody has shown.",
+  "hold.i17": "Who has the gain, and who the cost? Tap one. Then tap the check mark.",
+  "hold.i17.why": "She may gain the house as well. So look at each person before you say “for the family”.",
+  "hold.i18": "Which sentence explains, and does not only name? Tap one. Then tap the check mark.",
+  "hold.i18.why": "It names a way in which the gesture does something. “Has a function” is only a label.",
+  "hold.i19": "What did the change show? Tap one. Then tap the check mark.",
+  "hold.i19.why": "You often see a latent function only when it is gone.",
+  "hold.i20": "And what does the same story not show? Tap one. Then tap the check mark.",
+  "hold.i20.why": "A sign-up day or a visit to the schools might do it as well.",
+  "hold.i21": "What is the harm called? Tap one. Then tap the check mark.",
+  "hold.i21.why": "Latent means unnoticed or not intended, for good or ill. Dysfunction means that it does damage.",
+  "hold.i22": "What is wrong with this order? Tap one. Then tap the check mark.",
+  "hold.i22.why": "I need a boat, and no boat comes. Someone must begin, for reasons of their own, and others must join.",
+  "hold.i23": "Which two sentences can both be true? Tap one. Then tap the check mark.",
+  "hold.i23.why": "How it began and what it does now are two questions with two answers.",
+  "hold.i24": "How would a functionalist look at an exam? Tap one. Then tap the check mark.",
+  "hold.i24.why": "It also sorts people for jobs, gives a common memory, and frightens some. Those are effects, wanted or not.",
+  "hold.i25": "What did the critics add to the study of a mine town? Tap one. Then tap the check mark.",
+  "hold.i25.why": "Order can be real and still serve some much more than others.",
+  "hold.i26": "What is a fair use of functionalism? Tap one. Then tap the check mark.",
+  "hold.i26.why": "It opens the eye. It does not close the case.",
+  "hold.i27": "Which comparison tests the claim best? Tap one. Then tap the check mark.",
+  "hold.i27.why": "Only the meals should differ. Otherwise something else may be the cause.",
+  "hold.i28": "What has he mixed up? Tap one. Then tap the check mark.",
+  "hold.i28.why": "The old joke is good for thinking: that a thing serves for something does not mean that it came about for it.",
+  "hold.i29": "Which effect is manifest? Tap one. Then tap the check mark.",
+  "hold.i29.why": "It is what the sale was announced for. The rest comes along.",
+  "hold.i30": "How would you mend this sentence? Tap one. Then tap the check mark.",
+  "hold.i30.why": "A society does not act. People do."
+ }
+}

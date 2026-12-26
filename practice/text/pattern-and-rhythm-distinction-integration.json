@@ -88,7 +88,7 @@
   }
  },
  "lines": {
-  "changed": "Each small dot is one step of empty space. What is different in the second row?",
+  "changed": "Each small dot is one step of empty space. What is different in the second row? Tap one. Then tap the check mark.",
   "changed.u": "Other shapes, same gaps.",
   "changed.g": "Same shapes, other gaps.",
   "changed.b": "Both have changed.",
@@ -133,7 +133,7 @@
   "changed.w38": "The shapes are the same. The gaps change from 2 to 2 and 1.",
   "changed.w39": "The shapes change from star to square, the gaps from 3 and 1 to 1.",
   "changed.w40": "The second row only begins later. Shapes and gaps are the same.",
-  "speech": "What does this remark speak about?",
+  "speech": "What does this remark speak about? Tap one. Then tap the check mark.",
   "speech.u": "It names the piece that is repeated.",
   "speech.g": "It tells how far apart the repeats are.",
   "speech.v": "It tells an impression. Other viewers may have another one.",

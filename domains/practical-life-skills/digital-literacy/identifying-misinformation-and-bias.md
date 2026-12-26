@@ -19,61 +19,87 @@ status: validated
 # Identifying Misinformation, Bias & Phishing
 
 ## Core Idea
-Misinformation is false information spread unintentionally; bias is when sources favor one perspective. Phishing attempts to trick you into revealing personal information. Recognizing these threats protects you online.
+Misinformation is false, but passed on without meaning to deceive. Often the people who share it believe it. Disinformation is false and spread on purpose to deceive. A report can be true in every word and still tilt to one side, which is bias. So ask: is it true, what is missing, and which word tells me what to feel? False messages that want your password or money are called phishing, so slow down there as well.
 
 ## How It's Best Learned
-Look for sensational headlines and check if articles support them. Work with made-up examples: a printed page or a screenshot of an invented message (invented company, invented address), with no real mail opened. Mark the red flags: hurry, a strange address, a link, an attachment, a request for a password or a code. With a real suspicious message, do not open links or attachments and do not reply. Under 18: show a parent or teacher. Contact the company through its own site or a number you already know. Then report it as phishing in the mail program and delete it.
+1. Take a report about something small, such as a match or a school event.
+2. Underline what can be checked.
+3. Circle every word that judges.
+4. Write one fact that you would still like to know.
+5. Read a second report on the same thing. What is only in one of them?
+6. Write your own report in three plain sentences.
+7. Look at the headline last. Does the text carry it?
+
+A message that wants a password, a code or money: do not click and do not answer. Show it to a grown-up. Check on the real site, opened in your own way.
+
+If you are stuck, take one word out. If no fact is lost, it was a judgment. You can do this alone or with any partner.
 
 ## Common Misconceptions
-- Only uneducated people fall for misinformation. (Misinformation is designed to fool anyone; education helps but isn't foolproof.)
-- All bias is intentional deception. (Some bias is unconscious.)
-- Official-looking emails are always from the company. (Phishing emails are designed to look official.)
+- “I would never fall for it.” Everybody can, above all when tired, angry or pleased.
+- “Every fact is right, so the report is fair.” Something can be missing.
+- “Biased means lying.” People often do not notice their own tilt.
+- “If I cannot trust everything, I can trust nothing.” Many reports are good, and a paper that corrects its mistakes earns some trust.
+- “Fair means half and half.” It means giving each point the weight that the facts give it.
+- “A real photo proves the story.” It can be from another place or year.
 
 ## Questions
 
 ```yaml
-- question: "A news article about a proposed immigration policy contains only verifiable statistics — every factual claim checks out. A friend says, 'This article is definitely unbiased because everything in it is true.' What is wrong with this reasoning?"
+- question: "A report on the new pool has only correct numbers. A friend says: “So it is fair.” What is missing in this thought?"
   type: multiple-choice
   options:
-    - "Nothing — factual accuracy is what distinguishes unbiased from biased reporting"
-    - "The article could still be biased through selective framing: which facts were included, whose voices were quoted, and what context was provided or omitted"
-    - "The article is only biased if the author had a stated political affiliation"
-    - "Bias only applies to opinion articles, not fact-based reporting"
-  answer: 1
-  explanation: "The key insight is that bias operates through selection and framing, not just through false statements. A piece can contain only accurate facts and still present a systematically distorted picture by choosing which facts to include, what language to use, and whose perspectives to amplify or exclude. This is why the text says 'just check if it's true' is insufficient for detecting bias — you must also ask who is quoted, who is absent, and how language frames the issue."
+    - "It may leave out numbers that matter"
+    - "Numbers in reports are never correct"
+    - "Only reports by experts can be fair"
+    - "A fair report has no numbers in it"
+  answer: 0
+  explanation: "Each number can be right, and still the price of the other choice may be missing."
 
-- question: "You receive an urgent email claiming to be from your bank, warning that your account will be suspended in 24 hours unless you click a link to verify your identity. What is the most important first step?"
+- question: "The text says: “In a small trial, 7 of 12 plants grew taller.” Which headline does it carry?"
   type: multiple-choice
   options:
-    - "Reply to the email to confirm your identity before the deadline"
-    - "Call the number listed in the email immediately"
-    - "Go directly to your bank's official website — not via the link — to check your account status"
-    - "Forward the email to friends to see if they received the same message"
+    - "Plant food makes all plants grow taller"
+    - "Plant food fails in a very large trial"
+    - "Small trial: 7 of 12 plants grew taller"
+    - "Experts prove: plants love plant food"
   answer: 2
-  explanation: "The correct response is to verify through an independent channel — going directly to the institution rather than using anything in the suspicious message. Phishing exploits urgency ('24 hours') to bypass careful thinking. The link, phone number, and sender address in a phishing email may all be fraudulent. Navigating independently to the bank's known website eliminates the risk of following a malicious link while still letting you verify whether the alert is real."
+  explanation: "It keeps “small” and the numbers. Words like “all” and “prove” say more than twelve plants can show."
 
-- question: "A photograph showing real violence can still be used as a form of misinformation if it is presented as depicting a different event than the one it actually shows."
+- question: "A real photo can mislead."
   type: true-false
   answer: true
-  explanation: "This is a common technique: using authentic images out of context to support false claims. The photograph itself is real — the misinformation lies in the false framing. Reverse image search is specifically useful for catching this technique, because it lets you trace the photograph back to its original context and publication date. Authenticity of the image does not guarantee accuracy of the claim it is used to support."
+  explanation: "If a photo of a flood from 2009 is shown as “this morning”, nothing in the picture is false, but the words about it are. Searching with the image can show where it was used before."
 
-- question: "The most reliable defense against online bias is finding a single authoritative neutral news source and relying on it consistently."
+- question: "If you find one good newspaper, you never need a second report."
   type: true-false
   answer: false
-  explanation: "The text explicitly states that no truly neutral source exists. The goal is not to find one unbiased source but to triangulate across multiple perspectives — reading coverage of the same event from outlets with different political leanings, then identifying where they diverge. That divergence reveals the framing choices each outlet makes. Relying on a single 'authoritative' source actually increases bias risk because you absorb one outlet's selection and framing choices uncritically."
+  explanation: "Good papers make mistakes and choose what to print. For something that matters, read a second report by somebody who sees it otherwise, and look where the two part."
 
-- question: "Why is 'just check if it's true' an insufficient strategy for evaluating a news article, even when the facts it contains are all accurate?"
+- question: "Facts: forty came, six left early. Write a report that is true and unfair, and say what makes it unfair."
   type: short-answer
-  answer: "Because bias operates through selection and framing rather than through false statements. An article can be technically accurate but still mislead by choosing which facts to highlight, which voices to quote, what language to use, and what context to include or omit. Detecting this kind of bias requires different questions: Who funded the outlet? Whose perspectives are present and whose are absent? Are both sides described in neutral language or charged language? Truth-checking alone cannot reveal these structural choices."
-  explanation: "Misinformation and bias require different detection tools. Misinformation calls for fact-checking and source-tracing. Bias calls for comparison across perspectives and analysis of framing. Treating them as the same problem — solvable by checking facts — leaves readers vulnerable to accurate-but-misleading content."
+  answer: "“People walked out of the concert.” It is true, but it leaves out that 34 stayed."
+  explanation: "Leaving something out needs no false word. That is why you ask what is missing."
 ```
 
 ## Explainer
 
-From evaluating online information, you know how to assess a source's basic credibility — checking who wrote something, where it was published, when, and why. Misinformation and bias are the next layer of complexity: problems that can appear even in content that passes basic credibility checks, and that require a different set of questions to detect. The three problems covered here — misinformation, bias, and phishing — require related but distinct skills.
+A report can mislead in more than one way. Say these are the facts: forty people came to a concert, and six left early.
 
-**Misinformation** is inaccurate or false information, regardless of whether it was spread intentionally. **Disinformation** is false information spread deliberately to deceive. The distinction matters for understanding the source, but both spread through the same channels and require the same detection response: find a primary source. When a claim circulates on social media, the question to ask is not "does this seem credible?" but "where did this originate, and can I verify it directly?" Misinformation often survives because it's shared by people who believed it — plausibility and emotional resonance make it spread. Fact-checking sites (Snopes, PolitiFact, FactCheck.org) are useful precisely because they trace claims back to origins. Reverse image search catches the frequent trick of using real photographs out of context — a photo from one event presented as evidence of another.
+- Report A: “Half of the guests left early.” This is false, since 6 of 40 is not half.
+- Report B: “People walked out.” This is true, but 34 stayed and you do not learn it.
+- Report C: “Forty came; six poor souls fled the torture.” All the facts are there, but loaded words push you.
+- Report D: “Forty people came. Six left before the end.” This is fair.
 
-**Bias** is not falsehood; it is selective framing. A news article can contain only factually accurate statements and still present a systematically distorted picture by choosing which facts to include, what language to use, whose voices to quote, and what context to provide or omit. This is why "just check if it's true" is insufficient — a biased piece might be technically accurate but misleading. The questions to ask for bias are different: Who funded this publication or outlet? Who is quoted, and who is notably absent? How are the two sides of an issue described — neutrally, or with charged language? If you read coverage of the same event from three outlets with different political leanings, the differences in framing become visible. The goal is not to find one "neutral" source (none exist) but to triangulate across perspectives and identify where they diverge.
+Ask three questions. Is it true? What is missing? Which word tells me what to feel?
 
-**Phishing** is a specific form of targeted deception: an attempt, usually via email or text message, to trick you into revealing login credentials, financial details, or personal information. Phishing messages impersonate trusted institutions — your bank, a delivery company, a government agency, or a known contact — to create enough credibility that you act without thinking. The psychological tool is urgency: "your account will be suspended in 24 hours," "your package is delayed — confirm your address now." Red flags include mismatched sender addresses (the display name says "PayPal" but the actual email address is something else), links whose destination URL doesn't match the institution (do not click at all: open the real site yourself), generic greetings rather than your name, and requests for information that the institution already has or would never ask for via email. The core defense is the same habit used for evaluating information generally: slow down, question the source, and verify through an independent channel (go directly to the institution's website rather than clicking the link) before taking action.
+Three terms help. **Misinformation** is false, but passed on without meaning to deceive. **Disinformation** is false and spread on purpose to deceive. **Bias** is a tilt to one side.
+
+With headlines, watch small words. “Some” is not “all”, “may” is not “does”, and “together” is not “because”.
+
+A real picture can come with false words. A computer can also make an image. Search with the image, or look for the first report.
+
+For something that matters, read two reports on it and look where they part.
+
+**Phishing** is a false message that may look like it comes from a bank or a school. It wants a password, a code or money. Do not use its link. Open the real site in your own way, and tell a grown-up. If you typed something in, tell at once. It is not your fault, and it happens to careful people too.
+
+Anybody can be fooled, you too. When a friend passes on something wrong, correct the claim, not the person. Say what is so and how you know.

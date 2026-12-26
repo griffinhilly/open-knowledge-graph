@@ -22,61 +22,89 @@ status: validated
 # Roof and Gutter Systems: Structure and Maintenance
 
 ## Core Idea
-The roof and gutter system protect your home from water damage by shedding rain and directing it away from the foundation. Roofs consist of layers: decking, underlayment, and shingles or other covering material. Gutters collect water from the roof and downspouts direct it away. Roof materials have different lifespans (shingles 15-25 years, metal 40-70 years). Gutters need regular cleaning to function. Poor roof and gutter maintenance is one of the most common causes of interior water damage.
+A roof is a team of four: covering, metal at the joints, boards with a second layer, and gutters. Most leaks begin at joints and not in the middle. Water runs along wood, so the stain and the hole can be far apart. You look from the ground, and the roof is for trained people.
 
 ## How It's Best Learned
-Inspect your roof from the ground with binoculars and note the condition of shingles. Check your gutters for debris and proper slope. Follow downspouts to see where water is directed.
+1. Stand on the lawn, with the sun behind you.
+2. Draw one side of the roof with all that sticks out.
+3. Mark each joint: chimney, pipe, valley and wall.
+4. Follow the gutter to its end. Where does the water go?
+5. With binoculars, look for missing, curled or lifted pieces. Never point them toward the sun.
+6. Write the date and side on the drawing.
+7. After the next big rain, look at the ground below the gutter.
+
+If you are stuck, ask where the water of this place goes next.
+
+Look from the ground only. Ladders are for grown-ups, with no child on them or under them; the roof is for trained people.
+
+A fallen wire: stay at least 35 feet away from it and from all it touches, and call 911. If the wire is on the house and you are inside: stay inside, touch no metal, call 911.
 
 ## Common Misconceptions
-- Gutters and downspouts are optional if you have proper roof slope.
-- Roof replacement is needed as soon as a few shingles are missing.
-- Gutter cleaning is only necessary in fall.
+- “The leak is right above the stain.” Water runs along wood first.
+- “Good shingles, good roof.” Joints and boards count as well.
+- “A roof lasts exactly 20 years.” Lists give averages.
+- “Ice at the edge comes from full gutters.” It comes mostly from warmth that leaves through the attic.
+- “Flat roofs are flat.” They need a slight slope and a skin without gaps.
 
 ## Questions
 
 ```yaml
-- question: "After a rainstorm, you notice water pouring over the sides of your gutters rather than flowing out the downspouts. What does this most likely indicate?"
+- question: "Where do most roof leaks begin?"
   type: multiple-choice
   options:
-    - "Your roof has missing shingles and rain is bypassing the gutters entirely"
-    - "Your gutters are clogged with debris and water cannot reach the downspouts"
-    - "Your downspouts are too far from the house and need repositioning"
-    - "This is normal during heavy rain — gutters overflow when rainfall exceeds their capacity"
+    - "In the middle of a wide slope"
+    - "At joints and around pipes"
+    - "At the lowest row of shingles"
   answer: 1
-  explanation: "Water spilling over the gutter edge (rather than exiting the downspout) is the diagnostic sign of a clog. Leaves and debris block the flow path, so water backs up and overflows — running directly down the siding and along the foundation wall. This leads to interior water damage and foundation problems over time. The fix is cleaning the gutters, not replacing the roof."
+  explanation: "There the covering is cut open and metal has to close the gap. Metal rusts, bends and comes loose."
 
-- question: "Several asphalt shingles are missing from a section of your roof after a storm. What is the most accurate assessment of the situation?"
+- question: "Ice builds up at the edge of a roof. What is the usual cause?"
   type: multiple-choice
   options:
-    - "The roof has failed and needs immediate full replacement before any rain"
-    - "The missing shingles are purely cosmetic and need no action"
-    - "The underlayment beneath is exposed and should be repaired within a season, but the roof has not necessarily failed"
-    - "Only the affected section needs replacement — missing shingles in one area don't affect the rest"
+    - "Leaves that lie in the gutter"
+    - "Shingles of the wrong color"
+    - "Warmth melts the snow higher up"
   answer: 2
-  explanation: "The roof is a layered redundant system: deck → underlayment → shingles. Missing shingles expose the underlayment, which provides a backup barrier — so the roof isn't immediately failed. However, underlayment degrades under UV exposure and should be addressed within a season before it loses its protective function. A few missing shingles do not require full roof replacement."
+  explanation: "The water runs down and freezes at the cold edge. So the gaps to the attic are closed first, then insulation is added. Clean gutters help in rain, but they do not stop the ice."
 
-- question: "Overflowing gutters can contribute to both basement flooding and ice dam formation in cold climates."
+- question: "A stain on the ceiling can lie several feet away from the hole in the roof."
   type: true-false
   answer: true
-  explanation: "Both failure modes trace back to clogged gutters. In summer: overflow runs down the siding and pools at the foundation, eventually entering basements. In winter: blocked gutters trap ice, which backs up under shingles and forces meltwater through the roof deck. Regular cleaning prevents both. The same root cause — blocked water flow — produces different damage depending on the season."
+  explanation: "Water runs along boards and rafters until it finds a place to drip. That is why a roofer looks higher up."
 
-- question: "Gutters are optional if your roof has sufficient slope, because a steep pitch sheds water fast enough to protect the foundation."
+- question: "A roof has to be replaced on the day it reaches the age in the list."
   type: true-false
   answer: false
-  explanation: "Roof slope controls how quickly water runs off the shingles, but it does nothing to direct that water away from the foundation once it reaches the eaves. Without gutters, water falls off the roof edge and splashes directly against the foundation wall. Gutters collect that runoff and channel it to downspouts, which direct it at least 6 feet away from the structure. Slope and gutters solve different problems."
+  explanation: "Lists give averages. Sun, slope, trees and care make a roof last longer or shorter. An old roof is looked at more often, and the family starts saving."
 
-- question: "Explain why the gutter system is essential to protecting a home's foundation, and describe the specific failure mode that occurs when gutters become clogged."
+- question: "After a storm three shingles are gone. The ceiling is dry. Is there any hurry, and why?"
   type: short-answer
-  answer: "Gutters collect water shed from the roof and route it through downspouts to discharge well away from the foundation. When gutters clog, water cannot reach the downspout and instead overflows the edge, running down the siding and pooling against the foundation. Over time, this saturates the soil near the foundation and can cause basement flooding or structural damage."
-  explanation: "The entire roof-and-gutter system has one goal: move water away from the structure as efficiently as possible. The roof sheds water to the gutters; the gutters channel it to downspouts; downspout extensions carry it away from the foundation. Each stage matters — a failure at any link (clogged gutters, missing extensions) sends water where it shouldn't go."
+  answer: "Yes. A roofer should close the gap soon, because only the second layer keeps the water out now, and sun and wind wear it down."
+  explanation: "A dry ceiling shows that the reserve still works. It was not made to be the outer skin."
 ```
 
 ## Explainer
 
-Your home's roof and gutter system solves a single problem: water falls from the sky, and the interior of your home must stay dry. Everything in the system is designed around one objective — shedding water as quickly as possible and directing it away from the structure. When any part of this system fails, water finds another path, and that path almost always leads to expensive interior damage that took months to develop invisibly.
+A roof is four parts that work together. The covering, such as shingles, sheds rain and takes the sun. Flashing, thin metal, closes the joints. Boards with a second layer carry the covering and catch what slips through. Gutters and downspouts lead the water away.
 
-The roof itself is a layered system, not a single material. The foundation is the **roof deck** — sheets of plywood or OSB nailed to the rafters. Over the deck goes the **underlayment**, a water-resistant felt or synthetic membrane that provides a backup barrier if water gets under the outer covering. On top of underlayment goes the primary covering: **asphalt shingles** (the most common residential roofing material, lasting 15–25 years), metal panels (40–70 years), clay or concrete tile, or slate. Each layer serves as a redundant line of defense. A few missing shingles do not mean the roof is failed — the underlayment is intact beneath them. But exposed underlayment degrades in UV light and should be addressed within a season.
+Steep roofs shed water fast. Low roofs need a skin without gaps.
 
-The **gutter system** collects water that runs off the roof surface and channels it away from the foundation. Gutters are horizontal troughs mounted along the roof's lowest edge (the **eaves**), pitched slightly toward **downspouts** that carry water vertically to ground level. At ground level, **downspout extensions** or underground drains direct water away from the foundation — ideally at least 6 feet away. This is the part homeowners most often neglect, but it is critical: water pooling at the foundation is one of the leading causes of basement flooding and foundation damage.
+A list by home inspectors (InterNACHI) gives rounded life spans. Simple asphalt shingles last about 20 years, and thicker ones about 30. Metal lasts 40 to 80, slate 60 to 150 and clay more than 100. These are guides and no guarantee.
 
-The failure mode to understand is **overflow**. When gutters clog with leaves and debris, water cannot reach the downspout. Instead it pools in the gutter, overflows the edge, and runs directly down the siding and along the foundation wall. This is why gutters need cleaning at least twice per year — in late fall after leaves have fallen and in late spring after tree pollen and seed pods clear. Ice dams in cold climates are a related problem: blocked gutters in winter allow ice to back up under shingles, forcing meltwater through the roof deck. Regular cleaning prevents both. From the ground, inspect your gutters after heavy rain: water spilling over the sides (not from the downspout) is the diagnostic sign of a clog.
+Here is one example from start to end. A stain shows on a ceiling. The shingles straight above it are whole. Six feet higher stands a chimney. Its metal has lifted, and water has run along a rafter. The roofer replaces the metal. The ceiling dries for two weeks before it is painted.
+
+Gutters carry a lot. One inch of rain on 1,000 square feet makes about 620 gallons.
+
+After a storm, a grown-up looks first for fallen wires and loose pieces. Then you look from the lawn and take a photo. The grown-up calls a roofer soon.
+
+A good offer names the metal, the boards and who removes the old roof. A family takes time to compare offers.
+
+Look from the ground only. Ladders are for grown-ups, with no child on them or under them; the roof is for trained people.
+
+A fallen wire: stay at least 35 feet away from it and from all it touches, and call 911. If the wire is on the house and you are inside: stay inside, touch no metal, call 911.
+
+If a ceiling sags, bulges or drips: do not touch it, keep everybody out from under it, stay away from lights and switches near the water, and call a grown-up, who calls a professional.
+
+US rules bar nearly all paid roofing work for people under 18.
+
+If you rent: tell the landlord in writing, with a dated photo; change nothing yourself.

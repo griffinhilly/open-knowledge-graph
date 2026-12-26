@@ -1,0 +1,862 @@
+{
+ "topic": "conditional-sentences",
+ "learner": "self",
+ "understand": {
+  "parts": "a condition (if ...) and a result; either can come first; with the condition first, a comma",
+  "four": "four common patterns: always so (If you mix blue and yellow, you get green); open (If it rains, we will stay); unreal now (If I had wings, I would fly); unreal past (If we had left, we would have seen it)",
+  "past": "the past form can show distance from fact, not past time: if I had wings speaks of now",
+  "logic": "“if” is a one-way street: If the flag is up, the pool is open does not say what holds when the flag is down",
+  "others": "unless means if not; only if turns the street round: You may enter only if you have a ticket; as long as sets a condition",
+  "usage": "school writing asks for If I had known, not If I would have known; the second is common in American talk; if I were and if I was are both used, were in formal writing",
+  "will": "If it will rain is not usual for a plain condition; will after if can show willingness: If you will wait here, I will get her"
+ },
+ "can": {
+  "real": {
+   "claim": "explain",
+   "does": "reads from the verb forms how real the speaker thinks a case is"
+  },
+  "logic": {
+   "claim": "transfer",
+   "does": "draws only the conclusion that a condition allows"
+  },
+  "whatif": {
+   "claim": "produce",
+   "does": "writes a chain of what-ifs about a past that did not happen"
+  },
+  "rule": {
+   "claim": "transfer",
+   "does": "tests a rule with if, unless and only if for the case it forgets"
+  }
+ },
+ "errors": {
+  "open-as-fixed": {
+   "looks": "takes a single possible case for a general truth",
+   "suggests": "both have a present form after “if”",
+   "next": "does it speak of one time or of every time?"
+  },
+  "fixed-as-open": {
+   "looks": "takes a general truth for one possible case",
+   "suggests": "both have a present form after “if”",
+   "next": "put “whenever” for “if”: does it still fit?"
+  },
+  "unreal-as-open": {
+   "looks": "takes an imagined case for a possible one",
+   "suggests": "may overlook “would”",
+   "next": "does the speaker think it is so?"
+  },
+  "open-as-unreal": {
+   "looks": "takes a real case for an imagined one",
+   "suggests": "“if” alone sounds unsure",
+   "next": "Look for “would.” Without it, the case is not imagined."
+  },
+  "mixes-the-times": {
+   "looks": "mixes up unreal now and unreal past",
+   "suggests": "a plain past form after “if” speaks of now",
+   "next": "one step back in form (had) or two (had had)?"
+  },
+  "drives-the-wrong-way": {
+   "looks": "reads the condition backward",
+   "suggests": "in daily talk we often do so",
+   "next": "could the result have another cause?"
+  },
+  "says-too-little": {
+   "looks": "does not draw the conclusion that follows",
+   "suggests": "may be careful because of “if”",
+   "next": "Read the rule and the fact together. Say what must then be so."
+  },
+  "takes-it-as-fact": {
+   "looks": "takes an imagined case for a fact",
+   "suggests": "may overlook “would”",
+   "next": "is it so, or would it be so?"
+  },
+  "says-more-than-the-rule": {
+   "looks": "adds something that the rule does not say",
+   "suggests": "it may be likely, or true elsewhere",
+   "next": "which words of the rule say so?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-real-is-it",
+   "can": "real",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "real",
+    "groups": {
+     "z": "It holds every time",
+     "r": "It is open: it may happen",
+     "u": "Imagined: it is not so now",
+     "p": "Imagined: it was not so then"
+    },
+    "items": [
+     {
+      "t": "If you mix blue and yellow paint, you get green.",
+      "g": "z",
+      "w": "z1",
+      "e": {
+       "r": "fixed-as-open",
+       "u": "open-as-unreal",
+       "p": "open-as-unreal"
+      }
+     },
+     {
+      "t": "If the bus is late today, I will walk.",
+      "g": "r",
+      "w": "r1",
+      "e": {
+       "z": "open-as-fixed",
+       "u": "open-as-unreal",
+       "p": "open-as-unreal"
+      }
+     },
+     {
+      "t": "If I had three hands, I would play the harp.",
+      "g": "u",
+      "w": "u1",
+      "e": {
+       "z": "unreal-as-open",
+       "r": "unreal-as-open",
+       "p": "mixes-the-times"
+      }
+     },
+     {
+      "t": "If the goat had stayed out, we would have had cake.",
+      "g": "p",
+      "w": "p1",
+      "e": {
+       "z": "unreal-as-open",
+       "r": "unreal-as-open",
+       "u": "mixes-the-times"
+      }
+     },
+     {
+      "t": "A magnet sticks if the door is made of iron.",
+      "g": "z",
+      "w": "z2",
+      "e": {
+       "r": "fixed-as-open",
+       "u": "open-as-unreal",
+       "p": "open-as-unreal"
+      }
+     },
+     {
+      "t": "We will need more chairs if everyone comes.",
+      "g": "r",
+      "w": "r2",
+      "e": {
+       "z": "open-as-fixed",
+       "u": "open-as-unreal",
+       "p": "open-as-unreal"
+      }
+     },
+     {
+      "t": "We would grow lemons if it were warmer here.",
+      "g": "u",
+      "w": "u2",
+      "e": {
+       "z": "unreal-as-open",
+       "r": "unreal-as-open",
+       "p": "mixes-the-times"
+      }
+     },
+     {
+      "t": "We would have met if I had taken the early train.",
+      "g": "p",
+      "w": "p2",
+      "e": {
+       "z": "unreal-as-open",
+       "r": "unreal-as-open",
+       "u": "mixes-the-times"
+      }
+     },
+     {
+      "t": "If a whole number ends in zero, you can divide it evenly by ten.",
+      "g": "z",
+      "w": "z3",
+      "e": {
+       "r": "fixed-as-open",
+       "u": "open-as-unreal",
+       "p": "open-as-unreal"
+      }
+     },
+     {
+      "t": "If you see Marta at the market, give her this.",
+      "g": "r",
+      "w": "r3",
+      "e": {
+       "z": "open-as-fixed",
+       "u": "open-as-unreal",
+       "p": "open-as-unreal"
+      }
+     },
+     {
+      "t": "If dogs could talk, mine would complain.",
+      "g": "u",
+      "w": "u3",
+      "e": {
+       "z": "unreal-as-open",
+       "r": "unreal-as-open",
+       "p": "mixes-the-times"
+      }
+     },
+     {
+      "t": "If the letter had come in time, he would have gone.",
+      "g": "p",
+      "w": "p3",
+      "e": {
+       "z": "unreal-as-open",
+       "r": "unreal-as-open",
+       "u": "mixes-the-times"
+      }
+     },
+     {
+      "t": "My ears hurt if I dive too deep.",
+      "g": "z",
+      "w": "z4",
+      "e": {
+       "r": "fixed-as-open",
+       "u": "open-as-unreal",
+       "p": "open-as-unreal"
+      }
+     },
+     {
+      "t": "I’ll be surprised if he remembers my name.",
+      "g": "r",
+      "w": "r4",
+      "e": {
+       "z": "open-as-fixed",
+       "u": "open-as-unreal",
+       "p": "open-as-unreal"
+      }
+     },
+     {
+      "t": "What would you do if money grew on trees?",
+      "g": "u",
+      "w": "u4",
+      "e": {
+       "z": "unreal-as-open",
+       "r": "unreal-as-open",
+       "p": "mixes-the-times"
+      }
+     },
+     {
+      "t": "She would have laughed if she had seen your face.",
+      "g": "p",
+      "w": "p4",
+      "e": {
+       "z": "unreal-as-open",
+       "r": "unreal-as-open",
+       "u": "mixes-the-times"
+      }
+     },
+     {
+      "t": "If two sides of a triangle are equal, so are two angles.",
+      "g": "z",
+      "w": "z5",
+      "e": {
+       "r": "fixed-as-open",
+       "u": "open-as-unreal",
+       "p": "open-as-unreal"
+      }
+     },
+     {
+      "t": "If the paint is dry by noon, we can hang the picture.",
+      "g": "r",
+      "w": "r5",
+      "e": {
+       "z": "open-as-fixed",
+       "u": "open-as-unreal",
+       "p": "open-as-unreal"
+      }
+     },
+     {
+      "t": "If she lived closer, we would share a car.",
+      "g": "u",
+      "w": "u5",
+      "e": {
+       "z": "unreal-as-open",
+       "r": "unreal-as-open",
+       "p": "mixes-the-times"
+      }
+     },
+     {
+      "t": "If nobody had shouted, the boat would have hit the rock.",
+      "g": "p",
+      "w": "p5",
+      "e": {
+       "z": "unreal-as-open",
+       "r": "unreal-as-open",
+       "u": "mixes-the-times"
+      }
+     },
+     {
+      "t": "Bread goes stale if you leave it out.",
+      "g": "z",
+      "w": "z6",
+      "e": {
+       "r": "fixed-as-open",
+       "u": "open-as-unreal",
+       "p": "open-as-unreal"
+      }
+     },
+     {
+      "t": "She will miss the start if she stops for coffee.",
+      "g": "r",
+      "w": "r6",
+      "e": {
+       "z": "open-as-fixed",
+       "u": "open-as-unreal",
+       "p": "open-as-unreal"
+      }
+     },
+     {
+      "t": "He could reach the shelf if he were taller.",
+      "g": "u",
+      "w": "u6",
+      "e": {
+       "z": "unreal-as-open",
+       "r": "unreal-as-open",
+       "p": "mixes-the-times"
+      }
+     },
+     {
+      "t": "I would have saved you a plate if you had called.",
+      "g": "p",
+      "w": "p6",
+      "e": {
+       "z": "unreal-as-open",
+       "r": "unreal-as-open",
+       "u": "mixes-the-times"
+      }
+     },
+     {
+      "t": "If the cat hears the drawer, she comes running.",
+      "g": "z",
+      "w": "z7",
+      "e": {
+       "r": "fixed-as-open",
+       "u": "open-as-unreal",
+       "p": "open-as-unreal"
+      }
+     },
+     {
+      "t": "If they sell the house, who will feed the hedgehog?",
+      "g": "r",
+      "w": "r7",
+      "e": {
+       "z": "open-as-fixed",
+       "u": "open-as-unreal",
+       "p": "open-as-unreal"
+      }
+     },
+     {
+      "t": "If this were real gold, it would not be so light.",
+      "g": "u",
+      "w": "u7",
+      "e": {
+       "z": "unreal-as-open",
+       "r": "unreal-as-open",
+       "p": "mixes-the-times"
+      }
+     },
+     {
+      "t": "If the town had built a wall, the flood would have stopped there.",
+      "g": "p",
+      "w": "p7",
+      "e": {
+       "z": "unreal-as-open",
+       "r": "unreal-as-open",
+       "u": "mixes-the-times"
+      }
+     },
+     {
+      "t": "Voices echo if a room is empty.",
+      "g": "z",
+      "w": "z8",
+      "e": {
+       "r": "fixed-as-open",
+       "u": "open-as-unreal",
+       "p": "open-as-unreal"
+      }
+     },
+     {
+      "t": "You can have my seat if you want it.",
+      "g": "r",
+      "w": "r8",
+      "e": {
+       "z": "open-as-fixed",
+       "u": "open-as-unreal",
+       "p": "open-as-unreal"
+      }
+     },
+     {
+      "t": "I would tell you if I knew.",
+      "g": "u",
+      "w": "u8",
+      "e": {
+       "z": "unreal-as-open",
+       "r": "unreal-as-open",
+       "p": "mixes-the-times"
+      }
+     },
+     {
+      "t": "They would have lost if the goalkeeper had blinked.",
+      "g": "p",
+      "w": "p8",
+      "e": {
+       "z": "unreal-as-open",
+       "r": "unreal-as-open",
+       "u": "mixes-the-times"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-way-does-if-point",
+   "can": "logic",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "logic",
+    "items": [
+     {
+      "id": "i1",
+      "show": "If the flag is up, the pool is open. The flag is up.",
+      "a": "The pool is open.",
+      "no": {
+       "The pool may be closed.": "says-too-little",
+       "The flag is always up.": "says-more-than-the-rule"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "If the flag is up, the pool is open. The pool is open.",
+      "a": "The flag may be up or down.",
+      "no": {
+       "The flag is up.": "drives-the-wrong-way",
+       "The flag is down.": "drives-the-wrong-way"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "If the flag is up, the pool is open. The pool is closed.",
+      "a": "The flag is not up.",
+      "no": {
+       "The flag may be up all the same.": "says-too-little",
+       "The pool never opens.": "says-more-than-the-rule"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "If the flag is up, the pool is open. The flag is down.",
+      "a": "We cannot tell about the pool.",
+      "no": {
+       "The pool is closed.": "drives-the-wrong-way",
+       "The pool is open.": "says-more-than-the-rule"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "You may enter only if you have a ticket. Rosa was let in, by the rule.",
+      "a": "Rosa has a ticket.",
+      "no": {
+       "Rosa may have no ticket.": "says-too-little",
+       "All who have a ticket went in.": "drives-the-wrong-way"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "You may enter only if you have a ticket. Omar has a ticket.",
+      "a": "Omar has a ticket, but he may need more than that.",
+      "no": {
+       "Omar is sure to get in.": "drives-the-wrong-way",
+       "Omar will be sent away.": "says-more-than-the-rule"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Unless it rains, we eat outside. It does not rain.",
+      "a": "We eat outside.",
+      "no": {
+       "We eat indoors.": "drives-the-wrong-way",
+       "We may eat indoors or outside.": "says-too-little"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "If I had a boat, I would row to the island.",
+      "a": "I have no boat.",
+      "no": {
+       "I have a boat on the island.": "takes-it-as-fact",
+       "I once had a boat.": "takes-it-as-fact"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "If we had taken the map, we would not have gotten lost.",
+      "a": "We got lost.",
+      "no": {
+       "We took the map.": "takes-it-as-fact",
+       "We found the way.": "takes-it-as-fact"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "If a shape is a square, it has four sides. This shape has four sides.",
+      "a": "It may be a square or something else.",
+      "no": {
+       "It is a square.": "drives-the-wrong-way",
+       "It is not a square.": "says-more-than-the-rule"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "If a shape is a square, it has four sides. This shape has five.",
+      "a": "It is not a square.",
+      "no": {
+       "It may be a square all the same.": "says-too-little",
+       "It is a square with one side more.": "says-more-than-the-rule"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "As long as you wear the badge, you may use the lab. Mina wears it.",
+      "a": "Mina may use the lab.",
+      "no": {
+       "Mina must use the lab.": "says-more-than-the-rule",
+       "Mina is not allowed in.": "drives-the-wrong-way"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "If the soup is too salty, I add a potato. I have added a potato.",
+      "a": "The soup may have been too salty or not.",
+      "no": {
+       "The soup was too salty.": "drives-the-wrong-way",
+       "The soup was not salty.": "drives-the-wrong-way"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Call me if you get lost. Yan does not call. Yan always does as asked.",
+      "a": "Yan did not get lost.",
+      "no": {
+       "Yan got lost.": "drives-the-wrong-way",
+       "We know nothing about Yan.": "says-too-little"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "If the alarm had rung, we would have gone out.",
+      "a": "The alarm did not ring.",
+      "no": {
+       "The alarm rang, and we went out.": "takes-it-as-fact",
+       "The alarm may have rung.": "unreal-as-open"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The shop gives a discount if you buy three. Tom got a discount.",
+      "a": "Tom may have bought three, or had another reason.",
+      "no": {
+       "Tom bought three.": "drives-the-wrong-way",
+       "Tom bought fewer than three.": "drives-the-wrong-way"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The shop gives a discount only if you buy three. Tom got one, by the rule.",
+      "a": "Tom bought at least three.",
+      "no": {
+       "Tom may have bought two.": "says-too-little",
+       "Tom always buys three.": "says-more-than-the-rule"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "If Lina is at practice, her bag is gone. Her bag is here.",
+      "a": "Lina is not at practice.",
+      "no": {
+       "Lina is at practice.": "drives-the-wrong-way",
+       "Lina has no practice today.": "says-more-than-the-rule"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Even if it snows, the market opens.",
+      "a": "The market opens with snow or without.",
+      "no": {
+       "The market opens only in snow.": "drives-the-wrong-way",
+       "The market is closed in snow.": "drives-the-wrong-way"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "If the ice were thick, the rangers would open the lake.",
+      "a": "The ice is not thick now.",
+      "no": {
+       "The lake is open.": "takes-it-as-fact",
+       "The ice was thick last year.": "takes-it-as-fact"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Unless you return the book by Friday, you pay a fee. Amal paid no fee, by the rule.",
+      "a": "Amal brought it back by Friday.",
+      "no": {
+       "Amal kept the book.": "says-more-than-the-rule",
+       "We cannot know when it came back.": "says-too-little"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "If a word is a noun, it can follow “the.” The word “run” can follow “the.”",
+      "a": "That alone does not settle that “run” is a noun.",
+      "no": {
+       "“Run” is always a noun.": "drives-the-wrong-way",
+       "“Run” can never be a noun.": "says-more-than-the-rule"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "If you had asked, I would have said yes.",
+      "a": "You did not ask.",
+      "no": {
+       "You asked, and I said yes.": "takes-it-as-fact",
+       "I said no.": "takes-it-as-fact"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "If it is Monday, the museum is closed. It is Monday.",
+      "a": "The museum is closed.",
+      "no": {
+       "The museum is closed only today.": "says-more-than-the-rule",
+       "The museum may be open.": "says-too-little"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-small-change",
+   "can": "whatif",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "a dropped ice cream lured a dog, the dog stopped a parade",
+      "f": "“If the ice cream had not fallen, the dog would have stayed at home.”"
+     },
+     {
+      "e": "a letter went to the wrong house, and two strangers became friends",
+      "f": "“If the number had been clear, they would never have met.”"
+     },
+     {
+      "e": "a bus broke down, and a class discovered an old mill",
+      "f": "“If the bus had not stopped, nobody would have seen the mill.”"
+     },
+     {
+      "e": "it rained on one evening, and a town got its first theater in a barn",
+      "f": "“If it had stayed dry, they would have danced in the square.”"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a small story: {e}",
+   "ask": "write the first link of the other story: {f} | write four more links; each result becomes the next condition | underline “had” and “would have” in each | end with now: “If …, … would … today” | which link is the weakest? a sceptic would say: that would have happened anyway",
+   "watch": [
+    {
+     "see": "“would have” stands after “if”",
+     "means": "common in American talk; school writing asks for “had”",
+     "next": "write “If the dog had stayed”"
+    },
+    {
+     "see": "the chain jumps back to the start",
+     "means": "each result has to carry the next step",
+     "next": "begin with the words you ended with"
+    },
+    {
+     "see": "the last sentence stays in the past",
+     "means": "the end is about today",
+     "next": "change “would have been” to “would be”"
+    },
+    {
+     "see": "every link seems sure",
+     "means": "nobody can know what would have been",
+     "next": "add “might” where you doubt"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "write-a-rule-with-no-hole",
+   "can": "rule",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "“If you find a coat, bring it to the desk.”",
+      "h": "what about a hat? what if the desk is shut?"
+     },
+     {
+      "r": "“Unless you have paid, you may not use the boats.”",
+      "h": "does paying alone give you a boat?"
+     },
+     {
+      "r": "“You may keep the book only if nobody has asked for it.”",
+      "h": "if nobody has asked, may you keep it forever?"
+     },
+     {
+      "r": "“If two players tie, the younger one starts.”",
+      "h": "what if they were born on the same day?"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a rule: {r}",
+   "ask": "make four lines: condition yes or no, result yes or no | mark each line: allowed, broken, or not covered | think of: {h} | rewrite the rule so that no line is left open; you may use “only if,” “unless,” “even if” | let a partner, or you a day later, look for a hole",
+   "watch": [
+    {
+     "see": "you turn “if” round: no coat, so no desk",
+     "means": "the rule says nothing about that case",
+     "next": "write “not covered”"
+    },
+    {
+     "see": "you read “only if” as “if”",
+     "means": "“only if” names what is needed, not what is enough",
+     "next": "ask: is there any other way to get it?"
+    },
+    {
+     "see": "the new rule is three lines long",
+     "means": "complete, but nobody will read it",
+     "next": "keep the case that will happen most"
+    },
+    {
+     "see": "no hole is left",
+     "means": "then test it with a stubborn player",
+     "next": "ask: what is the silliest thing I could do that it allows?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "I insist that he go; were or was": "subjunctive-mood",
+  "Had I known": "subject-auxiliary-inversion",
+  "logic with symbols": "math topics",
+  "If I would have known": "named as usual in talk, not scored"
+ },
+ "sources": [
+  "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/conditionals-zero-first-second",
+  "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/conditionals-third-mixed",
+  "other uses of will after if, and the dialect of “would have”: from memory"
+ ],
+ "lines": {
+  "real": "How does the speaker see the case after “if”?",
+  "real.z": "present in both parts: “if” means “whenever”",
+  "real.r": "present after “if,” and the result looks ahead",
+  "real.u": "a past form after “if,” and “would” or “could” in the result; it speaks of now",
+  "real.p": "“had” and a participle after “if”; it speaks of the past",
+  "real.z1": "whenever you mix them",
+  "real.r1": "today it may be late or not",
+  "real.u1": "I have two",
+  "real.p1": "it did not stay out",
+  "real.z2": "whenever it is iron",
+  "real.r2": "they may all come",
+  "real.u2": "it is not warm enough",
+  "real.p2": "I did not take it",
+  "real.z3": "true for each such number",
+  "real.r3": "you may see her",
+  "real.u3": "they cannot",
+  "real.p3": "it came late or not at all",
+  "real.z4": "each time I do so",
+  "real.r4": "he may remember it",
+  "real.u4": "it does not",
+  "real.p4": "she did not see it",
+  "real.z5": "true for every such triangle",
+  "real.r5": "it may be dry by then",
+  "real.u5": "she lives too far away",
+  "real.p5": "somebody shouted",
+  "real.z6": "whenever you do so",
+  "real.r6": "she may stop",
+  "real.u6": "he is not tall enough",
+  "real.p6": "you did not call",
+  "real.z7": "each time",
+  "real.r7": "they may sell it",
+  "real.u7": "it is not gold",
+  "real.p7": "it built none",
+  "real.z8": "whenever it is empty",
+  "real.r8": "you may want it",
+  "real.u8": "I do not know",
+  "real.p8": "the goalkeeper did not blink",
+  "logic.i1": "What follows from this for certain?",
+  "logic.i1.why": "the condition is met, so the result holds",
+  "logic.i2": "What follows from this for certain?",
+  "logic.i2.why": "nothing is said about a pool that is open without a flag",
+  "logic.i3": "What follows from this for certain?",
+  "logic.i3.why": "with the flag up it would be open",
+  "logic.i4": "What follows from this for certain?",
+  "logic.i4.why": "the rule speaks only of the flag being up",
+  "logic.i5": "What follows from this for certain?",
+  "logic.i5.why": "“only if” makes the ticket necessary",
+  "logic.i6": "What follows from this for certain?",
+  "logic.i6.why": "a ticket is needed; the rule does not say that it is enough",
+  "logic.i7": "What follows from this for certain?",
+  "logic.i7.why": "“unless” means “if not”",
+  "logic.i8": "What does the speaker want you to understand?",
+  "logic.i8.why": "“had” with “would” speaks of now and says: it is not so",
+  "logic.i9": "What does the speaker want you to understand?",
+  "logic.i9.why": "both parts are the opposite of what took place",
+  "logic.i10": "What follows from this for certain?",
+  "logic.i10.why": "many shapes have four sides",
+  "logic.i11": "What follows from this for certain?",
+  "logic.i11.why": "a square would have four",
+  "logic.i12": "What follows from this for certain?",
+  "logic.i12.why": "“as long as” sets a condition, and she meets it",
+  "logic.i13": "What follows from this for certain?",
+  "logic.i13.why": "I may add potatoes for other reasons",
+  "logic.i14": "What follows from this for certain?",
+  "logic.i14.why": "lost, Yan would have called",
+  "logic.i15": "What does the speaker want you to understand?",
+  "logic.i15.why": "“had rung” with “would have” means: it was not so",
+  "logic.i16": "What follows from this for certain?",
+  "logic.i16.why": "the rule does not say that this is the only way",
+  "logic.i17": "What follows from this for certain?",
+  "logic.i17.why": "“only if” leaves no other way",
+  "logic.i18": "What follows from this for certain?",
+  "logic.i18.why": "at practice, the bag would be gone; why she is not there stays open",
+  "logic.i19": "What follows from this for certain?",
+  "logic.i19.why": "“even if” says that the condition makes no difference",
+  "logic.i20": "What does the speaker want you to understand?",
+  "logic.i20.why": "“were” with “would”: it is not so now",
+  "logic.i21": "What follows from this for certain?",
+  "logic.i21.why": "not back by Friday would mean a fee",
+  "logic.i22": "What follows from this for certain?",
+  "logic.i22.why": "the rule goes from noun to “the,” not back",
+  "logic.i23": "What does the speaker want you to understand?",
+  "logic.i23.why": "an imagined past: there was no question",
+  "logic.i24": "What follows from this for certain?",
+  "logic.i24.why": "the condition is met"
+ }
+}

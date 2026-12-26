@@ -1,0 +1,921 @@
+{
+ "topic": "flooring-preservation-and-care",
+ "learner": "self",
+ "understand": {
+  "two": "a floor is attacked from two sides: feet and grit from above, water from the sides and from below",
+  "signs": "swelling, cupping, loose tiles and dark seams point to water; scratches and dull paths point to wear; gaps that come and go point to the season",
+  "first": "the source is found before the floor is repaired",
+  "habit": "mats, pads, quick drying and a look twice a year cost little and save a layer that cannot always be renewed",
+  "old": "old tiles, their glue and backing may hold asbestos: nobody lifts, breaks or sands them",
+  "who": "you look, wipe, write and keep a log; repair, sanding and lifting are for grown-ups and floor workers"
+ },
+ "can": {
+  "cause": {
+   "claim": "recognize",
+   "does": "tells wear, water and season apart"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "finds what a sign shows and what a plan leaves out"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "puts care and rescue in order"
+  },
+  "log": {
+   "claim": "transfer",
+   "does": "reads a floor log and writes the next step"
+  }
+ },
+ "errors": {
+  "sure-too-soon": {
+   "looks": "calls something proved that is only possible",
+   "suggests": "may take one sign for the whole story",
+   "next": "name one other cause that would leave the same sign"
+  },
+  "waits-too-long": {
+   "looks": "puts off something that gets worse by itself",
+   "suggests": "may look at today and not at next month",
+   "next": "ask: what does water, weight or weather do to this in a year?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "too-careful": {
+   "looks": "stops or hands over something that is safe and simple",
+   "suggests": "may think that every sign in a house is an emergency",
+   "next": "write down what was seen and what would really go wrong"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or a bigger size",
+   "suggests": "may think that more always helps",
+   "next": "ask: where does the extra go?"
+  },
+  "treats-the-trace": {
+   "looks": "cleans, covers or paints the sign and leaves the cause",
+   "suggests": "may think that what is out of sight is mended",
+   "next": "ask: what made this, and is it still there?"
+  },
+  "acts-too-early": {
+   "looks": "starts before one important thing is known",
+   "suggests": "may want to see progress",
+   "next": "ask: which single fact could change the plan? get that first"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer that does not fit the case",
+   "suggests": "may not have met this fact yet",
+   "next": "read the reason, then find the word in the case that points to it"
+  },
+  "old-rule": {
+   "looks": "uses a rule that many people repeat",
+   "suggests": "may have heard it often and never tested it",
+   "next": "ask: what would have to be true for this rule to work here?"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "reads-past-the-case": {
+   "looks": "overlooks a word or a number in the case",
+   "suggests": "may have read fast",
+   "next": "read the case again and put a finger on each number, time and place"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  },
+  "mixes-the-jobs": {
+   "looks": "gives one part or step the job of another",
+   "suggests": "may know the names but not yet what each one does",
+   "next": "say in one sentence what this thing does; then compare with the group names"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that belongs to a grown-up or a licensed professional",
+   "suggests": "may want to help or to save money, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained for it?"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in reverse",
+   "suggests": "may have started from the result",
+   "next": "ask: which step needs nothing before it?"
+  },
+  "swaps-two-steps": {
+   "looks": "changes the places of two steps",
+   "suggests": "may not see yet what the later step needs",
+   "next": "ask: could this step be done if the other one were missing?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-at-work",
+   "can": "cause",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "work",
+    "groups": {
+     "w": "feet, grit and furniture",
+     "a": "water",
+     "s": "nothing wrong: season or nature"
+    },
+    "items": [
+     {
+      "t": "The hall is dull along the path from door to stairs.",
+      "g": "w",
+      "e": {
+       "a": "sure-too-soon",
+       "s": "waits-too-long"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "White half-moons lie behind the desk chair.",
+      "g": "w",
+      "e": {
+       "a": "sure-too-soon",
+       "s": "waits-too-long"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Four round dents sit under the piano.",
+      "g": "w",
+      "e": {
+       "a": "sure-too-soon",
+       "s": "waits-too-long"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Fine scratches run from the back door to the dog's bowl.",
+      "g": "w",
+      "e": {
+       "a": "sure-too-soon",
+       "s": "waits-too-long"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The printed wood picture is gone in front of the stove.",
+      "g": "w",
+      "e": {
+       "a": "sure-too-soon",
+       "s": "waits-too-long"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Carpet is flat and gray in the middle of the stairs.",
+      "g": "w",
+      "e": {
+       "a": "sure-too-soon",
+       "s": "waits-too-long"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A long scrape follows the way the couch was pushed.",
+      "g": "w",
+      "e": {
+       "a": "sure-too-soon",
+       "s": "waits-too-long"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Sand crunches at the entrance, and the tiles there have lost their gloss.",
+      "g": "w",
+      "e": {
+       "a": "sure-too-soon",
+       "s": "waits-too-long"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The seam of the carpet is frayed at the doorway.",
+      "g": "w",
+      "e": {
+       "a": "sure-too-soon",
+       "s": "waits-too-long"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Chair legs without pads have drawn a gray ring around the table.",
+      "g": "w",
+      "e": {
+       "a": "sure-too-soon",
+       "s": "waits-too-long"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Laminate planks stand up at the edges near the fridge.",
+      "g": "a",
+      "e": {
+       "w": "goes-by-the-look",
+       "s": "waits-too-long"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A tile by the shower sounds hollow, and its grout is missing.",
+      "g": "a",
+      "e": {
+       "w": "goes-by-the-look",
+       "s": "waits-too-long"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The oak boards are curved like shallow bowls, all year round.",
+      "g": "a",
+      "e": {
+       "w": "goes-by-the-look",
+       "s": "waits-too-long"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Vinyl bubbles beside the washing machine.",
+      "g": "a",
+      "e": {
+       "w": "goes-by-the-look",
+       "s": "waits-too-long"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The wood around the toilet base is black.",
+      "g": "a",
+      "e": {
+       "w": "goes-by-the-look",
+       "s": "waits-too-long"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "One corner of the carpet smells musty after each storm.",
+      "g": "a",
+      "e": {
+       "w": "goes-by-the-look",
+       "s": "waits-too-long"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The floor feels springy in front of the dishwasher.",
+      "g": "a",
+      "e": {
+       "w": "goes-by-the-look",
+       "s": "waits-too-long"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "White salt lines the joints of the basement tiles.",
+      "g": "a",
+      "e": {
+       "w": "goes-by-the-look",
+       "s": "waits-too-long"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A dark seam has grown from 2 to 7 inches since June.",
+      "g": "a",
+      "e": {
+       "w": "goes-by-the-look",
+       "s": "waits-too-long"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The baseboard under the window is swollen at the bottom.",
+      "g": "a",
+      "e": {
+       "w": "goes-by-the-look",
+       "s": "waits-too-long"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Hair-thin gaps open between the boards in January and close in June.",
+      "g": "s",
+      "e": {
+       "w": "too-careful",
+       "a": "too-careful"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The old floor creaks more in the heating months.",
+      "g": "s",
+      "e": {
+       "w": "too-careful",
+       "a": "too-careful"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Boards by the south window are a little lighter each summer.",
+      "g": "s",
+      "e": {
+       "w": "too-careful",
+       "a": "too-careful"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A new carpet sheds fluff for some weeks.",
+      "g": "s",
+      "e": {
+       "w": "too-careful",
+       "a": "too-careful"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The laminate moves a hair at the edge strip when the heating starts.",
+      "g": "s",
+      "e": {
+       "w": "too-careful",
+       "a": "too-careful"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "In August the wide planks sit tight together, and the floor is flat.",
+      "g": "s",
+      "e": {
+       "w": "too-careful",
+       "a": "too-careful"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Tiles feel colder in the morning than the rug.",
+      "g": "s",
+      "e": {
+       "w": "too-careful",
+       "a": "too-careful"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The floor smells of wood on hot days, and all is dry.",
+      "g": "s",
+      "e": {
+       "w": "too-careful",
+       "a": "too-careful"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "One plank shows a darker grain than its neighbors since the day it was laid.",
+      "g": "s",
+      "e": {
+       "w": "too-careful",
+       "a": "too-careful"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A thin gap at the wall is hidden by the baseboard, and it is the same width as last year.",
+      "g": "s",
+      "e": {
+       "w": "too-careful",
+       "a": "too-careful"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-the-floor",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "floor",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Laminate swells beside the fridge. A plan says: press it down with a heavy box.",
+      "a": "Where the water comes from",
+      "no": {
+       "A heavier box, left there for a longer time": "more-is-better",
+       "A darker color": "treats-the-trace"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A drip under the sink was mended. The floor below is damp.",
+      "a": "Drying",
+      "no": {
+       "A rubber mat over the damp place, so that nobody slips there": "treats-the-trace",
+       "New glue on the damp boards": "acts-too-early"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Bathroom tiles look perfect. The joint in the corner is gone.",
+      "a": "In the joint",
+      "no": {
+       "In the tiles, since they carry the weight of the people": "goes-by-the-look",
+       "Nowhere": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“Waterproof vinyl: the puddle can stay till evening.”",
+      "a": "That the wood under the seams stays dry",
+      "no": {
+       "That the top can be wiped": "does-not-know-it-yet",
+       "That it is vinyl": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Oak boards curve up at the edges. The basement below is damp.",
+      "a": "The underside",
+      "no": {
+       "The top, because water always falls from above": "old-rule",
+       "Both sides are the same": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“The boards are curved, so we sand them flat this week.”",
+      "a": "They end up curved the other way",
+      "no": {
+       "They grow back by themselves": "does-not-know-it-yet",
+       "Nothing at all": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Felt pads for the four legs of a chair cost 1 dollar. There are 12 chairs.",
+      "a": "12 dollars",
+      "no": {
+       "48 dollars": "wrong-number",
+       "3 dollars": "wrong-number"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A mat outside and one inside. Someone puts away both, “to show the nice floor”.",
+      "a": "Grit and water",
+      "no": {
+       "Only air, since the door is shut most of the day": "goes-by-the-look",
+       "More light than before": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A rug lies in the sun for five years. It is rolled up.",
+      "a": "A lighter or darker field",
+      "no": {
+       "A hole as large as the rug": "does-not-know-it-yet",
+       "Dents as wide as the rug": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The floor log says: seam 2 inches in June, 4 in August, 7 in October.",
+      "a": "It grows",
+      "no": {
+       "It shrinks a little each month, so it can wait": "reads-past-the-case",
+       "It is seasonal": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Gap between two boards: January 2 millimeters, June 0, January 2.",
+      "a": "Dry air",
+      "no": {
+       "A leak that only runs in January of each year": "sure-too-soon",
+       "A broken beam": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A solid oak floor is 3/4 inch thick. An engineered plank has 1/16 inch of oak on top.",
+      "a": "There is more wood to give away",
+      "no": {
+       "Its color is darker": "old-rule",
+       "It is nailed and not glued": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“Ten years are over, so our oak floor must be sanded.”",
+      "a": "The state of the finish",
+      "no": {
+       "The date on the bill": "reads-past-the-case",
+       "The price of oak": "goes-by-price"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Laminate has worn through to brown fiber.",
+      "a": "New planks or living with it",
+      "no": {
+       "Sanding and oil": "mixes-the-jobs",
+       "Wax, which brings the picture back": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A home from 1962. A corner of a small, hard floor tile has broken off.",
+      "a": "Leave it and ask a trained person for a test",
+      "no": {
+       "Sweep up the crumbs": "stays-in-danger",
+       "Vacuum the floor": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The carpet got soaked with clean water at 6 p.m. on Monday.",
+      "a": "Wednesday, 6 p.m. at the latest",
+      "no": {
+       "Friday, when the family has time for it": "waits-too-long",
+       "Next month": "waits-too-long"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Steam mop for the laminate, “it kills germs”.",
+      "a": "It drives damp into the seams",
+      "no": {
+       "It polishes the picture": "goes-by-the-look",
+       "It dries the core": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "One tile in the hall sounds hollow. The others sound full.",
+      "a": "That it may be loose; more is unknown",
+      "no": {
+       "That the floor below is destroyed": "sure-too-soon",
+       "That tiles are hollow inside": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A plant pot stands on oak. Under it is a dark ring.",
+      "a": "A saucer",
+      "no": {
+       "More water, given less often but all at once": "more-is-better",
+       "A heavier pot": "more-is-better"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Your phone photo shows a crack in a tile. Nothing else is in the picture.",
+      "a": "A coin or ruler, and the date",
+      "no": {
+       "A filter for more contrast": "goes-by-the-look",
+       "A view of the whole house": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Rubber-backed mats on vinyl left yellow marks.",
+      "a": "A mat that the floor maker allows",
+      "no": {
+       "A thicker rubber mat in the same color": "more-is-better",
+       "A mat with a yellow back": "treats-the-trace"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A family rents. The bathroom floor is soft beside the tub.",
+      "a": "A dated photo and a note to the landlord",
+      "no": {
+       "A box of new tiles from the store": "does-too-much",
+       "Nothing, since the floor is not theirs": "waits-too-long"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Two rooms, the same laminate. One lasted 8 years, one 20.",
+      "a": "Grit, water and chairs were not the same",
+      "no": {
+       "Floors are a matter of luck, and nobody can do anything": "old-rule",
+       "The first room was smaller": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“Wax makes any floor last longer.”",
+      "a": "On floors with a factory finish",
+      "no": {
+       "On none, since wax has been used for centuries": "old-rule",
+       "Only on brown floors": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The wear layer of a vinyl plank is 0.5 millimeters; another has 0.2.",
+      "a": "More time until the picture is touched",
+      "no": {
+       "More water that may stand on it overnight": "mixes-the-jobs",
+       "A softer step": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A new coat for the oak floor costs 800 dollars now. Full sanding costs 2,600 in four years if nobody acts.",
+      "a": "1,800 dollars",
+      "no": {
+       "3,400 dollars": "wrong-number",
+       "800 dollars": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A dishwasher leaks a cup a week, behind the front panel.",
+      "a": "The water runs under the floor first",
+      "no": {
+       "A cup a week dries before it can touch anything": "goes-by-the-look",
+       "Dishwashers are loud": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A cleaner says “shine for all floors”. The care sheet of the floor says “no polish”.",
+      "a": "The maker of the floor",
+      "no": {
+       "The maker of the bottle, since it is newer": "old-rule",
+       "Both, one after the other": "more-is-better"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You check the floors twice a year.",
+      "a": "Around water: sink, tub, washer, doors",
+      "no": {
+       "The middle of each room, where the light is best": "goes-by-the-look",
+       "Under your bed": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The bedroom carpet looks clean. It has not been vacuumed for a year.",
+      "a": "Grit at the base of the pile",
+      "no": {
+       "Only air and a little warmth": "goes-by-the-look",
+       "Water from last winter": "sure-too-soon"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "care-and-rescue",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 6,
+   "params": {
+    "lines": [
+     {
+      "id": "order1",
+      "steps": [
+       "You call a grown-up and stay off the wet floor.",
+       "The grown-up shuts off the water and calls a plumber.",
+       "Grown-ups take up the puddle with cloths.",
+       "The place dries for days with air moving over it.",
+       "A grown-up looks for swollen seams.",
+       "New planks go in."
+      ]
+     },
+     {
+      "id": "order2",
+      "steps": [
+       "You choose the places around water.",
+       "You take a photo with a coin beside the mark.",
+       "You write place, size and date.",
+       "Six months pass.",
+       "You take the same photo again.",
+       "You lay the two side by side.",
+       "You tell a grown-up what has changed."
+      ]
+     },
+     {
+      "id": "order3",
+      "steps": [
+       "A grown-up finds where the damp comes from.",
+       "The basement is made dry.",
+       "The boards get weeks to settle.",
+       "A floor worker measures how damp they are.",
+       "The worker decides whether they need sanding.",
+       "A new finish goes on."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "floor-log",
+   "can": "log",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "floor": "laminate, 6 years old, kitchen",
+      "notes": "March: seam by the sink 1 inch dark. May: 3 inches, edge stands up. “Probably the mop.” July: 5 inches.",
+      "key": "it grows, so water is still coming. The mop is a guess. A grown-up looks under the sink this week"
+     },
+     {
+      "floor": "solid oak, 40 years old, living room",
+      "notes": "January: gaps as wide as a coin edge. June: closed. January: the same gaps. “The house is falling apart.”",
+      "key": "season. The gaps return to the same size. Nothing to repair; note it again next winter"
+     },
+     {
+      "floor": "tile, 15 years old, shower room",
+      "notes": "April: one joint cracked. June: joint gone, tile sounds hollow. July: brown spot on the ceiling below.",
+      "key": "water. Nobody showers there until a professional has looked; the ceiling spot shows that it runs through"
+     },
+     {
+      "floor": "vinyl planks, 3 years old, hall",
+      "notes": "May: no mat. July: dull path from the door. September: path wider, seams flat and dry. “Bad quality.”",
+      "key": "wear. Quality is a guess. Mats outside and inside, sweeping, pads under the shoe rack"
+     }
+    ]
+   },
+   "materials": "paper and a pencil; a phone for photos if you may use one",
+   "setup": "a made-up floor log | floor: {floor} | notes: {notes}",
+   "ask": "underline what was seen, circle what was guessed | say what is at work: wear, water or season | which note decided it? | write the next step, with who does it and by when | compare: {key} | then start your own log: one place near water, one near a door; place, date, size, what you saw",
+   "watch": [
+    {
+     "see": "If you called a gap damage",
+     "means": "It may be the season.",
+     "next": "Look for a second date that shows it closed again."
+    },
+    {
+     "see": "If you wrote “repair it” first",
+     "means": "The cause may still be at work.",
+     "next": "Put the source on the first line."
+    },
+    {
+     "see": "If your own log has no size",
+     "means": "Next time nobody can compare.",
+     "next": "Lay a coin beside the mark."
+    },
+    {
+     "see": "If a floor at home is soft or springy",
+     "means": "The wood below may be weak.",
+     "next": "Step off, keep others away and tell a grown-up today."
+    }
+   ],
+   "safety": "you look and write; no plank, tile or carpet is lifted, no old tile is touched or swept | Old wall filler, bumpy ceilings, old floor tiles and their glue, and pipe wrap may hold asbestos. Nobody can tell by looking, and a lead test does not show it. Do not sand, scrape, drill, break or sweep it; a trained professional takes the sample. | Water at an outlet, a cord or the breaker panel: Nobody steps in. Shout, leave the room and fetch a grown-up. The power company cuts the power."
+  }
+ ],
+ "lines": {
+  "work": "What is at work on this floor?",
+  "work.w": "the top layer is rubbed or pressed",
+  "work.a": "moisture gets in and swells or loosens something",
+  "work.s": "Wood and air change through the year, and some things are simply so.",
+  "work.w1": "shoes have worn the shine away where people walk",
+  "work.w2": "the wheels have rubbed the same arc for months",
+  "work.w3": "weight on small feet presses a floor in",
+  "work.w4": "claws and grit scratch along the usual way",
+  "work.w5": "the thin picture layer is worn through",
+  "work.w6": "steps crush and soil the pile",
+  "work.w7": "bare feet of furniture cut the top layer",
+  "work.w8": "sand works like sandpaper, even on some tile",
+  "work.w9": "this is the spot that every foot hits",
+  "work.w10": "the legs rub at each meal",
+  "work.w11": "the pressed core has taken up water at the seams",
+  "work.w12": "water has come through the joint and loosened it",
+  "work.w13": "the underside is damper than the top",
+  "work.w14": "water under the sheet has let the glue go",
+  "work.w15": "a leak at the base has stained it",
+  "work.w16": "rain finds a way in at that corner",
+  "work.w17": "the boards below may have been wet for long",
+  "work.w18": "water rises through the concrete and leaves salt",
+  "work.w19": "it grows, so something still feeds it",
+  "work.w20": "water runs down there and is soaked up",
+  "work.w21": "dry winter air shrinks wood a little",
+  "work.w22": "dry wood rubs on its nails",
+  "work.w23": "the sun changes the color of many woods; it is no danger to the floor",
+  "work.w24": "loose fibers come out at first, then it stops",
+  "work.w25": "it is laid loose, with room to grow and shrink",
+  "work.w26": "damp air has swelled them a little, as every summer",
+  "work.w27": "tile takes heat from your foot faster; nothing is wet",
+  "work.w28": "warm wood gives off scent",
+  "work.w29": "trees differ, and so do boards",
+  "work.w30": "floors need that room at the wall",
+  "floor.i1": "What is missing?",
+  "floor.i1.why": "the core stays swollen, and the leak goes on",
+  "floor.i2": "What comes before a new plank?",
+  "floor.i2.why": "the boards dry right through; a new plank over damp ones swells again",
+  "floor.i3": "Where is the weak place?",
+  "floor.i3.why": "water needs only the gap; tiles hardly take up water, open joints do",
+  "floor.i4": "What does the word not promise?",
+  "floor.i4.why": "water creeps between planks and along the wall",
+  "floor.i5": "Which side is wetter?",
+  "floor.i5.why": "the wetter side swells more and pushes the edges up",
+  "floor.i6": "What may happen when the floor dries?",
+  "floor.i6.why": "the source comes first, then drying, then a floor worker measures",
+  "floor.i7": "What do pads for all chairs cost?",
+  "floor.i7.why": "one set for each chair (price invented)",
+  "floor.i8": "What reaches the floor now?",
+  "floor.i8.why": "mats catch most of the dirt in the first steps",
+  "floor.i9": "What may show?",
+  "floor.i9.why": "the covered part and the sunny part have aged in different ways",
+  "floor.i10": "What does the row show?",
+  "floor.i10.why": "2, 4, 7: more in the second step than in the first",
+  "floor.i11": "What is the likely cause?",
+  "floor.i11.why": "heated winter air is dry; the gap returns to the same size and closes again",
+  "floor.i12": "Why can the first be renewed more often?",
+  "floor.i12.why": "each sanding takes off a little of the top layer",
+  "floor.i13": "What decides, if not the year?",
+  "floor.i13.why": "a floor that is still sealed needs care or a new coat, not sanding",
+  "floor.i14": "What are the choices?",
+  "floor.i14.why": "under the picture there is no wood to bring out",
+  "floor.i15": "What does the family do?",
+  "floor.i15.why": "old tiles and glue may hold asbestos; sweeping sends fibers into the air",
+  "floor.i16": "Until when should it be dry?",
+  "floor.i16.why": "mold can start within 24 to 48 hours",
+  "floor.i17": "What does the steam do here?",
+  "floor.i17.why": "heat and damp together swell the core; the maker's sheet decides",
+  "floor.i18": "What does it prove?",
+  "floor.i18.why": "a hollow sound is a clue to look for a cause",
+  "floor.i19": "What would have stopped it?",
+  "floor.i19.why": "a waterproof saucer on a stand; a clay pot sweats through its base",
+  "floor.i20": "What is missing for the log?",
+  "floor.i20.why": "size and time make two photos comparable",
+  "floor.i21": "What does a grown-up look for next time?",
+  "floor.i21.why": "some rubber stains vinyl for good",
+  "floor.i22": "What goes out today?",
+  "floor.i22.why": "the owner has to know at once; soft may mean rot, so nobody steps there",
+  "floor.i23": "What can explain it?",
+  "floor.i23.why": "life spans are averages; care and use move them",
+  "floor.i24": "Where does it fail?",
+  "floor.i24.why": "wax can turn them cloudy and stop a later coat from sticking",
+  "floor.i25": "What does the higher number buy?",
+  "floor.i25.why": "it is the clear layer above the picture that wears",
+  "floor.i26": "How much lies between the two?",
+  "floor.i26.why": "2,600 less 800 (prices invented); a coat works only while the finish still covers the wood",
+  "floor.i27": "Why does nobody notice?",
+  "floor.i27.why": "small leaks hide; a look at seams nearby finds them early",
+  "floor.i28": "Who is right for this floor?",
+  "floor.i28.why": "the sheet was written for this very surface",
+  "floor.i29": "Which places first?",
+  "floor.i29.why": "trouble starts where water and joints meet",
+  "floor.i30": "What lies where nobody sees it?",
+  "floor.i30.why": "with each step grit cuts the fibers from below",
+  "order1": "A pipe under the sink has leaked onto laminate, far from any outlet, cord or machine. Put the steps in order. Tap them in order. Then tap the check mark.",
+  "order1.why": "stop the water, then dry, then look, and only then lay new planks",
+  "order2": "You keep a floor log. Put the steps in order.",
+  "order2.why": "one place, one date, one size; then compare",
+  "order3": "Boards are curving because the basement is damp. Put the steps in order.",
+  "order3.why": "source, drying, waiting, and only then the surface"
+ },
+ "jobs": "counterexample: read-the-floor (wax, ten years); find the error: read-the-floor (plans); new place: floor-log",
+ "left_out": {
+  "which material it is and how to clean it": "in floor-types-and-maintenance",
+  "choosing a floor": "in flooring-selection-maintenance-and-care",
+  "coat or sanding": "in hardwood-floor-care-and-refinishing"
+ },
+ "sources": [
+  "https://woodfloors.org/maintenance/ (opened for the sister topic: no wet mops, no steam mops; recoat when dull)",
+  "https://www.wagnermeters.com/moisture-meters/wood-info/spotting-trouble-hardwood-floors/ (summary only: cupping, gaps by season)",
+  "https://nachi.org/life-expectancy.htm (opened: laminate 15 to 25 years, vinyl 25, carpet 8 to 10, wood 100 and more; guidelines, no promise)",
+  "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home (opened: dry within 24 to 48 hours)",
+  "https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos (opened: do not sweep, vacuum, sand or scrape)",
+  "from memory, please check: wax on factory finishes, sanding cupped boards too early",
+  "prices are invented"
+ ]
+}

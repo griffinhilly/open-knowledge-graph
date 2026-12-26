@@ -19,61 +19,97 @@ status: validated
 # Deciding Between DIY and Professional Repairs
 
 ## Core Idea
-Some home repairs are safe and economical for homeowners (painting, caulking, basic landscaping), while others require professional expertise and licensing (electrical, plumbing, structural, HVAC). Factors in the DIY decision include required skills, safety risks, tool costs, potential for property damage, warranty requirements, and building codes. Knowing your limitations prevents costly mistakes and safety hazards. A homeowner can save money through DIY on simple tasks while hiring professionals for complex work.
+A repair is rarely all or nothing: split it into parts and give each part to the right person. First ask who owns the home, how old it is and what is behind or below. Wires, gas, structure and roofs go to licensed people. Test a plan by asking what happens if the first try fails. The decision stays open until the job is done, so a new fact can stop it.
+
+Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up.
 
 ## How It's Best Learned
-Start with small DIY projects and gradually take on more complex tasks. Watch instructional videos, read guides, and consult professionals before attempting unfamiliar work.
+1. Pick a job that is waiting at home, or invent one.
+2. Write it as five or six small parts.
+3. Write beside each part: you, a grown-up or a professional.
+4. Your parts are to look, measure, look up, compare and write.
+5. Find the one fact that must be known first.
+6. Write a stop sign: “If we find ..., we stop.”
+7. Show the page to a grown-up, who decides.
+
+If you rent: tell the landlord in writing, with a dated photo; change nothing yourself.
+
+If you are stuck, ask of one part: what is the worst that can happen?
+
+Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up.
 
 ## Common Misconceptions
-- Any homeowner can do any repair if they watch a video.
-- Professional repairs are always better quality than DIY.
-- Permits and inspections are optional for most repairs.
+- “If you can watch it, you can do it.” A film shows the hands and leaves out the danger and the stuck screw.
+- “Professionals always do it better.” For simple work that can be repeated, care counts more.
+- “Permits are optional.” The town decides that, and the family does not.
+- “Once we have started, we finish.” New facts are a good reason to stop.
+- “It is all or nothing.” Most jobs can be split.
 
 ## Questions
 
 ```yaml
-- question: "A homeowner wants to upgrade an outlet to a GFCI outlet in their bathroom. They've watched several YouTube tutorials and feel confident they can do it safely. According to the DIY decision framework, what is the most important factor to weigh first?"
+- question: "A family wants a new outlet beside the bathroom sink. They have watched three videos. Which question comes first?"
   type: multiple-choice
   options:
-    - "Whether the homeowner has the necessary tools"
-    - "Whether a permit is required and whether safety risks are acceptable"
-    - "Whether a professional would charge more than the parts cost"
-    - "Whether the homeowner has done similar work before"
+    - "Who sells the outlet at the best price?"
+    - "Could a mistake hurt somebody?"
+    - "How many tools does the job need?"
+    - "Which of the three videos was the clearest?"
   answer: 1
-  explanation: "Safety risk and permit requirements are the primary filters — they come before tool costs or experience level. Electrical work above low-voltage systems can cause fires or electrocution if done incorrectly. Even if the homeowner is capable, permitted electrical work requires an inspector to verify code compliance, which also protects the homeowner's insurance coverage and future home resale. The cost and experience factors only matter after the safety and permit questions are answered."
+  explanation: "A mistake in a wire can shock somebody or start a fire. So this job goes to a licensed electrician, whatever the videos show. Price and tools count only when nobody can get hurt."
 
-- question: "A homeowner completes a bathroom addition without pulling a permit, reasoning that since the work is good quality, it won't matter. Which outcome is most likely when they later try to sell the home?"
+- question: "A bathroom was built without the permit that the town asks for. Years later the family sells. What is most likely?"
   type: multiple-choice
   options:
-    - "Nothing; buyers only care about visible quality, not permit records"
-    - "The unpermitted work may surface during the buyer's inspection and require costly remediation or price reduction"
-    - "The homeowner will face criminal charges for the unpermitted work"
-    - "The work will be grandfathered in since it was completed successfully"
-  answer: 1
-  explanation: "Unpermitted work creates liability that surfaces at the point of sale. Buyers typically commission inspections that identify unpermitted additions; the seller must then either remediate the work (often by opening walls for inspection), reduce the price, or lose the sale. More immediately, unpermitted electrical or structural work can void homeowner's insurance coverage for claims arising from that work. Permits are cheap insurance against a much larger future problem — not bureaucratic friction."
+    - "The buyer may ask for a lower price or for proof"
+    - "The missing permit no longer counts after ten years"
+    - "The town takes the bathroom out of its records"
+    - "The buyer must pay the old fee twice"
+  answer: 0
+  explanation: "Buyers often have a home inspected, and missing permits come up. Then walls may have to be opened to show pipes and wires. Time alone does not make the question go away."
 
-- question: "If a homeowner has the technical skill to complete a piece of electrical work, there is no reason to hire a professional."
+- question: "A person who is skilled with tools needs no licensed electrician."
   type: true-false
   answer: false
-  explanation: "Skill is only one factor in the DIY decision. Licensed electrical work typically requires permits and inspections to verify code compliance — requirements that apply regardless of the homeowner's skill level. A licensed contractor also carries liability insurance that protects the homeowner if something later goes wrong. Unpermitted work, even if technically correct, creates insurance and resale liability. The key framework weighs safety risk, required licensure, tool investment, and failure cost — not skill alone."
+  explanation: "Skill does not replace a license or an inspection. The town asks for them because a hidden mistake can start a fire years later."
 
-- question: "The honest self-assessment question for DIY work is not 'could I technically do this?' but 'what is the realistic probability that my first attempt is good enough — and what happens if it isn't?'"
+- question: "A good question about any repair is: what happens if the first try fails?"
   type: true-false
   answer: true
-  explanation: "This reframing is the key insight of the DIY decision framework. Theoretical capability ('I could learn to do this') is different from practical probability of success on a first attempt with high stakes. For complex work like water heater replacement or structural modification, a mistake can be expensive, dangerous, or require costly professional remediation. Asking about failure consequences rather than theoretical capability leads to more honest and accurate DIY decisions."
+  explanation: "A crooked screw can be put right. A broken water valve cannot be put right in time. The answer shows who should do the job."
 
-- question: "Why do building codes require permits for certain home repairs, and how does this protect the homeowner rather than just the government?"
+- question: "A family wants to paint a room and move its outlet. The home is from 1955. Split the job into parts and say who does each."
   type: short-answer
-  answer: "Permits ensure that work is inspected and verified to meet code standards, which protects the homeowner against unsafe work, insurance voidance, and future resale liability. When a licensed contractor does permitted work, an inspector confirms it meets safety standards — protecting the homeowner if something fails later. Without a permit, work cannot be verified, may void homeowner's insurance coverage for related claims, and must typically be disclosed (and possibly remediated) when the home is sold."
-  explanation: "The permit system exists because the consequences of substandard electrical, plumbing, or structural work can be severe and may not manifest immediately — a fire hazard may exist for years before causing harm. Inspections create an external check on work quality. For homeowners, the permit is protection: it creates documentation that work was done correctly, preserves insurance coverage, and prevents the 'unpermitted work' liability that can arise at home sale. Viewing permits as bureaucratic friction misses this protective function."
+  answer: "You can measure the room and compare paints. A trained person tests the old paint for lead. An electrician moves the outlet. A grown-up paints when the test is clear; otherwise a lead-safe certified contractor does the work."
+  explanation: "One job holds easy, dangerous and unknown parts. The age of the home decides about the paint, and wires always go to a licensed person."
 ```
 
 ## Explainer
 
-From your study of home systems, you now understand that a house is an interconnected set of subsystems — electrical, plumbing, HVAC, structural, and envelope — each with its own components, failure modes, and safety implications. That systems knowledge is the foundation for the DIY decision: you cannot assess whether a repair is within your capabilities without first understanding which system it involves, what that system does, and what happens when it goes wrong. A plumbing leak in a supply line is a different risk category than a leaky faucet handle; an HVAC thermostat replacement is categorically different from refrigerant recharging. The system tells you the stakes.
+One repair often needs several people. A repair is a row of small parts, and each part gets the right person. Some parts are yours: looking, measuring, looking things up, comparing and writing. A grown-up decides and does the simple work. Licensed people do wires, gas, structure and roofs.
 
-The core framework for the DIY decision weighs four factors: **safety risk**, **required licensure**, **tool investment**, and **failure cost**. Safety risk is the most important. Electrical work above low-voltage systems (light switches, outlets) can cause fires or electrocution if improperly done. Structural modifications can compromise load-bearing elements. Gas line work risks explosion and carbon monoxide poisoning. For these categories, the answer is almost always hire a professional — not because you lack intelligence, but because the consequences of mistakes are irreversible and the licensed professional carries liability insurance that protects you if something goes wrong.
+Before anybody picks up a tool, find three facts. Who owns the home? How old is it? What is behind or below the spot?
 
-**Permits and inspections** exist to protect you, not to generate bureaucratic friction. When you hire a licensed contractor to do permitted work, an inspector verifies the work meets code. When you sell your home, unpermitted work can surface during the buyer's inspection as a liability, requiring costly remediation or price reduction. More immediately, unpermitted electrical or structural work can void your homeowner's insurance coverage for claims arising from that work. The permit is cheap insurance against a much larger future problem. A rule of thumb: if a jurisdiction requires a permit for the work, that's a strong signal professional involvement is warranted.
+Then ask about each part: what happens if the first try fails? Some mistakes are undone in minutes. Some cost a lot of money. Some are dangerous. A crooked screw comes out again. A broken water valve may not wait for you.
 
-For work that passes the safety and permit test, the remaining decision is economic. Compare the true cost of DIY — your time, tool purchase or rental, materials, plus the cost of fixing mistakes — against the professional quote. Simple cosmetic tasks (painting, caulking, patching small holes, replacing hardware) almost always favor DIY: the skills are learnable from a video, the tools are inexpensive, and the stakes of imperfect execution are low. Complex technical tasks (replacing a water heater, electrical panel work, HVAC repair, structural reinforcement) almost always favor professionals: the tool investment is high, the learning curve is long, code compliance is required, and a mistake can be expensive or dangerous. The honest self-assessment question is not "could I technically do this?" but "what is the realistic probability that my first attempt is good enough — and what happens if it isn't?"
+Here is one example from start to end, with invented prices. A tile over the kitchen sink is cracked. The home is from 2008, and the family owns it.
+
+You take a photo and write down the size. You also look for a matching tile and its price. A grown-up asks what is behind the wall. A tiler will take out the old tile and set the new one. Cutting or grinding tile makes silica dust, which harms the lungs. The tiler clears away the dust, and you stay out of the kitchen until it is gone.
+
+The tiler asks 160 dollars. The family clears the counter first and pays 20 less, so 140 dollars.
+
+The family also writes a stop sign: a wet wall behind the tile. When the old tile comes out, the wall is wet. The job stops. A plumber finds a leak and repairs it. Then the tiler comes back.
+
+The decision was made twice, and the second time was the better one.
+
+When a family hires somebody, remember four words: written, licensed, insured, checked. The price and the work are written down. A grown-up checks the license and the insurance. The Federal Trade Commission (FTC), a US office, warns not to pay it all before the start. It also says not to take the lowest price without asking why.
+
+Free help does not make a dangerous job safe. A friend without training can fall from a roof as easily as anyone.
+
+Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up.
+
+Old wall filler, bumpy ceilings, old floor tiles and their glue, and pipe wrap may hold asbestos. Nobody can tell by looking, and a lead test does not show it. Do not sand, scrape, drill, break or sweep it; a trained professional takes the sample.
+
+A wall can hide live cables, pipes and gas lines. Nobody cuts, drills or screws into it before knowing what is behind it.
+
+If you rent: tell the landlord in writing, with a dated photo; change nothing yourself.

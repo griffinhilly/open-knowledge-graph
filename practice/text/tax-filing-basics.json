@@ -1,0 +1,270 @@
+{
+ "title": "Filing a tax return",
+ "intro": "You are learning what a tax return adds up and compares. You work out tax with simple made-up rates.",
+ "errors": {
+  "whereontheretu-as-i": {
+   "means": "You may have taken something that comes off, or was already paid, for money that came in.",
+   "next": "Did it come in because of work, savings or a gain?"
+  },
+  "whereontheretu-as-d": {
+   "means": "You may have mixed up income and tax.",
+   "next": "Does it come off before or after the rate?"
+  },
+  "whereontheretu-as-c": {
+   "means": "You may have mixed up a credit with a deduction or a payment.",
+   "next": "Is it a help by law, or money already sent in?"
+  },
+  "whereontheretu-as-p": {
+   "means": "You may have taken it for money that was already sent in.",
+   "next": "Did this money go to the tax office before the return?"
+  },
+  "all-at-the-high-rate": {
+   "means": "You may have taken the higher rate for all of the income.",
+   "next": "Which part lies above the line?"
+  },
+  "taxed-part": {
+   "means": "You may have given the income above the line, not the tax.",
+   "next": "Now take the rate of it."
+  },
+  "gives-the-tax": {
+   "means": "You may have given the tax.",
+   "next": "Compare it with what was paid."
+  },
+  "adds-paid-and-tax": {
+   "means": "You may have added the tax and what was paid.",
+   "next": "What was paid comes off."
+  },
+  "deduction-as-credit": {
+   "means": "You may have treated the deduction like a credit.",
+   "next": "A deduction makes the income smaller."
+  },
+  "gives-the-saving": {
+   "means": "You may have given what is saved, not the tax.",
+   "next": "Take the saving away from the tax before."
+  },
+  "high-part-only": {
+   "means": "You may have worked out the part above the line only.",
+   "next": "The part below the line is taxed too."
+  },
+  "gives-what-was-paid": {
+   "means": "You may have given what was taken off during the year.",
+   "next": "Compare it with the tax."
+  },
+  "credit-as-deduction": {
+   "means": "You may have treated the credit like a deduction.",
+   "next": "A credit comes off the tax itself."
+  },
+  "no-help": {
+   "means": "You may have left the credit or deduction out.",
+   "next": "What is taken off, and where?"
+  },
+  "all-at-the-low-rate": {
+   "means": "You may have taken the lower rate for all of it.",
+   "next": "What lies above it?"
+  },
+  "guesses-a-rule": {
+   "means": "You may be guessing at a rule that is not there.",
+   "next": "What do the form and the year say?"
+  },
+  "refund-is-a-gift": {
+   "means": "You may take a refund for a gift.",
+   "next": "Whose money was it?"
+  },
+  "mixes-the-two": {
+   "means": "You may mix up deduction and credit.",
+   "next": "Does it touch the income or the tax?"
+  },
+  "date-mixed-up": {
+   "means": "You may mix up filing and paying.",
+   "next": "What does more time allow?"
+  },
+  "bracket-jump": {
+   "means": "You may think that a higher bracket takes all of the pay.",
+   "next": "Which dollars get the higher rate?"
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again. What follows from it?"
+  }
+ },
+ "tasks": {
+  "where-on-the-return": {
+   "title": "Where does it go?",
+   "about": "This checks that you can tell income, deductions, credits and payments apart."
+  },
+  "work-out-the-tax": {
+   "title": "Work out the tax",
+   "about": "This checks that you can work out a tax, a refund and the effect of a credit."
+  },
+  "what-is-the-slip": {
+   "title": "What is the slip?",
+   "about": "This checks that you can find the mistake in a claim about taxes."
+  },
+  "a-return-on-one-page": {
+   "title": "A return on one page",
+   "materials": "Paper and pencil.",
+   "setup": "A made-up country: everybody takes off 10,000 first. The next 10,000 are taxed at 10%, all above at 20%.\nAn invented person:\n{p}",
+   "say": "1. Write six lines: income, taken off, taxed income, tax, credit, paid.\n2. Fill in each line and show each sum.\n3. Does money come back or is some due? How much?\n4. Draw the taxed income as two buckets, and color what each rate takes.\n5. Now this changes:\n{e}\n6. Does the tax go up or down? Guess, then work it out.",
+   "watch": [
+    {
+     "see": "If you used 20% for all of the taxed income:",
+     "means": "That is the most common slip.",
+     "next": "Fill the first bucket at 10% before the second."
+    },
+    {
+     "see": "If the credit came off the income:",
+     "means": "That would be a deduction.",
+     "next": "Take it off the tax."
+    },
+    {
+     "see": "If your guess about the change was wrong:",
+     "means": "Then it taught you the most.",
+     "next": "Which line did the change touch first?"
+    },
+    {
+     "see": "If the taxed income is below zero:",
+     "means": "It stops at zero.",
+     "next": "Write 0 and go on."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home. Nobody sends a form or types data into a page for this.",
+   "values": {
+    "Ada: income 24,000, credit 200, paid already 1,500": "Ada: income 24,000, credit 200, paid already 1,500.",
+    "she earns 1,000 more": "She earns 1,000 more.",
+    "Bram: income 32,000, no credit, paid already 3,000": "Bram: income 32,000, no credit, paid already 3,000.",
+    "he gets a credit of 500": "He gets a credit of 500.",
+    "Cleo: income 18,000, credit 300, paid already 700": "Cleo: income 18,000, credit 300, paid already 700.",
+    "she may take off 2,000 more": "She may take off 2,000 more.",
+    "Dan: income 9,000, no credit, paid already 250": "Dan: income 9,000, no credit, paid already 250.",
+    "he earns 3,000 more": "He earns 3,000 more."
+   }
+  }
+ },
+ "lines": {
+  "whereontheretu": "An invented person files a US return. Where does this line work? Tap one. Then tap the check mark.",
+  "whereontheretu.i": "It is money earned or gained in the year.",
+  "whereontheretu.d": "It is a deduction: it comes off the income before the rate is used.",
+  "whereontheretu.c": "It is a credit: it comes off the tax, dollar for dollar.",
+  "whereontheretu.p": "It was already sent to the tax office for this tax year.",
+  "workoutthetax.i1": "How much tax is that? Tap one. Then tap the check mark.",
+  "workoutthetax.i1.why": "5% of 10,000 is 500.\n15% of 7,500 is 1,125.\n500 plus 1,125 is 1,625.",
+  "workoutthetax.i2": "How much comes back? Tap one. Then tap the check mark.",
+  "workoutthetax.i2.why": "2,950 less 1,150 is 1,800. That much was overpaid.",
+  "workoutthetax.i3": "What is the tax? Tap one. Then tap the check mark.",
+  "workoutthetax.i3.why": "31,000 less 400 is 30,600. 10% of 30,600 is 3,060. A deduction comes off the income.",
+  "workoutthetax.i4": "What is the tax? Tap one. Then tap the check mark.",
+  "workoutthetax.i4.why": "5% of 20,000 is 1,000.\n15% of 6,500 is 975.\n1,000 plus 975 is 1,975.",
+  "workoutthetax.i5": "What is the refund? Tap one. Then tap the check mark.",
+  "workoutthetax.i5.why": "1,050 less 550 is 500. That much was overpaid.",
+  "workoutthetax.i6": "How much tax is due? Tap one. Then tap the check mark.",
+  "workoutthetax.i6.why": "25% of 22,000 is 5,500. 5,500 less 1,400 is 4,100. A credit comes off the tax.",
+  "workoutthetax.i7": "What does the tax come to? Tap one. Then tap the check mark.",
+  "workoutthetax.i7.why": "10% of 20,000 is 2,000.\n30% of 4,000 is 1,200.\n2,000 plus 1,200 is 3,200.",
+  "workoutthetax.i8": "What amount is paid back? Tap one. Then tap the check mark.",
+  "workoutthetax.i8.why": "600 less 450 is 150. That much was overpaid.",
+  "workoutthetax.i9": "What does the return show as tax? Tap one. Then tap the check mark.",
+  "workoutthetax.i9.why": "33,000 less 200 is 32,800. 20% of 32,800 is 6,560. A deduction comes off the income.",
+  "workoutthetax.i10": "How much tax is that? Tap one. Then tap the check mark.",
+  "workoutthetax.i10.why": "10% of 20,000 is 2,000.\n20% of 4,500 is 900.\n2,000 plus 900 is 2,900.",
+  "workoutthetax.i11": "How much comes back? Tap one. Then tap the check mark.",
+  "workoutthetax.i11.why": "2,600 less 1,600 is 1,000. That much was overpaid.",
+  "workoutthetax.i12": "What is the tax? Tap one. Then tap the check mark.",
+  "workoutthetax.i12.why": "20% of 14,000 is 2,800. 2,800 less 1,200 is 1,600. A credit comes off the tax.",
+  "workoutthetax.i13": "What is the tax? Tap one. Then tap the check mark.",
+  "workoutthetax.i13.why": "10% of 20,000 is 2,000.\n30% of 7,000 is 2,100.\n2,000 plus 2,100 is 4,100.",
+  "workoutthetax.i14": "What is the refund? Tap one. Then tap the check mark.",
+  "workoutthetax.i14.why": "1,400 less 850 is 550. That much was overpaid.",
+  "workoutthetax.i15": "How much tax is due? Tap one. Then tap the check mark.",
+  "workoutthetax.i15.why": "12,000 less 800 is 11,200. 25% of 11,200 is 2,800. A deduction comes off the income.",
+  "workoutthetax.i16": "What does the tax come to? Tap one. Then tap the check mark.",
+  "workoutthetax.i16.why": "10% of 20,000 is 2,000.\n30% of 5,500 is 1,650.\n2,000 plus 1,650 is 3,650.",
+  "workoutthetax.i17": "What amount is paid back? Tap one. Then tap the check mark.",
+  "workoutthetax.i17.why": "1,450 less 400 is 1,050. That much was overpaid.",
+  "workoutthetax.i18": "What does the return show as tax? Tap one. Then tap the check mark.",
+  "workoutthetax.i18.why": "27,000 less 800 is 26,200. 20% of 26,200 is 5,240. A deduction comes off the income.",
+  "workoutthetax.i19": "How much tax is that? Tap one. Then tap the check mark.",
+  "workoutthetax.i19.why": "10% of 10,000 is 1,000.\n20% of 7,000 is 1,400.\n1,000 plus 1,400 is 2,400.",
+  "workoutthetax.i20": "How much comes back? Tap one. Then tap the check mark.",
+  "workoutthetax.i20.why": "2,250 less 850 is 1,400. That much was overpaid.",
+  "workoutthetax.i21": "What is the tax? Tap one. Then tap the check mark.",
+  "workoutthetax.i21.why": "10% of 15,000 is 1,500. 1,500 less 200 is 1,300. A credit comes off the tax.",
+  "workoutthetax.i22": "What is the tax? Tap one. Then tap the check mark.",
+  "workoutthetax.i22.why": "10% of 8,000 is 800.\n25% of 8,000 is 2,000.\n800 plus 2,000 is 2,800.",
+  "workoutthetax.i23": "What is the refund? Tap one. Then tap the check mark.",
+  "workoutthetax.i23.why": "1,650 less 700 is 950. That much was overpaid.",
+  "workoutthetax.i24": "How much tax is due? Tap one. Then tap the check mark.",
+  "workoutthetax.i24.why": "27,000 less 600 is 26,400. 20% of 26,400 is 5,280. A deduction comes off the income.",
+  "workoutthetax.i25": "What does the tax come to? Tap one. Then tap the check mark.",
+  "workoutthetax.i25.why": "10% of 10,000 is 1,000.\n20% of 1,000 is 200.\n1,000 plus 200 is 1,200.",
+  "workoutthetax.i26": "What amount is paid back? Tap one. Then tap the check mark.",
+  "workoutthetax.i26.why": "2,900 less 2,400 is 500. That much was overpaid.",
+  "workoutthetax.i27": "What does the return show as tax? Tap one. Then tap the check mark.",
+  "workoutthetax.i27.why": "25% of 20,000 is 5,000. 5,000 less 1,400 is 3,600. A credit comes off the tax.",
+  "workoutthetax.i28": "How much tax is that? Tap one. Then tap the check mark.",
+  "workoutthetax.i28.why": "5% of 20,000 is 1,000.\n15% of 7,000 is 1,050.\n1,000 plus 1,050 is 2,050.",
+  "workoutthetax.i29": "How much comes back? Tap one. Then tap the check mark.",
+  "workoutthetax.i29.why": "1,850 less 500 is 1,350. That much was overpaid.",
+  "workoutthetax.i30": "What is the tax? Tap one. Then tap the check mark.",
+  "workoutthetax.i30.why": "20% of 23,000 is 4,600. 4,600 less 800 is 3,800. A credit comes off the tax.",
+  "workoutthetax.i31": "What is the tax? Tap one. Then tap the check mark.",
+  "workoutthetax.i31.why": "10% of 10,000 is 1,000.\n20% of 7,000 is 1,400.\n1,000 plus 1,400 is 2,400.",
+  "workoutthetax.i32": "What is the refund? Tap one. Then tap the check mark.",
+  "workoutthetax.i32.why": "1,900 less 450 is 1,450. That much was overpaid.",
+  "workoutthetax.i33": "How much tax is due? Tap one. Then tap the check mark.",
+  "workoutthetax.i33.why": "20% of 29,000 is 5,800. 5,800 less 400 is 5,400. A credit comes off the tax.",
+  "workoutthetax.i34": "What does the tax come to? Tap one. Then tap the check mark.",
+  "workoutthetax.i34.why": "10% of 10,000 is 1,000.\n25% of 6,000 is 1,500.\n1,000 plus 1,500 is 2,500.",
+  "workoutthetax.i35": "What amount is paid back? Tap one. Then tap the check mark.",
+  "workoutthetax.i35.why": "700 less 400 is 300. That much was overpaid.",
+  "workoutthetax.i36": "What does the return show as tax? Tap one. Then tap the check mark.",
+  "workoutthetax.i36.why": "10% of 31,000 is 3,100. 3,100 less 1,400 is 1,700. A credit comes off the tax.",
+  "whatistheslip.i1": "What is the slip? Tap one. Then tap the check mark.",
+  "whatistheslip.i1.why": "The higher rate takes a part of the new dollars and none of the old ones.",
+  "whatistheslip.i2": "What is it in truth? Tap one. Then tap the check mark.",
+  "whatistheslip.i2.why": "More was taken off during the year than she owed.",
+  "whatistheslip.i3": "Which one lowers the tax more? Tap one. Then tap the check mark.",
+  "whatistheslip.i3.why": "12% of 1,000 is 120: that is what the deduction saves.",
+  "whatistheslip.i4": "What did he miss? Tap one. Then tap the check mark.",
+  "whatistheslip.i4.why": "The IRS gives time for the form, not for the money.",
+  "whatistheslip.i5": "What is right? Tap one. Then tap the check mark.",
+  "whatistheslip.i5.why": "The lower parts pay 10% and 12% (US, 2026).",
+  "whatistheslip.i6": "Why may filing be worth it for her? Tap one. Then tap the check mark.",
+  "whatistheslip.i6.why": "Without a return the tax office keeps what was paid too much.",
+  "whatistheslip.i7": "What will happen? Tap one. Then tap the check mark.",
+  "whatistheslip.i7.why": "Each employer sends a form, and all of them count.",
+  "whatistheslip.i8": "What is this? Tap one. Then tap the check mark.",
+  "whatistheslip.i8.why": "The IRS writes letters first and never asks for gift cards. Hang up and tell a grown-up.",
+  "whatistheslip.i9": "What is likely? Tap one. Then tap the check mark.",
+  "whatistheslip.i9.why": "The IRS has a copy of the form.",
+  "whatistheslip.i10": "What could be the reason? Tap one. Then tap the check mark.",
+  "whatistheslip.i10.why": "Credits and deductions follow the life.",
+  "whatistheslip.i11": "What is right? Tap one. Then tap the check mark.",
+  "whatistheslip.i11.why": "Income is reported also when no paper came.",
+  "whatistheslip.i12": "What may happen? Tap one. Then tap the check mark.",
+  "whatistheslip.i12.why": "1,000 less 800 is 200. Only some credits work like that.",
+  "whatistheslip.i13": "On how much does she pay the higher rate? Tap one. Then tap the check mark.",
+  "whatistheslip.i13.why": "12,100 less 12,000 is 100.",
+  "whatistheslip.i14": "What is wise? Tap one. Then tap the check mark.",
+  "whatistheslip.i14.why": "Questions can come later. In most cases three years are enough.",
+  "whatistheslip.i15": "What should one think? Tap one. Then tap the check mark.",
+  "whatistheslip.i15.why": "A larger sum by a false line has to be paid back, with a penalty.",
+  "whatistheslip.i16": "What is more likely? Tap one. Then tap the check mark.",
+  "whatistheslip.i16.why": "Owing in April is ordinary.",
+  "whatistheslip.i17": "What is her taxed income? Tap one. Then tap the check mark.",
+  "whatistheslip.i17.why": "It cannot fall below zero.",
+  "whatistheslip.i18": "What does her signature say? Tap one. Then tap the check mark.",
+  "whatistheslip.i18.why": "Whoever signs answers for what is in it.",
+  "whatistheslip.i19": "Which one is worth more to him? Tap one. Then tap the check mark.",
+  "whatistheslip.i19.why": "One may choose one of the two. The larger one saves more.",
+  "whatistheslip.i20": "What goes on the return? Tap one. Then tap the check mark.",
+  "whatistheslip.i20.why": "Cash is income like any other.",
+  "whatistheslip.i21": "When is it due? Tap one. Then tap the check mark.",
+  "whatistheslip.i21.why": "The IRS moves the day when it falls on a weekend or holiday.",
+  "whatistheslip.i22": "What is the other side? Tap one. Then tap the check mark.",
+  "whatistheslip.i22.why": "Some people like the large sum, some would rather have had it month by month. Both are fair.",
+  "whatistheslip.i23": "What is the best next step? Tap one. Then tap the check mark.",
+  "whatistheslip.i23.why": "The program knows only what one types.",
+  "whatistheslip.i24": "What is there in the US? Tap one. Then tap the check mark.",
+  "whatistheslip.i24.why": "The IRS program is called VITA. The library can often tell where."
+ }
+}

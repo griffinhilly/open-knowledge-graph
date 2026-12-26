@@ -1,0 +1,815 @@
+{
+ "topic": "evidence-and-support",
+ "learner": "self",
+ "understand": {
+  "three": "claim: what you want the reader to accept; evidence: what one can check, a fact, a count, a case, a quotation; explanation: how the evidence bears on the claim",
+  "link": "the explanation says the step that the reader would have to guess",
+  "fact": "sometimes the step needs one more fact: prints in the morning show use at night only if the path is swept in the evening",
+  "not_": "it neither repeats the evidence nor the claim, and it does not go further than the evidence reaches",
+  "toulmin": "Stephen Toulmin called the assumption behind this step the warrant; it often stays unsaid when all share it",
+  "fit": "evidence can be true and still not bear on the claim",
+  "kinds": "different subjects count different things as good evidence: lines from a poem, a measurement, a witness"
+ },
+ "can": {
+  "role": {
+   "claim": "explain",
+   "does": "finds the role of one sentence in a short paragraph"
+  },
+  "step": {
+   "claim": "transfer",
+   "does": "chooses the explanation that links the evidence to the claim"
+  },
+  "gap": {
+   "claim": "produce",
+   "does": "writes the missing step between a claim and its evidence"
+  },
+  "match": {
+   "claim": "transfer",
+   "does": "finds the claims that one piece of evidence can and cannot carry"
+  }
+ },
+ "errors": {
+  "claim-as-evidence": {
+   "looks": "takes a claim for evidence",
+   "suggests": "it is said with confidence",
+   "next": "could one check it by looking or counting?"
+  },
+  "claim-as-explanation": {
+   "looks": "takes a claim for the explanation",
+   "suggests": "it stands after the evidence",
+   "next": "does it name the step, or is it what the step leads to?"
+  },
+  "evidence-as-claim": {
+   "looks": "takes evidence for a claim",
+   "suggests": "it stands first",
+   "next": "which sentence does the rest support?"
+  },
+  "evidence-as-explanation": {
+   "looks": "takes evidence for the explanation",
+   "suggests": "it stands in the middle",
+   "next": "does it bring a new fact, or say what a fact shows?"
+  },
+  "explanation-as-claim": {
+   "looks": "takes the explanation for the claim",
+   "suggests": "it sounds like a result",
+   "next": "which sentence is the one that has to be shown?"
+  },
+  "explanation-as-evidence": {
+   "looks": "takes the explanation for evidence",
+   "suggests": "it speaks about the fact",
+   "next": "does it add something that one could check?"
+  },
+  "repeats-the-evidence": {
+   "looks": "says the evidence again",
+   "suggests": "it is true and fits",
+   "next": "what does it say that the evidence did not?"
+  },
+  "repeats-the-claim": {
+   "looks": "says the claim again",
+   "suggests": "it sounds like a result",
+   "next": "why does the evidence lead there?"
+  },
+  "goes-too-far": {
+   "looks": "says more than the evidence can carry",
+   "suggests": "it makes the case stronger",
+   "next": "which places, times and people does the evidence cover?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "claim-evidence-or-the-step",
+   "can": "role",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "role",
+    "groups": {
+     "c": "Claim: it is to be shown",
+     "e": "Evidence: it can be checked",
+     "x": "Explanation: it says how the evidence bears on the claim"
+    },
+    "items": [
+     {
+      "t": "THE NIGHT BUS IS NEEDED. The driver counted thirty riders after midnight. So many people would otherwise have to walk.",
+      "g": "c",
+      "w": "c1",
+      "e": {
+       "e": "claim-as-evidence",
+       "x": "claim-as-explanation"
+      }
+     },
+     {
+      "t": "The bridge is used more than people think. ON ONE TUESDAY WE COUNTED 412 WALKERS. A road that so many use is not forgotten.",
+      "g": "e",
+      "w": "e1",
+      "e": {
+       "c": "evidence-as-claim",
+       "x": "evidence-as-explanation"
+      }
+     },
+     {
+      "t": "The garden is watered at night. The soil is soaked at six, and there was no rain. DRY SOIL DOES NOT SOAK ITSELF.",
+      "g": "x",
+      "w": "x1",
+      "e": {
+       "c": "explanation-as-claim",
+       "e": "explanation-as-evidence"
+      }
+     },
+     {
+      "t": "The pump failed nine times this year. Each time, the cellar stood under water. WE SHOULD REPLACE IT.",
+      "g": "c",
+      "w": "c2",
+      "e": {
+       "e": "claim-as-evidence",
+       "x": "claim-as-explanation"
+      }
+     },
+     {
+      "t": "The captain is lonely. HE SETS THE TABLE FOR TWO EVERY NIGHT. He behaves as if somebody could still come.",
+      "g": "e",
+      "w": "e2",
+      "e": {
+       "c": "evidence-as-claim",
+       "x": "evidence-as-explanation"
+      }
+     },
+     {
+      "t": "The boy trusts his aunt. He gives her the key without a word. ONE GIVES A KEY ONLY TO PEOPLE ONE RELIES ON.",
+      "g": "x",
+      "w": "x2",
+      "e": {
+       "c": "explanation-as-claim",
+       "e": "explanation-as-evidence"
+      }
+     },
+     {
+      "t": "THE NARRATOR IS NOT AS CALM AS HE SAYS. He counts the stairs three times. Calm people rarely check a thing so often.",
+      "g": "c",
+      "w": "c3",
+      "e": {
+       "e": "claim-as-evidence",
+       "x": "claim-as-explanation"
+      }
+     },
+     {
+      "t": "THE SHOP HAS HAD FOUR OWNERS IN FIVE YEARS. Owners rarely leave a shop that earns well. It is hard to make a living there.",
+      "g": "e",
+      "w": "e3",
+      "e": {
+       "c": "evidence-as-claim",
+       "x": "evidence-as-explanation"
+      }
+     },
+     {
+      "t": "The old road is safer. It had two accidents last year; the new one, with the same traffic, had eleven. WHERE AS MANY PEOPLE DRIVE AND FEWER ACCIDENTS HAPPEN, DRIVING IS SAFER.",
+      "g": "x",
+      "w": "x3",
+      "e": {
+       "c": "explanation-as-claim",
+       "e": "explanation-as-evidence"
+      }
+     },
+     {
+      "t": "Two in three pupils said they skip breakfast. People who skip it get hungry by ten. THE BREAK SHOULD COME EARLIER.",
+      "g": "c",
+      "w": "c4",
+      "e": {
+       "e": "claim-as-evidence",
+       "x": "claim-as-explanation"
+      }
+     },
+     {
+      "t": "Salt water carries you better. AN EGG THAT SINKS IN TAP WATER FLOATS IN VERY SALTY WATER. What holds up the egg would hold up a swimmer, too.",
+      "g": "e",
+      "w": "e4",
+      "e": {
+       "c": "evidence-as-claim",
+       "x": "evidence-as-explanation"
+      }
+     },
+     {
+      "t": "The ring was a luxury for her. It cost a month’s pay. WHAT COSTS A MONTH OF WORK IS NOT BOUGHT LIGHTLY.",
+      "g": "x",
+      "w": "x4",
+      "e": {
+       "c": "explanation-as-claim",
+       "e": "explanation-as-evidence"
+      }
+     },
+     {
+      "t": "OUR RIVER IS CLEANER THAN IN 1990. Trout have come back. Trout can live only in clean, cold water.",
+      "g": "c",
+      "w": "c5",
+      "e": {
+       "e": "claim-as-evidence",
+       "x": "claim-as-explanation"
+      }
+     },
+     {
+      "t": "The village was once a harbor. WORKERS FOUND IRON RINGS FOR BOATS IN THE CHURCH WALL. Nobody ties up boats where there is no water.",
+      "g": "e",
+      "w": "e5",
+      "e": {
+       "c": "evidence-as-claim",
+       "x": "evidence-as-explanation"
+      }
+     },
+     {
+      "t": "The pane was broken from inside. The glass lies in the yard. MOST OF THE GLASS FALLS AWAY FROM THE SIDE THAT IS HIT.",
+      "g": "x",
+      "w": "x5",
+      "e": {
+       "c": "explanation-as-claim",
+       "e": "explanation-as-evidence"
+      }
+     },
+     {
+      "t": "THE OLD MAP IS NOT RELIABLE. It shows a lake where there has never been one. A map with one such mistake may have more.",
+      "g": "c",
+      "w": "c6",
+      "e": {
+       "e": "claim-as-evidence",
+       "x": "claim-as-explanation"
+      }
+     },
+     {
+      "t": "Our choir is growing. IN 2020 IT HAD 14 MEMBERS, AND NOW IT HAS 31. That is more than twice as many.",
+      "g": "e",
+      "w": "e6",
+      "e": {
+       "c": "evidence-as-claim",
+       "x": "evidence-as-explanation"
+      }
+     },
+     {
+      "t": "She wrote the poem in winter. It speaks of “my frozen ink.” INK FREEZES ONLY IN A VERY COLD ROOM.",
+      "g": "x",
+      "w": "x6",
+      "e": {
+       "c": "explanation-as-claim",
+       "e": "explanation-as-evidence"
+      }
+     },
+     {
+      "t": "In the letter she writes “your friend, as ever.” One does not sign like that in anger. THE TWO HAD MADE UP.",
+      "g": "c",
+      "w": "c7",
+      "e": {
+       "e": "claim-as-evidence",
+       "x": "claim-as-explanation"
+      }
+     },
+     {
+      "t": "Grandma learned French at school. HER SCHOOL REPORT FROM 1951 HAS A GRADE FOR IT. Schools give no grades for what is not taught.",
+      "g": "e",
+      "w": "e7",
+      "e": {
+       "c": "evidence-as-claim",
+       "x": "evidence-as-explanation"
+      }
+     },
+     {
+      "t": "Our school is too loud. The canteen reached 85 decibels. AT THAT LEVEL PEOPLE HAVE TO RAISE THEIR VOICES TO BE HEARD.",
+      "g": "x",
+      "w": "x7",
+      "e": {
+       "c": "explanation-as-claim",
+       "e": "explanation-as-evidence"
+      }
+     },
+     {
+      "t": "THE NEW LIGHTS SAVE MONEY. The bill fell from 90 to 60 dollars. Nothing else in the house had changed.",
+      "g": "c",
+      "w": "c8",
+      "e": {
+       "e": "claim-as-evidence",
+       "x": "claim-as-explanation"
+      }
+     },
+     {
+      "t": "The poem is about waiting. THE WORD “STILL” COMES IN EVERY VERSE. A word that keeps returning keeps the time from passing.",
+      "g": "e",
+      "w": "e8",
+      "e": {
+       "c": "evidence-as-claim",
+       "x": "evidence-as-explanation"
+      }
+     },
+     {
+      "t": "The king is afraid. He tastes nothing before his cook does. SOMEBODY WHO FEELS SAFE DOES NOT LET OTHERS TRY HIS FOOD.",
+      "g": "x",
+      "w": "x8",
+      "e": {
+       "c": "explanation-as-claim",
+       "e": "explanation-as-evidence"
+      }
+     },
+     {
+      "t": "A LARGER POT DOES NOT ALWAYS HELP A PLANT. Ten of our twenty beans got large pots, and they grew no taller. The two groups had the same light and water.",
+      "g": "c",
+      "w": "c9",
+      "e": {
+       "e": "claim-as-evidence",
+       "x": "claim-as-explanation"
+      }
+     },
+     {
+      "t": "Crows remember faces. IN A TEST THEY SCOLDED THE MASK THAT THEIR CATCHER HAD WORN. So they could tell this face from others.",
+      "g": "e",
+      "w": "e9",
+      "e": {
+       "c": "evidence-as-claim",
+       "x": "evidence-as-explanation"
+      }
+     },
+     {
+      "t": "The two stones come from one quarry. They have the same rare green grains. SUCH A RARE MIX HARDLY OCCURS IN TWO PLACES BY CHANCE.",
+      "g": "x",
+      "w": "x9",
+      "e": {
+       "c": "explanation-as-claim",
+       "e": "explanation-as-evidence"
+      }
+     },
+     {
+      "t": "The mayor’s diary mentions the fire on May 3. The newspaper has the same day. THE FIRE PROBABLY BROKE OUT ON MAY 3.",
+      "g": "c",
+      "w": "c10",
+      "e": {
+       "e": "claim-as-evidence",
+       "x": "claim-as-explanation"
+      }
+     },
+     {
+      "t": "THE LAST THREE WINTERS WERE THE WARMEST ON OUR FARM’S LIST. The pond no longer freezes long enough. Skating on it has become unsafe.",
+      "g": "e",
+      "w": "e10",
+      "e": {
+       "c": "evidence-as-claim",
+       "x": "evidence-as-explanation"
+      }
+     },
+     {
+      "t": "Lea was at home at noon. The neighbor heard her drum. A DRUM DOES NOT PLAY BY ITSELF.",
+      "g": "x",
+      "w": "x10",
+      "e": {
+       "c": "explanation-as-claim",
+       "e": "explanation-as-evidence"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "say-the-step",
+   "can": "step",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "step",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Claim: The cellar is damp. Evidence: The boxes on the floor have mold.",
+      "a": "Mold grows only where it is moist.",
+      "no": {
+       "Mold was found on the boxes.": "repeats-the-evidence",
+       "All the cellars in our town are damp.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Claim: The baker starts work before dawn. Evidence: There is warm bread at six.",
+      "a": "Dough needs hours to rise and bake.",
+      "no": {
+       "The baker is at work while it is still dark.": "repeats-the-claim",
+       "The bread at six is warm.": "repeats-the-evidence"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Claim: Omar did read the book. Evidence: He knows the joke on the last page.",
+      "a": "The joke is not in the film or on the cover.",
+      "no": {
+       "Omar has read the whole book.": "repeats-the-claim",
+       "Omar always reads every book to the end.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Claim: The path is used at night. Evidence: There are fresh prints each morning.",
+      "a": "In the evening the path is swept.",
+      "no": {
+       "Every morning new prints can be seen on it.": "repeats-the-evidence",
+       "People walk there all night long.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Claim: The old clock runs too fast. Evidence: On Friday it was six minutes ahead of the radio.",
+      "a": "On Monday both had shown the same time.",
+      "no": {
+       "It was ahead of the radio on Friday.": "repeats-the-evidence",
+       "No clock of that age can ever be trusted.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Claim: The girl in the story is proud. Evidence: She says “no, thank you” though she is hungry.",
+      "a": "Refusing help that one needs can be a sign of pride.",
+      "no": {
+       "She turns down the food politely.": "repeats-the-evidence",
+       "People who are hungry are always too proud to say so.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Claim: The lake has risen. Evidence: The third step of the pier is under water.",
+      "a": "In May the same step was dry.",
+      "no": {
+       "The water stands higher than it did.": "repeats-the-claim",
+       "Soon the whole town will be under water, too.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Claim: Our bus line is popular. Evidence: Sixty people signed for it in one day.",
+      "a": "Only about a hundred people live along the line.",
+      "no": {
+       "In one day sixty people signed.": "repeats-the-evidence",
+       "Everybody in the whole country wants a bus like this.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Claim: The letter is a fake. Evidence: It is dated 1870 and mentions a telephone at home.",
+      "a": "The first homes got a telephone in 1877.",
+      "no": {
+       "The letter is not genuine.": "repeats-the-claim",
+       "No old letter should ever be believed.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Claim: The new recipe is better liked. Evidence: The new pot was empty first.",
+      "a": "Both pots were the same size and stood side by side.",
+      "no": {
+       "People like the new recipe more.": "repeats-the-claim",
+       "Nobody will ever want the old one again.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Claim: Wolves have come back to the valley. Evidence: A camera took a picture of one in March.",
+      "a": "The camera hangs in the valley itself.",
+      "no": {
+       "In March the camera took a picture of a wolf.": "repeats-the-evidence",
+       "The valley is now full of wolves.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Claim: The speaker of the poem misses home. Evidence: He calls the new city “the other place.”",
+      "a": "“Other” shows that for him some place comes first.",
+      "no": {
+       "The city is called “the other place.”": "repeats-the-evidence",
+       "The poet hated every city that he ever lived in.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Claim: The fire began in the kitchen. Evidence: The floor there is burned the deepest.",
+      "a": "Where a fire burns longest, it often burns deepest.",
+      "no": {
+       "The kitchen is where the fire started.": "repeats-the-claim",
+       "Fires in old houses always begin in the kitchen.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Claim: Ravens can plan. Evidence: In a test they kept a tool that they could use only later.",
+      "a": "Keeping it makes sense only with an eye on later.",
+      "no": {
+       "The ravens held on to the tool.": "repeats-the-evidence",
+       "Ravens think and plan in just the same way as people do.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Claim: The town was rich around 1600. Evidence: Six stone houses are from that time.",
+      "a": "Stone cost a lot there; most people built with wood.",
+      "no": {
+       "Six houses from that time are made of stone.": "repeats-the-evidence",
+       "Everyone in the town was rich.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Claim: Practice in short pieces helps. Evidence: Group A practiced 10 minutes a day and knew more words than group B.",
+      "a": "Group B had the same time in all, but in one go.",
+      "no": {
+       "Group A knew more words in the end.": "repeats-the-evidence",
+       "Practicing for a long time in one go is of no use to anybody at all.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Claim: The guest left in a hurry. Evidence: On this freezing day, his hat is still here.",
+      "a": "In such cold, one goes back for a hat if there is time.",
+      "no": {
+       "He was in a rush when he went.": "repeats-the-claim",
+       "He was so frightened that he will never come back.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Claim: The soup is too salty for most. Evidence: Eight of ten tasters asked for water.",
+      "a": "The other soup, with less salt, made only one of them ask.",
+      "no": {
+       "Eight people wanted water.": "repeats-the-evidence",
+       "Salt has no place in a soup.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Claim: This tree is about ninety years old. Evidence: The trunk has ninety rings.",
+      "a": "Trees here add about one ring a year.",
+      "no": {
+       "One can count ninety rings.": "repeats-the-evidence",
+       "All trees in this wood are ninety.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Claim: The two sisters are close. Evidence: They finish each other’s sentences.",
+      "a": "To do so, one must know how the other thinks.",
+      "no": {
+       "The sisters have a close bond.": "repeats-the-claim",
+       "Sisters always understand each other.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Claim: The library should open later in the day and close later. Evidence: Between eight and ten, three people came in a week.",
+      "a": "After five, people had to be sent away at closing time.",
+      "no": {
+       "Between eight and ten hardly anybody comes in.": "repeats-the-evidence",
+       "Nobody reads in the morning.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Claim: The mountain was once under the sea. Evidence: There are shells in its rock.",
+      "a": "These animals lived only in salt water.",
+      "no": {
+       "The rock has shells in it.": "repeats-the-evidence",
+       "Every mountain on Earth was once under the sea.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Claim: Tess is a careful builder. Evidence: She measured each board twice.",
+      "a": "Measuring again catches slips before the saw does.",
+      "no": {
+       "Tess builds with great care.": "repeats-the-claim",
+       "Tess has never made a mistake with a board in her life.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Claim: The rumor is false. Evidence: The bridge that “fell” is open to cars today.",
+      "a": "A fallen bridge could not be repaired overnight.",
+      "no": {
+       "The rumor is not true.": "repeats-the-claim",
+       "Rumors about bridges and roads are always false.": "goes-too-far"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "because-and-that-shows",
+   "can": "gap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "The neighbor’s dog is lonely.",
+      "e": "It barks from the time they leave until they return.",
+      "o": "it may bark at the traffic"
+     },
+     {
+      "c": "Our class likes stories better than facts.",
+      "e": "Nineteen of twenty-five borrowed a novel in May.",
+      "o": "there may have been a task to read a novel"
+     },
+     {
+      "c": "The king in the tale is wise.",
+      "e": "He asks the fisherman for advice.",
+      "o": "he may only be at a loss"
+     },
+     {
+      "c": "Phones disturb homework.",
+      "e": "In a week without them, Kofi was done half an hour earlier.",
+      "o": "there may have been less homework that week"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "claim, invented: {c} evidence: {e}",
+   "ask": "write the step in one or two sentences; begin with “This shows it because …” | cross out what only repeats claim or evidence | another reading: {o}. what would you need to know to rule it out? | make the claim smaller until the evidence carries it: “perhaps,” “in this week,” “in our class” | give a partner only claim and evidence, or come back tomorrow: which step do they guess?",
+   "watch": [
+    {
+     "see": "your step says the claim in other words",
+     "means": "it feels like a result",
+     "next": "cover the claim and explain the evidence to somebody from another town"
+    },
+    {
+     "see": "your step is so plain that it sounds silly",
+     "means": "some steps may stay unsaid",
+     "next": "ask whether your reader would share it"
+    },
+    {
+     "see": "the other reading is just as good",
+     "means": "then the evidence is thin",
+     "next": "what could you look at or count?"
+    },
+    {
+     "see": "you make the claim larger",
+     "means": "then it needs more",
+     "next": "go by what was seen: who, where, when"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "good-evidence-wrong-claim",
+   "can": "match",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "In our survey, 18 of 24 pupils said that they like the new menu.",
+      "x": "pupils in other schools; what they eat; next month"
+     },
+     {
+      "e": "The diary of a sailor from 1802 says that the food was “fit for rats.”",
+      "x": "all ships; all sailors; what was really on the plate"
+     },
+     {
+      "e": "The word “home” occurs eleven times in a song of twenty lines.",
+      "x": "what the singer feels in private; whether it is a good song"
+     },
+     {
+      "e": "Two plants near the music grew taller than one plant in the hall.",
+      "x": "all plants; the light in both rooms; one plant is few"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "evidence, invented: {e}",
+   "ask": "write a claim that it carries well | write one that goes too far | write one that sounds related and gets no support at all | look at the borders: {x} | what further evidence would you need for the larger claim? how could one get it? | compare: in a story, in history, in science, what counts as good evidence?",
+   "watch": [
+    {
+     "see": "your safe claim only repeats the evidence",
+     "means": "very safe, and says little",
+     "next": "go one small step beyond"
+    },
+    {
+     "see": "you say: one case proves nothing",
+     "means": "it proves that it happened once",
+     "next": "say what it can show"
+    },
+    {
+     "see": "you trust a number more than a quotation",
+     "means": "it depends on the question",
+     "next": "could a count tell what a sailor felt?"
+    },
+    {
+     "see": "the larger claim may still be true",
+     "means": "right; it is only not shown",
+     "next": "say “not shown,” not “false”"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the parts of an argument": "argument-structure",
+  "which source to trust": "source-evaluation-credibility",
+  "how to put a quotation in a sentence": "integrating-quotations",
+  "does each sentence serve the paragraph": "topic-sentences-and-unity"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/historical_perspectives_on_argumentation/toulmin_argument.html",
+  "https://owl.purdue.edu/owl/general_writing/academic_writing/paragraphs_and_paragraphing/index.html",
+  "https://en.wikipedia.org/wiki/Charles_Williams_Jr._House (opened: first permanent home line 1877)",
+  "https://www.cdc.gov/niosh/noise/prevent/understand.html (opened: 85 dBA; raise your voice at arm’s length)"
+ ],
+ "lines": {
+  "role": "What does the sentence in capitals do in this short text?",
+  "role.c": "the other sentences support it",
+  "role.e": "one could look, count or read it up",
+  "role.x": "it says why such evidence speaks for the claim; it is no further find",
+  "role.c1": "the count and the last sentence support it",
+  "role.e1": "a count",
+  "role.x1": "it says how wet soil leads to the claim",
+  "role.c2": "the claim can stand last",
+  "role.e2": "one can look it up in the story",
+  "role.x2": "it says what giving a key shows",
+  "role.c3": "the stairs are the support",
+  "role.e3": "one can check it; here it stands first",
+  "role.x3": "it says why the numbers bear on the claim",
+  "role.c4": "the other two lead to it",
+  "role.e4": "one can try it",
+  "role.x4": "it says what the price shows",
+  "role.c5": "the trout support it",
+  "role.e5": "a find that can be seen",
+  "role.x5": "it says why the place of the glass matters",
+  "role.c6": "the lake supports it",
+  "role.e6": "two counts",
+  "role.x6": "it says how the ink leads to winter",
+  "role.c7": "the signature leads to it",
+  "role.e7": "a paper that can be read",
+  "role.x7": "it says what the number means",
+  "role.c8": "the bill supports it",
+  "role.e8": "one can count it in the poem",
+  "role.x8": "it says what the habit shows",
+  "role.c9": "the trial supports it",
+  "role.e9": "what was seen in a test",
+  "role.x9": "it says why the grains matter",
+  "role.c10": "two sources lead to it",
+  "role.e10": "a list with measurements",
+  "role.x10": "it says how the sound leads to a person",
+  "step.i1": "Which sentence shows why the evidence speaks for the claim?",
+  "step.i1.why": "it names the step from mold to moisture",
+  "step.i2": "Which sentence shows why the evidence speaks for the claim?",
+  "step.i2.why": "from the bread one can count back",
+  "step.i3": "Which sentence shows why the evidence speaks for the claim?",
+  "step.i3.why": "it closes the other ways by which he could know it",
+  "step.i4": "Which sentence shows why the evidence speaks for the claim?",
+  "step.i4.why": "only because it is swept do the prints tell the time",
+  "step.i5": "Which sentence shows why the evidence speaks for the claim?",
+  "step.i5.why": "without Monday, it might just have been set wrong",
+  "step.i6": "Which sentence shows why the evidence speaks for the claim?",
+  "step.i6.why": "it says what the refusal can show",
+  "step.i7": "Which sentence shows why the evidence speaks for the claim?",
+  "step.i7.why": "a rise needs an earlier level beside it",
+  "step.i8": "Which sentence shows why the evidence speaks for the claim?",
+  "step.i8.why": "sixty is a lot only when one knows out of how many",
+  "step.i9": "Which sentence shows why the evidence speaks for the claim?",
+  "step.i9.why": "date and thing do not go together",
+  "step.i10": "Which sentence shows why the evidence speaks for the claim?",
+  "step.i10.why": "only then does “empty first” tell something",
+  "step.i11": "Which sentence shows why the evidence speaks for the claim?",
+  "step.i11.why": "the place ties the picture to the claim; one picture does not show how many there are",
+  "step.i12": "Which sentence shows why the evidence speaks for the claim?",
+  "step.i12.why": "it says what the word shows; poet and speaker are not the same",
+  "step.i13": "Which sentence shows why the evidence speaks for the claim?",
+  "step.i13.why": "from depth to time, from time to place",
+  "step.i14": "Which sentence shows why the evidence speaks for the claim?",
+  "step.i14.why": "it says why keeping the tool counts as planning",
+  "step.i15": "Which sentence shows why the evidence speaks for the claim?",
+  "step.i15.why": "it says what stone shows",
+  "step.i16": "Which sentence shows why the evidence speaks for the claim?",
+  "step.i16.why": "only because the total was the same does the difference point to the pieces",
+  "step.i17": "Which sentence shows why the evidence speaks for the claim?",
+  "step.i17.why": "it says what the hat shows",
+  "step.i18": "Which sentence shows why the evidence speaks for the claim?",
+  "step.i18.why": "the comparison shows that the salt was the reason",
+  "step.i19": "Which sentence shows why the evidence speaks for the claim?",
+  "step.i19.why": "it says how rings become years",
+  "step.i20": "Which sentence shows why the evidence speaks for the claim?",
+  "step.i20.why": "it says what this habit shows",
+  "step.i21": "Which sentence shows why the evidence speaks for the claim?",
+  "step.i21.why": "it shows why the hours are better used later",
+  "step.i22": "Which sentence shows why the evidence speaks for the claim?",
+  "step.i22.why": "from the shells to the sea",
+  "step.i23": "Which sentence shows why the evidence speaks for the claim?",
+  "step.i23.why": "it says why this shows care",
+  "step.i24": "Which sentence shows why the evidence speaks for the claim?",
+  "step.i24.why": "it closes the way out: that it fell and was mended"
+ }
+}

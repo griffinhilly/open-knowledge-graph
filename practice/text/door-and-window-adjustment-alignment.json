@@ -1,0 +1,222 @@
+{
+ "title": "Doors and windows that stick",
+ "intro": "You are learning why a door or window sticks and which small move fixes it. You test and draw, and a grown-up does the work.",
+ "errors": {
+  "mixes-the-jobs": {
+   "means": "This gives one part or step the job of another. You may know the names but not each job.",
+   "next": "Say in one sentence what this thing does. Then compare with the group names."
+  },
+  "goes-by-price": {
+   "means": "Here the price decided alone. You may be seeing only the number at the bottom.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "too-careful": {
+   "means": "This stops or hands on something safe and simple. Not every sign in a house is an emergency.",
+   "next": "Write down what was seen and what would really go wrong."
+  },
+  "reads-past-the-case": {
+   "means": "A word or a number in the case was passed over. You may have read fast.",
+   "next": "Read the case again and put a finger on each number, time and place."
+  },
+  "does-too-much": {
+   "means": "This job belongs to a grown-up or a licensed professional. You may want to help or to save money.",
+   "next": "Ask what is the worst thing that could happen, and who is trained for it."
+  },
+  "waits-too-long": {
+   "means": "This puts off something that gets worse by itself. You may be looking at today only.",
+   "next": "Ask what water, weight or weather will do to this in a year."
+  },
+  "goes-by-the-look": {
+   "means": "This goes by how it looks. What matters may not be visible.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "does-not-know-it-yet": {
+   "means": "This answer does not fit the case. This fact may be new to you.",
+   "next": "Read the reason, then find the word in the case that points to it."
+  },
+  "more-is-better": {
+   "means": "This takes more force, more product or a bigger size. More does not always help.",
+   "next": "Ask where the extra goes."
+  },
+  "wrong-number": {
+   "means": "This number does not fit. You may have used the wrong size, unit or step.",
+   "next": "Write each number with its unit, then do the sum again."
+  },
+  "acts-too-early": {
+   "means": "This starts before one important thing is known. You may want to see progress.",
+   "next": "Ask which single fact could change the plan, and get that first."
+  },
+  "sure-too-soon": {
+   "means": "This calls something proved that is only possible. One sign may look like the whole story.",
+   "next": "Name one other cause that would leave the same sign."
+  },
+  "old-rule": {
+   "means": "This follows a rule that many people repeat. You may have heard it often and never tested it.",
+   "next": "Ask what would have to be true for this rule to work here."
+  },
+  "stays-in-danger": {
+   "means": "This step leaves somebody in danger. It may not be clear yet who could get hurt.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "treats-the-trace": {
+   "means": "This cleans or covers the sign and leaves the cause. What is out of sight is not mended.",
+   "next": "Ask what made this, and whether it is still there."
+  },
+  "fix-as-s": {
+   "means": "The part sits wrong, so a shim seems to help. But a shim moves only what is tight and whole.",
+   "next": "Ask first whether something is loose or broken."
+  },
+  "fix-as-p": {
+   "means": "A new part sounds like a sure cure. But nothing is broken or worn out here.",
+   "next": "Look for a crack, a bend or worn teeth. If there is none, the part can stay."
+  }
+ },
+ "tasks": {
+  "which-adjustment": {
+   "title": "Screw, shim, part or call?",
+   "about": "This checks that you can tell which kind of answer a fault needs."
+  },
+  "small-moves": {
+   "title": "Small moves",
+   "about": "This checks that you can say which way a change moves a door, and why."
+  },
+  "is-the-corner-square": {
+   "title": "Is the corner square?",
+   "about": "This checks that you can use three side lengths to test a corner."
+  },
+  "paper-door": {
+   "title": "The paper door",
+   "materials": "A large sheet of paper, a ruler, a pencil and a stiff card of about 4 by 8 inches as the door. For the shim, a strip of cardboard folded two or three times.",
+   "setup": "The case: {case}.",
+   "say": "Draw a frame a finger wider and higher than your card.\nLay the card in it. Its left edge touches the frame line at two marks: the upper and the lower hinge.\nBet first: which way will the top right corner go?\nNow put the shim between line and card at this hinge: {where}. With one shim, the card still touches the line at the other hinge. With two, it touches at neither.\nDraw the new place of the card in another color.\nThen compare:\n{key}\nWrite the rule in one line, then test it with the other hinge.",
+   "watch": [
+    {
+     "see": "If the card moved without turning:",
+     "means": "It has probably slipped at the other hinge.",
+     "next": "Hold the other hinge mark with one finger."
+    },
+    {
+     "see": "If the corner goes the other way than you bet:",
+     "means": "Most people guess wrong once.",
+     "next": "Say what the lower edge does, then what the far edge does."
+    },
+    {
+     "see": "If the move is hard to see:",
+     "means": "Real moves are tiny too.",
+     "next": "Fold the shim once more, or draw a line along the top edge."
+    },
+    {
+     "see": "If your rule names one hinge only:",
+     "means": "That is half of it.",
+     "next": "Add what the other hinge does."
+    }
+   ],
+   "safety": "Paper and card only. No real door comes off its hinges and no screw comes out: a door is heavy and falls. At a real door, fingers stay away from the hinge side. Nobody leans out of a window. Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up.",
+   "values": {
+    "the card turns, and its right side goes up. That is what this door needs": "The card turns, and its right side goes up. That is what this door needs.",
+    "the card turns the other way, and its right side goes down. That is what this door needs": "The card turns the other way, and its right side goes down. That is what this door needs.",
+    "the card moves to the right and does not turn. The latch reaches farther": "The card moves to the right and does not turn. The latch reaches farther.",
+    "the right side goes down, so it scrapes even more. The shim belongs behind the lower hinge": "The right side goes down, so it scrapes even more. The shim belongs behind the lower hinge."
+   }
+  }
+ },
+ "lines": {
+  "adj": "A grown-up works on it only if nobody can get hurt. What is needed? Tap one. Then tap the check mark.",
+  "adj.t": "Something has worked loose.",
+  "adj.s": "Everything is tight, but it sits too deep.",
+  "adj.p": "A part is broken or worn out.",
+  "adj.x": "It could hurt somebody, or the trouble is bigger than the door.",
+  "adj.w1": "The plate has to lie flat again.",
+  "adj.w2": "It has crept out and goes back in.",
+  "adj.w3": "That screw holds the handle on its bar.",
+  "adj.w4": "Two loose screws hold it.",
+  "adj.w5": "Its hole is worn; wood and glue refill it.",
+  "adj.w6": "Its base has come loose.",
+  "adj.w7": "It is set back and screwed down.",
+  "adj.w8": "Its end is fastened again.",
+  "adj.w9": "The door has to move a hair toward the latch.",
+  "adj.w10": "Both hinges are brought out a little.",
+  "adj.w11": "Thin card fills the pocket up.",
+  "adj.w12": "The missing thickness is added behind them.",
+  "adj.w13": "Wedges in pairs hold it straight.",
+  "adj.w14": "Wedges under one end bring it level.",
+  "adj.w15": "Bringing the lower hinge out lifts the latch side.",
+  "adj.w16": "The hinges are squeezed; a thin layer frees them.",
+  "adj.w17": "A foot that is gone protects no wall.",
+  "adj.w18": "The teeth inside are worn smooth.",
+  "adj.w19": "A cracked roller cannot be set right.",
+  "adj.w20": "It has aged and closes nothing.",
+  "adj.w21": "Its seal is gone, and it will slam.",
+  "adj.w22": "Metal that has broken needs a new lock.",
+  "adj.w23": "A bent pin turns badly and cannot be trusted.",
+  "adj.w24": "It no longer pulls the door shut.",
+  "adj.w25": "Many at once means that the house may be moving.",
+  "adj.w26": "It may hold lead; a test comes before any blade.",
+  "adj.w27": "Glass can fall out at any touch.",
+  "adj.w28": "Rot and its water source come first.",
+  "adj.w29": "It can fall on somebody below.",
+  "adj.w30": "Something is still moving above it.",
+  "adj.w31": "It is heavy and can fall at any time.",
+  "adj.w32": "The spring is broken and under great force.",
+  "move.i1": "What does the latch side do? Tap one. Then tap the check mark.",
+  "move.i1.why": "The bottom is pushed out, so the top leans back toward the hinge side. The far edge rises.",
+  "move.i2": "What does the latch side do now? Tap one. Then tap the check mark.",
+  "move.i2.why": "The top is pushed out, the door leans forward, and the far edge sinks.",
+  "move.i3": "Behind which hinge does the card go? Tap one. Then tap the check mark.",
+  "move.i3.why": "The latch side has to rise.",
+  "move.i4": "Which way must the latch side go? Tap one. Then tap the check mark.",
+  "move.i4.why": "Down is a card behind the upper hinge.",
+  "move.i5": "How does the door move? Tap one. Then tap the check mark.",
+  "move.i5.why": "Equal pushes at both ends shift it without turning it.",
+  "move.i6": "The card is 1/8 inch. How far does the edge move? Tap one. Then tap the check mark.",
+  "move.i6.why": "Half of 1/8 is 1/16.",
+  "move.i7": "How thick must the card behind the lower hinge be? Tap one. Then tap the check mark.",
+  "move.i7.why": "The edge moves half as much as the card; for so much, a carpenter looks.",
+  "move.i8": "What do you say? Tap one. Then tap the check mark.",
+  "move.i8.why": "A screw can be turned back; wood that is gone stays gone.",
+  "move.i9": "What does this say? Tap one. Then tap the check mark.",
+  "move.i9.why": "In a square frame both diagonals are equal.",
+  "move.i10": "What went wrong with the method? Tap one. Then tap the check mark.",
+  "move.i10.why": "Now nobody knows which change did it.",
+  "move.i11": "What is true? Tap one. Then tap the check mark.",
+  "move.i11.why": "Wedges carry the frame's force to the studs around it.",
+  "move.i12": "Why do carpenters use two, from both sides? Tap one. Then tap the check mark.",
+  "move.i12.why": "Two wedges with opposite slopes make a flat pad.",
+  "move.i13": "What does the screw get from them? Tap one. Then tap the check mark.",
+  "move.i13.why": "A grown-up lets the glue dry, cuts it flush and drives the screw again.",
+  "move.i14": "What has to be known first? Tap one. Then tap the check mark.",
+  "move.i14.why": "A cable or pipe may lie there; if it is clear, a long screw reaches the stud.",
+  "move.i15": "What can happen? Tap one. Then tap the check mark.",
+  "move.i15.why": "The spring is a part that can be ordered by brand and size.",
+  "move.i16": "Why should a trained person do it? Tap one. Then tap the check mark.",
+  "move.i16.why": "A tight spring lets go all at once.",
+  "move.i17": "Who does it? Tap one. Then tap the check mark.",
+  "move.i17.why": "Nobody leans out of a window for a gap.",
+  "move.i18": "How much less is the repair? Tap one. Then tap the check mark.",
+  "move.i18.why": "700 less 150 (invented prices).",
+  "move.i19": "What does a grown-up measure? Tap one. Then tap the check mark.",
+  "move.i19.why": "A rail that dips on one side lets the door sink there.",
+  "move.i20": "What is the weak point? Tap one. Then tap the check mark.",
+  "move.i20.why": "The wood has swelled and will shrink again; dry air first, then look.",
+  "move.i21": "How soon is it looked at? Tap one. Then tap the check mark.",
+  "move.i21.why": "It keeps fire and exhaust gas out of the rooms.",
+  "move.i22": "What do you know? Tap one. Then tap the check mark.",
+  "move.i22.why": "The strip shows where the door does not press.",
+  "move.i23": "What is a good guess? Tap one. Then tap the check mark.",
+  "move.i23.why": "The plate can be moved a little, or a new strip fills the space.",
+  "move.i24": "What has changed? Tap one. Then tap the check mark.",
+  "move.i24.why": "Look for what is new; the door hangs as it did.",
+  "move.i25": "Why can it not wait long? Tap one. Then tap the check mark.",
+  "move.i25.why": "Each bedroom needs a second way out that opens at once.",
+  "move.i26": "What comes before any blade? Tap one. Then tap the check mark.",
+  "move.i26.why": "Old paint may hold lead; a lead-safe certified contractor frees the window.",
+  "move.i27": "What do grown-ups think of first? Tap one. Then tap the check mark.",
+  "move.i27.why": "The gap by the hinges closes with great force.",
+  "move.i28": "What is a better idea than the same card once more? Tap one. Then tap the check mark.",
+  "move.i28.why": "A fault that comes back has a cause that was missed.",
+  "move.i29": "Why does oil not help here? Tap one. Then tap the check mark.",
+  "move.i29.why": "The space is missing; oil makes only moving metal quieter.",
+  "move.i30": "Which one is it? Tap one. Then tap the check mark.",
+  "move.i30.why": "Place, size and time shorten the search."
+ }
+}

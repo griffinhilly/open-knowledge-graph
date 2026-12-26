@@ -1,0 +1,872 @@
+{
+ "topic": "exterior-siding-repair",
+ "learner": "self",
+ "understand": {
+  "rain": "every outside wall lets some rain behind its boards; a good wall gives it a way down and out",
+  "lap": "upper pieces lie over lower ones, from the paper to the last board; one lap the wrong way leads water in",
+  "trap": "closing a crack or the lower edge with sealant can shut water in",
+  "source": "before a board is changed, somebody asks where the water comes from",
+  "old": "gray cement siding on an old house may hold asbestos, and old paint may hold lead: hands off",
+  "who": "you look from the ground, draw, count and build a cardboard model; siding work is for grown-ups who know it, near the ground, or for a siding firm"
+ },
+ "can": {
+  "path": {
+   "claim": "recognize",
+   "does": "tells whether a detail leads water out, lets it in or traps it"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "finds the weak step in a repair"
+  },
+  "waste": {
+   "claim": "produce",
+   "does": "adds a share for waste to an area"
+  },
+  "model": {
+   "claim": "transfer",
+   "does": "shows with a model what a lap does"
+  }
+ },
+ "errors": {
+  "mixes-the-jobs": {
+   "looks": "gives one part or step the job of another",
+   "suggests": "may know the names but not yet what each one does",
+   "next": "say in one sentence what this thing does; then compare with the group names"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "old-rule": {
+   "looks": "uses a rule that many people repeat",
+   "suggests": "may have heard it often and never tested it",
+   "next": "ask: what would have to be true for this rule to work here?"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or a bigger size",
+   "suggests": "may think that more always helps",
+   "next": "ask: where does the extra go?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer that does not fit the case",
+   "suggests": "may not have met this fact yet",
+   "next": "read the reason, then find the word in the case that points to it"
+  },
+  "treats-the-trace": {
+   "looks": "cleans, covers or paints the sign and leaves the cause",
+   "suggests": "may think that what is out of sight is mended",
+   "next": "ask: what made this, and is it still there?"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "acts-too-early": {
+   "looks": "starts before one important thing is known",
+   "suggests": "may want to see progress",
+   "next": "ask: which single fact could change the plan? get that first"
+  },
+  "reads-past-the-case": {
+   "looks": "overlooks a word or a number in the case",
+   "suggests": "may have read fast",
+   "next": "read the case again and put a finger on each number, time and place"
+  },
+  "sure-too-soon": {
+   "looks": "calls something proved that is only possible",
+   "suggests": "may take one sign for the whole story",
+   "next": "name one other cause that would leave the same sign"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that belongs to a grown-up or a licensed professional",
+   "suggests": "may want to help or to save money, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained for it?"
+  },
+  "water-as-i": {
+   "looks": "chooses this group by mistake",
+   "suggests": "Water behind the wall makes you think of a way in. But this detail opens no new way in.",
+   "next": "Ask whether the drop enters here, runs off here, or cannot get out."
+  },
+  "water-as-t": {
+   "looks": "chooses this group by mistake",
+   "suggests": "Something is closed or covered here, so it sounds shut in. But the water can still move.",
+   "next": "Ask whether the way out of the wall is blocked."
+  },
+  "water-as-o": {
+   "looks": "chooses this group by mistake",
+   "suggests": "Many parts of a wall lead water out, so this one seems to do it too. But here it stays or gets in.",
+   "next": "Follow one drop and see where it ends."
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-does-the-water-go",
+   "can": "path",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "wat",
+    "groups": {
+     "o": "leads water out or away",
+     "i": "lets water in behind",
+     "t": "shuts water in"
+    },
+    "items": [
+     {
+      "t": "The upper board lies over the edge of the lower one.",
+      "g": "o",
+      "e": {
+       "i": "water-as-i",
+       "t": "water-as-t"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A bent metal strip above the window tips forward.",
+      "g": "o",
+      "e": {
+       "i": "water-as-i",
+       "t": "water-as-t"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Small holes along the bottom edge of the vinyl stay open.",
+      "g": "o",
+      "e": {
+       "i": "water-as-i",
+       "t": "water-as-t"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "House paper is lapped like fish scales, the higher sheet on top.",
+      "g": "o",
+      "e": {
+       "i": "water-as-i",
+       "t": "water-as-t"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The drip edge at the porch roof hangs over the gutter.",
+      "g": "o",
+      "e": {
+       "i": "water-as-i",
+       "t": "water-as-t"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Thin strips keep a slot of air behind the boards.",
+      "g": "o",
+      "e": {
+       "i": "water-as-i",
+       "t": "water-as-t"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The windowsill slopes away from the glass.",
+      "g": "o",
+      "e": {
+       "i": "water-as-i",
+       "t": "water-as-t"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The lowest board ends well above the soil.",
+      "g": "o",
+      "e": {
+       "i": "water-as-i",
+       "t": "water-as-t"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A kick of metal at the end of a roof edge turns water into the gutter.",
+      "g": "o",
+      "e": {
+       "i": "water-as-i",
+       "t": "water-as-t"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The roof hangs two feet over the wall.",
+      "g": "o",
+      "e": {
+       "i": "water-as-i",
+       "t": "water-as-t"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A nail has torn a slit in the vinyl, high up on the west wall.",
+      "g": "i",
+      "e": {
+       "o": "water-as-o",
+       "t": "water-as-t"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The lower sheet of paper was laid over the upper one.",
+      "g": "i",
+      "e": {
+       "o": "water-as-o",
+       "t": "water-as-t"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Woodpeckers have made five holes under the eaves.",
+      "g": "i",
+      "e": {
+       "o": "water-as-o",
+       "t": "water-as-t"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Two boards have shrunk apart at their ends.",
+      "g": "i",
+      "e": {
+       "o": "water-as-o",
+       "t": "water-as-t"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The metal over the door was left out when the door was new.",
+      "g": "i",
+      "e": {
+       "o": "water-as-o",
+       "t": "water-as-t"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "One panel hangs loose and flaps in the storm.",
+      "g": "i",
+      "e": {
+       "o": "water-as-o",
+       "t": "water-as-t"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A pipe goes through the wall, and there is a finger of space around it.",
+      "g": "i",
+      "e": {
+       "o": "water-as-o",
+       "t": "water-as-t"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The corner post has split from top to bottom.",
+      "g": "i",
+      "e": {
+       "o": "water-as-o",
+       "t": "water-as-t"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A ball has knocked a corner off a shingle.",
+      "g": "i",
+      "e": {
+       "o": "water-as-o",
+       "t": "water-as-t"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The strip above the window tips back toward the wall.",
+      "g": "i",
+      "e": {
+       "o": "water-as-o",
+       "t": "water-as-t"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The lower edge of each board has been sealed with a bead.",
+      "g": "t",
+      "e": {
+       "o": "water-as-o",
+       "i": "water-as-i"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A cracked panel is stuffed with sealant from edge to edge.",
+      "g": "t",
+      "e": {
+       "o": "water-as-o",
+       "i": "water-as-i"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Plants grow thick against the wall all summer.",
+      "g": "t",
+      "e": {
+       "o": "water-as-o",
+       "i": "water-as-i"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Soil and mulch are piled up over the lowest board.",
+      "g": "t",
+      "e": {
+       "o": "water-as-o",
+       "i": "water-as-i"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The weep holes at the bottom were filled “so that no bugs get in”.",
+      "g": "t",
+      "e": {
+       "o": "water-as-o",
+       "i": "water-as-i"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Five coats of shiny paint lie on boards that are damp from inside.",
+      "g": "t",
+      "e": {
+       "o": "water-as-o",
+       "i": "water-as-i"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A plastic sheet was nailed tight over the wet wall.",
+      "g": "t",
+      "e": {
+       "o": "water-as-o",
+       "i": "water-as-i"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "New siding was put on while the boards behind were still soaked.",
+      "g": "t",
+      "e": {
+       "o": "water-as-o",
+       "i": "water-as-i"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Leaves have filled the air slot up to the top.",
+      "g": "t",
+      "e": {
+       "o": "water-as-o",
+       "i": "water-as-i"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Wet foam sticks behind the loose board and never dries.",
+      "g": "t",
+      "e": {
+       "o": "water-as-o",
+       "i": "water-as-i"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "repair-and-reason",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "rep",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“Siding is waterproof like a raincoat.”",
+      "a": "Some rain gets behind it, and the layer below leads it down",
+      "no": {
+       "It is as tight as a boat": "old-rule",
+       "It lets all the rain through": "more-is-better"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A crack in the middle of a vinyl panel was filled with sealant. A year later the wood behind it is dark.",
+      "a": "It held the water in",
+      "no": {
+       "It rotted the wood with its chemicals": "does-not-know-it-yet",
+       "It let in rain that had stayed out before": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Sealant is right in some places.",
+      "a": "Between window frame and siding",
+      "no": {
+       "Along the lower edge of each board, all the way round": "old-rule",
+       "Over each nail and each weep hole": "more-is-better"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A board near the ground has rotted for the second time. The gutter above drips.",
+      "a": "The gutter",
+      "no": {
+       "The board, because it is already open": "treats-the-trace",
+       "The paint on the board": "treats-the-trace"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The wall measures 200 square feet. A tenth more is ordered for cuts and breakage.",
+      "a": "220 square feet",
+      "no": {
+       "210 square feet": "wrong-number",
+       "2,000 square feet": "wrong-number"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A dent and a loose panel on one side, 9 feet up. “I can reach it from the ladder.” The speaker is 14.",
+      "a": "A siding firm",
+      "no": {
+       "An uncle, from the top step of a taller ladder": "stays-in-danger",
+       "Nobody; a loose panel up there does no harm": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The house is from 1940. Hard gray shingles, one is broken. The pieces lie in the grass.",
+      "a": "Leave them and tell a grown-up",
+      "no": {
+       "Collect them so that nobody steps on them": "stays-in-danger",
+       "Nothing, for a broken shingle is only ugly": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Painted boards from 1925. The plan: scrape first, then paint.",
+      "a": "A lead test",
+      "no": {
+       "A rinse with a strong jet": "stays-in-danger",
+       "A second painter": "acts-too-early"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A firm wants to cut cement board on the driveway, dry, with a fast saw.",
+      "a": "A saw that catches the dust, and distance",
+      "no": {
+       "Cuts that look nice from the street": "goes-by-the-look",
+       "A louder saw": "more-is-better"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Two sheets of paper hang on a wall, the lower one on top of the upper.",
+      "a": "Behind the lower sheet",
+      "no": {
+       "Over it, straight to the ground": "reads-past-the-case",
+       "Along the lap, to the side of the wall": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You pour water over your cardboard model. The back stays dry in one version only.",
+      "a": "Upper strips over lower strips",
+      "no": {
+       "Strips side by side, with no lap at all": "does-not-know-it-yet",
+       "Lower strips over upper strips": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The siding looks perfect. The room behind has a stain below the window.",
+      "a": "At the joints around the window",
+      "no": {
+       "At the middle of the wall": "reads-past-the-case",
+       "At the paint in the room": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A new panel is a shade darker than the rest.",
+      "a": "The old ones have faded in the sun",
+      "no": {
+       "This panel was made wrongly": "sure-too-soon",
+       "The darker panel will crack sooner": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“Pressure washer on full, from below, so that the dirt really comes off!”",
+      "a": "It drives water up under them",
+      "no": {
+       "It presses the boards tighter to the wall": "old-rule",
+       "It polishes them until they are new": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Offer A: “New siding all around, 14,000.” The damage: two boards and a missing metal strip.",
+      "a": "A price for these three pieces",
+      "no": {
+       "A discount of half on all the siding": "goes-by-price",
+       "A darker color": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Boards: 60 dollars. Metal strip: 25 dollars. Work: 3 hours at 70 dollars.",
+      "a": "295 dollars",
+      "no": {
+       "155 dollars": "wrong-number",
+       "85 dollars": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The firm finds wet boards behind the siding. “We close it up today, rain is coming.”",
+      "a": "Cover it for now and close it when the wood is dry",
+      "no": {
+       "Close it and paint it twice": "treats-the-trace",
+       "Leave it open to the rain": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A man drives up: “I have siding left from next door, half price, now or never.”",
+      "a": "A warning sign of a scam",
+      "no": {
+       "A way to save money": "old-rule",
+       "A fair way to use up leftovers": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Vinyl creaks on a hot afternoon.",
+      "a": "The long panels grow a little",
+      "no": {
+       "The wall behind is about to fall down": "sure-too-soon",
+       "The nails are being pulled out of the wall": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A helper nails each vinyl panel as tight as he can.",
+      "a": "Waves",
+      "no": {
+       "A smoother wall than any other in the street": "goes-by-the-look",
+       "Nothing at all": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Three layers: boards outside, paper, wood sheathing.",
+      "a": "The paper",
+      "no": {
+       "The boards, because they are the thickest of all": "goes-by-the-look",
+       "The sheathing": "mixes-the-jobs"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Behind an open board, the paper is torn over the width of a hand.",
+      "a": "The paper is mended first",
+      "no": {
+       "Nothing, since nobody will ever see it again": "goes-by-the-look",
+       "The board gets a second coat": "treats-the-trace"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Under the loose vinyl, hard gray boards show up. The house is from 1955.",
+      "a": "Stop and touch nothing more",
+      "no": {
+       "Pull off one gray board to see how old it is": "stays-in-danger",
+       "Go on, since vinyl is harmless": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A wall is damp in spring and dry in summer. A firm wants to seal all joints in summer.",
+      "a": "Where does the spring water come out then?",
+      "no": {
+       "Can you do it in spring?": "reads-past-the-case",
+       "Will the sealant match the wall?": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You report from the lawn.",
+      "a": "“West side, left of the door, 5 feet up, hole like a coin, since the hail”",
+      "no": {
+       "“There is a hole in the west wall.”": "does-not-know-it-yet",
+       "“Come soon, it looks bad!”": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A family rents. A panel lies in the yard after a storm.",
+      "a": "Photo, place and date",
+      "no": {
+       "A bill for a panel that they have bought themselves": "does-too-much",
+       "Nothing before the next storm": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“Wood siding is bad, everybody has vinyl now.”",
+      "a": "Each kind has a weak point",
+      "no": {
+       "Old things are always better made": "old-rule",
+       "Vinyl never breaks": "old-rule"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A shiny window across the yard throws the sun onto a vinyl wall each afternoon.",
+      "a": "Wavy",
+      "no": {
+       "Brighter, because the sun cleans it": "old-rule",
+       "Just as before, since siding is built for the sun": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Dad may change one vinyl panel at knee height. The home is from 2006.",
+      "a": "Low, new enough, nothing wet behind",
+      "no": {
+       "He owns the right tool": "does-not-know-it-yet",
+       "He has watched the video twice": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "After the repair, the family waits for the first heavy rain.",
+      "a": "The wall inside and the ground outside",
+      "no": {
+       "The gutter on the other side of the house": "does-not-know-it-yet",
+       "The color of the new board": "goes-by-price"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-share-for-waste",
+   "can": "waste",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "percent",
+   "items": 8,
+   "params": {
+    "forms": [
+     "up"
+    ]
+   },
+   "note": "read as: an area plus a share for cuts and breakage"
+  },
+  {
+   "id": "cardboard-wall",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "test": "the upper strips lie over the lower ones",
+      "out": "the towel stays dry or nearly so. Each strip hands the water on to the outside of the next"
+     },
+     {
+      "test": "the lower strips lie over the upper ones",
+      "out": "the towel gets wet at each lap. The edges point up and catch the water"
+     },
+     {
+      "test": "as at a house, but one strip in the middle is missing",
+      "out": "the towel is wet there and below. One gap also harms the parts under it"
+     },
+     {
+      "test": "as at a house, but the lowest edge is taped shut, and you pour one spoon behind the top strip",
+      "out": "the water collects at the bottom and stays. A wall needs its way out"
+     }
+    ]
+   },
+   "materials": "stiff cardboard about as large as a notebook, four strips of cardboard, tape, a sheet of paper towel, a spoon, cold water, a tray, a cloth",
+   "setup": "fix the paper towel on the cardboard: it is the wall that has to stay dry | today: {test}",
+   "ask": "tape each strip only along its upper edge | bet: where will the towel get wet? | stand the wall up in the tray, a little tilted | let ten spoons of water run slowly from the top | lift the strips and look | compare: {out} | write one sentence with “because” | what is the paper towel at a real house, and what are the strips?",
+   "watch": [
+    {
+     "see": "If the towel is wet in the “right” version",
+     "means": "Cardboard soaks and bends, and tape leaks.",
+     "next": "Tilt the wall less, pour more slowly, or wrap the strips in clear tape."
+    },
+    {
+     "see": "If you cannot say what the paper towel stands for",
+     "means": "It is the wood behind the siding.",
+     "next": "Name the layers from outside to inside."
+    },
+    {
+     "see": "If your sentence says only “it leaked”",
+     "means": "The place is missing.",
+     "next": "Write at which edge, and which way that edge points."
+    },
+    {
+     "see": "If you want to look at a real wall now",
+     "means": "Good, from the lawn.",
+     "next": "Draw what you see and touch nothing."
+    }
+   ],
+   "safety": "cardboard and cold water in a tray; nothing electric nearby; wipe up drops | at a real wall: Look from the ground only. Ladders are for grown-ups, with no child on them or under them; the roof is for trained people. | Hard gray cement siding on an older house may hold asbestos. Nobody can tell by looking. Do not cut, break, drill, sand or wash it with pressure; a trained professional takes a sample."
+  }
+ ],
+ "lines": {
+  "wat": "Rain hits the wall. What does this detail do?",
+  "wat.o": "water meets a surface that sends it down and outward",
+  "wat.i": "an opening or a wrong lap points inward",
+  "wat.t": "the way out or the drying is blocked",
+  "wat.w1": "the drop falls from board to board",
+  "wat.w2": "it throws the water clear of the frame",
+  "wat.w3": "water that got behind runs out there",
+  "wat.w4": "behind the siding the same rule counts",
+  "wat.w5": "the water falls into the gutter",
+  "wat.w6": "water runs down in the slot, and air dries it",
+  "wat.w7": "no puddle can stand at the frame",
+  "wat.w8": "splashes and wet earth do not reach it",
+  "wat.w9": "it does not run down behind the siding",
+  "wat.w10": "much of the rain never touches the boards",
+  "wat.w11": "wind pushes rain through it",
+  "wat.w12": "the lap catches the water like a pocket",
+  "wat.w13": "each one is a small funnel",
+  "wat.w14": "rain gets in at the open joint",
+  "wat.w15": "water runs behind the trim",
+  "wat.w16": "the wall behind it is bare",
+  "wat.w17": "wind-driven rain finds the ring",
+  "wat.w18": "both walls are open at the edge",
+  "wat.w19": "the piece that covered the joint is gone",
+  "wat.w20": "water runs the wrong way, to the house",
+  "wat.w21": "what got in from above cannot leave",
+  "wat.w22": "the crack is shut, and the damp behind stays",
+  "wat.w23": "leaves keep sun and wind away",
+  "wat.w24": "the wood stays wet and cannot dry",
+  "wat.w25": "the drain of the wall is gone",
+  "wat.w26": "the water pushes out and lifts the paint",
+  "wat.w27": "it keeps new rain off and old water in",
+  "wat.w28": "now they dry very slowly, or not at all",
+  "wat.w29": "the slot no longer drains",
+  "wat.w30": "it works like a sponge on the wall",
+  "rep.i1": "What is closer to the truth?",
+  "rep.i1.why": "wind and gaps bring water behind each kind of siding",
+  "rep.i2": "What did the sealant do?",
+  "rep.i2.why": "the panel is changed, and its way out stays open",
+  "rep.i3": "Where does it belong?",
+  "rep.i3.why": "side joints are sealed; lower edges and weep holes stay open",
+  "rep.i4": "What is repaired first?",
+  "rep.i4.why": "the next board would rot like the last two",
+  "rep.i5": "How much is ordered?",
+  "rep.i5.why": "a tenth of 200 is 20",
+  "rep.i6": "Who does the job?",
+  "rep.i6.why": "ladders are for grown-ups, with nobody under them",
+  "rep.i7": "What do you do?",
+  "rep.i7.why": "they may hold asbestos; a trained person takes a sample",
+  "rep.i8": "What is missing at the start of the plan? Tap one. Then tap the check mark.",
+  "rep.i8.why": "old paint may hold lead; without a test nobody scrapes",
+  "rep.i9": "What does a grown-up ask for?",
+  "rep.i9.why": "the dust holds silica, which scars the lungs; nobody else is near",
+  "rep.i10": "Where does a drop go at the lap?",
+  "rep.i10.why": "the edge points up and catches it",
+  "rep.i11": "Which one?",
+  "rep.i11.why": "each edge hands the water on to the outside of the next",
+  "rep.i12": "Where does a professional look first?",
+  "rep.i12.why": "most water comes in at joints, not through flat boards",
+  "rep.i13": "What does an honest seller say?",
+  "rep.i13.why": "sun bleaches siding; the new one fades too, but it stays newer",
+  "rep.i14": "What does the jet do to lapped boards?",
+  "rep.i14.why": "laps protect from water that falls, not from water that shoots up",
+  "rep.i15": "What does the family ask for?",
+  "rep.i15.why": "a firm that sees only the large job should explain why",
+  "rep.i16": "What does the repair cost?",
+  "rep.i16.why": "60 + 25 + 210 (invented prices)",
+  "rep.i17": "What would be better?",
+  "rep.i17.why": "a loose cover keeps rain off and lets the wood dry",
+  "rep.i18": "What does the FTC call this?",
+  "rep.i18.why": "pressure, leftovers and cash go together too often",
+  "rep.i19": "What is happening?",
+  "rep.i19.why": "vinyl grows in heat and shrinks in cold; it hangs loosely for that reason",
+  "rep.i20": "What will summer show?",
+  "rep.i20.why": "the panels cannot slide, so they buckle",
+  "rep.i21": "Which one is the real shield against water?",
+  "rep.i21.why": "the boards take sun and most rain; the paper leads the rest down",
+  "rep.i22": "What happens to the plan?",
+  "rep.i22.why": "the last shield has a hole; a patch goes under the lap above",
+  "rep.i23": "What does the helper do?",
+  "rep.i23.why": "old siding is often left below; it may hold asbestos",
+  "rep.i24": "Which question fits?",
+  "rep.i24.why": "closing the way out does not stop the way in",
+  "rep.i25": "Which note helps the firm most?",
+  "rep.i25.why": "side, height, size and date",
+  "rep.i26": "What goes to the landlord today?",
+  "rep.i26.why": "the owner has it repaired; nobody stands under loose parts",
+  "rep.i27": "What is a fairer view?",
+  "rep.i27.why": "wood rots, vinyl cracks and melts, cement board is heavy and dusty to cut",
+  "rep.i28": "What may the wall look like in fall?",
+  "rep.i28.why": "Vinyl softens in heat, and a shiny window can heat it like a mirror. A hot grill does the same.",
+  "rep.i29": "What makes this one all right for him?",
+  "rep.i29.why": "no ladder, no old paint, no old boards; the maker's video shows the tool",
+  "rep.i30": "What do they look at then?",
+  "rep.i30.why": "a repair is finished when the water has shown that it works"
+ },
+ "jobs": "counterexample: repair-and-reason (sealant, wash with pressure); find the error: repair-and-reason; new place: cardboard-wall",
+ "left_out": {
+  "telling vinyl, wood and cement board apart; writing to two firms": "in siding-patch-and-repair",
+  "ranking damage": "in exterior-finish-damage-types-and-assessment"
+ },
+ "sources": [
+  "https://bsesc.energy.gov/energy-basics/house-wrapped-vapor-barrier-drainage-plane-behind-exterior-wall-cladding (opened: moisture gets past the siding; a path to drain down and away; lapped like shingles)",
+  "https://www.jlconline.com/how-to/exteriors/weather-barriers-and-flashing/weather-barriers-and-flashing-field-guide (summary only)",
+  "https://polymericexteriors.org/installation/installation-manual/getting-started/ (opened for the sister topic: nails loose, tight nailing buckles)",
+  "https://consumer.ftc.gov/articles/how-avoid-home-improvement-scam (opened)",
+  "practice/SAFETY-FACTS.md: old paint, possible asbestos, ladders",
+  "prices are invented"
+ ]
+}

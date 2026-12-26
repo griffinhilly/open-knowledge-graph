@@ -26,60 +26,84 @@ status: validated
 # The Four Writing Modes
 
 ## Core Idea
-The four primary writing modes — narrative, descriptive, expository, and persuasive — each serve distinct communicative purposes and deploy different organizational and stylistic strategies. Narrative writing tells a story through chronological or structured events; descriptive writing creates sensory impressions of a subject; expository writing explains or informs without arguing; and persuasive writing aims to change a reader's belief or action. Most real-world texts blend modes, but learning them distinctly builds flexible control over written expression.
+School often sorts writing into four modes, by what a text wants to do. Narrative tells what happened, and descriptive shows how something is. Expository explains, and persuasive wants you to think or do something. Look at the main aim of the whole text. Most real texts blend them, and the names help you ask what your reader should have at the end.
 
 ## How It's Best Learned
-Identify the dominant mode in a range of short texts (news article, memoir excerpt, product review, travel essay) before attempting to write in each mode separately. Keeping a mode journal — writing one paragraph daily in a rotating mode — builds fluency.
+1. Choose a thing, such as a bridge.
+2. Tell something that happened: “They built the bridge in one summer, and it stood.”
+3. Show how it is: “The bridge is narrow, green with moss, and shakes at every step.”
+4. Explain: “The arch hands the weight down to the banks.”
+5. Win your reader over: “Close the bridge before winter: two planks are rotten.”
+6. Read a text and ask what you should have at the end. Is it a story, a picture, an understanding or a decision?
+
+If you are stuck, begin with “One day,” “You see,” “This works because” or “We should.” Cut the opening later. Mix your slips and match them again tomorrow.
 
 ## Common Misconceptions
-- Persuasive and expository writing are interchangeable; they differ fundamentally in whether the writer takes a position.
-- Descriptive writing is only for fiction; it is equally important in scientific observation notes and travel journalism.
+- “A text has only one mode.” Most texts blend, so go by the main aim.
+- “The subject decides.” A bridge can be told, shown, explained or argued about.
+- On people in a text: they do not make it a story. A story needs events that follow each other.
+- “Explaining and persuading are the same, since both give reasons.” One wants you to understand, the other to agree.
+- “These four are how writing is.” They are a scheme from schoolbooks of the 19th century. It is useful for a first look, and other lists exist.
 
 ## Questions
 
 ```yaml
-- question: "A student is assigned to write a piece explaining how a bill becomes law, presenting the steps neutrally without arguing whether the law is good or bad. Which mode is most appropriate?"
+- question: "“Bread rises because yeast makes gas. The dough traps the bubbles, and so it grows.” What does the text mainly do?"
   type: multiple-choice
   options:
-    - "Persuasive — any formal writing assignment requires a thesis the writer defends"
-    - "Expository — the goal is to inform about a process without taking a position"
-    - "Narrative — explaining a sequence of steps is always narrative"
-    - "Descriptive — civic processes should be rendered with sensory detail"
+    - "It tells what happened."
+    - "It shows how something looks."
+    - "It explains."
+    - "It wants to win you over."
+  answer: 2
+  explanation: "You know afterward why bread rises."
+
+- question: "An essay for a night bus opens with the story of a nurse who walks home at two. What is the main aim of the essay?"
+  type: multiple-choice
+  options:
+    - "to tell a story"
+    - "to win the reader over"
+    - "to describe the night"
+    - "to explain how buses work"
   answer: 1
-  explanation: "Expository writing explains or informs without the writer advocating for a position. Because the assignment explicitly requires neutrality and step-by-step explanation, expository is correct. The common confusion is treating 'persuasive' as the default for any 'serious' piece — but persuasive writing is defined by having a debatable thesis the writer argues for, which this assignment deliberately excludes."
+  explanation: "The story serves the demand for a bus."
 
-- question: "A travel writer describes the smell of cardamom and burnt coffee, the sound of vendors calling prices, and the rough texture of hand-woven baskets at a morning market. Which mode dominates this passage?"
-  type: multiple-choice
-  options:
-    - "Narrative — the writer is moving through the market, so time is the organizing principle"
-    - "Persuasive — the vivid details are meant to convince the reader to visit"
-    - "Expository — the writer is informing the reader about market culture"
-    - "Descriptive — the passage renders sensory impressions of a scene rather than telling a story or arguing a point"
-  answer: 3
-  explanation: "Descriptive writing creates sensory impressions of a subject — it answers 'what does it look, sound, smell, taste, or feel like?' rather than 'what happened?' or 'what should you believe?' The writer is not making an argument or moving through events in sequence; the goal is to make the reader experience the scene. A common mistake is calling this narrative because the writer is physically present — but narrative requires a story arc of events over time."
-
-- question: "Expository and persuasive writing are interchangeable because both require clear, organized presentation of information."
-  type: true-false
-  answer: false
-  explanation: "The fundamental distinction between expository and persuasive writing is not style or organization — it is whether the writer takes a debatable position. Expository writing informs or explains without advocating. Persuasive writing argues for a thesis that someone could reasonably reject. A textbook chapter and an op-ed might both be clearly organized, but only one is trying to change the reader's mind."
-
-- question: "Descriptive writing is a legitimate mode in scientific field notes and journalism, not just in literary fiction."
+- question: "A text with facts and numbers can still be persuasive."
   type: true-false
   answer: true
-  explanation: "Descriptive writing — rendering sensory and observable detail — is essential anywhere precise observation must be communicated: forensic reports, field biology notes, museum catalog entries, travel journalism. The misconception that description belongs only to creative writing ignores how much professional and technical writing depends on accurate sensory and visual detail to anchor abstract claims in concrete reality."
+  explanation: "“It is used by three schools, and a new one costs ten times as much” gives facts for a side."
 
-- question: "A newspaper editorial presents statistics and expert quotations about air quality, then argues the city should adopt stricter emissions standards. Why would this be classified as persuasive rather than expository, even though it contains factual information?"
+- question: "“The market at six: blue tents, wet stones, a radio that nobody listens to” is mainly narrative."
+  type: true-false
+  answer: false
+  explanation: "Nothing happens. The details make a picture."
+
+- question: "Write two sentences about a chair, one that shows how it is and one that wants to win the reader over."
   type: short-answer
-  answer: "Persuasive writing is defined by the presence of a debatable thesis the writer advocates for — a claim the reader could reasonably reject. The editorial's thesis ('the city should adopt stricter standards') is a position, not a neutral explanation. Expository writing can also cite facts and experts, but it stops at informing; it does not argue that the reader should believe or do something specific. The presence of factual evidence does not make a piece expository — it is the goal (inform vs. persuade) and the stance (neutral vs. advocating) that determine the mode."
-  explanation: "Many students conflate 'contains facts' with 'is expository.' But persuasive writing routinely uses evidence, data, and expert opinion — it simply deploys them in service of a thesis the writer is arguing for. The mode is defined by the writer's relationship to the reader: does the writer want the reader to understand something (expository) or to accept and act on a debatable claim (persuasive)?"
+  answer: "For example: The chair is low and red, with a crack like a river. Keep the old chair: it has held four generations."
+  explanation: "The subject stays, and the aim changes."
 ```
 
 ## Explainer
 
-You already know that every piece of writing has an **audience** and a **purpose**, and that **paragraphs** have internal structure — a main idea, development, and coherence. The four writing modes are the next layer of architecture. Where audience and purpose tell you *for whom* and *why* you are writing, the mode tells you *what kind of thing you are doing with language* to achieve that purpose. Choosing the right mode is a decision about relationship: what is the relationship between writer and reader, and what are you asking the reader to receive?
+School often sorts writing into four modes. The question is what a text mainly wants to do.
 
-**Narrative writing** moves through time. It organizes events — whether real or imagined — into a sequence that creates meaning through cause, consequence, and change. The reader is carried forward by the question of what happens next. A personal essay about a formative experience, a case study about a company's decline, and a news story about a community's response to a flood all use narrative logic, even if they look very different. The organizing principle is chronology or dramatic sequence, not logical argument or explanatory taxonomy.
+Try it with this text:
 
-**Descriptive writing** moves through space and sensation. Instead of "what happened?", the guiding question is "what does it look, sound, smell, taste, or feel like?" Description slows time down to render a moment or object with precision. It is the dominant mode of a nature essay, a museum catalog entry, or a forensic report — not just literary fiction. Good description is not decoration; it creates the particularity that makes an abstraction real. Without it, ideas float untethered from the world.
+“We need a night bus. Last week a nurse walked home at two in the morning, in the rain, past eleven dark stops. A bus costs the town 20,000 dollars a year. That is less than the new fountain.”
 
-**Expository writing** explains. It answers "how does this work?" or "what is this?" without taking a position. A textbook chapter, a how-to guide, a Wikipedia article — these are expository at their core. The writer is not arguing that the reader should believe something or feel something; the writer is transferring information or clarifying a concept. The tone tends toward neutrality, the organization toward logical sequence or classification. **Persuasive writing**, by contrast, always has a thesis the writer wants the reader to accept — a debatable claim that someone could reasonably reject. This is the fundamental distinction: expository writing informs; persuasive writing advocates. Most real texts blend modes, but recognizing which mode is dominant in a given paragraph helps you control what you are doing and correct when the modes slide into one another unintentionally.
+1. Ask for the main aim. The writer wants a bus, so the text is persuasive.
+2. Look at the second sentence. It tells and shows: a nurse, rain and dark stops.
+3. Look at the third sentence. It gives a fact, as an explanation would.
+4. Ask what these do. The story lets you see the need, and the number answers a doubt.
+5. Name it: a persuasive text with a bit of story.
+
+Take one subject, a bridge. Narrative says that they built it in one summer. Descriptive shows it narrow and green with moss. Expository says how the arch hands the weight down to the banks. Persuasive says to close it before winter.
+
+Now see what happens if you take a part away. Without the nurse, you have only the number and the fountain. Your reader may not see why anybody needs a bus. Without the number, a reader may say that the town cannot pay. So each part works for the same aim, though the parts are in different modes.
+
+Look for signs: events in a row, details for the senses, words of how and why, or “should” and “better.” Signs can mislead. A past tense alone is no story.
+
+The scheme comes from schoolbooks of the 19th century, and many teachers find it too narrow. Some say “argument” where others say “persuasion.”
+
+Before you write, finish this sentence: “At the end my reader should …”

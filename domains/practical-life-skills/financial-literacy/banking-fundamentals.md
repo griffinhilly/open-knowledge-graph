@@ -19,61 +19,94 @@ status: validated
 # Banking Fundamentals
 
 ## Core Idea
-A bank account is the foundation of personal financial management. Checking accounts are designed for daily transactions — paying bills, receiving direct deposits, and making purchases with a debit card — while savings accounts are designed to hold money you do not need immediately, typically earning a small amount of interest. Key concepts include understanding fees (monthly maintenance, overdraft, ATM), the difference between debit and credit transactions, how direct deposit works, FDIC insurance (which protects up to $250,000 per depositor per bank), and the growing role of online and mobile banking for transfers, bill pay, and account monitoring.
+A bank account is a safe place through which money can come and go. Checking is for what you use this month. Savings is for what can wait. The number on the screen can be too high, because some payments are still on their way. In the US, deposits are insured up to 250,000 dollars for each person at each insured bank.
 
 ## How It's Best Learned
-Open both a checking and a savings account (many banks and credit unions offer free options), set up direct deposit, and practice using mobile banking to transfer between accounts, pay a bill, and review your transaction history.
+1. Invent a person with 120 dollars in checking.
+2. Draw a register with four columns: date, what, in or out, what is left.
+3. Enter a check of 30, a card payment of 18 and pay of 60.
+4. After each line, work out what is left.
+5. Write what the app shows as long as the check has not arrived.
+6. Let a bill come one day before the pay, and see what happens.
+7. Write a list: what do you never tell a caller?
+
+If you are stuck, ask: “What have I promised that has not left yet?”
+
+Use made-up numbers only. A real account is a matter for you and an adult.
 
 ## Common Misconceptions
-- All bank accounts are free — many checking accounts charge monthly maintenance fees unless you meet minimum balance or direct deposit requirements, so it pays to compare options.
-- Money in a savings account grows significantly — standard savings account interest rates are often below 1%, though high-yield savings accounts at online banks can offer substantially more.
-- A debit card and a credit card work the same way — a debit card pulls directly from your checking balance (no borrowing), while a credit card extends a loan that must be repaid, and the two carry very different fraud protections.
+- “The screen shows what I can spend.” A payment may still be on its way.
+- “Debit and credit are the same.” Debit takes your own money. Credit is a loan.
+- “A bank may ask for my PIN.” It does not.
+- “The insurance covers all that a bank sells.” It covers deposits, not shares or funds.
+- “An account is always free.” Some cost a monthly fee, and some do not.
+- “Whoever has no account is careless.” There can be good reasons.
 
 ## Questions
 
 ```yaml
-- question: "A friend says 'I just put it on my debit card.' What happened to their bank account when they made the purchase?"
+- question: "Kim pays with a debit card. What happens?"
   type: multiple-choice
   options:
-    - "Nothing yet — the amount will be billed at the end of the month"
-    - "The purchase amount was immediately deducted from their checking balance"
-    - "The bank extended them a short-term loan for the amount"
-    - "The amount will be deducted when they next log into mobile banking"
+    - "The money is lent to Kim for now."
+    - "The money leaves Kim’s account."
+    - "A bill comes next month."
+    - "The store pays for it."
   answer: 1
-  explanation: "Debit cards pull directly from your checking account balance in real time. Unlike a credit card, which bills you later and extends a loan you must repay, a debit transaction draws from your own money. Options A and C describe how a credit card works — the most common source of confusion between the two."
+  explanation: "A debit card takes money from your own account. A credit card is a loan."
 
-- question: "Your bank unexpectedly fails with $180,000 in your account. What most likely happens to your money?"
+- question: "The app shows 80 dollars. A check for 55 has not arrived yet. How much can really be spent?"
   type: multiple-choice
   options:
-    - "You lose your money — deposits are not guaranteed"
-    - "The bank's shareholders are required to pay back depositors"
-    - "FDIC insurance covers your full balance since it is below $250,000"
-    - "You recover your money within 10 years through federal courts"
+    - "80 dollars"
+    - "135 dollars"
+    - "25 dollars"
+    - "55 dollars"
   answer: 2
-  explanation: "FDIC (Federal Deposit Insurance Corporation) insures each depositor up to $250,000 per bank. A $180,000 balance is fully covered — you receive the full amount even if the bank fails. This federal guarantee is why bank deposits are categorically safer than keeping cash at home, and why comparing FDIC member banks is important when choosing where to save."
+  explanation: "80 less 55 is 25."
 
-- question: "Keeping a checking account buffer of $100–200 above your expected expenses is unnecessary if you have overdraft protection."
+- question: "With overdraft service one can safely forget what is left in the account."
   type: true-false
   answer: false
-  explanation: "Even with overdraft protection, banks typically charge $25–35 per overdraft event. Maintaining a buffer prevents these fees from accumulating and is the cheapest, simplest defense. Overdraft protection is a backstop for genuine emergencies, not a substitute for maintaining a cushion."
+  explanation: "Each overdraft can cost a fee, or the payment is refused."
 
-- question: "FDIC insurance means your money is protected even if the bank completely fails."
+- question: "In the US 2,000 dollars in an insured bank are covered if the bank fails."
   type: true-false
   answer: true
-  explanation: "FDIC is a U.S. government guarantee — not a bank promise. Up to $250,000 per depositor per institution is federally backed regardless of what happens to the bank. This is one of the most important protections in personal finance and a core reason why banking your money is fundamentally safer than holding cash."
+  explanation: "Up to 250,000 dollars for each person at each insured bank."
 
-- question: "Why do financial advisors recommend keeping separate checking and savings accounts rather than using a single account for everything?"
+- question: "Why do some people keep two accounts, one for checking and one for savings?"
   type: short-answer
-  answer: "The separation creates functional friction that protects savings. A checking account is a transaction account — money flows through it constantly (income in, expenses out). A savings account is a storage account — money sits there until deliberately moved. Mixing them risks accidentally spending money earmarked for savings, and obscures your true 'available to spend' balance."
-  explanation: "This separation is behavioral as much as financial. When savings are in a separate account, spending them requires a deliberate transfer — an extra step that filters out impulse decisions. It also makes it easier to track whether you're actually saving month to month, since your checking balance reflects only your spending money."
+  answer: "So that money meant for later is not spent by accident, and one sees what is left for the month."
+  explanation: "Moving it takes a step, and this step gives time to think."
 ```
 
 ## Explainer
 
-From your work building a personal budget, you know where your money needs to go each month. A bank account is the infrastructure that makes those flows happen reliably. The key distinction to internalize is functional: a **checking account** is a transaction account — money flows through it constantly (income in, bills and purchases out). A **savings account** is a storage account — money sits there until you deliberately move it. You should not use your savings account for everyday spending, because the separation creates a natural friction that protects your savings from accidental erosion.
+Noor has her first job. The pay goes straight into an account at a bank. This is called direct deposit.
 
-**Direct deposit** — having your paycheck sent electronically straight to your checking account — is the most important setup step. It eliminates the delay of depositing a paper check, often waives monthly maintenance fees, and gives you immediate access to funds on payday. Most employers handle this through a form asking for your routing number (the bank's ID) and your account number (your specific account). These are printed at the bottom of any check, or visible in your mobile banking app.
+Noor has two accounts at one bank. The first is checking. The pay comes in here, and rent, food and the bus go out. The second is savings. Here lies what can wait. It earns a little interest, which is money the bank pays you. At 1% a year, 300 dollars bring 3 dollars, since 1% of 300 is 3.
 
-**Overdraft** is the most common and avoidable banking mistake. When you spend more than your checking balance, the bank either declines the transaction or covers it and charges you an overdraft fee — typically $25–$35 per occurrence. The simplest defense is keeping a buffer of $100–$200 in your checking account beyond what you think you need, so small timing mismatches (a bill that posts a day early) do not trigger a fee. Linking a savings account as overdraft backup is a second layer of protection.
+On Monday the app shows 140 dollars. Noor wants a jacket for 90. Is there enough?
 
-**FDIC insurance** means your money at any FDIC-member bank is federally protected up to $250,000 per depositor per bank — the government guarantees it even if the bank fails. This is why keeping money in a bank is categorically safer than keeping it in cash at home. For most people this protection is effectively unlimited in practice, since their balances are far below the threshold. Online banks offer the same FDIC protection as traditional branches, and typically pay higher interest rates on savings accounts because they have lower overhead. When comparing accounts, look at the annual percentage yield (APY) on savings, the monthly fee structure on checking, and the ATM network — these three variables determine the practical cost of the account.
+On Sunday Noor gave the music teacher a check for 60. A check is a written order to the bank to pay. It has not arrived yet, so the app does not know about it.
+
+140 less 60 is 80. Only 80 dollars are really there.
+
+The jacket costs 90.
+
+90 less 80 is 10. Ten dollars are missing.
+
+If Noor pays anyway, too much leaves the account. That is called an overdraft. The bank may refuse the payment, or pay it and take a fee. As a rule, a one-time card payment brings such a fee only if Noor said yes to it before. The bank can tell Noor what applies.
+
+So Noor writes down what is already promised. Noor also leaves a little in the account and does not touch it.
+
+Debit or credit? A debit card takes Noor’s own money. A credit card is a loan.
+
+Is the money safe? In the United States, deposits in insured banks are covered up to 250,000 dollars for each person at each bank. A deposit is money you put in. If the bank fails, Noor gets it back. Shares and funds are not covered, even if a bank sells them.
+
+One danger comes by phone: “This is your bank, please read me the code.” No bank does that. Noor hangs up and calls the number on the card.
+
+If the card is lost, Noor tells the bank at once. If Noor tells the bank within two business days after noticing the loss, the most Noor risks is 50 dollars. Later it can be much more.
+
+Not everybody has an account. Some people fear fees. Some have no bank nearby. Under 18, you open an account with an adult.

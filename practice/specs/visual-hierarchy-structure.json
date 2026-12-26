@@ -1,0 +1,843 @@
+{
+ "topic": "visual-hierarchy-structure",
+ "learner": "self",
+ "understand": {
+  "tree": "before you make things large or small, find out how the information hangs together: what is a part of what, what stands side by side, what comes in an order",
+  "look": "parts of equal rank get the same look; a whole gets a stronger look than its parts; a fixed order gets numbers or one clear direction",
+  "skip": "levels follow one another: a level two before a level three; a jump makes readers look for something that is missing",
+  "not": "large is not the same as important: a map is large because it needs room",
+  "show": "you need not show everything at once; the first view names the parts, a second one opens them",
+  "test": "read only the headings: can you tell what is where? half-closing the eyes is a quick studio check, not a proof"
+ },
+ "can": {
+  "tree": {
+   "claim": "produce",
+   "does": "reads and mends an outline, and matches looks to it"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "sees how pieces of information hang together before giving them a look"
+  },
+  "slips": {
+   "claim": "produce",
+   "does": "orders slips into ranks before drawing a page"
+  },
+  "skim": {
+   "claim": "transfer",
+   "does": "tests a page by its loud parts alone"
+  }
+ },
+ "errors": {
+  "part-as-equal": {
+   "looks": "mistakes equals for whole and part, or the reverse",
+   "suggests": "the words belong to one topic",
+   "next": "say it: X is a part or a kind of Y. true?"
+  },
+  "sees-order-where-none": {
+   "looks": "sees an order that is not there, or misses one that is",
+   "suggests": "a list does not say whether its order matters",
+   "next": "swap two: does it still work?"
+  },
+  "reads-the-list-flat": {
+   "looks": "takes the line above for the parent",
+   "suggests": "reads the numbers of the levels too quickly",
+   "next": "go up until you meet a smaller number"
+  },
+  "large-means-important": {
+   "looks": "takes size for rank",
+   "suggests": "big things are seen first",
+   "next": "what is it large for?"
+  },
+  "all-at-once": {
+   "looks": "wants to show everything on the first view",
+   "suggests": "fears that something is missed",
+   "next": "what does the reader need for the next step?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "part-of-what",
+   "can": "tree",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tree",
+    "items": [
+     {
+      "id": "i1",
+      "show": "level 1: Pets\nlevel 2: Dogs\nlevel 3: Walks\nlevel 3: Barking\nlevel 2: Fish\nlevel 3: Tanks\nlevel 3: Clean water",
+      "a": "Fish",
+      "no": {
+       "Tanks": "reads-the-list-flat",
+       "Dogs": "reads-the-list-flat"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "level 1: Pets\nlevel 2: Dogs\nlevel 3: Walks\nlevel 3: Barking\nlevel 2: Fish\nlevel 3: Tanks\nlevel 3: Clean water",
+      "a": "Fish",
+      "no": {
+       "Pets": "part-as-equal",
+       "Walks": "part-as-equal"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "level 1: Pets\nlevel 3: Walks\nlevel 3: Barking\nlevel 2: Fish\nlevel 3: Tanks\nlevel 3: Clean water\nThe heading “Dogs” has dropped out.",
+      "a": "Walks",
+      "no": {
+       "Fish": "reads-the-list-flat",
+       "Barking": "reads-the-list-flat"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "level 1: Baking bread\nlevel 2: Dough\nlevel 3: Flour\nlevel 3: Kneading\nlevel 2: Oven\nlevel 3: Heat\nlevel 3: Steam",
+      "a": "Dough",
+      "no": {
+       "Flour": "reads-the-list-flat",
+       "Oven": "reads-the-list-flat"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "level 1: Baking bread\nlevel 2: Dough\nlevel 3: Flour\nlevel 3: Kneading\nlevel 2: Oven\nlevel 3: Heat\nlevel 3: Steam",
+      "a": "Dough",
+      "no": {
+       "Baking bread": "part-as-equal",
+       "Heat": "part-as-equal"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "level 1: Baking bread\nlevel 2: Dough\nlevel 3: Flour\nlevel 3: Kneading\nlevel 3: Heat\nlevel 3: Steam\nThe heading “Oven” has dropped out.",
+      "a": "Heat",
+      "no": {
+       "Flour": "reads-the-list-flat",
+       "Steam": "reads-the-list-flat"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "level 1: Our town\nlevel 2: River\nlevel 3: Bridges\nlevel 3: Floods\nlevel 2: Market\nlevel 3: Stalls\nlevel 3: Opening hours",
+      "a": "Market",
+      "no": {
+       "Stalls": "reads-the-list-flat",
+       "River": "reads-the-list-flat"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "level 1: Our town\nlevel 2: River\nlevel 3: Bridges\nlevel 3: Floods\nlevel 2: Market\nlevel 3: Stalls\nlevel 3: Opening hours",
+      "a": "Market",
+      "no": {
+       "Our town": "part-as-equal",
+       "Bridges": "part-as-equal"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "level 1: Our town\nlevel 3: Bridges\nlevel 3: Floods\nlevel 2: Market\nlevel 3: Stalls\nlevel 3: Opening hours\nThe heading “River” has dropped out.",
+      "a": "Bridges",
+      "no": {
+       "Market": "reads-the-list-flat",
+       "Floods": "reads-the-list-flat"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "level 1: The violin\nlevel 2: Body\nlevel 3: Wood\nlevel 3: Sound holes\nlevel 2: Bow\nlevel 3: Hair\nlevel 3: Rosin",
+      "a": "Body",
+      "no": {
+       "Wood": "reads-the-list-flat",
+       "Bow": "reads-the-list-flat"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "level 1: The violin\nlevel 2: Body\nlevel 3: Wood\nlevel 3: Sound holes\nlevel 2: Bow\nlevel 3: Hair\nlevel 3: Rosin",
+      "a": "Body",
+      "no": {
+       "The violin": "part-as-equal",
+       "Hair": "part-as-equal"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "level 1: The violin\nlevel 2: Body\nlevel 3: Wood\nlevel 3: Sound holes\nlevel 3: Hair\nlevel 3: Rosin\nThe heading “Bow” has dropped out.",
+      "a": "Hair",
+      "no": {
+       "Wood": "reads-the-list-flat",
+       "Rosin": "reads-the-list-flat"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "level 1: Planets\nlevel 2: Mars\nlevel 3: Red dust\nlevel 3: Two moons\nlevel 2: Saturn\nlevel 3: Rings\nlevel 3: Titan",
+      "a": "Saturn",
+      "no": {
+       "Rings": "reads-the-list-flat",
+       "Mars": "reads-the-list-flat"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "level 1: Planets\nlevel 2: Mars\nlevel 3: Red dust\nlevel 3: Two moons\nlevel 2: Saturn\nlevel 3: Rings\nlevel 3: Titan",
+      "a": "Saturn",
+      "no": {
+       "Planets": "part-as-equal",
+       "Red dust": "part-as-equal"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "level 1: Planets\nlevel 3: Red dust\nlevel 3: Two moons\nlevel 2: Saturn\nlevel 3: Rings\nlevel 3: Titan\nThe heading “Mars” has dropped out.",
+      "a": "Red dust",
+      "no": {
+       "Saturn": "reads-the-list-flat",
+       "Two moons": "reads-the-list-flat"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "level 1: Bicycles\nlevel 2: Brakes\nlevel 3: Pads\nlevel 3: Cables\nlevel 2: Tires\nlevel 3: Tubes\nlevel 3: Patches",
+      "a": "Brakes",
+      "no": {
+       "Pads": "reads-the-list-flat",
+       "Tires": "reads-the-list-flat"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "level 1: Bicycles\nlevel 2: Brakes\nlevel 3: Pads\nlevel 3: Cables\nlevel 2: Tires\nlevel 3: Tubes\nlevel 3: Patches",
+      "a": "Brakes",
+      "no": {
+       "Bicycles": "part-as-equal",
+       "Tubes": "part-as-equal"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "level 1: Bicycles\nlevel 2: Brakes\nlevel 3: Pads\nlevel 3: Cables\nlevel 3: Tubes\nlevel 3: Patches\nThe heading “Tires” has dropped out.",
+      "a": "Tubes",
+      "no": {
+       "Pads": "reads-the-list-flat",
+       "Patches": "reads-the-list-flat"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A city map fills half of a leaflet. The museum’s opening hours stand below it in bold.",
+      "a": "A map needs room to be read.",
+      "no": {
+       "It is the most important part.": "large-means-important",
+       "Pictures always come before words.": "large-means-important"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A help page shows 90 questions at once.",
+      "a": "show 6 topics that open",
+      "no": {
+       "print all 90 in bold": "all-at-once",
+       "number them 1 to 90": "sees-order-where-none"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A page hides its opening hours under a link called “More”.",
+      "a": "The link does not say what is behind it.",
+      "no": {
+       "Nothing may ever be hidden.": "all-at-once",
+       "The link is not large enough.": "large-means-important"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A form for a trip: four steps. Step 3 needs the answer from step 2.",
+      "a": "numbers from 1 to 4",
+      "no": {
+       "four equal boxes": "sees-order-where-none",
+       "one title, three parts": "part-as-equal"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“Sports” and “Soccer” stand side by side in a menu, in the same look.",
+      "a": "One is a part of the other.",
+      "no": {
+       "The two begin with one letter.": "sees-order-where-none",
+       "Soccer needs a larger button.": "large-means-important"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You read only the headings of a page: “Introduction, More, Other, End”.",
+      "a": "hardly anything about the content",
+      "no": {
+       "the content in the right order": "sees-order-where-none",
+       "which part is the longest": "large-means-important"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Six clubs have equal rank. One of them is printed twice as large.",
+      "a": "It is special in some way.",
+      "no": {
+       "It is a part of the others.": "part-as-equal",
+       "It must be read last.": "sees-order-where-none"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A dashboard shows 12 numbers of equal size. One of them is an alarm: water level too high.",
+      "a": "let the alarm look different when it is on",
+      "no": {
+       "make all twelve numbers larger": "large-means-important",
+       "take the alarm off the first view": "all-at-once"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A list has 7 levels, one inside the other.",
+      "a": "whether some levels can be joined",
+      "no": {
+       "whether an eighth level fits in": "all-at-once",
+       "whether level 7 is the largest": "large-means-important"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A recipe page: ingredients and steps.",
+      "a": "the steps",
+      "no": {
+       "the ingredients": "sees-order-where-none",
+       "both of them": "sees-order-where-none"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Two outlines have the same words. In A, “Snakes” is a part of “Reptiles”. In B, both are on level 2.",
+      "a": "that snakes stand beside reptiles",
+      "no": {
+       "that snakes are kinds of reptiles": "part-as-equal",
+       "that snakes come after reptiles": "sees-order-where-none"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Someone tests a page by half-closing their eyes. One dark block remains.",
+      "a": "which block is strongest in tone",
+      "no": {
+       "that the page is well ordered": "large-means-important",
+       "what all readers will read first": "large-means-important"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "equals-parts-or-order",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "e": "equals, in any order",
+     "p": "a whole and its parts or kinds",
+     "o": "a fixed order"
+    },
+    "items": [
+     {
+      "t": "tennis, chess, judo",
+      "g": "e",
+      "e": {
+       "p": "part-as-equal",
+       "o": "sees-order-where-none"
+      }
+     },
+     {
+      "t": "north gate, south gate, west gate",
+      "g": "e",
+      "e": {
+       "p": "part-as-equal",
+       "o": "sees-order-where-none"
+      }
+     },
+     {
+      "t": "apple cake, plum cake, cheese cake",
+      "g": "e",
+      "e": {
+       "p": "part-as-equal",
+       "o": "sees-order-where-none"
+      }
+     },
+     {
+      "t": "violin, drum, flute",
+      "g": "e",
+      "e": {
+       "p": "part-as-equal",
+       "o": "sees-order-where-none"
+      }
+     },
+     {
+      "t": "blue team, red team, green team",
+      "g": "e",
+      "e": {
+       "p": "part-as-equal",
+       "o": "sees-order-where-none"
+      }
+     },
+     {
+      "t": "lost keys, lost gloves, lost umbrellas",
+      "g": "e",
+      "e": {
+       "p": "part-as-equal",
+       "o": "sees-order-where-none"
+      }
+     },
+     {
+      "t": "a poem about rain, a poem about bread",
+      "g": "e",
+      "e": {
+       "p": "part-as-equal",
+       "o": "sees-order-where-none"
+      }
+     },
+     {
+      "t": "four rooms to rent, all alike",
+      "g": "e",
+      "e": {
+       "p": "part-as-equal",
+       "o": "sees-order-where-none"
+      }
+     },
+     {
+      "t": "salt, flour, sugar",
+      "g": "e",
+      "e": {
+       "p": "part-as-equal",
+       "o": "sees-order-where-none"
+      }
+     },
+     {
+      "t": "phone, e-mail, letter: ways to reach us",
+      "g": "e",
+      "e": {
+       "p": "part-as-equal",
+       "o": "sees-order-where-none"
+      }
+     },
+     {
+      "t": "three winners who share first place",
+      "g": "e",
+      "e": {
+       "p": "part-as-equal",
+       "o": "sees-order-where-none"
+      }
+     },
+     {
+      "t": "beach, forest and lake: where shall we go?",
+      "g": "e",
+      "e": {
+       "p": "part-as-equal",
+       "o": "sees-order-where-none"
+      }
+     },
+     {
+      "t": "the eyewitnesses Kaya, Noor and Pim",
+      "g": "e",
+      "e": {
+       "p": "part-as-equal",
+       "o": "sees-order-where-none"
+      }
+     },
+     {
+      "t": "bicycle, brakes, bell",
+      "g": "p",
+      "e": {
+       "e": "part-as-equal",
+       "o": "sees-order-where-none"
+      }
+     },
+     {
+      "t": "fruit, pear, plum",
+      "g": "p",
+      "e": {
+       "e": "part-as-equal",
+       "o": "sees-order-where-none"
+      }
+     },
+     {
+      "t": "week, Tuesday, Thursday",
+      "g": "p",
+      "e": {
+       "e": "part-as-equal",
+       "o": "sees-order-where-none"
+      }
+     },
+     {
+      "t": "house, kitchen, attic",
+      "g": "p",
+      "e": {
+       "e": "part-as-equal",
+       "o": "sees-order-where-none"
+      }
+     },
+     {
+      "t": "Africa, Kenya, Ghana",
+      "g": "p",
+      "e": {
+       "e": "part-as-equal",
+       "o": "sees-order-where-none"
+      }
+     },
+     {
+      "t": "tree, bark, roots",
+      "g": "p",
+      "e": {
+       "e": "part-as-equal",
+       "o": "sees-order-where-none"
+      }
+     },
+     {
+      "t": "orchestra, strings, brass",
+      "g": "p",
+      "e": {
+       "e": "part-as-equal",
+       "o": "sees-order-where-none"
+      }
+     },
+     {
+      "t": "book, chapter, index",
+      "g": "p",
+      "e": {
+       "e": "part-as-equal",
+       "o": "sees-order-where-none"
+      }
+     },
+     {
+      "t": "bakery, library, gym",
+      "g": "p",
+      "e": {
+       "e": "part-as-equal",
+       "o": "sees-order-where-none"
+      }
+     },
+     {
+      "t": "team, goalkeeper, coach",
+      "g": "p",
+      "e": {
+       "e": "part-as-equal",
+       "o": "sees-order-where-none"
+      }
+     },
+     {
+      "t": "letter, address, greeting",
+      "g": "p",
+      "e": {
+       "e": "part-as-equal",
+       "o": "sees-order-where-none"
+      }
+     },
+     {
+      "t": "insects, ants, beetles",
+      "g": "p",
+      "e": {
+       "e": "part-as-equal",
+       "o": "sees-order-where-none"
+      }
+     },
+     {
+      "t": "clock, hands, numbers",
+      "g": "p",
+      "e": {
+       "e": "part-as-equal",
+       "o": "sees-order-where-none"
+      }
+     },
+     {
+      "t": "dig, plant, water",
+      "g": "o",
+      "e": {
+       "e": "sees-order-where-none",
+       "p": "part-as-equal"
+      }
+     },
+     {
+      "t": "egg, caterpillar, chrysalis, butterfly",
+      "g": "o",
+      "e": {
+       "e": "sees-order-where-none",
+       "p": "part-as-equal"
+      }
+     },
+     {
+      "t": "quarterfinal, semifinal, final",
+      "g": "o",
+      "e": {
+       "e": "sees-order-where-none",
+       "p": "part-as-equal"
+      }
+     },
+     {
+      "t": "wet the hair, add shampoo, rinse",
+      "g": "o",
+      "e": {
+       "e": "sees-order-where-none",
+       "p": "part-as-equal"
+      }
+     },
+     {
+      "t": "draft, corrected copy, print",
+      "g": "o",
+      "e": {
+       "e": "sees-order-where-none",
+       "p": "part-as-equal"
+      }
+     },
+     {
+      "t": "write the letter, seal the envelope, mail it",
+      "g": "o",
+      "e": {
+       "e": "sees-order-where-none",
+       "p": "part-as-equal"
+      }
+     },
+     {
+      "t": "knock, wait, enter",
+      "g": "o",
+      "e": {
+       "e": "sees-order-where-none",
+       "p": "part-as-equal"
+      }
+     },
+     {
+      "t": "mix the dough, let it rise, bake it",
+      "g": "o",
+      "e": {
+       "e": "sees-order-where-none",
+       "p": "part-as-equal"
+      }
+     },
+     {
+      "t": "red, red and yellow, green: a British traffic light",
+      "g": "o",
+      "e": {
+       "e": "sees-order-where-none",
+       "p": "part-as-equal"
+      }
+     },
+     {
+      "t": "raise the sail, steer out, drop the anchor",
+      "g": "o",
+      "e": {
+       "e": "sees-order-where-none",
+       "p": "part-as-equal"
+      }
+     },
+     {
+      "t": "buy the ticket, show it, take your seat",
+      "g": "o",
+      "e": {
+       "e": "sees-order-where-none",
+       "p": "part-as-equal"
+      }
+     },
+     {
+      "t": "sketch, model, building",
+      "g": "o",
+      "e": {
+       "e": "sees-order-where-none",
+       "p": "part-as-equal"
+      }
+     },
+     {
+      "t": "put on socks, put on shoes, tie the laces",
+      "g": "o",
+      "e": {
+       "e": "sees-order-where-none",
+       "p": "part-as-equal"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "slips-into-a-tree",
+   "can": "slips",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a zoo: opening hours, animals, birds, owls, tickets, children’s ticket, feeding times, how to get here"
+     },
+     {
+      "t": "a school fair: games, food, waffles, ring toss, place and time, helpers, drinks, sack race"
+     },
+     {
+      "t": "a website about the moon: phases, full moon, craters, landings, first landing, tides, new moon, distance"
+     }
+    ]
+   },
+   "materials": "paper cut into slips, pencil",
+   "setup": "write one slip for each word: {t}",
+   "ask": "lay all slips on the table | which ones are parts or kinds of another one? put them below it | is a heading missing? write a new slip | which groups have a fixed order? mark them with a number | choose a look for each level: equal rank, equal look | draw the page as empty boxes with only the headings written in | read the headings aloud: does a stranger know where to find each thing?",
+   "watch": [
+    {
+     "see": "one group has a single slip",
+     "means": "a group of one is hardly a group",
+     "next": "move it up one level or find its companions"
+    },
+    {
+     "see": "a slip fits in two places",
+     "means": "that happens with real things",
+     "next": "put it where most people would look, and give a hint in the other place"
+    },
+    {
+     "see": "the picture you like best became the largest box",
+     "means": "liking is not rank",
+     "next": "ask what the visitor came for"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "headings-only",
+   "can": "skim",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a chapter of a schoolbook"
+     },
+     {
+      "x": "a page of a newspaper"
+     },
+     {
+      "x": "instructions for a game or a machine"
+     }
+    ]
+   },
+   "materials": "the page, paper, pencil",
+   "setup": "page: {x}",
+   "ask": "copy only the titles, headings and bold words, nothing else, with their levels: 1, 2, 3 | look for a jump, such as 1 straight to 3 | write three questions that the page should answer | can you say from your list alone where each answer stands? mark yes or no | now read the page and check | change two headings so that your list would have been enough",
+   "watch": [
+    {
+     "see": "bold words stand on the list without a level",
+     "means": "they mark a term and not a part of the page",
+     "next": "write them beside the heading they belong to"
+    },
+    {
+     "see": "the headings are jokes or puns",
+     "means": "they are fun and tell little",
+     "next": "add a plain second line"
+    },
+    {
+     "see": "you found all three at once",
+     "means": "then the structure works for these questions",
+     "next": "try three harder ones, or give the list to somebody else"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what a reader needs first": "visual-hierarchy-in-design",
+  "signs for rank with letters": "typography-as-hierarchy-element",
+  "finding the way": "information-hierarchy-and-wayfinding",
+  "reading paths in F or Z": "visual-path-and-compositional-flow-direction"
+ },
+ "sources": [
+  "https://www.nngroup.com/articles/progressive-disclosure/",
+  "https://www.nngroup.com/articles/aesthetic-minimalist-design/",
+  "plain reasoning"
+ ],
+ "lines": {
+  "tree.i1": "Which heading is “Clean water” directly a part of?",
+  "tree.i1.why": "Go up from “Clean water” to the first line with a smaller number: that is “Fish”.",
+  "tree.i2": "Which heading has the same rank as “Dogs”?",
+  "tree.i2.why": "Both stand on level 2 under “Pets”.",
+  "tree.i3": "In front of which line does it belong?",
+  "tree.i3.why": "“Walks” is the first part of “Dogs”. Without it, the page jumps from level 1 to level 3.",
+  "tree.i4": "Which heading is “Kneading” directly a part of?",
+  "tree.i4.why": "Go up from “Kneading” to the first line with a smaller number: that is “Dough”.",
+  "tree.i5": "Which heading has the same rank as “Oven”?",
+  "tree.i5.why": "Both stand on level 2 under “Baking bread”.",
+  "tree.i6": "In front of which line does it belong?",
+  "tree.i6.why": "“Heat” is the first part of “Oven”. Without it, it seems to belong to “Dough”.",
+  "tree.i7": "Which heading is “Opening hours” directly a part of?",
+  "tree.i7.why": "Go up from “Opening hours” to the first line with a smaller number: that is “Market”.",
+  "tree.i8": "Which heading has the same rank as “River”?",
+  "tree.i8.why": "Both stand on level 2 under “Our town”.",
+  "tree.i9": "In front of which line does it belong?",
+  "tree.i9.why": "“Bridges” is the first part of “River”. Without it, the page jumps from level 1 to level 3.",
+  "tree.i10": "Which heading is “Sound holes” directly a part of?",
+  "tree.i10.why": "Go up from “Sound holes” to the first line with a smaller number: that is “Body”.",
+  "tree.i11": "Which heading has the same rank as “Bow”?",
+  "tree.i11.why": "Both stand on level 2 under “The violin”.",
+  "tree.i12": "In front of which line does it belong?",
+  "tree.i12.why": "“Hair” is the first part of “Bow”. Without it, it seems to belong to “Body”.",
+  "tree.i13": "Which heading is “Titan” directly a part of?",
+  "tree.i13.why": "Go up from “Titan” to the first line with a smaller number: that is “Saturn”.",
+  "tree.i14": "Which heading has the same rank as “Mars”?",
+  "tree.i14.why": "Both stand on level 2 under “Planets”.",
+  "tree.i15": "In front of which line does it belong?",
+  "tree.i15.why": "“Red dust” is the first part of “Mars”. Without it, the page jumps from level 1 to level 3.",
+  "tree.i16": "Which heading is “Cables” directly a part of?",
+  "tree.i16.why": "Go up from “Cables” to the first line with a smaller number: that is “Brakes”.",
+  "tree.i17": "Which heading has the same rank as “Tires”?",
+  "tree.i17.why": "Both stand on level 2 under “Bicycles”.",
+  "tree.i18": "In front of which line does it belong?",
+  "tree.i18.why": "“Tubes” is the first part of “Tires”. Without it, it seems to belong to “Brakes”.",
+  "tree.i19": "Why is the map larger?",
+  "tree.i19.why": "Size can come from what a thing needs. Rank is shown by several signs together.",
+  "tree.i20": "Which change helps somebody with one question?",
+  "tree.i20.why": "First choose a topic, then a question. Each step is short.",
+  "tree.i21": "What is the fault?",
+  "tree.i21.why": "Hiding works if the sign tells what comes. “Opening hours” would do it, or better, show them at once.",
+  "tree.i22": "Which look fits?",
+  "tree.i22.why": "The order is fixed, so show it. Equal boxes would say: start where you like.",
+  "tree.i23": "What will confuse people?",
+  "tree.i23.why": "Someone who wants soccer must guess which button is right. Put it inside Sports.",
+  "tree.i24": "What do you learn?",
+  "tree.i24.why": "Headings should name what is in the part. Then you can jump to it.",
+  "tree.i25": "What will readers think?",
+  "tree.i25.why": "Equal things in unequal looks tell a story that is not true, unless there is a reason.",
+  "tree.i26": "What would you change?",
+  "tree.i26.why": "As long as all is well, the numbers may be equal. The alarm changes its rank when it rings.",
+  "tree.i27": "What do you check first?",
+  "tree.i27.why": "With each level it gets harder to know where you are. Two or three are easy to follow.",
+  "tree.i28": "Which of the two needs an order that is fixed?",
+  "tree.i28.why": "You may read the ingredients in any order. The steps only work one after the other.",
+  "tree.i29": "What does B claim?",
+  "tree.i29.why": "The level says how things hang together. Snakes are reptiles, so A is right.",
+  "tree.i30": "What does the test show?",
+  "tree.i30.why": "It is a quick look at light and dark. Whether the block is the right one, you must decide.",
+  "kind": "How do these things hang together?",
+  "kind.e": "None is a part of another, and you may swap them. Give them one look.",
+  "kind.p": "One names the whole, and the rest belong inside it. Give the whole the stronger look.",
+  "kind.o": "If you swap two of them, it goes wrong. Give them numbers or a clear direction."
+ }
+}

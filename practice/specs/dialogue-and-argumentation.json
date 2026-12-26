@@ -1,0 +1,909 @@
+{
+ "topic": "dialogue-and-argumentation",
+ "learner": "self",
+ "understand": {
+  "aim": "a talk among people who want to find something out is not a match: both can gain when one changes their mind",
+  "moves": "good moves: ask to understand, give a reason that can be checked, grant what is right, say what is still open",
+  "dodge": "to dodge: go for the person, change the subject, make the claim bigger than it was, end the talk",
+  "burden": "who claims something gives a reason when asked; “everybody knows” is none",
+  "aim-at": "a good question goes for the premise that carries most and is least sure; it is meant to be answered",
+  "grant": "to grant a point is no defeat: “that is right, and still ...”",
+  "stop": "one may stop: agree to differ, look something up, go on tomorrow; and with insults or threats one may leave without an answer"
+ },
+ "can": {
+  "move": {
+   "claim": "recognize",
+   "does": "names the move that an answer makes"
+  },
+  "ask": {
+   "claim": "explain",
+   "does": "finds the question that goes for the weak spot"
+  },
+  "talk": {
+   "claim": "produce",
+   "does": "holds or writes a talk by rules in which a view changes"
+  },
+  "break": {
+   "claim": "transfer",
+   "does": "finds the turn at which a talk went wrong and mends it"
+  }
+ },
+ "errors": {
+  "takes-a-question-for-an-attack": {
+   "looks": "hears a question to understand as something else",
+   "suggests": "we are used to being tested by questions",
+   "next": "does the person need the answer to go on?"
+  },
+  "overlooks-the-reason": {
+   "looks": "misses that something new to check was given",
+   "suggests": "may look at the tone",
+   "next": "what does one know now that was not said before?"
+  },
+  "overlooks-the-giving": {
+   "looks": "does not see that a point was granted",
+   "suggests": "only the “but” is heard",
+   "next": "which words show that they accept something?"
+  },
+  "falls-for-the-dodge": {
+   "looks": "takes a dodge for an answer",
+   "suggests": "it is quick and sure",
+   "next": "read the first line again: has it been answered?"
+  },
+  "asks-beside-it": {
+   "looks": "asks about something that carries nothing",
+   "suggests": "any question seems like interest",
+   "next": "if the answer were X or Y, would the claim be stronger or weaker?"
+  },
+  "asks-to-wound": {
+   "looks": "chooses a question that goes for the person",
+   "suggests": "it feels strong",
+   "next": "would you like to answer it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-the-answer-do",
+   "can": "move",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "move",
+    "silent": true,
+    "groups": {
+     "un": "asks in order to understand",
+     "re": "gives a reason",
+     "gr": "grants a point",
+     "do": "dodges"
+    },
+    "items": [
+     {
+      "t": "Ana: “The hall is too loud for a reading.”\nBen: “Do you mean the street or the people inside?”",
+      "g": "un",
+      "e": {
+       "re": "takes-a-question-for-an-attack",
+       "gr": "takes-a-question-for-an-attack",
+       "do": "takes-a-question-for-an-attack"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Cem: “We ought to split the money fairly.”\nDana: “Fairly: the same for each, or more for those who did more?”",
+      "g": "un",
+      "e": {
+       "re": "takes-a-question-for-an-attack",
+       "gr": "takes-a-question-for-an-attack",
+       "do": "takes-a-question-for-an-attack"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Eva: “That film is dangerous.”\nFinn: “What could happen to somebody who sees it?”",
+      "g": "un",
+      "e": {
+       "re": "takes-a-question-for-an-attack",
+       "gr": "takes-a-question-for-an-attack",
+       "do": "takes-a-question-for-an-attack"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Gus: “Nobody reads any more.”\nHana: “Nobody at all, or fewer than before?”",
+      "g": "un",
+      "e": {
+       "re": "takes-a-question-for-an-attack",
+       "gr": "takes-a-question-for-an-attack",
+       "do": "takes-a-question-for-an-attack"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Ivo: “The rule is no good.”\nJo: “If I have it right, you would keep a rule but another one. Is that so?”",
+      "g": "un",
+      "e": {
+       "re": "takes-a-question-for-an-attack",
+       "gr": "takes-a-question-for-an-attack",
+       "do": "takes-a-question-for-an-attack"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Kim: “I’m against the trip.”\nLeo: “Is it the place, the price or the day?”",
+      "g": "un",
+      "e": {
+       "re": "takes-a-question-for-an-attack",
+       "gr": "takes-a-question-for-an-attack",
+       "do": "takes-a-question-for-an-attack"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Mei: “Dogs belong outside.”\nNoor: “All day, or only while we eat?”",
+      "g": "un",
+      "e": {
+       "re": "takes-a-question-for-an-attack",
+       "gr": "takes-a-question-for-an-attack",
+       "do": "takes-a-question-for-an-attack"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Omar: “He lied to us.”\nPia: “What did he say, word for word?”",
+      "g": "un",
+      "e": {
+       "re": "takes-a-question-for-an-attack",
+       "gr": "takes-a-question-for-an-attack",
+       "do": "takes-a-question-for-an-attack"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Ana: “The hall is too loud for a reading.”\nBen: “Last week we heard each word there in the fifth row.”",
+      "g": "re",
+      "e": {
+       "un": "overlooks-the-reason",
+       "gr": "overlooks-the-reason",
+       "do": "overlooks-the-reason"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Cem: “We ought to split the money evenly.”\nDana: “Two of us worked twice as long, so I would give them more.”",
+      "g": "re",
+      "e": {
+       "un": "overlooks-the-reason",
+       "gr": "overlooks-the-reason",
+       "do": "overlooks-the-reason"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Eva: “That film is too hard for the little ones.”\nFinn: “My sister is five and laughed all the way through.”",
+      "g": "re",
+      "e": {
+       "un": "overlooks-the-reason",
+       "gr": "overlooks-the-reason",
+       "do": "overlooks-the-reason"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Gus: “The library is empty.”\nHana: “They counted 300 visitors on Saturday.”",
+      "g": "re",
+      "e": {
+       "un": "overlooks-the-reason",
+       "gr": "overlooks-the-reason",
+       "do": "overlooks-the-reason"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Ivo: “We need no rule for the kitchen.”\nJo: “Without one, the dishes stood there for four days.”",
+      "g": "re",
+      "e": {
+       "un": "overlooks-the-reason",
+       "gr": "overlooks-the-reason",
+       "do": "overlooks-the-reason"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Kim: “Let us go by train.”\nLeo: “The last one back leaves at six. Did you know the play ends at seven?”",
+      "g": "re",
+      "e": {
+       "un": "overlooks-the-reason",
+       "gr": "overlooks-the-reason",
+       "do": "overlooks-the-reason"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Mei: “The dog should stay outside.”\nNoor: “At minus ten degrees it would freeze.”",
+      "g": "re",
+      "e": {
+       "un": "overlooks-the-reason",
+       "gr": "overlooks-the-reason",
+       "do": "overlooks-the-reason"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Omar: “We cannot win.”\nPia: “We beat them in May with the same team.”",
+      "g": "re",
+      "e": {
+       "un": "overlooks-the-reason",
+       "gr": "overlooks-the-reason",
+       "do": "overlooks-the-reason"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Ana: “The hall is loud. We heard each word only in front.”\nBen: “That is right, I sat in front. For the back we need something else.”",
+      "g": "gr",
+      "e": {
+       "un": "overlooks-the-giving",
+       "re": "overlooks-the-giving",
+       "do": "overlooks-the-giving"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Cem: “The two did work longer.”\nDana: “They did. I still want a part for everybody.”",
+      "g": "gr",
+      "e": {
+       "un": "overlooks-the-giving",
+       "re": "overlooks-the-giving",
+       "do": "overlooks-the-giving"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Eva: “Your sister is one single child.”\nFinn: “Fair enough, one is not many. Shall we ask more?”",
+      "g": "gr",
+      "e": {
+       "un": "overlooks-the-giving",
+       "re": "overlooks-the-giving",
+       "do": "overlooks-the-giving"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Gus: “On Saturday there was a feast in the library.”\nHana: “I did not know that. Then my number says less.”",
+      "g": "gr",
+      "e": {
+       "un": "overlooks-the-giving",
+       "re": "overlooks-the-giving",
+       "do": "overlooks-the-giving"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Ivo: “The dishes were yours.”\nJo: “Mostly, you have me there. A rule would help me as well.”",
+      "g": "gr",
+      "e": {
+       "un": "overlooks-the-giving",
+       "re": "overlooks-the-giving",
+       "do": "overlooks-the-giving"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Kim: “On Saturdays there is a train at nine.”\nLeo: “Then I take that back. The train is better.”",
+      "g": "gr",
+      "e": {
+       "un": "overlooks-the-giving",
+       "re": "overlooks-the-giving",
+       "do": "overlooks-the-giving"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Mei: “In summer it is not minus ten.”\nNoor: “True, I was thinking of the winter only. For July you are right.”",
+      "g": "gr",
+      "e": {
+       "un": "overlooks-the-giving",
+       "re": "overlooks-the-giving",
+       "do": "overlooks-the-giving"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Omar: “In May their best player was ill.”\nPia: “I had forgotten that. It will be harder than I said.”",
+      "g": "gr",
+      "e": {
+       "un": "overlooks-the-giving",
+       "re": "overlooks-the-giving",
+       "do": "overlooks-the-giving"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Ana: “The hall is too loud for a reading.”\nBen: “Is there anything you ever like?”",
+      "g": "do",
+      "e": {
+       "un": "falls-for-the-dodge",
+       "re": "falls-for-the-dodge",
+       "gr": "falls-for-the-dodge"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Cem: “Who counted the money?”\nDana: “Look, it is snowing!”",
+      "g": "do",
+      "e": {
+       "un": "falls-for-the-dodge",
+       "re": "falls-for-the-dodge",
+       "gr": "falls-for-the-dodge"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Eva: “I would like to see it first, before the little ones do.”\nFinn: “So you want to forbid all films?”",
+      "g": "do",
+      "e": {
+       "un": "falls-for-the-dodge",
+       "re": "falls-for-the-dodge",
+       "gr": "falls-for-the-dodge"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Gus: “How do you know that?”\nHana: “Everybody knows that.”",
+      "g": "do",
+      "e": {
+       "un": "falls-for-the-dodge",
+       "re": "falls-for-the-dodge",
+       "gr": "falls-for-the-dodge"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Ivo: “Did you wash up?”\nJo: “And who left the light on last week?”",
+      "g": "do",
+      "e": {
+       "un": "falls-for-the-dodge",
+       "re": "falls-for-the-dodge",
+       "gr": "falls-for-the-dodge"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Kim: “What does the train cost?”\nLeo: “We have talked long enough. Case closed.”",
+      "g": "do",
+      "e": {
+       "un": "falls-for-the-dodge",
+       "re": "falls-for-the-dodge",
+       "gr": "falls-for-the-dodge"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Mei: “It barked all night.”\nNoor: “Do you just not like animals?”",
+      "g": "do",
+      "e": {
+       "un": "falls-for-the-dodge",
+       "re": "falls-for-the-dodge",
+       "gr": "falls-for-the-dodge"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Omar: “What is your plan if it rains?”\nPia: “We will see. Next question!”",
+      "g": "do",
+      "e": {
+       "un": "falls-for-the-dodge",
+       "re": "falls-for-the-dodge",
+       "gr": "falls-for-the-dodge"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-question-that-counts",
+   "can": "ask",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "quest",
+    "silent": true,
+    "items": [
+     {
+      "id": "i1",
+      "show": "“The library should close at five, for in the evening nobody comes.”",
+      "a": "How many came in the last evenings?",
+      "no": {
+       "When was the library built, and who paid for it?": "asks-beside-it",
+       "Do you say that because you do not read much?": "asks-to-wound"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“Take the blue tent. It held in the storm.”",
+      "a": "Was it the same tent, and how strong was the storm?",
+      "no": {
+       "Would a red one look better in the photos?": "asks-beside-it",
+       "Is it because you picked that tent?": "asks-to-wound"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“My brother got well with this tea, so it helps.”",
+      "a": "Would he have got well without it?",
+      "no": {
+       "What is the tea called, and where is it sold?": "asks-beside-it",
+       "Does your brother believe everything he hears?": "asks-to-wound"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“Whoever is quiet in class has not prepared.”",
+      "a": "Do you know somebody who prepares and is quiet?",
+      "no": {
+       "How many are in your class?": "asks-beside-it",
+       "Do you talk a lot in class yourself?": "asks-to-wound"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“We should do it like the other school. It worked there.”",
+      "a": "Is our school like theirs in what matters here?",
+      "no": {
+       "Where is the other school?": "asks-beside-it",
+       "Do you like the other school better?": "asks-to-wound"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“Either we sell cake, or we get no money.”",
+      "a": "Is there a third way to get money?",
+      "no": {
+       "Which kind of cake sells best at a fair?": "asks-beside-it",
+       "Do you say that because you like to bake?": "asks-to-wound"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“If we allow phones at lunch, soon nobody will talk any more.”",
+      "a": "What makes one lead to the other?",
+      "no": {
+       "Which phones are most common at lunch?": "asks-beside-it",
+       "Do you say that because you have no phone of your own?": "asks-to-wound"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“The bridge is safe. It has stood for 100 years.”",
+      "a": "When was it last checked?",
+      "no": {
+       "Who was the first to cross it, 100 years ago?": "asks-beside-it",
+       "Are you only saying that to calm us down?": "asks-to-wound"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Girls and boys asked for it, so all want it.”",
+      "a": "How many were asked, and who chose them?",
+      "no": {
+       "What were their names?": "asks-beside-it",
+       "Do you want it for yourself?": "asks-to-wound"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“This is art, because it hangs in a museum.”",
+      "a": "Is all that hangs in a museum art, also the fire plan?",
+      "no": {
+       "In which room does it hang, and beside which other picture?": "asks-beside-it",
+       "Do you ever go to museums at all?": "asks-to-wound"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“He ran away, so he did it.”",
+      "a": "Why else might somebody run away?",
+      "no": {
+       "In which direction did he run?": "asks-beside-it",
+       "Do you say that because you have never liked him?": "asks-to-wound"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“It is natural, so it is good for you.”",
+      "a": "Are there natural things that harm?",
+      "no": {
+       "In which countries does it grow?": "asks-beside-it",
+       "Do you buy everything that says natural?": "asks-to-wound"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“We lost since the changes, so the changes are to blame.”",
+      "a": "What else changed at the same time?",
+      "no": {
+       "What was the score?": "asks-beside-it",
+       "Are you only looking for somebody to blame for it?": "asks-to-wound"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“The book is boring. I read the first page.”",
+      "a": "Can one tell from one page?",
+      "no": {
+       "Who wrote it, and when?": "asks-beside-it",
+       "Do you give up on every book so soon?": "asks-to-wound"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“This is freedom: everybody does as they like.”",
+      "a": "And if two like opposite things in one room?",
+      "no": {
+       "Who invented the word?": "asks-beside-it",
+       "Do you just not like rules?": "asks-to-wound"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“The old way is best, for it has always been so.”",
+      "a": "What was it good for, and is that still so?",
+      "no": {
+       "In which year did people begin to do it this way?": "asks-beside-it",
+       "Are you afraid of new things?": "asks-to-wound"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Four of five dentists recommend it.”",
+      "a": "How many were asked, and what was the question?",
+      "no": {
+       "Where do these dentists live?": "asks-beside-it",
+       "Do you believe every advertisement?": "asks-to-wound"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“He is an expert, so it is true.”",
+      "a": "Is it his field, and do others in it agree?",
+      "no": {
+       "How old is he?": "asks-beside-it",
+       "Do you always need somebody to tell you what is true?": "asks-to-wound"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“A good friend always says yes.”",
+      "a": "Would a good friend say yes to something dangerous?",
+      "no": {
+       "How many friends do you have?": "asks-beside-it",
+       "Do you say that because a friend said no to you?": "asks-to-wound"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“It is only a joke, so nobody can be hurt.”",
+      "a": "Can a joke hurt somebody?",
+      "no": {
+       "Who told it first?": "asks-beside-it",
+       "Do you like to tease people?": "asks-to-wound"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“The garden is too dry for beans. Mine died.”",
+      "a": "Could they have died of something else?",
+      "no": {
+       "Which color were the beans?": "asks-beside-it",
+       "Do you always give up so quickly?": "asks-to-wound"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“We cannot know it for certain, so any answer is as good as another.”",
+      "a": "Is one answer better supported, even if not certain?",
+      "no": {
+       "How long have people asked this?": "asks-beside-it",
+       "Do you just not want to think about it?": "asks-to-wound"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“If it were important, the paper would write about it.”",
+      "a": "Does the paper write about all that is important?",
+      "no": {
+       "Do you never read anything but this one paper?": "asks-to-wound",
+       "What does the paper cost on Sundays?": "asks-beside-it"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“She smiled, so she agrees.”",
+      "a": "Did she say that she agrees?",
+      "no": {
+       "Where was she standing?": "asks-beside-it",
+       "Do you hope so because it suits you?": "asks-to-wound"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“The race was fair, since all started at the same time.”",
+      "a": "Did all run the same distance?",
+      "no": {
+       "At what time did it start?": "asks-beside-it",
+       "Are you glad because your friend won?": "asks-to-wound"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“Cars are fast, so the car is the quickest way through town.”",
+      "a": "How long do you wait at lights and look for a place to park?",
+      "no": {
+       "Which car is the fastest of all?": "asks-beside-it",
+       "Do you say that because you do not like to walk?": "asks-to-wound"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“We must decide today, or it is too late.”",
+      "a": "What happens if we decide next week?",
+      "no": {
+       "On which day of the week did we begin?": "asks-beside-it",
+       "Are you always in such a hurry?": "asks-to-wound"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“No one has complained, so everybody is content.”",
+      "a": "Would people tell us if they were not?",
+      "no": {
+       "How long have they been here?": "asks-beside-it",
+       "Do you say that because you do not want to hear any complaints?": "asks-to-wound"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“Both sides quarrel, so the truth lies in the middle.”",
+      "a": "Can one side be simply right?",
+      "no": {
+       "Which of the two spoke first?": "asks-beside-it",
+       "Do you just want peace and quiet?": "asks-to-wound"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“This knot is safe. It looks just like the one in the book.”",
+      "a": "Has it been tested with a load?",
+      "no": {
+       "What color was the rope in the book?": "asks-beside-it",
+       "Do you want to be praised for the knot?": "asks-to-wound"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-talk-with-three-rules",
+   "can": "talk",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "is it all right to read the end of a book first?",
+      "a": "yes: one enjoys the way more when one knows where it goes",
+      "b": "no: the writer built it so that one does not know"
+     },
+     {
+      "q": "should a team have a captain?",
+      "a": "yes: somebody must decide when time is short",
+      "b": "no: all listen better when nobody is above them"
+     },
+     {
+      "q": "is a copy of a painting as good as the painting?",
+      "a": "yes, if nobody can see a difference",
+      "b": "no: only one was touched by the painter"
+     },
+     {
+      "q": "should one say what one thinks of a present?",
+      "a": "yes: otherwise one gets the same again",
+      "b": "no: the giver meant it kindly, and that counts"
+     }
+    ]
+   },
+   "materials": "paper and a pencil; a partner, or two colors of pencil for two voices",
+   "setup": "the question: {q} | voice A: {a} | voice B: {b} | the rules: 1 before you answer, say the other’s point back; 2 each answer has a reason or a question; 3 each voice grants at least one thing",
+   "ask": "hold the talk, or write it: ten turns | after each turn write in the margin: understand, reason, grant, or dodge | at the end each voice writes: what I see otherwise now, and what I hold on to | what is the point on which the two really differ? | swap voices and find a better reason than the other had | if the rules felt stiff: which one would you keep in a normal talk?",
+   "watch": [
+    {
+     "see": "one voice wins each time",
+     "means": "the writer likes it better",
+     "next": "give the weaker voice the best reason you know"
+    },
+    {
+     "see": "they end up saying the same",
+     "means": "fine, if a reason brought them there",
+     "next": "which turn did it?"
+    },
+    {
+     "see": "the grant is a trick: “You are right that you know nothing”",
+     "means": "that is a dodge in nice clothes",
+     "next": "grant something that costs you a little"
+    }
+   ],
+   "safety": "leave out quarrels that are going on at home or in class; whoever is insulted or threatened may stop at once"
+  },
+  {
+   "id": "where-the-talk-broke",
+   "can": "break",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "1 A: “I would like the window open.” 2 B: “It is cold. Could we open it for five minutes?” 3 A: “You always want to decide everything.” 4 B: “And you are always too hot!”",
+      "g": "3: from the window to the person; mended: “Five minutes are good. And again in an hour?”"
+     },
+     {
+      "t": "1 A: “The story needs another end.” 2 B: “So you hate it.” 3 A: “I didn’t say that.” 4 B: “Then write it yourself!”",
+      "g": "2: makes the claim bigger; mended: “What is wrong with the end?”"
+     },
+     {
+      "t": "1 A: “This is the shortest way.” 2 B: “How do you know?” 3 A: “Everybody knows it.” 4 B: “I don’t.” 5 A: “Then you are no help.”",
+      "g": "3: no reason, though one was asked for; mended: “I measured it on the map, 2 kilometers”"
+     },
+     {
+      "t": "1 A: “I think the goal did not count.” 2 B: “If you say that once more, you will be sorry.” 3 A: “I only wanted to ...”",
+      "g": "2: a threat; here nothing needs mending by A: go away and tell a grown-up"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "a made-up talk:\n{t}",
+   "ask": "find the turn at which it broke, and write its number | what did this turn do: person, too big, no reason, new subject, threat? | compare: {g} | write the turn anew, and then three more turns as they could go on | could the other one have saved the talk one turn later? write how | when is leaving the best move? write your own sign for it",
+   "watch": [
+    {
+     "see": "looks for the one who is to blame",
+     "means": "both can do something",
+     "next": "which turn would have changed the most?"
+    },
+    {
+     "see": "mends the threat with friendly words",
+     "means": "nobody owes a talk to somebody who threatens",
+     "next": "leave, and tell somebody"
+    },
+    {
+     "see": "the new talk is too polite to be true",
+     "means": "people do not speak like that",
+     "next": "say it aloud and shorten it"
+    }
+   ],
+   "safety": "if somebody threatens or insults you: you need not answer; tell a grown-up you trust | a picture, a threat, sexual talk or somebody who wants to meet: it is never your fault, also when you answered, sent something or paid; you may still tell and get help | what you can do alone: send nothing more, pay nothing, do not go to meet them; report the account to the site, then block it; keep your profile and the messages; do not copy the picture or send it on | with an adult you trust: tell one today; if the first one does not help, tell another | in the US report.cybertip.org or 1-800-843-5678, day and night; no adult to turn to: gethelp@ncmec.org | free help to take pictures down without uploading them: takeitdown.ncmec.org | a person is hurting you, at home or elsewhere: call Childhelp, 1-800-422-4453, or text GO to that number; a shared device can show what was looked at | thoughts of dying or of hurting yourself: call or text 988, day or night | 911 if there is danger now"
+  }
+ ],
+ "left_out": {
+  "reasons and claims": "the first lessons on arguments",
+  "fair restatement": "charitable-interpretation-practice",
+  "politics and faith as subjects": "left out",
+  "find the error": "the card where-the-talk-broke"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/logic-informal/ (kinds of dialogue; reasons relevant and sufficient)",
+  "https://plato.stanford.edu/entries/fallacies/",
+  "all talks are invented; plain reasoning"
+ ],
+ "lines": {
+  "move": "what does the second person do?",
+  "move.un": "the other’s meaning becomes clearer",
+  "move.re": "something is put on the table that one can check",
+  "move.gr": "they accept something and say so",
+  "move.do": "the point is left lying",
+  "move.r1": "Ben wants to know which noise is meant before he answers.",
+  "move.r2": "One word can mean two things, and Dana lays both on the table.",
+  "move.r3": "He lets her spell it out.",
+  "move.r4": "How strong is the claim? That comes first.",
+  "move.r5": "Jo says it back and lets Ivo correct it.",
+  "move.r6": "Perhaps they agree on two of the three.",
+  "move.r7": "The answer decides whether there is a quarrel at all.",
+  "move.r8": "Before she judges she wants to hear what happened.",
+  "move.r9": "He brings something they both can check.",
+  "move.r10": "She says what she wants and why.",
+  "move.r11": "One case, but a case.",
+  "move.r12": "A number stands against the claim.",
+  "move.r13": "She shows what happened without it.",
+  "move.r14": "Two times that do not fit together, put as a question.",
+  "move.r15": "It bears on the very thing.",
+  "move.r16": "She answers with something that has happened.",
+  "move.r17": "Ben gives up a piece and goes on from there.",
+  "move.r18": "She takes the point and keeps the rest of her view.",
+  "move.r19": "He sees that his case was weak.",
+  "move.r20": "Something new, and she changes her mind a little.",
+  "move.r21": "She admits it, and she can even use it.",
+  "move.r22": "He was wrong and says so. It costs one sentence.",
+  "move.r23": "She draws the line anew.",
+  "move.r24": "She holds on to her hope, but smaller.",
+  "move.r25": "He speaks of Ana. The noise is still there.",
+  "move.r26": "A nice view, and the question lies there still.",
+  "move.r27": "Eva said nothing of the kind.",
+  "move.r28": "She names no way in which one could know it.",
+  "move.r29": "That may be a fair point, for another time. The question gets no answer.",
+  "move.r30": "He ends the talk where it begins to be of use.",
+  "move.r31": "She guesses at a motive and leaves the barking out.",
+  "move.r32": "It sounds brisk. A plan it is not.",
+  "quest.i1": "which question goes for the weak spot, and fairly?",
+  "quest.i1.why": "All hangs on “nobody comes”, and one can count that.",
+  "quest.i2": "which question goes for the weak spot, and fairly?",
+  "quest.i2.why": "The reason is the storm. So ask about the storm.",
+  "quest.i3": "which question goes for the weak spot, and fairly?",
+  "quest.i3.why": "Many illnesses pass by themselves.",
+  "quest.i4": "which question goes for the weak spot, and fairly?",
+  "quest.i4.why": "One such person is enough to break “whoever”.",
+  "quest.i5": "which question goes for the weak spot, and fairly?",
+  "quest.i5.why": "The comparison carries it. Does it fit?",
+  "quest.i6": "which question goes for the weak spot, and fairly?",
+  "quest.i6.why": "There may be more than the two ways.",
+  "quest.i7": "which question goes for the weak spot, and fairly?",
+  "quest.i7.why": "Between lunch and “nobody” there are many steps.",
+  "quest.i8": "which question goes for the weak spot, and fairly?",
+  "quest.i8.why": "Old can mean solid or worn. A check tells which.",
+  "quest.i9": "which question goes for the weak spot, and fairly?",
+  "quest.i9.why": "From some to all is a large step.",
+  "quest.i10": "which question goes for the weak spot, and fairly?",
+  "quest.i10.why": "The hidden rule is “what hangs there is art”.",
+  "quest.i11": "which question goes for the weak spot, and fairly?",
+  "quest.i11.why": "Fear can make one run as well.",
+  "quest.i12": "which question goes for the weak spot, and fairly?",
+  "quest.i12.why": "Some mushrooms are natural, too.",
+  "quest.i13": "which question goes for the weak spot, and fairly?",
+  "quest.i13.why": "After it does not mean because of it.",
+  "quest.i14": "which question goes for the weak spot, and fairly?",
+  "quest.i14.why": "One page of many is a small sample.",
+  "quest.i15": "which question goes for the weak spot, and fairly?",
+  "quest.i15.why": "The hard case tests the definition.",
+  "quest.i16": "which question goes for the weak spot, and fairly?",
+  "quest.i16.why": "Long use can have a reason. Let us hear it.",
+  "quest.i17": "which question goes for the weak spot, and fairly?",
+  "quest.i17.why": "Four of five may be four people.",
+  "quest.i18": "which question goes for the weak spot, and fairly?",
+  "quest.i18.why": "An expert counts in the field where they are one.",
+  "quest.i19": "which question goes for the weak spot, and fairly?",
+  "quest.i19.why": "“Always” breaks at one case.",
+  "quest.i20": "which question goes for the weak spot, and fairly?",
+  "quest.i20.why": "The step from “joke” to “nobody hurt” is the weak one.",
+  "quest.i21": "which question goes for the weak spot, and fairly?",
+  "quest.i21.why": "Snails, frost, too little light: dry is one of several.",
+  "quest.i22": "which question goes for the weak spot, and fairly?",
+  "quest.i22.why": "Between certain and anything goes there is a lot of room.",
+  "quest.i23": "which question goes for the weak spot, and fairly?",
+  "quest.i23.why": "The whole argument rests on that.",
+  "quest.i24": "which question goes for the weak spot, and fairly?",
+  "quest.i24.why": "A smile can be many things. Ask her.",
+  "quest.i25": "which question goes for the weak spot, and fairly?",
+  "quest.i25.why": "One equal thing does not make all equal.",
+  "quest.i26": "which question goes for the weak spot, and fairly?",
+  "quest.i26.why": "Fast on the road is not yet fast from door to door.",
+  "quest.i27": "which question goes for the weak spot, and fairly?",
+  "quest.i27.why": "The hurry is a premise, too. Is it so?",
+  "quest.i28": "which question goes for the weak spot, and fairly?",
+  "quest.i28.why": "Silence can have other reasons.",
+  "quest.i29": "which question goes for the weak spot, and fairly?",
+  "quest.i29.why": "If one says 4 and one says 6, it need not be 5.",
+  "quest.i30": "which question goes for the weak spot, and fairly?",
+  "quest.i30.why": "Nearly the same can hold or slip."
+ }
+}

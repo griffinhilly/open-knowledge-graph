@@ -1,0 +1,1211 @@
+{
+ "topic": "credit-scores-and-reports",
+ "learner": "self",
+ "understand": {
+  "two": "the report is the record; the score is a number worked out from it",
+  "many": "there are many scores, not one; most lie between 300 and 850; a higher one means that paying back is judged more likely (CFPB)",
+  "five": "one much used maker, FICO, names five parts: payment history 35%, amounts owed 30%, length of history 15%, new credit 10%, mix of credit 10%; the weights can differ from person to person",
+  "share": "used share: all balances on cards, shared by all limits; many experts advise less than 30% (CFPB)",
+  "not": "pay, savings, job, place and family do not count in it",
+  "use": "lenders use it for yes or no and for the rate; a small difference in the rate makes a large difference in dollars"
+ },
+ "can": {
+  "part": {
+   "claim": "recognize",
+   "does": "tells which part of a score an event belongs to"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "works out the used share, the way to a mark and the price of a higher rate"
+  },
+  "limits": {
+   "claim": "explain",
+   "does": "says what a score can and cannot tell"
+  },
+  "tell": {
+   "claim": "transfer",
+   "does": "explains a score and its limits to somebody"
+  }
+ },
+ "errors": {
+  "whichofthefive-as-p": {
+   "looks": "puts something else under \"payment history\"",
+   "suggests": "may have thought of any money matter",
+   "next": "was something paid on the due date, or not?"
+  },
+  "whichofthefive-as-o": {
+   "looks": "puts something else under \"amounts owed\"",
+   "suggests": "may have mixed up how much with how punctual",
+   "next": "is it a question of how much?"
+  },
+  "whichofthefive-as-l": {
+   "looks": "puts something else under \"length of history\"",
+   "suggests": "may have thought of the date of a payment",
+   "next": "is it about age in years?"
+  },
+  "whichofthefive-as-c": {
+   "looks": "puts something else under \"new credit\"",
+   "suggests": "may have taken something recent for new credit",
+   "next": "was credit asked for just now?"
+  },
+  "one-card-only": {
+   "looks": "looks at one card",
+   "suggests": "the first card stands in front",
+   "next": "add all balances and all limits first"
+  },
+  "free-share": {
+   "looks": "gives the part that is not used",
+   "suggests": "may have taken the other side",
+   "next": "which part is owed?"
+  },
+  "gives-the-mark": {
+   "looks": "gives the sum that may stay",
+   "suggests": "may have stopped one step early",
+   "next": "what is owed less this sum"
+  },
+  "share-of-the-debt": {
+   "looks": "takes the share of the debt, not of the limit",
+   "suggests": "may have taken the wrong whole",
+   "next": "percent of the limit"
+  },
+  "takes-one-rate": {
+   "looks": "works out one loan only",
+   "suggests": "may have stopped early",
+   "next": "now the other rate, and compare"
+  },
+  "gives-the-points": {
+   "looks": "gives the percents and not the dollars",
+   "suggests": "may have stopped early",
+   "next": "percent of what sum?"
+  },
+  "averages-the-shares": {
+   "looks": "takes the middle of the two percents",
+   "suggests": "that is right only if both limits are equal",
+   "next": "all balances shared by all limits"
+  },
+  "gives-the-free-limit": {
+   "looks": "gives what is left of the limit",
+   "suggests": "may have answered another question",
+   "next": "how much has to go?"
+  },
+  "adds-both": {
+   "looks": "adds the two costs",
+   "suggests": "may have lost the question",
+   "next": "how far apart are they?"
+  },
+  "pays-it-all": {
+   "looks": "pays the card down to zero",
+   "suggests": "that is allowed, but it is more than was asked",
+   "next": "how much may stay at this mark?"
+  },
+  "adds-the-shares": {
+   "looks": "adds the percents of the cards",
+   "suggests": "percents look as if they could be added",
+   "next": "all balances shared by all limits"
+  },
+  "score-knows-all": {
+   "looks": "thinks that the score knows pay, job or character",
+   "suggests": "it is used for large decisions",
+   "next": "which of the five parts would hold it?"
+  },
+  "report-is-score": {
+   "looks": "takes the report for the score",
+   "suggests": "the two names stand together",
+   "next": "one is a record, one is a number"
+  },
+  "one-true-score": {
+   "looks": "thinks that there is one true score",
+   "suggests": "a number looks final",
+   "next": "who worked it out, from which report, and when?"
+  },
+  "promise": {
+   "looks": "reads a promise into it",
+   "suggests": "high numbers sound safe",
+   "next": "does the lender decide by this number alone?"
+  },
+  "does-not-fit-the-scene": {
+   "looks": "picks something that sounds possible",
+   "suggests": "may have gone by what sounds right",
+   "next": "read the scene again: what follows from it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-of-the-five",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "whichofthefive",
+    "groups": {
+     "p": "payment history",
+     "o": "amounts owed",
+     "l": "length of history",
+     "c": "new credit"
+    },
+    "items": [
+     {
+      "t": "A car payment that came six weeks late",
+      "g": "p",
+      "e": {
+       "o": "whichofthefive-as-o",
+       "l": "whichofthefive-as-l",
+       "c": "whichofthefive-as-c"
+      }
+     },
+     {
+      "t": "Forty payments in a row, all on the due date",
+      "g": "p",
+      "e": {
+       "o": "whichofthefive-as-o",
+       "l": "whichofthefive-as-l",
+       "c": "whichofthefive-as-c"
+      }
+     },
+     {
+      "t": "A bill that was handed to a collector",
+      "g": "p",
+      "e": {
+       "o": "whichofthefive-as-o",
+       "l": "whichofthefive-as-l",
+       "c": "whichofthefive-as-c"
+      }
+     },
+     {
+      "t": "A loan that was never paid back",
+      "g": "p",
+      "e": {
+       "o": "whichofthefive-as-o",
+       "l": "whichofthefive-as-l",
+       "c": "whichofthefive-as-c"
+      }
+     },
+     {
+      "t": "The first missed payment in five years",
+      "g": "p",
+      "e": {
+       "o": "whichofthefive-as-o",
+       "l": "whichofthefive-as-l",
+       "c": "whichofthefive-as-c"
+      }
+     },
+     {
+      "t": "A bankruptcy",
+      "g": "p",
+      "e": {
+       "o": "whichofthefive-as-o",
+       "l": "whichofthefive-as-l",
+       "c": "whichofthefive-as-c"
+      }
+     },
+     {
+      "t": "Paid each month by the 10th, as agreed",
+      "g": "p",
+      "e": {
+       "o": "whichofthefive-as-o",
+       "l": "whichofthefive-as-l",
+       "c": "whichofthefive-as-c"
+      }
+     },
+     {
+      "t": "Two late marks from last spring",
+      "g": "p",
+      "e": {
+       "o": "whichofthefive-as-o",
+       "l": "whichofthefive-as-l",
+       "c": "whichofthefive-as-c"
+      }
+     },
+     {
+      "t": "900 dollars on a card with a limit of 1,000",
+      "g": "o",
+      "e": {
+       "p": "whichofthefive-as-p",
+       "l": "whichofthefive-as-l",
+       "c": "whichofthefive-as-c"
+      }
+     },
+     {
+      "t": "All cards at zero this month",
+      "g": "o",
+      "e": {
+       "p": "whichofthefive-as-p",
+       "l": "whichofthefive-as-l",
+       "c": "whichofthefive-as-c"
+      }
+     },
+     {
+      "t": "Balances that take up 12% of all limits",
+      "g": "o",
+      "e": {
+       "p": "whichofthefive-as-p",
+       "l": "whichofthefive-as-l",
+       "c": "whichofthefive-as-c"
+      }
+     },
+     {
+      "t": "A card that is filled to its limit",
+      "g": "o",
+      "e": {
+       "p": "whichofthefive-as-p",
+       "l": "whichofthefive-as-l",
+       "c": "whichofthefive-as-c"
+      }
+     },
+     {
+      "t": "The balance falls from 700 to 100",
+      "g": "o",
+      "e": {
+       "p": "whichofthefive-as-p",
+       "l": "whichofthefive-as-l",
+       "c": "whichofthefive-as-c"
+      }
+     },
+     {
+      "t": "One card is closed, and the rest look fuller",
+      "g": "o",
+      "e": {
+       "p": "whichofthefive-as-p",
+       "l": "whichofthefive-as-l",
+       "c": "whichofthefive-as-c"
+      }
+     },
+     {
+      "t": "How much of a car loan is still open",
+      "g": "o",
+      "e": {
+       "p": "whichofthefive-as-p",
+       "l": "whichofthefive-as-l",
+       "c": "whichofthefive-as-c"
+      }
+     },
+     {
+      "t": "A limit is raised, while the balance stays",
+      "g": "o",
+      "e": {
+       "p": "whichofthefive-as-p",
+       "l": "whichofthefive-as-l",
+       "c": "whichofthefive-as-c"
+      }
+     },
+     {
+      "t": "The oldest card is from 2009",
+      "g": "l",
+      "e": {
+       "p": "whichofthefive-as-p",
+       "o": "whichofthefive-as-o",
+       "c": "whichofthefive-as-c"
+      }
+     },
+     {
+      "t": "The oldest account is only ten months old",
+      "g": "l",
+      "e": {
+       "p": "whichofthefive-as-p",
+       "o": "whichofthefive-as-o",
+       "c": "whichofthefive-as-c"
+      }
+     },
+     {
+      "t": "On average the accounts are eleven years old",
+      "g": "l",
+      "e": {
+       "p": "whichofthefive-as-p",
+       "o": "whichofthefive-as-o",
+       "c": "whichofthefive-as-c"
+      }
+     },
+     {
+      "t": "A person who began with credit last June",
+      "g": "l",
+      "e": {
+       "p": "whichofthefive-as-p",
+       "o": "whichofthefive-as-o",
+       "c": "whichofthefive-as-c"
+      }
+     },
+     {
+      "t": "A card kept since college, 30 years ago",
+      "g": "l",
+      "e": {
+       "p": "whichofthefive-as-p",
+       "o": "whichofthefive-as-o",
+       "c": "whichofthefive-as-c"
+      }
+     },
+     {
+      "t": "The youngest account is six years old",
+      "g": "l",
+      "e": {
+       "p": "whichofthefive-as-p",
+       "o": "whichofthefive-as-o",
+       "c": "whichofthefive-as-c"
+      }
+     },
+     {
+      "t": "How many years the first loan goes back",
+      "g": "l",
+      "e": {
+       "p": "whichofthefive-as-p",
+       "o": "whichofthefive-as-o",
+       "c": "whichofthefive-as-c"
+      }
+     },
+     {
+      "t": "Average age of the accounts: four months",
+      "g": "l",
+      "e": {
+       "p": "whichofthefive-as-p",
+       "o": "whichofthefive-as-o",
+       "c": "whichofthefive-as-c"
+      }
+     },
+     {
+      "t": "Four requests for cards in one month",
+      "g": "c",
+      "e": {
+       "p": "whichofthefive-as-p",
+       "o": "whichofthefive-as-o",
+       "l": "whichofthefive-as-l"
+      }
+     },
+     {
+      "t": "A lender looks after a request for a loan",
+      "g": "c",
+      "e": {
+       "p": "whichofthefive-as-p",
+       "o": "whichofthefive-as-o",
+       "l": "whichofthefive-as-l"
+      }
+     },
+     {
+      "t": "Two accounts opened this week",
+      "g": "c",
+      "e": {
+       "p": "whichofthefive-as-p",
+       "o": "whichofthefive-as-o",
+       "l": "whichofthefive-as-l"
+      }
+     },
+     {
+      "t": "A store card asked for at the counter today",
+      "g": "c",
+      "e": {
+       "p": "whichofthefive-as-p",
+       "o": "whichofthefive-as-o",
+       "l": "whichofthefive-as-l"
+      }
+     },
+     {
+      "t": "A request for a car loan last Tuesday",
+      "g": "c",
+      "e": {
+       "p": "whichofthefive-as-p",
+       "o": "whichofthefive-as-o",
+       "l": "whichofthefive-as-l"
+      }
+     },
+     {
+      "t": "Three new cards since May",
+      "g": "c",
+      "e": {
+       "p": "whichofthefive-as-p",
+       "o": "whichofthefive-as-o",
+       "l": "whichofthefive-as-l"
+      }
+     },
+     {
+      "t": "A bank looks because somebody wants a card",
+      "g": "c",
+      "e": {
+       "p": "whichofthefive-as-p",
+       "o": "whichofthefive-as-o",
+       "l": "whichofthefive-as-l"
+      }
+     },
+     {
+      "t": "A phone bought in parts, opened yesterday, with a lender's look",
+      "g": "c",
+      "e": {
+       "p": "whichofthefive-as-p",
+       "o": "whichofthefive-as-o",
+       "l": "whichofthefive-as-l"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-the-number-costs",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatthenumberc",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Card A: $800 of $2,000 used. Card B: $1,100 of $3,000 used.",
+      "a": "38%",
+      "no": {
+       "40%": "one-card-only",
+       "62%": "free-share"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Limit $2,700, balance $870. Tia wants to come down to 10%.",
+      "a": "$600",
+      "no": {
+       "$270": "gives-the-mark",
+       "$783": "share-of-the-debt"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Two people each borrow $2,000 for one year. One gets 5%, one 11%.",
+      "a": "$120",
+      "no": {
+       "$100": "takes-one-rate",
+       "$6": "gives-the-points"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Ana has two cards: limits $500 and $2,000, balances $50 and $800.",
+      "a": "34%",
+      "no": {
+       "66%": "free-share",
+       "25%": "averages-the-shares"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A card with a limit of $2,500 holds $2,050. The mark is 20% of the limit.",
+      "a": "$1,550",
+      "no": {
+       "$500": "gives-the-mark",
+       "$450": "gives-the-free-limit"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "With the better score Uma would pay 7% a year, with the lower one 13%. The loan: $12,500.",
+      "a": "$750",
+      "no": {
+       "$875": "takes-one-rate",
+       "$2,500": "adds-both"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Balances $400 and $1,400, limits $500 and $1,500.",
+      "a": "90%",
+      "no": {
+       "80%": "one-card-only",
+       "10%": "free-share"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Zoe owes $2,320 on a card with a limit of $3,200.",
+      "a": "$2,000",
+      "no": {
+       "$2,088": "share-of-the-debt",
+       "$2,320": "pays-it-all"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "$6,500 for a year: 14% or 7%.",
+      "a": "$455",
+      "no": {
+       "$910": "takes-one-rate",
+       "$7": "gives-the-points"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Card A: $850 of $1,000 used. Card B: $150 of $1,000 used.",
+      "a": "50%",
+      "no": {
+       "85%": "one-card-only",
+       "15%": "one-card-only"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Limit $2,300, balance $1,560. Chloe wants to come down to 20%.",
+      "a": "$1,100",
+      "no": {
+       "$460": "gives-the-mark",
+       "$740": "gives-the-free-limit"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Two people each borrow $2,500 for one year. One gets 5%, one 8%.",
+      "a": "$75",
+      "no": {
+       "$125": "takes-one-rate",
+       "$200": "takes-one-rate"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Ivo has two cards: limits $500 and $2,000, balances $50 and $1,550.",
+      "a": "64%",
+      "no": {
+       "10%": "one-card-only",
+       "36%": "free-share"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A card with a limit of $2,200 holds $1,660. The mark is 30% of the limit.",
+      "a": "$1,000",
+      "no": {
+       "$1,162": "share-of-the-debt",
+       "$1,660": "pays-it-all"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "With the better score Emre would pay 5% a year, with the lower one 12%. The loan: $13,000.",
+      "a": "$910",
+      "no": {
+       "$2,210": "adds-both",
+       "$7": "gives-the-points"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Balances $200 and $400, limits $1,000 and $1,000.",
+      "a": "30%",
+      "no": {
+       "40%": "one-card-only",
+       "60%": "adds-the-shares"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Ana owes $2,730 on a card with a limit of $2,800.",
+      "a": "$2,450",
+      "no": {
+       "$2,457": "share-of-the-debt",
+       "$70": "gives-the-free-limit"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "$6,500 for a year: 12% or 5%.",
+      "a": "$455",
+      "no": {
+       "$325": "takes-one-rate",
+       "$7": "gives-the-points"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Card A: $800 of $1,000 used. Card B: $3,800 of $4,000 used.",
+      "a": "92%",
+      "no": {
+       "80%": "one-card-only",
+       "8%": "free-share"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Limit $1,500, balance $1,000. Tia wants to come down to 30%.",
+      "a": "$550",
+      "no": {
+       "$700": "share-of-the-debt",
+       "$1,000": "pays-it-all"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two people each borrow $2,500 for one year. One gets 6%, one 13%.",
+      "a": "$175",
+      "no": {
+       "$325": "takes-one-rate",
+       "$7": "gives-the-points"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Zoe has two cards: limits $1,000 and $4,000, balances $750 and $300.",
+      "a": "21%",
+      "no": {
+       "75%": "one-card-only",
+       "79%": "free-share"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A card with a limit of $1,400 holds $1,330. The mark is 20% of the limit.",
+      "a": "$1,050",
+      "no": {
+       "$1,064": "share-of-the-debt",
+       "$70": "gives-the-free-limit"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "With the better score Farah would pay 4% a year, with the lower one 10%. The loan: $3,500.",
+      "a": "$210",
+      "no": {
+       "$140": "takes-one-rate",
+       "$6": "gives-the-points"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Balances $150 and $2,250, limits $1,000 and $3,000.",
+      "a": "60%",
+      "no": {
+       "75%": "one-card-only",
+       "45%": "averages-the-shares"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Ivo owes $2,610 on a card with a limit of $2,700.",
+      "a": "$1,800",
+      "no": {
+       "$810": "gives-the-mark",
+       "$90": "gives-the-free-limit"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "$11,000 for a year: 8% or 6%.",
+      "a": "$220",
+      "no": {
+       "$880": "takes-one-rate",
+       "$1,540": "adds-both"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Card A: $600 of $1,500 used. Card B: $900 of $1,000 used.",
+      "a": "60%",
+      "no": {
+       "90%": "one-card-only",
+       "65%": "averages-the-shares"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Limit $1,400, balance $1,030. Goran wants to come down to 20%.",
+      "a": "$750",
+      "no": {
+       "$280": "gives-the-mark",
+       "$1,030": "pays-it-all"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Two people each borrow $3,500 for one year. One gets 4%, one 10%.",
+      "a": "$210",
+      "no": {
+       "$140": "takes-one-rate",
+       "$6": "gives-the-points"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Wen has two cards: limits $1,000 and $1,000, balances $700 and $600.",
+      "a": "65%",
+      "no": {
+       "70%": "one-card-only",
+       "60%": "one-card-only"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "A card with a limit of $1,000 holds $750. The mark is 10% of the limit.",
+      "a": "$650",
+      "no": {
+       "$100": "gives-the-mark",
+       "$250": "gives-the-free-limit"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "With the better score Kira would pay 5% a year, with the lower one 7%. The loan: $14,000.",
+      "a": "$280",
+      "no": {
+       "$700": "takes-one-rate",
+       "$1,680": "adds-both"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Balances $250 and $1,650, limits $500 and $2,000.",
+      "a": "76%",
+      "no": {
+       "50%": "one-card-only",
+       "24%": "free-share"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Uma owes $900 on a card with a limit of $1,500.",
+      "a": "$600",
+      "no": {
+       "$720": "share-of-the-debt",
+       "$900": "pays-it-all"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "$7,500 for a year: 11% or 7%.",
+      "a": "$300",
+      "no": {
+       "$825": "takes-one-rate",
+       "$4": "gives-the-points"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-can-the-number-tell",
+   "can": "limits",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatcanthenumb",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“My report says 712.” The page he holds lists accounts and payments and shows no number.",
+      "a": "the report and the score",
+      "no": {
+       "the report and a bill": "score-knows-all",
+       "nothing, each report has one number": "report-is-score"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "One page shows Uma 698, another 721, on the same day.",
+      "a": "They use different ways to work it out.",
+      "no": {
+       "One of the two pages must be showing a false one.": "one-true-score",
+       "Her pay went up at noon.": "score-knows-all"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Goran gets a raise of 5,000.",
+      "a": "nothing",
+      "no": {
+       "It lifts it by some points.": "score-knows-all",
+       "It takes a request off it.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Two people have 760. One is a millionaire, one cleans buses.",
+      "a": "They have paid back on time.",
+      "no": {
+       "They own about the same.": "score-knows-all",
+       "They will get each loan they ask for.": "promise"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A lender says no to Ana, though her score is high.",
+      "a": "Lenders also look at pay and debts.",
+      "no": {
+       "A high score is a promise that was broken.": "promise",
+       "Her score must be a mistake.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A page says: “750 is good, 749 is bad.”",
+      "a": "One point changes hardly anything.",
+      "no": {
+       "The mark is really 700 for all.": "one-true-score",
+       "Below 750 no one gets a loan.": "promise"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Payment history weighs most in the FICO score.",
+      "a": "Paying so far says most about paying later.",
+      "no": {
+       "Lenders like people who obey.": "does-not-fit-the-scene",
+       "It is the part that is easiest to look up at a bank.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Emre never borrows. He has no score.",
+      "a": "There is too little to work it out.",
+      "no": {
+       "His score is zero.": "does-not-fit-the-scene",
+       "He does not pay his bills on time.": "score-knows-all"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The same loan costs Ben 9% and Kira 6%.",
+      "a": "about 300 dollars",
+      "no": {
+       "about 3 dollars": "does-not-fit-the-scene",
+       "about 3,000 dollars": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Tia pays her card down from 900 to 100. Next month her score is up.",
+      "a": "The share is worked out anew each time.",
+      "no": {
+       "The bank gives a prize for it.": "does-not-fit-the-scene",
+       "Her old late payments were deleted that day.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A false account stands in Oren's report.",
+      "a": "It can pull it down until it is out.",
+      "no": {
+       "Nothing, scores check what is true.": "does-not-fit-the-scene",
+       "It stands in the report and is never counted.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“People with low scores are careless.”",
+      "a": "illness, lost jobs and mistakes in the record",
+      "no": {
+       "the color of the card": "does-not-fit-the-scene",
+       "nothing, for that is what the number measures": "score-knows-all"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Wen has one card. Limit 400, and 200 are used. He pays it all each month.",
+      "a": "The balance is reported before he pays.",
+      "no": {
+       "Paid cards are counted twice.": "does-not-fit-the-scene",
+       "The score knows that he is short of money.": "score-knows-all"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Hana closes a card with a limit of 3,000. She owes 1,000 on another with 2,000.",
+      "a": "20%, then 50%",
+      "no": {
+       "50%, then 20%": "does-not-fit-the-scene",
+       "20% both times": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A score is worked out for a car loan, another one for a card.",
+      "a": "No, each is made for its own purpose.",
+      "no": {
+       "Yes, each person has exactly one score.": "one-true-score",
+       "Yes, if the pay is the same.": "score-knows-all"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "FICO says: 35, 30, 15, 10 and 10 percent.",
+      "a": "100 percent",
+      "no": {
+       "850 points": "does-not-fit-the-scene",
+       "90 percent": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A page of a bank says: “With 800 you will always get the lowest rate.”",
+      "a": "always",
+      "no": {
+       "lowest": "does-not-fit-the-scene",
+       "bank": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A landlord asks for a look at the credit record of a renter.",
+      "a": "how loans were paid back",
+      "no": {
+       "how quiet the renter is": "score-knows-all",
+       "how much the renter earns": "score-knows-all"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Leo asks for four cards in May. In June his score is a little lower.",
+      "a": "new credit",
+      "no": {
+       "length of history, by ten years": "does-not-fit-the-scene",
+       "his pay": "score-knows-all"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Two reports for one person differ: one lacks a car loan.",
+      "a": "They can differ, too.",
+      "no": {
+       "They must be the same.": "one-true-score",
+       "Both are worth nothing.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“A score of 640 out of 850, so 75% of me is good.”",
+      "a": "The scale starts at 300 and rates no person.",
+      "no": {
+       "640 is 85% of 850.": "does-not-fit-the-scene",
+       "Nothing, it works like a grade at school.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Priya's oldest account is two years old. Her score will not reach the top this year.",
+      "a": "Length takes time.",
+      "no": {
+       "She is too young for the law.": "does-not-fit-the-scene",
+       "The top is only for the rich.": "score-knows-all"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "An ad says: “Free score!” and asks for a card number.",
+      "a": "leave it, and use a known free way",
+      "no": {
+       "type the number, since it is free": "does-not-fit-the-scene",
+       "type the number of a friend": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Jamal's score fell by four points in a week. Nothing went wrong.",
+      "a": "do nothing and look again later",
+      "no": {
+       "close all cards": "does-not-fit-the-scene",
+       "pay a company to win the four back": "does-not-fit-the-scene"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "explain-the-number",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper and pencil",
+   "setup": "an invented adult says: {p}",
+   "ask": "draw two boxes: the record, the number; join them with an arrow | write five events of an invented life beside the record | write under the number which part each event belongs to | answer the sentence above in at most five sentences | mark one thing that the number cannot know | the next question comes: {e} | answer it in two sentences",
+   "watch": [
+    {
+     "see": "your arrow goes from the number to the record",
+     "means": "the number is made from the record",
+     "next": "turn it around"
+    },
+    {
+     "see": "pay or savings stand in the record",
+     "means": "they are not in it",
+     "next": "put them outside both boxes"
+    },
+    {
+     "see": "you promised a yes or a certain rate",
+     "means": "each lender decides for itself",
+     "next": "write “may” and say what else they look at"
+    },
+    {
+     "see": "your answer sounds like a mark for a person",
+     "means": "it is a guess about paying back",
+     "next": "say what the number does not know"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "“I earn a lot, so my score must be high.”",
+      "e": "“Then what does count?”"
+     },
+     {
+      "p": "“They told me 690 here and 715 there. Who is lying?”",
+      "e": "“Which one will the bank use?”"
+     },
+     {
+      "p": "“My score is low, I am ashamed.”",
+      "e": "“There is a late payment in it that is not mine. What now?”"
+     },
+     {
+      "p": "“I never owed anybody a cent. Why do I have no score?”",
+      "e": "“Should I borrow just for that?”"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "the sections of the report, how long marks stay": "credit-reports-contents-and-history",
+  "habits and first steps": "building-and-maintaining-credit",
+  "interest for one month": "revolving-vs-installment-credit",
+  "how to reach a certain number": "no promise can be made"
+ },
+ "sources": [
+  "https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-score-en-315/",
+  "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-and-keep-a-good-credit-score-en-318/",
+  "https://www.myfico.com/credit-education/whats-in-your-credit-score",
+  "https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-inquiry-en-1317/"
+ ],
+ "lines": {
+  "whichofthefive": "one maker of scores, FICO, names five parts; under which would this fall?",
+  "whichofthefive.p": "it is about paying on time or late",
+  "whichofthefive.o": "it is about how much is owed, or how full the limits are",
+  "whichofthefive.l": "it is about how old the accounts are",
+  "whichofthefive.c": "it is about requests and accounts of the last months",
+  "whatthenumberc.i1": "What share of all limits is in use?",
+  "whatthenumberc.i1.why": "800 plus 1,100 is 1,900; 2,000 plus 3,000 is 5,000; 1,900 is 38% of 5,000",
+  "whatthenumberc.i2": "How much has to be paid back?",
+  "whatthenumberc.i2.why": "10% of 2,700 is 270; 870 less 270 is 600",
+  "whatthenumberc.i3": "How much more does the higher rate cost in that year?",
+  "whatthenumberc.i3.why": "5% of 2,000 is 100; 11% of 2,000 is 220; 220 less 100 is 120",
+  "whatthenumberc.i4": "How many percent of both limits together are used?",
+  "whatthenumberc.i4.why": "50 plus 800 is 850; 500 plus 2,000 is 2,500; 850 is 34% of 2,500",
+  "whatthenumberc.i5": "By how much must the balance fall?",
+  "whatthenumberc.i5.why": "20% of 2,500 is 500; 2,050 less 500 is 1,550",
+  "whatthenumberc.i6": "What does the difference cost in the first year?",
+  "whatthenumberc.i6.why": "7% of 12,500 is 875; 13% of 12,500 is 1,625; 1,625 less 875 is 750",
+  "whatthenumberc.i7": "How full are the two cards together?",
+  "whatthenumberc.i7.why": "400 plus 1,400 is 1,800; 500 plus 1,500 is 2,000; 1,800 is 90% of 2,000",
+  "whatthenumberc.i8": "What payment brings it down to 10% of the limit?",
+  "whatthenumberc.i8.why": "10% of 3,200 is 320; 2,320 less 320 is 2,000",
+  "whatthenumberc.i9": "How many dollars lie between the two?",
+  "whatthenumberc.i9.why": "7% of 6,500 is 455; 14% of 6,500 is 910; 910 less 455 is 455",
+  "whatthenumberc.i10": "What share of all limits is in use?",
+  "whatthenumberc.i10.why": "850 plus 150 is 1,000; 1,000 plus 1,000 is 2,000; 1,000 is 50% of 2,000",
+  "whatthenumberc.i11": "How much has to be paid back?",
+  "whatthenumberc.i11.why": "20% of 2,300 is 460; 1,560 less 460 is 1,100",
+  "whatthenumberc.i12": "How much more does the higher rate cost in that year?",
+  "whatthenumberc.i12.why": "5% of 2,500 is 125; 8% of 2,500 is 200; 200 less 125 is 75",
+  "whatthenumberc.i13": "How many percent of both limits together are used?",
+  "whatthenumberc.i13.why": "50 plus 1,550 is 1,600; 500 plus 2,000 is 2,500; 1,600 is 64% of 2,500",
+  "whatthenumberc.i14": "By how much must the balance fall?",
+  "whatthenumberc.i14.why": "30% of 2,200 is 660; 1,660 less 660 is 1,000",
+  "whatthenumberc.i15": "What does the difference cost in the first year?",
+  "whatthenumberc.i15.why": "5% of 13,000 is 650; 12% of 13,000 is 1,560; 1,560 less 650 is 910",
+  "whatthenumberc.i16": "How full are the two cards together?",
+  "whatthenumberc.i16.why": "200 plus 400 is 600; 1,000 plus 1,000 is 2,000; 600 is 30% of 2,000",
+  "whatthenumberc.i17": "What payment brings it down to 10% of the limit?",
+  "whatthenumberc.i17.why": "10% of 2,800 is 280; 2,730 less 280 is 2,450",
+  "whatthenumberc.i18": "How many dollars lie between the two?",
+  "whatthenumberc.i18.why": "5% of 6,500 is 325; 12% of 6,500 is 780; 780 less 325 is 455",
+  "whatthenumberc.i19": "What share of all limits is in use?",
+  "whatthenumberc.i19.why": "800 plus 3,800 is 4,600; 1,000 plus 4,000 is 5,000; 4,600 is 92% of 5,000",
+  "whatthenumberc.i20": "How much has to be paid back?",
+  "whatthenumberc.i20.why": "30% of 1,500 is 450; 1,000 less 450 is 550",
+  "whatthenumberc.i21": "How much more does the higher rate cost in that year?",
+  "whatthenumberc.i21.why": "6% of 2,500 is 150; 13% of 2,500 is 325; 325 less 150 is 175",
+  "whatthenumberc.i22": "How many percent of both limits together are used?",
+  "whatthenumberc.i22.why": "750 plus 300 is 1,050; 1,000 plus 4,000 is 5,000; 1,050 is 21% of 5,000",
+  "whatthenumberc.i23": "By how much must the balance fall?",
+  "whatthenumberc.i23.why": "20% of 1,400 is 280; 1,330 less 280 is 1,050",
+  "whatthenumberc.i24": "What does the difference cost in the first year?",
+  "whatthenumberc.i24.why": "4% of 3,500 is 140; 10% of 3,500 is 350; 350 less 140 is 210",
+  "whatthenumberc.i25": "How full are the two cards together?",
+  "whatthenumberc.i25.why": "150 plus 2,250 is 2,400; 1,000 plus 3,000 is 4,000; 2,400 is 60% of 4,000",
+  "whatthenumberc.i26": "What payment brings it down to 30% of the limit?",
+  "whatthenumberc.i26.why": "30% of 2,700 is 810; 2,610 less 810 is 1,800",
+  "whatthenumberc.i27": "How many dollars lie between the two?",
+  "whatthenumberc.i27.why": "6% of 11,000 is 660; 8% of 11,000 is 880; 880 less 660 is 220",
+  "whatthenumberc.i28": "What share of all limits is in use?",
+  "whatthenumberc.i28.why": "600 plus 900 is 1,500; 1,500 plus 1,000 is 2,500; 1,500 is 60% of 2,500",
+  "whatthenumberc.i29": "How much has to be paid back?",
+  "whatthenumberc.i29.why": "20% of 1,400 is 280; 1,030 less 280 is 750",
+  "whatthenumberc.i30": "How much more does the higher rate cost in that year?",
+  "whatthenumberc.i30.why": "4% of 3,500 is 140; 10% of 3,500 is 350; 350 less 140 is 210",
+  "whatthenumberc.i31": "How many percent of both limits together are used?",
+  "whatthenumberc.i31.why": "700 plus 600 is 1,300; 1,000 plus 1,000 is 2,000; 1,300 is 65% of 2,000",
+  "whatthenumberc.i32": "By how much must the balance fall?",
+  "whatthenumberc.i32.why": "10% of 1,000 is 100; 750 less 100 is 650",
+  "whatthenumberc.i33": "What does the difference cost in the first year?",
+  "whatthenumberc.i33.why": "5% of 14,000 is 700; 7% of 14,000 is 980; 980 less 700 is 280",
+  "whatthenumberc.i34": "How full are the two cards together?",
+  "whatthenumberc.i34.why": "250 plus 1,650 is 1,900; 500 plus 2,000 is 2,500; 1,900 is 76% of 2,500",
+  "whatthenumberc.i35": "What payment brings it down to 20% of the limit?",
+  "whatthenumberc.i35.why": "20% of 1,500 is 300; 900 less 300 is 600",
+  "whatthenumberc.i36": "How many dollars lie between the two?",
+  "whatthenumberc.i36.why": "7% of 7,500 is 525; 11% of 7,500 is 825; 825 less 525 is 300",
+  "whatcanthenumb.i1": "What did he mix up?",
+  "whatcanthenumb.i1.why": "the score is worked out from the report and seldom stands in it",
+  "whatcanthenumb.i2": "What is the likely reason?",
+  "whatcanthenumb.i2.why": "there are many scores, not one",
+  "whatcanthenumb.i3": "What does the raise itself do to his score?",
+  "whatcanthenumb.i3.why": "pay is not in the report",
+  "whatcanthenumb.i4": "What do both have in common?",
+  "whatcanthenumb.i4.why": "the score judges paying back, not wealth",
+  "whatcanthenumb.i5": "How can that be?",
+  "whatcanthenumb.i5.why": "the number is one part of the decision",
+  "whatcanthenumb.i6": "What is wrong?",
+  "whatcanthenumb.i6.why": "each lender draws its own lines",
+  "whatcanthenumb.i7": "Why might that be?",
+  "whatcanthenumb.i7.why": "the score is a guess about paying back",
+  "whatcanthenumb.i8": "What does it mean?",
+  "whatcanthenumb.i8.why": "without accounts there is nothing to count",
+  "whatcanthenumb.i9": "What does the difference of 3% mean on 10,000 dollars for a year?",
+  "whatcanthenumb.i9.why": "3% of 10,000 is 300",
+  "whatcanthenumb.i10": "Why so fast?",
+  "whatcanthenumb.i10.why": "the used share looks at today; late payments look back for years",
+  "whatcanthenumb.i11": "What does it do to the score?",
+  "whatcanthenumb.i11.why": "the number is only as right as the record behind it",
+  "whatcanthenumb.i12": "What is missing here?",
+  "whatcanthenumb.i12.why": "the score sees a late payment and never the reason",
+  "whatcanthenumb.i13": "Why can the share still look high?",
+  "whatcanthenumb.i13.why": "the bank often reports the balance on the day of the bill",
+  "whatcanthenumb.i14": "What was the share, and what is it now?",
+  "whatcanthenumb.i14.why": "1,000 of 5,000 is one fifth; 1,000 of 2,000 is one half",
+  "whatcanthenumb.i15": "Must they be equal?",
+  "whatcanthenumb.i15.why": "makers weigh the same record in different ways",
+  "whatcanthenumb.i16": "What do the five add up to?",
+  "whatcanthenumb.i16.why": "35 plus 30 is 65; 65 plus 15 is 80; 80 plus 20 is 100",
+  "whatcanthenumb.i17": "Which word is too strong?",
+  "whatcanthenumb.i17.why": "rates also depend on the loan, the time and the lender",
+  "whatcanthenumb.i18": "What can he learn?",
+  "whatcanthenumb.i18.why": "pay and habits at home are not in it",
+  "whatcanthenumb.i19": "Which part moved first?",
+  "whatcanthenumb.i19.why": "requests count as new credit",
+  "whatcanthenumb.i20": "What follows for the scores?",
+  "whatcanthenumb.i20.why": "each score is worked out from one record",
+  "whatcanthenumb.i21": "What is wrong with this sum?",
+  "whatcanthenumb.i21.why": "it is no test with points; it ranks how likely paying back is",
+  "whatcanthenumb.i22": "Why?",
+  "whatcanthenumb.i22.why": "nobody can hurry the age of an account",
+  "whatcanthenumb.i23": "What is a careful step?",
+  "whatcanthenumb.i23.why": "a free score needs no card number; often a paid plan hides behind it",
+  "whatcanthenumb.i24": "What is sensible?",
+  "whatcanthenumb.i24.why": "small moves are normal, since balances change"
+ }
+}

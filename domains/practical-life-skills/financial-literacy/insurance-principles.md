@@ -25,43 +25,81 @@ status: validated
 # Insurance Principles and Types
 
 ## Core Idea
-Insurance transfers the financial risk of low-probability, high-cost events to a pool of policyholders in exchange for a regular premium. Key types relevant to personal finance include health, auto, homeowners/renters, life, and disability insurance. The premium-deductible tradeoff is central: higher deductibles lower premiums but require more liquid reserves to cover. Insurance is most valuable for catastrophic, unrecoverable losses; it is often poor value for small, predictable expenses that are better self-insured through an emergency fund.
+Insurance means that many people pay a little, so that the few who are hit get help. The price is called the premium. It follows how likely and how large a loss is, plus the work of the company. It is worth most for rare, large losses that one person could not carry. For small losses it often costs more than it gives.
 
 ## How It's Best Learned
-Compare two insurance quotes for the same coverage at different deductible levels. Calculate the break-even point: how many years of premium savings equal the deductible difference? This reveals whether a higher-deductible plan actually saves money.
+1. Put 20 slips in a bowl, one of them with a cross. They are 20 houses, and one burns.
+2. The loss is 100 beans.
+3. Let the one who is hit pay alone, and write what that means.
+4. Now all pay in. How many beans must each one give?
+5. Add one bean each for the work.
+6. Play five years and write what is in the pool.
+7. Try a premium that is too low.
+
+If you are stuck, ask: “How many are hit, what does it cost, how many pay in?”
 
 ## Common Misconceptions
-- More insurance is always better; over-insuring small risks (like extended warranties on cheap electronics) is a poor use of money.
-- Life insurance is primarily an investment vehicle; whole-life and variable-life products carry high fees — term life plus separate investing typically outperforms.
+- “It was wasted if nothing happened.” You were protected all the time.
+- “Insurance pays everything.” There is a deductible and a limit.
+- “More is always better.” Small losses can be paid out of savings.
+- “The money comes from the company.” It comes from all who pay in.
+- “A higher price is a judgment about a person.” It follows the risk.
+- “The lowest premium is the best.” The deductible may be more than you have.
 
 ## Questions
 
 ```yaml
-- question: "You are choosing between two auto insurance plans with identical coverage. Plan A has a $500 deductible and costs $1,200/year. Plan B has a $2,000 deductible and costs $800/year. What is the break-even point — how many years of Plan B savings does it take to offset the higher deductible if you make one claim?"
+- question: "Plan A: deductible 500 dollars, 1,200 dollars a year. Plan B: deductible 1,100 dollars, 1,000 dollars a year. After how many years without a loss has B saved the difference in the deductible?"
   type: multiple-choice
-  options: ["1.5 years", "3.75 years", "4 years", "You always come out ahead with the lower deductible"]
+  options:
+    - "1 year"
+    - "3 years"
+    - "5.5 years"
+    - "6 years"
   answer: 1
-  explanation: "Plan B saves $400/year in premiums but exposes you to $1,500 more deductible ($2,000 - $500). Break-even = $1,500 ÷ $400 = 3.75 years. If you go more than 3.75 years without a claim, Plan B saves money overall. This calculation reveals that the 'safer' lower-deductible plan is often more expensive for people who rarely file claims."
+  explanation: "1,100 less 500 is 600. 1,200 less 1,000 is 200. 600 shared by 200 is 3. 5.5 takes the whole deductible of B."
 
-- question: "You should buy insurance for every possible risk in your life to ensure you are fully financially protected."
+- question: "It is best to insure every small thing."
   type: true-false
   answer: false
-  explanation: "Insurance is most valuable for catastrophic, low-probability losses you cannot self-fund — a house fire, a serious illness, a major car accident. For small, predictable expenses, paying out of pocket (self-insuring) is typically cheaper because insurance premiums must cover administrative costs and profit on top of the expected payout. Insuring every small risk is an inefficient use of money."
+  explanation: "Small losses can mostly be paid out of savings. Each premium also pays for the work of the company."
 
-- question: "Explain why insurance is most valuable for catastrophic risks but often poor value for small, predictable expenses."
+- question: "100 people insure their boats. Each year one boat is lost, worth 5,000 dollars. How much must each pay at least, and why will the real price be higher?"
   type: short-answer
-  answer: "Insurance pools risk across many people; the insurer charges premiums that cover expected payouts plus operating costs and profit. For small, predictable expenses, you pay more in premiums than the expected loss, making it cheaper to pay out of pocket. Catastrophic losses, however, are unaffordable without pooling — that's where insurance provides irreplaceable value."
-  explanation: "An extended warranty on a $50 appliance is almost always poor value: you're paying an insurer's overhead and profit margin for a small, predictable risk. But health insurance or homeowners insurance covers events that could cost tens of thousands of dollars — losses that would be financially devastating without pooling. The emergency fund concept from personal budgeting covers the 'self-insure small risks' side of this equation."
+  answer: "50 dollars. The company also has to pay for its work, keep a reserve, and mostly wants a profit."
+  explanation: "5,000 shared by 100 is 50."
 ```
 
 ## Explainer
 
-Insurance exists because some financial risks are too large and unpredictable to handle alone. A house fire, a serious injury, or a major illness can cost hundreds of thousands of dollars — more than almost anyone has saved. Insurance solves this by pooling risk: thousands of policyholders each pay a small premium, and when one of them suffers a catastrophic loss, the pool covers it. No individual could self-fund that loss, but the pool can.
+In a village by a lake, 100 families have a boat each. A boat costs 6,000 dollars. Each year a storm sinks two of them. Nobody knows before whom it will hit.
 
-The premium you pay is determined by the probability and expected cost of your specific risk, plus the insurer's administrative costs and profit margin. This means insurance always costs more than the mathematical expected value of the risk — that markup is the insurer's margin. For small, predictable losses (like a broken phone screen or an oil change), buying insurance is almost always a bad deal: you pay the premium plus overhead, when you could just pay the actual cost. Your emergency fund, built in a prior topic, is the right tool for these small, manageable expenses.
+Without a pool, 98 families lose nothing. Two lose 6,000 dollars each. For many, that is more than they have.
 
-The premium-deductible tradeoff is the most important lever you control when buying insurance. A deductible is the amount you pay out of pocket before insurance kicks in. Higher deductible = lower premium, but more financial exposure per claim. The break-even calculation reveals the logic: divide the deductible increase by the annual premium savings to find how many claim-free years it takes before the higher-deductible plan wins. If you go three years without a claim and save $400/year, you've built a $1,200 cushion against a larger deductible.
+So they agree: each pays a little into a pool, a shared pot of money. Whoever is hit gets a new boat.
 
-Different insurance types cover different catastrophic risks. Health insurance manages medical costs that could otherwise be financially ruinous. Auto liability covers injuries you cause to others (legally required in most places). Homeowners or renters insurance covers property loss and liability. Disability insurance — often overlooked — replaces income if you can't work, which is arguably a bigger risk than death for most working-age people. Life insurance covers the financial impact of your death on dependents; it matters primarily if others rely on your income.
+2 times 6,000 is 12,000.
 
-One important misconception is that whole-life or cash-value life insurance is a good investment vehicle. These products bundle insurance with a savings component but carry high fees that typically produce inferior investment returns compared to term life insurance plus a separate index fund. For most people, the right framing is: buy the minimum insurance needed to cover catastrophic risks, self-insure small risks through an emergency fund, and invest the rest.
+That is what the pool needs in a year.
+
+12,000 shared by 100 is 120.
+
+So each family pays 120 dollars. That is the expected loss, the loss worked out on average.
+
+Somebody has to look at the boats, write lists and pay out. That costs 15 dollars a family.
+
+120 plus 15 is 135.
+
+This price is called the premium. A company mostly adds a profit and a reserve, money saved for bad years.
+
+So all together pay in more than they get out. Why do they do it all the same? 135 dollars hurt a little. A loss of 6,000 could ruin a family. They pay in order not to be alone with a large loss.
+
+The premium follows the risk. A family in a stormy bay pays more. That is no judgment about the family.
+
+Some choose a deductible: the first 1,000 dollars of a loss they pay alone. Then the premium falls. That only helps if the 1,000 are there on that day.
+
+For small things it is different. Insurance for a 15-dollar paddle would cost work, too. One can simply buy a new one.
+
+The Weber family had no loss in twenty years. Was it all for nothing? No. They slept well in each storm, and their money bought boats for others.
+
+One rule holds for every pool: you have to join before the storm.

@@ -1,0 +1,837 @@
+{
+ "topic": "motion-design-and-animation-principles",
+ "learner": "self",
+ "understand": {
+  "job": "motion on a screen should do a job: show where something came from or went, answer an action, or lead the eye; if it does none of these, leave it out",
+  "time": "by Nielsen Norman Group: about 100 milliseconds for a small change, 200 to 300 for a large one; from 500 it starts to drag; 1,000 milliseconds are one second",
+  "ease": "easing: speed that changes on the way; ease-out starts fast and slows down, good for things that come in; ease-in starts slowly and gets faster; linear keeps one speed and often looks stiff",
+  "often": "the more often something is seen, the shorter and quieter its motion should be",
+  "flash": "three-flashes rule of the web standard: nothing flashes more than three times in any one second; flashing can set off seizures in some people, faster than they could switch it off",
+  "still": "motion set off by an action can be switched off, unless it is essential (level AAA); many devices have a setting “reduce motion”; it helps people whom motion makes dizzy or sick",
+  "pause": "what moves by itself for more than five seconds beside other content needs a way to pause, stop or hide it"
+ },
+ "can": {
+  "job": {
+   "claim": "recognize",
+   "does": "tells what a motion is for"
+  },
+  "num": {
+   "claim": "explain",
+   "does": "reads times and places, and uses the rules on flashing and stopping"
+  },
+  "strip": {
+   "claim": "produce",
+   "does": "plans a motion on paper, frame by frame"
+  },
+  "still": {
+   "claim": "transfer",
+   "does": "finds a version without motion that says the same"
+  }
+ },
+ "errors": {
+  "moves-for-show": {
+   "looks": "adds motion without a job",
+   "suggests": "motion looks lively",
+   "next": "what would the user miss without it?"
+  },
+  "faster-is-always-better": {
+   "looks": "thinks that short is always good",
+   "suggests": "waiting is dull",
+   "next": "could the eye still follow it?"
+  },
+  "misreads-the-steps": {
+   "looks": "mixes up places and steps",
+   "suggests": "the list shows places, not speed",
+   "next": "how far does it go in each tenth?"
+  },
+  "forgets-who-is-harmed": {
+   "looks": "leaves out people whom flashing or motion harms",
+   "suggests": "most people feel nothing",
+   "next": "who cannot look at this, and can they stop it?"
+  },
+  "slips-with-the-times": {
+   "looks": "mixes up units or counts per second",
+   "suggests": "milliseconds are unfamiliar",
+   "next": "how many fit into one second?"
+  },
+  "mixes-up-the-jobs": {
+   "looks": "gives a motion another job than it has",
+   "suggests": "one motion can seem to do several things",
+   "next": "does it show a place, answer you or lead your eye?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-this-motion-for",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "job",
+    "groups": {
+     "w": "shows where something comes from or goes",
+     "a": "only answers your tap or pull",
+     "e": "leads the eye to what matters now",
+     "d": "has no job here"
+    },
+    "items": [
+     {
+      "t": "The deleted letter shrinks into the bin at the bottom.",
+      "g": "w",
+      "e": {
+       "a": "mixes-up-the-jobs",
+       "e": "mixes-up-the-jobs",
+       "d": "mixes-up-the-jobs"
+      }
+     },
+     {
+      "t": "A photo grows out of its small copy in the row.",
+      "g": "w",
+      "e": {
+       "a": "mixes-up-the-jobs",
+       "e": "mixes-up-the-jobs",
+       "d": "mixes-up-the-jobs"
+      }
+     },
+     {
+      "t": "The next page of the book pushes the old one out to the left.",
+      "g": "w",
+      "e": {
+       "a": "mixes-up-the-jobs",
+       "e": "mixes-up-the-jobs",
+       "d": "mixes-up-the-jobs"
+      }
+     },
+     {
+      "t": "You close the map, and it folds down into its button.",
+      "g": "w",
+      "e": {
+       "a": "mixes-up-the-jobs",
+       "e": "mixes-up-the-jobs",
+       "d": "mixes-up-the-jobs"
+      }
+     },
+     {
+      "t": "The card you bought flies to the bag in the corner.",
+      "g": "w",
+      "e": {
+       "a": "mixes-up-the-jobs",
+       "e": "mixes-up-the-jobs",
+       "d": "mixes-up-the-jobs"
+      }
+     },
+     {
+      "t": "The list opens downward from the word you tapped.",
+      "g": "w",
+      "e": {
+       "a": "mixes-up-the-jobs",
+       "e": "mixes-up-the-jobs",
+       "d": "mixes-up-the-jobs"
+      }
+     },
+     {
+      "t": "A window slides back into the bar from which it rose.",
+      "g": "w",
+      "e": {
+       "a": "mixes-up-the-jobs",
+       "e": "mixes-up-the-jobs",
+       "d": "mixes-up-the-jobs"
+      }
+     },
+     {
+      "t": "Zooming out, you see your street become a dot in the town.",
+      "g": "w",
+      "e": {
+       "a": "mixes-up-the-jobs",
+       "e": "mixes-up-the-jobs",
+       "d": "mixes-up-the-jobs"
+      }
+     },
+     {
+      "t": "The key sinks a little under your finger.",
+      "g": "a",
+      "e": {
+       "w": "mixes-up-the-jobs",
+       "e": "mixes-up-the-jobs",
+       "d": "mixes-up-the-jobs"
+      }
+     },
+     {
+      "t": "A wrong code: the box shakes its head once.",
+      "g": "a",
+      "e": {
+       "w": "mixes-up-the-jobs",
+       "e": "mixes-up-the-jobs",
+       "d": "mixes-up-the-jobs"
+      }
+     },
+     {
+      "t": "You pull the list down, and a ring turns until the news is there.",
+      "g": "a",
+      "e": {
+       "w": "mixes-up-the-jobs",
+       "e": "mixes-up-the-jobs",
+       "d": "mixes-up-the-jobs"
+      }
+     },
+     {
+      "t": "After “Save” a check mark draws itself.",
+      "g": "a",
+      "e": {
+       "w": "mixes-up-the-jobs",
+       "e": "mixes-up-the-jobs",
+       "d": "mixes-up-the-jobs"
+      }
+     },
+     {
+      "t": "The switch gives a tiny hop as you tap it.",
+      "g": "a",
+      "e": {
+       "w": "mixes-up-the-jobs",
+       "e": "mixes-up-the-jobs",
+       "d": "mixes-up-the-jobs"
+      }
+     },
+     {
+      "t": "Under the pressed button a ripple spreads and is gone.",
+      "g": "a",
+      "e": {
+       "w": "mixes-up-the-jobs",
+       "e": "mixes-up-the-jobs",
+       "d": "mixes-up-the-jobs"
+      }
+     },
+     {
+      "t": "The page bounces softly: there is nothing further down.",
+      "g": "a",
+      "e": {
+       "w": "mixes-up-the-jobs",
+       "e": "mixes-up-the-jobs",
+       "d": "mixes-up-the-jobs"
+      }
+     },
+     {
+      "t": "You let go of the piece, and it glows for a moment: it fits.",
+      "g": "a",
+      "e": {
+       "w": "mixes-up-the-jobs",
+       "e": "mixes-up-the-jobs",
+       "d": "mixes-up-the-jobs"
+      }
+     },
+     {
+      "t": "One quiet blink of the field that you left empty.",
+      "g": "e",
+      "e": {
+       "w": "mixes-up-the-jobs",
+       "a": "mixes-up-the-jobs",
+       "d": "mixes-up-the-jobs"
+      }
+     },
+     {
+      "t": "In a still chart, only the line for this year draws itself.",
+      "g": "e",
+      "e": {
+       "w": "mixes-up-the-jobs",
+       "a": "mixes-up-the-jobs",
+       "d": "mixes-up-the-jobs"
+      }
+     },
+     {
+      "t": "A new message glows once at the top, while all else rests.",
+      "g": "e",
+      "e": {
+       "w": "mixes-up-the-jobs",
+       "a": "mixes-up-the-jobs",
+       "d": "mixes-up-the-jobs"
+      }
+     },
+     {
+      "t": "The seat that is yours glows up once on the plan.",
+      "g": "e",
+      "e": {
+       "w": "mixes-up-the-jobs",
+       "a": "mixes-up-the-jobs",
+       "d": "mixes-up-the-jobs"
+      }
+     },
+     {
+      "t": "During the talk, one country after another rises on the map as it is named.",
+      "g": "e",
+      "e": {
+       "w": "mixes-up-the-jobs",
+       "a": "mixes-up-the-jobs",
+       "d": "mixes-up-the-jobs"
+      }
+     },
+     {
+      "t": "A thin ring closes in on the button you need next, once.",
+      "g": "e",
+      "e": {
+       "w": "mixes-up-the-jobs",
+       "a": "mixes-up-the-jobs",
+       "d": "mixes-up-the-jobs"
+      }
+     },
+     {
+      "t": "The low battery sign nods one time and then is still.",
+      "g": "e",
+      "e": {
+       "w": "mixes-up-the-jobs",
+       "a": "mixes-up-the-jobs",
+       "d": "mixes-up-the-jobs"
+      }
+     },
+     {
+      "t": "In the film of the heart, the valve that is explained gets brighter.",
+      "g": "e",
+      "e": {
+       "w": "mixes-up-the-jobs",
+       "a": "mixes-up-the-jobs",
+       "d": "mixes-up-the-jobs"
+      }
+     },
+     {
+      "t": "Snowflakes drift over the timetable all day long.",
+      "g": "d",
+      "e": {
+       "w": "moves-for-show",
+       "a": "moves-for-show",
+       "e": "moves-for-show"
+      }
+     },
+     {
+      "t": "Every letter of the news hops into place.",
+      "g": "d",
+      "e": {
+       "w": "moves-for-show",
+       "a": "moves-for-show",
+       "e": "moves-for-show"
+      }
+     },
+     {
+      "t": "The logo spins each time you scroll.",
+      "g": "d",
+      "e": {
+       "w": "moves-for-show",
+       "a": "moves-for-show",
+       "e": "moves-for-show"
+      }
+     },
+     {
+      "t": "Behind the exam questions, bubbles rise.",
+      "g": "d",
+      "e": {
+       "w": "moves-for-show",
+       "a": "moves-for-show",
+       "e": "moves-for-show"
+      }
+     },
+     {
+      "t": "The bus numbers wobble without end.",
+      "g": "d",
+      "e": {
+       "w": "moves-for-show",
+       "a": "moves-for-show",
+       "e": "moves-for-show"
+      }
+     },
+     {
+      "t": "Before each page a curtain opens, for two seconds.",
+      "g": "d",
+      "e": {
+       "w": "moves-for-show",
+       "a": "moves-for-show",
+       "e": "moves-for-show"
+      }
+     },
+     {
+      "t": "The price list floats up and down like a boat.",
+      "g": "d",
+      "e": {
+       "w": "moves-for-show",
+       "a": "moves-for-show",
+       "e": "moves-for-show"
+      }
+     },
+     {
+      "t": "A cartoon dog runs across the form whenever you type.",
+      "g": "d",
+      "e": {
+       "w": "moves-for-show",
+       "a": "moves-for-show",
+       "e": "moves-for-show"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-times-and-rules",
+   "can": "num",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "times",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Place of a card, in millimeters, every tenth of a second:\n0, 40, 70, 88, 97, 100",
+      "a": "fast at first, then slower",
+      "no": {
+       "at one speed all the way": "misreads-the-steps",
+       "slowly at first, then faster": "misreads-the-steps"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Place of a card, in millimeters, every tenth of a second:\n0, 20, 40, 60, 80, 100",
+      "a": "at one speed all the way",
+      "no": {
+       "faster and faster, as the numbers grow": "misreads-the-steps",
+       "slower and slower toward the end": "misreads-the-steps"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Place of a card, in millimeters, every tenth of a second:\n0, 3, 12, 30, 60, 100",
+      "a": "slowly at first, then faster",
+      "no": {
+       "fast at first, then slower": "misreads-the-steps",
+       "at one speed all the way": "misreads-the-steps"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Place of a card, in millimeters, every tenth of a second:\n0, 40, 70, 88, 97, 100",
+      "a": "in the first tenth of a second",
+      "no": {
+       "in the last tenth, where it reaches 100": "misreads-the-steps",
+       "in the middle, between 40 and 88": "misreads-the-steps"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A sign in a game goes light and dark. In each second it flashes 5 times.",
+      "a": "no: more than three in a second",
+      "no": {
+       "yes: each flash is very short": "forgets-who-is-harmed",
+       "yes: fewer than ten in a second": "slips-with-the-times"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A lamp drawn on a page flashes 6 times in 3 seconds, evenly.",
+      "a": "no: that is 2 in each second",
+      "no": {
+       "yes: 6 is more than three": "slips-with-the-times",
+       "yes: any flash at all breaks it": "forgets-who-is-harmed"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A film flashes ten times a second. The maker says: “Whoever dislikes it can press stop.”",
+      "a": "A seizure can start before one can press it.",
+      "no": {
+       "The button may be hard to find on a small phone.": "moves-for-show",
+       "Ten flashes are too few to be noticed.": "slips-with-the-times"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A row of news runs along the top of a page, without end, beside the text.",
+      "a": "a way to pause, stop or hide it",
+      "no": {
+       "a larger type for the news": "moves-for-show",
+       "a slower speed for older people": "forgets-who-is-harmed"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "On Imani’s phone the setting “reduce motion” is on. An app makes its pages fly in from the side.",
+      "a": "Imani did; show the pages without the flight",
+      "no": {
+       "the phone did; it knows what looks best": "forgets-who-is-harmed",
+       "nobody did; keep the flight but make it faster": "faster-is-always-better"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "With “reduce motion” on, a deleted letter no longer flies to the bin.",
+      "a": "the words “Moved to the bin”",
+      "no": {
+       "nothing, for the user wanted it so": "forgets-who-is-harmed",
+       "the same flight, only in gray": "forgets-who-is-harmed"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The web standard makes an exception for motion that is essential.",
+      "a": "a film clip that shows how to tie a knot",
+      "no": {
+       "pictures that slide while you scroll": "moves-for-show",
+       "a title that hops into its place": "moves-for-show"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The menu opens in 250 milliseconds.",
+      "a": "a quarter of a second",
+      "no": {
+       "two and a half seconds": "slips-with-the-times",
+       "25 seconds": "slips-with-the-times"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A window takes 1 second to fly in. A clerk opens it 300 times a day.",
+      "a": "5 minutes",
+      "no": {
+       "300 minutes": "slips-with-the-times",
+       "30 seconds": "slips-with-the-times"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Motion A: the switch, used forty times a day. Motion B: the greeting on the first day.",
+      "a": "A, for it is seen so often",
+      "no": {
+       "B, for the first day is special": "moves-for-show",
+       "neither: all should last the same": "faster-is-always-better"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A page is replaced by another in 20 milliseconds. Testers ask: “Is this a new page or the old one?”",
+      "a": "It was too fast to be followed.",
+      "no": {
+       "It was too slow to be noticed.": "slips-with-the-times",
+       "It should have flashed as well.": "forgets-who-is-harmed"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A small check mark takes 900 milliseconds to appear.",
+      "a": "the time: about 100 would do",
+      "no": {
+       "the color: a brighter one would help": "moves-for-show",
+       "the size: it should fill the screen": "moves-for-show"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A card slides in from the right and should come to rest.",
+      "a": "a fast start and a soft stop",
+      "no": {
+       "a slow start and a sudden stop": "misreads-the-steps",
+       "one speed and a sudden stop": "misreads-the-steps"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A ball rolls out. Drawn at equal times, the balls lie:\nO....O...O..O.O",
+      "a": "The ball gets slower to the right.",
+      "no": {
+       "The ball gets faster to the right.": "misreads-the-steps",
+       "The ball keeps one speed.": "misreads-the-steps"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A car starts. Drawn at equal times, it stands:\nO.O..O...O....O",
+      "a": "The car gets faster to the right.",
+      "no": {
+       "The car gets slower to the right.": "misreads-the-steps",
+       "The car rolls backward.": "misreads-the-steps"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A paper film shows 12 pictures a second. The jump lasts half a second.",
+      "a": "6",
+      "no": {
+       "12": "slips-with-the-times",
+       "24": "slips-with-the-times"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Four things on the page move at once: a banner, a clock, a dancing cat and the new message.",
+      "a": "nobody can say; they compete",
+      "no": {
+       "to the message, for it matters most": "moves-for-show",
+       "to all four at the same time": "moves-for-show"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“Back” makes the new page come in from the right, just like “Next”.",
+      "a": "that you go on, not back",
+      "no": {
+       "that the page is a new one": "moves-for-show",
+       "that the page is heavy": "moves-for-show"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A ring turns while the page loads. It has turned for forty seconds.",
+      "a": "little: it does not say how long",
+      "no": {
+       "much: it proves that all is well": "moves-for-show",
+       "much: it makes the page load faster": "faster-is-always-better"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“Always make motion as fast as you can. Nobody likes to wait.”",
+      "a": "Large changes need time to be seen.",
+      "no": {
+       "Slow motion is always the more elegant one.": "moves-for-show",
+       "Computers cannot show fast motion.": "slips-with-the-times"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Somebody says: “Without the animation our page is dull.”",
+      "a": "switch it off and see what users miss",
+      "no": {
+       "add a second one and see who smiles": "moves-for-show",
+       "ask the person who drew it": "moves-for-show"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Before a drawn frog leaps, it first sinks down a little.",
+      "a": "It lets you see that a leap is coming.",
+      "no": {
+       "It shows that the frog is tired.": "moves-for-show",
+       "It saves the maker a drawing.": "slips-with-the-times"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A drawn ball is flattened as it lands. A button sinks as it is pressed.",
+      "a": "Both show that something was hit.",
+      "no": {
+       "Both are made of rubber.": "moves-for-show",
+       "Both last for one second.": "slips-with-the-times"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A clip of a concert has strong flashing lights.",
+      "a": "how often it flashes in a second",
+      "no": {
+       "how loud the last song is": "forgets-who-is-harmed",
+       "how many people are on stage": "forgets-who-is-harmed"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A small drawing waves all day beside a long text.",
+      "a": "It pulls the eye away from reading.",
+      "no": {
+       "It will wear out the screen.": "slips-with-the-times",
+       "It makes the text look too short.": "moves-for-show"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The team’s rule: leaving takes less time than coming in. The window comes in within 300 milliseconds.",
+      "a": "200 milliseconds",
+      "no": {
+       "300 milliseconds": "slips-with-the-times",
+       "400 milliseconds": "slips-with-the-times"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "six-frames-on-paper",
+   "can": "strip",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a note slips under a door on the screen",
+      "j": "show where the message comes from"
+     },
+     {
+      "x": "a book goes back to its shelf",
+      "j": "show where to find it again"
+     },
+     {
+      "x": "a wrong key turns and turns back",
+      "j": "answer that it did not work"
+     },
+     {
+      "x": "one bar in a chart grows",
+      "j": "lead the eye to this year"
+     }
+    ]
+   },
+   "materials": "paper, pencil, ruler",
+   "setup": "motion: {x}\njob: {j}",
+   "ask": "write the job in one sentence; if you cannot, choose another motion | draw a line of 10 centimeters: start on the left, end on the right | mark six places of the thing at equal times, so that it starts fast and ends softly; measure the steps | draw the same with one speed on a second line | draw six small frames for the version you like better | write under them: how long in all, in tenths of a second, and why | add one line: what does a person see who has switched motion off?",
+   "watch": [
+    {
+     "see": "all steps are the same length",
+     "means": "that is one speed",
+     "next": "Make the first step the longest and shorten each next one."
+    },
+    {
+     "see": "the last step is the longest",
+     "means": "it gets faster and stops with a bump",
+     "next": "Turn the order of the steps around."
+    },
+    {
+     "see": "the job is “it looks nice”",
+     "means": "then nothing would be lost without it",
+     "next": "What would the user ask if it did not move?"
+    }
+   ],
+   "safety": "Work on paper only. Do not make or look for flashing pictures: they can set off a seizure in some people."
+  },
+  {
+   "id": "say-it-without-moving",
+   "can": "still",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "the thing you bought flies into the bag"
+     },
+     {
+      "x": "the box shakes after a wrong code"
+     },
+     {
+      "x": "the next page pushes the old one away"
+     },
+     {
+      "x": "a ring turns while the photo is sent"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "motion: {x}",
+   "ask": "write what the motion tells: where from, what happened, or where to look | find two ways to tell the same without any movement: a word, a line, a frame, a place, a before-and-after picture | sketch both | which one also works for somebody who listens to the page? | write a rule for your app in one sentence: what happens when “reduce motion” is on?",
+   "watch": [
+    {
+     "see": "the still version tells less",
+     "means": "that can happen; something is lost",
+     "next": "Which word would bring it back?"
+    },
+    {
+     "see": "your rule says “everything is off”",
+     "means": "then answers may vanish too",
+     "next": "Turn off the movement and keep the message."
+    },
+    {
+     "see": "both ways are pictures",
+     "means": "a listener gets nothing from them",
+     "next": "Add a sentence that can be read aloud."
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "states of a button": "ui-design-fundamentals",
+  "eye paths in a still picture": "visual-movement-directing-the-eye"
+ },
+ "sources": [
+  "https://www.nngroup.com/articles/animation-duration/",
+  "https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html",
+  "https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions.html",
+  "https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html",
+  "https://www.nngroup.com/articles/response-times-3-important-limits/"
+ ],
+ "lines": {
+  "job": "What is this motion for?",
+  "job.w": "It keeps places clear: what came from where, and where it is now.",
+  "job.a": "It tells you that your action has arrived, or that it did not work.",
+  "job.e": "Something needs attention, and the motion is the only one there.",
+  "job.d": "It tells nothing. It only takes attention or time.",
+  "times.i1": "How does it move?",
+  "times.i1.why": "The steps are 40, 30, 18, 9, 3: shorter and shorter. This is ease-out.",
+  "times.i2": "How does it move?",
+  "times.i2.why": "Each step is 20 millimeters. That is linear motion.",
+  "times.i3": "How does it move?",
+  "times.i3.why": "The steps are 3, 9, 18, 30, 40: longer and longer. This is ease-in.",
+  "times.i4": "When is it fastest?",
+  "times.i4.why": "In the first tenth it covers 40 millimeters, more than in any other.",
+  "times.i5": "Does it keep the three-flashes rule?",
+  "times.i5.why": "The web standard allows at most three flashes in any one second. More can set off a seizure in some people.",
+  "times.i6": "Does it break the three-flashes rule?",
+  "times.i6.why": "6 divided by 3 is 2. It may still annoy; most pages do better without it.",
+  "times.i7": "Why is a stop button not enough here?",
+  "times.i7.why": "That is why such flashing is left out from the start.",
+  "times.i8": "What does the web standard ask for?",
+  "times.i8.why": "It starts by itself and lasts more than five seconds beside other content.",
+  "times.i9": "Who set it, and what should the app do?",
+  "times.i9.why": "Some people get dizzy or sick from large motion. The app can ask the phone for this setting.",
+  "times.i10": "What takes the place of the motion?",
+  "times.i10.why": "The news must stay, even if the motion goes.",
+  "times.i11": "Which motion is essential?",
+  "times.i11.why": "Without it the content itself would be lost. The other two only decorate.",
+  "times.i12": "How long is that?",
+  "times.i12.why": "1,000 milliseconds are one second, and 250 is a quarter of 1,000.",
+  "times.i13": "How much waiting does it add in a day?",
+  "times.i13.why": "300 seconds are 5 minutes. At a quarter of a second it would be 75 seconds.",
+  "times.i14": "Which of the two should be shorter?",
+  "times.i14.why": "What charms once is in the way at the fortieth time.",
+  "times.i15": "What went wrong?",
+  "times.i15.why": "A change that cannot be seen tells nothing. Give a large change two or three tenths of a second.",
+  "times.i16": "What would you change first?",
+  "times.i16.why": "A small change needs little time. Nearly a second feels like a machine that is stuck.",
+  "times.i17": "What fits a card that comes in?",
+  "times.i17.why": "It answers at once, and the eye can settle on it as it slows down.",
+  "times.i18": "What do the drawings show?",
+  "times.i18.why": "The gaps shrink from left to right: less way in the same time.",
+  "times.i19": "What do the drawings show?",
+  "times.i19.why": "The gaps grow: more way in the same time.",
+  "times.i20": "How many drawings are needed?",
+  "times.i20.why": "Half of 12 is 6.",
+  "times.i21": "Where will the eye go?",
+  "times.i21.why": "If only the message moved, it would win.",
+  "times.i22": "What does the motion promise wrongly?",
+  "times.i22.why": "Left and right are used as places. “Back” should come from the other side.",
+  "times.i23": "What is the ring good for?",
+  "times.i23.why": "Past about ten seconds, people want to know how far it is. A turning ring looks the same when things are stuck.",
+  "times.i24": "What is wrong with this advice?",
+  "times.i24.why": "Too slow is a wait, and too fast is a riddle. The size of the change decides.",
+  "times.i25": "Which test is right?",
+  "times.i25.why": "If nobody loses the way or misses an answer, it was only ornament.",
+  "times.i26": "What happens in this principle of cartoon makers?",
+  "times.i26.why": "Cartoon makers call it anticipation. A small move the other way prepares the eye.",
+  "times.i27": "What do these two have in common?",
+  "times.i27.why": "The change of form makes a push visible.",
+  "times.i28": "What would you check before you put it online?",
+  "times.i28.why": "A warning alone does not make it safe. There are tools that measure flashes; if it breaks the rule, cut or change that part.",
+  "times.i29": "Why is “plays by itself, forever” a poor choice?",
+  "times.i29.why": "The eye is drawn to movement. Let it wave once, or let the reader start it.",
+  "times.i30": "How long may it take, if the rule is kept?",
+  "times.i30.why": "What leaves needs less attention. Nielsen Norman Group names 200 to 250 for such a case."
+ }
+}

@@ -1,0 +1,791 @@
+{
+ "topic": "pronoun-ambiguity-resolution",
+ "learner": "self",
+ "understand": {
+  "what": "a pronoun is ambiguous when two or more people or things named fit it and the sense does not decide",
+  "fit": "number, person and sense shut some out: The cups fell on the tray, and it broke: only the tray",
+  "bias": "readers do not simply take the nearest noun; they often lean to the subject or to the one named first; so a writer cannot count on either",
+  "know": "you know what you mean, so you do not see it; read as a stranger",
+  "repair": "repairs: name the person again; give the exact words in quotation marks; turn the sentence so that one person is left; make one of them plural or use I and you",
+  "enough": "do not take out all pronouns: where only one fits, the pronoun reads better",
+  "they": "they can mean one person whose gender is unknown or who uses they; if a group is near, name the person"
+ },
+ "can": {
+  "fit": {
+   "claim": "explain",
+   "does": "counts the people or things a pronoun can point to"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "chooses the repair that says what the writer means"
+  },
+  "orders": {
+   "claim": "transfer",
+   "does": "finds the pronouns in instructions that a robot could get wrong"
+  },
+  "story": {
+   "claim": "produce",
+   "does": "writes a scene with three people who share a pronoun and keeps it clear"
+  }
+ },
+ "errors": {
+  "sees-one-only": {
+   "looks": "finds one fitting word where two fit",
+   "suggests": "the first guess hides the second",
+   "next": "try each name in the place of the pronoun"
+  },
+  "sees-two-where-sense-decides": {
+   "looks": "finds two where the sense leaves one",
+   "suggests": "goes by the form alone",
+   "next": "put each name in: which sentence is absurd?"
+  },
+  "misses-that-nothing-is-named": {
+   "looks": "takes a word that is only near",
+   "suggests": "the idea is there, but not the noun",
+   "next": "point to the very word"
+  },
+  "overlooks-the-named-one": {
+   "looks": "does not find the word that is there",
+   "suggests": "it stands further back or comes later",
+   "next": "read the whole text for a noun of the right number"
+  },
+  "names-the-other": {
+   "looks": "chooses a clear sentence about the other person",
+   "suggests": "it is clear, so it looks right",
+   "next": "compare with the note: who is it?"
+  },
+  "still-two": {
+   "looks": "chooses a sentence that is still open",
+   "suggests": "you know the note, so it seems clear",
+   "next": "cover the note and try both names"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-many-fit",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "fit",
+    "groups": {
+     "o": "Just one",
+     "t": "Two: the reader has to guess",
+     "n": "None: nobody and nothing that fits is named"
+    },
+    "items": [
+     {
+      "t": "Mrs. Haddad gave her sons the map because THEY knew the way.",
+      "g": "o",
+      "w": "o1",
+      "e": {
+       "t": "sees-two-where-sense-decides",
+       "n": "overlooks-the-named-one"
+      }
+     },
+     {
+      "t": "Clara told Ines that SHE had won.",
+      "g": "t",
+      "w": "t1",
+      "e": {
+       "o": "sees-one-only",
+       "n": "overlooks-the-named-one"
+      }
+     },
+     {
+      "t": "At the station THEY told me that the train was full.",
+      "g": "n",
+      "w": "n1",
+      "e": {
+       "o": "misses-that-nothing-is-named",
+       "t": "misses-that-nothing-is-named"
+      }
+     },
+     {
+      "t": "The tray fell on the cups, and IT bent.",
+      "g": "o",
+      "w": "o2",
+      "e": {
+       "t": "sees-two-where-sense-decides",
+       "n": "overlooks-the-named-one"
+      }
+     },
+     {
+      "t": "Bruno met his uncle when HE was in Lisbon.",
+      "g": "t",
+      "w": "t2",
+      "e": {
+       "o": "sees-one-only",
+       "n": "overlooks-the-named-one"
+      }
+     },
+     {
+      "t": "My cousin is a drummer, but I have never tried IT.",
+      "g": "n",
+      "w": "n2",
+      "e": {
+       "o": "misses-that-nothing-is-named",
+       "t": "misses-that-nothing-is-named"
+      }
+     },
+     {
+      "t": "Bruno lent Clara his boat, but he wants IT back.",
+      "g": "o",
+      "w": "o3",
+      "e": {
+       "t": "sees-two-where-sense-decides",
+       "n": "overlooks-the-named-one"
+      }
+     },
+     {
+      "t": "The vase hit the mirror, and IT cracked.",
+      "g": "t",
+      "w": "t3",
+      "e": {
+       "o": "sees-one-only",
+       "n": "overlooks-the-named-one"
+      }
+     },
+     {
+      "t": "In this town THEY stop work at noon.",
+      "g": "n",
+      "w": "n3",
+      "e": {
+       "o": "misses-that-nothing-is-named",
+       "t": "misses-that-nothing-is-named"
+      }
+     },
+     {
+      "t": "My brothers called Dad; HE was asleep.",
+      "g": "o",
+      "w": "o4",
+      "e": {
+       "t": "sees-two-where-sense-decides",
+       "n": "overlooks-the-named-one"
+      }
+     },
+     {
+      "t": "The hens ran from the geese because THEY were noisy.",
+      "g": "t",
+      "w": "t4",
+      "e": {
+       "o": "sees-one-only",
+       "n": "overlooks-the-named-one"
+      }
+     },
+     {
+      "t": "The orchestra was loud, and HE dropped a stick.",
+      "g": "n",
+      "w": "n4",
+      "e": {
+       "o": "misses-that-nothing-is-named",
+       "t": "misses-that-nothing-is-named"
+      }
+     },
+     {
+      "t": "The nurse woke the twins, since THEY had overslept.",
+      "g": "o",
+      "w": "o5",
+      "e": {
+       "t": "sees-two-where-sense-decides",
+       "n": "overlooks-the-named-one"
+      }
+     },
+     {
+      "t": "Take the lid off the jar and wash IT.",
+      "g": "t",
+      "w": "t5",
+      "e": {
+       "o": "sees-one-only",
+       "n": "overlooks-the-named-one"
+      }
+     },
+     {
+      "t": "We knocked for an hour, but SHE did not open.",
+      "g": "n",
+      "w": "n5",
+      "e": {
+       "o": "misses-that-nothing-is-named",
+       "t": "misses-that-nothing-is-named"
+      }
+     },
+     {
+      "t": "When SHE is tired, Ines talks to the plants.",
+      "g": "o",
+      "w": "o6",
+      "e": {
+       "t": "sees-two-where-sense-decides",
+       "n": "overlooks-the-named-one"
+      }
+     },
+     {
+      "t": "Mr. Osei called the plumber before HE left.",
+      "g": "t",
+      "w": "t6",
+      "e": {
+       "o": "sees-one-only",
+       "n": "overlooks-the-named-one"
+      }
+     },
+     {
+      "t": "On the radio THEY said that a storm is coming.",
+      "g": "n",
+      "w": "n6",
+      "e": {
+       "o": "misses-that-nothing-is-named",
+       "t": "misses-that-nothing-is-named"
+      }
+     },
+     {
+      "t": "The clock hung above the sofa until IT stopped ticking.",
+      "g": "o",
+      "w": "o7",
+      "e": {
+       "t": "sees-two-where-sense-decides",
+       "n": "overlooks-the-named-one"
+      }
+     },
+     {
+      "t": "The players argued with the judges until THEY gave in.",
+      "g": "t",
+      "w": "t7",
+      "e": {
+       "o": "sees-one-only",
+       "n": "overlooks-the-named-one"
+      }
+     },
+     {
+      "t": "He fishes a lot, though he never eats THEM.",
+      "g": "n",
+      "w": "n7",
+      "e": {
+       "o": "misses-that-nothing-is-named",
+       "t": "misses-that-nothing-is-named"
+      }
+     },
+     {
+      "t": "Sofia thanked the guides, and SHE paid for the boat.",
+      "g": "o",
+      "w": "o8",
+      "e": {
+       "t": "sees-two-where-sense-decides",
+       "n": "overlooks-the-named-one"
+      }
+     },
+     {
+      "t": "Put the cake on the plate and hide IT.",
+      "g": "t",
+      "w": "t8",
+      "e": {
+       "o": "sees-one-only",
+       "n": "overlooks-the-named-one"
+      }
+     },
+     {
+      "t": "The recipe is Greek, and THEY use a lot of oregano.",
+      "g": "n",
+      "w": "n8",
+      "e": {
+       "o": "misses-that-nothing-is-named",
+       "t": "misses-that-nothing-is-named"
+      }
+     },
+     {
+      "t": "The soup boiled over while the bread was baking; IT ran down the stove.",
+      "g": "o",
+      "w": "o9",
+      "e": {
+       "t": "sees-two-where-sense-decides",
+       "n": "overlooks-the-named-one"
+      }
+     },
+     {
+      "t": "Lucia drove her mother home, and then SHE made tea.",
+      "g": "t",
+      "w": "t9",
+      "e": {
+       "o": "sees-one-only",
+       "n": "overlooks-the-named-one"
+      }
+     },
+     {
+      "t": "I called the office, but HE was at lunch.",
+      "g": "n",
+      "w": "n9",
+      "e": {
+       "o": "misses-that-nothing-is-named",
+       "t": "misses-that-nothing-is-named"
+      }
+     },
+     {
+      "t": "Our neighbors sold the van because THEY moved to the city.",
+      "g": "o",
+      "w": "o10",
+      "e": {
+       "t": "sees-two-where-sense-decides",
+       "n": "overlooks-the-named-one"
+      }
+     },
+     {
+      "t": "The museum bought the painting after IT had been damaged.",
+      "g": "t",
+      "w": "t10",
+      "e": {
+       "o": "sees-one-only",
+       "n": "overlooks-the-named-one"
+      }
+     },
+     {
+      "t": "She is a great swimmer because she practices IT daily.",
+      "g": "n",
+      "w": "n10",
+      "e": {
+       "o": "misses-that-nothing-is-named",
+       "t": "misses-that-nothing-is-named"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "mend-it-as-meant",
+   "can": "mend",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "mend",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Clara told Ines that she had won. Note: Ines won.",
+      "a": "“You have won,” Clara told Ines.",
+      "no": {
+       "“I have won,” Clara told Ines.": "names-the-other",
+       "Clara told Ines about how she had won.": "still-two"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Bruno met his uncle when he was in Lisbon. Note: Bruno was there on a trip.",
+      "a": "On his trip to Lisbon, Bruno met his uncle.",
+      "no": {
+       "His uncle met Bruno when he was in Lisbon.": "still-two",
+       "Bruno met his uncle, who was in Lisbon on a trip.": "names-the-other"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The vase hit the mirror, and it cracked. Note: the mirror cracked.",
+      "a": "The vase cracked the mirror.",
+      "no": {
+       "When the vase hit the mirror, it cracked.": "still-two",
+       "The vase cracked when it hit the mirror.": "names-the-other"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Take the lid off the jar and wash it. Note: the lid is dirty.",
+      "a": "Take off the lid of the jar and wash the lid.",
+      "no": {
+       "Take the lid off and then wash the jar.": "names-the-other",
+       "After you take the lid off the jar, wash it.": "still-two"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Mr. Osei called the plumber before he left. Note: Mr. Osei left.",
+      "a": "Before leaving, Mr. Osei called the plumber.",
+      "no": {
+       "Mr. Osei called the plumber, who then left.": "names-the-other",
+       "Mr. Osei called the plumber just before he left.": "still-two"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The hens ran from the geese because they were noisy. Note: the geese made the noise.",
+      "a": "The noisy geese scared the hens away.",
+      "no": {
+       "The noisy hens ran from the geese.": "names-the-other",
+       "The hens and the geese ran, as they were noisy.": "still-two"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Lucia drove her mother home, and then she made tea. Note: the mother made it.",
+      "a": "Lucia’s mother made tea after Lucia drove her home.",
+      "no": {
+       "After driving her mother home, Lucia made tea.": "names-the-other",
+       "Lucia drove her mother home, and she then made tea.": "still-two"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The players argued with the judges until they gave in. Note: the judges gave in.",
+      "a": "The players argued until the judges gave in.",
+      "no": {
+       "The players argued with them, and they gave in.": "still-two",
+       "The players gave in after arguing with the judges.": "names-the-other"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Dana told the coach that his whistle was broken, and he laughed. Note: the coach laughed.",
+      "a": "The coach laughed when Dana told him about his broken whistle.",
+      "no": {
+       "Dana laughed and told the coach that his whistle was broken.": "names-the-other",
+       "Dana told the coach about it, and then came the laugh.": "still-two"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The museum bought the painting after it had been damaged. Note: the painting was damaged.",
+      "a": "The museum bought the damaged painting.",
+      "no": {
+       "The damaged museum bought the painting.": "names-the-other",
+       "It had been damaged when the museum bought the painting.": "still-two"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Kojo and Femi raced, and he fell. Note: Femi fell.",
+      "a": "Kojo and Femi raced, and Femi fell.",
+      "no": {
+       "Kojo raced with Femi, and he fell.": "still-two",
+       "Kojo fell in his race with Femi.": "names-the-other"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The cook sent the waiter away because he was tired. Note: the waiter was tired.",
+      "a": "The cook sent the tired waiter home.",
+      "no": {
+       "As he was tired, the cook sent the waiter away.": "still-two",
+       "The tired cook sent the waiter away.": "names-the-other"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "My aunt called Grandma when her roof leaked. Note: Grandma’s roof leaked.",
+      "a": "When Grandma’s roof leaked, my aunt called her.",
+      "no": {
+       "My aunt had a leak in the roof and called Grandma.": "names-the-other",
+       "When her roof leaked, my aunt called Grandma.": "still-two"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Pour the milk into the flour and stir it slowly. Note: stir both.",
+      "a": "Pour the milk into the flour and stir the mix.",
+      "no": {
+       "Pour the milk into the flour, then stir it.": "still-two",
+       "Stir the milk and pour it into the flour.": "names-the-other"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Alex texted the neighbors that they were locked out. Alex uses “they.” Note: Alex was locked out.",
+      "a": "Alex texted the neighbors: “I am locked out.”",
+      "no": {
+       "Alex texted the neighbors: “You are locked out.”": "names-the-other",
+       "Alex told the neighbors that they had no key.": "still-two"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The bus passed the truck, and then it stopped. Note: the truck stopped.",
+      "a": "The truck stopped after the bus had passed.",
+      "no": {
+       "The bus passed the truck and stopped.": "names-the-other",
+       "After the bus passed the truck, it stopped.": "still-two"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Hugo said to Amir that his bike had a flat tire. Note: it is Amir’s bike.",
+      "a": "Hugo told Amir: “Your bike has a flat tire.”",
+      "no": {
+       "Hugo told Amir: “My bike has a flat tire.”": "names-the-other",
+       "Hugo told Amir that his tire was flat.": "still-two"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The lawyer and her client left as she had another meeting. Note: the client had one.",
+      "a": "The client had another meeting, so both left.",
+      "no": {
+       "Having another meeting, the lawyer left with her client.": "names-the-other",
+       "As she had another meeting, the lawyer’s client left with her.": "still-two"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The goats followed the children until they got tired. Note: the children got tired.",
+      "a": "The goats followed until the children got tired.",
+      "no": {
+       "Until they got tired, the goats followed the children.": "still-two",
+       "The tired goats followed the children.": "names-the-other"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Hang the picture above the clock and clean it. Note: clean the clock.",
+      "a": "Clean the clock and hang the picture above it.",
+      "no": {
+       "Hang the picture above the clock, cleaning it first.": "still-two",
+       "Clean the picture and hang it above the clock.": "names-the-other"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Nadia’s sister said she could keep the key. Note: Nadia may keep it.",
+      "a": "Nadia may keep the key, said her sister.",
+      "no": {
+       "Nadia’s sister wanted to keep the key.": "names-the-other",
+       "The key, said Nadia’s sister, she could keep.": "still-two"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The mayor praised the baker, and he smiled. Note: the baker smiled.",
+      "a": "The baker smiled when the mayor praised him.",
+      "no": {
+       "The mayor smiled and praised the baker.": "names-the-other",
+       "When the mayor praised the baker, he smiled.": "still-two"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Jiho lent Marek his jacket because he was cold. Note: Marek was cold.",
+      "a": "Marek was cold, so Jiho lent him a jacket.",
+      "no": {
+       "Jiho was cold and lent Marek a jacket.": "names-the-other",
+       "Because he was cold, Jiho lent Marek his jacket.": "still-two"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The dog chased the cat until it hid. Note: the cat hid.",
+      "a": "The cat hid from the dog that chased it.",
+      "no": {
+       "The dog hid after it had chased the cat.": "names-the-other",
+       "The dog and the cat ran until it hid.": "still-two"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "orders-to-a-robot",
+   "can": "orders",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "“Take the cup from the saucer and put it on the shelf. Dry it.”",
+      "q": "the cup or the saucer?"
+     },
+     {
+      "o": "“Lay the letter on the envelope and fold it twice.”",
+      "q": "the letter or the envelope?"
+     },
+     {
+      "o": "“Move the chair to the table and turn it round.”",
+      "q": "the chair or the table?"
+     },
+     {
+      "o": "“Put the pencil in the box and give it to Kim.”",
+      "q": "the pencil or the box?"
+     }
+    ]
+   },
+   "materials": "the things named, or paper cutouts; paper, pencil",
+   "setup": "orders for a robot: {o}",
+   "ask": "play the robot: do it once in a wrong way that the words allow | which pronoun let you? {q} | rewrite the orders so that nothing can go wrong | put pronouns back where only one thing fits: is it still safe? | write four orders of your own with one trap; a partner plays the robot; alone, draw what the robot does",
+   "watch": [
+    {
+     "see": "you replace each “it” by a noun",
+     "means": "safe, but heavy",
+     "next": "take back those where one thing is left"
+    },
+    {
+     "see": "you see no wrong way",
+     "means": "you know what is meant",
+     "next": "look only at the words before “it”"
+    },
+    {
+     "see": "the robot does something the words forbid",
+     "means": "then it is a mistake, not a trap",
+     "next": "read the order once more, word by word"
+    },
+    {
+     "see": "your repair names a new thing",
+     "means": "for example “the pair” or “the mix”",
+     "next": "good when both are meant"
+    }
+   ],
+   "safety": "use empty cups that do not break, or paper"
+  },
+  {
+   "id": "three-people-one-pronoun",
+   "can": "story",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "three sisters",
+      "e": "one key, one of them has lost it"
+     },
+     {
+      "p": "a coach and two players, all called “he”",
+      "e": "somebody has let the air out of the ball"
+     },
+     {
+      "p": "two friends and a neighbor who uses “they”",
+      "e": "a parcel lies at the wrong door"
+     },
+     {
+      "p": "three old captains, all called “she”",
+      "e": "only one of them can read the map"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "people: {p}. what happens: {e}",
+   "ask": "write eight sentences; use names as seldom as you can | give the page to a partner, or put it away for a day | at each pronoun, write the name above it that a stranger would choose | where two names are possible, choose a repair: name, exact words, or another order | count: how many pronouns could stay?",
+   "watch": [
+    {
+     "see": "a name stands in every line",
+     "means": "clear, but it sounds like a list",
+     "next": "let the pronoun stand while one person acts"
+    },
+    {
+     "see": "you use “the tall one,” “the other one”",
+     "means": "fine if the reader has seen them",
+     "next": "tell it once before you use it"
+    },
+    {
+     "see": "your partner chose another name",
+     "means": "the words allowed it",
+     "next": "thank them and mend that place"
+    },
+    {
+     "see": "each repair is a repeated name",
+     "means": "one way of four",
+     "next": "try quotation marks once"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "finding the antecedent; this and which for whole events": "pronoun-antecedent-identification",
+  "singular they as such": "accepted; not scored",
+  "I or me": "pronoun-case-usage"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/mechanics/sentence_clarity.html",
+  "https://www.coli.uni-saarland.de/courses/experimental_psycholinguistics_2010/lectures/Pyykkonen2010.pdf (introduction read: adults tend to take the most prominent one, often the subject or the first named)"
+ ],
+ "lines": {
+  "fit": "How many people or things in the text can the word in capitals mean?",
+  "fit.o": "form and sense leave one",
+  "fit.t": "put in either name: both sentences make sense",
+  "fit.n": "you can guess what is meant, but the word is not there",
+  "fit.o1": "only “her sons” is plural",
+  "fit.t1": "Clara or Ines may have won",
+  "fit.n1": "no people are named, only a station",
+  "fit.o2": "the cups would need “they”",
+  "fit.t2": "Bruno or his uncle was there",
+  "fit.n2": "“drumming” is not in the text; a drummer is a person",
+  "fit.o3": "only the boat can be given back here",
+  "fit.t3": "the vase or the mirror may have cracked",
+  "fit.n3": "nobody is named; it means people here",
+  "fit.o4": "the brothers are plural",
+  "fit.t4": "either group may be noisy",
+  "fit.n4": "an orchestra is named, but no man",
+  "fit.o5": "the twins are the only group",
+  "fit.t5": "the lid or the jar",
+  "fit.n5": "nobody but “we” is named",
+  "fit.o6": "the word it points to comes later: Ines",
+  "fit.t6": "either may have left",
+  "fit.n6": "a radio is named, but no speaker",
+  "fit.o7": "a sofa does not tick",
+  "fit.t7": "either group may have given in",
+  "fit.n7": "“fish” as a thing is not named, only the action",
+  "fit.o8": "the guides are plural",
+  "fit.t8": "the cake alone, or the plate with it",
+  "fit.n8": "no cooks are named",
+  "fit.o9": "bread does not run",
+  "fit.t9": "either may have made the tea",
+  "fit.n9": "an office is named, but no man",
+  "fit.o10": "a van would be “it”",
+  "fit.t10": "the museum or the painting may have been damaged",
+  "fit.n10": "“swimming” is not named, only a swimmer",
+  "mend.i1": "Which sentence says what the note means, and only that?",
+  "mend.i1.why": "the exact words settle it: “you” is Ines",
+  "mend.i2": "Which sentence says what the note means, and only that?",
+  "mend.i2.why": "the trip stands beside Bruno, the subject",
+  "mend.i3": "Which sentence says what the note means, and only that?",
+  "mend.i3.why": "one short clause, and no pronoun is needed",
+  "mend.i4": "Which sentence says what the note means, and only that?",
+  "mend.i4.why": "the noun comes back; that is no fault",
+  "mend.i5": "Which sentence says what the note means, and only that?",
+  "mend.i5.why": "“before leaving” belongs to the subject",
+  "mend.i6": "Which sentence says what the note means, and only that?",
+  "mend.i6.why": "the adjective stands before the right noun",
+  "mend.i7": "Which sentence says what the note means, and only that?",
+  "mend.i7.why": "The mother is the subject of “made.”",
+  "mend.i8": "Which sentence says what the note means, and only that?",
+  "mend.i8.why": "the noun stands where the pronoun was",
+  "mend.i9": "Which sentence says what the note means, and only that?",
+  "mend.i9.why": "the coach is the subject of “laughed”",
+  "mend.i10": "Which sentence says what the note means, and only that?",
+  "mend.i10.why": "one word before the noun does it",
+  "mend.i11": "Which sentence says what the note means, and only that?",
+  "mend.i11.why": "the name comes back",
+  "mend.i12": "Which sentence says what the note means, and only that?",
+  "mend.i12.why": "the adjective stands before “waiter”",
+  "mend.i13": "Which sentence says what the note means, and only that?",
+  "mend.i13.why": "“Grandma’s” names the owner, and “her” has only Grandma to point to",
+  "mend.i14": "Which sentence says what the note means, and only that?",
+  "mend.i14.why": "a new noun for both together",
+  "mend.i15": "Which sentence says what the note means, and only that?",
+  "mend.i15.why": "the exact words settle it; any pronoun can meet a rival",
+  "mend.i16": "Which sentence says what the note means, and only that?",
+  "mend.i16.why": "the truck is the subject of “stopped”",
+  "mend.i17": "Which sentence says what the note means, and only that?",
+  "mend.i17.why": "“your” points to the one spoken to",
+  "mend.i18": "Which sentence says what the note means, and only that?",
+  "mend.i18.why": "the noun is named, and nobody has to guess",
+  "mend.i19": "Which sentence says what the note means, and only that?",
+  "mend.i19.why": "the noun stands in the second part",
+  "mend.i20": "Which sentence says what the note means, and only that?",
+  "mend.i20.why": "“Clean the clock” names it, and the picture cannot hang above itself.",
+  "mend.i21": "Which sentence says what the note means, and only that?",
+  "mend.i21.why": "Nadia is the subject of “may keep”",
+  "mend.i22": "Which sentence says what the note means, and only that?",
+  "mend.i22.why": "the baker is the subject of “smiled,” and “him” cannot be the mayor",
+  "mend.i23": "Which sentence says what the note means, and only that?",
+  "mend.i23.why": "“him” after “Jiho lent” cannot be Jiho",
+  "mend.i24": "Which sentence says what the note means, and only that?",
+  "mend.i24.why": "the cat is the subject; “it” in the clause cannot be the dog"
+ }
+}

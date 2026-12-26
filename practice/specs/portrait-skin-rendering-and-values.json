@@ -1,0 +1,925 @@
+{
+ "topic": "portrait-skin-rendering-and-values",
+ "learner": "self",
+ "understand": {
+  "own": "skin has a tone of its own, from very light to very dark; light and shadow are added to it; every skin is the normal case",
+  "steps": "same lamp, same form: find the tone of the lit side first, then go some steps darker for the shadow; very dark and very light skin need finer steps at one end",
+  "shine": "skin is partly smooth, partly damp: a highlight is mirrored light and can be nearly as light on dark skin as on light skin",
+  "edges": "soft change where the form turns slowly (cheek, forehead); firmer where it turns fast (side of the nose); sharp where a thrown shadow begins",
+  "color": "light goes a little way into skin and comes out again, so thin parts can glow against the light; whether a shadow looks warm or cool depends on the lamp and on what stands nearby",
+  "tone-first": "the order of light and dark makes the form; color can be simple"
+ },
+ "can": {
+  "cause": {
+   "claim": "recognize",
+   "does": "says why a place on a face is lighter or darker"
+  },
+  "step": {
+   "claim": "explain",
+   "does": "plans tones for any skin and finds mistakes"
+  },
+  "eggs": {
+   "claim": "produce",
+   "does": "shades three skins under one lamp"
+  },
+  "edge": {
+   "claim": "transfer",
+   "does": "finds soft, firm and sharp edges and draws them"
+  }
+ },
+ "errors": {
+  "mixes-skin-tone-and-shadow": {
+   "looks": "takes the own tone of the skin for shadow, or the other way round",
+   "suggests": "both are dark on paper",
+   "next": "ask: would it go away if the lamp moved?"
+  },
+  "one-skin-for-all": {
+   "looks": "takes one skin tone as the start for everybody",
+   "suggests": "You may be drawing one model skin and not the skin of this person",
+   "next": "Put down what this person’s skin shows in the light"
+  },
+  "follows-a-color-rule": {
+   "looks": "answers with a fixed rule on warm or cool",
+   "suggests": "such rules are often told",
+   "next": "ask what light falls in, and from where"
+  },
+  "forgets-the-edge": {
+   "looks": "makes all changes of tone alike",
+   "suggests": "may shade by habit",
+   "next": "does the form turn slowly, or fast, or does something throw a shadow?"
+  },
+  "miscounts-steps": {
+   "looks": "the number does not fit the scale",
+   "suggests": "1 is white here, 9 is black",
+   "next": "lay the scale beside the numbers"
+  },
+  "overworks": {
+   "looks": "draws pores and spots everywhere",
+   "suggests": "small things feel like progress",
+   "next": "half close your eyes and look at three big shapes"
+  },
+  "takes-light-for-skin-tone": {
+   "looks": "may be taking light or shadow for the skin’s own tone",
+   "suggests": "You may be taking light or shadow for the skin’s own tone",
+   "next": "Ask: would it go away if the lamp moved?"
+  },
+  "sees-a-turn": {
+   "looks": "may be thinking of a form that turns, although the place does not follow the bend",
+   "suggests": "You may be thinking of a form that turns, although the place does not follow the bend",
+   "next": "Ask: does the tone change slowly along a round part?"
+  },
+  "looks-for-a-blocker": {
+   "looks": "may be thinking that something blocks the light, although nothing stands in the way",
+   "suggests": "You may be thinking that something blocks the light, although nothing stands in the way",
+   "next": "Name the thing between lamp and skin. Is there one?"
+  },
+  "takes-it-for-shine": {
+   "looks": "may be taking a light place for a mirror spot",
+   "suggests": "You may be taking a light place for a mirror spot",
+   "next": "Ask: is it small and bright, and does it move when you move?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "why-lighter-or-darker",
+   "can": "cause",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "cause",
+    "groups": {
+     "o": "the skin’s own tone changes",
+     "f": "the form turns to or from the light",
+     "t": "something throws a shadow on it",
+     "s": "the skin shines: mirrored light"
+    },
+    "items": [
+     {
+      "t": "Freckles across the nose.",
+      "g": "o",
+      "e": {
+       "f": "sees-a-turn",
+       "t": "looks-for-a-blocker",
+       "s": "takes-it-for-shine"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A birthmark on the neck, darker than the skin round it.",
+      "g": "o",
+      "e": {
+       "f": "sees-a-turn",
+       "t": "looks-for-a-blocker",
+       "s": "takes-it-for-shine"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A pale patch on dark skin that is there in any light.",
+      "g": "o",
+      "e": {
+       "f": "sees-a-turn",
+       "t": "looks-for-a-blocker",
+       "s": "takes-it-for-shine"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The lips are a little darker than the chin, on a cloudy day, light from all sides.",
+      "g": "o",
+      "e": {
+       "f": "sees-a-turn",
+       "t": "looks-for-a-blocker",
+       "s": "takes-it-for-shine"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The palm is lighter than the back of the hand, side by side under one lamp.",
+      "g": "o",
+      "e": {
+       "f": "sees-a-turn",
+       "t": "looks-for-a-blocker",
+       "s": "takes-it-for-shine"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A scar is lighter than the arm, whichever way the arm is held.",
+      "g": "o",
+      "e": {
+       "f": "sees-a-turn",
+       "t": "looks-for-a-blocker",
+       "s": "takes-it-for-shine"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Two sisters, same lamp, same pose: one cheek is value 3, the other 6.",
+      "g": "o",
+      "e": {
+       "f": "sees-a-turn",
+       "t": "looks-for-a-blocker",
+       "s": "takes-it-for-shine"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A small dark mole on the chin. You walk round the person, and it stays.",
+      "g": "o",
+      "e": {
+       "f": "sees-a-turn",
+       "t": "looks-for-a-blocker",
+       "s": "takes-it-for-shine"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The forehead gets darker, slowly, toward the side away from the lamp.",
+      "g": "f",
+      "e": {
+       "o": "takes-light-for-skin-tone",
+       "t": "looks-for-a-blocker",
+       "s": "takes-it-for-shine"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "One side of the nose is lighter than the other.",
+      "g": "f",
+      "e": {
+       "o": "takes-light-for-skin-tone",
+       "t": "looks-for-a-blocker",
+       "s": "takes-it-for-shine"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The bottom of the chin is darker than its front. The lamp hangs high.",
+      "g": "f",
+      "e": {
+       "o": "takes-light-for-skin-tone",
+       "t": "looks-for-a-blocker",
+       "s": "takes-it-for-shine"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A round cheek: light in the middle, darker toward the ear, with no sharp line.",
+      "g": "f",
+      "e": {
+       "o": "takes-light-for-skin-tone",
+       "t": "looks-for-a-blocker",
+       "s": "takes-it-for-shine"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The upper lip is darker than the lower one. The person tips the lip out, and it gets lighter.",
+      "g": "f",
+      "e": {
+       "o": "takes-light-for-skin-tone",
+       "t": "looks-for-a-blocker",
+       "s": "takes-it-for-shine"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The hollow at the temple is a little darker on the side that turns from the window.",
+      "g": "f",
+      "e": {
+       "o": "takes-light-for-skin-tone",
+       "t": "looks-for-a-blocker",
+       "s": "takes-it-for-shine"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The head turns to the lamp, and the dark cheek becomes light.",
+      "g": "f",
+      "e": {
+       "o": "takes-light-for-skin-tone",
+       "t": "looks-for-a-blocker",
+       "s": "takes-it-for-shine"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The top of the shoulder is light, and the tone falls off gently down the arm.",
+      "g": "f",
+      "e": {
+       "o": "takes-light-for-skin-tone",
+       "t": "looks-for-a-blocker",
+       "s": "takes-it-for-shine"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A dark shape with a sharp edge lies under the nose.",
+      "g": "t",
+      "e": {
+       "o": "takes-light-for-skin-tone",
+       "f": "sees-a-turn",
+       "s": "takes-it-for-shine"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The brim of a hat makes the upper half of the face dark.",
+      "g": "t",
+      "e": {
+       "o": "takes-light-for-skin-tone",
+       "f": "sees-a-turn",
+       "s": "takes-it-for-shine"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Stripes lie across a cheek. The person stands behind a blind.",
+      "g": "t",
+      "e": {
+       "o": "takes-light-for-skin-tone",
+       "f": "sees-a-turn",
+       "s": "takes-it-for-shine"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The neck is dark right under the jaw, with a clear edge that bends round the neck.",
+      "g": "t",
+      "e": {
+       "o": "takes-light-for-skin-tone",
+       "f": "sees-a-turn",
+       "s": "takes-it-for-shine"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A strand of hair makes a thin dark line on the forehead beside itself.",
+      "g": "t",
+      "e": {
+       "o": "takes-light-for-skin-tone",
+       "f": "sees-a-turn",
+       "s": "takes-it-for-shine"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A pair of glasses makes a dark line on the cheek.",
+      "g": "t",
+      "e": {
+       "o": "takes-light-for-skin-tone",
+       "f": "sees-a-turn",
+       "s": "takes-it-for-shine"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Somebody holds a hand before the lamp, and a hand shape falls on the chin.",
+      "g": "t",
+      "e": {
+       "o": "takes-light-for-skin-tone",
+       "f": "sees-a-turn",
+       "s": "takes-it-for-shine"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A dark spot has the form of the earring that hangs above it.",
+      "g": "t",
+      "e": {
+       "o": "takes-light-for-skin-tone",
+       "f": "sees-a-turn",
+       "s": "takes-it-for-shine"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A small light spot on the ball of the nose. You step to the left, and it moves.",
+      "g": "s",
+      "e": {
+       "o": "takes-light-for-skin-tone",
+       "f": "sees-a-turn",
+       "t": "looks-for-a-blocker"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "After sport the forehead has bright spots.",
+      "g": "s",
+      "e": {
+       "o": "takes-light-for-skin-tone",
+       "f": "sees-a-turn",
+       "t": "looks-for-a-blocker"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "On very dark skin, a narrow, nearly white mark on the cheekbone under a lamp.",
+      "g": "s",
+      "e": {
+       "o": "takes-light-for-skin-tone",
+       "f": "sees-a-turn",
+       "t": "looks-for-a-blocker"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Lip balm: suddenly there is a light dot on the lower lip.",
+      "g": "s",
+      "e": {
+       "o": "takes-light-for-skin-tone",
+       "f": "sees-a-turn",
+       "t": "looks-for-a-blocker"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Powder is put on, and the bright spot on the chin goes away.",
+      "g": "s",
+      "e": {
+       "o": "takes-light-for-skin-tone",
+       "f": "sees-a-turn",
+       "t": "looks-for-a-blocker"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A window with a cross in it can be made out in the light spot on the nose.",
+      "g": "s",
+      "e": {
+       "o": "takes-light-for-skin-tone",
+       "f": "sees-a-turn",
+       "t": "looks-for-a-blocker"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "The bluish light of a screen glints on the forehead, though the skin is brown.",
+      "g": "s",
+      "e": {
+       "o": "takes-light-for-skin-tone",
+       "f": "sees-a-turn",
+       "t": "looks-for-a-blocker"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "A tear on the cheek has a spark of light.",
+      "g": "s",
+      "e": {
+       "o": "takes-light-for-skin-tone",
+       "f": "sees-a-turn",
+       "t": "looks-for-a-blocker"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "plan-the-tones",
+   "can": "step",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "step",
+    "items": [
+     {
+      "id": "i1",
+      "show": "You mixed one “skin color” and used it for five different people.",
+      "a": "It fits one at most.",
+      "no": {
+       "It was not pink enough.": "one-skin-for-all",
+       "It needed more white for all five.": "one-skin-for-all"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A book: “First tone for skin: value 2.” Your made-up person has dark brown skin, value 6 in the light.",
+      "a": "at 6",
+      "no": {
+       "at 2, then darker": "one-skin-for-all",
+       "at 4, in the middle": "one-skin-for-all"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A video says, “Shadows on skin are always warmer than the light side.”",
+      "a": "It depends on the light.",
+      "no": {
+       "It holds for all skins.": "follows-a-color-rule",
+       "Shadows are always cooler.": "follows-a-color-rule"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A face in evening sun; the shadow side looks up at blue sky.",
+      "a": "a bluish one",
+      "no": {
+       "a reddish one, since skin is warm": "follows-a-color-rule",
+       "no color at all": "follows-a-color-rule"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The same face beside an orange wall, shadow side toward the wall.",
+      "a": "an orange hint",
+      "no": {
+       "a blue hint, as outdoors": "follows-a-color-rule",
+       "a green hint, the opposite": "follows-a-color-rule"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Somebody holds a hand before a flashlight in a dark room. The edges of the fingers glow.",
+      "a": "Light gets into skin.",
+      "no": {
+       "Skin makes light of its own.": "follows-a-color-rule",
+       "The bones shine through.": "mixes-skin-tone-and-shadow"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "You make every pore on both cheeks. From two meters away the face looks flat.",
+      "a": "check the big tones",
+      "no": {
+       "add the pores of the forehead": "overworks",
+       "make each pore darker": "overworks"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "You half close your eyes. The face falls into two shapes, light and dark.",
+      "a": "They come first.",
+      "no": {
+       "They show the color of the eyes.": "overworks",
+       "They show which pores matter.": "overworks"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The shadow of the nose is as soft at its edge as the cheek.",
+      "a": "make the shadow’s edge firmer",
+      "no": {
+       "make the cheek’s edge firmer": "forgets-the-edge",
+       "make both lines black": "forgets-the-edge"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A cheek is drawn with a hard line between light and dark.",
+      "a": "a fold or a box",
+      "no": {
+       "a round cheek": "forgets-the-edge",
+       "a wet cheek": "mixes-skin-tone-and-shadow"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Two portraits have the same tones; one is colored green, one brown. Both look round.",
+      "a": "the order of the tones",
+      "no": {
+       "the brown color": "follows-a-color-rule",
+       "the kind of pencil": "overworks"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You darken all skin tones of a face with gray. A friend says it looks dull.",
+      "a": "a darker brown of the same kind",
+      "no": {
+       "white over everything": "miscounts-steps",
+       "a black outline round it": "forgets-the-edge"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Dark skin in soft light: value 6 to 8, with a highlight of 2.",
+      "a": "No, mirrored light can be that light.",
+      "no": {
+       "Yes, dark skin has no highlights.": "one-skin-for-all",
+       "Yes, the lightest may be 6.": "miscounts-steps"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "On a dark face you made the shadow side black all over. The form is gone.",
+      "a": "a few steps in the shadow",
+      "no": {
+       "make the lit side white": "one-skin-for-all",
+       "draw the outline again": "forgets-the-edge"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A freckled arm. You shade each freckle with its own light side and dark side.",
+      "a": "They look like bumps.",
+      "no": {
+       "They look too red.": "follows-a-color-rule",
+       "They look wet.": "mixes-skin-tone-and-shadow"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You have three pencils and one hour for a face.",
+      "a": "light, middle and dark in place",
+      "no": {
+       "freckles, one after the other": "overworks",
+       "the lashes": "overworks"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You take a photo of two friends with their consent. One face is far too dark, the other fine.",
+      "a": "The camera was set for one of them.",
+      "no": {
+       "One of them stood in shadow, surely.": "mixes-skin-tone-and-shadow",
+       "Dark skin cannot be photographed.": "one-skin-for-all"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Which of these is a good first note for a portrait?",
+      "a": "“lit 5, shadow 7, window left”",
+      "no": {
+       "“normal skin, a bit of shadow”": "one-skin-for-all",
+       "“skin color from the tube”": "one-skin-for-all"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "An old hand has many fine wrinkles.",
+      "a": "a few, where the tone turns",
+      "no": {
+       "all, as sharp as you can": "overworks",
+       "none, to be kind": "one-skin-for-all"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A child sits under a tree. Round light patches lie on the face.",
+      "a": "the face with its large tones",
+      "no": {
+       "each patch with its rim": "overworks",
+       "only the patches": "overworks"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The lamp moves to the other side.",
+      "a": "the birthmark",
+      "no": {
+       "the highlight": "mixes-skin-tone-and-shadow",
+       "the shadow of the nose": "mixes-skin-tone-and-shadow"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "One lamp. The lit cheek has value 2. In this light the shadow side is 3 steps darker.",
+      "a": "value 5",
+      "no": {
+       "value 3": "miscounts-steps",
+       "value 4": "miscounts-steps"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Brown skin, lit cheek 5. The shadow side lies 3 steps darker, 1 white, 9 black.",
+      "a": "value 8",
+      "no": {
+       "value 3": "miscounts-steps",
+       "value 9": "miscounts-steps"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Dark skin, lit forehead 6. The lamp is soft: shadows are only 2 steps darker.",
+      "a": "value 8",
+      "no": {
+       "value 4": "miscounts-steps",
+       "value 7": "miscounts-steps"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A hard lamp makes the shadow 4 steps darker. The lit chin is 3.",
+      "a": "value 7",
+      "no": {
+       "value 4": "miscounts-steps",
+       "value 5": "miscounts-steps"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Two made-up people under one lamp. First: lit 2, shadow 5. Second: lit 4.",
+      "a": "value 7",
+      "no": {
+       "value 5": "miscounts-steps",
+       "value 6": "miscounts-steps"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Same lamp for both faces. Face A goes from 3 to 5. The lit side of face B is 6.",
+      "a": "value 8",
+      "no": {
+       "value 5": "miscounts-steps",
+       "value 7": "miscounts-steps"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You shaded one face from 4 (lit) to 7 (shadow). Now a lighter skin beside it: lit side 2.",
+      "a": "value 5",
+      "no": {
+       "value 7": "miscounts-steps",
+       "value 6": "miscounts-steps"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Very dark skin, lit side 7. Your pencil ends at 9. The lamp asks for 4 steps.",
+      "a": "use finer steps between 7 and 9",
+      "no": {
+       "draw the shadow with value 3": "miscounts-steps",
+       "make the lit side value 2": "one-skin-for-all"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Very light skin, lit side 1, highlight on the nose. Bare paper is 1.",
+      "a": "shade the lit side to 2",
+      "no": {
+       "draw a line round the highlight": "forgets-the-edge",
+       "leave both bare": "miscounts-steps"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-skins-one-lamp",
+   "can": "eggs",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "lit sides: 2, 5 and 7",
+      "l": "upper left"
+     },
+     {
+      "a": "lit sides: 3, 4 and 6",
+      "l": "upper right"
+     },
+     {
+      "a": "lit sides: 1.5, 4 and 7",
+      "l": "left"
+     }
+    ]
+   },
+   "materials": "pencil, or a pencil and colored pencils in light, middle and dark brown; paper",
+   "setup": "three egg shapes, each with a simple nose; 1 is white, 9 the darkest; {a}; lamp at the {l}",
+   "ask": "write a small table first: lit side, turning, darkest band, highlight, for each egg | go two or three steps down for each dark side; where the scale ends, use finer steps | shade the big shapes; soft edge on the round side, firm edge under the nose | leave a small highlight on each; on the darkest skin it stands out most | half close your eyes: do all three look equally round? | say aloud: no egg is the normal one; each has its own first tone",
+   "watch": [
+    {
+     "see": "the darkest egg looks flat",
+     "means": "shadow and lit side run together",
+     "next": "lift the lit side one step, or make finer steps"
+    },
+    {
+     "see": "the lightest egg looks flat",
+     "means": "the paper was the lit side and the highlight at once",
+     "next": "shade the lit side a little"
+    },
+    {
+     "see": "all highlights are gray",
+     "means": "they were covered",
+     "next": "lift them out with the eraser"
+    },
+    {
+     "see": "one egg looks like a ball with stripes",
+     "means": "each step has an edge",
+     "next": "rub with a clean pencil stroke over the borders"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade | with paint: paint only with the AP seal, the words \"conforms to ASTM D4236\" and no warning on the label; not for eating; cover cuts first | brush never in the mouth, never shape its tip with the lips | paint water in a wide, marked jar that is no drinking cup; food and drinks off the table; pour it away right after | wash hands with soap and water, never with thinner | no solvent or thinner at all, also none that is “odorless”; no powder pigments; no spray | real oil paint, also the kind that mixes with water, is not used on this card: only after sixth grade, with a grown-up beside you, the AP seal and no warning on the label, and no solvent"
+  },
+  {
+   "id": "which-edge-is-it",
+   "can": "edge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "your own fist, thumb outside",
+      "n": "the thumb throws a shadow on the fingers"
+     },
+     {
+      "b": "a stuffed animal or a doll",
+      "n": "nose or ear throws a shadow on the face"
+     },
+     {
+      "b": "a ball with a paper nose taped on",
+      "n": "the nose throws a shadow on the ball"
+     }
+    ]
+   },
+   "materials": "the model, a flashlight or a window, pencil, paper",
+   "setup": "model: {b}; light from one side; other lamps off",
+   "ask": "look for three edges: a soft one where the form turns slowly, a firm one where it turns fast, a sharp one where a shadow is thrown: {n} | draw three strips, each 6 cm long: soft, firm, sharp | then draw the model, large and simple, and write s, f or x at each edge | move the light a little nearer to the front: which edges moved? which marks stayed? | the marks that stayed belong to the skin or the cloth",
+   "watch": [
+    {
+     "see": "all edges are soft",
+     "means": "the light may be wide, such as a big window",
+     "next": "use a smaller light, such as a flashlight"
+    },
+    {
+     "see": "the thrown shadow has a soft edge too",
+     "means": "it falls far from what throws it",
+     "next": "look close to the thumb or nose"
+    },
+    {
+     "see": "a mark stayed when the light moved",
+     "means": "it belongs to the surface",
+     "next": "write o for own tone"
+    },
+    {
+     "see": "you cannot find a firm edge",
+     "means": "on round things there are few",
+     "next": "look at a knuckle or a fold"
+    }
+   ],
+   "safety": "a flashlight or a cool LED lamp, never into eyes; no candle, no bulb that gets hot; no cloth or paper laid over a lamp; clear the floor before you darken the room; put the cord where nobody trips | do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade | nobody has to use their own skin"
+  }
+ ],
+ "left_out": {
+  "planes of nose and mouth": "portrait-mouth-and-nose-construction",
+  "kinds of shadow": "cast-shadows-and-form-shadows",
+  "mixing exact skin colors": "too many paints and pigments; tone comes first"
+ },
+ "sources": [
+  "https://gurneyjourney.blogspot.com/2017/07/relative-color-temperature-on-skin-tones.html (opened: no fixed rule for warm or cool shadows; it depends)",
+  "https://en.wikipedia.org/wiki/Subsurface_scattering (opened: light enters skin and leaves at another point)",
+  "steps in the numbers: our own simple model, the same number of steps for the same lamp; real skin is not so even"
+ ],
+ "lines": {
+  "cause": "a made-up face under one lamp. why does this place look lighter or darker than the place beside it?",
+  "cause.o": "it would still be there in even light from all sides",
+  "cause.f": "the change follows the bend of the form",
+  "cause.t": "the light is blocked by another part",
+  "cause.s": "a mirror spot moves when lamp or viewer moves",
+  "cause.w1": "they stay when the lamp moves",
+  "cause.w2": "it is part of the skin",
+  "cause.w3": "such patches are part of the skin",
+  "cause.w4": "with even light the difference comes from the skin",
+  "cause.w5": "in dark skin the palm is mostly lighter",
+  "cause.w6": "turning does not change it",
+  "cause.w7": "their skins have different tones",
+  "cause.w8": "it belongs to the skin",
+  "cause.w9": "the form turns away",
+  "cause.w10": "one plane faces the lamp",
+  "cause.w11": "the bottom looks down",
+  "cause.w12": "the cheek bends back",
+  "cause.w13": "the lip now faces the lamp",
+  "cause.w14": "the surface dips and turns",
+  "cause.w15": "now this side faces the light",
+  "cause.w16": "the arm looks sideways, not up",
+  "cause.w17": "the nose blocks the lamp",
+  "cause.w18": "the brim stands in the way",
+  "cause.w19": "the slats block the light in turns",
+  "cause.w20": "the jaw is in the way",
+  "cause.w21": "the line moves when the hair moves",
+  "cause.w22": "the frame blocks the light",
+  "cause.w23": "the hand is between lamp and face",
+  "cause.w24": "the ring stops the light",
+  "cause.w25": "mirrored light depends on where you stand",
+  "cause.w26": "damp skin mirrors the lamp",
+  "cause.w27": "mirrored light can be bright on any skin",
+  "cause.w28": "the balm makes it smooth",
+  "cause.w29": "powder makes the surface dull",
+  "cause.w30": "it is a small mirror picture",
+  "cause.w31": "mirrored light keeps the lamp’s color",
+  "cause.w32": "water is smooth",
+  "step.i1": "What went wrong?",
+  "step.i1.why": "Every skin has its own tone. Look first, then mix.",
+  "step.i2": "Where do you begin?",
+  "step.i2.why": "The first tone is the lit skin of this person.",
+  "step.i3": "What is true?",
+  "step.i3.why": "Blue sky or an orange wall can fill the same shadow with other colors.",
+  "step.i4": "Which color can creep into the shadow?",
+  "step.i4.why": "The shadow gets its light from the sky.",
+  "step.i5": "What do you expect in the shadow?",
+  "step.i5.why": "The wall sends its light into the shadow.",
+  "step.i6": "What does it show?",
+  "step.i6.why": "It goes in, is thrown about inside and comes out again, mostly reddish.",
+  "step.i7": "What do you do?",
+  "step.i7.why": "Form comes from large tones. Few small marks are enough.",
+  "step.i8": "What are they good for?",
+  "step.i8.why": "If the big shapes are right, the face has form.",
+  "step.i9": "What do you change?",
+  "step.i9.why": "Close to what throws it, a thrown shadow has a sharp edge. A cheek turns slowly.",
+  "step.i10": "What does it look like?",
+  "step.i10.why": "A hard edge tells of a sudden turn.",
+  "step.i11": "What carries the form?",
+  "step.i11.why": "The eye reads light and dark as form, in any color.",
+  "step.i12": "What could you try?",
+  "step.i12.why": "A darker version of the skin color keeps more color than gray does. Try both on scrap paper.",
+  "step.i13": "Is the 2 a mistake?",
+  "step.i13.why": "The highlight mirrors the lamp and does not take the tone of the skin.",
+  "step.i14": "What helps?",
+  "step.i14.why": "Shadows on dark skin have steps too, only finer ones.",
+  "step.i15": "What is odd?",
+  "step.i15.why": "Freckles are flat. They change the tone, not the form.",
+  "step.i16": "What gets most of the time?",
+  "step.i16.why": "From large to small.",
+  "step.i17": "What does it tell?",
+  "step.i17.why": "A camera chooses how light to make a picture. Set for one face, it can miss the other.",
+  "step.i18": "Choose the best one.",
+  "step.i18.why": "Numbers and the place of the light can be used by anybody. No skin is more normal than another.",
+  "step.i19": "How many do you draw?",
+  "step.i19.why": "A few well-placed marks let the eye fill in the rest.",
+  "step.i20": "What do you draw first?",
+  "step.i20.why": "The patches lie on the form and bend with it.",
+  "step.i21": "What stays where it was?",
+  "step.i21.why": "What belongs to the skin does not follow the lamp.",
+  "step.i22": "Which value does the shadow side get?",
+  "step.i22.why": "2 plus 3 is 5. This is a simple game model.",
+  "step.i23": "Which value does the shadow side get?",
+  "step.i23.why": "5 plus 3 is 8. This is a simple game model.",
+  "step.i24": "Which value does the shadow side get?",
+  "step.i24.why": "6 plus 2 is 8. This is a simple game model.",
+  "step.i25": "Which value does the shadow side get?",
+  "step.i25.why": "3 plus 4 is 7. This is a simple game model.",
+  "step.i26": "Which shadow value fits the second, with the same number of steps?",
+  "step.i26.why": "The first goes 3 steps down, so the second does too: 4 plus 3. This is a simple game model.",
+  "step.i27": "Which shadow value fits the second, with the same number of steps?",
+  "step.i27.why": "The first goes 2 steps down, so the second does too: 6 plus 2. This is a simple game model.",
+  "step.i28": "Which shadow value fits the second, with the same number of steps?",
+  "step.i28.why": "The first goes 3 steps down, so the second does too: 2 plus 3. This is a simple game model.",
+  "step.i29": "What do you do?",
+  "step.i29.why": "There is room for two full steps only, so divide them more finely. The highlight may still be very light.",
+  "step.i30": "How do you make room for the highlight?",
+  "step.i30.why": "The highlight must be lighter than what lies round it."
+ }
+}

@@ -88,7 +88,7 @@
   }
  },
  "lines": {
-  "job": "What does the thing mainly do here?",
+  "job": "What does the thing mainly do here? Tap one. Then tap the check mark.",
   "job.g": "Something is kept safe by it.",
   "job.t": "Something is in danger because of it.",
   "job.h": "Something gets well or begins again.",
@@ -125,7 +125,7 @@
   "job.w30": "People believe the sign.",
   "job.w31": "The smile is false.",
   "job.w32": "The lights promise company.",
-  "from": "What does this reading rest on?",
+  "from": "What does this reading rest on? Tap one. Then tap the check mark.",
   "from.s": "Words or events in it support the reading.",
   "from.p": "Graves, buildings, customs or other texts support it.",
   "from.l": "The meaning is pasted on, without a look at story or people.",

@@ -1,0 +1,207 @@
+{
+ "title": "Keeping damp and mold away",
+ "intro": "You are learning where damp comes from and how a home gets rid of it. You read a meter and keep a log.",
+ "errors": {
+  "treats-the-trace": {
+   "means": "This cleans or covers the sign and leaves the cause. What is out of sight is not mended.",
+   "next": "Ask what made this, and whether it is still there."
+  },
+  "reads-past-the-case": {
+   "means": "A word or a number in the case was passed over. You may have read fast.",
+   "next": "Read the case again and put a finger on each number, time and place."
+  },
+  "sure-too-soon": {
+   "means": "This calls something proved that is only possible. One sign may look like the whole story.",
+   "next": "Name one other cause that would leave the same sign."
+  },
+  "does-not-know-it-yet": {
+   "means": "This answer does not fit the case. This fact may be new to you.",
+   "next": "Read the reason, then find the word in the case that points to it."
+  },
+  "old-rule": {
+   "means": "This follows a rule that many people repeat. You may have heard it often and never tested it.",
+   "next": "Ask what would have to be true for this rule to work here."
+  },
+  "goes-by-price": {
+   "means": "Here the price decided alone. You may be seeing only the number at the bottom.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "more-is-better": {
+   "means": "This takes more force, more product or a bigger size. More does not always help.",
+   "next": "Ask where the extra goes."
+  },
+  "waits-too-long": {
+   "means": "This puts off something that gets worse by itself. You may be looking at today only.",
+   "next": "Ask what water, weight or weather will do to this in a year."
+  },
+  "goes-by-the-look": {
+   "means": "This goes by how it looks. What matters may not be visible.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "wrong-number": {
+   "means": "This number does not fit. You may have used the wrong size, unit or step.",
+   "next": "Write each number with its unit, then do the sum again."
+  },
+  "stays-in-danger": {
+   "means": "This step leaves somebody in danger. It may not be clear yet who could get hurt.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "damp-as-k": {
+   "means": "A drier home sounds like water kept out. But this works on the vapor in the air.",
+   "next": "Ask whether rain, ground or pipe water is stopped here."
+  },
+  "damp-as-g": {
+   "means": "The place ends up drier, so it sounds like drying the air. But this stops liquid water on its way.",
+   "next": "Ask whether vapor in the air changes first."
+  },
+  "damp-as-t": {
+   "means": "It is a small step, so it may seem to hide something. But it really stops or removes water.",
+   "next": "Ask whether less water is there afterward."
+  }
+ },
+ "tasks": {
+  "what-does-it-do": {
+   "title": "What does it do?",
+   "about": "This checks that you can tell stopping water, drying air and hiding a sign apart."
+  },
+  "read-the-damp-log": {
+   "title": "Read the damp log",
+   "about": "This checks that you can read humidity numbers and choose a step."
+  },
+  "slope-of-the-soil": {
+   "title": "The slope of the soil",
+   "about": "This checks that you can work out amounts that grow together."
+  },
+  "water-out-of-the-air": {
+   "title": "Water out of the air",
+   "materials": "Two shut metal cans or drink boxes, one from the refrigerator and one from the shelf. A dry cloth, a clock, paper and a pencil. A humidity meter if there is one.",
+   "setup": "Wipe both cans dry and stand them side by side on the dry cloth.\nYour question: {q}.",
+   "say": "Write your bet.\nLook at both cans after 5, 10 and 15 minutes and draw what you see.\nWipe the cold can dry: does the water come back?\nWhere did the water come from, and how do you know that the can does not leak?\nThen compare:\n{key}\nNow the home: {home}.\nWrite one change that would make fewer drops there.",
+   "watch": [
+    {
+     "see": "If no drops come:",
+     "means": "The air is dry, and that is a result.",
+     "next": "Try again in the kitchen or on a rainy day."
+    },
+    {
+     "see": "If you think that the can leaks:",
+     "means": "Test it.",
+     "next": "Weigh in your hand: is it still full? Look at the warm can beside it."
+    },
+    {
+     "see": "If the drops run together:",
+     "means": "More and more water is settling.",
+     "next": "Lift the can and look at the ring on the cloth."
+    },
+    {
+     "see": "If your change for the home is “wipe it”:",
+     "means": "Wiping takes away the trace.",
+     "next": "Find a step that makes less steam, sends it out or warms the surface."
+    }
+   ],
+   "safety": "Shut cans only, nothing electric beside them; wipe up drops on the floor. You stay away from the stove. The test needs no mold and no wet wall. Mold: you keep away from it. A healthy grown-up with an N95 mask, gloves and goggles can often clean a hard surface when the patch is under about 10 square feet. A larger patch, sewage, or mold inside walls: a professional. Never mix bleach with any other cleaner: with ammonia or an acid such as vinegar it makes poison gas.",
+   "values": {
+    "the cold one, if the room is not very dry. The water was in the air; the shut can loses none": "The cold one, if the room is not very dry. The water was in the air; the shut can loses none.",
+    "the damper the room, the sooner the drops. In very dry air the can may stay dry": "The damper the room, the sooner the drops. In very dry air the can may stay dry.",
+    "the free strip gets wet, and the outside of the sock stays drier, because the sock keeps room air away from the metal": "The free strip gets wet. The outside of the sock stays drier, because the sock keeps room air away from the metal.",
+    "when the can is about as warm as the room. Warm surfaces get no drops": "When the can is about as warm as the room. Warm surfaces get no drops."
+   }
+  }
+ },
+ "lines": {
+  "damp": "A family wants no damp and no mold. What does this do? Tap one. Then tap the check mark.",
+  "damp.k": "Liquid water does not get to the place.",
+  "damp.g": "Less vapor is made, or it is sent out.",
+  "damp.t": "The sign is gone for a while, and the water is not.",
+  "damp.w1": "Roof water reaches the ground far away.",
+  "damp.w2": "Rain runs off instead of standing at the wall.",
+  "damp.w3": "The joint is closed again.",
+  "damp.w4": "Water stays in the gutter and does not run down the wall.",
+  "damp.w5": "The source inside the wall is stopped.",
+  "damp.w6": "Shower water stays in the tub.",
+  "damp.w7": "A weak hose is a flood that has not come yet.",
+  "damp.w8": "Rain no longer fills it.",
+  "damp.w9": "Water no longer creeps under the floor.",
+  "damp.w10": "It is gone before it rises to the floor.",
+  "damp.w11": "Steam leaves through the duct.",
+  "damp.w12": "Less steam gets into the kitchen.",
+  "damp.w13": "A load of wash gives off liters of water.",
+  "damp.w14": "Vapor leaves where it is made.",
+  "damp.w15": "Damp air is swapped for dry air.",
+  "damp.w16": "Hot, wet air no longer fills the laundry room.",
+  "damp.w17": "It takes water out of the air.",
+  "damp.w18": "Less steam is made.",
+  "damp.w19": "Less water rises into the room.",
+  "damp.w20": "Plants give off water all day.",
+  "damp.w21": "The wall behind the paint is as wet as before.",
+  "damp.w22": "The smell is covered.",
+  "damp.w23": "Nobody sees it, and it goes on.",
+  "damp.w24": "The paper even feeds the mold.",
+  "damp.w25": "It comes back, since the room stays wet.",
+  "damp.w26": "The wood below keeps rotting.",
+  "damp.w27": "The nose is fooled, the wall is not.",
+  "damp.w28": "The leak is still there.",
+  "damp.w29": "The water is shut in behind it.",
+  "damp.w30": "That helps the sill, and the damp air makes new drops.",
+  "log.i1": "What does the row show? Tap one. Then tap the check mark.",
+  "log.i1.why": "The peak is short, and the air comes back to where it was.",
+  "log.i2": "What is different? Tap one. Then tap the check mark.",
+  "log.i2.why": "Only the fan was changed, and one hour later 84 is left in place of 50.",
+  "log.i3": "Where does the water come from? Tap one. Then tap the check mark.",
+  "log.i3.why": "People breathe out water all night; fresh air in the morning helps.",
+  "log.i4": "What fits first? Tap one. Then tap the check mark.",
+  "log.i4.why": "Muggy outdoor air turns to water on cool basement walls.",
+  "log.i5": "What does the number say? Tap one. Then tap the check mark.",
+  "log.i5.why": "Below 30 is dry; noses and wood notice it, mold does not.",
+  "log.i6": "How can that be? Tap one. Then tap the check mark.",
+  "log.i6.why": "Cold air next to the wall can hold less water, so some of it settles.",
+  "log.i7": "What is the cheapest first step? Tap one. Then tap the check mark.",
+  "log.i7.why": "Warm room air can then pass behind it.",
+  "log.i8": "What was left out? Tap one. Then tap the check mark.",
+  "log.i8.why": "The EPA says: fix the water problem; killing mold does not dry a wall.",
+  "log.i9": "What does the smell say? Tap one. Then tap the check mark.",
+  "log.i9.why": "The EPA names a moldy smell without a visible source as a sign of hidden mold.",
+  "log.i10": "By when must it be dry? Tap one. Then tap the check mark.",
+  "log.i10.why": "24 to 48 hours, says the EPA.",
+  "log.i11": "What does the test say? Tap one. Then tap the check mark.",
+  "log.i11.why": "Noise is no air; the duct may be blocked.",
+  "log.i12": "Why is that bad? Tap one. Then tap the check mark.",
+  "log.i12.why": "Air from bath and kitchen has to go outdoors.",
+  "log.i13": "How much is that over 5 feet? Tap one. Then tap the check mark.",
+  "log.i13.why": "Half the length, half the fall.",
+  "log.i14": "What is bought first? Tap one. Then tap the check mark.",
+  "log.i14.why": "A machine that dries a wall while rain pours on it never ends its work.",
+  "log.i15": "What do they cost in the first year? Tap one. Then tap the check mark.",
+  "log.i15.why": "300 plus 12 × 20 (invented prices).",
+  "log.i16": "What does the saying forget? Tap one. Then tap the check mark.",
+  "log.i16.why": "A tight home needs planned fresh air.",
+  "log.i17": "Which plan fits B? Tap one. Then tap the check mark.",
+  "log.i17.why": "In B damp air turns to water on cold metal; drier air helps too.",
+  "log.i18": "What may be the way in? Tap one. Then tap the check mark.",
+  "log.i18.why": "It is low, even and has no season; a professional looks.",
+  "log.i19": "What does the EPA say about the size? Tap one. Then tap the check mark.",
+  "log.i19.why": "2 × 3 is 6; you stay out of the room.",
+  "log.i20": "What do you say? Tap one. Then tap the check mark.",
+  "log.i20.why": "Never mix bleach with any other cleaner.",
+  "log.i21": "What do you do with the 4? Tap one. Then tap the check mark.",
+  "log.i21.why": "For a plan it matters whether it is 45 or 75, not 51 or 55.",
+  "log.i22": "What does the fourth number show? Tap one. Then tap the check mark.",
+  "log.i22.why": "One thing was changed on one day, and the number fell.",
+  "log.i23": "What does mold really need? Tap one. Then tap the check mark.",
+  "log.i23.why": "It grows well in the dark.",
+  "log.i24": "Which letter works best? Tap one. Then tap the check mark.",
+  "log.i24.why": "Dates, sizes and photos show that the owner knew.",
+  "log.i25": "What is missing? Tap one. Then tap the check mark.",
+  "log.i25.why": "The steam is still in the room when the water stops; the fan runs on until the mirror is clear.",
+  "log.i26": "Who cleans? Tap one. Then tap the check mark.",
+  "log.i26.why": "Sewage carries germs; everybody else stays out.",
+  "log.i27": "Why is that a bad idea? Tap one. Then tap the check mark.",
+  "log.i27.why": "The EPA advises to think of a professional; in an old home the wall may hold lead or asbestos too.",
+  "log.i28": "Which change helps most? Tap one. Then tap the check mark.",
+  "log.i28.why": "One step this week, with a name beside it; begin with the largest source of water.",
+  "log.i29": "What does the full bucket show? Tap one. Then tap the check mark.",
+  "log.i29.why": "Look at the meter: the bucket fills as long as new damp comes in.",
+  "log.i30": "Which two things help at once? Tap one. Then tap the check mark.",
+  "log.i30.why": "Less steam, and what is left goes outdoors."
+ }
+}

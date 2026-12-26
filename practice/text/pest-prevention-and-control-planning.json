@@ -1,0 +1,241 @@
+{
+ "title": "Planning against pests",
+ "intro": "You are learning to set a limit, watch, prevent and only then control. You look and write, and grown-ups handle traps and poison.",
+ "errors": {
+  "sure-too-soon": {
+   "means": "This calls something proved that is only possible. One sign may look like the whole story.",
+   "next": "Name one other cause that would leave the same sign."
+  },
+  "does-not-know-it-yet": {
+   "means": "This answer does not fit the case. This fact may be new to you.",
+   "next": "Read the reason, then find the word in the case that points to it."
+  },
+  "more-is-better": {
+   "means": "This takes more force, more product or a bigger size. More does not always help.",
+   "next": "Ask where the extra goes."
+  },
+  "reads-past-the-case": {
+   "means": "A word or a number in the case was passed over. You may have read fast.",
+   "next": "Read the case again and put a finger on each number, time and place."
+  },
+  "old-rule": {
+   "means": "This follows a rule that many people repeat. You may have heard it often and never tested it.",
+   "next": "Ask what would have to be true for this rule to work here."
+  },
+  "stays-in-danger": {
+   "means": "This step leaves somebody in danger. It may not be clear yet who could get hurt.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "goes-by-price": {
+   "means": "Here the price decided alone. You may be seeing only the number at the bottom.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "waits-too-long": {
+   "means": "This puts off something that gets worse by itself. You may be looking at today only.",
+   "next": "Ask what water, weight or weather will do to this in a year."
+  },
+  "goes-by-the-look": {
+   "means": "This goes by how it looks. What matters may not be visible.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "wrong-number": {
+   "means": "This number does not fit. You may have used the wrong size, unit or step.",
+   "next": "Write each number with its unit, then do the sum again."
+  },
+  "does-too-much": {
+   "means": "This job belongs to a grown-up or a licensed professional. You may want to help or to save money.",
+   "next": "Ask what is the worst thing that could happen, and who is trained for it."
+  },
+  "counts-the-lines": {
+   "means": "This counts the lines of the chart and leaves out their value. Each line may look like one.",
+   "next": "Read the number beside the first line to see how much one step is."
+  },
+  "leaves-a-bar-out": {
+   "means": "One bar is missing from the sum. You may have jumped over a small one.",
+   "next": "Touch each bar once while you add."
+  },
+  "adds-instead": {
+   "means": "This adds where the question asks how many more. The word “more” can sound like a sign to add.",
+   "next": "Draw a line from the lower bar to the higher one and read the gap."
+  },
+  "reads-one-bar": {
+   "means": "This is the height of one bar, and the question asks for a difference.",
+   "next": "Read the second bar too, then compare."
+  },
+  "reads-the-wrong-bar": {
+   "means": "This is the bar of another room. You may have slipped to the neighbor.",
+   "next": "Find the name first, then go up."
+  },
+  "one-line-off": {
+   "means": "This is one line too high or too low. A line may have been counted twice.",
+   "next": "Follow the top of the bar to the side with a finger."
+  },
+  "step-as-l": {
+   "means": "It belongs to a good plan, so it sounds like a rule. But nothing here says when to act.",
+   "next": "Look for a number or a sign that starts the next step."
+  },
+  "step-as-w": {
+   "means": "Somebody has looked closely before this. But here something is decided or changed.",
+   "next": "Ask whether this only collects facts."
+  },
+  "step-as-p": {
+   "means": "It helps against pests, so it sounds like prevention. But it takes away no food, water, shelter or way in.",
+   "next": "Ask whether it works before an animal comes."
+  },
+  "step-as-c": {
+   "means": "Something is done about pests, so it sounds like control. But no animal that is there is removed.",
+   "next": "Ask which animals are fewer right afterward."
+  }
+ },
+ "tasks": {
+  "which-step-of-the-plan": {
+   "title": "Which step is this?",
+   "about": "This checks that you can tell the four steps of a pest plan apart."
+  },
+  "does-the-plan-work": {
+   "title": "Does the plan work?",
+   "about": "This checks that you can read counts and judge a pest plan."
+  },
+  "count-on-the-cards": {
+   "title": "Count on the cards",
+   "about": "This checks that you can read a bar chart of counts."
+  },
+  "plan-with-a-limit": {
+   "title": "A plan with a limit",
+   "materials": "Paper, a pencil, a ruler.",
+   "setup": "The case: {case}.",
+   "say": "Make four boxes: limit, watch, prevent, control.\nLimit: what is still fine, and what is not?\nWatch: who looks where, how often, and what goes into the notes.\nPrevent: three things that take away food, water, shelter or the way in.\nControl: the mildest way that could work, and who does it.\nThen compare:\n{key}\nWrite the date of the next look, and one number that would show success.",
+   "watch": [
+    {
+     "see": "If your limit says “none at all”:",
+     "means": "For mice and termites that is right, for ants it brings endless work.",
+     "next": "Ask: what harm does one do?"
+    },
+    {
+     "see": "If the box for control is the fullest:",
+     "means": "The plan has turned into a hunt.",
+     "next": "Move one idea to the box for prevention."
+    },
+    {
+     "see": "If your own name stands beside a trap, a bait or a nest:",
+     "means": "That is work for a grown-up or a firm.",
+     "next": "Take the looking and the writing."
+    },
+    {
+     "see": "If you have no number for success:",
+     "means": "Then nobody can tell whether it works.",
+     "next": "Write a count, a place and a number of weeks."
+    }
+   ],
+   "safety": "Made-up cases, paper only. Bats, wasps, mice, rats, nests and droppings: you never touch, sweep or chase them. Tell a grown-up. After any contact with a bat, alive or dead, a grown-up calls a doctor or the health department. Bait, traps and sprays are for grown-ups, by the label, in their own container, locked up. Swallowed, breathed in, on skin or in an eye: call Poison Help 1-800-222-1222 at once; 911 if somebody collapses, has a seizure, has trouble breathing or cannot be woken.",
+   "values": {
+    "limit: a few single ants are fine, a trail is not. Prevent: lidded boxes, wiped table, closed gap. Control: soapy water on the trail. Success: no trail for two weeks": "Limit: a few single ants are fine, a trail is not. Prevent: lidded boxes, wiped table, closed gap. Control: soapy water on the trail. Success: no trail for two weeks.",
+    "limit: more than one or two a week. Prevent: throw out what is infested, wipe, jars. Control: the vacuum. Success: no moths for six weeks": "Limit: more than one or two a week. Prevent: throw out what is infested, wipe, jars. Control: the vacuum. Success: no moths for six weeks.",
+    "limit: one sign is enough. Watch: hour and place, from the bed. Prevent and control: the landlord’s job; letter with dates. You touch no droppings": "Limit: one sign is enough. Watch: hour and place, from the bed. Prevent and control: the landlord’s job; letter with dates. You touch no droppings.",
+    "limit: a nest above a door is too much. Watch from far away. Control: a trained firm. Prevent: gaps are closed later, when the nest is empty": "Limit: a nest above a door is too much. Watch from far away. Control: a trained firm. Prevent: gaps are closed later, when the nest is empty."
+   }
+  }
+ },
+ "lines": {
+  "ipm": "A family makes a pest plan. Which step is this? Tap one. Then tap the check mark.",
+  "ipm.l": "It says beforehand what is too much.",
+  "ipm.w": "It collects facts and changes nothing yet.",
+  "ipm.p": "It takes away food, water, shelter or the way in.",
+  "ipm.c": "It acts on the animals that are there.",
+  "ipm.w1": "The family has drawn a line before it is crossed.",
+  "ipm.w2": "A number says when it is time.",
+  "ipm.w3": "A dangerous pest gets a strict line.",
+  "ipm.w4": "The line says that nothing has to happen.",
+  "ipm.w5": "Each room has its own line.",
+  "ipm.w6": "The line is one sign, because mice carry germs and multiply.",
+  "ipm.w7": "The line is written before anybody is annoyed.",
+  "ipm.w8": "There is no number for a bat, since rabies kills.",
+  "ipm.w9": "The count goes into the notes.",
+  "ipm.w10": "The name comes before the plan.",
+  "ipm.w11": "A map of sightings.",
+  "ipm.w12": "Looking and noting.",
+  "ipm.w13": "Time and place are facts.",
+  "ipm.w14": "Naming by somebody who knows.",
+  "ipm.w15": "Comparing shows if it gets better.",
+  "ipm.w16": "Watching from far away.",
+  "ipm.w17": "No food left open.",
+  "ipm.w18": "The way in is shut.",
+  "ipm.w19": "No water for thirsty insects.",
+  "ipm.w20": "The bridge is gone.",
+  "ipm.w21": "The gap at the floor is closed.",
+  "ipm.w22": "No shelter beside the home.",
+  "ipm.w23": "The smell no longer calls anybody.",
+  "ipm.w24": "Fewer dark hiding places.",
+  "ipm.w25": "Traps act on the mice that are there.",
+  "ipm.w26": "This trail ends, by the mildest means.",
+  "ipm.w27": "It acts on the roaches that are there, in one closed place.",
+  "ipm.w28": "A trained person acts on a dangerous pest.",
+  "ipm.w29": "The animals are removed without poison.",
+  "ipm.w30": "Heat kills them, and trained people do it.",
+  "ipm.w31": "A small spot, not a cloud over everything.",
+  "ipm.w32": "The insects leave, and nobody is harmed.",
+  "plan.i1": "What do the counts say? Tap one. Then tap the check mark.",
+  "plan.i1.why": "The number falls week by week; keep on and look again.",
+  "plan.i2": "What does the family change? Tap one. Then tap the check mark.",
+  "plan.i2.why": "The numbers stand still, so the cause is still there.",
+  "plan.i3": "Why can they not be compared? Tap one. Then tap the check mark.",
+  "plan.i3.why": "Same place, same card, same number of days.",
+  "plan.i4": "Can a mouse get in? Tap one. Then tap the check mark.",
+  "plan.i4.why": "The CDC says: 1/4 inch, as wide as a pencil.",
+  "plan.i5": "What does a good plan say? Tap one. Then tap the check mark.",
+  "plan.i5.why": "A plan has a limit, and one wasp is below it.",
+  "plan.i6": "What do you do? Tap one. Then tap the check mark.",
+  "plan.i6.why": "A nest at a home is for a trained firm; a closed hole can drive them indoors.",
+  "plan.i7": "What is wrong with it? Tap one. Then tap the check mark.",
+  "plan.i7.why": "The name comes first; broad spraying is the last resort, says the EPA.",
+  "plan.i8": "Who can settle it? Tap one. Then tap the check mark.",
+  "plan.i8.why": "The plan for one does not fit the other.",
+  "plan.i9": "What may happen? Tap one. Then tap the check mark.",
+  "plan.i9.why": "Spray near bait can spoil it; the label says so.",
+  "plan.i10": "What do you do? Tap one. Then tap the check mark.",
+  "plan.i10.why": "A bite may not show, and rabies kills; after contact a doctor or the health department is called at once.",
+  "plan.i11": "Who cleans, and how? Tap one. Then tap the check mark.",
+  "plan.i11.why": "Dry sweeping sends germs into the air; the CDC says to soak them with disinfectant first.",
+  "plan.i12": "What costs nothing and can start today? Tap one. Then tap the check mark.",
+  "plan.i12.why": "Prevention is mostly work and little money.",
+  "plan.i13": "Why does cleaning alone not do it? Tap one. Then tap the check mark.",
+  "plan.i13.why": "The landlord has to plan for the whole building.",
+  "plan.i14": "What helps the family most? Tap one. Then tap the check mark.",
+  "plan.i14.why": "A written note with dates shows since when the owner has known.",
+  "plan.i15": "What would you ask for? Tap one. Then tap the check mark.",
+  "plan.i15.why": "The FTC has warned sellers of such devices about claims without proof.",
+  "plan.i16": "What does it do? Tap one. Then tap the check mark.",
+  "plan.i16.why": "The limit is per week, and no week has reached it.",
+  "plan.i17": "What did the traps not do? Tap one. Then tap the check mark.",
+  "plan.i17.why": "Traps take the animals that are there; the open hole brings new ones.",
+  "plan.i18": "What is it doing for the family? Tap one. Then tap the check mark.",
+  "plan.i18.why": "Many small hunters help; a broad spray would kill them too.",
+  "plan.i19": "Why is that no praise in a pest plan? Tap one. Then tap the check mark.",
+  "plan.i19.why": "A good plan aims at one pest in one place.",
+  "plan.i20": "Which ones? Tap one. Then tap the check mark.",
+  "plan.i20.why": "Date, hour, number and path can be compared next week.",
+  "plan.i21": "Why does A come first? Tap one. Then tap the check mark.",
+  "plan.i21.why": "And no poison gets near food.",
+  "plan.i22": "After how many months is closing cheaper? Tap one. Then tap the check mark.",
+  "plan.i22.why": "3 × 40 is 120; from the fourth month on it costs less (invented prices).",
+  "plan.i23": "What is the next line of the plan? Tap one. Then tap the check mark.",
+  "plan.i23.why": "No new signs is good news, and a later look makes sure.",
+  "plan.i24": "What could the tubes be? Tap one. Then tap the check mark.",
+  "plan.i24.why": "One such sign is enough: a grown-up calls a licensed firm.",
+  "plan.i25": "What was never made? Tap one. Then tap the check mark.",
+  "plan.i25.why": "Treating the visitor of the day leaves the door open.",
+  "plan.i26": "What is the first thought? Tap one. Then tap the check mark.",
+  "plan.i26.why": "Children and pets eat what they find; Poison Help is 1-800-222-1222.",
+  "plan.i27": "What does a patient plan do? Tap one. Then tap the check mark.",
+  "plan.i27.why": "Ladybugs eat aphids; the limit is not reached by one rose.",
+  "plan.i28": "What does the look find that nobody has seen yet? Tap one. Then tap the check mark.",
+  "plan.i28.why": "A gap closed in summer is cheaper than a nest in winter.",
+  "plan.i29": "Which line may carry your name? Tap one. Then tap the check mark.",
+  "plan.i29.why": "Looking and writing hurt nobody and hold the plan together.",
+  "plan.i30": "What happens first? Tap one. Then tap the check mark.",
+  "plan.i30.why": "A blocked vent can start a fire; many nests are protected by law.",
+  "beetles.read": "How many beetles were counted in this room: {a}?",
+  "beetles.more": "How many more were counted in the first room than in the second? First: {a}. Second: {b}.",
+  "beetles.all": "How many were counted in all four rooms together?"
+ }
+}

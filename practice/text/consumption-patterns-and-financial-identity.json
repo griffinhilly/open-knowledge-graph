@@ -1,0 +1,270 @@
+{
+ "title": "Why we buy what we buy",
+ "intro": "You are learning that things do a job and also say something. You look for the reasons behind a purchase without judging anybody.",
+ "errors": {
+  "whatisthemainr-as-u": {
+   "means": "You may have looked only at what the thing does.",
+   "next": "What else moved them to buy it?"
+  },
+  "whatisthemainr-as-o": {
+   "means": "You may see a wish to be seen where there is none.",
+   "next": "Is anybody else meant to see it?"
+  },
+  "whatisthemainr-as-h": {
+   "means": "You may take a real choice for a habit.",
+   "next": "Was there a choice today?"
+  },
+  "whatisthemainr-as-f": {
+   "means": "You may see a passing feeling where another reason is stronger.",
+   "next": "Does the sentence name a feeling just before buying?"
+  },
+  "gives-the-named-price": {
+   "means": "You may have given the price with the name.",
+   "next": "Take the plain price off."
+  },
+  "adds-both-prices": {
+   "means": "You may have added the two prices.",
+   "next": "How much more is one than the other?"
+  },
+  "all-of-the-raise": {
+   "means": "You may have missed that spending rose too.",
+   "next": "What is left of it?"
+  },
+  "gives-one-side": {
+   "means": "You may have given just one of the two numbers.",
+   "next": "Compare the two."
+  },
+  "one-off-by-one": {
+   "means": "You may have slipped by one in the times table.",
+   "next": "Check by multiplying back."
+  },
+  "gives-the-plain-price": {
+   "means": "You may have given the plain price.",
+   "next": "What is on top of it?"
+  },
+  "loses-a-ten": {
+   "means": "You may have lost or gained a ten.",
+   "next": "Count up from the smaller number."
+  },
+  "times-too-much": {
+   "means": "You may have multiplied instead of shared.",
+   "next": "More uses make one use cheaper."
+  },
+  "adds-the-changes": {
+   "means": "You may have added the two changes.",
+   "next": "One brings money in and one takes it out."
+  },
+  "half-the-times": {
+   "means": "You may have shared by half the number of times.",
+   "next": "Count the times again."
+  },
+  "price-of-all": {
+   "means": "You may have given the price of all of it.",
+   "next": "Share it by the number of times."
+  },
+  "price-is-quality": {
+   "means": "You may take a high price as a sign of quality.",
+   "next": "What exactly is better about it?"
+  },
+  "judges": {
+   "means": "You may be judging the person.",
+   "next": "What did the person hope for?"
+  },
+  "one-reason-only": {
+   "means": "You may see one reason only.",
+   "next": "What else could be behind it?"
+  },
+  "thing-makes-the-person": {
+   "means": "You may think that a thing makes somebody better.",
+   "next": "What is the person without it?"
+  },
+  "joy-lasts": {
+   "means": "You may think that the first joy stays.",
+   "next": "How was it with the last new thing?"
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again. What follows from it?"
+  }
+ },
+ "tasks": {
+  "what-is-the-main-reason": {
+   "title": "What moves them most?",
+   "about": "This checks that you can tell use, other people, habit and a feeling apart."
+  },
+  "what-part-is-for-what": {
+   "title": "What part is for what?",
+   "about": "This checks that you can work out what a name costs, what is left or what one use cost."
+  },
+  "what-else-could-it-be": {
+   "title": "What else could it be?",
+   "about": "This checks that you can see more than one reason without judging."
+  },
+  "ask-without-judging": {
+   "title": "Ask without judging",
+   "materials": "Paper, a pencil and a partner or a second chair.",
+   "setup": "An invented person:\n{p}",
+   "say": "1. Write three reasons that could be behind it, one of them kind.\n2. Write three questions that begin with what, how or when, not why.\n3. Play the talk, with answers from the person.\n4. What did the person hope for, and what did they get?\n5. Now the person finds out:\n{e}\n6. The person decides: the same again, something else or nothing.\n7. Write your first thought about the person, and what changed.",
+   "watch": [
+    {
+     "see": "If your question begins with “Why did you”:",
+     "means": "It sounds like blame.",
+     "next": "Try “What did you like about it?”"
+    },
+    {
+     "see": "If all of your reasons are bad ones:",
+     "means": "The first look was strict.",
+     "next": "Find one that you know from yourself."
+    },
+    {
+     "see": "If the person changed their mind only because you wanted it:",
+     "means": "Then it is your choice.",
+     "next": "Let them say it in their own words."
+    },
+    {
+     "see": "If someone begins to tell of real money troubles:",
+     "means": "That is private.",
+     "next": "Go back to the invented person, and talk later in peace."
+    }
+   ],
+   "safety": "Invented people only. Nobody tells what they or their family own or cannot buy. No remarks about anybody’s clothes, phone or lunch.",
+   "values": {
+    "Gil, 14, spends all of his lawn money on a jacket with a name": "Gil, 14, spends all of his lawn money on a jacket with a name.",
+    "the same jacket without the name costs half": "The same jacket without the name costs half.",
+    "Ada, 30, has bought a coffee on the way to work for six years": "Ada, 30, has bought a coffee on the way to work for six years.",
+    "it adds up to about 1,000 dollars a year": "It adds up to about 1,000 dollars a year.",
+    "Ben, 19, orders something each time he cannot sleep": "Ben, 19, orders something each time he cannot sleep.",
+    "two packages are still closed": "Two packages are still closed.",
+    "Mrs. Cruz gives each guest a large gift, though money is tight": "Mrs. Cruz gives each guest a large gift, though money is tight.",
+    "the guests would rather have her recipe": "The guests would rather have her recipe."
+   }
+  }
+ },
+ "lines": {
+  "whatisthemainr": "An invented person says why they buy. What moves them most? Tap one. Then tap the check mark.",
+  "whatisthemainr.u": "It has a job to do.",
+  "whatisthemainr.o": "It is meant to be seen, or to belong.",
+  "whatisthemainr.h": "Nobody decided it today.",
+  "whatisthemainr.f": "A feeling of that moment led to the buying.",
+  "whatpartisforw.i1": "How much is paid for the name? Tap one. Then tap the check mark.",
+  "whatpartisforw.i1.why": "61 less 14 is 47.",
+  "whatpartisforw.i2": "How much of the raise is still there each month? Tap one. Then tap the check mark.",
+  "whatpartisforw.i2.why": "180 less 70 is 110.",
+  "whatpartisforw.i3": "What did one time cost? Tap one. Then tap the check mark.",
+  "whatpartisforw.i3.why": "52 shared by 4 is 13.",
+  "whatpartisforw.i4": "What does the sign cost? Tap one. Then tap the check mark.",
+  "whatpartisforw.i4.why": "76 less 21 is 55.",
+  "whatpartisforw.i5": "How much of the extra pay is left over? Tap one. Then tap the check mark.",
+  "whatpartisforw.i5.why": "560 less 40 is 520.",
+  "whatpartisforw.i6": "What was the price of one evening? Tap one. Then tap the check mark.",
+  "whatpartisforw.i6.why": "96 shared by 8 is 12.",
+  "whatpartisforw.i7": "What is the price of the star? Tap one. Then tap the check mark.",
+  "whatpartisforw.i7.why": "50 less 23 is 27.",
+  "whatpartisforw.i8": "How much more does Mina have in hand? Tap one. Then tap the check mark.",
+  "whatpartisforw.i8.why": "380 less 120 is 260.",
+  "whatpartisforw.i9": "How much is that for a day? Tap one. Then tap the check mark.",
+  "whatpartisforw.i9.why": "125 shared by 25 is 5.",
+  "whatpartisforw.i10": "How much is paid for the name? Tap one. Then tap the check mark.",
+  "whatpartisforw.i10.why": "112 less 43 is 69.",
+  "whatpartisforw.i11": "How much of the raise is still there each month? Tap one. Then tap the check mark.",
+  "whatpartisforw.i11.why": "200 less 90 is 110.",
+  "whatpartisforw.i12": "What did one time cost? Tap one. Then tap the check mark.",
+  "whatpartisforw.i12.why": "360 shared by 40 is 9.",
+  "whatpartisforw.i13": "What does the sign cost? Tap one. Then tap the check mark.",
+  "whatpartisforw.i13.why": "76 less 5 is 71.",
+  "whatpartisforw.i14": "How much of the extra pay is left over? Tap one. Then tap the check mark.",
+  "whatpartisforw.i14.why": "100 less 80 is 20.",
+  "whatpartisforw.i15": "What was the price of one evening? Tap one. Then tap the check mark.",
+  "whatpartisforw.i15.why": "80 shared by 8 is 10.",
+  "whatpartisforw.i16": "What is the price of the star? Tap one. Then tap the check mark.",
+  "whatpartisforw.i16.why": "89 less 22 is 67.",
+  "whatpartisforw.i17": "How much more does Kira have in hand? Tap one. Then tap the check mark.",
+  "whatpartisforw.i17.why": "150 less 20 is 130.",
+  "whatpartisforw.i18": "How much is that for a day? Tap one. Then tap the check mark.",
+  "whatpartisforw.i18.why": "168 shared by 12 is 14.",
+  "whatpartisforw.i19": "How much is paid for the name? Tap one. Then tap the check mark.",
+  "whatpartisforw.i19.why": "22 less 5 is 17.",
+  "whatpartisforw.i20": "How much of the raise is still there each month? Tap one. Then tap the check mark.",
+  "whatpartisforw.i20.why": "520 less 30 is 490.",
+  "whatpartisforw.i21": "What did one time cost? Tap one. Then tap the check mark.",
+  "whatpartisforw.i21.why": "72 shared by 12 is 6.",
+  "whatpartisforw.i22": "What does the sign cost? Tap one. Then tap the check mark.",
+  "whatpartisforw.i22.why": "60 less 17 is 43.",
+  "whatpartisforw.i23": "How much of the extra pay is left over? Tap one. Then tap the check mark.",
+  "whatpartisforw.i23.why": "320 less 220 is 100.",
+  "whatpartisforw.i24": "What was the price of one evening? Tap one. Then tap the check mark.",
+  "whatpartisforw.i24.why": "50 shared by 5 is 10.",
+  "whatpartisforw.i25": "What is the price of the star? Tap one. Then tap the check mark.",
+  "whatpartisforw.i25.why": "61 less 20 is 41.",
+  "whatpartisforw.i26": "How much more does Goran have in hand? Tap one. Then tap the check mark.",
+  "whatpartisforw.i26.why": "100 less 40 is 60.",
+  "whatpartisforw.i27": "How much is that for a day? Tap one. Then tap the check mark.",
+  "whatpartisforw.i27.why": "24 shared by 12 is 2.",
+  "whatpartisforw.i28": "How much is paid for the name? Tap one. Then tap the check mark.",
+  "whatpartisforw.i28.why": "86 less 33 is 53.",
+  "whatpartisforw.i29": "How much of the raise is still there each month? Tap one. Then tap the check mark.",
+  "whatpartisforw.i29.why": "350 less 20 is 330.",
+  "whatpartisforw.i30": "What did one time cost? Tap one. Then tap the check mark.",
+  "whatpartisforw.i30.why": "56 shared by 4 is 14.",
+  "whatpartisforw.i31": "What does the sign cost? Tap one. Then tap the check mark.",
+  "whatpartisforw.i31.why": "65 less 50 is 15.",
+  "whatpartisforw.i32": "How much of the extra pay is left over? Tap one. Then tap the check mark.",
+  "whatpartisforw.i32.why": "190 less 20 is 170.",
+  "whatpartisforw.i33": "What was the price of one evening? Tap one. Then tap the check mark.",
+  "whatpartisforw.i33.why": "112 shared by 8 is 14.",
+  "whatpartisforw.i34": "What is the price of the star? Tap one. Then tap the check mark.",
+  "whatpartisforw.i34.why": "114 less 40 is 74.",
+  "whatpartisforw.i35": "How much more does Oren have in hand? Tap one. Then tap the check mark.",
+  "whatpartisforw.i35.why": "170 less 80 is 90.",
+  "whatpartisforw.i36": "How much is that for a day? Tap one. Then tap the check mark.",
+  "whatpartisforw.i36.why": "160 shared by 40 is 4.",
+  "whatelsecouldi.i1": "What does the sentence leave out? Tap one. Then tap the check mark.",
+  "whatelsecouldi.i1.why": "A price does not tell what it is worth to him.",
+  "whatelsecouldi.i2": "What happened? Tap one. Then tap the check mark.",
+  "whatelsecouldi.i2.why": "That is common. It says nothing bad about her.",
+  "whatelsecouldi.i3": "What may the higher price be for? Tap one. Then tap the check mark.",
+  "whatelsecouldi.i3.why": "A price can be for more than what is inside.",
+  "whatelsecouldi.i4": "What should one know? Tap one. Then tap the check mark.",
+  "whatelsecouldi.i4.why": "In the US it has to be said when somebody is paid for it.",
+  "whatelsecouldi.i5": "What could be a second reason? Tap one. Then tap the check mark.",
+  "whatelsecouldi.i5.why": "Often there are several reasons, and one knows only some.",
+  "whatelsecouldi.i6": "What does the ad promise without saying it? Tap one. Then tap the check mark.",
+  "whatelsecouldi.i6.why": "She has trained for years.",
+  "whatelsecouldi.i7": "What is a likely reason? Tap one. Then tap the check mark.",
+  "whatelsecouldi.i7.why": "What was special becomes usual, bit by bit.",
+  "whatelsecouldi.i8": "What does the boy not know? Tap one. Then tap the check mark.",
+  "whatelsecouldi.i8.why": "It may be the money, a memory, or he likes it.",
+  "whatelsecouldi.i9": "What could help next year? Tap one. Then tap the check mark.",
+  "whatelsecouldi.i9.why": "What is right for many need not be right for her.",
+  "whatelsecouldi.i10": "Who does it right? Tap one. Then tap the check mark.",
+  "whatelsecouldi.i10.why": "They like different things.",
+  "whatelsecouldi.i11": "What moved her? Tap one. Then tap the check mark.",
+  "whatelsecouldi.i11.why": "Such lines are made for exactly that.",
+  "whatelsecouldi.i12": "What is he really paying for? Tap one. Then tap the check mark.",
+  "whatelsecouldi.i12.why": "So the question is how to be with them for less.",
+  "whatelsecouldi.i13": "What would you want her to know? Tap one. Then tap the check mark.",
+  "whatelsecouldi.i13.why": "A thing can give joy. It does not make a person's worth.",
+  "whatelsecouldi.i14": "What is a fair question? Tap one. Then tap the check mark.",
+  "whatelsecouldi.i14.why": "Perhaps he likes the evenings with friends. He decides.",
+  "whatelsecouldi.i15": "What is the slip? Tap one. Then tap the check mark.",
+  "whatelsecouldi.i15.why": "For calls and photos both may do.",
+  "whatelsecouldi.i16": "What does the cup give her? Tap one. Then tap the check mark.",
+  "whatelsecouldi.i16.why": "Worth is more than use and price.",
+  "whatelsecouldi.i17": "Was it a mistake? Tap one. Then tap the check mark.",
+  "whatelsecouldi.i17.why": "The reason at the start is not the whole story.",
+  "whatelsecouldi.i18": "What is odd about this line? Tap one. Then tap the check mark.",
+  "whatelsecouldi.i18.why": "One can tell who one is by what one leaves out.",
+  "whatelsecouldi.i19": "What does this show? Tap one. Then tap the check mark.",
+  "whatelsecouldi.i19.why": "The wish does not go away with one thing.",
+  "whatelsecouldi.i20": "What is it for? Tap one. Then tap the check mark.",
+  "whatelsecouldi.i20.why": "The place works on feelings.",
+  "whatelsecouldi.i21": "What won? Tap one. Then tap the check mark.",
+  "whatelsecouldi.i21.why": "Her feet had another view.",
+  "whatelsecouldi.i22": "What did the week show him? Tap one. Then tap the check mark.",
+  "whatelsecouldi.i22.why": "The others were habit.",
+  "whatelsecouldi.i23": "What is hard now? Tap one. Then tap the check mark.",
+  "whatelsecouldi.i23.why": "It is easier to add than to give up.",
+  "whatelsecouldi.i24": "What can one learn from the last wish that came true? Tap one. Then tap the check mark.",
+  "whatelsecouldi.i24.why": "One can look forward to it and know this."
+ }
+}

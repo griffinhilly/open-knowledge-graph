@@ -1,0 +1,850 @@
+{
+ "topic": "identifying-hidden-water-damage",
+ "learner": "self",
+ "understand": {
+  "signs": "hidden water shows itself by smell, color, shape, sound and numbers, often far from its source",
+  "now": "the first question is whether water is still coming, and the second is where from",
+  "test": "a good check changes one thing: water off, one tap on, rain or no rain",
+  "meter": "when no water is used, the water meter must stand still",
+  "safe": "you look, smell, listen and write; you press on nothing, open nothing and lift nothing that is wet",
+  "who": "plumbers find pipes, roofers find roofs, professionals measure damp inside walls and open them"
+ },
+ "can": {
+  "state": {
+   "claim": "recognize",
+   "does": "says what a sign tells and what it does not"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "chooses the check that separates two causes"
+  },
+  "rate": {
+   "claim": "produce",
+   "does": "works out how fast water is lost"
+  },
+  "trace": {
+   "claim": "transfer",
+   "does": "traces a sign back in a drawn house"
+  }
+ },
+ "errors": {
+  "waits-too-long": {
+   "looks": "puts off something that gets worse by itself",
+   "suggests": "may look at today and not at next month",
+   "next": "ask: what does water, weight or weather do to this in a year?"
+  },
+  "too-careful": {
+   "looks": "stops or hands over something that is safe and simple",
+   "suggests": "may think that every sign in a house is an emergency",
+   "next": "write down what was seen and what would really go wrong"
+  },
+  "sure-too-soon": {
+   "looks": "calls something proved that is only possible",
+   "suggests": "may take one sign for the whole story",
+   "next": "name one other cause that would leave the same sign"
+  },
+  "old-rule": {
+   "looks": "uses a rule that many people repeat",
+   "suggests": "may have heard it often and never tested it",
+   "next": "ask: what would have to be true for this rule to work here?"
+  },
+  "reads-past-the-case": {
+   "looks": "overlooks a word or a number in the case",
+   "suggests": "may have read fast",
+   "next": "read the case again and put a finger on each number, time and place"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer that does not fit the case",
+   "suggests": "may not have met this fact yet",
+   "next": "read the reason, then find the word in the case that points to it"
+  },
+  "treats-the-trace": {
+   "looks": "cleans, covers or paints the sign and leaves the cause",
+   "suggests": "may think that what is out of sight is mended",
+   "next": "ask: what made this, and is it still there?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that belongs to a grown-up or a licensed professional",
+   "suggests": "may want to help or to save money, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained for it?"
+  },
+  "acts-too-early": {
+   "looks": "starts before one important thing is known",
+   "suggests": "may want to see progress",
+   "next": "ask: which single fact could change the plan? get that first"
+  }
+ },
+ "tasks": [
+  {
+   "id": "now-then-or-unknown",
+   "can": "state",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "hid",
+    "groups": {
+     "n": "water is coming in now",
+     "o": "an old trace, dry and still",
+     "u": "cannot tell yet: one more check"
+    },
+    "items": [
+     {
+      "t": "The meter's small wheel turns, though all taps are shut.",
+      "g": "n",
+      "e": {
+       "o": "waits-too-long",
+       "u": "waits-too-long"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The stain was as wide as a cup on Monday and as a plate on Friday.",
+      "g": "n",
+      "e": {
+       "o": "waits-too-long",
+       "u": "waits-too-long"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A hiss comes from the wall at night, and nobody is using water.",
+      "g": "n",
+      "e": {
+       "o": "waits-too-long",
+       "u": "waits-too-long"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Color from the toilet tank shows up in the bowl after ten minutes.",
+      "g": "n",
+      "e": {
+       "o": "waits-too-long",
+       "u": "waits-too-long"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A drop hangs under the pipe joint again, an hour after it was wiped.",
+      "g": "n",
+      "e": {
+       "o": "waits-too-long",
+       "u": "waits-too-long"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A towel under the pipe is soaked again, one night after a dry one was laid there.",
+      "g": "n",
+      "e": {
+       "o": "waits-too-long",
+       "u": "waits-too-long"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The meter shows 3 gallons more than an hour ago, and nobody used water.",
+      "g": "n",
+      "e": {
+       "o": "waits-too-long",
+       "u": "waits-too-long"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "With each rain the ring on the ceiling gets a new edge.",
+      "g": "n",
+      "e": {
+       "o": "waits-too-long",
+       "u": "waits-too-long"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The plumber's meter shows wet board today, and wetter board than last week.",
+      "g": "n",
+      "e": {
+       "o": "waits-too-long",
+       "u": "waits-too-long"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The green grass over the buried pipe is soggy after three dry weeks.",
+      "g": "n",
+      "e": {
+       "o": "waits-too-long",
+       "u": "waits-too-long"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A brown ring, the same size since the roof was mended in 2021. The plumber measured no damp.",
+      "g": "o",
+      "e": {
+       "n": "too-careful",
+       "u": "too-careful"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "White salt on the basement wall. Since the downspout was moved, three wet springs have added none.",
+      "g": "o",
+      "e": {
+       "n": "too-careful",
+       "u": "too-careful"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The seller shows the repair bill, and a professional finds no damp at the old spot.",
+      "g": "o",
+      "e": {
+       "n": "too-careful",
+       "u": "too-careful"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Wavy boards from a hose that burst in 2019. A moisture meter shows normal wood.",
+      "g": "o",
+      "e": {
+       "n": "too-careful",
+       "u": "too-careful"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The stain is in a photo from three years ago, with the same edges, and the board tests dry.",
+      "g": "o",
+      "e": {
+       "n": "too-careful",
+       "u": "too-careful"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A swollen cabinet base. The drip was stopped in May, and the paper laid there shows no new drop.",
+      "g": "o",
+      "e": {
+       "n": "too-careful",
+       "u": "too-careful"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A line on the stone, a foot high, from the flood of 2016. The meter finds nothing.",
+      "g": "o",
+      "e": {
+       "n": "too-careful",
+       "u": "too-careful"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Bubbles in the paint since the tub ran over in 2020. The wall has tested dry twice.",
+      "g": "o",
+      "e": {
+       "n": "too-careful",
+       "u": "too-careful"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Rust rings where a washing machine stood. It was sold years ago.",
+      "g": "o",
+      "e": {
+       "n": "too-careful",
+       "u": "too-careful"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The pipe was changed, and the board measured dry a month later. A pale edge is left.",
+      "g": "o",
+      "e": {
+       "n": "too-careful",
+       "u": "too-careful"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "You smell something musty in the closet, and all looks dry.",
+      "g": "u",
+      "e": {
+       "n": "sure-too-soon",
+       "o": "sure-too-soon"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "There is a brown ring on the ceiling of the home you are visiting.",
+      "g": "u",
+      "e": {
+       "n": "sure-too-soon",
+       "o": "sure-too-soon"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Since last winter the paint has had a bubble as big as a thumb.",
+      "g": "u",
+      "e": {
+       "n": "sure-too-soon",
+       "o": "sure-too-soon"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The bill went up by a third in July.",
+      "g": "u",
+      "e": {
+       "n": "sure-too-soon",
+       "o": "sure-too-soon"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Drops hang on the basement pipe on a muggy day.",
+      "g": "u",
+      "e": {
+       "n": "sure-too-soon",
+       "o": "sure-too-soon"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The floor by the tub creaks and gives a little.",
+      "g": "u",
+      "e": {
+       "n": "sure-too-soon",
+       "o": "sure-too-soon"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A dark line runs along the baseboard, and nobody knows since when.",
+      "g": "u",
+      "e": {
+       "n": "sure-too-soon",
+       "o": "sure-too-soon"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The grass is greener in one stripe.",
+      "g": "u",
+      "e": {
+       "n": "sure-too-soon",
+       "o": "sure-too-soon"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The wallpaper lifts at one corner, and it was new in 2022.",
+      "g": "u",
+      "e": {
+       "n": "sure-too-soon",
+       "o": "sure-too-soon"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A stain sits below the window. It has not rained for weeks.",
+      "g": "u",
+      "e": {
+       "n": "sure-too-soon",
+       "o": "sure-too-soon"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-check-decides",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "chk",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The water meter is read at 9 p.m. and again at 11 p.m. Nobody used water. It shows 12 gallons more.",
+      "a": "Water is leaving a pipe somewhere",
+      "no": {
+       "The meter runs on by itself during the night": "old-rule",
+       "The roof leaks": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The meter stood still for two hours. But the wall gets damp after storms.",
+      "a": "In the pipes that were under pressure",
+      "no": {
+       "In the roof, for the meter would have shown it": "reads-past-the-case",
+       "In the window": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Leak in the toilet, or somewhere else? Food coloring goes into the tank, and nobody flushes.",
+      "a": "Color in the bowl after ten minutes",
+      "no": {
+       "Color on the floor below": "does-not-know-it-yet",
+       "No color in the bowl": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Two stories: the shower leaks, or the steam settles. The ceiling below the shower has a stain.",
+      "a": "A plumber runs water with nobody steaming",
+      "no": {
+       "Paint the stain and wait for another year": "waits-too-long",
+       "Take fewer showers for good": "treats-the-trace"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A stain sits right under the bathroom sink on the floor below. The plumber looks at the sink first, finds nothing.",
+      "a": "Water runs along beams first",
+      "no": {
+       "Stains fall straight": "old-rule",
+       "The stain must be an old one": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The musty smell is strongest in the morning, when the closet has been shut.",
+      "a": "It comes from inside the closet or from its wall",
+      "no": {
+       "It is made by the night itself": "does-not-know-it-yet",
+       "Clothes smell more in the morning everywhere": "old-rule"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“No stain, no leak.” The bill rises, and the meter turns.",
+      "a": "Water can go into the ground",
+      "no": {
+       "Stains show only under a roof": "does-not-know-it-yet",
+       "A meter counts the rain too": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "One drop each second from a faucet. EPA: over 3,000 gallons a year.",
+      "a": "Small drops add up",
+      "no": {
+       "The drop will get larger by the next year for sure": "sure-too-soon",
+       "Faucets drip only at night": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The kitchen floor is warm in one place. The dog likes to lie there.",
+      "a": "A leak in a hot water pipe",
+      "no": {
+       "The motor of the refrigerator in the next room": "does-not-know-it-yet",
+       "A missing piece of insulation": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You want to know whether the wall by the outlet is wet.",
+      "a": "Look, keep off, tell a grown-up",
+      "no": {
+       "Press on it with your thumb and see if it gives way": "stays-in-danger",
+       "Wait until the wallpaper comes off by itself": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Water is dripping from a ceiling lamp.",
+      "a": "Leave the room, stay off the switch, get a grown-up",
+      "no": {
+       "Put a bucket on a chair right under the lamp": "stays-in-danger",
+       "Switch it off fast, as light makes heat": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The ceiling in the hall has a belly.",
+      "a": "Not at all, nobody stands below",
+      "no": {
+       "Near enough to see whether it drips": "stays-in-danger",
+       "Near enough to take a good photo from below": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A home inspector points out a freshly painted square on the ceiling of a house for sale.",
+      "a": "“What was here, and what was done about it?”",
+      "no": {
+       "“Do you have more of that paint?”": "goes-by-the-look",
+       "“Why are you lying to us?”": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Rain on Monday, stain on Tuesday. Rain on Friday, stain on Saturday. Dry week, no change.",
+      "a": "Water from outside",
+      "no": {
+       "A pipe in the wall, which leaks on workdays": "reads-past-the-case",
+       "Steam from the kitchen": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Stain in the morning after each bath, rain or not.",
+      "a": "The drain or a joint of the tub",
+      "no": {
+       "The roof": "reads-past-the-case",
+       "A supply pipe in the wall": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The stain grows all day, all night, dry or wet, bath or no bath.",
+      "a": "A supply pipe under pressure",
+      "no": {
+       "A drain": "old-rule",
+       "The gutter": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A plumber finds the leak with a listening device and opens one small square.",
+      "a": "Less is broken",
+      "no": {
+       "The sound shows how old the pipe is": "does-not-know-it-yet",
+       "A small square needs no new board": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You have 10 minutes for a check in a rented home.",
+      "a": "Look under sinks, smell closets, read the meter with a grown-up",
+      "no": {
+       "Lift the rug, press the walls, look into the crawl space": "does-too-much",
+       "Take off the tub panel": "does-too-much"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The photo from January and the photo from June show the stain on the wall. No coin or ruler is in them.",
+      "a": "Whether it has grown",
+      "no": {
+       "Which color the wall has in both pictures": "reads-past-the-case",
+       "Which month is which": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "An old stain, two rings, both with sharp edges.",
+      "a": "Water came at least twice",
+      "no": {
+       "The ceiling has two layers of different ages": "sure-too-soon",
+       "One very round leak": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Pipes from 1960 in the wall, no sign of water at all.",
+      "a": "No, but look more often",
+      "no": {
+       "Yes, pipes of that age always leak": "old-rule",
+       "No, and it never will": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A machine shows a cold blue spot on the wall. (A heat camera.)",
+      "a": "A cold place, perhaps a wet one",
+      "no": {
+       "Water, since blue stands for water": "goes-by-the-look",
+       "The pipe itself, through the plaster and the paint": "old-rule"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A damp sill after a cold night. Water beads on the glass.",
+      "a": "How damp is the air in the room?",
+      "no": {
+       "How old is the roof above the window?": "reads-past-the-case",
+       "Which plumber is free?": "acts-too-early"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The toilet rocks a little, and the floor around it is dark.",
+      "a": "The seal below may be leaking",
+      "no": {
+       "It may fall over": "does-not-know-it-yet",
+       "A dark floor is harder to clean": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The dishwasher leaks a spoonful at each wash, under the cabinet.",
+      "a": "The cabinet hides it, and it dries in part",
+      "no": {
+       "A spoonful is too little to do any harm at all": "sure-too-soon",
+       "The machine uses it for the next wash": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A family finds a slow leak after a year. A pipe has burst at a friend's home.",
+      "a": "It had more time",
+      "no": {
+       "A slow leak loses more water each hour": "does-not-know-it-yet",
+       "Burst pipes stop by themselves": "old-rule"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Damage is found: board and wood are soft over 5 feet of wall.",
+      "a": "A professional for water damage",
+      "no": {
+       "You, with a mask": "stays-in-danger",
+       "Nobody, because it will dry in summer": "waits-too-long"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The landlord says: “That stain has always been there.”",
+      "a": "A dated photo from one spot, now and in four weeks",
+      "no": {
+       "The word of a friend who was there once": "goes-by-the-look",
+       "A coat of paint, so that the quarrel ends": "treats-the-trace"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Water comes out of the wall in a stream.",
+      "a": "“Water! Where is the main valve?”",
+      "no": {
+       "“I'm going to look for the hole!”": "stays-in-danger",
+       "“Quick, all the towels in the house!”": "treats-the-trace"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The meter test is done. During it, the ice maker filled itself.",
+      "a": "It has to be done once more",
+      "no": {
+       "It is good": "old-rule",
+       "It proves a leak in the ice maker": "sure-too-soon"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-fast-is-it-lost",
+   "can": "rate",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "speed"
+    ]
+   },
+   "note": "read as: gallons lost in a number of hours; how much is that for each hour?"
+  },
+  {
+   "id": "trace-it-back",
+   "can": "trace",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "sign": "a stain on the kitchen ceiling",
+      "more": "it grows on dry days too, and also when nobody bathes; the meter moves at night",
+      "key": "roof, window and drain are out. A supply pipe is left; a plumber looks for it"
+     },
+     {
+      "sign": "a wet strip under the kitchen window",
+      "more": "only after rain with wind from that side",
+      "key": "pipes are out. Joints of the window or the wall above are left; from outside a professional looks at metal and sealant"
+     },
+     {
+      "sign": "drops on the basement pipe and a puddle below",
+      "more": "only on muggy days; the meter stands still",
+      "key": "the pipe is whole. Water from the air settles on the cold metal; drier air and a sleeve help"
+     },
+     {
+      "sign": "a dark floor beside the tub",
+      "more": "only after somebody has showered; not after a bath",
+      "key": "the drain is less likely, since a bath uses it too. Water gets past the curtain, through the joints of the tiles, or out of the pipe up to the shower head; a grown-up looks at the sealant first"
+     }
+    ]
+   },
+   "materials": "paper, a pencil, a red pencil, a ruler",
+   "setup": "draw a house cut open like a doll house: attic, bathroom, kitchen below, basement; add the pipes, the tub and the window | the sign: {sign}",
+   "ask": "mark the sign in red | write three places from which the water could come | for each: which way would the water run to the sign? | now you learn: {more} | cross out what no longer fits | compare: {key} | write the next check, who does it, and what you would say in one sentence to a grown-up",
+   "watch": [
+    {
+     "see": "If all three of your sources are straight above the sign",
+     "means": "Water runs along beams.",
+     "next": "Shift one source to the side."
+    },
+    {
+     "see": "If you kept a source that no longer fits",
+     "means": "Read the new fact once more.",
+     "next": "Say: “If it were this, then …”"
+    },
+    {
+     "see": "If your next check is “open the wall”",
+     "means": "That is the last step, and not yours.",
+     "next": "Find a check that only needs eyes, a clock or the meter."
+    },
+    {
+     "see": "If two sources are left",
+     "means": "That is honest.",
+     "next": "Name the one thing that would tell them apart."
+    }
+   ],
+   "safety": "paper only: no tool, no blade, no chemical, no ladder | in a real home you press, lift and open nothing that is wet | Water at an outlet, a cord or the breaker panel: Nobody steps in. Shout, leave the room and fetch a grown-up. The power company cuts the power. | If a ceiling sags, bulges or drips: do not touch it, keep everybody out from under it, stay away from lights and switches near the water, and call a grown-up, who calls a professional."
+  }
+ ],
+ "lines": {
+  "hid": "What does this sign tell you?",
+  "hid.n": "something changes, drips or runs while nobody uses water",
+  "hid.o": "it has been checked and has not changed",
+  "hid.u": "the sign fits more than one story",
+  "hid.w1": "water flows somewhere",
+  "hid.w2": "it grows",
+  "hid.w3": "a pipe under pressure lets water out",
+  "hid.w4": "the valve in the tank does not hold",
+  "hid.w5": "it keeps coming",
+  "hid.w6": "Fresh water has come since last night.",
+  "hid.w7": "The meter counts what flows through the pipes.",
+  "hid.w8": "each rain brings more",
+  "hid.w9": "it is measured and rising",
+  "hid.w10": "water comes up from below",
+  "hid.w11": "the source is gone",
+  "hid.w12": "the water no longer comes",
+  "hid.w13": "two proofs fit together",
+  "hid.w14": "the wood kept its shape",
+  "hid.w15": "no change in three years",
+  "hid.w16": "the paper would show each drop",
+  "hid.w17": "the date and the cause are known",
+  "hid.w18": "cause known, no damp left",
+  "hid.w19": "the machine is gone, and nothing feeds them",
+  "hid.w20": "only the color remains",
+  "hid.w21": "a leak, damp air or old shoes?",
+  "hid.w22": "nobody has said how old it is",
+  "hid.w23": "water, heat or bad paint?",
+  "hid.w24": "a leak, or the garden and the pool?",
+  "hid.w25": "a leak, or water from the air?",
+  "hid.w26": "rot, or a loose board?",
+  "hid.w27": "damp, dust or a shadow of an old rug?",
+  "hid.w28": "a pipe, the septic field or shade?",
+  "hid.w29": "old glue, or a damp wall?",
+  "hid.w30": "the next rain will tell more",
+  "chk.i1": "What do you know?",
+  "chk.i1.why": "the meter counts only what flows through the pipes",
+  "chk.i2": "Where is the source not?",
+  "chk.i2.why": "rain does not pass the meter; look at roof, window, wall",
+  "chk.i3": "What would show a leak in the toilet?",
+  "chk.i3.why": "the EPA describes this test; then flush",
+  "chk.i4": "Which test tells them apart?",
+  "chk.i4.why": "cold water makes no steam; a stain that still grows comes from pipe or joint",
+  "chk.i5": "What does she remember?",
+  "chk.i5.why": "so the source may be some feet to the side",
+  "chk.i6": "What does this tell?",
+  "chk.i6.why": "smell collects in shut spaces; a grown-up looks at what lies behind the wall",
+  "chk.i7": "What does the saying forget?",
+  "chk.i7.why": "a pipe under a slab or in the yard may leave no mark in a room",
+  "chk.i8": "What does that show?",
+  "chk.i8.why": "a new washer or valve costs less than the water",
+  "chk.i9": "What could be under it?",
+  "chk.i9.why": "a grown-up reads the meter and calls a plumber",
+  "chk.i10": "What do you do?",
+  "chk.i10.why": "water and current can be close together in a wall",
+  "chk.i11": "What comes first?",
+  "chk.i11.why": "water and current together can kill; the power company or an electrician cuts the power",
+  "chk.i12": "How near do you go?",
+  "chk.i12.why": "wet board can fall all at once",
+  "chk.i13": "What is a fair question?",
+  "chk.i13.why": "new paint may hide a stain, or it may be just new paint",
+  "chk.i14": "What fits?",
+  "chk.i14.why": "the stain follows the rain",
+  "chk.i15": "What fits?",
+  "chk.i15.why": "it follows the use of the tub",
+  "chk.i16": "What fits best?",
+  "chk.i16.why": "supply pipes push all the time; drains leak only when something runs down",
+  "chk.i17": "Why is that better than opening the wall?",
+  "chk.i17.why": "find first, open later",
+  "chk.i18": "Which list fits you?",
+  "chk.i18.why": "eyes, nose and pencil; no crawling, no opening",
+  "chk.i19": "What can nobody say?",
+  "chk.i19.why": "a ruler or a coin beside it gives the size",
+  "chk.i20": "What do two rings suggest?",
+  "chk.i20.why": "each wetting leaves its own edge",
+  "chk.i21": "Does a hidden leak follow from that?",
+  "chk.i21.why": "age raises the chance and proves nothing",
+  "chk.i22": "What has it seen?",
+  "chk.i22.why": "a draft or missing insulation looks alike; a moisture meter tells more",
+  "chk.i23": "Which check comes first?",
+  "chk.i23.why": "drops on cold glass come from the air; more fresh air, fewer drops",
+  "chk.i24": "Why is a plumber called soon?",
+  "chk.i24.why": "each flush may send a little under the floor",
+  "chk.i25": "Why does nobody see it for months?",
+  "chk.i25.why": "wood that gets wet daily rots; a look with a light each month helps",
+  "chk.i26": "Why may the slow one have done more?",
+  "chk.i26.why": "the loud one was noticed at once",
+  "chk.i27": "Who opens it?",
+  "chk.i27.why": "there may be mold, old paint, asbestos and cables",
+  "chk.i28": "What helps you most?",
+  "chk.i28.why": "two pictures show whether it moves",
+  "chk.i29": "What do you shout?",
+  "chk.i29.why": "leave if water is near outlets; a grown-up shuts the main valve if the way there is dry",
+  "chk.i30": "What is the test worth?",
+  "chk.i30.why": "nothing may draw water for two hours: ice maker, sprinkler, toilet"
+ },
+ "jobs": "counterexample: which-check-decides (no stain, blue spot, two rings); find the error: which-check-decides; new place: trace-it-back",
+ "left_out": {
+  "four ways water comes in": "in moisture-intrusion-identification-and-sources",
+  "the first 48 hours, mold": "in water-damage-mold-basics"
+ },
+ "sources": [
+  "https://www.epa.gov/watersense/fix-leak-week (opened: two hours without use, coloring in the tank, one drip a second is more than 3,000 gallons a year)",
+  "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home (opened: smell as a sign of hidden mold)",
+  "practice/SAFETY-FACTS.md: water near power, sagging ceilings",
+  "from memory, please check: warm floor as a sign of a hot water leak; heat cameras show temperature and not water; listening devices",
+  "cases and numbers are invented"
+ ]
+}

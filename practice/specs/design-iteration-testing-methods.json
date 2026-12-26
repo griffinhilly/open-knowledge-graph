@@ -1,0 +1,841 @@
+{
+ "topic": "design-iteration-testing-methods",
+ "learner": "self",
+ "understand": {
+  "match": "the question decides the method; the stage of the work decides how rough the test piece may be",
+  "four": "four ways: critique (people who know design talk about it), check by a list of rules of thumb, watching users at a task (usability test), counting what happens in real use (including A/B tests)",
+  "ab": "A/B test: chance decides who sees version A or B; one thing differs; what to count is fixed before; it tells which did better, not why; small numbers can fool",
+  "watch": "in a usability test you give a task and watch; you do not help, praise or explain; what people do counts more than what they say",
+  "consent": "people take part only if they know what it is for and agree; they may stop at any time without a reason; no names or faces in the notes; a child needs a parent’s yes and its own; you test the design, not the person",
+  "who": "testers come from the people it is for, also those with low vision, a screen reader, or one hand free",
+  "loop": "test, change, test again with new people; a test that only confirms has asked too little"
+ },
+ "can": {
+  "method": {
+   "claim": "recognize",
+   "does": "tells which method brought a finding"
+  },
+  "plan": {
+   "claim": "explain",
+   "does": "plans a fair test and says what its result allows"
+  },
+  "run": {
+   "claim": "transfer",
+   "does": "runs a small paper test with consent, twice"
+  },
+  "note": {
+   "claim": "produce",
+   "does": "turns notes into one change and a next question"
+  }
+ },
+ "errors": {
+  "wrong-tool-for-the-question": {
+   "looks": "chooses a method that cannot answer the question",
+   "suggests": "one method is the one you know",
+   "next": "what kind of answer do you need: how many, or why?"
+  },
+  "believes-what-is-said": {
+   "looks": "trusts opinions more than behavior",
+   "suggests": "people sound sure",
+   "next": "what did they do?"
+  },
+  "helps-or-leads": {
+   "looks": "gives the tester the answer",
+   "suggests": "it is hard to watch somebody search",
+   "next": "what would they do if you were not there?"
+  },
+  "overreads-the-numbers": {
+   "looks": "takes a small or unfair difference for proof",
+   "suggests": "numbers look exact",
+   "next": "how many people, and was all else the same?"
+  },
+  "forgets-the-tester": {
+   "looks": "tests people without a yes, or as if they were the fault",
+   "suggests": "the design is on your mind",
+   "next": "do they know what it is for, and may they stop?"
+  },
+  "mixes-up-the-methods": {
+   "looks": "gives a finding to another method",
+   "suggests": "every method ends in a note",
+   "next": "who found it: people who know design, a list, a user at a task or a count?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-method-brought-this",
+   "can": "method",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "method",
+    "groups": {
+     "c": "critique: people who know design talk about the draft",
+     "h": "check by a list of rules of thumb",
+     "u": "watching users at a task",
+     "n": "counting what happens in real use"
+    },
+    "items": [
+     {
+      "t": "Two other designers felt that the sketch solves the wrong problem.",
+      "g": "c",
+      "e": {
+       "h": "mixes-up-the-methods",
+       "u": "mixes-up-the-methods",
+       "n": "mixes-up-the-methods"
+      }
+     },
+     {
+      "t": "“Why three columns?” asked a colleague, and we had no answer.",
+      "g": "c",
+      "e": {
+       "h": "mixes-up-the-methods",
+       "u": "mixes-up-the-methods",
+       "n": "mixes-up-the-methods"
+      }
+     },
+     {
+      "t": "Around the table, the second of the five drafts gained most support, with reasons.",
+      "g": "c",
+      "e": {
+       "h": "mixes-up-the-methods",
+       "u": "mixes-up-the-methods",
+       "n": "mixes-up-the-methods"
+      }
+     },
+     {
+      "t": "Our teacher saw that title and picture pull in two directions.",
+      "g": "c",
+      "e": {
+       "h": "mixes-up-the-methods",
+       "u": "mixes-up-the-methods",
+       "n": "mixes-up-the-methods"
+      }
+     },
+     {
+      "t": "A type designer said the headline speaks louder than the message.",
+      "g": "c",
+      "e": {
+       "h": "mixes-up-the-methods",
+       "u": "mixes-up-the-methods",
+       "n": "mixes-up-the-methods"
+      }
+     },
+     {
+      "t": "The group could not find a link between the aim and the balloon.",
+      "g": "c",
+      "e": {
+       "h": "mixes-up-the-methods",
+       "u": "mixes-up-the-methods",
+       "n": "mixes-up-the-methods"
+      }
+     },
+     {
+      "t": "After an hour of talk the wall had 20 notes on the idea itself.",
+      "g": "c",
+      "e": {
+       "h": "mixes-up-the-methods",
+       "u": "mixes-up-the-methods",
+       "n": "mixes-up-the-methods"
+      }
+     },
+     {
+      "t": "“Tell me what it is for,” said Nora, a poster maker, before she looked.",
+      "g": "c",
+      "e": {
+       "h": "mixes-up-the-methods",
+       "u": "mixes-up-the-methods",
+       "n": "mixes-up-the-methods"
+      }
+     },
+     {
+      "t": "Rule 3, a way back: broken on screens 2 and 5.",
+      "g": "h",
+      "e": {
+       "c": "mixes-up-the-methods",
+       "u": "mixes-up-the-methods",
+       "n": "mixes-up-the-methods"
+      }
+     },
+     {
+      "t": "Lin and Ade each worked through ten points, then joined their lists.",
+      "g": "h",
+      "e": {
+       "c": "mixes-up-the-methods",
+       "u": "mixes-up-the-methods",
+       "n": "mixes-up-the-methods"
+      }
+     },
+     {
+      "t": "On the sheet, “same word for same thing” has a cross beside it.",
+      "g": "h",
+      "e": {
+       "c": "mixes-up-the-methods",
+       "u": "mixes-up-the-methods",
+       "n": "mixes-up-the-methods"
+      }
+     },
+     {
+      "t": "Severity 3: the error message is only a number.",
+      "g": "h",
+      "e": {
+       "c": "mixes-up-the-methods",
+       "u": "mixes-up-the-methods",
+       "n": "mixes-up-the-methods"
+      }
+     },
+     {
+      "t": "Point by point, page 4 passed on seven and failed on three.",
+      "g": "h",
+      "e": {
+       "c": "mixes-up-the-methods",
+       "u": "mixes-up-the-methods",
+       "n": "mixes-up-the-methods"
+      }
+     },
+     {
+      "t": "The checker noted where the page breaks which guideline.",
+      "g": "h",
+      "e": {
+       "c": "mixes-up-the-methods",
+       "u": "mixes-up-the-methods",
+       "n": "mixes-up-the-methods"
+      }
+     },
+     {
+      "t": "No user has seen it yet; the list alone turned up nine faults.",
+      "g": "h",
+      "e": {
+       "c": "mixes-up-the-methods",
+       "u": "mixes-up-the-methods",
+       "n": "mixes-up-the-methods"
+      }
+     },
+     {
+      "t": "Under “prevent errors” it says: the date field takes February 31.",
+      "g": "h",
+      "e": {
+       "c": "mixes-up-the-methods",
+       "u": "mixes-up-the-methods",
+       "n": "mixes-up-the-methods"
+      }
+     },
+     {
+      "t": "Four of five people looked for the price at the bottom.",
+      "g": "u",
+      "e": {
+       "c": "mixes-up-the-methods",
+       "h": "mixes-up-the-methods",
+       "n": "mixes-up-the-methods"
+      }
+     },
+     {
+      "t": "She read the first step twice and then turned the box over.",
+      "g": "u",
+      "e": {
+       "c": "mixes-up-the-methods",
+       "h": "mixes-up-the-methods",
+       "n": "mixes-up-the-methods"
+      }
+     },
+     {
+      "t": "He said “easy” and pressed the wrong button three times.",
+      "g": "u",
+      "e": {
+       "c": "mixes-up-the-methods",
+       "h": "mixes-up-the-methods",
+       "n": "mixes-up-the-methods"
+      }
+     },
+     {
+      "t": "Asked to find the bus times, Mr. Silva opened the map.",
+      "g": "u",
+      "e": {
+       "c": "mixes-up-the-methods",
+       "h": "mixes-up-the-methods",
+       "n": "mixes-up-the-methods"
+      }
+     },
+     {
+      "t": "With a screen reader, Jo got as far as the picture and no farther.",
+      "g": "u",
+      "e": {
+       "c": "mixes-up-the-methods",
+       "h": "mixes-up-the-methods",
+       "n": "mixes-up-the-methods"
+      }
+     },
+     {
+      "t": "All five testers scrolled past the blue box without a pause.",
+      "g": "u",
+      "e": {
+       "c": "mixes-up-the-methods",
+       "h": "mixes-up-the-methods",
+       "n": "mixes-up-the-methods"
+      }
+     },
+     {
+      "t": "Two gave up at the word “voucher”.",
+      "g": "u",
+      "e": {
+       "c": "mixes-up-the-methods",
+       "h": "mixes-up-the-methods",
+       "n": "mixes-up-the-methods"
+      }
+     },
+     {
+      "t": "It took her two minutes to borrow a book, one of them on the first page.",
+      "g": "u",
+      "e": {
+       "c": "mixes-up-the-methods",
+       "h": "mixes-up-the-methods",
+       "n": "mixes-up-the-methods"
+      }
+     },
+     {
+      "t": "Last month 6 percent of all visitors left on page 3.",
+      "g": "n",
+      "e": {
+       "c": "mixes-up-the-methods",
+       "h": "mixes-up-the-methods",
+       "u": "mixes-up-the-methods"
+      }
+     },
+     {
+      "t": "Version B brought 412 sign-ups, version A 380.",
+      "g": "n",
+      "e": {
+       "c": "mixes-up-the-methods",
+       "h": "mixes-up-the-methods",
+       "u": "mixes-up-the-methods"
+      }
+     },
+     {
+      "t": "Since the new sign went up, 30 fewer people a day ask at the desk.",
+      "g": "n",
+      "e": {
+       "c": "mixes-up-the-methods",
+       "h": "mixes-up-the-methods",
+       "u": "mixes-up-the-methods"
+      }
+     },
+     {
+      "t": "Of 9,000 searches, 700 were for “opening hours”.",
+      "g": "n",
+      "e": {
+       "c": "mixes-up-the-methods",
+       "h": "mixes-up-the-methods",
+       "u": "mixes-up-the-methods"
+      }
+     },
+     {
+      "t": "On phones, half as many orders are finished as on computers.",
+      "g": "n",
+      "e": {
+       "c": "mixes-up-the-methods",
+       "h": "mixes-up-the-methods",
+       "u": "mixes-up-the-methods"
+      }
+     },
+     {
+      "t": "Each half of the visitors saw another headline; both groups stayed equally long.",
+      "g": "n",
+      "e": {
+       "c": "mixes-up-the-methods",
+       "h": "mixes-up-the-methods",
+       "u": "mixes-up-the-methods"
+      }
+     },
+     {
+      "t": "The help page is opened 50 times a day, mostly on Mondays.",
+      "g": "n",
+      "e": {
+       "c": "mixes-up-the-methods",
+       "h": "mixes-up-the-methods",
+       "u": "mixes-up-the-methods"
+      }
+     },
+     {
+      "t": "In spring, 2,000 people used the filter; in fall, 90.",
+      "g": "n",
+      "e": {
+       "c": "mixes-up-the-methods",
+       "h": "mixes-up-the-methods",
+       "u": "mixes-up-the-methods"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "plan-it-fairly",
+   "can": "plan",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "plan",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“Why do people stop at the payment page?”",
+      "a": "watch five people try to pay",
+      "no": {
+       "count how many people stop there": "wrong-tool-for-the-question",
+       "show two colors for the page and count": "wrong-tool-for-the-question"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“Which of two finished headlines gets more people to open the page?” The site has 50,000 visitors a week.",
+      "a": "show each to half, by chance, and count",
+      "no": {
+       "ask five people which one they like better": "believes-what-is-said",
+       "let two designers talk it over": "wrong-tool-for-the-question"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "You have a pencil sketch. Question: is the idea any good for people who lend tools?",
+      "a": "talk with others about the aim and the sketch",
+      "no": {
+       "count the visitors on your web page for a month": "wrong-tool-for-the-question",
+       "build it in full and see": "wrong-tool-for-the-question"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "You would like to watch your neighbor use your paper app.",
+      "a": "say what it is for and ask if they want to",
+      "no": {
+       "start at once, and explain afterward what it was": "forgets-the-tester",
+       "film it, for you may need it later": "forgets-the-tester"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "In the middle of a test, a tester says: “I don’t want to go on.”",
+      "a": "stop, say thanks and ask for no reason",
+      "no": {
+       "ask them to finish just this last task": "forgets-the-tester",
+       "write down that they failed": "forgets-the-tester"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A tester blushes: “I am too stupid for this.”",
+      "a": "“The page is being tested, not you.”",
+      "no": {
+       "“Do not worry, most people find it easy.”": "forgets-the-tester",
+       "“Try once more, top right.”": "helps-or-leads"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "You want to know whether people find the swimming times.",
+      "a": "“You want to swim on Sunday. When can you go?”",
+      "no": {
+       "“Tap on Times and tell me what it says there.”": "helps-or-leads",
+       "“Do you think the times are easy to find?”": "believes-what-is-said"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“How much better is our new page?”",
+      "a": "It has the answer in it.",
+      "no": {
+       "It is too short for a test.": "overreads-the-numbers",
+       "It can be asked only of designers.": "forgets-the-tester"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Notes on one tester.",
+      "a": "“Went back twice from page 2 to page 1.”",
+      "no": {
+       "“Seems to be a nervous sort of person.”": "forgets-the-tester",
+       "“Says that it is a lovely page.”": "believes-what-is-said"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A/B test for one day: A was seen by 20 people, 3 signed up. B was seen by 20 people, 4 signed up.",
+      "a": "nothing yet: one person makes the difference",
+      "no": {
+       "B is better by a third, so take B": "overreads-the-numbers",
+       "A is worse, so take it down": "overreads-the-numbers"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Version A ran in the week before the holidays, version B in the holidays. B had more visitors who stayed.",
+      "a": "The weeks differ, not only the versions.",
+      "no": {
+       "B had the luck to be shown second.": "overreads-the-numbers",
+       "A was made by another designer.": "wrong-tool-for-the-question"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A/B test with 40,000 visitors: the short form was finished by more people than the long one.",
+      "a": "why people gave up on the long one",
+      "no": {
+       "which of the two was finished more often": "overreads-the-numbers",
+       "how many people took part": "wrong-tool-for-the-question"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Version B has a button “Free!” It gets twice the clicks. Then most people leave: only the first day is free.",
+      "a": "that people felt misled",
+      "no": {
+       "that the button was too small": "wrong-tool-for-the-question",
+       "that twice is a large number": "overreads-the-numbers"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "After an A/B test they look at 20 different numbers. One of them is better for B. “B wins!”",
+      "a": "which number counts",
+      "no": {
+       "which version is older": "wrong-tool-for-the-question",
+       "who may see the result": "forgets-the-tester"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Eight people try a form. Two do not agree to be watched, so they are not in the test. Of the rest, one gives up.",
+      "a": "5",
+      "no": {
+       "6": "overreads-the-numbers",
+       "7": "overreads-the-numbers"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Six testers. Task: find the lost-and-found number.\nFound it: 6 of 6.\nTime: 5 needed under 20 seconds, 1 needed 4 minutes.",
+      "a": "Look closely at the one with 4 minutes.",
+      "no": {
+       "All is well, for everybody found it.": "overreads-the-numbers",
+       "Leave the slow one out of the count.": "forgets-the-tester"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Test of a ticket machine at a station: ten office workers, all with good eyes, at noon.",
+      "a": "someone with low vision, someone with luggage",
+      "no": {
+       "ten more office workers from another floor": "overreads-the-numbers",
+       "the engineer who built the machine": "wrong-tool-for-the-question"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Question: do people grasp the order of the three screens?",
+      "a": "three sheets of paper with rough drawings",
+      "no": {
+       "an app that runs on every kind of phone": "wrong-tool-for-the-question",
+       "one finished screen in the right colors": "wrong-tool-for-the-question"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Question: can people read the sign from across the street in the evening?",
+      "a": "one sign in full size, hung up there",
+      "no": {
+       "a small drawing of the sign on the table": "wrong-tool-for-the-question",
+       "a list of rules about signs": "wrong-tool-for-the-question"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A tester looks at the page for ten seconds and says nothing.",
+      "a": "wait, and note where they look",
+      "no": {
+       "point at the right button": "helps-or-leads",
+       "say that it is really not hard": "helps-or-leads"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A tester asks: “Should I press here?”",
+      "a": "“What would you do if you were alone?”",
+      "no": {
+       "“Yes, exactly, that is the right one.”": "helps-or-leads",
+       "“No, look a little farther down.”": "helps-or-leads"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "After test 1 you mend the two worst faults. You want to know whether that helped.",
+      "a": "test again with people who are new to it",
+      "no": {
+       "ask the first testers if they like it more": "believes-what-is-said",
+       "compare it with the old one yourself, step by step": "wrong-tool-for-the-question"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The check by a list found no fault. In the test, four of six people got stuck at one word.",
+      "a": "The two methods see different things.",
+      "no": {
+       "The testers were the wrong people.": "forgets-the-tester",
+       "The list of rules was not worth the time.": "wrong-tool-for-the-question"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Five people tried the leaflet. Three folded it the wrong way.",
+      "a": "“60 percent of all people fold it wrong.”",
+      "no": {
+       "“The fold can be misunderstood.”": "overreads-the-numbers",
+       "“The fold is worth another try.”": "overreads-the-numbers"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You write up a test with a neighbor.",
+      "a": "“Tester 2, reads with a magnifier”",
+      "no": {
+       "“Mrs. Brandt from number 9, half blind”": "forgets-the-tester",
+       "a photo of her at the table": "forgets-the-tester"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "You show ten people the new map and ask: “Do you like it?”",
+      "a": "Nobody had to do anything with it.",
+      "no": {
+       "Ten people are too many for a test.": "overreads-the-numbers",
+       "A map can be tested only outdoors.": "wrong-tool-for-the-question"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A team tested its page with six users, wrote a report of 30 pages and changed nothing.",
+      "a": "It learned something and did not use it.",
+      "no": {
+       "It should have written 60 pages.": "overreads-the-numbers",
+       "It should have asked no users.": "wrong-tool-for-the-question"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Faults found with six testers:\nA: 5 of 6 miss the button “Send”.\nB: 1 of 6 finds the blue dull.\nC: 2 of 6 read a heading twice.",
+      "a": "A",
+      "no": {
+       "B": "believes-what-is-said",
+       "C": "overreads-the-numbers"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You have made a paper game and want to watch a seven-year-old play it.",
+      "a": "when a parent and the child both agree",
+      "no": {
+       "when the child happens to be alone outside": "forgets-the-tester",
+       "when the child has nothing better to do": "forgets-the-tester"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Before: 3 of 8 find the exit plan. You make the title larger.",
+      "a": "6 of 8 new people find it",
+      "no": {
+       "the first eight like it better": "believes-what-is-said",
+       "you find it faster yourself": "believes-what-is-said"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "paper-app-two-rounds",
+   "can": "run",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "lost things at school",
+      "t": "You have lost a glove. Find out whether it is there."
+     },
+     {
+      "x": "a town library",
+      "t": "You want to keep a book for one more week."
+     },
+     {
+      "x": "a swimming pool",
+      "t": "You want to know if you can swim on Sunday evening."
+     },
+     {
+      "x": "a bike repair shop",
+      "t": "You need a new tire before Friday."
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "app on paper: {x}\ntask for the tester: {t}",
+   "ask": "draw three screens on three sheets; write only the words that would stand there | ask somebody you know whether they want to help: say that you are testing the paper, that they may stop at any time, and that you take notes without a name | give the task and say nothing more; change the sheet when they press something with a finger | write where they stop, go back or ask | change one thing, the worst one | test again with another person | alone: do the task yourself tomorrow, reading only what is written, and note each guess you have to make",
+   "watch": [
+    {
+     "see": "you want to help",
+     "means": "that is the hardest part",
+     "next": "Put your hand on your mouth and count to ten."
+    },
+    {
+     "see": "the tester says that it is all fine",
+     "means": "people are kind",
+     "next": "What did their finger do?"
+    },
+    {
+     "see": "nobody got stuck",
+     "means": "perhaps the task gave the way away",
+     "next": "Is a word from the task on a button? Then ask in other words."
+    },
+    {
+     "see": "after the change a new problem shows",
+     "means": "that happens in every project",
+     "next": "That is what round three is for."
+    }
+   ],
+   "safety": "Test only with people you know and who agree. No photos, no film, no names in the notes, nothing posted online."
+  },
+  {
+   "id": "from-notes-to-one-change",
+   "can": "note",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a leaflet on how to fold a boat",
+      "n": "T1: turned it over three times. “Nice paper!”\nT2: skipped step 4, boat fell apart.\nT3: skipped step 4, asked me.\nT4: done in two minutes. A clever one."
+     },
+     {
+      "x": "a page of a museum",
+      "n": "T1: looked for the price at the top, then gave up.\nT2: “Beautiful blue.” Found the price after a minute.\nT3: called the desk and did not look at all.\nT4: scrolled past the price twice."
+     },
+     {
+      "x": "a sign at a lake",
+      "n": "T1: walked left. The path goes right.\nT2: stopped, read, walked right.\nT3: walked left. In a hurry, it seems.\nT4: “I love signs.” Walked left."
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "notes from a test of {x}:\n{n}",
+   "ask": "underline what the people did, and put in brackets what they said or what somebody thought of them | which trouble did more than one person have? | write it as a finding: where, what happened, how many of how many | write one change that could help, and the question for the next test | write one sentence that would go too far with so few people, and cross it out",
+   "watch": [
+    {
+     "see": "“a clever one” is underlined",
+     "means": "that is a thought about a person",
+     "next": "What did T4 do?"
+    },
+    {
+     "see": "your finding has no numbers",
+     "means": "easy to forget",
+     "next": "How many of the four?"
+    },
+    {
+     "see": "you have written three changes",
+     "means": "then you will not know which one helped",
+     "next": "Keep the one that hits most people."
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the steps of a whole project": "design-process-and-iteration",
+  "the ten rules of thumb": "heuristic-evaluation-in-design",
+  "how to talk about a draft": "design-critique-and-feedback"
+ },
+ "sources": [
+  "https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/",
+  "https://www.nngroup.com/articles/aesthetic-usability-effect/",
+  "https://www.nngroup.com/articles/how-to-conduct-a-heuristic-evaluation/theory-heuristic-evaluations/"
+ ],
+ "lines": {
+  "method": "Which method brought this finding?",
+  "method.c": "Trained people judge the idea in talk, before anybody uses it.",
+  "method.h": "Somebody went through the design rule by rule.",
+  "method.u": "Real users tried it, one at a time, and someone saw what they did.",
+  "method.n": "It is a number from many people who used the finished thing.",
+  "plan.i1": "Which method answers this?",
+  "plan.i1.why": "Counting tells how many stop. Watching shows what they stumble over.",
+  "plan.i2": "Which method answers this?",
+  "plan.i2.why": "The question is “how many”, both versions are ready, and there are enough visitors.",
+  "plan.i3": "Which method fits today?",
+  "plan.i3.why": "A rough piece can answer a question about the idea. There is nothing to count yet.",
+  "plan.i4": "What must happen first?",
+  "plan.i4.why": "People decide before, and they may stop at any time.",
+  "plan.i5": "What do you do?",
+  "plan.i5.why": "Taking part is free. The test is there for the design, not the other way around.",
+  "plan.i6": "What do you say?",
+  "plan.i6.why": "A place where someone gets stuck is what you came to find.",
+  "plan.i7": "Which task can be used?",
+  "plan.i7.why": "It gives an aim and does not name the button.",
+  "plan.i8": "What is wrong with this question?",
+  "plan.i8.why": "It takes for granted that the page is better. “What was different?” leaves it open.",
+  "plan.i9": "Which note is worth most?",
+  "plan.i9.why": "It says what happened and where. The others judge a person or repeat a kindness.",
+  "plan.i10": "What can the team conclude?",
+  "plan.i10.why": "With such small numbers, the next day may turn it around.",
+  "plan.i11": "Why is this test unfair?",
+  "plan.i11.why": "Both must run at the same time, and chance must decide who sees which.",
+  "plan.i12": "What does this result not tell?",
+  "plan.i12.why": "Counting shows that. For the reason, watch people or ask them after the task.",
+  "plan.i13": "What could the clicks hide?",
+  "plan.i13.why": "A number can go up because of a trick. Count also what happens afterward.",
+  "plan.i14": "What did the maker forget to fix before the test?",
+  "plan.i14.why": "Among 20 numbers, one will often differ by chance. Choose the one that matters beforehand.",
+  "plan.i15": "How many people finished it?",
+  "plan.i15.why": "8 − 2 = 6 took part. 6 − 1 = 5 finished.",
+  "plan.i16": "What do you make of it?",
+  "plan.i16.why": "What tripped one person may trip many others later.",
+  "plan.i17": "Who is missing?",
+  "plan.i17.why": "Test with the kinds of people who will stand there.",
+  "plan.i18": "What is the least you need for this test?",
+  "plan.i18.why": "The order can be tried on paper, and paper is quickly changed.",
+  "plan.i19": "What is the least you need for this test?",
+  "plan.i19.why": "Here size, distance and light are the question, so they must be real.",
+  "plan.i20": "What do you do in the silence?",
+  "plan.i20.why": "The pause is a finding. Help would wipe it out.",
+  "plan.i21": "What do you ask back?",
+  "plan.i21.why": "At home nobody will answer. You want to see what they would do.",
+  "plan.i22": "Which plan is best?",
+  "plan.i22.why": "The first testers know the way by now, and so do you.",
+  "plan.i23": "What does this mean?",
+  "plan.i23.why": "How people understand a word can hardly be read off a list of rules.",
+  "plan.i24": "Which sentence goes too far?",
+  "plan.i24.why": "Three of five show a problem. They do not tell how large the share is among thousands.",
+  "plan.i25": "What belongs in the notes?",
+  "plan.i25.why": "You need to know what matters for the page, not who it was.",
+  "plan.i26": "Why is this no usability test?",
+  "plan.i26.why": "Give a task: “Find the way from the gate to the pond.”",
+  "plan.i27": "What did the team do wrong?",
+  "plan.i27.why": "A test pays when it leads to a change and to a new test.",
+  "plan.i28": "What should be changed first?",
+  "plan.i28.why": "It hits most testers, and without “Send” nothing works.",
+  "plan.i29": "When may you test with a child from the neighborhood?",
+  "plan.i29.why": "A parent stays nearby, and the child may stop at any time.",
+  "plan.i30": "What would show that the change worked?",
+  "plan.i30.why": "Same task, new people, and more of them reach the aim. More than one round makes it surer."
+ }
+}

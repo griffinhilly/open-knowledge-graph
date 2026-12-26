@@ -20,53 +20,95 @@ status: validated
 # Compositional Value Thumbnail Sketches
 
 ## Core Idea
-Small, quick value sketches (2" × 2" or smaller) test compositional ideas without time investment. Thumbnails reveal how composition reads, where focus falls, and whether value relationships are strong. This planning prevents wasted effort on poorly conceived final pieces.
+Before a large picture, test your light and dark in a frame as small as a matchbox. Use only two to four flat tones and no details. The same shapes with other tones make another picture. Look from across the room: can you still find the main thing? If so, keep this order of tones when you draw large.
+
+## How It's Best Learned
+
+Work alone or with any partner.
+
+1. Draw frames about 6 centimeters wide, in the form of your later picture.
+2. Put in three to five shapes with a few lines.
+3. Give each shape a flat tone: light, middle or dark. Take about two minutes for a frame.
+4. Make very different plans: one mostly light, one mostly dark, one with light and dark swapped.
+5. Step back, half close your eyes and look for one second.
+6. Ask: what do I see first? Is it the main thing?
+7. Mend one tone and choose a plan.
+8. Draw it large and compare the order of the tones again and again.
+
+If you get stuck, use black and white only.
+
+## Common Misconceptions
+
+- “A thumbnail is a small finished drawing.” It is a plan with flat tones.
+- “Good means evenly spread.” If one tone rules, the others can stand out.
+- “If something looks weak, move it.” Often the gray is wrong, not the place.
+- “One plan is best for all pictures.” It depends on what the picture should tell.
+- “After the plan I can forget it.” The large picture works only if the order of the tones stays.
 
 ## Questions
 
 ```yaml
-- question: "An artist spends two hours on a detailed pencil drawing of a landscape but finds it looks flat and uninteresting despite technically accurate rendering. Which problem would thumbnail sketching most likely have caught beforehand?"
+- question: "A careful drawing looks dull. All parts have nearly the same gray. What would a small tone plan have shown early?"
   type: multiple-choice
   options:
-    - "Weak line quality in the foreground trees"
-    - "A value structure where darks, lights, and midtones are distributed too evenly, with no dominant value or focal contrast"
-    - "Incorrect perspective in the background buildings"
-    - "The wrong pencil grade for the paper texture"
+    - "that the lines are too thick"
+    - "that nothing stands out"
+    - "that a window is missing"
+    - "that the paper is too rough"
   answer: 1
-  explanation: "A flat, uninteresting result despite accurate rendering almost always traces back to a weak value structure — when every area of the composition is a similar middle value, there is no drama, no focal point, no path for the eye. This is precisely what thumbnails reveal before time is invested: squinting at a thumbnail shows immediately whether there is a clear pattern of dark masses against light, or whether everything blends to gray. Line quality, perspective, and materials cannot be evaluated from a 2-inch sketch — but value organization can."
+  explanation: "In a tiny frame with flat tones you see at once whether light and dark differ enough. Windows and paper do not show there."
 
-- question: "When evaluating a thumbnail sketch, which question most directly tests whether the value structure is strong enough to support a final piece?"
+- question: "How do you test a tone plan?"
   type: multiple-choice
   options:
-    - "Are all the proportions accurate relative to the reference?"
-    - "When you squint at the thumbnail, can you immediately identify a dominant value area and a clear focal contrast?"
-    - "Does the thumbnail use a full range of values from white to black?"
-    - "Is the thumbnail large enough to show how details will look in the final piece?"
+    - "by counting all of its small details"
+    - "by looking for one second from afar"
+    - "by measuring the sides of the shapes"
+    - "by adding color"
   answer: 1
-  explanation: "Squinting is the classic test because it suppresses detail and reduces the image to its essential value masses — exactly what a thumbnail is designed to show. A strong value structure reads clearly even when squinted: you can see where the focal area is and trace a path of contrast. A full tonal range (option C) is not what you're looking for — in fact, a thumbnail with five or six values is often too complex. Option D contradicts the whole purpose of thumbnails, which are deliberately too small for details."
+  explanation: "From afar only the large pattern of light and dark is left. If you find the main thing, the plan works."
 
-- question: "A strong compositional thumbnail should distribute values as evenly as possible across the picture plane to avoid harsh or jarring contrasts."
+- question: "In a tone plan, light, middle and dark must take equal room."
   type: true-false
   answer: false
-  explanation: "This is precisely backwards. Evenly distributed, similar values produce weak compositions — the eye has nowhere to go and no focal point to rest on. Strong thumbnails feature a dominant value: mostly dark with a striking light accent, or mostly light with a compelling dark mass. The contrast between dominant and subordinate values creates visual drama and guides the viewer's eye to the focal area. Avoiding 'harsh' contrasts by distributing values evenly is a recipe for the flat, uninteresting result that thumbnailing is supposed to prevent."
+  explanation: "If one tone takes most of the room, the others can stand out. A very gentle picture may even do without dark."
 
-- question: "The deliberately small size of a thumbnail sketch is a productive constraint because it forces the artist to work only with broad shapes and value relationships, not details."
+- question: "The small size of a tone plan helps you to leave out details."
   type: true-false
   answer: true
-  explanation: "This is the key design principle behind the thumbnail. When the sketch is 2 inches across, you physically cannot draw a convincing eye, a detailed leaf, or accurate architectural ornament — your tool marks are too large. This constraint forces you to think compositionally: where do the dark masses sit? Where does the light concentrate? How do the major shapes relate to each other? These are exactly the questions that determine whether a full-size piece will succeed or fail, and they can only be answered honestly at a scale too small for details to distract."
+  explanation: "In a frame as small as a matchbox there is no room for lashes or bricks. So you decide about the large shapes."
 
-- question: "Why is a thumbnail where every area is a similar middle value almost always a warning sign, even if the artist is highly skilled at rendering?"
+- question: "You have three shapes and the tones light, middle and dark, each used once. How many plans are there? Name two for sky, house and field."
   type: short-answer
-  answer: "Value drama — the contrast between light and dark areas — is what creates focal points, guides the viewer's eye, and gives a composition visual energy. When every area is a similar middle value, there is no contrast to anchor attention, no clear path through the image, and no sense of what matters most. Skilled rendering adds surface quality (texture, detail, edge variation) but cannot substitute for structural value organization. A beautifully rendered image with a weak value structure will look technically proficient but emotionally flat — the rendering has nothing to anchor itself to."
-  explanation: "This is why professional artists thumbnail before painting: they know that compositional problems cannot be fixed by better execution. If the value structure is wrong, no amount of skilled brushwork will save the piece. The thumbnail reveals this structural weakness when the cost of a course correction is essentially zero — a few minutes of sketching versus hours of wasted work."
+  answer: "Six. For example: sky light, house dark, field middle; and sky dark, house light, field middle."
+  explanation: "Three choices for the first shape, two for the second, one for the last: 3 × 2 × 1 = 6."
 ```
 
 ## Explainer
 
-You already understand composition — how to arrange elements for balance, movement, and emphasis — and value — the range from light to dark that gives drawings depth and form. Compositional value thumbnail sketches combine both skills into a rapid planning tool. The idea is simple: before committing hours to a full-size piece, you spend two or three minutes on a tiny sketch that tests whether your composition actually works when reduced to its essential value structure.
+You have drawn for an hour, and the picture looks dull. Often light and dark are to blame. A plan would have shown it in two minutes.
 
-The thumbnail should be small enough that you physically cannot draw details — about 2 inches across, roughly the size of a postage stamp. This constraint is the point. At that scale, you can only indicate broad shapes and their relative values: where the darks mass, where the lights concentrate, and where the midtones bridge them. Use just three to five values, not a full tonal range. A soft pencil (4B–6B) or a broad marker works well because neither allows fussy detail. Spend no more than two to three minutes per thumbnail, and make several — five or six variations of the same subject, each with a different arrangement of the major shapes or a different value distribution.
+The plan is called a tone plan, or value thumbnail. Tone, also called value, means how light or dark something is. The plan is a frame about 6 by 4 centimeters, like a matchbox. In it are three to five shapes and two to four flat tones.
 
-What you're looking for is whether the **value pattern** reads clearly. Squint at your thumbnail. Can you immediately see where the focal area is? Is there a clear path of contrast that leads the eye? Do the dark and light shapes create an interesting, asymmetric arrangement, or does everything blend into a uniform gray? A strong thumbnail will have a dominant value — mostly dark with a striking light area, or mostly light with a compelling dark accent. Thumbnails where every area is a similar middle value almost always produce weak final pieces, no matter how skillfully rendered, because there's no value drama to anchor the viewer's attention.
+Here is one example from start to end. You have three shapes, sky, house and field, and three tones. There are six plans.
 
-The practical payoff is enormous. Artists who skip thumbnails often discover compositional problems an hour or more into a final piece — the focal point lands in a dead zone, the value structure is monotonous, or the shapes don't flow. At that point, fixing the composition usually means starting over. A few minutes of thumbnailing surfaces these problems when the cost of changing direction is essentially zero. Think of thumbnails as rough drafts for paintings the way outlines are rough drafts for essays: they don't constrain the final work, but they ensure you're building on a structure that can support it.
+1. Sky light, house middle, field dark.
+2. Sky light, house dark, field middle. Here the house stands out.
+3. Sky middle, house light, field dark.
+4. Sky middle, house dark, field light.
+5. Sky dark, house light, field middle. It is night, and the house glows.
+6. Sky dark, house middle, field light. It looks like snow.
+
+In all six, the shapes never moved.
+
+Now choose. For a glowing house, take plan 5.
+
+Test it. Look for one second from across the room, or with half-closed eyes. What do you see first?
+
+One tone should mostly rule. Three equal parts look like a flag.
+
+Some things a plan cannot tell you: details, texture, color and likeness. Texture means how a surface would feel, such as rough or smooth. Likeness means how much a drawing looks like its model. Those come later.
+
+Then draw your picture large, and hold the plan beside it. The order of light and dark stays.
+
+If something looks weak, ask: is it in the wrong place, or does it have the wrong gray? A wrong place means you move the shape. A wrong gray means you change its tone and leave it where it is.

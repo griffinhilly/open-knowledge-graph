@@ -23,52 +23,80 @@ status: draft
 # Program Music
 
 ## Core Idea
-Program music is instrumental music that tells a story, depicts a scene, or describes an idea without using words. Composers use musical elements like tempo, dynamics, timbre, and melodic shape to paint pictures in sound. Famous examples include Vivaldi's "Four Seasons" and Saint-Saens' "Carnival of the Animals." Program music shows how powerfully music can communicate meaning beyond words.
+Program music is instrumental music that its composer ties to a story, a scene, a poem or a picture. A title, a poem or a note tells you the tie, and this is the program. The sounds copy how things move or sound: faster, nearer, higher, more. Music without a program is called absolute music, and it is not worth less.
 
 ## How It's Best Learned
-Listen to a piece of program music without telling students the title or story, and ask them to describe what they imagine. Then reveal the program and listen again, noticing how the musical choices depict the story. Compose a short piece of program music as a class, deciding what story to tell and which musical tools to use.
+You can work alone or with any partner.
+
+1. Choose a scene with a change, such as a train that starts.
+2. Write down what changes: speed, distance, height or number.
+3. Choose one tool for each: tempo, loudness, pitch or number of sounds.
+4. Perform it with table sounds for 30 seconds, or film your hands.
+5. Ask someone what changed before you tell the title, or watch your own film the next day.
+6. Then hear a piece with a known program, such as Smetana’s river piece Vltava. Listen first without the program, then with it.
+7. Make two lists: what the composer said, and what you pictured.
+
+If you do not use hearing, follow a score or the size of the players’ movements. If you are stuck, ask what changes, not what it “feels like.”
+
+Keep the volume so low that you can talk over it; headphones low, or none; sing, do not shout.
 
 ## Common Misconceptions
-- Thinking program music must have a narrator or words; it tells its story purely through instrumental sound.
-- Believing there is one correct interpretation of program music; different listeners may imagine different scenes even with the same program.
-- Confusing program music with all orchestral music; absolute music (like a symphony or concerto) has no specific story.
+- “You must guess the story.” Hardly anyone can from the sounds alone, and that is no fault.
+- A tempting thought: “every song with a story is program music.” If the words are sung, they tell the story, and the term is not used.
+- “Sad music has a program.” A mood is not a program. Look for a title, a poem or a note.
+- “What I picture is what the composer meant.” It is your picture. Only the composer’s words show the program.
+- Not so: “a narrator is not allowed.” “Peter and the Wolf” has one, and it is usually counted.
 
 ## Questions
 
 ```yaml
-- question: "What is program music?"
+- question: "Which of these is program music?"
   type: multiple-choice
-  options: ["Music written for a concert program or event", "Instrumental music that tells a story, paints a picture, or refers to non-musical ideas or images", "Music played on a computer program", "Music with lyrics that tell a story"]
-  answer: 1
-  explanation: "Program music is instrumental music that connects to a narrative or non-musical idea, which the composer explains in a program note."
+  options: ["An opera about a king", "A ballad in twelve verses", "An orchestra piece about a river", "A work titled only “Sonata in G”"]
+  answer: 2
+  explanation: "Instruments alone play it, and the composer names the river. In the opera and the ballad the sung words tell the story."
 
-- question: "Good program music requires a program note to be understood."
+- question: "From the sounds alone, listeners nearly always find the right story."
   type: true-false
   answer: false
-  explanation: "While a program note can enhance understanding, excellent program music conveys its narrative or imagery through the music itself, so listeners can appreciate it even without knowing the story."
+  explanation: "Listeners picture very different things. A title, a poem or a note gives the story."
 
-- question: "Which of these is the BEST example of program music?"
+- question: "A composer wants to show a train that leaves a station. Which change copies the speed most directly?"
   type: multiple-choice
-  options: ["A sonata form piece with no story", "Vivaldi's 'The Four Seasons' (music representing winter, spring, summer, fall)", "Pure abstract instrumental music with no connection to anything outside music", "A piece specifically written for a wedding ceremony"]
-  answer: 1
-  explanation: "Program music tells a story or paints a picture. 'The Four Seasons' explicitly depicts seasonal natural phenomena through music."
+  options: ["The music gets softer", "A new tune begins", "The key changes to minor", "The beat gets faster"]
+  answer: 3
+  explanation: "Speed for speed: a faster beat copies a faster train. Softer music would rather suggest distance."
 
 - question: "Abstract instrumental music with no story or program is less valuable artistically than program music."
   type: true-false
   answer: false
   explanation: "Abstract music (absolute music) and program music are both valid and valuable forms. The distinction is in approach, not in quality."
 
-- question: "Listen to a well-known piece of program music (e.g., 'The Sorcerer's Apprentice,' 'Peter and the Wolf,' 'In the Hall of the Mountain King') and describe how the music depicts or tells its story without words."
+- question: "Choose a scene with one clear change. Which musical tool would show the change, and why that one?"
   type: short-answer
-  answer: "Example: 'The Sorcerer's Apprentice' uses a repeating magical theme that sounds mischievous and playful at first. As the spell spins out of control, the theme repeats obsessively faster and faster, with building intensity and chaotic orchestration, depicting the apprentice losing control. The wild climax then suddenly resolves, telling the story of restoration and control through purely musical means."
-  explanation: "A good answer identifies how themes, tempo, dynamics, and orchestration work together to depict narrative events without words."
+  answer: "Example: a parade comes near, passes and goes away. I use loudness: soft, loud, soft, because near things sound louder. Other scenes and tools are right if tool and change fit."
+  explanation: "A good answer names the change in the scene and a matching change in the sound."
 
 ```
 
 ## Explainer
 
-**Program music** is instrumental music that tells a story, paints a picture, or refers to ideas or images outside of music itself. The composer usually provides a program note explaining what the music depicts so listeners understand the connection. Famous examples include Vivaldi's "The Four Seasons" (depicting natural phenomena of each season), Dukas' "The Sorcerer's Apprentice" (telling a magical mishap), and Saint-Saëns' "Carnival of the Animals" (depicting different animals through music).
+**Program music** is instrumental music that a composer ties to something outside the music. That tie is the **program**: a title, a poem, a note or a story. Liszt made the term known in the 19th century, but the thing is older.
 
-Program music contrasts with **absolute music**, which is purely abstract and has no reference to anything outside of music itself. A symphony may be magnificent abstract music with no story at all. But program music uses musical elements to depict or tell something: **themes** can represent characters, **rhythmic changes** can represent action, **key and harmonic changes** can mark transitions or mood shifts, **orchestration changes** can suggest new scenes or imagery, and **dynamics** can represent emotional arc.
+Vivaldi’s “The Four Seasons,” printed in 1725, came with a sonnet, a short poem, for each season. In “Spring” the violas play a barking dog while a goatherd sleeps.
 
-What's important to understand is that excellent program music should be musically effective even without knowing the program. You should be able to follow an emotional or dramatic arc just from listening to the music. The program note enriches understanding, but it shouldn't be necessary. Learning to listen for how music tells stories—how themes develop, how tensions build and resolve, how orchestration creates color and change—deepens your appreciation of all music, not just program music.
+“Ambush from Ten Sides” is written for the pipa, a Chinese lute. It follows a battle of 202 BCE, and its sections have titles.
+
+Beethoven wrote that his Pastoral Symphony is more an expression of feeling than painting.
+
+**Tools.** Composers copy speed with speed, distance with loudness and height with pitch. They copy number with the number of players. A theme that returns can stand for a character.
+
+**A worked example.** Smetana wrote Vltava, about a river, in 1874. His own words name two springs, a hunt, a wedding, moonlight, rapids and Prague. That is from the composer. Two flutes begin, and the orchestra grows. That is in the notes. “The river is glad to be home” is a listener’s picture.
+
+Try this with any sentence about a piece. Put it under composer, notes or listener.
+
+**What is not program music?** Stories that are sung, as in opera, ballads and rap, do not get this name. There the words tell the story. Music with only a name like “Sonata in G” is **absolute music**.
+
+Hardly anyone can guess a story from the sounds alone, and that is no fault. A narrator may speak, as in “Peter and the Wolf,” which is usually counted as program music.
+
+Your own picture is welcome, but it does not prove what the composer meant. Neither kind of music is worth more.

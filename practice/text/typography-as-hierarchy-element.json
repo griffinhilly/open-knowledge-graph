@@ -1,0 +1,200 @@
+{
+ "title": "Rank through letters",
+ "intro": "You are learning to show what comes first, second and third with letters alone. The signs need to agree and to differ clearly.",
+ "errors": {
+  "overlooks-a-sign": {
+   "means": "With three signs to compare, one is easily misread.",
+   "next": "Write A, B or “equal” for size, for thickness and for tone."
+  },
+  "size-decides-all": {
+   "means": "Size is what people tend to notice first.",
+   "next": "Compare thickness and tone too."
+  },
+  "tiny-difference-counts": {
+   "means": "A larger number can seem certain to show.",
+   "next": "Ask whether you would see it from arm’s length."
+  },
+  "two-levels-one-look": {
+   "means": "The words tell the lines apart, so the looks can seem different.",
+   "next": "Cover the words and see what is left."
+  },
+  "more-means-clearer": {
+   "means": "Each added sign can seem to add clarity.",
+   "next": "Ask which sign can go."
+  },
+  "only-for-eyes": {
+   "means": "It is easy to think of the printed page only.",
+   "next": "Ask what a voice reads out here, and what habits screen readers have."
+  }
+ },
+ "tasks": {
+  "do-the-signs-agree": {
+   "title": "Do the signs agree?",
+   "about": "This checks that you can tell whether size, thickness and tone point to the same line."
+  },
+  "rank-by-letters-alone": {
+   "title": "Rank by letters",
+   "about": "This checks that you can spot levels that look alike and judge claims about type."
+  },
+  "one-sign-at-a-time": {
+   "title": "One sign at a time",
+   "materials": "four half sheets of paper, soft pencil",
+   "setup": "Your text:\n{n}",
+   "say": "Copy it four times with a soft pencil. Rank the lines on sheet one by size only, on two by thickness only, on three by light and dark only, and on four by empty room only. Use the same letters everywhere else.\nHold each at arm’s length, then look from across the table. Which sheet still shows three ranks? Now combine two signs on a fifth sheet and say why you chose them.",
+   "watch": [
+    {
+     "see": "If two signs crept into one sheet:",
+     "means": "Large letters tend to get thicker.",
+     "next": "Go over the small ones with the same pressure."
+    },
+    {
+     "see": "If room alone gives you only two ranks:",
+     "means": "That is an honest result, since room is good for setting one thing apart.",
+     "next": "Say what room can do and what it cannot."
+    },
+    {
+     "see": "If every sheet looks clear to you:",
+     "means": "You know the text.",
+     "next": "Ask somebody which line comes second."
+    }
+   ],
+   "values": {
+    "Swim test / Friday, 3 o’clock / Bring a towel. / Ask Mr. Oduya.": "“Swim test”\n“Friday, 3 o’clock”\n“Bring a towel.”\n“Ask Mr. Oduya.”",
+    "Book table / Take one, leave one / Room 12, all week / No textbooks, please.": "“Book table”\n“Take one, leave one”\n“Room 12, all week”\n“No textbooks, please.”",
+    "Night walk / Meet at the gate at 8 / Warm shoes, flashlight / Back by 9:30": "“Night walk”\n“Meet at the gate at 8”\n“Warm shoes, flashlight”\n“Back by 9:30”"
+   }
+  },
+  "the-page-that-is-heard": {
+   "title": "The page that is heard",
+   "materials": "paper, pencil",
+   "setup": "Your page: {p}.",
+   "say": "Write it with a title, three headings and short texts. Show the ranks by letters only. Beside it, list which look belongs to which level.\nNow make it work by ear. Read it aloud and say “title”, “heading” or “text” before each part. Leave these words out and read again. What gets lost? Change the headings so that each tells a listener what follows.",
+   "watch": [
+    {
+     "see": "If a heading says only “Part 2”:",
+     "means": "Eyes see a level, but ears learn nothing.",
+     "next": "Name what the part is about."
+    },
+    {
+     "see": "If one look serves two levels:",
+     "means": "Your list beside the page shows it.",
+     "next": "Change one sign, not three."
+    },
+    {
+     "see": "If saying “heading” each time sounds odd:",
+     "means": "That is what programs for blind readers do.",
+     "next": "Keep it and notice how quickly you find your place."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "agree": "White paper. Larger, bold and black are the strong signs; one point of size does not count. What do the differences say? Tap one. Then tap the check mark.",
+  "agree.y": "All differences favor the same line.",
+  "agree.m": "One line is stronger in one sign, the other in another.",
+  "agree.s": "Nothing differs, or only one point of size.",
+  "agree.w1": "Only one line gains: B by thickness.",
+  "agree.w2": "A gains by size, B by tone.",
+  "agree.w3": "Only one line gains: A by tone.",
+  "agree.w4": "A gains by tone, B by size.",
+  "agree.w5": "Only one line gains: A by size.",
+  "agree.w6": "Size, thickness and tone are the same.",
+  "agree.w7": "Only one line gains: A by size.",
+  "agree.w8": "A gains by tone, B by size.",
+  "agree.w9": "A gains by tone, B by size.",
+  "agree.w10": "One point of size is all that differs, and that is hardly seen.",
+  "agree.w11": "Only one line gains: B by size.",
+  "agree.w12": "Only one line gains: B by size.",
+  "agree.w13": "A gains by tone, B by size and thickness.",
+  "agree.w14": "One point of size is all that differs, and that is hardly seen.",
+  "agree.w15": "A gains by tone, B by thickness.",
+  "agree.w16": "One point of size is all that differs, and that is hardly seen.",
+  "agree.w17": "Size, thickness and tone are the same.",
+  "agree.w18": "A gains by thickness, B by size.",
+  "agree.w19": "A gains by tone, B by size and thickness.",
+  "agree.w20": "A gains by size, B by tone.",
+  "agree.w21": "One point of size is all that differs, and that is hardly seen.",
+  "agree.w22": "Only one line gains: A by size.",
+  "agree.w23": "One point of size is all that differs, and that is hardly seen.",
+  "agree.w24": "One point of size is all that differs, and that is hardly seen.",
+  "agree.w25": "A gains by thickness and tone, B by size.",
+  "agree.w26": "Only one line gains: A by tone.",
+  "agree.w27": "A gains by tone, B by size.",
+  "agree.w28": "One point of size is all that differs, and that is hardly seen.",
+  "agree.w29": "A gains by size, B by thickness.",
+  "agree.w30": "Only one line gains: A by tone.",
+  "agree.w31": "One point of size is all that differs, and that is hardly seen.",
+  "agree.w32": "Only one line gains: A by size and tone.",
+  "agree.w33": "One point of size is all that differs, and that is hardly seen.",
+  "agree.w34": "Only one line gains: B by size and tone.",
+  "agree.w35": "Only one line gains: A by tone.",
+  "agree.w36": "Only one line gains: B by thickness and tone.",
+  "agree.w37": "A gains by size and tone, B by thickness.",
+  "agree.w38": "One point of size is all that differs, and that is hardly seen.",
+  "agree.w39": "One point of size is all that differs, and that is hardly seen.",
+  "rank.i1": "Which two levels can hardly be told apart? Tap one. Then tap the check mark.",
+  "rank.i1.why": "Text has 11 points and caption 11, both regular.",
+  "rank.i2": "Which two levels can hardly be told apart? Tap one. Then tap the check mark.",
+  "rank.i2.why": "Title has 24 points and heading 24, both bold.",
+  "rank.i3": "Which two levels can hardly be told apart? Tap one. Then tap the check mark.",
+  "rank.i3.why": "Heading has 13 points and caption 13, both bold.",
+  "rank.i4": "Which two levels can hardly be told apart? Tap one. Then tap the check mark.",
+  "rank.i4.why": "Heading has 13 points and text 12, both regular. One point is hardly seen.",
+  "rank.i5": "Which two levels can hardly be told apart? Tap one. Then tap the check mark.",
+  "rank.i5.why": "Text has 12 points and caption 11, both bold. One point is hardly seen.",
+  "rank.i6": "Which two levels can hardly be told apart? Tap one. Then tap the check mark.",
+  "rank.i6.why": "Title has 19 points and heading 18, both bold. One point is hardly seen.",
+  "rank.i7": "What can still set it off? Tap one. Then tap the check mark.",
+  "rank.i7.why": "Thickness and room are signs of their own. Size is only one of several.",
+  "rank.i8": "What will readers do? Tap one. Then tap the check mark.",
+  "rank.i8.why": "On screens people have learned that underlined means link. Use bold for words that matter.",
+  "rank.i9": "What does the listener miss? Tap one. Then tap the check mark.",
+  "rank.i9.why": "The voice reads the words, not the size. A heading mark in the page lets listeners jump to it.",
+  "rank.i10": "What would you try first? Tap one. Then tap the check mark.",
+  "rank.i10.why": "Two clear signs do the job. More signs only add noise and use up what you may need for a warning.",
+  "rank.i11": "Why do readers start in different places? Tap one. Then tap the check mark.",
+  "rank.i11.why": "Size favors the title, tone and thickness favor the text. Let them agree.",
+  "rank.i12": "What explains this best? Tap one. Then tap the check mark.",
+  "rank.i12.why": "At 8 points a capital is taller than a small x. At large sizes the gain was gone in that study.",
+  "rank.i13": "What is lost? Tap one. Then tap the check mark.",
+  "rank.i13.why": "One sign for three meanings leaves readers guessing. Keep one for warnings only.",
+  "rank.i14": "What is the best answer? Tap one. Then tap the check mark.",
+  "rank.i14.why": "A small difference looks like an accident. Make it bold, or clearly larger.",
+  "rank.i15": "Which plan works? Tap one. Then tap the check mark.",
+  "rank.i15.why": "Each level needs its own look. Room lifts the title above the other bold line.",
+  "rank.i16": "Why is it noticed though it is small? Tap one. Then tap the check mark.",
+  "rank.i16.why": "Room around a word is a sign of its own. Rank comes from comparing, not from the size alone.",
+  "rank.i17": "How many levels will readers see? Tap one. Then tap the check mark.",
+  "rank.i17.why": "40 and 39 look alike, and so do 12 and 11.",
+  "rank.i18": "What happens? Tap one. Then tap the check mark.",
+  "rank.i18.why": "Color was the only sign, and the copier took it away. A second sign, such as bold, survives.",
+  "rank.i19": "What is wrong? Tap one. Then tap the check mark.",
+  "rank.i19.why": "The look tells readers to skip it. Give the line the rank that it has for them.",
+  "rank.i20": "When does this help? Tap one. Then tap the check mark.",
+  "rank.i20.why": "Readers who search jump from bold to bold. That works only if these words carry the topic.",
+  "rank.i21": "What does the bold tell the reader? Tap one. Then tap the check mark.",
+  "rank.i21.why": "A sign works by comparison. If all is strong, no line is stronger than another.",
+  "rank.i22": "What will readers of chapter 4 wonder? Tap one. Then tap the check mark.",
+  "rank.i22.why": "A new look suggests a new rank. Same level, same look, in all chapters.",
+  "rank.i23": "What do you lose compared with small letters? Tap one. Then tap the check mark.",
+  "rank.i23.why": "In “TURKEY FARM” you cannot see whether Turkey is a country. Capitals at the start of names are signs too.",
+  "rank.i24": "Which one clings to the text it announces? Tap one. Then tap the check mark.",
+  "rank.i24.why": "A stands nearer to the text below it. B seems to belong to the text before.",
+  "rank.i25": "What do you do? Tap one. Then tap the check mark.",
+  "rank.i25.why": "Levels are for ranks, not for lines. Several lines can stand on one level.",
+  "rank.i26": "Which mark for a heading serves all three? Tap one. Then tap the check mark.",
+  "rank.i26.why": "The eye sees the bold letters, and the voice says “heading”.",
+  "rank.i27": "What does this look try to do? Tap one. Then tap the check mark.",
+  "rank.i27.why": "The letters rank “only” above the price. A fair tag makes the price easy to read.",
+  "rank.i28": "How could they find out which is easier to cook from? Tap one. Then tap the check mark.",
+  "rank.i28.why": "Easier is a claim about readers. Seeing where they get lost answers it.",
+  "rank.i29": "Will the line be found from two steps away? Tap one. Then tap the check mark.",
+  "rank.i29.why": "Italic helps while you read, but it does not call from afar. Bold or a line of its own would.",
+  "rank.i30": "What may a reader think of the warning? Tap one. Then tap the check mark.",
+  "rank.i30.why": "The sign already has a meaning in this book. The warning needs another one.",
+  "rank.i31": "What will be seen first? Tap one. Then tap the check mark.",
+  "rank.i31.why": "Size and thickness together beat thickness alone. Ask whether guests should start with the price.",
+  "rank.i32": "What would help readers find where a part begins? Tap one. Then tap the check mark.",
+  "rank.i32.why": "The gap shows the end of one part, and the bold line the start of the next."
+ }
+}

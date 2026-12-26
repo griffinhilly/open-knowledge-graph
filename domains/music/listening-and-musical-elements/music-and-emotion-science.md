@@ -20,52 +20,81 @@ status: draft
 # Why Music Moves Us
 
 ## Core Idea
-Music affects our emotions through several mechanisms: it can set expectations and then fulfill or surprise them, it can mimic vocal expressions of emotion, and it can trigger physical responses like chills or the urge to move. Scientists have found that music activates the brain's reward centers, the same areas that respond to food and social connection. Understanding why music moves us deepens appreciation of its power.
+Music may move you by several routes. They are what you expect next, what you remember, voice-like sounds and a beat. Studies find patterns, but people and cultures differ. By one estimate, one person in ten gets little pleasure from music, and that is no illness. What you feel yourself is never a wrong answer.
 
 ## How It's Best Learned
-Listen to a piece that creates strong expectations (like a long build-up before a resolution) and discuss the emotional effect of the payoff. Keep a music-emotion journal for a week, noting what music you heard and how it made you feel. Discuss: Why do you think sad music can feel pleasurable to listen to?
+You can work alone or with any partner.
+
+1. Choose a song you like, nothing that makes you feel bad.
+2. Find one spot that you wait for, and write what comes before it.
+3. Ask whether it is expectation, memory, a voice-like sound or the beat. It can be more than one.
+4. Plan a small fair test: one tune in two versions that differ in one thing only.
+5. Toss a coin for who hears which version first. Ask for one word about the sound, not about the person’s own feelings.
+6. Count, and write a sentence no bigger than your numbers.
+
+Without hearing, use a rhythm felt on a table, or a film with and without music captions. If you are stuck, list everything that differs between the two versions.
+
+Nobody has to say what they feel. You can stop music any time. If it often leaves you very sad, tell a grown-up you trust.
+
+Keep the volume so low that you can talk over it; headphones low, or none; sing, do not shout.
 
 ## Common Misconceptions
-- Thinking emotional responses to music are purely subjective with no patterns; research has identified common emotional responses to specific musical features.
-- Believing music only affects mood; it can affect heart rate, breathing, stress hormones, and even pain perception.
-- Assuming your emotional response to music is fixed; responses can change with repeated listening, life experience, and cultural context.
+- “Music is one language for everybody.” Some cues travel, others are learned.
+- A tempting thought: “minor is sad by nature.” Habit seems to have a large part in it, and in many musics minor does not mean that.
+- “Blending chords please all people.” Tsimane villagers in Bolivia liked clashing chords just as well.
+- “A study proves it for me.” It speaks of averages, and you may differ.
+- Not so: “if you do not love music, something is wrong.” By one estimate, about one in ten feels little, and is well.
+- “Music can replace a doctor or a friend.” It can comfort. For lasting trouble, get help.
 
 ## Questions
 
 ```yaml
-- question: "Which of these is an example of how music can trigger an emotional response in our brains?"
+- question: "24 young adults heard music that swelled. Their heart rate tended to rise. What may you say?"
   type: multiple-choice
-  options: ["Faster music triggers increased heart rate and alertness", "Minor-key music releases happiness chemicals", "Music in rhythm with your breathing makes you calm", "Loud music always causes fear"]
+  options: ["It rose in this group", "It rises in everybody", "Loud music is healthy", "They felt great joy"]
   answer: 0
-  explanation: "Research shows that music can affect physical responses like heart rate and breathing. Faster music can increase arousal; slower music can calm you down."
+  explanation: "The study measured one small group of one age. It did not measure health or joy."
 
 - question: "Everyone responds emotionally to the same piece of music in the same way."
   type: true-false
   answer: false
   explanation: "While music has general emotional qualities, individual responses vary based on personal experience, cultural background, mood, and associations."
 
-- question: "What is one reason composers use minor keys or dissonant harmonies in scary movie scenes?"
+- question: "In a film a figure repeats faster and faster, and you wait for something to happen. Which route is this above all?"
   type: multiple-choice
-  options: ["Because they are objectively scarier than any other music", "Because they trigger tension and unease in listeners through their acoustic properties and cultural associations", "Because they are easier to compose", "Because loud instruments are unavailable"]
+  options: ["Memory", "Expectation", "A voice-like sound", "Hearing damage"]
   answer: 1
-  explanation: "Minor keys and dissonance create acoustic tension that our ears perceive as unsettling, and cultural experience has associated these sounds with unease."
+  explanation: "You guess what comes next and wait for it. Memory of other films may add to that."
 
-- question: "Music cannot affect your body or mood; it is purely an intellectual experience."
+- question: "If a feeling is common in one country, it must be the same everywhere."
   type: true-false
   answer: false
-  explanation: "Scientific research shows that music affects heart rate, breathing, stress hormones, and can influence mood and emotional state."
+  explanation: "Studies in Bolivia, Cameroon, China and the United States found shared parts and differences."
 
-- question: "Describe a piece of music that affects your emotions and explain what musical features (tempo, key, instruments, dynamics) contribute to that emotional effect."
+- question: "A class plays a slow song in the morning and a fast one after lunch, and asks about the mood. What is wrong with the test, and how would you mend it?"
   type: short-answer
-  answer: "Example: Beethoven's 'Moonlight Sonata' makes me feel calm and introspective because it uses a minor key (darker, reflective), slow tempo (relaxing), soft dynamics (intimate), and gentle repetitive patterns. The combination of these features creates a contemplative, peaceful mood."
-  explanation: "A good answer identifies specific musical features and connects them to emotional effects, showing understanding that emotion in music comes from musical choices."
+  answer: "Two things change: the speed and the time of day. I would use one tune at two speeds, at the same time of day. I would draw lots for the order. Other repairs are right if only one thing differs."
+  explanation: "A good answer names both differences and leaves only one."
 
 ```
 
 ## Explainer
 
-The relationship between music and emotion is not magical—it's based on real physical and psychological principles. **Music can affect your body** in measurable ways. Faster music increases your heart rate and alertness; slower music can lower your heart rate and induce calm. Music in rhythm with your breathing can synchronize your breathing, affecting your state of arousal. These aren't matters of opinion; they're documented effects that researchers can measure.
+Music may move you by more than one route. **Expectation:** a held chord or a sudden stop makes you wait. **Memory:** a song is tied to a day or a person. **Voice:** a tune sighs, shouts or speaks tenderly. **Beat:** your foot, breath or steps fall in. Often several work at once.
 
-**Cultural and personal associations** also matter. If you grew up hearing minor-key music in sad contexts, you'll tend to perceive minor as sad. If you associate a particular song with a happy memory, hearing that song will trigger that emotion. A minor-key piece might sound sad to you but mysterious and beautiful to someone else based on your different experiences with that sound.
+What have studies found?
 
-**Composers and film composers** deliberately use musical elements to shape emotional response. In a scary movie, the composer might use a minor key, dissonant harmonies, high-pitched instruments, irregular rhythms, and sudden dynamic changes to create tension and unease. The emotional effect comes from the combination of acoustic properties (which frequencies do what) and cultural learning (what these sounds have been associated with in your experience). Understanding how music affects emotion helps you become a more intentional listener and, eventually, a more expressive performer.
+- In 2009, 21 Mafa people in northern Cameroon, who had not heard Western music, heard short Western pieces. As a group they told happy, sad and fearful ones apart better than by guessing. Two of them could not.
+- In a study published in 2016, people in three places rated chords. Listeners in the United States liked blending chords clearly better than clashing ones. Bolivian townspeople did a little. Tsimane villagers did not, though they could hear the difference.
+- In 2020, over 2,500 people in the United States and China named similar feelings, thirteen kinds. They agreed less on whether each was pleasant.
+- In 2009, 24 people in their twenties heard music that swelled. Heart rate and blood pressure tended to rise, and they fell in silence.
+
+**To read a study,** ask: Who took part? What was measured? Compared with what? How big is the claim?
+
+**A worked example.** A class says “calm music makes us calm,” because after a song 8 of 10 are calm. But nobody asked before, and there was no silent group. To mend it, ask before and after. One half hears music and the other sits in silence, and lots decide who. Now the only difference is the music. Then write “in our class” and not “people.”
+
+Three weak spots are common. Two things change at once. Only one kind of person is asked. There is nothing to compare with.
+
+By one estimate, about one in ten people gets little pleasure from music. Their hearing and other joys are normal.
+
+Your own reaction is never wrong, and you may stop any music. With lasting sadness or worry, talk to someone you trust.

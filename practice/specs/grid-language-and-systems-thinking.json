@@ -1,0 +1,812 @@
+{
+ "topic": "grid-language-and-systems-thinking",
+ "learner": "self",
+ "understand": {
+  "system": "a system is a small set of rules that many pages share: a unit, a number of columns, allowed widths, a look for each job",
+  "unit": "with a unit of 8, all gaps and sizes are multiples: 8, 16, 24, 32; 20 does not belong",
+  "span": "in 12 columns you can split into 2, 3, 4 or 6 equal parts; unequal parts must add up to 12",
+  "change": "change one rule and everything that follows from it changes too; that is the strength and the risk",
+  "three": "something that differs is an exception with a reason, or a slip; the reason and the rest of the page tell which",
+  "judge": "the rules do not say which thing is important or whether a page is good; people decide and test",
+  "history": "Josef Müller-Brockmann wrote a well-known book on grid systems in 1981; planning pages by rules is older"
+ },
+ "can": {
+  "rule": {
+   "claim": "produce",
+   "does": "works with units, spans and changed rules, and says what rules cannot do"
+  },
+  "sort": {
+   "claim": "recognize",
+   "does": "tells a kept rule, an exception with a reason, and a slip apart"
+  },
+  "family": {
+   "claim": "transfer",
+   "does": "plans one system for three things of different size"
+  },
+  "boss": {
+   "claim": "explain",
+   "does": "writes rules so exact that a page can be rebuilt from them"
+  }
+ },
+ "errors": {
+  "misses-the-break": {
+   "looks": "does not notice that the rule is left",
+   "suggests": "the page looks fine at first sight",
+   "next": "lay the rule beside it: same number, same place, same look?"
+  },
+  "not-a-multiple": {
+   "looks": "misjudges which numbers are multiples, or how many units fit",
+   "suggests": "multiples are hard to spot at a glance",
+   "next": "divide: is there a remainder, and how many times does it fit?"
+  },
+  "sum-does-not-close": {
+   "looks": "parts do not add up to the whole",
+   "suggests": "one part was forgotten",
+   "next": "add all parts"
+  },
+  "changes-one-place": {
+   "looks": "changes one place and forgets what follows from the rule",
+   "suggests": "sees pages and not rules",
+   "next": "where else does this number occur?"
+  },
+  "every-break-is-bold": {
+   "looks": "takes a slip for a bold idea",
+   "suggests": "has read that breaking rules is creative",
+   "next": "is there a reason? does the rest keep to the rule?"
+  },
+  "rules-are-all": {
+   "looks": "takes every exception for a fault, or the rules for a judge of quality",
+   "suggests": "order feels safe",
+   "next": "what does the reader gain?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "work-out-the-system",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "rule",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Rule: every gap is a multiple of 8.\nGaps on the page: 16, 40, 28, 64",
+      "a": "28",
+      "no": {
+       "16": "not-a-multiple",
+       "64": "not-a-multiple"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Rule: every gap is a multiple of 8.\nGaps on the page: 24, 32, 50, 72",
+      "a": "50",
+      "no": {
+       "32": "not-a-multiple",
+       "72": "not-a-multiple"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Rule: every gap is a multiple of 5.\nGaps on the page: 15, 35, 42, 60",
+      "a": "42",
+      "no": {
+       "15": "not-a-multiple",
+       "60": "not-a-multiple"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Rule: every gap is a multiple of 6.\nGaps on the page: 18, 24, 32, 48",
+      "a": "32",
+      "no": {
+       "24": "not-a-multiple",
+       "48": "not-a-multiple"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Rule: every gap is a multiple of 4.\nGaps on the page: 12, 22, 28, 36",
+      "a": "22",
+      "no": {
+       "12": "not-a-multiple",
+       "36": "not-a-multiple"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Rule: every gap is a multiple of 7.\nGaps on the page: 21, 28, 42, 54",
+      "a": "54",
+      "no": {
+       "21": "not-a-multiple",
+       "42": "not-a-multiple"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Rule: every gap is a multiple of 8.\nGaps on the page: 36, 48, 56, 80",
+      "a": "36",
+      "no": {
+       "56": "not-a-multiple",
+       "80": "not-a-multiple"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Rule: every gap is a multiple of 12.\nGaps on the page: 24, 30, 48, 60",
+      "a": "30",
+      "no": {
+       "24": "not-a-multiple",
+       "48": "not-a-multiple"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "12 columns. The photo takes 5, the text 4, and the caption takes the rest.",
+      "a": "3 columns",
+      "no": {
+       "2 columns": "sum-does-not-close",
+       "4 columns": "sum-does-not-close"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "12 columns. The map takes 7, the list 3, and the legend takes the rest.",
+      "a": "2 columns",
+      "no": {
+       "3 columns": "sum-does-not-close",
+       "5 columns": "sum-does-not-close"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "12 columns. The text takes 6, the photo 2, and the notes take the rest.",
+      "a": "4 columns",
+      "no": {
+       "3 columns": "sum-does-not-close",
+       "2 columns": "sum-does-not-close"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "8 columns. The chart takes 3, the numbers 1, and the text takes the rest.",
+      "a": "4 columns",
+      "no": {
+       "3 columns": "sum-does-not-close",
+       "5 columns": "sum-does-not-close"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "10 columns. The story takes 4, the picture 3, and the facts take the rest.",
+      "a": "3 columns",
+      "no": {
+       "4 columns": "sum-does-not-close",
+       "6 columns": "sum-does-not-close"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "6 columns. The title takes 2, the date 1, and the photo takes the rest.",
+      "a": "3 columns",
+      "no": {
+       "2 columns": "sum-does-not-close",
+       "1 column": "sum-does-not-close"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "12 equal columns. You want equal blocks side by side that fill the row.",
+      "a": "5 blocks",
+      "no": {
+       "4 blocks": "not-a-multiple",
+       "6 blocks": "not-a-multiple"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "18 equal columns. You want equal blocks side by side that fill the row.",
+      "a": "8 blocks",
+      "no": {
+       "6 blocks": "not-a-multiple",
+       "9 blocks": "not-a-multiple"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "8 equal columns. You want equal blocks side by side that fill the row.",
+      "a": "3 blocks",
+      "no": {
+       "2 blocks": "not-a-multiple",
+       "4 blocks": "not-a-multiple"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "6 equal columns. You want equal blocks side by side that fill the row.",
+      "a": "4 blocks",
+      "no": {
+       "2 blocks": "not-a-multiple",
+       "3 blocks": "not-a-multiple"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "10 equal columns. You want equal blocks side by side that fill the row.",
+      "a": "4 blocks",
+      "no": {
+       "2 blocks": "not-a-multiple",
+       "5 blocks": "not-a-multiple"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The unit of a system is 8 px. A gap was 24 px. Now the unit becomes 10 px.",
+      "a": "30 px",
+      "no": {
+       "40 px": "not-a-multiple",
+       "58 px": "changes-one-place"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The unit of a system is 6 px. A gap was 30 px. Now the unit becomes 9 px.",
+      "a": "45 px",
+      "no": {
+       "33 px": "changes-one-place",
+       "54 px": "not-a-multiple"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The unit of a system is 4 px. A gap was 36 px. Now the unit becomes 5 px.",
+      "a": "45 px",
+      "no": {
+       "37 px": "changes-one-place",
+       "36 px": "changes-one-place"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The unit of a system is 10 px. A gap was 50 px. Now the unit becomes 8 px.",
+      "a": "40 px",
+      "no": {
+       "48 px": "changes-one-place",
+       "50 px": "changes-one-place"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The unit of a system is 8 px. A gap was 40 px. Now the unit becomes 12 px.",
+      "a": "60 px",
+      "no": {
+       "44 px": "changes-one-place",
+       "72 px": "not-a-multiple"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The unit of a system is 5 px. A gap was 45 px. Now the unit becomes 6 px.",
+      "a": "54 px",
+      "no": {
+       "46 px": "changes-one-place",
+       "45 px": "changes-one-place"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Twenty pages share one rule for the margin. Someone changes the margin on page 7 by hand.",
+      "a": "Page 7 may stay behind.",
+      "no": {
+       "Page 7 changes twice.": "changes-one-place",
+       "All pages stay as they are.": "changes-one-place"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A class makes ten posters with one grid. All look ordered, and three of them nobody understands.",
+      "a": "choose what to say",
+      "no": {
+       "line up the edges": "rules-are-all",
+       "make them look related": "rules-are-all"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "On nine pages the photo takes 6 columns. On page 10, the main story, it takes all 12.",
+      "a": "The nine others kept the rule.",
+      "no": {
+       "Twelve is more beautiful than six.": "every-break-is-bold",
+       "Page 10 has the better photo.": "rules-are-all"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A grid for a printed page with 12 columns is to be used on a phone.",
+      "a": "one or two columns, in reading order",
+      "no": {
+       "twelve columns, each a bit narrower": "rules-are-all",
+       "the printed page, made smaller": "changes-one-place"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Rule book: “Unit 8, 12 columns, headings bold.” A newcomer builds a page from it without asking.",
+      "a": "They can be shared.",
+      "no": {
+       "They are the best rules.": "rules-are-all",
+       "They need no reader test.": "rules-are-all"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Your system has 40 rules. Nobody on the team remembers more than ten.",
+      "a": "fewer rules that cover more",
+      "no": {
+       "a 41st rule about the others": "rules-are-all",
+       "a page without any rules": "every-break-is-bold"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "rule-reason-or-slip",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "sort",
+    "groups": {
+     "r": "the rule is kept",
+     "b": "an exception with a reason",
+     "s": "a slip"
+    },
+    "items": [
+     {
+      "t": "Unit 8. A very wide gap of 96 stands above the last chapter.",
+      "g": "r",
+      "e": {
+       "b": "every-break-is-bold",
+       "s": "rules-are-all"
+      }
+     },
+     {
+      "t": "Rule: photos take 3, 6 or 12 columns. This one fills all 12.",
+      "g": "r",
+      "e": {
+       "b": "every-break-is-bold",
+       "s": "rules-are-all"
+      }
+     },
+     {
+      "t": "Two blocks of 5 and 7 columns stand side by side in a grid of 12.",
+      "g": "r",
+      "e": {
+       "b": "every-break-is-bold",
+       "s": "rules-are-all"
+      }
+     },
+     {
+      "t": "Rule: warnings are red. There are two red boxes on this page.",
+      "g": "r",
+      "e": {
+       "b": "every-break-is-bold",
+       "s": "rules-are-all"
+      }
+     },
+     {
+      "t": "Unit 5. One gap is only 5, so the lines look tight.",
+      "g": "r",
+      "e": {
+       "b": "every-break-is-bold",
+       "s": "rules-are-all"
+      }
+     },
+     {
+      "t": "Rule: a quotation starts two columns in. This page has six of them, all two in.",
+      "g": "r",
+      "e": {
+       "b": "every-break-is-bold",
+       "s": "rules-are-all"
+      }
+     },
+     {
+      "t": "Rule: one column on phones. The table stands under the text there.",
+      "g": "r",
+      "e": {
+       "b": "every-break-is-bold",
+       "s": "rules-are-all"
+      }
+     },
+     {
+      "t": "Half of the page is empty. The rule says that each chapter starts on a new page.",
+      "g": "r",
+      "e": {
+       "b": "every-break-is-bold",
+       "s": "rules-are-all"
+      }
+     },
+     {
+      "t": "Rule: headings bold. A heading with a single word is bold too.",
+      "g": "r",
+      "e": {
+       "b": "every-break-is-bold",
+       "s": "rules-are-all"
+      }
+     },
+     {
+      "t": "In a grid of 6, three small photos take 2 columns each.",
+      "g": "r",
+      "e": {
+       "b": "every-break-is-bold",
+       "s": "rules-are-all"
+      }
+     },
+     {
+      "t": "Rule: captions stand under the picture. This caption has only one word.",
+      "g": "r",
+      "e": {
+       "b": "every-break-is-bold",
+       "s": "rules-are-all"
+      }
+     },
+     {
+      "t": "The one page with a danger notice has a red frame that crosses the margin.",
+      "g": "b",
+      "e": {
+       "r": "misses-the-break",
+       "s": "rules-are-all"
+      }
+     },
+     {
+      "t": "A panorama runs across both pages, so that the whole coast can be seen.",
+      "g": "b",
+      "e": {
+       "r": "misses-the-break",
+       "s": "rules-are-all"
+      }
+     },
+     {
+      "t": "The rule for text is 11 points. The page for readers with low vision has 18.",
+      "g": "b",
+      "e": {
+       "r": "misses-the-break",
+       "s": "rules-are-all"
+      }
+     },
+     {
+      "t": "A table of 14 columns is turned sideways, since it fits no other way.",
+      "g": "b",
+      "e": {
+       "r": "misses-the-break",
+       "s": "rules-are-all"
+      }
+     },
+     {
+      "t": "Every photo keeps to the columns. The kite alone flies out over the top edge, as the story tells.",
+      "g": "b",
+      "e": {
+       "r": "misses-the-break",
+       "s": "rules-are-all"
+      }
+     },
+     {
+      "t": "The unit is 8. On the ruler page for measuring at home the lines stand exactly 10 millimeters apart.",
+      "g": "b",
+      "e": {
+       "r": "misses-the-break",
+       "s": "rules-are-all"
+      }
+     },
+     {
+      "t": "In a book of long texts one poem has a page to itself, so that its shape can be seen.",
+      "g": "b",
+      "e": {
+       "r": "misses-the-break",
+       "s": "rules-are-all"
+      }
+     },
+     {
+      "t": "All pages are white. The four pages of the night hike are black, with light letters.",
+      "g": "b",
+      "e": {
+       "r": "misses-the-break",
+       "s": "rules-are-all"
+      }
+     },
+     {
+      "t": "The map is wider than the grid allows. At 6 columns its street names could not be read.",
+      "g": "b",
+      "e": {
+       "r": "misses-the-break",
+       "s": "rules-are-all"
+      }
+     },
+     {
+      "t": "The form leaves the columns, so that each letter gets a box for block capitals.",
+      "g": "b",
+      "e": {
+       "r": "misses-the-break",
+       "s": "rules-are-all"
+      }
+     },
+     {
+      "t": "Page numbers stand at the bottom. On the fold-out map the number is at the top, where the fold leaves it in sight.",
+      "g": "b",
+      "e": {
+       "r": "misses-the-break",
+       "s": "rules-are-all"
+      }
+     },
+     {
+      "t": "Unit 8. One gap is 23, in the middle of gaps of 24.",
+      "g": "s",
+      "e": {
+       "r": "misses-the-break",
+       "b": "every-break-is-bold"
+      }
+     },
+     {
+      "t": "Three photos begin at column 4, and the fourth begins 1 millimeter beside it.",
+      "g": "s",
+      "e": {
+       "r": "misses-the-break",
+       "b": "every-break-is-bold"
+      }
+     },
+     {
+      "t": "Headings are dark blue. On page 12 one is black, and nobody knows why.",
+      "g": "s",
+      "e": {
+       "r": "misses-the-break",
+       "b": "every-break-is-bold"
+      }
+     },
+     {
+      "t": "Text blocks have 6 columns. This one has 6 and a bit, for its corner was dragged by accident.",
+      "g": "s",
+      "e": {
+       "r": "misses-the-break",
+       "b": "every-break-is-bold"
+      }
+     },
+     {
+      "t": "The caption lost its place when the photo was replaced. It now covers a leg of the horse.",
+      "g": "s",
+      "e": {
+       "r": "misses-the-break",
+       "b": "every-break-is-bold"
+      }
+     },
+     {
+      "t": "Margins are 15. On the last page they are 14, since the page was built in another program.",
+      "g": "s",
+      "e": {
+       "r": "misses-the-break",
+       "b": "every-break-is-bold"
+      }
+     },
+     {
+      "t": "The rule book says 11 points. One paragraph was pasted in with 10.5.",
+      "g": "s",
+      "e": {
+       "r": "misses-the-break",
+       "b": "every-break-is-bold"
+      }
+     },
+     {
+      "t": "Two boxes for the same kind of tip: one with round corners, one with sharp ones, on one page.",
+      "g": "s",
+      "e": {
+       "r": "misses-the-break",
+       "b": "every-break-is-bold"
+      }
+     },
+     {
+      "t": "The lines of the left column stand a hair higher than those of the right one.",
+      "g": "s",
+      "e": {
+       "r": "misses-the-break",
+       "b": "every-break-is-bold"
+      }
+     },
+     {
+      "t": "Someone nudged the logo with an arrow button while typing.",
+      "g": "s",
+      "e": {
+       "r": "misses-the-break",
+       "b": "every-break-is-bold"
+      }
+     },
+     {
+      "t": "The gap after the third heading is double: the return button was pressed twice.",
+      "g": "s",
+      "e": {
+       "r": "misses-the-break",
+       "b": "every-break-is-bold"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-grid-three-sizes",
+   "can": "family",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "a ticket, a poster and a program for a school play"
+     },
+     {
+      "f": "a label, a price list and a sign for a plant sale"
+     },
+     {
+      "f": "a name tag, a schedule and a map for a sports day"
+     }
+    ]
+   },
+   "materials": "paper in three sizes, ruler, pencil",
+   "setup": "your family: {f}",
+   "ask": "write three rules that all three will share: a unit in millimeters, a number of columns, one place where the name always stands | draw the empty grid on each sheet | put in the contents as boxes | lay the three beside each other: what shows that they belong together? | break one rule on one sheet for a reason and write the reason beside it | now change the unit: what would you have to draw again?",
+   "watch": [
+    {
+     "see": "the ticket is too small for the columns",
+     "means": "one number of columns does not fit every size",
+     "next": "let the ticket use two of the columns, or give it a rule of its own"
+    },
+    {
+     "see": "the three look related only by color",
+     "means": "that is a rule too; add it to the list",
+     "next": "test it in pencil: is anything left?"
+    },
+    {
+     "see": "every sheet breaks a rule",
+     "means": "then the rule does not fit",
+     "next": "change the rule and not the sheets"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "build-it-from-the-rules",
+   "can": "boss",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a page with one title, two photos, one text"
+     },
+     {
+      "p": "a page with four equal boxes and one long one"
+     },
+     {
+      "p": "a page with a map, a list and a warning"
+     }
+    ]
+   },
+   "materials": "squared paper, pencil",
+   "setup": "your page: {p}",
+   "ask": "draw it on squared paper with boxes | write rules for it: size of the page in squares, margins, columns, what spans how much, gaps | put the drawing away | build the page again from the rules alone, or let somebody build it who has not seen it; do only what is written | lay both on top of each other against the light | each difference is a missing or a loose rule: mend that rule | how many rules did you need? can two become one?",
+   "watch": [
+    {
+     "see": "a rule says “a bit” or “nicely”",
+     "means": "nobody can build from it",
+     "next": "write a number or name the line it meets"
+    },
+    {
+     "see": "the rebuilt page differs and is better",
+     "means": "it happens",
+     "next": "keep it and change the rules"
+    },
+    {
+     "see": "ten rules for five boxes",
+     "means": "you listed places instead of rules",
+     "next": "look for what the boxes have in common"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "column widths with margins and gutters": "grid-systems-and-layout",
+  "same look for same job": "consistency-and-coherence",
+  "sizes by a ratio": "modular-scale-typography"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Josef_M%C3%BCller-Brockmann",
+  "https://en.wikipedia.org/wiki/Grid_(graphic_design) (opened for an earlier batch)",
+  "https://www.w3.org/WAI/WCAG22/Understanding/reflow.html",
+  "arithmetic by script"
+ ],
+ "lines": {
+  "rule.i1": "Which gap breaks the rule?",
+  "rule.i1.why": "28 ÷ 8 leaves a remainder of 4. The others divide evenly.",
+  "rule.i2": "Which one was not made by the rule?",
+  "rule.i2.why": "50 ÷ 8 leaves a remainder of 2. The others divide evenly.",
+  "rule.i3": "Which gap breaks the rule?",
+  "rule.i3.why": "42 ÷ 5 leaves a remainder of 2. The others divide evenly.",
+  "rule.i4": "Which one was not made by the rule?",
+  "rule.i4.why": "32 ÷ 6 leaves a remainder of 2. The others divide evenly.",
+  "rule.i5": "Which gap breaks the rule?",
+  "rule.i5.why": "22 ÷ 4 leaves a remainder of 2. The others divide evenly.",
+  "rule.i6": "Which one was not made by the rule?",
+  "rule.i6.why": "54 ÷ 7 leaves a remainder of 5. The others divide evenly.",
+  "rule.i7": "Which gap breaks the rule?",
+  "rule.i7.why": "36 ÷ 8 leaves a remainder of 4. The others divide evenly.",
+  "rule.i8": "Which one was not made by the rule?",
+  "rule.i8.why": "30 ÷ 12 leaves a remainder of 6. The others divide evenly.",
+  "rule.i9": "How many columns does the caption get?",
+  "rule.i9.why": "5 + 4 = 9, and 12 − 9 = 3.",
+  "rule.i10": "How many columns does the legend get?",
+  "rule.i10.why": "7 + 3 = 10, and 12 − 10 = 2.",
+  "rule.i11": "How many columns do the notes get?",
+  "rule.i11.why": "6 + 2 = 8, and 12 − 8 = 4.",
+  "rule.i12": "How many columns does the text get?",
+  "rule.i12.why": "3 + 1 = 4, and 8 − 4 = 4.",
+  "rule.i13": "How many columns do the facts get?",
+  "rule.i13.why": "4 + 3 = 7, and 10 − 7 = 3.",
+  "rule.i14": "How many columns does the photo get?",
+  "rule.i14.why": "2 + 1 = 3, and 6 − 3 = 3.",
+  "rule.i15": "Which number of blocks does not work?",
+  "rule.i15.why": "12 ÷ 5 is not a whole number of columns. 4 and 6 go into 12 evenly.",
+  "rule.i16": "Which number of blocks does not work?",
+  "rule.i16.why": "18 ÷ 8 is not a whole number of columns. 6 and 9 go into 18 evenly.",
+  "rule.i17": "Which number of blocks does not work?",
+  "rule.i17.why": "8 ÷ 3 is not a whole number of columns. 2 and 4 go into 8 evenly.",
+  "rule.i18": "Which number of blocks does not work?",
+  "rule.i18.why": "6 ÷ 4 is not a whole number of columns. 2 and 3 go into 6 evenly.",
+  "rule.i19": "Which number of blocks does not work?",
+  "rule.i19.why": "10 ÷ 4 is not a whole number of columns. 2 and 5 go into 10 evenly.",
+  "rule.i20": "How large is that gap now?",
+  "rule.i20.why": "The gap was 3 units: 24 ÷ 8 = 3. Now 3 × 10 = 30.",
+  "rule.i21": "How large is that gap now?",
+  "rule.i21.why": "The gap was 5 units: 30 ÷ 6 = 5. Now 5 × 9 = 45.",
+  "rule.i22": "How large is that gap now?",
+  "rule.i22.why": "The gap was 9 units: 36 ÷ 4 = 9. Now 9 × 5 = 45.",
+  "rule.i23": "How large is that gap now?",
+  "rule.i23.why": "The gap was 5 units: 50 ÷ 10 = 5. Now 5 × 8 = 40.",
+  "rule.i24": "How large is that gap now?",
+  "rule.i24.why": "The gap was 5 units: 40 ÷ 8 = 5. Now 5 × 12 = 60.",
+  "rule.i25": "How large is that gap now?",
+  "rule.i25.why": "The gap was 9 units: 45 ÷ 5 = 9. Now 9 × 6 = 54.",
+  "rule.i26": "What will happen when the rule changes later?",
+  "rule.i26.why": "What was set by hand no longer listens to the rule. Change the rule, or write the exception down.",
+  "rule.i27": "What did the grid not do?",
+  "rule.i27.why": "A grid tells where things can stand. What matters to readers is up to the makers.",
+  "rule.i28": "Why does page 10 surprise?",
+  "rule.i28.why": "An exception needs a rule around it. If each page did as it liked, nobody would notice.",
+  "rule.i29": "What is a sensible rule for the phone?",
+  "rule.i29.why": "Twelve columns of 25 px hold no words. The order of the parts stays, their places change.",
+  "rule.i30": "What does this show about the rules?",
+  "rule.i30.why": "A system lets people work alike without asking each time. Whether readers like the pages is another test.",
+  "rule.i31": "What would you try?",
+  "rule.i31.why": "A rule that nobody uses does not order anything. Look for one rule that replaces several.",
+  "sort": "All other pages follow the rules. What is this?",
+  "sort.r": "It does what the rule says, though it may look unusual.",
+  "sort.b": "It leaves the rule clearly, and it helps the reader to see why.",
+  "sort.s": "It leaves the rule a little or by chance, and nobody gains."
+ }
+}

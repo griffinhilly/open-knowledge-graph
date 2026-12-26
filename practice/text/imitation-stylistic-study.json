@@ -1,0 +1,176 @@
+{
+ "title": "Learning from another writer’s build",
+ "intro": "You are learning to take the build of a sentence and fill it with your own content.",
+ "errors": {
+  "copies-the-words": {
+   "means": "You took the build for copied words. A few small words may return, such as “nobody” or “not.”",
+   "next": "Cross out the small words and see whether the rest is new."
+  },
+  "overlooks-the-build": {
+   "means": "You missed that the build is the same. The content is far away.",
+   "next": "Write the parts of both sentences under one another."
+  },
+  "goes-by-the-subject": {
+   "means": "You went by the subject. Both sentences speak of the same thing.",
+   "next": "Cross out the nouns and compare what is left."
+  },
+  "overlooks-a-changed-part": {
+   "means": "You missed that a part is gone or moved. Most of it fits.",
+   "next": "Check part by part against the pattern."
+  },
+  "takes-an-echo-for-new": {
+   "means": "You missed that the words are the model’s own. One word is new.",
+   "next": "Count how many main words are the same."
+  }
+ },
+ "tasks": {
+  "same-build-new-words": {
+   "title": "Same build?",
+   "about": "This checks that you can tell the same build, copied words and another build apart."
+  },
+  "which-one-fits-the-pattern": {
+   "title": "Fit the pattern",
+   "about": "This checks that you can find the sentence that follows a pattern given in words."
+  },
+  "notes-sleep-rewrite": {
+   "title": "Notes, wait, write again",
+   "materials": "a printed text, paper, pencil",
+   "setup": "Choose {p}, not longer than eight sentences.",
+   "say": "Make short notes: {n}. Put the text away for a day or more. Write the passage again from your notes alone. Lay both side by side and mark three places where they differ. For each, ask what the first writer’s way does that yours does not. Is there one where yours is better? Write the first writer’s name on your page, since the thoughts are not yours.",
+   "watch": [
+    {
+     "see": "If you remember it word for word:",
+     "means": "The wait was too short, or you know it well.",
+     "next": "Take a new text."
+    },
+    {
+     "see": "If you see only that yours is worse:",
+     "means": "That teaches nothing.",
+     "next": "Name one move: a short sentence, a word that returns, a late verb."
+    },
+    {
+     "see": "If yours is longer:",
+     "means": "This happens often, since you explain more.",
+     "next": "Ask what the writer left to the reader."
+    },
+    {
+     "see": "If you want to hand it in as your own:",
+     "means": "The thoughts and the order are another person’s.",
+     "next": "Keep it as practice."
+    }
+   ]
+  },
+  "three-models-one-scene": {
+   "title": "One scene, three builds",
+   "materials": "paper, pencil",
+   "setup": "A scene: {c}.",
+   "say": "Here are three models.\n1. “He left. She laughed. The dog looked from one to the other.”\n2. “In the kitchen, bread; in the yard, bees; in the attic, my brother.”\n3. “It was not the cold that woke me; it was the silence.”\nWrite your scene three times, once after each, in two to four sentences. Use none of the model’s main words. Which build found something you had not planned? Write a fourth version, mixing what you like.",
+   "watch": [
+    {
+     "see": "If your version keeps “it was the silence”:",
+     "means": "That is the model’s idea.",
+     "next": "Keep “not … but …” and fill in your own."
+    },
+    {
+     "see": "If all three tell the same facts in the same order:",
+     "means": "The build has not reached the content.",
+     "next": "Let the row name things and the turn correct a guess."
+    },
+    {
+     "see": "If one build does not fit your scene:",
+     "means": "That is good to know.",
+     "next": "Say what that build is made for."
+    },
+    {
+     "see": "If it sounds like somebody else:",
+     "means": "At this point it should.",
+     "next": "Make the fourth version yours."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "same": "What does the new sentence take from the model? Tap one. Then tap the check mark.",
+  "same.k": "The parts stand in the same order and do the same work, but the content is new.",
+  "same.w": "Most of the main words are the model’s own.",
+  "same.n": "The subject is close, but the build is another one, and so are the main words.",
+  "same.k1": "It has three acts, and the last one undoes the first.",
+  "same.w1": "Only one word is new.",
+  "same.n1": "One sentence about the quiet takes the place of two short ones.",
+  "same.k2": "A short “nobody” comes first, then a thing that does it.",
+  "same.w2": "The same words stand in another order.",
+  "same.n2": "It is about a road and the sea, but no end is followed by a beginning.",
+  "same.k3": "“Where” gives an end, then a beginning follows.",
+  "same.w3": "The special idea is the model’s.",
+  "same.n3": "The three descriptions no longer open the sentence.",
+  "same.k4": "A habit comes first, then a fact that does not fit it.",
+  "same.w4": "The picture is the model’s.",
+  "same.n4": "The turn “not this but that” is gone.",
+  "same.k5": "Three descriptions come first, then the subject and what it does.",
+  "same.w5": "Only “old” is new.",
+  "same.n5": "One sentence about an empty garden takes the place of three steps.",
+  "same.k6": "It says not this but that.",
+  "same.w6": "The special picture, “forty shoes ran,” is the model’s.",
+  "same.n6": "The row of places is gone.",
+  "same.k7": "It has three steps, two of them short.",
+  "same.w7": "An opening is new, but the picture is not.",
+  "same.n7": "The turn with “until” is gone.",
+  "same.k8": "It keeps “you think you know … until.”",
+  "same.w8": "Only the person has changed.",
+  "same.n8": "No list opens the sentence.",
+  "same.k9": "It has three places with one thing each, and a person last.",
+  "same.w9": "The joke is the model’s.",
+  "same.n9": "Two short sentences and a longer one have become one.",
+  "same.k10": "It has two conditions and two orders.",
+  "same.w10": "The idea and the words are the model’s.",
+  "same.n10": "The short order has become an explanation.",
+  "pattern.i1": "Read the pattern. Which sentence follows the whole pattern? Tap one. Then tap the check mark.",
+  "pattern.i1.why": "The place comes first, then the verb, then the goat as a surprise.",
+  "pattern.i2": "Read the pattern. Which sentence follows the whole pattern? Tap one. Then tap the check mark.",
+  "pattern.i2.why": "“Unpacked” undoes “packed.”",
+  "pattern.i3": "Read the pattern. Which sentence follows the whole pattern? Tap one. Then tap the check mark.",
+  "pattern.i3.why": "A long sentence comes first, then two words.",
+  "pattern.i4": "Read the pattern. Which sentence follows the whole pattern? Tap one. Then tap the check mark.",
+  "pattern.i4.why": "The captain and the cook are the two people.",
+  "pattern.i5": "Read the pattern. Which sentence follows the whole pattern? Tap one. Then tap the check mark.",
+  "pattern.i5.why": "A question comes first, and the answer is “Dust.”",
+  "pattern.i6": "Read the pattern. Which sentence follows the whole pattern? Tap one. Then tap the check mark.",
+  "pattern.i6.why": "“Mud” ends one part and begins the next, and so does “boots.”",
+  "pattern.i7": "Read the pattern. Which sentence follows the whole pattern? Tap one. Then tap the check mark.",
+  "pattern.i7.why": "Three descriptions stand before “Pip.”",
+  "pattern.i8": "Read the pattern. Which sentence follows the whole pattern? Tap one. Then tap the check mark.",
+  "pattern.i8.why": "It says “the more,” then “the less.”",
+  "pattern.i9": "Read the pattern. Which sentence follows the whole pattern? Tap one. Then tap the check mark.",
+  "pattern.i9.why": "The list comes first.",
+  "pattern.i10": "Read the pattern. Which sentence follows the whole pattern? Tap one. Then tap the check mark.",
+  "pattern.i10.why": "The word “you” speaks to the boots.",
+  "pattern.i11": "Read the pattern. Which sentence follows the whole pattern? Tap one. Then tap the check mark.",
+  "pattern.i11.why": "“Quiet” opens the sentence and closes it.",
+  "pattern.i12": "Read the pattern. Which sentence follows the whole pattern? Tap one. Then tap the check mark.",
+  "pattern.i12.why": "An order comes first, then a short sentence with the reason.",
+  "pattern.i13": "Read the pattern. Which sentence follows the whole pattern? Tap one. Then tap the check mark.",
+  "pattern.i13.why": "Only “bread” and “time” differ.",
+  "pattern.i14": "Read the pattern. Which sentence follows the whole pattern? Tap one. Then tap the check mark.",
+  "pattern.i14.why": "A pancake belongs to the kitchen.",
+  "pattern.i15": "Read the pattern. Which sentence follows the whole pattern? Tap one. Then tap the check mark.",
+  "pattern.i15.why": "The time comes first, then a short clause, then a longer one.",
+  "pattern.i16": "Read the pattern. Which sentence follows the whole pattern? Tap one. Then tap the check mark.",
+  "pattern.i16.why": "The word “no” comes three times.",
+  "pattern.i17": "Read the pattern. Which sentence follows the whole pattern? Tap one. Then tap the check mark.",
+  "pattern.i17.why": "“Except” takes part of it back.",
+  "pattern.i18": "Read the pattern. Which sentence follows the whole pattern? Tap one. Then tap the check mark.",
+  "pattern.i18.why": "“Struck” is the last word.",
+  "pattern.i19": "Read the pattern. Which sentence follows the whole pattern? Tap one. Then tap the check mark.",
+  "pattern.i19.why": "The sentences have two, four and eight words.",
+  "pattern.i20": "Read the pattern. Which sentence follows the whole pattern? Tap one. Then tap the check mark.",
+  "pattern.i20.why": "The parts go “some,” then “others,” then “one.”",
+  "pattern.i21": "Read the pattern. Which sentence follows the whole pattern? Tap one. Then tap the check mark.",
+  "pattern.i21.why": "The end comes first, then the beginning.",
+  "pattern.i22": "Read the pattern. Which sentence follows the whole pattern? Tap one. Then tap the check mark.",
+  "pattern.i22.why": "The sound stands first and alone.",
+  "pattern.i23": "Read the pattern. Which sentence follows the whole pattern? Tap one. Then tap the check mark.",
+  "pattern.i23.why": "It gives only the wish, with no result.",
+  "pattern.i24": "Read the pattern. Which sentence follows the whole pattern? Tap one. Then tap the check mark.",
+  "pattern.i24.why": "The numbers are nine, then forty."
+ }
+}

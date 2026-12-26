@@ -1,0 +1,1109 @@
+{
+ "topic": "program-music",
+ "learner": "self",
+ "understand": {
+  "terms": "school terms: program music, program (the story or picture the composer gives), absolute music, tone painting, theme",
+  "what": "program music: instrumental music that its composer ties to a story, a scene, a poem or a picture outside music",
+  "how": "the tie is known from a title, a poem, a note in the score or a letter; the sounds alone rarely give the story away",
+  "words": "music with sung words is not usually called program music: there the words tell the story",
+  "tools": "speed, loudness, pitch, tone color and returning themes can copy how a thing moves or sounds",
+  "three": "keep three things apart: what the composer said, what the notes do, what you picture",
+  "world": "examples: Vivaldi’s Four Seasons with its sonnets, the pipa piece “Ambush from Ten Sides” about a battle of 202 BCE, Smetana’s river Vltava",
+  "value": "music without a program is not worth less"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells program music from sung stories and from music without a program"
+  },
+  "tool": {
+   "claim": "produce",
+   "does": "finds the change in sound that copies a change in the story"
+  },
+  "source": {
+   "claim": "explain",
+   "does": "says where a claim about a piece comes from"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "makes a short sound story and tests it"
+  }
+ },
+ "errors": {
+  "takes-any-music-for-program-music": {
+   "looks": "calls music program music because it is moving or has an occasion",
+   "suggests": "a mood or an event is not a program",
+   "next": "ask: does the composer point to something outside the music?"
+  },
+  "overlooks-the-words": {
+   "looks": "misses that somebody sings the story",
+   "suggests": "the story is there, but in the words",
+   "next": "take the words away: is there still a hint?"
+  },
+  "misses-the-hint": {
+   "looks": "overlooks a title or a note by the composer",
+   "suggests": "may look for sung words",
+   "next": "look at title, poem, notes in the score"
+  },
+  "does-not-match-the-change": {
+   "looks": "chooses a change that copies something else",
+   "suggests": "may go by mood",
+   "next": "say what changes in the scene: speed, distance, number, height?"
+  },
+  "goes-the-wrong-way": {
+   "looks": "chooses the opposite change",
+   "suggests": "may have swapped start and end",
+   "next": "tell the scene once more, step by step"
+  },
+  "takes-a-picture-for-a-fact": {
+   "looks": "takes what a listener imagines for the composer’s word",
+   "suggests": "the picture may be vivid",
+   "next": "ask: who said so, and where?"
+  },
+  "takes-the-notes-for-the-story": {
+   "looks": "takes a fact about the sound for a story, or the other way round",
+   "suggests": "both are often told in one breath",
+   "next": "could a person who knows no story find it in the score?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "program-or-not",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "prog",
+    "groups": {
+     "p": "program music: instruments, and a story or scene from the composer",
+     "w": "sung words tell the story",
+     "a": "no story or scene is given"
+    },
+    "items": [
+     {
+      "t": "Four violin concertos, printed with a sonnet for each season.",
+      "g": "p",
+      "e": {
+       "w": "misses-the-hint",
+       "a": "misses-the-hint"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“Ambush from Ten Sides”, a solo for the pipa, whose sections follow a battle of 202 BCE.",
+      "g": "p",
+      "e": {
+       "w": "misses-the-hint",
+       "a": "misses-the-hint"
+      }
+     },
+     {
+      "t": "An orchestra follows a river from two springs to the great city; the composer described each stage.",
+      "g": "p",
+      "e": {
+       "w": "misses-the-hint",
+       "a": "misses-the-hint"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Berlioz has a printed story handed out before his symphony is played.",
+      "g": "p",
+      "e": {
+       "w": "misses-the-hint",
+       "a": "misses-the-hint"
+      }
+     },
+     {
+      "t": "Piano pieces about pictures the composer saw at an exhibition.",
+      "g": "p",
+      "e": {
+       "w": "misses-the-hint",
+       "a": "misses-the-hint"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A symphony whose movements are headed “By the brook” and “Storm”.",
+      "g": "p",
+      "e": {
+       "w": "misses-the-hint",
+       "a": "misses-the-hint"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A harpsichord piece called “The Battle”; the parts are headed “the march”, “the trumpets”.",
+      "g": "p",
+      "e": {
+       "w": "misses-the-hint",
+       "a": "misses-the-hint"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A string quartet plays “My Grandmother’s Kitchen”; each part is named after a smell.",
+      "g": "p",
+      "e": {
+       "w": "misses-the-hint",
+       "a": "misses-the-hint"
+      }
+     },
+     {
+      "t": "A tone poem for orchestra after a tale of a young magician; no voice is heard.",
+      "g": "p",
+      "e": {
+       "w": "misses-the-hint",
+       "a": "misses-the-hint"
+      }
+     },
+     {
+      "t": "A drummer writes in the notes to her solo: “A train leaves, crosses a bridge and stops.”",
+      "g": "p",
+      "e": {
+       "w": "misses-the-hint",
+       "a": "misses-the-hint"
+      }
+     },
+     {
+      "t": "Your class makes “A Day at the Harbor” with instruments only.",
+      "g": "p",
+      "e": {
+       "w": "misses-the-hint",
+       "a": "misses-the-hint"
+      }
+     },
+     {
+      "t": "A flute solo named “Heron”, with a line by the composer: “He waits, he strikes, he flies.”",
+      "g": "p",
+      "e": {
+       "w": "misses-the-hint",
+       "a": "misses-the-hint"
+      }
+     },
+     {
+      "t": "An opera about a jealous king.",
+      "g": "w",
+      "e": {
+       "p": "overlooks-the-words",
+       "a": "overlooks-the-words"
+      }
+     },
+     {
+      "t": "A ballad in twelve verses tells of a shipwreck.",
+      "g": "w",
+      "e": {
+       "p": "overlooks-the-words",
+       "a": "overlooks-the-words"
+      }
+     },
+     {
+      "t": "A rapper describes his street, verse by verse.",
+      "g": "w",
+      "e": {
+       "p": "overlooks-the-words",
+       "a": "overlooks-the-words"
+      }
+     },
+     {
+      "t": "A choir sings a poem about the first snow.",
+      "g": "w",
+      "e": {
+       "p": "overlooks-the-words",
+       "a": "overlooks-the-words"
+      }
+     },
+     {
+      "t": "In a musical the heroine sings of leaving home.",
+      "g": "w",
+      "e": {
+       "p": "overlooks-the-words",
+       "a": "overlooks-the-words"
+      }
+     },
+     {
+      "t": "A folk song in which a miller’s daughter outwits a prince.",
+      "g": "w",
+      "e": {
+       "p": "overlooks-the-words",
+       "a": "overlooks-the-words"
+      }
+     },
+     {
+      "t": "A griot in Mali sings the deeds of an old ruler and plays the kora to it.",
+      "g": "w",
+      "e": {
+       "p": "overlooks-the-words",
+       "a": "overlooks-the-words"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A lullaby whose text sends the child on a trip to the moon.",
+      "g": "w",
+      "e": {
+       "p": "overlooks-the-words",
+       "a": "overlooks-the-words"
+      }
+     },
+     {
+      "t": "A hit whose lyrics tell of a summer by the sea.",
+      "g": "w",
+      "e": {
+       "p": "overlooks-the-words",
+       "a": "overlooks-the-words"
+      }
+     },
+     {
+      "t": "A song cycle: a singer and a piano tell of a long winter walk.",
+      "g": "w",
+      "e": {
+       "p": "overlooks-the-words",
+       "a": "overlooks-the-words"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A cantata about a storm at sea, with solo singers and a chorus.",
+      "g": "w",
+      "e": {
+       "p": "overlooks-the-words",
+       "a": "overlooks-the-words"
+      }
+     },
+     {
+      "t": "“Sonata in G”, and that is the whole title.",
+      "g": "a",
+      "e": {
+       "p": "takes-any-music-for-program-music",
+       "w": "takes-any-music-for-program-music"
+      }
+     },
+     {
+      "t": "A fugue for organ, number 4 of 12.",
+      "g": "a",
+      "e": {
+       "p": "takes-any-music-for-program-music",
+       "w": "takes-any-music-for-program-music"
+      }
+     },
+     {
+      "t": "“Study no. 3: for the left hand.”",
+      "g": "a",
+      "e": {
+       "p": "takes-any-music-for-program-music",
+       "w": "takes-any-music-for-program-music"
+      }
+     },
+     {
+      "t": "A symphony with nothing but tempo words above its movements.",
+      "g": "a",
+      "e": {
+       "p": "takes-any-music-for-program-music",
+       "w": "takes-any-music-for-program-music"
+      }
+     },
+     {
+      "t": "A concerto written for a friend’s birthday; no scene is mentioned.",
+      "g": "a",
+      "e": {
+       "p": "takes-any-music-for-program-music",
+       "w": "takes-any-music-for-program-music"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A very sad piece called “Adagio”.",
+      "g": "a",
+      "e": {
+       "p": "takes-any-music-for-program-music",
+       "w": "takes-any-music-for-program-music"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A dance in three, headed “Waltz no. 2”.",
+      "g": "a",
+      "e": {
+       "p": "takes-any-music-for-program-music",
+       "w": "takes-any-music-for-program-music"
+      }
+     },
+     {
+      "t": "A quick piece in which some listeners see horses; the composer named it “Allegro”.",
+      "g": "a",
+      "e": {
+       "p": "takes-any-music-for-program-music",
+       "w": "takes-any-music-for-program-music"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "“Prelude and Dance” for four clarinets, without another word.",
+      "g": "a",
+      "e": {
+       "p": "takes-any-music-for-program-music",
+       "w": "takes-any-music-for-program-music"
+      }
+     },
+     {
+      "t": "A tabla solo announced only by its beat cycle of sixteen.",
+      "g": "a",
+      "e": {
+       "p": "takes-any-music-for-program-music",
+       "w": "takes-any-music-for-program-music"
+      }
+     },
+     {
+      "t": "A jazz tune called “Number 9” after its place on the record.",
+      "g": "a",
+      "e": {
+       "p": "takes-any-music-for-program-music",
+       "w": "takes-any-music-for-program-music"
+      }
+     },
+     {
+      "t": "Variations on a theme, each marked only with a number.",
+      "g": "a",
+      "e": {
+       "p": "takes-any-music-for-program-music",
+       "w": "takes-any-music-for-program-music"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "match-sound-to-scene",
+   "can": "tool",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "scene",
+    "items": [
+     {
+      "id": "i1",
+      "a": "the beat gets faster",
+      "no": {
+       "the beat gets slower": "goes-the-wrong-way",
+       "the tune moves to a flute": "does-not-match-the-change"
+      },
+      "show": "A train starts from a station and picks up speed."
+     },
+     {
+      "id": "i2",
+      "a": "the music grows louder",
+      "no": {
+       "the music gets faster": "does-not-match-the-change",
+       "the music gets softer": "goes-the-wrong-way"
+      },
+      "show": "A band marches up from far away and passes your window."
+     },
+     {
+      "id": "i3",
+      "a": "get softer to the end",
+      "no": {
+       "stop on a loud chord": "does-not-match-the-change",
+       "get louder to the end": "goes-the-wrong-way"
+      },
+      "show": "The parade is past and disappears down the road."
+     },
+     {
+      "id": "i4",
+      "a": "a line of rising notes",
+      "no": {
+       "a line of falling notes": "goes-the-wrong-way",
+       "one note, held long": "does-not-match-the-change"
+      },
+      "show": "A lark climbs into the sky."
+     },
+     {
+      "id": "i5",
+      "a": "notes that run downward",
+      "no": {
+       "notes that run upward": "goes-the-wrong-way",
+       "chords that grow louder": "does-not-match-the-change"
+      },
+      "show": "A stone drops into a deep well."
+     },
+     {
+      "id": "i6",
+      "a": "short, even, soft taps",
+      "no": {
+       "a long swelling chord": "does-not-match-the-change",
+       "taps in uneven groups": "does-not-match-the-change"
+      },
+      "show": "A clock ticks in an empty room."
+     },
+     {
+      "id": "i7",
+      "a": "legato, in long lines",
+      "no": {
+       "staccato, in short bits": "goes-the-wrong-way",
+       "with an accent on each note": "does-not-match-the-change"
+      },
+      "show": "A skater glides over the ice in long curves."
+     },
+     {
+      "id": "i8",
+      "a": "with short, separate notes",
+      "no": {
+       "with slurs over whole lines": "goes-the-wrong-way",
+       "with one long low note": "does-not-match-the-change"
+      },
+      "show": "A hen pecks at grains."
+     },
+     {
+      "id": "i9",
+      "a": "more and more players join",
+      "no": {
+       "one player gets slower": "does-not-match-the-change",
+       "player after player drops out": "goes-the-wrong-way"
+      },
+      "show": "One goose calls. Then a second joins, then the whole flock."
+     },
+     {
+      "id": "i10",
+      "a": "the players stop one by one",
+      "no": {
+       "all players speed up": "does-not-match-the-change",
+       "players join one by one": "goes-the-wrong-way"
+      },
+      "show": "Guests leave a party one by one, until the host is alone."
+     },
+     {
+      "id": "i11",
+      "a": "hesitate and wait",
+      "no": {
+       "run on evenly": "goes-the-wrong-way",
+       "double its speed": "does-not-match-the-change"
+      },
+      "show": "A tightrope walker stops, sways and does not know whether to go on."
+     },
+     {
+      "id": "i12",
+      "a": "the first theme returns, slower",
+      "no": {
+       "a new theme, equally slow": "does-not-match-the-change",
+       "the first theme, exactly as before": "does-not-match-the-change"
+      },
+      "show": "The hero of the first scene comes back, old and tired."
+     },
+     {
+      "id": "i13",
+      "a": "he gets a theme of his own",
+      "no": {
+       "each time another tune": "goes-the-wrong-way",
+       "the volume drops for him": "does-not-match-the-change"
+      },
+      "show": "In the story the wolf appears three times."
+     },
+     {
+      "id": "i14",
+      "a": "two melodies at once",
+      "no": {
+       "one melody, no chords": "goes-the-wrong-way",
+       "a melody over calm chords": "does-not-match-the-change"
+      },
+      "show": "Two sisters quarrel, both talking at the same time."
+     },
+     {
+      "id": "i15",
+      "a": "both parts in unison",
+      "no": {
+       "both parts far apart": "goes-the-wrong-way",
+       "both parts silent": "does-not-match-the-change"
+      },
+      "show": "Two sisters make up and speak with one voice."
+     },
+     {
+      "id": "i16",
+      "a": "by low and high notes",
+      "no": {
+       "by major and minor": "does-not-match-the-change",
+       "by the number of verses": "does-not-match-the-change"
+      },
+      "show": "An elephant and a mouse walk side by side."
+     },
+     {
+      "id": "i17",
+      "a": "from single notes to many",
+      "no": {
+       "from many notes to few": "goes-the-wrong-way",
+       "from high notes to low": "does-not-match-the-change"
+      },
+      "show": "Rain begins: a few drops, then a downpour."
+     },
+     {
+      "id": "i18",
+      "a": "a sudden loud stroke",
+      "no": {
+       "a slow crescendo": "goes-the-wrong-way",
+       "a soft long chord": "does-not-match-the-change"
+      },
+      "show": "Lightning, and at once a crack of thunder."
+     },
+     {
+      "id": "i19",
+      "a": "a long, slow crescendo",
+      "no": {
+       "one sudden loud stroke": "goes-the-wrong-way",
+       "short notes at one level": "does-not-match-the-change"
+      },
+      "show": "The sun comes up slowly behind a mountain."
+     },
+     {
+      "id": "i20",
+      "a": "from muffled to clear",
+      "no": {
+       "from slow to fast": "does-not-match-the-change",
+       "from clear to muffled": "goes-the-wrong-way"
+      },
+      "show": "You hear a dance through a wall, then someone opens the door."
+     },
+     {
+      "id": "i21",
+      "a": "a phrase repeated softly",
+      "no": {
+       "a phrase repeated louder": "goes-the-wrong-way",
+       "a new phrase, just as loud": "does-not-match-the-change"
+      },
+      "show": "A caller in the mountains hears her own echo."
+     },
+     {
+      "id": "i22",
+      "a": "a figure that starts to circle",
+      "no": {
+       "a figure that comes to rest": "goes-the-wrong-way",
+       "a single high note": "does-not-match-the-change"
+      },
+      "show": "The mill stands still. The miller lets the water in, and the wheel begins to turn."
+     },
+     {
+      "id": "i23",
+      "a": "one beat comes late each time",
+      "no": {
+       "all beats come faster": "does-not-match-the-change",
+       "the music gets brighter": "does-not-match-the-change"
+      },
+      "show": "The machine breaks: everything is as before, but one part limps."
+     },
+     {
+      "id": "i24",
+      "a": "it thins out into silence",
+      "no": {
+       "with all players at full strength": "goes-the-wrong-way",
+       "with a quick dance": "does-not-match-the-change"
+      },
+      "show": "It snows all night, and by morning the town is silent."
+     },
+     {
+      "id": "i25",
+      "a": "two flutes first, the orchestra later",
+      "no": {
+       "the orchestra first, two flutes later": "goes-the-wrong-way",
+       "two flutes all the way through": "does-not-match-the-change"
+      },
+      "show": "Smetana’s river grows from two small springs into a broad stream."
+     },
+     {
+      "id": "i26",
+      "a": "a calm tune and short rough notes",
+      "no": {
+       "a calm tune, and nothing else": "does-not-match-the-change",
+       "only short rough notes": "does-not-match-the-change"
+      },
+      "show": "In Vivaldi’s “Spring” a goatherd sleeps while his dog barks."
+     },
+     {
+      "id": "i27",
+      "a": "pp, then a sudden f",
+      "no": {
+       "f, then a sudden pp": "goes-the-wrong-way",
+       "mf from start to end": "does-not-match-the-change"
+      },
+      "show": "A child tells a secret, then shouts the last word."
+     },
+     {
+      "id": "i28",
+      "a": "soft, loud, soft",
+      "no": {
+       "loud, soft, loud": "goes-the-wrong-way",
+       "soft, louder, loudest": "does-not-match-the-change"
+      },
+      "show": "A bus drives past a waiting girl without stopping."
+     },
+     {
+      "id": "i29",
+      "a": "the same figure, slower each time",
+      "no": {
+       "the same figure, higher each time": "does-not-match-the-change",
+       "the same figure, faster each time": "goes-the-wrong-way"
+      },
+      "show": "The runner tires. Each lap takes longer."
+     },
+     {
+      "id": "i30",
+      "a": "a few long notes",
+      "no": {
+       "many quick notes": "goes-the-wrong-way",
+       "a tune that climbs and climbs": "does-not-match-the-change"
+      },
+      "show": "Night in the desert: nothing moves for a long time."
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-says-so",
+   "can": "source",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "who",
+    "groups": {
+     "c": "from the composer’s own words",
+     "n": "from the notes or the sound",
+     "l": "from a listener’s imagination"
+    },
+    "items": [
+     {
+      "t": "Smetana wrote that his piece follows the Vltava from its springs to Prague.",
+      "g": "c",
+      "e": {
+       "n": "takes-the-notes-for-the-story",
+       "l": "takes-a-picture-for-a-fact"
+      }
+     },
+     {
+      "t": "On the title page stands “Scenes from a Voyage”, in her own hand.",
+      "g": "c",
+      "e": {
+       "n": "takes-the-notes-for-the-story",
+       "l": "takes-a-picture-for-a-fact"
+      }
+     },
+     {
+      "t": "Beethoven said of his Pastoral that it is more an expression of feeling than painting.",
+      "g": "c",
+      "e": {
+       "n": "takes-the-notes-for-the-story",
+       "l": "takes-a-picture-for-a-fact"
+      }
+     },
+     {
+      "t": "Above the solo part she had the words “Alone by the winter fire” printed.",
+      "g": "c",
+      "e": {
+       "n": "takes-the-notes-for-the-story",
+       "l": "takes-a-picture-for-a-fact"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Berlioz had a story printed and asked that the audience receive it.",
+      "g": "c",
+      "e": {
+       "n": "takes-the-notes-for-the-story",
+       "l": "takes-a-picture-for-a-fact"
+      }
+     },
+     {
+      "t": "In a letter to his sister he calls the slow part “our old garden”.",
+      "g": "c",
+      "e": {
+       "n": "takes-the-notes-for-the-story",
+       "l": "takes-a-picture-for-a-fact"
+      }
+     },
+     {
+      "t": "Over bar 40 she noted: “Here the ice breaks.”",
+      "g": "c",
+      "e": {
+       "n": "takes-the-notes-for-the-story",
+       "l": "takes-a-picture-for-a-fact"
+      }
+     },
+     {
+      "t": "“The low drum is my father’s step,” he told the orchestra at the first rehearsal.",
+      "g": "c",
+      "e": {
+       "n": "takes-the-notes-for-the-story",
+       "l": "takes-a-picture-for-a-fact"
+      }
+     },
+     {
+      "t": "The preface names the painting that gave her the idea.",
+      "g": "c",
+      "e": {
+       "n": "takes-the-notes-for-the-story",
+       "l": "takes-a-picture-for-a-fact"
+      }
+     },
+     {
+      "t": "At the head of each section of the score stands a line of a poem, chosen by the one who wrote the music.",
+      "g": "c",
+      "e": {
+       "n": "takes-the-notes-for-the-story",
+       "l": "takes-a-picture-for-a-fact"
+      }
+     },
+     {
+      "t": "In an interview about her quartet she says: “I was thinking of bees.”",
+      "g": "c",
+      "e": {
+       "n": "takes-the-notes-for-the-story",
+       "l": "takes-a-picture-for-a-fact"
+      }
+     },
+     {
+      "t": "In bar 30 all instruments stop for two beats.",
+      "g": "n",
+      "e": {
+       "c": "takes-the-notes-for-the-story",
+       "l": "takes-the-notes-for-the-story"
+      }
+     },
+     {
+      "t": "The first theme comes back at the end, an octave lower.",
+      "g": "n",
+      "e": {
+       "c": "takes-the-notes-for-the-story",
+       "l": "takes-the-notes-for-the-story"
+      }
+     },
+     {
+      "t": "The beat gets faster from page 6 on.",
+      "g": "n",
+      "e": {
+       "c": "takes-the-notes-for-the-story",
+       "l": "takes-the-notes-for-the-story"
+      }
+     },
+     {
+      "t": "Only strings play until the horn enters in bar 17.",
+      "g": "n",
+      "e": {
+       "c": "takes-the-notes-for-the-story",
+       "l": "takes-the-notes-for-the-story"
+      }
+     },
+     {
+      "t": "The tune climbs through seven notes in a row.",
+      "g": "n",
+      "e": {
+       "c": "takes-the-notes-for-the-story",
+       "l": "takes-the-notes-for-the-story"
+      }
+     },
+     {
+      "t": "The violas repeat two short, rough notes again and again.",
+      "g": "n",
+      "e": {
+       "c": "takes-the-notes-for-the-story",
+       "l": "takes-the-notes-for-the-story"
+      }
+     },
+     {
+      "t": "The last chord is in major, though the piece began in minor.",
+      "g": "n",
+      "e": {
+       "c": "takes-the-notes-for-the-story",
+       "l": "takes-the-notes-for-the-story"
+      }
+     },
+     {
+      "t": "The loudest place comes just before the end.",
+      "g": "n",
+      "e": {
+       "c": "takes-the-notes-for-the-story",
+       "l": "takes-the-notes-for-the-story"
+      }
+     },
+     {
+      "t": "One figure of five notes is heard in each movement.",
+      "g": "n",
+      "e": {
+       "c": "takes-the-notes-for-the-story",
+       "l": "takes-the-notes-for-the-story"
+      }
+     },
+     {
+      "t": "The harp plays alone for the first eight bars.",
+      "g": "n",
+      "e": {
+       "c": "takes-the-notes-for-the-story",
+       "l": "takes-the-notes-for-the-story"
+      }
+     },
+     {
+      "t": "At the storm, the piccolo is heard for the first time.",
+      "g": "n",
+      "e": {
+       "c": "takes-the-notes-for-the-story",
+       "l": "takes-the-notes-for-the-story"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“I see two people who miss each other at a station.”",
+      "g": "l",
+      "e": {
+       "c": "takes-a-picture-for-a-fact",
+       "n": "takes-a-picture-for-a-fact"
+      }
+     },
+     {
+      "t": "“This must be about the sea; it feels blue to me.”",
+      "g": "l",
+      "e": {
+       "c": "takes-a-picture-for-a-fact",
+       "n": "takes-a-picture-for-a-fact"
+      }
+     },
+     {
+      "t": "“At that spot everybody thinks of a galloping horse.”",
+      "g": "l",
+      "e": {
+       "c": "takes-a-picture-for-a-fact",
+       "n": "takes-a-picture-for-a-fact"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "“The oboe is an old woman telling of her youth, I am sure of it.”",
+      "g": "l",
+      "e": {
+       "c": "takes-a-picture-for-a-fact",
+       "n": "takes-a-picture-for-a-fact"
+      }
+     },
+     {
+      "t": "“To me it is the walk home from school in November.”",
+      "g": "l",
+      "e": {
+       "c": "takes-a-picture-for-a-fact",
+       "n": "takes-a-picture-for-a-fact"
+      }
+     },
+     {
+      "t": "“It sounds like the end of the world.”",
+      "g": "l",
+      "e": {
+       "c": "takes-a-picture-for-a-fact",
+       "n": "takes-a-picture-for-a-fact"
+      }
+     },
+     {
+      "t": "“You can tell that the composer was in love when he wrote it.”",
+      "g": "l",
+      "e": {
+       "c": "takes-a-picture-for-a-fact",
+       "n": "takes-a-picture-for-a-fact"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "“My brother hears a spaceship in the slow part.”",
+      "g": "l",
+      "e": {
+       "c": "takes-a-picture-for-a-fact",
+       "n": "takes-a-picture-for-a-fact"
+      }
+     },
+     {
+      "t": "“For me the three chords are three doors that shut.”",
+      "g": "l",
+      "e": {
+       "c": "takes-a-picture-for-a-fact",
+       "n": "takes-a-picture-for-a-fact"
+      }
+     },
+     {
+      "t": "“A piece like that can only be about a war.”",
+      "g": "l",
+      "e": {
+       "c": "takes-a-picture-for-a-fact",
+       "n": "takes-a-picture-for-a-fact"
+      }
+     },
+     {
+      "t": "“The clarinet is laughing at us.”",
+      "g": "l",
+      "e": {
+       "c": "takes-a-picture-for-a-fact",
+       "n": "takes-a-picture-for-a-fact"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-story-in-thirty-seconds",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a kettle begins to sing and is taken off",
+      "m": "start, growing, sudden stop"
+     },
+     {
+      "p": "a dog hears someone at the gate, and it is only the wind",
+      "m": "quiet, alarm, calm again"
+     },
+     {
+      "p": "a swing gets higher and higher and then swings out",
+      "m": "to and fro, growing, dying away"
+     },
+     {
+      "p": "someone tiptoes through a dark hall and steps on a toy",
+      "m": "small even steps, one loud moment, silence"
+     }
+    ]
+   },
+   "materials": "things that make a sound and cannot break, paper, pencil",
+   "setup": "your program: {p}\nIts shape: {m}",
+   "ask": "draw a line of 30 seconds and mark the turning points of the story | for each part choose one tool: speed, loudness, high or low, which object, how many sounds | no words, no spoken noises that give it away, such as barking | perform it, or film your hands; without sound the size and speed of the movements tell the story | a partner says what changed (faster? stronger? fewer?) and then what they pictured; or judge your own film next day | only then read them the program, and do it again | write down: which part of the story did the sounds show, and which part only the title told?",
+   "watch": [
+    {
+     "see": "the partner pictures something quite different",
+     "means": "that is normal: sounds show how something moves, not what it is",
+     "next": "ask which change they noticed; was it the one you made?"
+    },
+    {
+     "see": "you copied each noise of the story",
+     "means": "that is one way; the shape of the story is another",
+     "next": "leave out one noise and show it by speed or loudness"
+    },
+    {
+     "see": "everything is equally loud",
+     "means": "then the turning point is hard to notice",
+     "next": "make the calm part much softer"
+    },
+    {
+     "see": "nobody guesses the title",
+     "means": "no program piece needs that",
+     "next": "give the title and ask whether it fits"
+    }
+   ],
+   "safety": "nothing of glass or china, no kettle and no heat: only sounds for them; sing, do not shout; nothing loud close to an ear; music at a volume you can talk over; headphones low, or none"
+  }
+ ],
+ "left_out": {
+  "guess the story by ear": "listeners differ, and there is no right answer",
+  "which piece paints best": "taste"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Program_music",
+  "https://en.wikipedia.org/wiki/The_Four_Seasons_(Vivaldi)",
+  "https://en.wikipedia.org/wiki/Symphonie_fantastique",
+  "https://en.wikipedia.org/wiki/Ambush_from_Ten_Sides",
+  "https://en.wikipedia.org/wiki/M%C3%A1_vlast",
+  "https://en.wikipedia.org/wiki/Peter_and_the_Wolf"
+ ],
+ "lines": {
+  "prog": "what kind of music is this?",
+  "prog.p": "the composer points to something outside the music",
+  "prog.w": "the story is in the words, so the term does not fit",
+  "prog.a": "nothing outside the music is named",
+  "prog.w1": "Vivaldi’s Four Seasons, 1725; the poems name birds, a storm, a sleeping goatherd",
+  "prog.w2": "Smetana’s Vltava",
+  "prog.w3": "Mussorgsky wrote them after a show of a friend’s work",
+  "prog.w4": "Beethoven’s Pastoral; he also wrote that it is more feeling than painting",
+  "prog.w5": "much like a piece by William Byrd, long before the word program music existed",
+  "prog.w6": "the instrument carries him; the story is in what he sings",
+  "prog.w7": "the piano paints as well, but the text leads",
+  "prog.w8": "an occasion is not a program",
+  "prog.w9": "sad, but adagio only means slowly",
+  "prog.w10": "the horses come from the listeners",
+  "scene.i1": "which change copies this most directly?",
+  "scene.i1.why": "speed for speed: a faster beat copies a faster train",
+  "scene.i2": "which change copies this most directly?",
+  "scene.i2.why": "what is near sounds louder than what is far",
+  "scene.i3": "what should the instruments do?",
+  "scene.i3.why": "far away means softer; the step need not change",
+  "scene.i4": "which line fits its path?",
+  "scene.i4.why": "up in the air, up in pitch: a picture that many composers use",
+  "scene.i5": "which line fits its path?",
+  "scene.i5.why": "down in space, down in pitch",
+  "scene.i6": "what fits best?",
+  "scene.i6.why": "a clock is even, short and quiet",
+  "scene.i7": "how should the melody be played?",
+  "scene.i7.why": "gliding has no gaps, and neither has legato",
+  "scene.i8": "how should the melody be played?",
+  "scene.i8.why": "each peck is short and has a gap after it",
+  "scene.i9": "which change copies this most directly?",
+  "scene.i9.why": "number for number: more birds, more parts",
+  "scene.i10": "which change copies this most directly?",
+  "scene.i10.why": "fewer people, fewer parts",
+  "scene.i11": "what should the beat do?",
+  "scene.i11.why": "the walker stops, so the pulse does as well",
+  "scene.i12": "how can listeners know it is the same person?",
+  "scene.i12.why": "the theme says who it is, the change says what happened to him",
+  "scene.i13": "how can listeners know him each time?",
+  "scene.i13.why": "a returning theme works like a name; in “Peter and the Wolf” each figure has one",
+  "scene.i14": "what shows this best?",
+  "scene.i14.why": "two people, two lines, neither gives way",
+  "scene.i15": "what shows this best?",
+  "scene.i15.why": "one voice: the same notes at the same time",
+  "scene.i16": "how can one tell them apart by sound?",
+  "scene.i16.why": "large things tend to sound lower than small ones",
+  "scene.i17": "which change copies this most directly?",
+  "scene.i17.why": "the drops get closer together, and so do the notes",
+  "scene.i18": "what fits best?",
+  "scene.i18.why": "sudden for sudden: a crescendo would warn us",
+  "scene.i19": "what fits best?",
+  "scene.i19.why": "the light grows little by little",
+  "scene.i20": "which change copies this most directly?",
+  "scene.i20.why": "a mute or a softer tone color, then the open sound; the dance itself does not change",
+  "scene.i21": "what shows this best?",
+  "scene.i21.why": "the echo is the same thing, only weaker",
+  "scene.i22": "what shows this best?",
+  "scene.i22.why": "a wheel does the same thing over and over, and so does a repeated figure",
+  "scene.i23": "which change copies this most directly?",
+  "scene.i23.why": "most stays even, and one thing is out of place",
+  "scene.i24": "how should the piece end?",
+  "scene.i24.why": "less and less sound, then none",
+  "scene.i25": "which plan copies this?",
+  "scene.i25.why": "from little to much: the number of players copies the water",
+  "scene.i26": "what do you need for both at once?",
+  "scene.i26.why": "two things happen, so two layers; the violas have the dog",
+  "scene.i27": "which plan fits?",
+  "scene.i27.why": "whisper, then shout",
+  "scene.i28": "which plan of loudness fits?",
+  "scene.i28.why": "it comes, is near, and is gone",
+  "scene.i29": "what changes in the music?",
+  "scene.i29.why": "the laps are the same, the time for each grows",
+  "scene.i30": "what fits best?",
+  "scene.i30.why": "little happens, so little changes",
+  "who": "somebody speaks about a piece: where does this come from?",
+  "who.c": "a title, a poem, a letter or a remark by the composer is the source",
+  "who.n": "anybody can check it in the score or a recording",
+  "who.l": "it is somebody’s picture; other listeners may have another",
+  "who.w1": "She chose the words herself, and they came out with the music.",
+  "who.w2": "the word storm is from the title; that the piccolo enters there can be checked",
+  "who.w3": "not everybody does; people picture very different things",
+  "who.w4": "you cannot tell from the sound; it would need a letter"
+ }
+}

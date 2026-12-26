@@ -1,0 +1,176 @@
+{
+ "title": "Who can know this?",
+ "intro": "You are learning to judge what a source can know about your question. You count who found something out and follow a claim back to its start.",
+ "errors": {
+  "counts-copies": {
+   "means": "You may have counted pages and not finders. So one that only repeats was counted.",
+   "next": "For each, ask how it knows. Cross out “from another one here”."
+  },
+  "joins-what-is-separate": {
+   "means": "You may think that the same result means copying. So you counted too few.",
+   "next": "Ask whether one of them needed the other to know it."
+  },
+  "falls-for-the-big-name": {
+   "means": "Skill in one field can seem to shine on all others.",
+   "next": "Ask what this person has learned, seen or measured about just this."
+  },
+  "overlooks-the-gain": {
+   "means": "You may not have asked what they want. They gain by one answer.",
+   "next": "Ask what they would lose if the answer were the other one."
+  }
+ },
+ "tasks": {
+  "how-many-found-out": {
+   "title": "How many found it out?",
+   "about": "This checks that you can count who found something out on their own."
+  },
+  "who-can-know": {
+   "title": "Who can know?",
+   "about": "This checks that you can say who is in the best place to know."
+  },
+  "portrait-of-a-source": {
+   "title": "Portrait of a source",
+   "materials": "paper and a pencil",
+   "setup": "The source: {s}.\nWhat it says about itself:\n{a}\nWhat others say in new tabs:\n{n}\nAll of it is made up.",
+   "say": "Give 0, 1 or 2 points for each of four things, with half a sentence why.\n- near: it was there or has the papers\n- able: it knows this field\n- free: it gains nothing by one answer\n- open: it says how it knows and corrects mistakes\nWhich told you most: its own words or those of others?\nOne view: {v}.\nWrite a portrait in three sentences: what is it good for, and what not?\nWhich question would you take here, and which elsewhere?\nWhat single new fact would change your points most?",
+   "watch": [
+    {
+     "see": "If you add up the points and stop there:",
+     "means": "Even eight points are no stamp.",
+     "next": "Say for which question the source is good."
+    },
+    {
+     "see": "If you give nothing to a source that sells something:",
+     "means": "A gain is a reason to check, not a proof.",
+     "next": "Find who says the same without a gain."
+    },
+    {
+     "see": "If you trust it because it admits a mistake:",
+     "means": "That is a good sign, not a pass.",
+     "next": "Ask about this very claim."
+    }
+   ]
+  },
+  "the-claim-that-grew": {
+   "title": "The claim that grew",
+   "materials": "paper and a pencil",
+   "setup": "A claim on its way:\n{c}",
+   "say": "Go from line to line and underline each word that is new or gone.\nWhich step changed the most? Which was the first to go beyond the study or the witness?\nCompare: {w}.\nPerhaps nobody in the chain meant to deceive. Say what each may have wanted.\nWrite an honest headline of ten words or fewer from line 1.\nWith friends, whisper a sentence with a “may” and a number round the circle and see what is left. Alone, write it from memory tomorrow.",
+   "watch": [
+    {
+     "see": "If you blame only the last one:",
+     "means": "Each step did a little.",
+     "next": "Stop at the first word that line 1 does not carry."
+    },
+    {
+     "see": "If you find line 2 fine because it is shorter:",
+     "means": "Short is fine if nothing changes.",
+     "next": "Ask whether line 2 could be true and line 1 false."
+    },
+    {
+     "see": "If you want to trust nothing any more:",
+     "means": "The first line is still there, and it is good.",
+     "next": "Practice finding the way back to it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "own": "How many found it out themselves, without the others? Tap one. Then tap the check mark.",
+  "own.1": "All the rest repeat it.",
+  "own.2": "Two did not need each other to know it.",
+  "own.3": "Three did not need one another to know it.",
+  "own.r1": "Three times copied, once found.",
+  "own.r2": "Both lean on the Milltown News.",
+  "own.r3": "Only Ana saw it. The others tell it on.",
+  "own.r4": "One count stands behind all ten.",
+  "own.r5": "It all goes back to the maker.",
+  "own.r6": "The shared mistake gives the common source away.",
+  "own.r7": "The encyclopedia and the book point at each other. Behind both stands one diary.",
+  "own.r8": "The agency found it out; the others passed it on.",
+  "own.r9": "Behind the three stands a single song.",
+  "own.r10": "They checked nothing but one note.",
+  "own.r11": "Three papers, one pair of eyes.",
+  "own.r12": "Two groups went out with a tape.",
+  "own.r13": "Bill and diary count. The blog only quotes.",
+  "own.r14": "Each saw it on their own.",
+  "own.r15": "Two counted, the paper gathered.",
+  "own.r16": "The five add nothing new.",
+  "own.r17": "The camera and the referee did not need each other.",
+  "own.r18": "Lea’s list is Omar’s.",
+  "own.r19": "One was written at sea, one on land.",
+  "own.r20": "Two digs; the magazine tells of them.",
+  "own.r21": "Passport and book of births are two; the fan site copied.",
+  "own.r22": "Two people read two instruments. Mei heard it.",
+  "own.r23": "Each school did the trial itself.",
+  "own.r24": "Three looked from three places.",
+  "own.r25": "Three traces that did not copy from one another.",
+  "own.r26": "Three did the work. The six did not.",
+  "own.r27": "Three ways to the same weight.",
+  "own.r28": "Three pieces, three tests.",
+  "own.r29": "Three people saw it, each at another hour.",
+  "own.r30": "List, photo and notes came about separately.",
+  "own.r31": "They compared only afterward.",
+  "own.r32": "Three methods; the leaflet is not a fourth.",
+  "know.i1": "Whom do you ask first? Tap one. Then tap the check mark.",
+  "know.i1.why": "The inspector measured it today. The shop earns when people skate. Without a yes from the town, nobody goes on the ice.",
+  "know.i2": "Whom do you ask first? Tap one. Then tap the check mark.",
+  "know.i2.why": "Whoever stood near could hear it.",
+  "know.i3": "Whom do you ask first? Tap one. Then tap the check mark.",
+  "know.i3.why": "She has the training, and she has seen the tooth.",
+  "know.i4": "Whom do you ask first? Tap one. Then tap the check mark.",
+  "know.i4.why": "They know it from their own days. An engineer knows bridges.",
+  "know.i5": "Whom do you ask first? Tap one. Then tap the check mark.",
+  "know.i5.why": "It is a matter of calculation, and that is an engineer’s field.",
+  "know.i6": "Whom do you ask first? Tap one. Then tap the check mark.",
+  "know.i6.why": "Nothing is nearer than the letter.",
+  "know.i7": "Whom do you ask first? Tap one. Then tap the check mark.",
+  "know.i7.why": "Beginners can say it best, and they earn nothing by it.",
+  "know.i8": "Whom do you ask first? Tap one. Then tap the check mark.",
+  "know.i8.why": "They count year after year. The boat owner needs many whales.",
+  "know.i9": "Whom do you ask first? Tap one. Then tap the check mark.",
+  "know.i9.why": "It tests scales and belongs to neither side.",
+  "know.i10": "Whom do you ask first? Tap one. Then tap the check mark.",
+  "know.i10.why": "Fast riding is one field, the law is another.",
+  "know.i11": "Whom do you ask first? Tap one. Then tap the check mark.",
+  "know.i11.why": "The plan shows it. The seller would rather not speak of a road.",
+  "know.i12": "Whom do you ask first? Tap one. Then tap the check mark.",
+  "know.i12.why": "Followers are not training, and the page wants to sell its drops.",
+  "know.i13": "Whom do you ask first? Tap one. Then tap the check mark.",
+  "know.i13.why": "A lab can test paint. The dealer gains when it is old.",
+  "know.i14": "Whom do you ask first? Tap one. Then tap the check mark.",
+  "know.i14.why": "Mood is something that people who were there can tell.",
+  "know.i15": "Whom do you ask first? Tap one. Then tap the check mark.",
+  "know.i15.why": "You can hear every word yourself.",
+  "know.i16": "Whom do you ask first? Tap one. Then tap the check mark.",
+  "know.i16.why": "With an allergy only this bread’s own list will do. If in doubt, a grown-up asks.",
+  "know.i17": "Whom do you ask first? Tap one. Then tap the check mark.",
+  "know.i17.why": "They measured it. Films show ice, not meters per year.",
+  "know.i18": "Whom do you ask first? Tap one. Then tap the check mark.",
+  "know.i18.why": "Lay them side by side, and you can see.",
+  "know.i19": "Whom do you ask first? Tap one. Then tap the check mark.",
+  "know.i19.why": "Minutes note what was said and decided.",
+  "know.i20": "Whom do you ask first? Tap one. Then tap the check mark.",
+  "know.i20.why": "A prize in physics is no training in medicine, and all trials say more than one ad.",
+  "know.i21": "Whom do you ask first? Tap one. Then tap the check mark.",
+  "know.i21.why": "To play it is one art, to know the word’s past another.",
+  "know.i22": "Whom do you ask first? Tap one. Then tap the check mark.",
+  "know.i22.why": "The researcher knows noise, not this street. The owner wants a tenant.",
+  "know.i23": "Whom do you ask first? Tap one. Then tap the check mark.",
+  "know.i23.why": "She sees, smells and cuts it. Nobody eats a mushroom because of a photo.",
+  "know.i24": "Whom do you ask first? Tap one. Then tap the check mark.",
+  "know.i24.why": "The signals arrive there first.",
+  "know.i25": "Whom do you ask first? Tap one. Then tap the check mark.",
+  "know.i25.why": "They followed the bees and wrote down how.",
+  "know.i26": "Whom do you ask first? Tap one. Then tap the check mark.",
+  "know.i26.why": "The table holds what was counted. The speaker picked the picture.",
+  "know.i27": "Whom do you ask first? Tap one. Then tap the check mark.",
+  "know.i27.why": "The question is about these people. So ask these people.",
+  "know.i28": "Whom do you ask first? Tap one. Then tap the check mark.",
+  "know.i28.why": "Germs cannot be seen or tasted. A test finds them.",
+  "know.i29": "Whom do you ask first? Tap one. Then tap the check mark.",
+  "know.i29.why": "They examined the pieces. The firm had its name to protect.",
+  "know.i30": "Whom do you ask first? Tap one. Then tap the check mark.",
+  "know.i30.why": "Same scene, both phones, nothing to sell."
+ }
+}

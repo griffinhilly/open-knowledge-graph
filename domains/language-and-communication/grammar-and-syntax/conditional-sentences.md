@@ -28,69 +28,80 @@ status: validated
 # Conditional Sentences
 
 ## Core Idea
-A conditional sentence links a condition clause (usually starting with "if") to a result clause: "If it rains, the game will be canceled." English grammar textbooks group the common patterns into the zero, first, second, and third conditionals, which differ in whether the situation is a general truth, a real possibility, or an imagined situation in the present or past. The verb forms signal how real the speaker thinks the situation is. Using a past form, as in "If I had a car, I would drive," marks the condition as unreal rather than past.
+A conditional sentence has a condition and a result: “If it rains, we stay inside.” The verb forms tell how real you think the case is. “If I have time, I will come” leaves the door open. “If I had time, I would come” says that you have none. “Had” in that sentence looks past, but it speaks of now.
 
 ## How It's Best Learned
-Present the four patterns side by side with the same topic ("If I study…") and have students explain how the meaning changes. Ask students to rewrite real conditionals as unreal ones and vice versa. Practice the third conditional with regret or "what if" history scenarios. Draw a timeline to show that the second conditional refers to the present or future even though it uses a past-tense form.
+1. Choose a topic, such as a bus that is late.
+2. Write it as something that happens each time: “If the bus is late, I walk.”
+3. Write it as an open case today: “If the bus is late, I will walk.”
+4. Write it as something imagined now: “If the bus were late, I would walk.”
+5. Write it as something that did not happen: “If the bus had been late, I would have walked.”
+6. After each one, ask: is it so, may it be so, is it not so, or was it not so?
+
+If you are stuck, look for “would.” With no “would,” the case is open or always true. With “would,” it is imagined. With “would have,” it is an imagined past. A partner can call out “always,” “maybe,” “not now” or “not then,” and you make the sentence.
 
 ## Common Misconceptions
-- The past tense in "If I won the lottery, I would travel" means the event happened in the past. (In the second conditional, the past form marks an imagined or unlikely situation in the present or future.)
-- "Will" belongs in the if-clause of a first conditional: "If it will rain, we will stay home." (Standard English uses the present tense in the if-clause: "If it rains, we will stay home.")
-- The third conditional should be "If I would have known, I would have come." (Standard written English uses the past perfect in the if-clause: "If I had known, I would have come.")
+- “‘If I had time’ speaks about the past.” It speaks about now: I have no time.
+- “‘If it will rain, we stay in’ is the usual way to say it.” Write “If it rains.” After “if,” “will” can mean “be so kind,” as in “If you will wait here.”
+- On “If I would have known”: it is common in American talk, but school writing asks for “If I had known.”
+- “‘If the flag is up’ also works backward.” “If the flag is up, the pool is open” does not say that an open pool has its flag up.
+- “Only one of ‘if I was’ and ‘if I were’ is ever used.” Both are used. Formal writing prefers “were” for things that are not so.
 
 ## Questions
 
 ```yaml
-- question: "Which sentence describes an imagined situation in the past that did not happen?"
+- question: "Which speaker has no boat now?"
   type: multiple-choice
   options:
-    - "If you heat ice, it melts."
-    - "If she calls, I will answer."
-    - "If I had left earlier, I would have caught the train."
-    - "If I had more time, I would learn Italian."
+    - "If I have a boat, I row."
+    - "If I had had a boat, I would have rowed."
+    - "If I had a boat, I would row."
+    - "If I get a boat, I will row."
   answer: 2
-  explanation: "This is a third conditional: past perfect ('had left') in the if-clause and 'would have' + past participle in the result clause. It describes a past condition that was not met. The first choice is a general truth (zero conditional), the second a real future possibility (first conditional), and the fourth an unreal present situation (second conditional)."
+  explanation: "“Had” with “would row” speaks of now. “Had had” with “would have rowed” speaks of an earlier time and leaves now open."
 
-- question: "Which sentence follows standard usage for a first conditional?"
+- question: "If the flag is up, the pool is open. The pool is open. What do you know about the flag?"
   type: multiple-choice
   options:
-    - "If the store will be open, we will buy milk."
-    - "If the store is open, we will buy milk."
-    - "If the store was open, we will buy milk."
-    - "If the store would be open, we buy milk."
-  answer: 1
-  explanation: "In the first conditional, the if-clause uses the present tense and the result clause uses 'will' plus the base verb. The present tense already points to the future here, so 'will' is not repeated in the condition."
+    - "It is up."
+    - "It is down."
+    - "There is no flag at all."
+    - "Nothing for certain."
+  answer: 3
+  explanation: "The pool may be open without a flag. “If” goes only one way."
 
-- question: "In 'If I knew the answer, I would tell you,' the speaker is describing something they knew at an earlier time."
+- question: "“If I knew the way, I would lead you” tells you that the speaker does not know the way."
   type: true-false
-  answer: false
-  explanation: "This is a second conditional. The past form 'knew' does not refer to past time. It signals that the condition is unreal now: the speaker does not know the answer at present."
+  answer: true
+  explanation: "The past form with “would” marks something that is not so now."
 
-- question: "Rewrite 'If you had told me, I would have helped' using inversion instead of 'if,' and explain what changes."
+- question: "What is the difference between “You may enter if you have a ticket” and “You may enter only if you have a ticket”?"
   type: short-answer
-  answer: "'Had you told me, I would have helped.' The word 'if' is dropped and the auxiliary 'had' moves before the subject. The meaning stays the same, but the sentence sounds more formal."
-  explanation: "Formal English allows inverted conditionals with 'had,' 'were,' and 'should': 'Were I in charge…', 'Should you need help…'. The inversion does the job that 'if' does."
+  answer: "The first says that a ticket is enough. The second says that you cannot enter without one, but there may be more rules."
+  explanation: "“If” names what is enough, and “only if” names what is needed."
 ```
 
 ## Explainer
 
-A conditional sentence has two parts. The **condition clause** sets up a situation, and the **result clause** says what follows from it. Most condition clauses begin with "if," though "unless," "provided that," and "as long as" also work. The two clauses can come in either order: "We will stay inside if it rains" means the same as "If it rains, we will stay inside." When the if-clause comes first, a comma usually separates the clauses.
+A conditional sentence has two parts: a condition with “if,” and a result. The verbs show how real you think the case is.
 
-Grammar textbooks sort the most common patterns into four types.
+Take one topic, the early train, and write it four ways.
 
-| Type | If-clause | Result clause | Meaning |
-|---|---|---|---|
-| Zero | present | present | general truth: "If you heat ice, it melts." |
-| First | present | will + verb | real possibility: "If it rains, the game will be canceled." |
-| Second | past | would + verb | unreal or unlikely now or later: "If I were taller, I would play basketball." |
-| Third | past perfect | would have + past participle | unreal past: "If we had left earlier, we would have arrived on time." |
+1. “If I take the early train, I meet Ana.” This holds each time.
+2. “If I take the early train tomorrow, I will meet Ana.” The case is open.
+3. “If there were an early train, I would take it.” There is none now.
+4. “If I had taken the early train, I would have met Ana.” I did not take it.
 
-The most surprising feature is the second conditional. It uses a past-tense form but talks about the present or future. "If I had a dog" does not describe the past; it describes a situation the speaker is not in now. Some grammars call this the "modal" or "remote" use of the past tense: the past form signals distance from reality instead of distance in time. In formal writing, "were" is used for all persons in this pattern ("If she were here"), a remnant of the subjunctive mood.
+To read such a sentence, first look for “would.” Then ask whether it speaks of now or of then. In sentence 3, “were” looks like the past, but it speaks of now. The past form shows distance from fact, not from today.
 
-The third conditional moves one more step back and describes a past that did not happen. It is the grammar of regret and of "what if" history: "If the bridge had been inspected, it would not have collapsed."
+School books number these four patterns the zero, first, second and third conditional. Mixes are fine: “If I had learned to sail, I would own a boat now.”
 
-Speakers also mix types. "If I had studied medicine, I would be a doctor now" combines a past condition with a present result.
+“If” is a one-way street. “If the flag is up, the pool is open” tells you about a raised flag. It does not say that an open pool has its flag up.
 
-Two errors are common. The first is putting "will" in a first-conditional if-clause ("If it will rain"). The second is putting "would have" in a third-conditional if-clause ("If I would have known"). The first is typical of learners of English, and the second is common in casual speech, but standard written English uses the present and the past perfect in those slots.
+The closed pool is different. With the flag up, it would be open. So a closed pool tells you that the flag is not up.
 
-Finally, formal English can drop "if" and invert the subject and auxiliary: "Had I known," "Were it possible," "Should you need help." These inverted forms carry the same meaning in a more formal register.
+Other words change the rule. “Only if” names what is needed. “Unless” means “if not.” “Even if” says that the condition makes no difference.
+
+In talk you may hear “If I would have known.” School writing asks for “If I had known.” Formal writing also prefers “if I were” for things that are not so.
+
+When the condition comes first, put a comma after it: “If it rains, we stay.” You need none in “We stay if it rains.”

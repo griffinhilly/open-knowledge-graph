@@ -1,0 +1,197 @@
+{
+ "title": "Ears: parts and proportion",
+ "intro": "You are learning the parts of the outer ear, where a drawn ear sits and how to make it look deep. Real ears differ, and all of them are normal.",
+ "errors": {
+  "mixes-the-parts": {
+   "means": "You may be giving the name of another part.",
+   "next": "Go from outside in: rim, ridge, bowl; then flap and lobe."
+  },
+  "puts-it-in-the-wrong-place": {
+   "means": "You may be setting the ear too high, too low or too far forward.",
+   "next": "Draw two level lines, from the brows and the nose."
+  },
+  "draws-a-flat-loop": {
+   "means": "You may be drawing the outline only.",
+   "next": "Ask at each edge: what lies in front?"
+  },
+  "mixes-left-and-right": {
+   "means": "You may be turning the mirror picture the wrong way.",
+   "next": "Say first where the face is."
+  },
+  "one-ear-for-all": {
+   "means": "You may be mending an ear that only differs from the guide.",
+   "next": "Remember that the guide is only a start."
+  }
+ },
+ "tasks": {
+  "five-parts-of-an-ear": {
+   "title": "Five parts of an ear",
+   "about": "This checks that you can name the five parts from a description."
+  },
+  "place-turn-mend": {
+   "title": "Place, turn and mend",
+   "about": "This checks that you can place an ear, turn it and find mistakes."
+  },
+  "an-ear-of-paper": {
+   "title": "An ear of paper",
+   "materials": "Paper, thin paper to trace on, blunt scissors, white school glue with the AP seal, pencil, a flashlight, 25 cm of string.",
+   "setup": "Cut a leaning egg shape 10 cm high. Glue on string for the rim. Use a paper roll bent like a Y for the ridge. Fold up a scrap of paper for the flap.",
+   "say": "1. Make the parts: rim round the outside, Y inside, flap in front, lobe free. Make a sunk bowl from a hole with paper behind it.\n2. Point to all five and say their names aloud.\n3. Light the ear {l}.\n4. Bet first: what will be dark? Then look: it is mostly {d}.\n5. Draw it in three tones.\n6. Trace your drawing on thin paper and flip the paper. Which ear is it now?",
+   "watch": [
+    {
+     "see": "If the ear looks flat in your drawing:",
+     "means": "Only edges were drawn.",
+     "next": "Shade under the rim and in the bowl."
+    },
+    {
+     "see": "If the Y lies outside the rim:",
+     "means": "The order got mixed up.",
+     "next": "Go from outside in: rim, valley, ridge, bowl."
+    },
+    {
+     "see": "If the flap is on the side of the rim:",
+     "means": "The ear is turned round.",
+     "next": "Put the flap on the side next to the cheek."
+    },
+    {
+     "see": "If the flipped tracing looks wrong:",
+     "means": "It is the other ear.",
+     "next": "Write left and right on them."
+    }
+   ],
+   "safety": "Cut with blunt scissors, sitting down.\nUse a glue stick or white school glue with the AP seal. Do not eat it. Use no super glue and no hot glue gun here. Those are for a grown-up only.\nUse a flashlight or a cool LED lamp, never into eyes. Use no candle and no bulb that gets hot. Lay no cloth or paper over a lamp. Clear the floor before you darken the room, and put the cord where nobody trips.\nNothing goes into an ear: no finger, pencil, string or paper. Nobody touches another person’s ear.\nKeep the string away from your neck, and put it away after.\nDo not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade."
+  },
+  "draw-it-from-words": {
+   "title": "Draw it from words",
+   "materials": "Pencil, paper.",
+   "setup": "These words describe an ear in side view: {e}.",
+   "say": "1. Draw it 10 cm high: leaning egg, then rim, Y, bowl, flap, lobe, then tones.\n2. Check each word against your drawing and tick it.\n3. Make up another ear. Draw it, and describe it in 25 words or fewer, with the five names.\n4. Cover your drawing and draw it again from your words, or let a partner do it.\n5. Compare: which word was missing?",
+   "watch": [
+    {
+     "see": "If the rim lies next to the cheek:",
+     "means": "Face and back were swapped.",
+     "next": "Open the rim toward the face."
+    },
+    {
+     "see": "If words such as “normal” or “nice” are in your description:",
+     "means": "Nobody can draw them.",
+     "next": "Say a size, a form or a place."
+    },
+    {
+     "see": "If the second drawing differs a lot:",
+     "means": "One word was open to several forms.",
+     "next": "Make it exact: how long, compared with what?"
+    },
+    {
+     "see": "If your ear does not follow the guide:",
+     "means": "Made-up ears need not follow it.",
+     "next": "Tick only the words."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade.\nUse made-up faces and people only. Nobody’s real face or body is judged, copied, measured or photographed."
+  }
+ },
+ "lines": {
+  "ear": "Which part of the outer ear is meant? Tap one. Then tap the check mark.",
+  "ear.h": "The helix is folded over like a hem.",
+  "ear.a": "The antihelix runs inside the rim and forks like a Y.",
+  "ear.c": "The concha leads to the opening.",
+  "ear.t": "The tragus stands in front of the opening.",
+  "ear.l": "The lobe has no cartilage.",
+  "ear.w1": "It is the outermost edge.",
+  "ear.w2": "The skin and cartilage roll over.",
+  "ear.w3": "The outline runs along the back.",
+  "ear.w4": "It goes nearly all the way round.",
+  "ear.w5": "Many people have this bump, many do not.",
+  "ear.w6": "Nothing lies outside it.",
+  "ear.w7": "The hair lies over the top edge.",
+  "ear.w8": "The two arms of the Y point up and forward.",
+  "ear.w9": "The valley follows the rim.",
+  "ear.w10": "The fork is in the upper third.",
+  "ear.w11": "Behind it the ground sinks to the valley.",
+  "ear.w12": "It is the second large form.",
+  "ear.w13": "Valley first, then ridge.",
+  "ear.w14": "It runs nearly parallel to the rim.",
+  "ear.w15": "Deep places are shaded.",
+  "ear.w16": "It is shaped like a dish.",
+  "ear.w17": "They rest in the hollow.",
+  "ear.w18": "Think of a sea shell.",
+  "ear.w19": "The canal starts at its front.",
+  "ear.w20": "It is a round hollow.",
+  "ear.w21": "It lies between the two.",
+  "ear.w22": "It folds over the opening.",
+  "ear.w23": "It is nearest to the cheek.",
+  "ear.w24": "It hides a part of the opening.",
+  "ear.w25": "Rim, ridge, bowl and lobe lie behind it.",
+  "ear.w26": "The loop lies behind the ear.",
+  "ear.w27": "It covers a part of the canal from the front.",
+  "ear.w28": "The inner edge is next to the cheek.",
+  "ear.w29": "It is soft and has a good hold.",
+  "ear.w30": "There is no cartilage in it.",
+  "ear.w31": "Both are normal.",
+  "ear.w32": "In a guide head it lies near the height of the bottom of the nose.",
+  "ear.w33": "Skin and fat, no cartilage.",
+  "ear.w34": "Rim and cheek meet there.",
+  "ear.w35": "Soft tissue changes over the years.",
+  "place.i1": "What is missing? Tap one. Then tap the check mark.",
+  "place.i1.why": "Rim over valley, flap over opening: such overlaps make it deep.",
+  "place.i2": "Where does it belong? Tap one. Then tap the check mark.",
+  "place.i2.why": "The jaw goes up to the ear. In a side view the ear lies just behind the middle.",
+  "place.i3": "How do you get it? Tap one. Then tap the check mark.",
+  "place.i3.why": "A right ear is about the mirror picture of the left one.",
+  "place.i4": "Where does its rolled rim lie? Tap one. Then tap the check mark.",
+  "place.i4.why": "The rim lies toward the back of the head. The face is on the left, so the back is on the right.",
+  "place.i5": "On which side of the ear is the small flap? Tap one. Then tap the check mark.",
+  "place.i5.why": "The flap is next to the cheek, and the face is on the right.",
+  "place.i6": "What is wrong? Tap one. Then tap the check mark.",
+  "place.i6.why": "From the front you see the ear from its edge.",
+  "place.i7": "What happens to the far ear? Tap one. Then tap the check mark.",
+  "place.i7.why": "The head itself covers it.",
+  "place.i8": "Where do the ears go? Tap one. Then tap the check mark.",
+  "place.i8.why": "The face turns down round the neck. The ears lie farther back and seem to rise.",
+  "place.i9": "Where do the ears seem to go? Tap one. Then tap the check mark.",
+  "place.i9.why": "The nose rises, the ears stay back and look low.",
+  "place.i10": "What do you see in many heads? Tap one. Then tap the check mark.",
+  "place.i10.why": "In many people the upper end leans back. How much differs.",
+  "place.i11": "What do you draw? Tap one. Then tap the check mark.",
+  "place.i11.why": "Both kinds are normal.",
+  "place.i12": "Is it a mistake? Tap one. Then tap the check mark.",
+  "place.i12.why": "Guides are for a start. Ears of old people are often longer.",
+  "place.i13": "Which part throws a thin shadow into the valley? Tap one. Then tap the check mark.",
+  "place.i13.why": "The rim hangs over the valley like a small roof.",
+  "place.i14": "What do you leave light? Tap one. Then tap the check mark.",
+  "place.i14.why": "Light passes through thin parts and comes out weaker and warmer.",
+  "place.i15": "Which two places do you change first? Tap one. Then tap the check mark.",
+  "place.i15.why": "Two steps are enough for depth in usual light.",
+  "place.i16": "Which order works? Tap one. Then tap the check mark.",
+  "place.i16.why": "Large form, large parts, small folds.",
+  "place.i17": "How do you draw it? Tap one. Then tap the check mark.",
+  "place.i17.why": "It belongs to this portrait.",
+  "place.i18": "What does that tell you? Tap one. Then tap the check mark.",
+  "place.i18.why": "A part of the ear lies above the level line.",
+  "place.i19": "What do you answer? Tap one. Then tap the check mark.",
+  "place.i19.why": "Left and right match about, not exactly.",
+  "place.i20": "What is odd? Tap one. Then tap the check mark.",
+  "place.i20.why": "Bowl and flap lie next to the cheek, the rim runs round behind them.",
+  "place.i21": "What helps you to put the lobe at the right height? Tap one. Then tap the check mark.",
+  "place.i21.why": "The guide works with the part that you can see.",
+  "place.i22": "What do you do? Tap one. Then tap the check mark.",
+  "place.i22.why": "It belongs to this person.",
+  "place.i23": "What do you do next to make it an ear? Tap one. Then tap the check mark.",
+  "place.i23.why": "The ear is made of rises and hollows.",
+  "place.i24": "How high is the ear, by the guide? Tap one. Then tap the check mark.",
+  "place.i24.why": "From 9 to 14 are 5 centimeters.",
+  "place.i25": "How high is the ear, by the guide? Tap one. Then tap the check mark.",
+  "place.i25.why": "From 6 to 10 are 4 centimeters.",
+  "place.i26": "How high is the ear, by the guide? Tap one. Then tap the check mark.",
+  "place.i26.why": "From 12 to 18 are 6 centimeters.",
+  "place.i27": "Where does the ear lie? Tap one. Then tap the check mark.",
+  "place.i27.why": "By the guide it goes from the brows to the bottom of the nose: from 8 to 13.",
+  "place.i28": "Where does the ear lie? Tap one. Then tap the check mark.",
+  "place.i28.why": "By the guide it goes from the brows to the bottom of the nose: from 8 to 13.",
+  "place.i29": "Where does the ear lie? Tap one. Then tap the check mark.",
+  "place.i29.why": "By the guide it goes from the brows to the bottom of the nose: from 7 to 12.",
+  "place.i30": "Where does the ear lie? Tap one. Then tap the check mark.",
+  "place.i30.why": "By the guide it goes from the brows to the bottom of the nose: from 10 to 16."
+ }
+}

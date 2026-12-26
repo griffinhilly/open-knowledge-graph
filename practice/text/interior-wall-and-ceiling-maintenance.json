@@ -1,0 +1,215 @@
+{
+ "title": "Reading walls and ceilings",
+ "intro": "You are learning what marks on walls and ceilings mean. You watch, measure and write, and grown-ups do the repairs.",
+ "errors": {
+  "sure-too-soon": {
+   "means": "This calls something proved that is only possible. One sign may look like the whole story.",
+   "next": "Name one other cause that would leave the same sign."
+  },
+  "too-careful": {
+   "means": "This stops or hands on something safe and simple. Not every sign in a house is an emergency.",
+   "next": "Write down what was seen and what would really go wrong."
+  },
+  "waits-too-long": {
+   "means": "This puts off something that gets worse by itself. You may be looking at today only.",
+   "next": "Ask what water, weight or weather will do to this in a year."
+  },
+  "stays-in-danger": {
+   "means": "This step leaves somebody in danger. It may not be clear yet who could get hurt.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "reads-past-the-case": {
+   "means": "A word or a number in the case was passed over. You may have read fast.",
+   "next": "Read the case again and put a finger on each number, time and place."
+  },
+  "goes-by-the-look": {
+   "means": "This goes by how it looks. What matters may not be visible.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "wrong-number": {
+   "means": "This number does not fit. You may have used the wrong size, unit or step.",
+   "next": "Write each number with its unit, then do the sum again."
+  },
+  "does-not-know-it-yet": {
+   "means": "This answer does not fit the case. This fact may be new to you.",
+   "next": "Read the reason, then find the word in the case that points to it."
+  },
+  "more-is-better": {
+   "means": "This takes more force, more product or a bigger size. More does not always help.",
+   "next": "Ask where the extra goes."
+  },
+  "old-rule": {
+   "means": "This follows a rule that many people repeat. You may have heard it often and never tested it.",
+   "next": "Ask what would have to be true for this rule to work here."
+  },
+  "treats-the-trace": {
+   "means": "This cleans or covers the sign and leaves the cause. What is out of sight is not mended.",
+   "next": "Ask what made this, and whether it is still there."
+  },
+  "mixes-the-jobs": {
+   "means": "This gives one part or step the job of another. You may know the names but not each job.",
+   "next": "Say in one sentence what this thing does. Then compare with the group names."
+  },
+  "does-too-much": {
+   "means": "This job belongs to a grown-up or a licensed professional. You may want to help or to save money.",
+   "next": "Ask what is the worst thing that could happen, and who is trained for it."
+  },
+  "counts-the-marks": {
+   "means": "You counted the marks and not the steps between them.",
+   "next": "Put a finger on 0. Count each time you move on."
+  },
+  "counts-from-the-wrong-end": {
+   "means": "You counted from the far end of the inch.",
+   "next": "Start at 0, as with a ruler."
+  },
+  "gives-the-count-only": {
+   "means": "You gave the number of steps and not their size.",
+   "next": "Count how many steps make 1 inch. That is the bottom number."
+  }
+ },
+ "tasks": {
+  "three-piles": {
+   "title": "Three piles",
+   "about": "This checks that you can tell what to watch, where to look for water and when to keep away."
+  },
+  "read-the-crack-log": {
+   "title": "Read the crack log",
+   "about": "This checks that you can say what a crack log or a stain shows."
+  },
+  "has-it-grown": {
+   "title": "Read the width",
+   "about": "This checks that you can read a width on an inch that is cut into 16 parts."
+  },
+  "crack-log": {
+   "title": "Keep a crack log",
+   "materials": "Paper, a pencil, a ruler, a calendar.",
+   "setup": "The case: {case}.",
+   "say": "Draw the crack as it was described, with its place in the room.\nMake a table with date, width, and what happened since.\nFill in the widths: {w}.\nMake a dot for each width on squared paper and join the dots.\nSay in one sentence what the line does.\nThen compare:\n{key}\nWrite what comes next and who does it.",
+   "watch": [
+    {
+     "see": "If you filled the crack in your plan before reading the line:",
+     "means": "Then the change can no longer be seen.",
+     "next": "Read the log first, then decide."
+    },
+    {
+     "see": "If the line swings up and down:",
+     "means": "It may be the season.",
+     "next": "Compare the same month of two years."
+    },
+    {
+     "see": "If you measured at another place the second time:",
+     "means": "The two numbers do not belong together.",
+     "next": "Mark the place on your drawing."
+    },
+    {
+     "see": "If there is water, a sag, a step or a crack wider than about 1/4 inch:",
+     "means": "The log ends here.",
+     "next": "Write the call, not the next date."
+    }
+   ],
+   "safety": "Paper and ruler; at a real wall only from the floor, no chair, no scraping. If a ceiling sags, bulges or drips: do not touch it, keep everybody out from under it, stay away from lights and switches near the water, and call a grown-up, who calls a professional. Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up. Old wall filler, bumpy ceilings, old floor tiles and their glue, and pipe wrap may hold asbestos. Nobody can tell by looking, and a lead test does not show it. Do not sand, scrape, drill, break or sweep it; a trained professional takes the sample.",
+   "values": {
+    "a flat line: the crack stands still. A grown-up may fill and paint it": "A flat line: the crack stands still. A grown-up may fill and paint it.",
+    "it swings with the seasons. A filler that stretches fits; note it for one more year": "It swings with the seasons. A filler that stretches fits; note it for one more year.",
+    "the line climbs by 1/16 each month. An engineer looks now; nobody fills it": "The line climbs by 1/16 each month. An engineer looks now; nobody fills it.",
+    "you do not wait for week four: keep everybody out from under it; a grown-up calls a professional": "You do not wait for week four: keep everybody out from under it; a grown-up calls a professional."
+   }
+  }
+ },
+ "lines": {
+  "pile": "You find this at home. What comes next? Tap one. Then tap the check mark.",
+  "pile.p": "Small, dry and quiet: time will tell.",
+  "pile.w": "It is a sign of water; paint can wait.",
+  "pile.k": "Something may fall, move or harm the lungs.",
+  "pile.w1": "Frames move a little with the seasons.",
+  "pile.w2": "Nails have pushed out as the studs dried.",
+  "pile.w3": "It is only the color.",
+  "pile.w4": "It goes with the dry air of winter.",
+  "pile.w5": "Dry and small.",
+  "pile.w6": "New wood shrinks for a while.",
+  "pile.w7": "Glue gets old.",
+  "pile.w8": "Holes with a known cause.",
+  "pile.w9": "A knock, and it does not grow.",
+  "pile.w10": "Nobody gets hurt by it.",
+  "pile.w11": "Water has come through; where from?",
+  "pile.w12": "Damp lifts paint from behind.",
+  "pile.w13": "Water has carried it to the surface.",
+  "pile.w14": "A joint may drip.",
+  "pile.w15": "Rain gets in at the frame.",
+  "pile.w16": "Steam or a drip reaches the metal.",
+  "pile.w17": "Water comes through the joints.",
+  "pile.w18": "The source was never found.",
+  "pile.w19": "Damp air settles there.",
+  "pile.w20": "Wood has drunk water.",
+  "pile.w21": "It may hold water or be coming loose.",
+  "pile.w22": "Water and current together.",
+  "pile.w23": "Something under the wall is moving.",
+  "pile.w24": "It may hold asbestos.",
+  "pile.w25": "It has come off its wood strips.",
+  "pile.w26": "It grows fast; an engineer looks.",
+  "pile.w27": "It may be lead, and babies put hands in their mouths.",
+  "pile.w28": "A bare live wire can kill.",
+  "pile.w29": "The frame of the house may have shifted.",
+  "pile.w30": "It may be about to come down.",
+  "crk.i1": "What does the log say? Tap one. Then tap the check mark.",
+  "crk.i1.why": "Four looks, one width; a grown-up may fill it.",
+  "crk.i2": "What does the log say? Tap one. Then tap the check mark.",
+  "crk.i2.why": "1/16, 2/16, 3/16: a professional looks before anybody fills it.",
+  "crk.i3": "What drives this one? Tap one. Then tap the check mark.",
+  "crk.i3.why": "It opens in the dry winter and closes in the damp summer.",
+  "crk.i4": "What can you say? Tap one. Then tap the check mark.",
+  "crk.i4.why": "One point shows no direction.",
+  "crk.i5": "Why does their log not count? Tap one. Then tap the check mark.",
+  "crk.i5.why": "A small pencil mark shows where the ruler goes, if the family agrees.",
+  "crk.i6": "What is missing for comparing? Tap one. Then tap the check mark.",
+  "crk.i6.why": "With a ruler beside it size can be read at any distance.",
+  "crk.i7": "What does the wall say? Tap one. Then tap the check mark.",
+  "crk.i7.why": "A grown-up asks why, and uses tape or something that stretches.",
+  "crk.i8": "What fits best? Tap one. Then tap the check mark.",
+  "crk.i8.why": "Still worth a photo after the next heavy rain.",
+  "crk.i9": "What has changed? Tap one. Then tap the check mark.",
+  "crk.i9.why": "Each ring marks how far the water went.",
+  "crk.i10": "What do you do? Tap one. Then tap the check mark.",
+  "crk.i10.why": "Wet board is heavy and can come down all at once.",
+  "crk.i11": "What is wall two? Tap one. Then tap the check mark.",
+  "crk.i11.why": "Before about 1950, plaster on thin wood strips was common.",
+  "crk.i12": "What comes first? Tap one. Then tap the check mark.",
+  "crk.i12.why": "The paint on it may hold lead; no scraping until it is tested.",
+  "crk.i13": "What do you say? Tap one. Then tap the check mark.",
+  "crk.i13.why": "A trained professional takes a sample; brushing sends fibers into the air.",
+  "crk.i14": "What will you see? Tap one. Then tap the check mark.",
+  "crk.i14.why": "Shine has to match as well as color.",
+  "crk.i15": "Why may the patch still show? Tap one. Then tap the check mark.",
+  "crk.i15.why": "A grown-up paints from corner to corner.",
+  "crk.i16": "How does a grown-up clean there? Tap one. Then tap the check mark.",
+  "crk.i16.why": "Water and current do not go together; for more than dry wiping, a grown-up switches off the breaker first.",
+  "crk.i17": "What are they? Tap one. Then tap the check mark.",
+  "crk.i17.why": "The studs run there, often 16 inches apart.",
+  "crk.i18": "What was forgotten? Tap one. Then tap the check mark.",
+  "crk.i18.why": "A grown-up fixes the board with a screw beside it, after checking what is behind.",
+  "crk.i19": "Whom do the owners call? Tap one. Then tap the check mark.",
+  "crk.i19.why": "Steps and one wide end are signs that a part of the house sinks.",
+  "crk.i20": "What goes out today? Tap one. Then tap the check mark.",
+  "crk.i20.why": "The landlord can look at the pipes above.",
+  "crk.i21": "Did the crack grow? Tap one. Then tap the check mark.",
+  "crk.i21.why": "1/8 is 2/16, and 3/16 is one sixteenth more.",
+  "crk.i22": "What would you write? Tap one. Then tap the check mark.",
+  "crk.i22.why": "Place, length, width and date can be compared.",
+  "crk.i23": "What is a calmer answer? Tap one. Then tap the check mark.",
+  "crk.i23.why": "Worry when it grows, steps, sags or is wet.",
+  "crk.i24": "What about sleeping there tonight? Tap one. Then tap the check mark.",
+  "crk.i24.why": "Where one piece came loose, the next may follow.",
+  "crk.i25": "Which order works? Tap one. Then tap the check mark.",
+  "crk.i25.why": "The EPA says not to paint over mold.",
+  "crk.i26": "What is the drawing worth? Tap one. Then tap the check mark.",
+  "crk.i26.why": "A log without dates cannot show change.",
+  "crk.i27": "How do professionals find out? Tap one. Then tap the check mark.",
+  "crk.i27.why": "The board can be wet above while its paint looks dry.",
+  "crk.i28": "What does this tell about the shelf? Tap one. Then tap the check mark.",
+  "crk.i28.why": "A grown-up finds the studs for the next try, and checks for cables.",
+  "crk.i29": "What do you answer? Tap one. Then tap the check mark.",
+  "crk.i29.why": "Fine dust hurts lungs; children stay out of the room.",
+  "crk.i30": "Where do grown-ups look first? Tap one. Then tap the check mark.",
+  "crk.i30.why": "What the three places share is above them."
+ }
+}

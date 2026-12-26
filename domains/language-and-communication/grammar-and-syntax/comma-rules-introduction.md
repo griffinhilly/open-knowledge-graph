@@ -21,62 +21,86 @@ status: validated
 # Comma Rules: An Introduction
 
 ## Core Idea
-Commas are used to separate introductory words or phrases from the main clause, to separate items in a series, to separate independent clauses joined by a conjunction, and to set off nonessential information. Proper comma placement prevents misreading and makes sentences clearer.
+A comma separates parts of a sentence, and it has a few main jobs. It follows an opening: “When it snows, the village goes quiet.” It separates the items of a list: “string, stamps and a bee.” It stands before “and,” “but” or “so” when a new clause with its own subject begins. It stands on both sides of an extra: “The answer, I think, is seven.” If you cannot name the job, leave the comma out.
 
 ## How It's Best Learned
-Practice identifying each comma rule in sentences from texts. Create sentences that follow each rule.
+1. Take five sentences from a book, each with a comma.
+2. Look at what stands on both sides of the comma.
+3. Name the job: opening, list, two clauses or extra.
+4. For an extra, lift it out. A whole sentence must be left.
+5. For two clauses, find the new subject after the joining word.
+6. A day later, cover the commas and put them back.
+7. If a comma has no job, it may be a custom of the writer, or a slip.
+
+If you are stuck, read the sentence without the comma and look where you go the wrong way. Work alone, or let a partner copy a sentence without commas for you.
 
 ## Common Misconceptions
-- Commas should be placed where you pause; pauses are not a reliable guide for comma placement.
-- You always need a comma before 'and'; you only need a comma before 'and' in a series of three or more items (Oxford comma rule).
+- “Put a comma where you pause.” People pause in many places, so look for the job.
+- “A comma never comes before ‘and.’” One does when a new clause with its own subject begins.
+- On the rule that a comma always comes before “and”: not between two things, as in “geese and swans.”
+- “The last comma in a list is a must.” Books differ, so both “red, yellow, and green” and “red, yellow and green” are used. Stay with one.
+- “One comma is enough for an extra in the middle.” It needs two.
 
 ## Questions
 
 ```yaml
-- question: "Consider these two sentences: (A) 'The student who studies hardest usually wins.' (B) 'My sister, who lives in Paris, called last night.' Why does sentence A have no commas around the relative clause while sentence B does?"
+- question: "“She drives an old tractor, a green one.” What is the job of the comma?"
   type: multiple-choice
   options:
-    - "The clause in A is shorter, so it doesn't need commas; longer clauses require them"
-    - "'Who studies hardest' is essential to identify which student, while 'who lives in Paris' is nonessential bonus information about a person already fully identified"
-    - "Sentence A uses present tense and sentence B uses past tense, which triggers different comma rules"
-    - "A comma is optional in both sentences; it depends on the writer's style guide"
+    - "It ends an opening."
+    - "It sets off an extra."
+    - "It separates items in a list."
+    - "It joins two whole clauses."
   answer: 1
-  explanation: "This is the essential/nonessential distinction. In sentence A, removing 'who studies hardest' changes the meaning entirely — you'd be saying all students win, not the hardest-working one. The clause is essential for identifying which student, so no commas. In sentence B, removing 'who lives in Paris' leaves 'My sister called last night' — the full meaning is preserved because the speaker has only one sister. The clause is nonessential bonus information, signaled by commas. The commas here carry real semantic weight, not just punctuation style."
+  explanation: "“A green one” adds something; without it, a whole sentence is left."
 
-- question: "Which sentence correctly applies the comma rule for two independent clauses joined by a coordinating conjunction?"
+- question: "In which sentence does the comma have no job?"
   type: multiple-choice
   options:
-    - "She studied hard, but, she still failed."
-    - "She studied hard but she still failed."
-    - "She studied hard, but she still failed."
-    - "She studied hard but, she still failed."
-  answer: 2
-  explanation: "When two complete, independent clauses (each with its own subject and verb) are joined by a coordinating conjunction (FANBOYS: for, and, nor, but, or, yet, so), a comma goes before the conjunction. 'She studied hard' and 'she still failed' are each complete sentences, so 'but' gets a comma before it: 'She studied hard, but she still failed.' Option B has no comma at all. Options A and D place the comma incorrectly — after the conjunction or in both positions."
+    - "The boy in the yellow coat, waved."
+    - "When it snows, the village goes quiet."
+    - "The answer, I think, is seven."
+    - "The lamp fell, but the bulb did not break."
+  answer: 0
+  explanation: "The comma stands between the subject, “the boy in the yellow coat,” and its verb, “waved.”"
 
-- question: "'In the morning, the frost had melted' correctly uses a comma after the introductory phrase to mark where the main clause begins."
+- question: "After a long opening such as “Because the ferry was late,” a comma shows where the main clause begins."
   type: true-false
   answer: true
-  explanation: "'In the morning' is an introductory prepositional phrase that comes before the main subject ('the frost') and verb ('had melted'). The comma after it marks the boundary between the introductory material and the main clause. Without it, readers might briefly misparse 'In the morning the frost' as a noun phrase. This is the first comma rule: introductory material — whether a single word, short phrase, or dependent clause — is separated from the main clause by a comma."
+  explanation: "After a very short opening, such as “By noon,” many writers leave the comma out."
 
-- question: "A comma should always be placed before 'and' in a sentence, so 'She bought apples and oranges' should be written 'She bought apples, and oranges.'"
+- question: "“We saw geese, and swans” needs its comma because of “and.”"
   type: true-false
   answer: false
-  explanation: "A comma before 'and' is only required in two situations: (1) in a series of three or more items (e.g., 'apples, oranges, and bananas') — where the Oxford comma before the final 'and' is the debated option; and (2) when 'and' joins two independent clauses. With only two items in a series ('apples and oranges'), no comma is needed. Adding one here is an overcorrection based on the misconception that 'and' always requires a comma."
+  explanation: "Here “and” joins two things. A comma comes before “and” when a new clause begins, and in some books before the last item of a list of three."
 
-- question: "Explain why the commas in 'My brother, who lives in Denver, called last night' are not merely decorative. What meaning do they signal, and what would change if you removed them?"
+- question: "What is the difference between “No, cats are allowed” and “No cats are allowed”?"
   type: short-answer
-  answer: "The commas signal that 'who lives in Denver' is nonessential — it provides additional information about a person already fully identified (the speaker has one brother and doesn't need the clause to specify which one). Removing the commas would convert the clause to essential, implying the speaker has multiple brothers and is using 'who lives in Denver' to identify which one called. The presence or absence of commas changes whether the clause is understood as defining or merely describing."
-  explanation: "This is the most consequential comma rule because it actually changes meaning, not just readability. 'My brother who lives in Denver called' (no commas) implies other brothers exist. 'My brother, who lives in Denver, called' (with commas) implies one brother who happens to live in Denver. The comma is doing semantic work: it is marking the parenthetical status of the clause. Misplacing or omitting these commas can genuinely mislead readers."
+  answer: "With the comma, “no” is an answer, and cats may come in. Without it, “no” belongs to “cats,” and they may not."
+  explanation: "The comma shows which words belong together."
 ```
 
 ## Explainer
 
-The comma is the most versatile punctuation mark in English, and its power comes from a simple underlying purpose: signaling a pause or separation that prevents misreading. You already know from punctuation basics that marks carry meaning, not just rhythm. The comma's meaning is always some version of "these things are distinct." The four main rules make that job concrete in four different situations.
+A comma separates parts of a sentence. It has four main jobs. To find the job, look at what stands on both sides of it. A pause in your breath is not proof.
 
-The first rule governs **introductory material** — any word, phrase, or clause that comes before the main subject-verb pair. Because you studied commas with introductory dependent clauses, you know the pattern: "Although it was raining, we went outside." The comma marks where the introductory part ends and the main clause begins. This same logic extends to shorter openers: "However, I disagree." "In the morning, the frost had melted." Without the comma, the reader may parse the opener as part of the main clause before realizing it isn't.
+Try it on this sentence, which has no commas yet:
 
-The second rule handles **items in a series**: commas separate three or more parallel elements. "She bought apples, oranges, and bananas." Each comma means "and here comes another item." The much-debated **Oxford comma** — the comma before the final "and" — prevents ambiguity in cases like "I spoke to my parents, Mick Jagger and Keith Richards" (is Mick Jagger your parent?). Whether your style guide requires it, understanding its function is what lets you use it intelligently.
+“When the lights came back the cook who had been singing stopped and the guests who loved a good joke clapped”
 
-The third rule concerns **independent clauses joined by a coordinating conjunction** (for, and, nor, but, or, yet, so — FANBOYS). When two complete sentences are joined by one of these words, put a comma before the conjunction: "She studied hard, but she still found the test difficult." Without the comma, readers may try to read both subjects as sharing one verb. The comma is a visual signal that a new clause is starting. This is distinct from compound predicates, where no comma is needed: "She studied hard and still found the test difficult."
+1. Is there an opening? “When the lights came back” ends before “the cook.” Put a comma there.
+2. Is there an extra? Lift out “who had been singing,” and “the cook stopped” is left. There is only one cook, so the part gets two commas.
+3. Are there two clauses? After “and” comes a new subject, “the guests,” with the verb “clapped.” Put a comma before “and.”
+4. What about “who loved a good joke”? Did all the guests love it, or only some? The writer has to know before choosing.
 
-The fourth rule sets off **nonessential information** — material that could be removed without changing the core meaning. "My brother, who lives in Denver, called last night." Remove the clause and the sentence still makes full sense: "My brother called last night." The commas around "who lives in Denver" signal: this is bonus information, not defining which brother I mean. When the information *is* essential to identify the noun, no commas appear: "The student who studies hardest usually wins." Remove "who studies hardest" and the meaning changes entirely. Commas here aren't decorative — they carry genuine semantic weight.
+Now you have:
+
+“When the lights came back, the cook, who had been singing, stopped, and the guests who loved a good joke clapped.”
+
+Written like this, only the joke lovers clapped. With commas around “who loved a good joke,” all the guests clapped.
+
+The fourth job is a list: “string, stamps and a bee.” Some books ask for a comma before the last “and” of a list, and others leave it out. Stay with one way, and use that comma when the list could be misread.
+
+Most books put no comma between two actions of one subject: “She sat down and laughed.” No comma separates a subject from its verb either.
+
+A comma can change the sense. “No, cats are allowed” lets the cat in. “No cats are allowed” keeps it out. Before you keep a comma, look at both sides and name its job.

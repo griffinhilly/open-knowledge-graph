@@ -1,0 +1,1146 @@
+{
+ "topic": "scales-and-key-signatures",
+ "learner": "self",
+ "understand": {
+  "terms": "school terms: scale, key, tonic (home note), key signature, relative minor, circle of fifths",
+  "scale": "a scale is a set of notes in order of height; major: whole, whole, half, whole, whole, whole, half",
+  "sig": "the key signature is the set of sharps or flats after the clef; each one holds for that letter in every octave until a new signature or an accidental",
+  "order": "sharps always come in the order F C G D A E B, flats in the order B E A D G C F",
+  "up": "seven half steps up from the home note adds one sharp or takes one flat away",
+  "two": "each signature serves a major key and a minor key three half steps lower; the home note decides",
+  "limits": "the signature does not tell speed, mood, or even the key for sure",
+  "world": "this is one family of scales; Arabic maqam, Indian raga, and the slendro of Java work with other steps and other rules"
+ },
+ "can": {
+  "read": {
+   "claim": "recognize",
+   "does": "reads and names key signatures"
+  },
+  "fit": {
+   "claim": "produce",
+   "does": "finds the key that fits a set of notes"
+  },
+  "limit": {
+   "claim": "explain",
+   "does": "knows what a signature tells and what it does not"
+  },
+  "build": {
+   "claim": "transfer",
+   "does": "builds the circle of keys by counting"
+  }
+ },
+ "errors": {
+  "one-key-too-far": {
+   "looks": "chooses a key with one sharp or flat too many or too few",
+   "suggests": "may be off by one step in the row",
+   "next": "count seven half steps from C for each sharp"
+  },
+  "mixes-up-sharps-and-flats": {
+   "looks": "goes the flat way for sharps",
+   "suggests": "both rows start near C",
+   "next": "sharps: up seven half steps; flats: down seven"
+  },
+  "takes-major-for-minor": {
+   "looks": "names the major key, or the minor one, by mistake",
+   "suggests": "both share one signature",
+   "next": "where is the home note?"
+  },
+  "gets-the-order-wrong": {
+   "looks": "takes another sharp or flat",
+   "suggests": "the order never changes",
+   "next": "F C G D A E B, and backwards for flats"
+  },
+  "blames-the-wrong-note": {
+   "looks": "chooses a key that lacks one of the notes",
+   "suggests": "may have looked at the first note only",
+   "next": "check every note with a sharp or flat against the signature"
+  },
+  "asks-too-much-of-the-signature": {
+   "looks": "reads mood, speed or key for sure from it",
+   "suggests": "a signature only lists notes",
+   "next": "ask: could another piece with this signature be different here?"
+  },
+  "overlooks-what-it-tells": {
+   "looks": "does not use what the signature says",
+   "suggests": "may be too careful",
+   "next": "it holds for the letter in all octaves, all through the piece"
+  },
+  "believes-a-false-rule": {
+   "looks": "takes a common wrong belief for true",
+   "suggests": "it is often heard",
+   "next": "test it on C major and G major"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-the-signature",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "sig",
+    "items": [
+     {
+      "id": "i1",
+      "a": "D major",
+      "no": {
+       "B minor": "takes-major-for-minor",
+       "A major": "one-key-too-far"
+      },
+      "show": "The key signature shows 2 sharps, and the tune comes home to D."
+     },
+     {
+      "id": "i2",
+      "a": "G minor",
+      "no": {
+       "B♭ major": "takes-major-for-minor",
+       "C minor": "one-key-too-far"
+      },
+      "show": "A flute part starts with 2 flats. The home note is G."
+     },
+     {
+      "id": "i3",
+      "a": "A major",
+      "no": {
+       "F♯ minor": "takes-major-for-minor",
+       "E major": "one-key-too-far"
+      },
+      "show": "3 sharps stand at the start of the line; the last note, the tonic, is A."
+     },
+     {
+      "id": "i4",
+      "a": "F major",
+      "no": {
+       "D minor": "takes-major-for-minor",
+       "B♭ major": "one-key-too-far"
+      },
+      "show": "The key signature shows 1 flat, and the tune comes home to F."
+     },
+     {
+      "id": "i5",
+      "a": "C♯ minor",
+      "no": {
+       "E major": "takes-major-for-minor",
+       "G♯ minor": "one-key-too-far"
+      },
+      "show": "A flute part starts with 4 sharps. The home note is C♯."
+     },
+     {
+      "id": "i6",
+      "a": "E♭ major",
+      "no": {
+       "C minor": "takes-major-for-minor",
+       "A♭ major": "one-key-too-far"
+      },
+      "show": "3 flats stand at the start of the line; the last note, the tonic, is E♭."
+     },
+     {
+      "id": "i7",
+      "a": "G major",
+      "no": {
+       "E minor": "takes-major-for-minor",
+       "D major": "one-key-too-far"
+      },
+      "show": "The key signature shows 1 sharp, and the tune comes home to G."
+     },
+     {
+      "id": "i8",
+      "a": "F minor",
+      "no": {
+       "A♭ major": "takes-major-for-minor",
+       "B♭ minor": "one-key-too-far"
+      },
+      "show": "A flute part starts with 4 flats. The home note is F."
+     },
+     {
+      "id": "i9",
+      "a": "B major",
+      "no": {
+       "G♯ minor": "takes-major-for-minor",
+       "F♯ major": "one-key-too-far"
+      },
+      "show": "5 sharps stand at the start of the line; the last note, the tonic, is B."
+     },
+     {
+      "id": "i10",
+      "a": "3 sharps",
+      "no": {
+       "3 flats": "mixes-up-sharps-and-flats",
+       "2 sharps": "one-key-too-far"
+      },
+      "show": "You want to write a song in A major."
+     },
+     {
+      "id": "i11",
+      "a": "2 flats",
+      "no": {
+       "2 sharps": "mixes-up-sharps-and-flats",
+       "3 flats": "one-key-too-far"
+      },
+      "show": "A singer asks for B♭ major; you open a new page."
+     },
+     {
+      "id": "i12",
+      "a": "2 sharps",
+      "no": {
+       "2 flats": "mixes-up-sharps-and-flats",
+       "1 sharp": "one-key-too-far"
+      },
+      "show": "The brass band changes to B minor."
+     },
+     {
+      "id": "i13",
+      "a": "4 flats",
+      "no": {
+       "4 sharps": "mixes-up-sharps-and-flats",
+       "5 flats": "one-key-too-far"
+      },
+      "show": "You want to write a song in A♭ major."
+     },
+     {
+      "id": "i14",
+      "a": "1 sharp",
+      "no": {
+       "1 flat": "mixes-up-sharps-and-flats",
+       "no sharps or flats": "one-key-too-far"
+      },
+      "show": "A singer asks for E minor; you open a new page."
+     },
+     {
+      "id": "i15",
+      "a": "3 flats",
+      "no": {
+       "3 sharps": "mixes-up-sharps-and-flats",
+       "4 flats": "one-key-too-far"
+      },
+      "show": "The brass band changes to C minor."
+     },
+     {
+      "id": "i16",
+      "a": "4 sharps",
+      "no": {
+       "4 flats": "mixes-up-sharps-and-flats",
+       "3 sharps": "one-key-too-far"
+      },
+      "show": "You want to write a song in E major."
+     },
+     {
+      "id": "i17",
+      "a": "1 flat",
+      "no": {
+       "1 sharp": "mixes-up-sharps-and-flats",
+       "2 flats": "one-key-too-far"
+      },
+      "show": "A singer asks for D minor; you open a new page."
+     },
+     {
+      "id": "i18",
+      "a": "5 sharps",
+      "no": {
+       "5 flats": "mixes-up-sharps-and-flats",
+       "4 sharps": "one-key-too-far"
+      },
+      "show": "The brass band changes to B major."
+     },
+     {
+      "id": "i19",
+      "a": "F♯",
+      "no": {
+       "C♯": "gets-the-order-wrong",
+       "B♭": "mixes-up-sharps-and-flats"
+      },
+      "show": "A signature with 1 sharp."
+     },
+     {
+      "id": "i20",
+      "a": "C♯",
+      "no": {
+       "G♯": "gets-the-order-wrong",
+       "E♭": "mixes-up-sharps-and-flats"
+      },
+      "show": "At the top of a trumpet part: 2 sharps."
+     },
+     {
+      "id": "i21",
+      "a": "G♯",
+      "no": {
+       "D♯": "gets-the-order-wrong",
+       "A♭": "mixes-up-sharps-and-flats"
+      },
+      "show": "A signature with 3 sharps."
+     },
+     {
+      "id": "i22",
+      "a": "D♯",
+      "no": {
+       "A♯": "gets-the-order-wrong",
+       "D♭": "mixes-up-sharps-and-flats"
+      },
+      "show": "At the top of a trumpet part: 4 sharps."
+     },
+     {
+      "id": "i23",
+      "a": "B♭",
+      "no": {
+       "E♭": "gets-the-order-wrong",
+       "F♯": "mixes-up-sharps-and-flats"
+      },
+      "show": "A signature with 1 flat."
+     },
+     {
+      "id": "i24",
+      "a": "E♭",
+      "no": {
+       "A♭": "gets-the-order-wrong",
+       "C♯": "mixes-up-sharps-and-flats"
+      },
+      "show": "At the top of a trumpet part: 2 flats."
+     },
+     {
+      "id": "i25",
+      "a": "A♭",
+      "no": {
+       "D♭": "gets-the-order-wrong",
+       "G♯": "mixes-up-sharps-and-flats"
+      },
+      "show": "A signature with 3 flats."
+     },
+     {
+      "id": "i26",
+      "a": "D♭",
+      "no": {
+       "G♭": "gets-the-order-wrong",
+       "D♯": "mixes-up-sharps-and-flats"
+      },
+      "show": "At the top of a trumpet part: 4 flats."
+     },
+     {
+      "id": "i27",
+      "a": "one sharp more",
+      "no": {
+       "one flat more": "mixes-up-sharps-and-flats",
+       "no change at all": "one-key-too-far"
+      },
+      "show": "A choir moves its song from C major up seven half steps."
+     },
+     {
+      "id": "i28",
+      "a": "one sharp more",
+      "no": {
+       "one flat more": "mixes-up-sharps-and-flats",
+       "no change at all": "one-key-too-far"
+      },
+      "show": "A guitarist slides everything seven frets higher; it was in G major."
+     },
+     {
+      "id": "i29",
+      "a": "one sharp more",
+      "no": {
+       "one flat more": "mixes-up-sharps-and-flats",
+       "no change at all": "one-key-too-far"
+      },
+      "show": "The home note goes from D to A, the major scale built anew on it."
+     },
+     {
+      "id": "i30",
+      "a": "one flat fewer",
+      "no": {
+       "one flat more": "mixes-up-sharps-and-flats",
+       "one sharp fewer": "one-key-too-far"
+      },
+      "show": "A choir moves its song from F major up seven half steps."
+     },
+     {
+      "id": "i31",
+      "a": "one flat fewer",
+      "no": {
+       "one flat more": "mixes-up-sharps-and-flats",
+       "one sharp fewer": "one-key-too-far"
+      },
+      "show": "A guitarist slides everything seven frets higher; it was in B♭ major."
+     },
+     {
+      "id": "i32",
+      "a": "one flat fewer",
+      "no": {
+       "one flat more": "mixes-up-sharps-and-flats",
+       "three flats fewer": "one-key-too-far"
+      },
+      "show": "The home note goes from E♭ to B♭, the major scale built anew on it."
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-key-fits",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "key",
+    "items": [
+     {
+      "id": "i1",
+      "a": "G major",
+      "no": {
+       "E minor": "takes-major-for-minor",
+       "G minor": "blames-the-wrong-note"
+      },
+      "show": "A tune uses exactly these notes, from low to high: G, A, B, C, D, E, F♯. It rests on G."
+     },
+     {
+      "id": "i2",
+      "a": "E minor",
+      "no": {
+       "G major": "takes-major-for-minor",
+       "D major": "blames-the-wrong-note"
+      },
+      "show": "You write down each note a singer uses: F♯, G, A, B, C, D, E. She always returns to E."
+     },
+     {
+      "id": "i3",
+      "a": "D major",
+      "no": {
+       "B minor": "takes-major-for-minor",
+       "G major": "blames-the-wrong-note"
+      },
+      "show": "A melody without a signature, every sign written out: G, A, B, C♯, D, E, F♯. Home is D."
+     },
+     {
+      "id": "i4",
+      "a": "B minor",
+      "no": {
+       "D major": "takes-major-for-minor",
+       "B major": "blames-the-wrong-note"
+      },
+      "show": "The notes of a fiddle tune: C♯, D, E, F♯, G, A, B. It starts and ends on B."
+     },
+     {
+      "id": "i5",
+      "a": "A major",
+      "no": {
+       "F♯ minor": "takes-major-for-minor",
+       "E major": "blames-the-wrong-note"
+      },
+      "show": "A game sound loop is made of G♯, A, B, C♯, D, E, F♯, and A feels like the resting place."
+     },
+     {
+      "id": "i6",
+      "a": "F♯ minor",
+      "no": {
+       "A major": "takes-major-for-minor",
+       "D major": "blames-the-wrong-note"
+      },
+      "show": "Someone copied a tune by ear: F♯, G♯, A, B, C♯, D, E; F♯ is the last note and the home note."
+     },
+     {
+      "id": "i7",
+      "a": "E major",
+      "no": {
+       "C♯ minor": "takes-major-for-minor",
+       "E minor": "blames-the-wrong-note"
+      },
+      "show": "A tune uses exactly these notes, from low to high: G♯, A, B, C♯, D♯, E, F♯. It rests on E."
+     },
+     {
+      "id": "i8",
+      "a": "C♯ minor",
+      "no": {
+       "E major": "takes-major-for-minor",
+       "B major": "blames-the-wrong-note"
+      },
+      "show": "You write down each note a singer uses: E, F♯, G♯, A, B, C♯, D♯. She always returns to C♯."
+     },
+     {
+      "id": "i9",
+      "a": "F major",
+      "no": {
+       "D minor": "takes-major-for-minor",
+       "B♭ major": "blames-the-wrong-note"
+      },
+      "show": "A melody without a signature, every sign written out: G, A, B♭, C, D, E, F. Home is F."
+     },
+     {
+      "id": "i10",
+      "a": "D minor",
+      "no": {
+       "F major": "takes-major-for-minor",
+       "D major": "blames-the-wrong-note"
+      },
+      "show": "The notes of a fiddle tune: B♭, C, D, E, F, G, A. It starts and ends on D."
+     },
+     {
+      "id": "i11",
+      "a": "B♭ major",
+      "no": {
+       "G minor": "takes-major-for-minor",
+       "F major": "blames-the-wrong-note"
+      },
+      "show": "A game sound loop is made of G, A, B♭, C, D, E♭, F, and B♭ feels like the resting place."
+     },
+     {
+      "id": "i12",
+      "a": "G minor",
+      "no": {
+       "B♭ major": "takes-major-for-minor",
+       "E♭ major": "blames-the-wrong-note"
+      },
+      "show": "Someone copied a tune by ear: B♭, C, D, E♭, F, G, A; G is the last note and the home note."
+     },
+     {
+      "id": "i13",
+      "a": "E♭ major",
+      "no": {
+       "C minor": "takes-major-for-minor",
+       "E♭ minor": "blames-the-wrong-note"
+      },
+      "show": "A tune uses exactly these notes, from low to high: F, G, A♭, B♭, C, D, E♭. It rests on E♭."
+     },
+     {
+      "id": "i14",
+      "a": "C minor",
+      "no": {
+       "E♭ major": "takes-major-for-minor",
+       "B♭ major": "blames-the-wrong-note"
+      },
+      "show": "You write down each note a singer uses: F, G, A♭, B♭, C, D, E♭. She always returns to C."
+     },
+     {
+      "id": "i15",
+      "a": "A♭ major",
+      "no": {
+       "F minor": "takes-major-for-minor",
+       "D♭ major": "blames-the-wrong-note"
+      },
+      "show": "A melody without a signature, every sign written out: D♭, E♭, F, G, A♭, B♭, C. Home is A♭."
+     },
+     {
+      "id": "i16",
+      "a": "F minor",
+      "no": {
+       "A♭ major": "takes-major-for-minor",
+       "F major": "blames-the-wrong-note"
+      },
+      "show": "The notes of a fiddle tune: C, D♭, E♭, F, G, A♭, B♭. It starts and ends on F."
+     },
+     {
+      "id": "i17",
+      "a": "B major",
+      "no": {
+       "G♯ minor": "takes-major-for-minor",
+       "F♯ major": "blames-the-wrong-note"
+      },
+      "show": "A game sound loop is made of B, C♯, D♯, E, F♯, G♯, A♯, and B feels like the resting place."
+     },
+     {
+      "id": "i18",
+      "a": "G♯ minor",
+      "no": {
+       "B major": "takes-major-for-minor",
+       "E major": "blames-the-wrong-note"
+      },
+      "show": "Someone copied a tune by ear: C♯, D♯, E, F♯, G♯, A♯, B; G♯ is the last note and the home note."
+     },
+     {
+      "id": "i19",
+      "a": "C major",
+      "no": {
+       "A minor": "takes-major-for-minor",
+       "C minor": "blames-the-wrong-note"
+      },
+      "show": "A tune uses exactly these notes, from low to high: B, C, D, E, F, G, A. It rests on C."
+     },
+     {
+      "id": "i20",
+      "a": "A minor",
+      "no": {
+       "C major": "takes-major-for-minor",
+       "G major": "blames-the-wrong-note"
+      },
+      "show": "You write down each note a singer uses: C, D, E, F, G, A, B. She always returns to A."
+     },
+     {
+      "id": "i21",
+      "a": "D♭ major",
+      "no": {
+       "B♭ minor": "takes-major-for-minor",
+       "G♭ major": "blames-the-wrong-note"
+      },
+      "show": "A melody without a signature, every sign written out: F, G♭, A♭, B♭, C, D♭, E♭. Home is D♭."
+     },
+     {
+      "id": "i22",
+      "a": "B♭ minor",
+      "no": {
+       "D♭ major": "takes-major-for-minor",
+       "B♭ major": "blames-the-wrong-note"
+      },
+      "show": "The notes of a fiddle tune: D♭, E♭, F, G♭, A♭, B♭, C. It starts and ends on B♭."
+     },
+     {
+      "id": "i23",
+      "a": "play F♯",
+      "no": {
+       "play F natural": "overlooks-what-it-tells",
+       "play G": "overlooks-what-it-tells"
+      },
+      "show": "A song in G major has an F♯ in its signature. In bar 3 the player reads F, with no sign."
+     },
+     {
+      "id": "i24",
+      "a": "play E♭",
+      "no": {
+       "play E natural": "overlooks-what-it-tells",
+       "play D": "overlooks-what-it-tells"
+      },
+      "show": "Signature: B♭ and E♭. A very high E stands in bar 9, with no sign."
+     },
+     {
+      "id": "i25",
+      "a": "play C♯ in bar 6",
+      "no": {
+       "play C natural in bar 6": "overlooks-what-it-tells",
+       "leave the note out": "overlooks-what-it-tells"
+      },
+      "show": "Signature: F♯ and C♯. In bar 5 a natural sign stands before a C; in bar 6 there is a plain C."
+     },
+     {
+      "id": "i26",
+      "a": "it sounds the same",
+      "no": {
+       "it is now in C major": "overlooks-what-it-tells",
+       "it is now a minor tune": "overlooks-what-it-tells"
+      },
+      "show": "Ola writes a tune in D major with no signature, and puts a sharp before each F and C."
+     },
+     {
+      "id": "i27",
+      "a": "F major",
+      "no": {
+       "B♭ major": "overlooks-what-it-tells",
+       "C major": "overlooks-what-it-tells"
+      },
+      "show": "Rafi reads one flat as “G major, one sign”. Which key could it be?"
+     },
+     {
+      "id": "i28",
+      "a": "A should be D",
+      "no": {
+       "C should be B": "overlooks-what-it-tells",
+       "G should be E": "overlooks-what-it-tells"
+      },
+      "show": "Mina says: “Four sharps: F, C, G and A.” One of them is wrong."
+     },
+     {
+      "id": "i29",
+      "a": "it becomes E♭ major",
+      "no": {
+       "it becomes F major": "overlooks-what-it-tells",
+       "it becomes C major": "overlooks-what-it-tells"
+      },
+      "show": "Theo adds a flat to B♭ major and hopes for F major."
+     },
+     {
+      "id": "i30",
+      "a": "C major and A minor",
+      "no": {
+       "both are C major": "overlooks-what-it-tells",
+       "both are A minor": "overlooks-what-it-tells"
+      },
+      "show": "Two pieces have no sharps or flats. One rests on C, the other on A."
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-it-tell",
+   "can": "limit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tell",
+    "groups": {
+     "y": "the signature alone tells you this",
+     "m": "you need to know more than the signature",
+     "f": "this is false"
+    },
+    "items": [
+     {
+      "t": "One sharp: each F without a sign of its own is played as F♯.",
+      "g": "y",
+      "e": {
+       "m": "overlooks-what-it-tells",
+       "f": "overlooks-what-it-tells"
+      }
+     },
+     {
+      "t": "Two flats: these are B♭ and E♭.",
+      "g": "y",
+      "e": {
+       "m": "overlooks-what-it-tells",
+       "f": "overlooks-what-it-tells"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Three sharps: it is A major or F♯ minor, if it is one of the usual keys.",
+      "g": "y",
+      "e": {
+       "m": "overlooks-what-it-tells",
+       "f": "overlooks-what-it-tells"
+      }
+     },
+     {
+      "t": "No signs: the white keys of the piano are the starting stock.",
+      "g": "y",
+      "e": {
+       "m": "overlooks-what-it-tells",
+       "f": "overlooks-what-it-tells"
+      }
+     },
+     {
+      "t": "One flat, in treble and in bass clef: both hands have B♭.",
+      "g": "y",
+      "e": {
+       "m": "overlooks-what-it-tells",
+       "f": "overlooks-what-it-tells"
+      }
+     },
+     {
+      "t": "A new signature with one sharp more: from here on another letter is raised.",
+      "g": "y",
+      "e": {
+       "m": "overlooks-what-it-tells",
+       "f": "overlooks-what-it-tells"
+      }
+     },
+     {
+      "t": "Four sharps: D is among the raised letters.",
+      "g": "y",
+      "e": {
+       "m": "overlooks-what-it-tells",
+       "f": "overlooks-what-it-tells"
+      }
+     },
+     {
+      "t": "Two sharps: a C far above the staff is raised as well.",
+      "g": "y",
+      "e": {
+       "m": "overlooks-what-it-tells",
+       "f": "overlooks-what-it-tells"
+      }
+     },
+     {
+      "t": "Three flats: G is not lowered by them.",
+      "g": "y",
+      "e": {
+       "m": "overlooks-what-it-tells",
+       "f": "overlooks-what-it-tells"
+      }
+     },
+     {
+      "t": "A change from one sharp to one flat: F is no longer raised.",
+      "g": "y",
+      "e": {
+       "m": "overlooks-what-it-tells",
+       "f": "overlooks-what-it-tells"
+      }
+     },
+     {
+      "t": "One sharp: the piece is in G major.",
+      "g": "m",
+      "e": {
+       "y": "asks-too-much-of-the-signature",
+       "f": "asks-too-much-of-the-signature"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Four flats: the music sounds gloomy.",
+      "g": "m",
+      "e": {
+       "y": "asks-too-much-of-the-signature",
+       "f": "asks-too-much-of-the-signature"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "No signs: the piece is easy.",
+      "g": "m",
+      "e": {
+       "y": "asks-too-much-of-the-signature",
+       "f": "asks-too-much-of-the-signature"
+      }
+     },
+     {
+      "t": "Two sharps: it was written for violin.",
+      "g": "m",
+      "e": {
+       "y": "asks-too-much-of-the-signature",
+       "f": "asks-too-much-of-the-signature"
+      }
+     },
+     {
+      "t": "Three flats: the last note is E♭.",
+      "g": "m",
+      "e": {
+       "y": "asks-too-much-of-the-signature",
+       "f": "asks-too-much-of-the-signature"
+      }
+     },
+     {
+      "t": "One flat: it is a song in three beats.",
+      "g": "m",
+      "e": {
+       "y": "asks-too-much-of-the-signature",
+       "f": "asks-too-much-of-the-signature"
+      }
+     },
+     {
+      "t": "Five sharps: there is no natural sign anywhere on the page.",
+      "g": "m",
+      "e": {
+       "y": "asks-too-much-of-the-signature",
+       "f": "asks-too-much-of-the-signature"
+      }
+     },
+     {
+      "t": "Two flats: the composer comes from Germany.",
+      "g": "m",
+      "e": {
+       "y": "asks-too-much-of-the-signature",
+       "f": "asks-too-much-of-the-signature"
+      }
+     },
+     {
+      "t": "Three sharps: the tune begins on A.",
+      "g": "m",
+      "e": {
+       "y": "asks-too-much-of-the-signature",
+       "f": "asks-too-much-of-the-signature"
+      }
+     },
+     {
+      "t": "One flat: the piece stays in this key to the end.",
+      "g": "m",
+      "e": {
+       "y": "asks-too-much-of-the-signature",
+       "f": "asks-too-much-of-the-signature"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "No signs: the last note, C, is as long as a whole bar.",
+      "g": "m",
+      "e": {
+       "y": "asks-too-much-of-the-signature",
+       "f": "asks-too-much-of-the-signature"
+      }
+     },
+     {
+      "t": "Two sharps: only the F and the C on those very lines are raised.",
+      "g": "f",
+      "e": {
+       "y": "believes-a-false-rule",
+       "m": "believes-a-false-rule"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Flats in the signature mean minor.",
+      "g": "f",
+      "e": {
+       "y": "believes-a-false-rule",
+       "m": "believes-a-false-rule"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "More signs mean faster music.",
+      "g": "f",
+      "e": {
+       "y": "believes-a-false-rule",
+       "m": "believes-a-false-rule"
+      }
+     },
+     {
+      "t": "Each music in the world fits one of these signatures.",
+      "g": "f",
+      "e": {
+       "y": "believes-a-false-rule",
+       "m": "believes-a-false-rule"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A piece in C major may never contain a sharp.",
+      "g": "f",
+      "e": {
+       "y": "believes-a-false-rule",
+       "m": "believes-a-false-rule"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Sharp keys are bright by nature and flat keys are dark.",
+      "g": "f",
+      "e": {
+       "y": "believes-a-false-rule",
+       "m": "believes-a-false-rule"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "With one sharp you may choose which letter it raises.",
+      "g": "f",
+      "e": {
+       "y": "believes-a-false-rule",
+       "m": "believes-a-false-rule"
+      }
+     },
+     {
+      "t": "G major and E minor need different signatures.",
+      "g": "f",
+      "e": {
+       "y": "believes-a-false-rule",
+       "m": "believes-a-false-rule"
+      }
+     },
+     {
+      "t": "Moving a tune to another key changes its distances from note to note.",
+      "g": "f",
+      "e": {
+       "y": "believes-a-false-rule",
+       "m": "believes-a-false-rule"
+      }
+     },
+     {
+      "t": "A natural sign in bar 2 cancels the signature for the rest of the piece.",
+      "g": "f",
+      "e": {
+       "y": "believes-a-false-rule",
+       "m": "believes-a-false-rule"
+      },
+      "w": "w10"
+     }
+    ]
+   }
+  },
+  {
+   "id": "build-the-circle",
+   "can": "build",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "up 7 half steps",
+      "f": "C, G, D, A, E, B",
+      "w": "one sharp more each time"
+     },
+     {
+      "d": "down 7 half steps",
+      "f": "C, F, B♭, E♭, A♭, D♭",
+      "w": "one flat more each time"
+     }
+    ]
+   },
+   "materials": "paper, pencil, scissors with blunt tips or careful tearing",
+   "setup": "write the twelve notes in a row, twice: C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B",
+   "ask": "start on C and count {d}; write the note you reach; go on from there, five times | check: {f} | under each, build the major scale: whole, whole, half, whole, whole, whole, half; use each letter once | write how many signs it needs: {w} | find the reason: compare two neighbors; which single note differs? | test: a partner, or a coin on the row, picks a start; say the signature before you count it out | sing or play one short tune in two neighboring keys, or lay the two rows side by side: which gaps are the same?",
+   "watch": [
+    {
+     "see": "you count the starting note as 1",
+     "means": "then you land one short",
+     "next": "the first move is number 1, not the first note"
+    },
+    {
+     "see": "a scale has two kinds of one letter, such as A and A♯",
+     "means": "each letter is used once",
+     "next": "call the second one by its other name"
+    },
+    {
+     "see": "all counts are right but the pattern is not seen",
+     "means": "the picture may help",
+     "next": "write the notes in a circle like a clock"
+    },
+    {
+     "see": "you know the row by heart already",
+     "means": "then explain it",
+     "next": "why does going up seven change only one note?"
+    }
+   ],
+   "safety": "scissors stay on the table while you use them; sing, do not shout; nothing loud close to an ear; music at a volume you can talk over; headphones low, or none"
+  }
+ ],
+ "left_out": {
+  "harmonic and melodic minor": "later page",
+  "which note breaks a major scale": "whole steps and half steps covers it",
+  "keys with 6 or 7 signs": "the way is the same; one line in the lesson"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Key_signature",
+  "https://en.wikipedia.org/wiki/Slendro",
+  "https://en.wikipedia.org/wiki/Arabic_maqam",
+  "https://en.wikipedia.org/wiki/Musical_notation"
+ ],
+ "lines": {
+  "sig.i1": "which key is it?",
+  "sig.i1.why": "2 sharps: D major or B minor; home is D",
+  "sig.i2": "which key is it?",
+  "sig.i2.why": "2 flats: B♭ major or G minor; home is G",
+  "sig.i3": "which key is it?",
+  "sig.i3.why": "3 sharps: A major or F♯ minor; home is A",
+  "sig.i4": "which key is it?",
+  "sig.i4.why": "1 flat: F major or D minor; home is F",
+  "sig.i5": "which key is it?",
+  "sig.i5.why": "4 sharps: E major or C♯ minor; home is C♯",
+  "sig.i6": "which key is it?",
+  "sig.i6.why": "3 flats: E♭ major or C minor; home is E♭",
+  "sig.i7": "which key is it?",
+  "sig.i7.why": "1 sharp: G major or E minor; home is G",
+  "sig.i8": "which key is it?",
+  "sig.i8.why": "4 flats: A♭ major or F minor; home is F",
+  "sig.i9": "which key is it?",
+  "sig.i9.why": "5 sharps: B major or G♯ minor; home is B",
+  "sig.i10": "which signature does it need?",
+  "sig.i10.why": "the scale: A B C♯ D E F♯ G♯",
+  "sig.i11": "which signature does it need?",
+  "sig.i11.why": "the scale: B♭ C D E♭ F G A",
+  "sig.i12": "which signature does it need?",
+  "sig.i12.why": "the scale: B C♯ D E F♯ G A",
+  "sig.i13": "which signature does it need?",
+  "sig.i13.why": "the scale: A♭ B♭ C D♭ E♭ F G",
+  "sig.i14": "which signature does it need?",
+  "sig.i14.why": "the scale: E F♯ G A B C D",
+  "sig.i15": "which signature does it need?",
+  "sig.i15.why": "the scale: C D E♭ F G A♭ B♭",
+  "sig.i16": "which signature does it need?",
+  "sig.i16.why": "the scale: E F♯ G♯ A B C♯ D♯",
+  "sig.i17": "which signature does it need?",
+  "sig.i17.why": "the scale: D E F G A B♭ C",
+  "sig.i18": "which signature does it need?",
+  "sig.i18.why": "the scale: B C♯ D♯ E F♯ G♯ A♯",
+  "sig.i19": "which one is it?",
+  "sig.i19.why": "the order is F♯ C♯ G♯ D♯ A♯ ...",
+  "sig.i20": "which sign stands last in the row?",
+  "sig.i20.why": "the order is F♯ C♯ G♯ D♯ A♯ ...",
+  "sig.i21": "which sign stands last in the row?",
+  "sig.i21.why": "the order is F♯ C♯ G♯ D♯ A♯ ...",
+  "sig.i22": "which sign stands last in the row?",
+  "sig.i22.why": "the order is F♯ C♯ G♯ D♯ A♯ ...",
+  "sig.i23": "which one is it?",
+  "sig.i23.why": "the order is B♭ E♭ A♭ D♭ G♭ ...",
+  "sig.i24": "which sign stands last in the row?",
+  "sig.i24.why": "the order is B♭ E♭ A♭ D♭ G♭ ...",
+  "sig.i25": "which sign stands last in the row?",
+  "sig.i25.why": "the order is B♭ E♭ A♭ D♭ G♭ ...",
+  "sig.i26": "which sign stands last in the row?",
+  "sig.i26.why": "the order is B♭ E♭ A♭ D♭ G♭ ...",
+  "sig.i27": "how does the signature change?",
+  "sig.i27.why": "C major: no sharps or flats; G major: 1 sharp",
+  "sig.i28": "how does the signature change?",
+  "sig.i28.why": "G major: 1 sharp; D major: 2 sharps",
+  "sig.i29": "how does the signature change?",
+  "sig.i29.why": "D major: 2 sharps; A major: 3 sharps",
+  "sig.i30": "how does the signature change?",
+  "sig.i30.why": "F major: 1 flat; C major: no sharps or flats",
+  "sig.i31": "how does the signature change?",
+  "sig.i31.why": "B♭ major: 2 flats; F major: 1 flat",
+  "sig.i32": "how does the signature change?",
+  "sig.i32.why": "E♭ major: 3 flats; B♭ major: 2 flats",
+  "key.i1": "which key fits?",
+  "key.i1.why": "1 sharp: G major or E minor; the home note G decides",
+  "key.i2": "which key fits?",
+  "key.i2.why": "1 sharp: G major or E minor; the home note E decides",
+  "key.i3": "which key fits?",
+  "key.i3.why": "2 sharps: D major or B minor; the home note D decides",
+  "key.i4": "which key fits?",
+  "key.i4.why": "2 sharps: D major or B minor; the home note B decides",
+  "key.i5": "which key fits?",
+  "key.i5.why": "3 sharps: A major or F♯ minor; the home note A decides",
+  "key.i6": "which key fits?",
+  "key.i6.why": "3 sharps: A major or F♯ minor; the home note F♯ decides",
+  "key.i7": "which key fits?",
+  "key.i7.why": "4 sharps: E major or C♯ minor; the home note E decides",
+  "key.i8": "which key fits?",
+  "key.i8.why": "4 sharps: E major or C♯ minor; the home note C♯ decides",
+  "key.i9": "which key fits?",
+  "key.i9.why": "1 flat: F major or D minor; the home note F decides",
+  "key.i10": "which key fits?",
+  "key.i10.why": "1 flat: F major or D minor; the home note D decides",
+  "key.i11": "which key fits?",
+  "key.i11.why": "2 flats: B♭ major or G minor; the home note B♭ decides",
+  "key.i12": "which key fits?",
+  "key.i12.why": "2 flats: B♭ major or G minor; the home note G decides",
+  "key.i13": "which key fits?",
+  "key.i13.why": "3 flats: E♭ major or C minor; the home note E♭ decides",
+  "key.i14": "which key fits?",
+  "key.i14.why": "3 flats: E♭ major or C minor; the home note C decides",
+  "key.i15": "which key fits?",
+  "key.i15.why": "4 flats: A♭ major or F minor; the home note A♭ decides",
+  "key.i16": "which key fits?",
+  "key.i16.why": "4 flats: A♭ major or F minor; the home note F decides",
+  "key.i17": "which key fits?",
+  "key.i17.why": "5 sharps: B major or G♯ minor; the home note B decides",
+  "key.i18": "which key fits?",
+  "key.i18.why": "5 sharps: B major or G♯ minor; the home note G♯ decides",
+  "key.i19": "which key fits?",
+  "key.i19.why": "no sharps or flats: C major or A minor; the home note C decides",
+  "key.i20": "which key fits?",
+  "key.i20.why": "no sharps or flats: C major or A minor; the home note A decides",
+  "key.i21": "which key fits?",
+  "key.i21.why": "5 flats: D♭ major or B♭ minor; the home note D♭ decides",
+  "key.i22": "which key fits?",
+  "key.i22.why": "5 flats: D♭ major or B♭ minor; the home note B♭ decides",
+  "key.i23": "what is right?",
+  "key.i23.why": "the signature holds for every F",
+  "key.i24": "what is right?",
+  "key.i24.why": "the signature holds in every octave",
+  "key.i25": "what is right?",
+  "key.i25.why": "an accidental ends with its bar, and the signature is back",
+  "key.i26": "what is right?",
+  "key.i26.why": "the signature only saves writing; the notes are the same",
+  "key.i27": "what is right?",
+  "key.i27.why": "one flat is F major or D minor; one sharp is G major or E minor",
+  "key.i28": "what is right?",
+  "key.i28.why": "the order is F C G D",
+  "key.i29": "what is right?",
+  "key.i29.why": "a third flat leads away from C: B♭ has two, E♭ three, F only one",
+  "key.i30": "what is right?",
+  "key.i30.why": "one signature, two possible homes",
+  "tell": "you see only the key signature: what about this statement?",
+  "tell.y": "it follows from the signs and holds for every piece that has them",
+  "tell.m": "two pieces with one signature can differ in this",
+  "tell.f": "a counterexample exists",
+  "tell.w1": "the order of flats never changes in this system",
+  "tell.w2": "it could be E minor, or something else",
+  "tell.w3": "sharps or flats do not set the mood",
+  "tell.w4": "a piece may move to another key for some bars without a new signature",
+  "tell.w5": "the signs hold in every octave",
+  "tell.w6": "F major has one flat, E minor one sharp",
+  "tell.w7": "the five steps of a slendro on Java, or the maqams with quarter tones, do not",
+  "tell.w8": "accidentals can bring in any note",
+  "tell.w9": "a tune moved from one to the other keeps its pattern; listeners who hear a color do not agree on it",
+  "tell.w10": "it holds to the end of the bar"
+ }
+}

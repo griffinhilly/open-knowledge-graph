@@ -1,0 +1,277 @@
+{
+ "title": "Using a bank account",
+ "intro": "You are learning what an account is for. You also learn what is really left in it, and what nobody else may know.",
+ "errors": {
+  "whichplacefori-as-c": {
+   "means": "You may have thought of the size, not of the use.",
+   "next": "Will it leave again this month?"
+  },
+  "whichplacefori-as-s": {
+   "means": "You may put everything in one place.",
+   "next": "When is it needed?"
+  },
+  "whichplacefori-as-k": {
+   "means": "You may have treated ordinary money as a secret.",
+   "next": "Could a stranger get into the account with this?"
+  },
+  "trusts-the-screen": {
+   "means": "You may have taken the number on the screen as final.",
+   "next": "What is still on its way?"
+  },
+  "adds-the-payments": {
+   "means": "You may have added money that leaves.",
+   "next": "Which way does this money go?"
+  },
+  "fee-forgotten": {
+   "means": "You may have charged the free months too.",
+   "next": "In which months is it free?"
+  },
+  "free-months-only": {
+   "means": "You may have counted the free months instead of the others.",
+   "next": "Which months cost money?"
+  },
+  "gives-the-rest": {
+   "means": "You may have given the part over the limit.",
+   "next": "Which part is covered?"
+  },
+  "digit-lost": {
+   "means": "You may have lost a zero.",
+   "next": "Read the number in groups of three."
+  },
+  "gives-the-payments": {
+   "means": "You may have added up the payments and stopped there.",
+   "next": "Take them off the balance."
+  },
+  "one-month": {
+   "means": "You may have stopped after one month.",
+   "next": "How many months are there?"
+  },
+  "all-covered": {
+   "means": "You may think that insured means all of it.",
+   "next": "What is the most for one bank?"
+  },
+  "counts-twice": {
+   "means": "You may have thought of two banks or two people.",
+   "next": "How many banks, how many owners?"
+  },
+  "forgets-one": {
+   "means": "You may have missed one payment.",
+   "next": "Tick each payment as you take it off."
+  },
+  "one-off": {
+   "means": "You may be off by one month.",
+   "next": "Count the months that cost."
+  },
+  "gives-the-limit": {
+   "means": "You may have given the limit itself.",
+   "next": "What does the question ask for?"
+  },
+  "gives-it-away": {
+   "means": "You may trust a caller because the call sounds official.",
+   "next": "Does a bank ever ask for it?"
+  },
+  "debit-is-credit": {
+   "means": "You may mix up debit and credit.",
+   "next": "Whose money pays at once?"
+  },
+  "screen-is-truth": {
+   "means": "You may think that the screen knows everything.",
+   "next": "What have you signed that has not arrived?"
+  },
+  "cash-is-safest": {
+   "means": "You may think that cash at home is safest, or that a bank never is.",
+   "next": "What happens in a fire, and what if a bank fails?"
+  },
+  "covers-everything": {
+   "means": "You may think that the insurance covers every kind of loss.",
+   "next": "What exactly is insured?"
+  },
+  "blames-the-person": {
+   "means": "You may see carelessness where there is another cause.",
+   "next": "What could have caused it, and what helps next time?"
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again. What follows from it?"
+  }
+ },
+ "tasks": {
+  "which-place-for-it": {
+   "title": "Where does it go?",
+   "about": "This checks that you can tell what belongs in checking, in savings or with you alone."
+  },
+  "what-is-really-there": {
+   "title": "What is really there?",
+   "about": "This checks that you can work out what is left, what fees add up to and what is insured."
+  },
+  "what-would-you-do-first": {
+   "title": "The careful step",
+   "about": "This checks that you can find the careful step or the slip with an account."
+  },
+  "keep-the-register": {
+   "title": "Keep the register",
+   "materials": "Paper and pencil.",
+   "setup": "An invented account:\n{p}",
+   "say": "1. Draw four columns: date, what, in or out, what is left.\n2. Enter each payment on the day it is decided, and money coming in only when it is there.\n3. Write what is left after each line.\n4. Now the app says:\n{e}\n5. Why do the two numbers differ?\n6. Write the lowest point of the week, and what could lift it.\n7. Write three things this person tells nobody, not even “the bank”.",
+   "watch": [
+    {
+     "see": "If your number and the app differ:",
+     "means": "That is the point of the game.",
+     "next": "Look for what is still on its way."
+    },
+    {
+     "see": "If you got below zero:",
+     "means": "It shows on paper, where it costs nothing.",
+     "next": "Move one date, or keep a small rest."
+    },
+    {
+     "see": "If the fee is not in your list:",
+     "means": "The bank takes it on that day without asking.",
+     "next": "Look for the line at the end of the month."
+    },
+    {
+     "see": "If you wrote a real card or account number:",
+     "means": "It should not lie around.",
+     "next": "Tear it up and make one up."
+    }
+   ],
+   "safety": "Invented people and amounts only. Nobody has to say anything about money at home. Nobody opens an account for this, and no real account number, identity number, PIN or password is written down.",
+   "values": {
+    "starts with 90; bus 12 on Monday; a check of 40 on Tuesday; tips 25 on Friday": "Starts with 90.\nBus 12 on Monday.\nA check of 40 on Tuesday.\nTips 25 on Friday.",
+    "on Wednesday: 78": "On Wednesday: 78.",
+    "starts with 140; phone 35 on the 1st; groceries 48 on the 2nd; pay 200 on the 5th": "Starts with 140.\nPhone 35 on the 1st.\nGroceries 48 on the 2nd.\nPay 200 on the 5th.",
+    "on the 3rd: 105": "On the 3rd: 105.",
+    "starts with 60; a gift check of 20, handed in at the bank today; a fee of 5 at the end of the month; babysitting 30, not yet paid": "Starts with 60.\nA gift check of 20, handed in at the bank today.\nA fee of 5 at the end of the month.\nBabysitting 30, not yet paid.",
+    "starts with 210; rent share 150 on the 1st; a refund of 18 is promised; lunch 9": "Starts with 210.\nRent share 150 on the 1st.\nA refund of 18 is promised.\nLunch 9.",
+    "on the 2nd: 201": "On the 2nd: 201.",
+    "at the end of the month: 55": "At the end of the month: 55."
+   }
+  }
+ },
+ "lines": {
+  "whichplacefori": "Where does this belong for an invented person? Tap one. Then tap the check mark.",
+  "whichplacefori.c": "It comes and goes often.",
+  "whichplacefori.s": "It waits, and nobody needs it this week.",
+  "whichplacefori.k": "Whoever has it can get at the money. A bank does not ask for it.",
+  "whatisreallyth.i1": "How much can Mina really spend? Tap one. Then tap the check mark.",
+  "whatisreallyth.i1.why": "191 less 49 is 142.\n142 less 33 is 109.",
+  "whatisreallyth.i2": "What did the year cost? Tap one. Then tap the check mark.",
+  "whatisreallyth.i2.why": "12 less 2 is 10.\n10 times 10 is 100.",
+  "whatisreallyth.i3": "How much of it is covered? Tap one. Then tap the check mark.",
+  "whatisreallyth.i3.why": "One person at one bank has at most 250,000 covered.\n60,000 are over it.",
+  "whatisreallyth.i4": "What is left after that? Tap one. Then tap the check mark.",
+  "whatisreallyth.i4.why": "197 less 22 is 175.\n175 less 61 is 114.",
+  "whatisreallyth.i5": "How much is paid by December? Tap one. Then tap the check mark.",
+  "whatisreallyth.i5.why": "12 less 3 is 9.\n9 times 8 is 72.",
+  "whatisreallyth.i6": "What part is not covered by the insurance? Tap one. Then tap the check mark.",
+  "whatisreallyth.i6.why": "305,000 less 250,000 is 55,000.",
+  "whatisreallyth.i7": "What is truly there? Tap one. Then tap the check mark.",
+  "whatisreallyth.i7.why": "237 less 19 is 218.\n218 less 69 is 149.",
+  "whatisreallyth.i8": "What did the account of Rosa cost in that year? Tap one. Then tap the check mark.",
+  "whatisreallyth.i8.why": "12 less 2 is 10.\n10 times 6 is 60.",
+  "whatisreallyth.i9": "How much is not covered? Tap one. Then tap the check mark.",
+  "whatisreallyth.i9.why": "350,000 less 250,000 is 100,000.",
+  "whatisreallyth.i10": "How much can Zoe really spend? Tap one. Then tap the check mark.",
+  "whatisreallyth.i10.why": "248 less 89 is 159.\n159 less 33 is 126.",
+  "whatisreallyth.i11": "What did the year cost? Tap one. Then tap the check mark.",
+  "whatisreallyth.i11.why": "12 less 3 is 9.\n9 times 4 is 36.",
+  "whatisreallyth.i12": "How much of it is not covered? Tap one. Then tap the check mark.",
+  "whatisreallyth.i12.why": "375,000 less 250,000 is 125,000.",
+  "whatisreallyth.i13": "What is left after that? Tap one. Then tap the check mark.",
+  "whatisreallyth.i13.why": "231 less 74 is 157.\n157 less 9 is 148.",
+  "whatisreallyth.i14": "How much is paid by December? Tap one. Then tap the check mark.",
+  "whatisreallyth.i14.why": "12 less 8 is 4.\n4 times 4 is 16.",
+  "whatisreallyth.i15": "What part is not covered by the insurance? Tap one. Then tap the check mark.",
+  "whatisreallyth.i15.why": "310,000 less 250,000 is 60,000.",
+  "whatisreallyth.i16": "What is truly there? Tap one. Then tap the check mark.",
+  "whatisreallyth.i16.why": "81 less 48 is 33.\n33 less 14 is 19.",
+  "whatisreallyth.i17": "What did the account of Yara cost in that year? Tap one. Then tap the check mark.",
+  "whatisreallyth.i17.why": "12 less 4 is 8.\n8 times 5 is 40.",
+  "whatisreallyth.i18": "How much is covered? Tap one. Then tap the check mark.",
+  "whatisreallyth.i18.why": "One person at one bank has at most 250,000 covered.\n70,000 are over it.",
+  "whatisreallyth.i19": "How much can Zoe really spend? Tap one. Then tap the check mark.",
+  "whatisreallyth.i19.why": "178 less 55 is 123.\n123 less 14 is 109.",
+  "whatisreallyth.i20": "What did the year cost? Tap one. Then tap the check mark.",
+  "whatisreallyth.i20.why": "12 less 5 is 7.\n7 times 15 is 105.",
+  "whatisreallyth.i21": "How much of it is not covered? Tap one. Then tap the check mark.",
+  "whatisreallyth.i21.why": "380,000 less 250,000 is 130,000.",
+  "whatisreallyth.i22": "What is left after that? Tap one. Then tap the check mark.",
+  "whatisreallyth.i22.why": "108 less 67 is 41.\n41 less 17 is 24.",
+  "whatisreallyth.i23": "How much is paid by December? Tap one. Then tap the check mark.",
+  "whatisreallyth.i23.why": "12 less 8 is 4.\n4 times 15 is 60.",
+  "whatisreallyth.i24": "What part is covered by the insurance? Tap one. Then tap the check mark.",
+  "whatisreallyth.i24.why": "One person at one bank has at most 250,000 covered.\n145,000 are over it.",
+  "whatisreallyth.i25": "What is truly there? Tap one. Then tap the check mark.",
+  "whatisreallyth.i25.why": "159 less 11 is 148.\n148 less 48 is 100.",
+  "whatisreallyth.i26": "What did the account of Hana cost in that year? Tap one. Then tap the check mark.",
+  "whatisreallyth.i26.why": "12 less 5 is 7.\n7 times 15 is 105.",
+  "whatisreallyth.i27": "How much is not covered? Tap one. Then tap the check mark.",
+  "whatisreallyth.i27.why": "300,000 less 250,000 is 50,000.",
+  "whatisreallyth.i28": "How much can Ana really spend? Tap one. Then tap the check mark.",
+  "whatisreallyth.i28.why": "59 less 24 is 35.\n35 less 22 is 13.",
+  "whatisreallyth.i29": "What did the year cost? Tap one. Then tap the check mark.",
+  "whatisreallyth.i29.why": "12 less 8 is 4.\n4 times 4 is 16.",
+  "whatisreallyth.i30": "How much of it is covered? Tap one. Then tap the check mark.",
+  "whatisreallyth.i30.why": "One person at one bank has at most 250,000 covered.\n125,000 are over it.",
+  "whatisreallyth.i31": "What is left after that? Tap one. Then tap the check mark.",
+  "whatisreallyth.i31.why": "217 less 62 is 155.\n155 less 39 is 116.",
+  "whatisreallyth.i32": "How much is paid by December? Tap one. Then tap the check mark.",
+  "whatisreallyth.i32.why": "12 less 2 is 10.\n10 times 4 is 40.",
+  "whatisreallyth.i33": "What part is not covered by the insurance? Tap one. Then tap the check mark.",
+  "whatisreallyth.i33.why": "385,000 less 250,000 is 135,000.",
+  "whatisreallyth.i34": "What is truly there? Tap one. Then tap the check mark.",
+  "whatisreallyth.i34.why": "205 less 29 is 176.\n176 less 62 is 114.",
+  "whatisreallyth.i35": "What did the account of Rosa cost in that year? Tap one. Then tap the check mark.",
+  "whatisreallyth.i35.why": "12 less 7 is 5.\n5 times 5 is 25.",
+  "whatisreallyth.i36": "How much is covered? Tap one. Then tap the check mark.",
+  "whatisreallyth.i36.why": "One person at one bank has at most 250,000 covered.\n25,000 are over it.",
+  "whatwouldyoudo.i1": "What is the careful step? Tap one. Then tap the check mark.",
+  "whatwouldyoudo.i1.why": "No bank asks for it. The caller wants to get in.",
+  "whatwouldyoudo.i2": "What did he overlook? Tap one. Then tap the check mark.",
+  "whatwouldyoudo.i2.why": "60 less 45 is 15.",
+  "whatwouldyoudo.i3": "What was mixed up? Tap one. Then tap the check mark.",
+  "whatwouldyoudo.i3.why": "A debit card takes the money from your own account, mostly at once.",
+  "whatwouldyoudo.i4": "When should she tell the bank? Tap one. Then tap the check mark.",
+  "whatwouldyoudo.i4.why": "If she tells the bank within two business days after she notices, she risks at most 50 dollars. It grows after that.",
+  "whatwouldyoudo.i5": "What happens? Tap one. Then tap the check mark.",
+  "whatwouldyoudo.i5.why": "Deposits up to 250,000 dollars are covered in the US.",
+  "whatwouldyoudo.i6": "What does the sign not cover? Tap one. Then tap the check mark.",
+  "whatwouldyoudo.i6.why": "The insurance is for deposits, not for things that go up and down.",
+  "whatwouldyoudo.i7": "What is the other danger? Tap one. Then tap the check mark.",
+  "whatwouldyoudo.i7.why": "The drawer has no insurance for all of it.",
+  "whatwouldyoudo.i8": "What helps for next time? Tap one. Then tap the check mark.",
+  "whatwouldyoudo.i8.why": "It happens to many. Dates and pay do not always fit.",
+  "whatwouldyoudo.i9": "What happens at the machine if too little is there? Tap one. Then tap the check mark.",
+  "whatwouldyoudo.i9.why": "In the US the bank needs a yes for this kind of fee.",
+  "whatwouldyoudo.i10": "What is missing? Tap one. Then tap the check mark.",
+  "whatwouldyoudo.i10.why": "Fees, papers, long ways or bad experience can be the reason.",
+  "whatwouldyoudo.i11": "What is this likely to be? Tap one. Then tap the check mark.",
+  "whatwouldyoudo.i11.why": "This is called being a money mule, and it can be a crime. Say no and tell an adult.",
+  "whatwouldyoudo.i12": "What does a year bring? Tap one. Then tap the check mark.",
+  "whatwouldyoudo.i12.why": "1% of 200 is 2. The main use of savings is that the money is there.",
+  "whatwouldyoudo.i13": "What does this save her? Tap one. Then tap the check mark.",
+  "whatwouldyoudo.i13.why": "The money comes straight into the account.",
+  "whatwouldyoudo.i14": "What would have shown it sooner? Tap one. Then tap the check mark.",
+  "whatwouldyoudo.i14.why": "Small sums are often a test by thieves.",
+  "whatwouldyoudo.i15": "What is the weak place? Tap one. Then tap the check mark.",
+  "whatwouldyoudo.i15.why": "The PIN is what keeps a finder out.",
+  "whatwouldyoudo.i16": "Which one is better? Tap one. Then tap the check mark.",
+  "whatwouldyoudo.i16.why": "A person who brings in cash each week may want the bank nearby.",
+  "whatwouldyoudo.i17": "What can happen to the 80 dollars in it? Tap one. Then tap the check mark.",
+  "whatwouldyoudo.i17.why": "Look for the words “FDIC insured” and what they refer to.",
+  "whatwouldyoudo.i18": "Was she allowed to, as far as the bank goes? Tap one. Then tap the check mark.",
+  "whatwouldyoudo.i18.why": "That is why a joint account needs trust.",
+  "whatwouldyoudo.i19": "What is usual? Tap one. Then tap the check mark.",
+  "whatwouldyoudo.i19.why": "Most banks ask for an adult until 18.",
+  "whatwouldyoudo.i20": "What happened? Tap one. Then tap the check mark.",
+  "whatwouldyoudo.i20.why": "Pending means that the amount is not final yet.",
+  "whatwouldyoudo.i21": "What is the danger? Tap one. Then tap the check mark.",
+  "whatwouldyoudo.i21.why": "A false check can take weeks to come back.",
+  "whatwouldyoudo.i22": "What does this do? Tap one. Then tap the check mark.",
+  "whatwouldyoudo.i22.why": "It works only if enough stays for the bills.",
+  "whatwouldyoudo.i23": "What is it good for? Tap one. Then tap the check mark.",
+  "whatwouldyoudo.i23.why": "Mistakes that are told early are easier to put right.",
+  "whatwouldyoudo.i24": "What does it do in truth? Tap one. Then tap the check mark.",
+  "whatwouldyoudo.i24.why": "That is why it can pay interest, and why the insurance matters."
+ }
+}

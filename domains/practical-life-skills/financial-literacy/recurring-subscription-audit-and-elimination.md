@@ -19,59 +19,102 @@ status: validated
 # Recurring Subscription Audit and Elimination
 
 ## Core Idea
-Regular audits of subscriptions and recurring services (streaming, apps, memberships) can reveal money being spent on unused or low-value services, often representing 10-20% of discretionary budgets that can be quickly eliminated without lifestyle impact.
+A subscription goes on by itself until somebody ends it. That is handy for what you use, and easy to forget for what you do not. An audit is a list: what, how much, when used last and when it renews. The list gives the facts. What is worth its price is for you to say.
 
 ## How It's Best Learned
-Pull bank and credit card statements for the last 3 months and highlight recurring charges. For each one, assess whether you've used it and whether the value justifies the cost. Cancel the bottom 20% by value and note how you feel after 2-4 weeks.
+1. Invent a person with six plans, one of them yearly and one a free trial.
+2. Make a table: price, times used, next date.
+3. Work out the price of one use.
+4. Turn the yearly price into a price for a month.
+5. Mark the day on which the trial becomes a plan.
+6. Write for each: keep, change or end, and the person's reason.
+7. Write the steps to end one of them, with a proof.
+
+If you are stuck, ask: “What happens if nobody does anything?”
+
+Do not end or start a real plan for this. Plans at home belong to the grown-ups.
 
 ## Common Misconceptions
-Small subscriptions don't matter—$5/month × 12 × 10 subscriptions = $600/year. You need to keep all subscriptions to maintain access when you can resubscribe later. Canceling feels like losing something when the service wasn't providing value.
+- “Deleting the app ends the plan.” It does not.
+- “A free trial is a gift.” On a certain day it often becomes a plan.
+- “Small amounts do not count.” They come again and again.
+- “I must keep it because I have paid so long.” That money is gone either way.
+- “What is seldom used must go.” One use can be worth it, and that is yours to say.
 
 ## Questions
 
 ```yaml
-- question: "A person subscribed to a streaming service 18 months ago but stopped watching after the first month. They're still being charged $12.99/month and never consciously decided to continue. What best explains why this charge has persisted?"
+- question: "Ravi deletes an app that costs 5 dollars a month. What happens to the payment?"
   type: multiple-choice
   options:
-    - "They forgot to cancel but the service is still providing latent value they haven't recognized"
-    - "Automatic billing removes the need to re-decide, so the original choice continues until actively reversed"
-    - "The service has been sending renewal reminders they have been implicitly approving"
-    - "Subscription services legally require minimum commitment periods before cancellation is allowed"
+    - "It stops on the very same day."
+    - "It goes on until he ends the plan."
+    - "It is paid back to him in full."
+    - "It falls to half the next month."
   answer: 1
-  explanation: "This is the core mechanism of subscription creep: unlike a one-time purchase, recurring billing is automatic. The decision to keep paying is never re-made — the charge just keeps hitting the account. There is no friction that forces re-evaluation, so a subscription chosen months or years ago continues indefinitely based purely on inertia. An audit forces that re-decision to actually happen."
+  explanation: "The app and the plan are two things. The company has not been told."
 
-- question: "You discover a $7.99/month music app subscription you've had for 3 years but barely use. What framing best helps you evaluate whether to keep it?"
+- question: "Skating costs 24 dollars a month. Bea went 6 times. What did one visit cost?"
   type: multiple-choice
   options:
-    - "$7.99/month — a negligible amount, probably worth keeping for occasional use"
-    - "$95.88/year — whether this app is providing nearly $100 of annual value"
-    - "$0.27/day — affordable on a daily basis and therefore likely worth keeping"
-    - "$287.64 total spent — the sunk cost that makes canceling feel wasteful"
+    - "24 dollars"
+    - "4 dollars"
+    - "144 dollars"
+    - "2 dollars"
   answer: 1
-  explanation: "Annualizing the cost is the key mental shift. $7.99/month feels trivial, but $95.88/year reframes the question to: 'Am I getting $100 of value from this?' Most low-use subscriptions fail this test immediately. Note that option D is a sunk cost fallacy — what you've already spent is irrelevant to whether you should continue paying. Option A uses the monthly framing that systematically underweights recurring costs."
+  explanation: "24 shared by 6 is 4. 144 multiplies, 2 shares by 12."
 
-- question: "Ten $10/month subscriptions represent $1,200 per year — making them collectively significant even though each individual charge feels negligible."
+- question: "A plan for 3 dollars a month costs 36 dollars in a year."
   type: true-false
   answer: true
-  explanation: "This is exactly why subscription audits are valuable. The monthly framing that each service presents makes individual charges feel inconsequential, but the annual sum of many small subscriptions is substantial real money. $1,200/year is a meaningful discretionary expenditure that most people would not deliberately choose to spend — but they effectively do, through accumulated subscription creep."
+  explanation: "3 times 12 is 36."
 
-- question: "You should only cancel a streaming subscription if you're certain you won't want it again, because canceling means losing access permanently."
+- question: "Whoever uses something only once a year should always end it."
   type: true-false
   answer: false
-  explanation: "This is the cancellation fear misconception that keeps low-value subscriptions alive. Most services allow instant resubscription, often at the same price or with a promotional discount. The cost of canceling and later resubscribing is typically zero — you haven't 'lost' anything except the monthly charges you saved. The only real cost is a few minutes of resubscription effort. Recognizing this makes the inertia that keeps unused subscriptions running much easier to overcome."
+  explanation: "One use can be worth the price. The person decides."
 
-- question: "Why does framing a subscription cost in annual terms rather than monthly terms change the decision-making calculus?"
+- question: "You are offered a free week that then costs 8 dollars a month. What do you find out before you start?"
   type: short-answer
-  answer: "Monthly framing makes each charge feel negligible in isolation, which is how subscription services present their prices. Annual framing reveals the true weight of the commitment — $9.99/month becomes a $120/year spending decision. This reframing forces a comparison between the actual annual value received versus the actual annual cost paid, making it far easier to identify services where the value-to-cost ratio is poor. The monthly number is designed to minimize friction; the annual number reflects reality."
-  explanation: "Subscription services price monthly precisely because it feels smaller. The audit process weaponizes annual framing to override that psychological effect. Once you're comparing '$120/year' against 'how often did I actually use this,' the answer becomes obvious for most low-use services — whereas '$9.99/month' slips under the mental threshold that triggers evaluation."
+  answer: "The day it becomes a paid plan, and how to end it before then."
+  explanation: "Without that day it goes on by itself. Under 18, ask the grown-up whose card it is."
 ```
 
 ## Explainer
 
-Your expense tracking work gave you the ability to see where money goes. Subscription auditing is where you use that visibility to act. Subscriptions are uniquely worth examining because of a phenomenon called **subscription creep**: charges that were deliberately chosen at one point in time continue indefinitely, often long after the value disappeared. Unlike a one-time purchase, a subscription keeps drafting from your account whether or not you use the service — the billing is automatic, so the decision to keep paying is never re-made. Over years, this creates a portfolio of recurring charges that reflects your past preferences and forgotten free trials more than your current ones.
+Theo is twenty. Each month a little more money is gone than he thinks. It is nothing large. So he makes a list of everything that comes again.
 
-The audit process is straightforward but requires deliberately pulling all recurring charges into one view. Go through your bank and credit card statements for the past three months and flag every charge that repeats — streaming services, software subscriptions, news sites, gym memberships, app subscriptions, cloud storage, meal kit services. Many people find 10–20 subscriptions they weren't consciously tracking. For each one, ask two questions: "Have I actively used this in the past month?" and "If this renewed tomorrow and I saw the charge, would I care?" The second question cuts through the "I might use it someday" rationalization.
+Films 11 dollars, music 9, gym 25, photo storage 2, and a drawing app for 60 dollars a year.
 
-The **annual cost framing** is the most useful mental shift for small subscriptions. A $9.99/month service feels negligible — barely the cost of a coffee. But $9.99 × 12 = $119.88/year, which is real money. Ten such subscriptions is nearly $1,200 annually. Visualizing subscriptions as annual expenditures reveals their true weight and makes the comparison to what you actually get from them more honest.
+First, he turns the yearly price into a price for a month.
 
-The fear of cancellation is usually overblown. Most subscription services let you resubscribe instantly, often at the same price or during a promotional reactivation offer. The cost of canceling and resubscribing for a streaming service you use seasonally (say, for a specific show) is typically zero — you haven't "lost" anything. The only real cost of canceling is the minor effort of resubscribing if you change your mind. When you recognize that access is usually only a few clicks away, the friction of canceling becomes easier to act on, and the inertia that keeps low-value subscriptions alive becomes much easier to overcome.
+60 shared by 12 is 5.
+
+So the drawing app is 5 a month. Now he adds them up.
+
+11 plus 9 is 20.
+20 plus 25 is 45.
+45 plus 2 is 47.
+47 plus 5 is 52.
+
+That is 52 dollars a month.
+
+Now he looks at the use. He saw one film, so that film cost 11 dollars. He went to the gym 5 times.
+
+25 shared by 5 is 5.
+
+That is 5 dollars a visit. He has not opened the drawing app once since March.
+
+Why did he not notice? These plans are subscriptions: they go on by themselves. Nobody asks him again. To do nothing means to pay.
+
+It began with a free trial, a time to try it without paying: free for 7 days. On day eight it became a plan. Now he writes that day into his calendar before he starts one.
+
+What to do? The list does not tell him. He decides. He ends the drawing app and keeps the gym. He keeps the films, too, since he watches with his sister. That one evening is worth 11 dollars to him.
+
+Deleting the app is not enough. He ends the plan on the company's page and keeps the message that says so. If money is taken all the same, that message is his proof.
+
+Before he ends something, he reads one more line: does it cost more to come back?
+
+He looks again in half a year, at a whole year of payments, so that the yearly ones show, too.
+
+Whoever is under 18 talks with the grown-up whose card it is.

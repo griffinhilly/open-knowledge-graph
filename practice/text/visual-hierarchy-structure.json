@@ -1,0 +1,148 @@
+{
+ "title": "The structure behind a page",
+ "intro": "You are learning to find out how information hangs together before you make things large or small. Some things are equals, some are parts and some come in an order.",
+ "errors": {
+  "part-as-equal": {
+   "means": "Words of one topic belong together, but it is easy to mistake how.",
+   "next": "Say “X is a part or a kind of Y” and ask whether it is true."
+  },
+  "sees-order-where-none": {
+   "means": "A list does not tell you whether its order matters.",
+   "next": "Swap two entries and see whether it still works."
+  },
+  "reads-the-list-flat": {
+   "means": "The line just above can look like the one it belongs to.",
+   "next": "Go up until you meet a smaller number."
+  },
+  "large-means-important": {
+   "means": "Big things are seen first, so they can seem to matter most.",
+   "next": "Ask what it is large for."
+  },
+  "all-at-once": {
+   "means": "You may worry that something will be missed.",
+   "next": "Ask what the reader needs for the next step."
+  }
+ },
+ "tasks": {
+  "part-of-what": {
+   "title": "Part of what?",
+   "about": "This checks that you can follow levels and judge claims about structure."
+  },
+  "equals-parts-or-order": {
+   "title": "Equals, parts or order?",
+   "about": "This checks that you can tell how a set of things hangs together."
+  },
+  "slips-into-a-tree": {
+   "title": "Slips into a tree",
+   "materials": "paper cut into slips, pencil",
+   "setup": "Write one slip for each word: {t}.",
+   "say": "Lay all the slips on the table. Which are parts or kinds of another one? Put them below it. If a heading is missing, write a new slip. Number the groups that have a fixed order.\nChoose one look for each level, with equal rank looking equal. Draw the page as empty boxes with only the headings written in. Read them aloud. Would a stranger know where to find each thing? Or try yourself tomorrow.",
+   "watch": [
+    {
+     "see": "If one group has a single slip:",
+     "means": "A group of one is hardly a group.",
+     "next": "Move it up one level or find its companions."
+    },
+    {
+     "see": "If a slip fits in two places:",
+     "means": "That happens with real things.",
+     "next": "Put it where most people would look, and give a hint in the other place."
+    },
+    {
+     "see": "If your favorite picture became the largest box:",
+     "means": "Liking is not rank.",
+     "next": "Ask what the visitor came for."
+    }
+   ]
+  },
+  "headings-only": {
+   "title": "Headings only",
+   "materials": "the page, paper, pencil",
+   "setup": "Choose {x}.",
+   "say": "Copy only the titles, headings and bold words, with their levels: 1, 2 or 3. Look for a jump, such as 1 straight to 3. Write three questions that the page should answer.\nCan you say from your list alone where each answer stands? Mark yes or no. Now read the page and check. Change two headings so that your list would have been enough.",
+   "watch": [
+    {
+     "see": "If bold words stand on your list without a level:",
+     "means": "They mark a term and not a part of the page.",
+     "next": "Write them beside the heading they belong to."
+    },
+    {
+     "see": "If the headings are jokes or puns:",
+     "means": "They are fun and tell little.",
+     "next": "Add a plain second line."
+    },
+    {
+     "see": "If you found all three answers at once:",
+     "means": "The structure works for these questions.",
+     "next": "Try three harder ones, or give the list to somebody else."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "tree.i1": "Which heading is “Clean water” directly a part of? Tap one. Then tap the check mark.",
+  "tree.i1.why": "Go up from “Clean water” to the first line with a smaller number: that is “Fish”.",
+  "tree.i2": "Which heading has the same rank as “Dogs”? Tap one. Then tap the check mark.",
+  "tree.i2.why": "Both stand on level 2 under “Pets”.",
+  "tree.i3": "In front of which line does it belong? Tap one. Then tap the check mark.",
+  "tree.i3.why": "“Walks” is the first part of “Dogs”. Without it, the page jumps from level 1 to level 3.",
+  "tree.i4": "Which heading is “Kneading” directly a part of? Tap one. Then tap the check mark.",
+  "tree.i4.why": "Go up from “Kneading” to the first line with a smaller number: that is “Dough”.",
+  "tree.i5": "Which heading has the same rank as “Oven”? Tap one. Then tap the check mark.",
+  "tree.i5.why": "Both stand on level 2 under “Baking bread”.",
+  "tree.i6": "In front of which line does it belong? Tap one. Then tap the check mark.",
+  "tree.i6.why": "“Heat” is the first part of “Oven”. Without it, it seems to belong to “Dough”.",
+  "tree.i7": "Which heading is “Opening hours” directly a part of? Tap one. Then tap the check mark.",
+  "tree.i7.why": "Go up from “Opening hours” to the first line with a smaller number: that is “Market”.",
+  "tree.i8": "Which heading has the same rank as “River”? Tap one. Then tap the check mark.",
+  "tree.i8.why": "Both stand on level 2 under “Our town”.",
+  "tree.i9": "In front of which line does it belong? Tap one. Then tap the check mark.",
+  "tree.i9.why": "“Bridges” is the first part of “River”. Without it, the page jumps from level 1 to level 3.",
+  "tree.i10": "Which heading is “Sound holes” directly a part of? Tap one. Then tap the check mark.",
+  "tree.i10.why": "Go up from “Sound holes” to the first line with a smaller number: that is “Body”.",
+  "tree.i11": "Which heading has the same rank as “Bow”? Tap one. Then tap the check mark.",
+  "tree.i11.why": "Both stand on level 2 under “The violin”.",
+  "tree.i12": "In front of which line does it belong? Tap one. Then tap the check mark.",
+  "tree.i12.why": "“Hair” is the first part of “Bow”. Without it, it seems to belong to “Body”.",
+  "tree.i13": "Which heading is “Titan” directly a part of? Tap one. Then tap the check mark.",
+  "tree.i13.why": "Go up from “Titan” to the first line with a smaller number: that is “Saturn”.",
+  "tree.i14": "Which heading has the same rank as “Mars”? Tap one. Then tap the check mark.",
+  "tree.i14.why": "Both stand on level 2 under “Planets”.",
+  "tree.i15": "In front of which line does it belong? Tap one. Then tap the check mark.",
+  "tree.i15.why": "“Red dust” is the first part of “Mars”. Without it, the page jumps from level 1 to level 3.",
+  "tree.i16": "Which heading is “Cables” directly a part of? Tap one. Then tap the check mark.",
+  "tree.i16.why": "Go up from “Cables” to the first line with a smaller number: that is “Brakes”.",
+  "tree.i17": "Which heading has the same rank as “Tires”? Tap one. Then tap the check mark.",
+  "tree.i17.why": "Both stand on level 2 under “Bicycles”.",
+  "tree.i18": "In front of which line does it belong? Tap one. Then tap the check mark.",
+  "tree.i18.why": "“Tubes” is the first part of “Tires”. Without it, it seems to belong to “Brakes”.",
+  "tree.i19": "Why is the map larger? Tap one. Then tap the check mark.",
+  "tree.i19.why": "Size can come from what a thing needs. Rank is shown by several signs together.",
+  "tree.i20": "Which change helps somebody with one question? Tap one. Then tap the check mark.",
+  "tree.i20.why": "First choose a topic, then a question. Each step is short.",
+  "tree.i21": "What is the fault? Tap one. Then tap the check mark.",
+  "tree.i21.why": "Hiding works if the sign tells what comes. “Opening hours” would do it, or better, show them at once.",
+  "tree.i22": "Which look fits? Tap one. Then tap the check mark.",
+  "tree.i22.why": "The order is fixed, so show it. Equal boxes would say: start where you like.",
+  "tree.i23": "What will confuse people? Tap one. Then tap the check mark.",
+  "tree.i23.why": "Someone who wants soccer must guess which button is right. Put it inside Sports.",
+  "tree.i24": "What do you learn? Tap one. Then tap the check mark.",
+  "tree.i24.why": "Headings should name what is in the part. Then you can jump to it.",
+  "tree.i25": "What will readers think? Tap one. Then tap the check mark.",
+  "tree.i25.why": "Equal things in unequal looks tell a story that is not true, unless there is a reason.",
+  "tree.i26": "What would you change? Tap one. Then tap the check mark.",
+  "tree.i26.why": "As long as all is well, the numbers may be equal. The alarm changes its rank when it rings.",
+  "tree.i27": "What do you check first? Tap one. Then tap the check mark.",
+  "tree.i27.why": "With each level it gets harder to know where you are. Two or three are easy to follow.",
+  "tree.i28": "Which of the two needs an order that is fixed? Tap one. Then tap the check mark.",
+  "tree.i28.why": "You may read the ingredients in any order. The steps only work one after the other.",
+  "tree.i29": "What does B claim? Tap one. Then tap the check mark.",
+  "tree.i29.why": "The level says how things hang together. Snakes are reptiles, so A is right.",
+  "tree.i30": "What does the test show? Tap one. Then tap the check mark.",
+  "tree.i30.why": "It is a quick look at light and dark. Whether the block is the right one, you must decide.",
+  "kind": "How do these things hang together? Tap one. Then tap the check mark.",
+  "kind.e": "None is a part of another, and you may swap them. Give them one look.",
+  "kind.p": "One names the whole, and the rest belong inside it. Give the whole the stronger look.",
+  "kind.o": "If you swap two of them, it goes wrong. Give them numbers or a clear direction."
+ }
+}

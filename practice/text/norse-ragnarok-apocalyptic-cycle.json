@@ -85,7 +85,7 @@
   }
  },
  "lines": {
-  "when": "To which part of Ragnarök does this belong?",
+  "when": "To which part of Ragnarök does this belong? Tap one. Then tap the check mark.",
   "when.b": "The world comes apart, but the great battle has not begun.",
   "when.f": "Gods and enemies meet, and the world burns and sinks.",
   "when.a": "The earth is green again.",
@@ -122,7 +122,7 @@
   "when.w31": "They remember what is over.",
   "when.w32": "They live on dew after the end.",
   "when.w33": "The seeress sees it near the end of the poem.",
-  "shows": "What does this passage show most clearly?",
+  "shows": "What does this passage show most clearly? Tap one. Then tap the check mark.",
   "shows.l": "It does not come back.",
   "shows.g": "A child, a trace or a new start.",
   "shows.s": "The knowledge does not stop the deed.",

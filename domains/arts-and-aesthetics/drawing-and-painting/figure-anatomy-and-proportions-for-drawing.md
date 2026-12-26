@@ -28,60 +28,96 @@ status: validated
 # Figure Anatomy and Proportions for Drawing
 
 ## Core Idea
-The human figure follows consistent proportional relationships: an adult head is roughly one-seventh of body height, elbows align with waist, hands extend to mid-thigh. Understanding skeletal structure (spine, ribcage, pelvis) and how muscles wrap around bone allows you to draw convincing poses even from imagination. Proportion is not rigid; variation makes figures individual and alive.
+You can draw a person without knowing every muscle. The head is your ruler, and a drawn adult is about seven and a half heads tall. The middle of the height lies about where the legs begin. With the weight on one leg, that hip rises and the other knee bends. These are averages, bodies differ, and none is wrong.
 
 ## How It's Best Learned
-Use anatomical references (écorché models, anatomy books) while drawing from live models. Notice proportions by measuring with pencil sightline.
+Work alone or with any partner. Use made-up people, or pictures of statues in clothes or armor.
+
+1. Cut a strip of 15 centimeters. One head is 2 centimeters, so the strip is seven and a half heads.
+2. Mark the middle, where the legs begin, and the quarter from below, where the knees are.
+3. Draw head, trunk, legs and arms as simple shapes between the marks.
+4. Hold a second strip to the arm. Do the finger tips reach the middle of the thigh?
+5. Let one leg carry the weight. Tip the hip line and bend the other knee.
+6. Lay a thread from the pit of the neck. Does it end near the carrying foot?
+
+Draw the clothes last.
+
+If you get stuck, go back to the strip and check one length only.
 
 ## Common Misconceptions
-- Anatomy must be photographic to be correct; stylized proportion is equally valid.
-- You must memorize every muscle; learning major landmarks suffices.
+- “The belly button is the middle of the body.” The middle lies lower, about where the legs begin.
+- “Every adult is seven and a half heads tall.” It is an average. Real people differ, and many statues have eight heads.
+- “Both hips are always level.” With the weight on one leg, that hip is higher.
+- “You must know all the muscles.” Lengths and tilts come first. A few big forms are enough.
+- “A figure with other proportions is wrong.” Artists change them on purpose, and people differ.
 
 ## Questions
 
 ```yaml
-- question: "An artist draws a standing figure with all the weight shifted onto the right leg. The pelvis tilts down on the left (free) side. According to the principle of contrapposto, the ribcage should:"
+- question: "A figure stands on the right leg. The left knee is bent. What do the hips do?"
   type: multiple-choice
   options:
-    - "Tilt down on the left as well, to match the pelvis and maintain symmetry"
-    - "Remain completely level, since the spine is rigid and doesn't transmit the tilt"
-    - "Tilt down on the right — the opposite direction from the pelvis — creating a compensating S-curve"
-    - "Rotate away from the viewer to show the figure is in motion"
-  answer: 2
-  explanation: "Contrapposto is the body's compensating response to weight shift: when the pelvis tilts one way along the flexible spine, the ribcage counterbalances by tilting in the opposite direction. This creates the characteristic S-curve visible in classical sculpture and figure drawing. Artists who don't understand this structure will draw figures that look stiff or impossibly balanced because the compensating relationship between pelvis and ribcage is the single biggest determinant of a pose's visual credibility."
-
-- question: "An art student asks why they need to learn muscle origins and insertions rather than just copying carefully from observation. The most accurate answer is:"
-  type: multiple-choice
-  options:
-    - "Anatomy terminology is required for communication with medical illustrators and life drawing instructors"
-    - "Knowing where a muscle attaches lets you predict what surface changes appear when it contracts, enabling accurate drawing of poses you've never directly observed"
-    - "You need to memorize all 600+ muscles to draw figures with professional accuracy"
-    - "Muscle names help you identify which areas of the figure to exaggerate for expressive effect"
+    - "They stay level."
+    - "The right hip is higher."
+    - "The left hip is higher."
+    - "Both hips move down."
   answer: 1
-  explanation: "This is the functional payoff of anatomy study: predictive power. If you understand that the biceps origin is on the shoulder and insertion is on the forearm, you can deduce that contracting it flexes the elbow and creates a visible bulge mid-upper-arm. You can then draw a flexed arm accurately from any angle, including poses you've never seen. Pure observation without structural knowledge means you can only copy what's directly in front of you; anatomy lets you generalize to any pose."
+  explanation: "The straight leg pushes its hip up. On the loose side the hip sinks, and the knee bends. Hips stay level when both legs carry the same."
 
-- question: "The proportional canon (7-8 head-lengths for the adult body) is a rigid law — deviating from it constitutes a drawing error that should be corrected."
+- question: "You bend your arm hard. Why does the upper arm bulge?"
+  type: multiple-choice
+  options:
+    - "The bone gets thicker in that place."
+    - "A muscle gets shorter and thicker."
+    - "The elbow pushes the skin up."
+    - "The arm gets longer."
+  answer: 1
+  explanation: "A muscle pulls by getting shorter. Then it is thicker in the middle. Bones keep their form and length."
+
+- question: "A drawn figure that is not seven and a half heads tall is a mistake."
   type: true-false
   answer: false
-  explanation: "The proportional canon is a scaffolding for error-checking, not a law of nature. Individual variation, age, sex, and stylistic choice all produce legitimate deviations. What the canon gives you is a baseline: if your figure's arms end at the knees rather than mid-thigh, you know something is probably wrong. But an artist deliberately elongating limbs for expressive effect, or drawing a stocky versus slender figure, is making valid choices. The topic explicitly states: 'Proportion is not rigid; variation makes figures individual and alive.'"
+  explanation: "Seven and a half is an average for adults. Children have fewer heads, many statues have eight, and people differ. The guide helps you to see a difference, not to forbid it."
 
-- question: "Understanding the structural relationship between the ribcage, pelvis, and spine is more foundational for drawing dynamic poses than memorizing every individual muscle."
+- question: "A figure stands on one leg and nobody holds it. Its foot belongs about under the body, not far out to the side."
   type: true-false
   answer: true
-  explanation: "The ribcage-pelvis-spine relationship is the 'single biggest unlock for dynamic, believable poses' according to the explainer — and it makes sense structurally. Nearly every pose can be understood as a configuration of these three volumes connected by the flexible spine. Once you can see and draw this three-mass relationship convincingly, the figure reads as alive in space. Individual muscle knowledge adds refinement on top of this foundation, but without it, even accurate muscle rendering fails to produce convincing poses."
+  explanation: "If the foot stands far out, the figure seems to tip. A thread from the pit of the neck should end near the carrying foot."
 
-- question: "What is the fundamental advantage of understanding anatomy over simply copying what you observe in a live model?"
+- question: "Your drawn adult has very short legs. You put the middle of the figure at the belly button. What went wrong?"
   type: short-answer
-  answer: "Anatomy gives you predictive power — the ability to draw convincing figures from imagination and in poses you've never directly observed. When you understand bone structure and the origin-insertion mechanics of muscles, you can deduce what the surface should look like in any configuration rather than depending on a reference being present."
-  explanation: "Pure observation is necessarily passive and dependent: you can only draw what's in front of you, and any deviation from observed reference introduces guesswork. Anatomy makes the artist active and generative: understanding *why* the body looks the way it does in a given pose means you can construct any pose from knowledge rather than waiting for a model to assume it. This is the difference between a craftsperson who can copy and an artist who can create."
+  answer: "The middle of the height lies about where the legs begin, and that is lower than the belly button. So the legs got too little room."
+  explanation: "Halve the height and let the legs begin there. Then check the knees, about a quarter of the way up."
 ```
 
 ## Explainer
 
-From your figure drawing fundamentals, you know how to capture a pose with gesture and build basic forms. Now anatomy and proportion give you the structural knowledge to make those forms convincing — to understand *why* the body looks the way it does in a given pose, not just copy what you see. Think of anatomy as the blueprint underneath the surface: once you understand the architecture of bone and muscle, you can draw the figure from any angle, in any pose, even from imagination.
+How long should the legs be? You need a ruler that is always in the picture, and the head is a good one.
 
-The **proportional canon** provides your first scaffolding. The most commonly used system divides the adult body into roughly **seven to eight head-lengths**. The chin-to-nipple distance is about one head; nipples to navel, another head; navel to the crotch, roughly one more. Arms, when relaxed at the sides, place the fingertips at mid-thigh. The span of outstretched arms approximately equals total height. These ratios are not rigid laws — they vary by individual, age, and sex — but they provide a reliable starting framework for checking your drawings. If a figure's arms end at the knees, you know something is off before you even render a single detail.
+Here is a guide for a standing adult.
 
-Beneath the surface, three bony structures dominate the figure's shape: the **ribcage**, the **pelvis**, and the **spine** that connects them. The ribcage is an egg-shaped volume, wider at the bottom; the pelvis is a butterfly-shaped basin. Nearly every pose can be understood as a relationship between these two masses — how they tilt, twist, and shift relative to each other along the flexible spine. When a figure stands with weight on one leg, the pelvis tilts down on the free side and the ribcage compensates by tilting the opposite way, creating the classic **contrapposto** S-curve. Learning to see and draw this ribcage-pelvis relationship is the single biggest unlock for dynamic, believable poses.
+- The figure is about seven and a half heads tall.
+- The legs begin at about the middle.
+- The knees are about a quarter of the way up.
+- The elbows are about at the waist.
+- The finger tips reach about mid-thigh.
+- Stretched arms are about as wide as the person is tall.
 
-Muscles layer onto this skeleton in predictable patterns. You do not need to memorize all six hundred — focus on the major groups that visibly shape the surface. The **deltoid** caps the shoulder, the **pectorals** span the chest, the **latissimus dorsi** creates the V-shape of the back, the **rectus abdominis** defines the front torso, and the **gluteals** shape the hip. On the limbs, the **biceps** and **triceps** shape the upper arm, the **quadriceps** and **hamstrings** shape the thigh. Each muscle has an origin (where it attaches closer to the spine) and an insertion (where it pulls on a more distal bone). When the muscle contracts, it pulls the insertion toward the origin, creating the bulges and surface changes you see in a flexed pose. Understanding this cause-and-effect — contraction produces visible form change — means you can predict what the surface should look like even in poses you have never directly observed.
+Children have fewer heads, because their heads are large for their height. Many old statues have eight.
+
+Here is one example from start to end, a figure 15 centimeters tall.
+
+1. One head: 15 divided by 7 1/2 is 2 centimeters.
+2. The middle is at 7.5. Here the legs begin.
+3. The knees are at about 3.75.
+4. Put the shoulders a little below the chin and the elbows at the waist.
+5. Let the finger tips reach a little below the start of the legs, at about mid-thigh.
+6. Draw the clothes last.
+
+The rib cage and the pelvis, the bony bowl of the hips, are the two big stiff parts. The spine between them bends.
+
+Put the weight on one leg. That hip rises, the other knee bends, and the shoulders often tip the other way. Artists call this contrapposto (say: kon-truh-POS-toh). It is Italian for “set against each other.” Check it with a thread from the pit of the neck down to the carrying foot.
+
+You need only a few big muscle forms. They are the shoulder’s round cap, the upper arm’s front and the calf. A muscle that pulls gets shorter and thicker.
+
+An average is not a law. Arms, legs and backs differ. Draw people who sit in a wheelchair or stand with a cane as they are. A style may also change all of this on purpose.

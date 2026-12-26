@@ -1,0 +1,910 @@
+{
+ "topic": "perspective-in-street-scenes",
+ "learner": "self",
+ "understand": {
+  "run": "level edges that go away from you run together at a point on the eye-level line; each direction has its own point; edges that slope up or down meet above or below the line",
+  "line": "the eye-level line lies at the height of your eyes; on flat ground, heads of people as tall as you touch it at any distance",
+  "size": "twice as far away means half as tall in the picture",
+  "air": "very far things look paler, less contrasty, often bluer; along a short street on a clear day you see little of it",
+  "overlap": "near things cover far things",
+  "gap": "equal gaps look smaller and smaller with distance",
+  "safe": "draw from a window, a bench well away from traffic, or a photo, with a grown-up knowing where you are; never stand in a road for the view"
+ },
+ "can": {
+  "cue": {
+   "claim": "recognize",
+   "does": "names the clue that shows depth in a street"
+  },
+  "post": {
+   "claim": "explain",
+   "does": "finds sizes, places and points of lines, and mistakes"
+  },
+  "window": {
+   "claim": "transfer",
+   "does": "checks the rules on a real view from a safe place or on a photo"
+  },
+  "street": {
+   "claim": "produce",
+   "does": "draws a street from numbers"
+  }
+ },
+ "errors": {
+  "ties-size-to-steps": {
+   "looks": "takes off the same amount for each lamp post",
+   "suggests": "equal steps, one may think",
+   "next": "halve when the distance doubles"
+  },
+  "puts-all-lines-to-one-point": {
+   "looks": "sends every line to one point",
+   "suggests": "one-point drawings came first",
+   "next": "which direction does this edge have? is it level?"
+  },
+  "puts-heads-too-high": {
+   "looks": "lets far people rise above or sink below the eye-level line",
+   "suggests": "far seems high",
+   "next": "draw the eye-level line through the heads"
+  },
+  "mixes-the-cues": {
+   "looks": "names the wrong clue for depth",
+   "suggests": "several work at once",
+   "next": "ask: line, size, air or covering?"
+  },
+  "fogs-everything": {
+   "looks": "makes the end of a short street pale",
+   "suggests": "air is taught as a rule",
+   "next": "how far is it, and how is the weather?"
+  },
+  "forgets-the-traffic": {
+   "looks": "may be thinking of the view and not of the cars",
+   "suggests": "You may be thinking of the view and not of the cars",
+   "next": "Choose a photo or a closed window. Never step into a road or kneel beside it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-clue-for-depth",
+   "can": "cue",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "clue",
+    "groups": {
+     "l": "lines run together",
+     "s": "the same thing gets smaller",
+     "a": "the air makes it paler",
+     "o": "one thing covers another"
+    },
+    "items": [
+     {
+      "t": "Both curbs aim at one spot.",
+      "g": "l",
+      "e": {
+       "s": "mixes-the-cues",
+       "a": "mixes-the-cues",
+       "o": "mixes-the-cues"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The upper and lower edge of a long wall come closer to each other.",
+      "g": "l",
+      "e": {
+       "s": "mixes-the-cues",
+       "a": "mixes-the-cues",
+       "o": "mixes-the-cues"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The tram rails look like a narrow V turned upside down.",
+      "g": "l",
+      "e": {
+       "s": "mixes-the-cues",
+       "a": "mixes-the-cues",
+       "o": "mixes-the-cues"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The rows of windows slant down to the end of the street, the curb slants up.",
+      "g": "l",
+      "e": {
+       "s": "mixes-the-cues",
+       "a": "mixes-the-cues",
+       "o": "mixes-the-cues"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The seams of the paving stones spread out like a fan toward you.",
+      "g": "l",
+      "e": {
+       "s": "mixes-the-cues",
+       "a": "mixes-the-cues",
+       "o": "mixes-the-cues"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The gutter and the edge of the roof nearly meet at the end of the row.",
+      "g": "l",
+      "e": {
+       "s": "mixes-the-cues",
+       "a": "mixes-the-cues",
+       "o": "mixes-the-cues"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The painted stripes at both sides of the bike path get closer.",
+      "g": "l",
+      "e": {
+       "s": "mixes-the-cues",
+       "a": "mixes-the-cues",
+       "o": "mixes-the-cues"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A long awning: its front edge and the shop sign below it aim at one spot.",
+      "g": "l",
+      "e": {
+       "s": "mixes-the-cues",
+       "a": "mixes-the-cues",
+       "o": "mixes-the-cues"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The last lamp post is as short as a match, the first as long as a pencil.",
+      "g": "s",
+      "e": {
+       "l": "mixes-the-cues",
+       "a": "mixes-the-cues",
+       "o": "mixes-the-cues"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "One mailbox is as large as your thumb, another like a crumb.",
+      "g": "s",
+      "e": {
+       "l": "mixes-the-cues",
+       "a": "mixes-the-cues",
+       "o": "mixes-the-cues"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A bus at the end of the street is no larger than the shoe of the woman in front.",
+      "g": "s",
+      "e": {
+       "l": "mixes-the-cues",
+       "a": "mixes-the-cues",
+       "o": "mixes-the-cues"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The doors: 6 cm, 3 cm, 2 cm.",
+      "g": "s",
+      "e": {
+       "l": "mixes-the-cues",
+       "a": "mixes-the-cues",
+       "o": "mixes-the-cues"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The boy at the crossing is drawn as tall as the hand of the man beside you.",
+      "g": "s",
+      "e": {
+       "l": "mixes-the-cues",
+       "a": "mixes-the-cues",
+       "o": "mixes-the-cues"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Of the parked bikes the first takes up half the sheet, the tenth a dot.",
+      "g": "s",
+      "e": {
+       "l": "mixes-the-cues",
+       "a": "mixes-the-cues",
+       "o": "mixes-the-cues"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The far traffic light is a pinhead.",
+      "g": "s",
+      "e": {
+       "l": "mixes-the-cues",
+       "a": "mixes-the-cues",
+       "o": "mixes-the-cues"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Bricks: you can count them at your side, and at the corner they are only dots.",
+      "g": "s",
+      "e": {
+       "l": "mixes-the-cues",
+       "a": "mixes-the-cues",
+       "o": "mixes-the-cues"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The hills behind the town are pale blue-gray.",
+      "g": "a",
+      "e": {
+       "l": "mixes-the-cues",
+       "s": "mixes-the-cues",
+       "o": "mixes-the-cues"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "In fog the third house is only a light gray shape.",
+      "g": "a",
+      "e": {
+       "l": "mixes-the-cues",
+       "s": "mixes-the-cues",
+       "o": "mixes-the-cues"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The TV tower beyond the city has hardly any contrast between sun side and dark side.",
+      "g": "a",
+      "e": {
+       "l": "mixes-the-cues",
+       "s": "mixes-the-cues",
+       "o": "mixes-the-cues"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Smoke from a distant town makes the horizon milky.",
+      "g": "a",
+      "e": {
+       "l": "mixes-the-cues",
+       "s": "mixes-the-cues",
+       "o": "mixes-the-cues"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The black roof across the wide bay looks gray.",
+      "g": "a",
+      "e": {
+       "l": "mixes-the-cues",
+       "s": "mixes-the-cues",
+       "o": "mixes-the-cues"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "On a hazy day the end of the long avenue has no deep darks any more.",
+      "g": "a",
+      "e": {
+       "l": "mixes-the-cues",
+       "s": "mixes-the-cues",
+       "o": "mixes-the-cues"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The far mountain is lighter than the near one, though both have the same woods.",
+      "g": "a",
+      "e": {
+       "l": "mixes-the-cues",
+       "s": "mixes-the-cues",
+       "o": "mixes-the-cues"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Rain hangs between you and the church, and its outline goes soft.",
+      "g": "a",
+      "e": {
+       "l": "mixes-the-cues",
+       "s": "mixes-the-cues",
+       "o": "mixes-the-cues"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A tree hides half of the shop window.",
+      "g": "o",
+      "e": {
+       "l": "mixes-the-cues",
+       "s": "mixes-the-cues",
+       "a": "mixes-the-cues"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "You see only the top of the car. A hedge is in the way.",
+      "g": "o",
+      "e": {
+       "l": "mixes-the-cues",
+       "s": "mixes-the-cues",
+       "a": "mixes-the-cues"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The kiosk cuts off a corner of the town hall.",
+      "g": "o",
+      "e": {
+       "l": "mixes-the-cues",
+       "s": "mixes-the-cues",
+       "a": "mixes-the-cues"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The legs of the people at the table cannot be seen for the flower box.",
+      "g": "o",
+      "e": {
+       "l": "mixes-the-cues",
+       "s": "mixes-the-cues",
+       "a": "mixes-the-cues"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "One chimney is drawn whole, the other only in part.",
+      "g": "o",
+      "e": {
+       "l": "mixes-the-cues",
+       "s": "mixes-the-cues",
+       "a": "mixes-the-cues"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A cyclist passes and for a moment there is no lamp post.",
+      "g": "o",
+      "e": {
+       "l": "mixes-the-cues",
+       "s": "mixes-the-cues",
+       "a": "mixes-the-cues"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "The sign of the bakery lies over the sign of the bank.",
+      "g": "o",
+      "e": {
+       "l": "mixes-the-cues",
+       "s": "mixes-the-cues",
+       "a": "mixes-the-cues"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "The arch frames the square, and its edge cuts through a statue.",
+      "g": "o",
+      "e": {
+       "l": "mixes-the-cues",
+       "s": "mixes-the-cues",
+       "a": "mixes-the-cues"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "mend-the-street",
+   "can": "post",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "street",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The street is flat, and your eyes are level with other people’s eyes. In your drawing the far heads get lower and lower.",
+      "a": "all heads up to the eye-level line",
+      "no": {
+       "all feet down to the lower edge": "puts-heads-too-high",
+       "the far people darker": "mixes-the-cues"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A small child, half as tall as you, stands far away on flat ground.",
+      "a": "below the line",
+      "no": {
+       "right on the line": "puts-heads-too-high",
+       "above the line": "puts-heads-too-high"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "You sit on a park bench, and people walk by on flat ground.",
+      "a": "above the line",
+      "no": {
+       "on the line, as always": "puts-heads-too-high",
+       "below the line": "puts-heads-too-high"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "From a window on the third floor you look down on a flat square.",
+      "a": "below the line",
+      "no": {
+       "on the line": "puts-heads-too-high",
+       "above the line": "puts-heads-too-high"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A corner house shows two fronts. One goes away to the left, one to the right.",
+      "a": "to two points on the line",
+      "no": {
+       "to one point in the middle": "puts-all-lines-to-one-point",
+       "straight down": "puts-all-lines-to-one-point"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A street ahead, and one house stands turned at an angle to it.",
+      "a": "give them points of their own",
+      "no": {
+       "send them to the end of the street": "puts-all-lines-to-one-point",
+       "draw them all level": "puts-all-lines-to-one-point"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The street climbs a hill in front of you.",
+      "a": "above the eye level",
+      "no": {
+       "on the line, like all lines": "puts-all-lines-to-one-point",
+       "below the line": "puts-all-lines-to-one-point"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The street goes downhill, away from you. Houses stand level on both sides.",
+      "a": "below the eye level",
+      "no": {
+       "above the line": "puts-all-lines-to-one-point",
+       "on the line, with the windows": "puts-all-lines-to-one-point"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A page says that the curbs meet hundreds of meters away.",
+      "a": "They meet only in the picture.",
+      "no": {
+       "They really touch far off.": "puts-all-lines-to-one-point",
+       "They meet behind you.": "puts-all-lines-to-one-point"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The end of your street is 80 meters away, the sky is clear. You made the last house pale blue.",
+      "a": "So little air hardly changes it.",
+      "no": {
+       "It should be white.": "fogs-everything",
+       "Air makes near things pale.": "fogs-everything"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Thick fog. All your houses, near and far, have the same strong black.",
+      "a": "paler far houses",
+      "no": {
+       "shorter houses": "mixes-the-cues",
+       "more lines on each": "mixes-the-cues"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Lamp posts stand 10 meters apart. In your drawing the gaps between them are all equal.",
+      "a": "Far gaps must be smaller.",
+      "no": {
+       "Far gaps must be larger.": "ties-size-to-steps",
+       "Nothing, equal is equal.": "ties-size-to-steps"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A drawn car at the end of the street reaches up to the first-floor windows of the house beside it.",
+      "a": "car and door at the same distance",
+      "no": {
+       "car and the near lamp post": "mixes-the-cues",
+       "car and the sheet": "mixes-the-cues"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "You want a good view down the middle of a street.",
+      "a": "use a photo taken from the sidewalk",
+      "no": {
+       "step into the road for a moment": "forgets-the-traffic",
+       "kneel at the edge of the lane": "forgets-the-traffic"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A row of trees gets smaller, but each stands whole beside the next, with sky between. It looks thin on depth.",
+      "a": "let near trees cover far ones",
+      "no": {
+       "make the far trees taller": "mixes-the-cues",
+       "send each tree to its own point": "puts-all-lines-to-one-point"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "All windows of a long wall are equally wide in your drawing. The wall goes away from you.",
+      "a": "far windows narrower",
+      "no": {
+       "far windows wider": "ties-size-to-steps",
+       "far windows higher up": "puts-heads-too-high"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You see the top of a parked van. The roof of the bus beside it is a line, seen edge-on.",
+      "a": "at the height of the bus roof",
+      "no": {
+       "at the height of the van roof": "puts-heads-too-high",
+       "on the ground": "puts-heads-too-high"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Clouds, too: near ones are large, those by the horizon small and flat.",
+      "a": "They are farther away.",
+      "no": {
+       "They are lower to the ground.": "mixes-the-cues",
+       "They melt there.": "fogs-everything"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "In the picture two people have the same height, feet at the same level. One is really a child.",
+      "a": "equally far",
+      "no": {
+       "the child is farther": "puts-heads-too-high",
+       "the child is nearer": "puts-heads-too-high"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A friend uses a ruler and one point for road, houses, stairs and a slanted ramp.",
+      "a": "the ramp",
+      "no": {
+       "the curb": "puts-all-lines-to-one-point",
+       "the row of windows": "puts-all-lines-to-one-point"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The post nearest to you is cut off by the upper edge of the sheet.",
+      "a": "No, near things can be too tall.",
+      "no": {
+       "Yes, posts must fit.": "mixes-the-cues",
+       "Yes, make it shorter than the next.": "ties-size-to-steps"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Notes for the plan: 1 paint the far hills, 2 draw the bricks, 3 eye-level line, 4 street and houses.",
+      "a": "3",
+      "no": {
+       "2": "mixes-the-cues",
+       "1": "mixes-the-cues"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Equal lamp posts. The one 10 meters away is 12 cm tall in your picture.",
+      "a": "6 cm",
+      "no": {
+       "10 cm": "ties-size-to-steps",
+       "9 cm": "ties-size-to-steps"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Lamp posts of one height: at 10 meters it is drawn 12 cm tall.",
+      "a": "3 cm",
+      "no": {
+       "6 cm": "ties-size-to-steps",
+       "4 cm": "ties-size-to-steps"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A door 10 meters away is 9 cm tall on your sheet. A door of the same size is 30 meters away.",
+      "a": "3 cm",
+      "no": {
+       "4.5 cm": "ties-size-to-steps",
+       "6 cm": "ties-size-to-steps"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A mailbox, 5 meters off, is drawn 8 cm tall. The next one like it is 20 meters off.",
+      "a": "2 cm",
+      "no": {
+       "4 cm": "ties-size-to-steps",
+       "5 cm": "ties-size-to-steps"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Two equal posts in your picture: 10 cm and 5 cm tall. The near one is 8 meters away.",
+      "a": "16 meters",
+      "no": {
+       "13 meters": "ties-size-to-steps",
+       "12 meters": "ties-size-to-steps"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Equal posts at 10, 20, 30 and 40 meters. The first is 12 cm tall in the picture.",
+      "a": "6, 4 and 3 cm",
+      "no": {
+       "9, 6 and 3 cm": "ties-size-to-steps",
+       "10, 8 and 6 cm": "ties-size-to-steps"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The eye-level line lies 7 cm above the lower edge. A person as tall as you stands with the feet at 3 cm.",
+      "a": "at 7 cm",
+      "no": {
+       "at 10 cm": "puts-heads-too-high",
+       "at 5 cm": "puts-heads-too-high"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Eye-level line at 9 cm. Two people as tall as you: one with feet at 1 cm, one with feet at 6 cm.",
+      "a": "8 cm and 3 cm",
+      "no": {
+       "8 cm and 8 cm": "puts-heads-too-high",
+       "9 cm and 6 cm": "puts-heads-too-high"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-posts-and-four-people",
+   "can": "street",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "12 cm",
+      "b": "6 cm and 3 cm",
+      "e": "4 cm"
+     },
+     {
+      "a": "8 cm",
+      "b": "4 cm and 2 cm",
+      "e": "3 cm"
+     },
+     {
+      "a": "16 cm",
+      "b": "8 cm and 4 cm",
+      "e": "5 cm"
+     }
+    ]
+   },
+   "materials": "paper, ruler, pencil",
+   "setup": "a straight, flat, made-up street without cars; eye-level line across the sheet; equal lamp posts 10, 20 and 40 meters away on the right side; the first is {a} tall, and {e} of it lie below the line",
+   "ask": "work out first: how tall are the posts at 20 and 40 meters? | choose a point on the line; draw light lines to it from the top and the foot of the first post | set in the other two posts where their height fits between these lines | check: {b} | draw the curbs to the same point | now four people as tall as you, near and far: feet anywhere on the sidewalk, heads at the line | last a child, half as tall, beside one of them | let one near thing cover a far one",
+   "watch": [
+    {
+     "see": "the third post is only a little shorter than the second",
+     "means": "you took off the same amount",
+     "next": "from 20 to 40 meters is twice as far: halve it"
+    },
+    {
+     "see": "a person floats",
+     "means": "the head was moved instead of the feet",
+     "next": "head at the line, feet on the sidewalk"
+    },
+    {
+     "see": "the posts do not fit between the lines",
+     "means": "the lines go to different points",
+     "next": "draw them again to one point"
+    },
+    {
+     "see": "the street looks empty",
+     "means": "nothing covers anything",
+     "next": "put a tree in front of a house"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade"
+  },
+  {
+   "id": "a-street-from-a-safe-place",
+   "can": "window",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "the edges of a roof, a row of windows and a curb",
+      "z": "the eye-level line"
+     },
+     {
+      "q": "three equal things: windows, posts or trees",
+      "z": "how fast they get smaller"
+     },
+     {
+      "q": "the darkest dark near you and the darkest dark far away",
+      "z": "whether the air changes it today"
+     }
+    ]
+   },
+   "materials": "a closed window, or a photo or painting of a street; pencil, ruler, paper, thin paper to trace on",
+   "setup": "look from inside through a closed window, or use a photo; outdoors only with a grown-up, on a bench or in a yard well away from traffic",
+   "ask": "look for: {q} | hold the pencil at arm’s length along the edges, or trace them on thin paper laid over the photo, and draw the lines on until they meet | what does it tell you about {z}? | write down one thing that follows the rules and one thing that does not, and why (a slope, a turned house, fog) | make a small drawing with only eye-level line, five edges and three things of different size | mark which clues you used: lines, size, air, covering",
+   "watch": [
+    {
+     "see": "the lines do not meet at one spot",
+     "means": "they may have different directions or slopes",
+     "next": "sort them into groups"
+    },
+    {
+     "see": "everything is too far away to measure",
+     "means": "the window looks at a wall or a sky",
+     "next": "take a photo or a painting"
+    },
+    {
+     "see": "the far things are not paler",
+     "means": "the way is short or the air is clear",
+     "next": "write that down, it is a finding"
+    },
+    {
+     "see": "your arm bent while measuring",
+     "means": "then lengths do not fit",
+     "next": "stretch it and shut one eye"
+    }
+   ],
+   "safety": "window stays closed, nobody climbs or leans on it | never stand, sit or kneel in a road, on a curb, a bike path or rails, not even for a moment; no walking backward for a better view; outdoors not alone | no photos of strangers | do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade"
+  }
+ ],
+ "left_out": {
+  "one room": "perspective-in-interior-spaces",
+  "air alone": "atmospheric-perspective-and-depth-illusion",
+  "grids": "perspective-grid-construction",
+  "three points": "later"
+ },
+ "sources": [
+  "size in the picture = real height × distance of the picture plane ÷ distance; computed by script",
+  "safe place: task and SAFETY-FACTS",
+  "https://en.wikipedia.org/wiki/Aerial_perspective (opened: contrast falls with distance, colors get less saturated and shift toward the background color, usually bluish by day)"
+ ],
+ "lines": {
+  "clue": "a drawing of a street. which clue tells here that something is far away?",
+  "clue.l": "edges that go away from you come closer in the picture",
+  "clue.s": "we know the real size and compare",
+  "clue.a": "air between you and far things lowers the contrast",
+  "clue.o": "what is covered lies behind",
+  "clue.w1": "they are parallel in the real street",
+  "clue.w2": "both go away from you",
+  "clue.w3": "the gap between the rails stays the same in reality",
+  "clue.w4": "both head for the eye-level line",
+  "clue.w5": "they are parallel on the ground",
+  "clue.w6": "both edges go away from you",
+  "clue.w7": "the path is equally wide everywhere",
+  "clue.w8": "they are level and parallel",
+  "clue.w9": "the posts are equally tall in reality",
+  "clue.w10": "mailboxes have about one size",
+  "clue.w11": "we know how large a bus is",
+  "clue.w12": "doors are about equally tall",
+  "clue.w13": "people do not differ that much",
+  "clue.w14": "bikes are about alike",
+  "clue.w15": "the near one is like a coin",
+  "clue.w16": "all bricks are alike",
+  "clue.w17": "many kilometers of air lie before them",
+  "clue.w18": "drops in the air throw light about",
+  "clue.w19": "its darks look lighter through the air",
+  "clue.w20": "the air is full of fine grains",
+  "clue.w21": "the same black close by is much deeper",
+  "clue.w22": "haze lifts the darks",
+  "clue.w23": "more air lies before the far one",
+  "clue.w24": "drops blur and lighten it",
+  "clue.w25": "the tree stands in front",
+  "clue.w26": "the hedge stands in front",
+  "clue.w27": "the kiosk is nearer",
+  "clue.w28": "the box stands before the table",
+  "clue.w29": "the whole one is in front",
+  "clue.w30": "the cyclist is between you and the post",
+  "clue.w31": "the bakery is nearer",
+  "clue.w32": "the arch is in front",
+  "street.i1": "What do you change?",
+  "street.i1.why": "The feet rise toward the line, the heads stay at it.",
+  "street.i2": "Where is the top of the head?",
+  "street.i2.why": "It reaches about halfway from the feet to the line.",
+  "street.i3": "Where are their heads now?",
+  "street.i3.why": "Sitting, your eyes are lower than theirs. The line goes with your eyes.",
+  "street.i4": "Where are the heads of the people?",
+  "street.i4.why": "Your eyes are much higher than their heads.",
+  "street.i5": "Where do their level edges run?",
+  "street.i5.why": "Each direction has its own point.",
+  "street.i6": "What do you do with the edges of the house?",
+  "street.i6.why": "They have another direction than the street.",
+  "street.i7": "Where do its curbs meet?",
+  "street.i7.why": "The road slopes up, so its edges aim higher.",
+  "street.i8": "Where do the edges of the road meet?",
+  "street.i8.why": "The road slopes down. The windows are level and still aim at the line.",
+  "street.i9": "What is a better way to say it?",
+  "street.i9.why": "In the real street the gap stays the same.",
+  "street.i10": "What is odd?",
+  "street.i10.why": "Air shows on a clear day over kilometers, in fog over a few meters.",
+  "street.i11": "What would show the fog?",
+  "street.i11.why": "In fog the air works over a short way.",
+  "street.i12": "What is wrong?",
+  "street.i12.why": "With distance, gaps shrink like heights.",
+  "street.i13": "What do you compare?",
+  "street.i13.why": "Things beside each other shrink by the same share. A car is lower than a door.",
+  "street.i14": "What do you do?",
+  "street.i14.why": "No picture is worth standing by traffic. Photos taken by others from safe places are fine too.",
+  "street.i15": "What do you add?",
+  "street.i15.why": "Covering shows what is in front.",
+  "street.i16": "What do you change?",
+  "street.i16.why": "Widths along the wall shrink, too.",
+  "street.i17": "How high are your eyes?",
+  "street.i17.why": "At eye level a level surface looks like a line.",
+  "street.i18": "Why?",
+  "street.i18.why": "Clouds above the horizon are many kilometers off.",
+  "street.i19": "How far away are they?",
+  "street.i19.why": "Feet at one level on flat ground mean the same distance. Then one of the heights is wrong.",
+  "street.i20": "Which part goes wrong first?",
+  "street.i20.why": "The ramp is not level, so its edges meet somewhere else.",
+  "street.i21": "Is that a mistake?",
+  "street.i21.why": "The frame cuts the view. It even brings the post nearer.",
+  "street.i22": "What comes first?",
+  "street.i22.why": "All else hangs on this line.",
+  "street.i23": "How tall is it at 20 meters?",
+  "street.i23.why": "It is 2 times as far away, so it is drawn 1/2 as tall.",
+  "street.i24": "How tall is it at 40 meters?",
+  "street.i24.why": "It is 4 times as far away, so it is drawn 1/4 as tall.",
+  "street.i25": "How tall do you draw the far one?",
+  "street.i25.why": "It is 3 times as far away, so it is drawn 1/3 as tall.",
+  "street.i26": "How tall do you draw the far one?",
+  "street.i26.why": "It is 4 times as far away, so it is drawn 1/4 as tall.",
+  "street.i27": "How far away is the other?",
+  "street.i27.why": "Half as tall means twice as far.",
+  "street.i28": "How tall are the next three?",
+  "street.i28.why": "12 divided by 2, by 3 and by 4. The steps get smaller.",
+  "street.i29": "Where is the top of the head, about?",
+  "street.i29.why": "On flat ground, the eyes of people of your height are at your eye level. The top of the head is just above.",
+  "street.i30": "How tall are they in the picture, about?",
+  "street.i30.why": "Both heads reach the line at 9: 9 − 1 and 9 − 6."
+ }
+}

@@ -21,53 +21,92 @@ status: validated
 # Managing Login Credentials Securely
 
 ## Core Idea
-Keeping track of multiple usernames and passwords requires discipline: never write them down in plain text, never reuse passwords across accounts, and never share them via email or messaging. Password managers offer a secure modern solution to manual tracking.
+Use a different password for each site, so that one leak stays one leak. Make it long and by chance: 15 characters or more, or several words that do not belong together. Nobody can remember them all, but a password manager can, or a notebook in a safe place at home. Turn on the extra sign-in step, first for your mail. On some sites a passkey does away with the password.
+
+## How It's Best Learned
+First ask a parent or another grown-up who looks after your accounts, and do this together.
+
+1. List your accounts by name, without any password.
+2. Mark the mail first, then those with money or private pictures.
+3. Mark those that share a password.
+4. Give the mail a new password and the extra sign-in step.
+5. Then do two others each day.
+6. Put the backup codes on paper in a drawer.
+7. Close what you no longer use.
+
+Practice with invented examples only. Never write a real password into an exercise.
+
+If you are stuck, ask which account would hurt most if a stranger had it, and begin there.
+
+## Common Misconceptions
+- “A good password can be used everywhere.” One careless site gives it away for all.
+- “P@ssw0rd is clever.” Programs try such swaps early.
+- “One must change them every month.” The US standards office advises against forcing that. Change one when it may be known.
+- “Writing down is always wrong.” In a safe place at home it is better than one password for all. On a screen at school it is not safe.
+- “With the extra step nothing can happen.” It stops much, but whoever reads out the code opens the door.
+- “A passkey sends my fingerprint to the site.” The print stays on your device.
+- “Only silly people fall for it.” It happens to careful ones too. Tell a grown-up at once.
 
 ## Questions
 
 ```yaml
-- question: "A data breach at a small shopping site exposes your email address and password. You used the same password at your bank and email provider. What is the most likely attack that follows?"
+- question: "A game site loses its list of passwords. Why can your mail be in danger?"
   type: multiple-choice
   options:
-    - "Nothing — hackers only care about financial data from large institutions"
-    - "Automated credential stuffing: attackers try that same email-and-password pair at hundreds of other sites immediately"
-    - "Phishing emails targeting you specifically, since they now know your email address"
-    - "Brute-force attacks on your bank account, since they now know your email"
+    - "The two sites belong together"
+    - "You used the same password there"
+    - "Every leak opens all accounts"
+    - "Mail has no password of its own"
   answer: 1
-  explanation: "Credential stuffing is automated and widespread: once a password database leaks, attackers immediately run the stolen email/password combinations against banking, email, and shopping sites. This is why uniqueness across accounts matters as much as strength — even a very strong password gives no protection at Site B if it was the same password stolen from Site A."
+  explanation: "Thieves try leaked pairs on other sites. With a different password for each, the leak ends at the game."
 
-- question: "You visit what appears to be your bank's login page and notice your password manager hasn't autofilled your credentials, even though you're on the right-looking URL. What does this most likely indicate?"
+- question: "Your password manager fills in nothing on a page that looks like your school’s. What do you do first?"
   type: multiple-choice
   options:
-    - "The password manager has a bug and needs to be updated"
-    - "You need to manually trigger autofill on banking sites for security reasons"
-    - "The page is likely a phishing site on a slightly different domain — the manager only fills on the exact saved domain"
-    - "Your credentials weren't saved for this account and need to be re-entered"
-  answer: 2
-  explanation: "Password managers autofill only on the exact domain where credentials were saved. If you're on 'bankofamerica.security-login.com' instead of 'bankofamerica.com', the manager silently refuses to fill — which is a valuable warning sign. This is one of the strongest anti-phishing properties of password managers: they aren't fooled by visual mimicry, only exact domain matches."
+    - "Type the password by hand"
+    - "Choose a shorter password"
+    - "Turn off the manager"
+    - "Look closely at the address"
+  answer: 3
+  explanation: "The manager goes by the address, not by the look. So its silence can mean a false copy."
 
-- question: "Your email account is less important to secure with two-factor authentication than your bank account, since email holds no financial information."
+- question: "With the extra sign-in step on, it does no harm to read the code to a caller from “support”."
   type: true-false
   answer: false
-  explanation: "Email is arguably the most critical account to protect, because it is the recovery mechanism for every other account. Anyone who controls your email can click 'forgot password' on your banking, social media, and shopping accounts and reset every one. Compromising your email is effectively compromising everything. Enable 2FA on your email account first."
+  explanation: "The code is the second lock. No honest helper calls and asks for it."
 
-- question: "A password manager protects you against phishing attacks even without any explicit anti-phishing features, because of how autofill works."
+- question: "A good password should be changed when a break-in is reported, and not simply every month."
   type: true-false
   answer: true
-  explanation: "Password managers only autofill credentials on the exact domain where they were saved. A convincing fake page at 'arnazon.com' or 'paypa1.com' gets no autofill from the manager, because it only recognizes the real 'amazon.com' or 'paypal.com'. This domain-binding behavior means that letting the manager fill (rather than typing manually) provides phishing resistance as a side effect of normal operation."
+  explanation: "The US standards office tells sites the same. Forced changes lead people to patterns such as Boat1, Boat2."
 
-- question: "Why is using a unique password for every account at least as important as using a strong password for each account?"
+- question: "You typed your password on a false page. Write the first three steps."
   type: short-answer
-  answer: "Because credential stuffing means that when any site is breached, the stolen credentials are automatically tried on hundreds of other sites. A strong password on Site A provides zero protection at Site B if it's the same password — uniqueness breaks the chain that lets a single breach compromise all your accounts."
-  explanation: "Password strength and password uniqueness address different threats. Strength protects against brute force and dictionary attacks targeting a single account. Uniqueness protects against the most common real-world attack: credential stuffing from breached databases. A password manager solves both simultaneously by generating and storing a strong unique password for every site."
+  answer: "Go to the real site in your own way and change it. Change it wherever you used the same one. Tell a grown-up and turn on the extra step."
+  explanation: "Quick help counts more than the question of who made a mistake. It can happen to anybody."
 ```
 
 ## Explainer
 
-You already know how to create a strong, unique password — but knowing what a good password looks like and actually maintaining dozens of them across every account you use are two completely different problems. The real security threat is not that any single password is weak; it is that humans naturally reuse passwords across sites, and when one site is breached and its password database is leaked, attackers immediately try that same email-and-password combination on banking, email, and shopping sites. This attack, called **credential stuffing**, is automated and widespread — it is why uniqueness across accounts matters as much as strength.
+An account is a room with your things in it, and the password is its key. A stranger has four ways in.
 
-A **password manager** solves this by acting as an encrypted vault that generates, stores, and autofills strong unique credentials for every site. You only need to remember one strong **master password** — the password manager handles the rest. Modern managers (like Bitwarden, 1Password, or your device's built-in keychain) sync across devices and take less time than trying to remember or reset passwords manually. The vault itself is encrypted so that even if the manager's servers are breached, attackers only see scrambled data they cannot use without your master password.
+| Way in | What helps |
+|---|---|
+| guess it | long, and picked by chance |
+| use one that leaked elsewhere | a different one everywhere |
+| trick you into handing it over | check the real address; give codes to nobody |
+| sit at your device | a screen lock; log out |
 
-Beyond passwords, **two-factor authentication (2FA)** adds a second layer: even if an attacker has your correct password, they also need access to your phone or authentication app to log in. Think of it like a door with both a key lock and a deadbolt — compromising one doesn't open the door. Enable 2FA on your email account first, since email is the recovery mechanism for every other account. If someone controls your email, they can reset every password you have.
+Here is an example. Mila has one good password on nine sites. A sports app is broken into. That night somebody opens her mail with the same password. Then this person asks a game for a new password, and it arrives in her mail.
 
-The last piece is avoiding **phishing** — fake login pages designed to harvest your credentials. Password managers are naturally resistant to phishing because they autofill credentials only on the exact domain they were saved for; if you're on a convincing fake page at `arnazon.com`, the manager won't autofill because it only recognizes `amazon.com`. That silent refusal is a valuable warning sign. The practice of never manually typing passwords (let the manager fill them) and never clicking "log in" links from unsolicited emails closes off the most common credential-theft vectors outside of data breaches.
+What would have stopped it? Was it guessing? No, so a longer password would not have helped. A different password for the mail would have. So would the extra sign-in step.
+
+For length, US offices say at least 15 or 16 characters (letters, numbers and signs). Several words that do not belong together also work. If a site still asks for signs, do as it asks.
+
+Nobody can remember dozens of these. A **password manager** can, behind one long main password and the extra step. A notebook in a safe place at home also works.
+
+The extra step comes in kinds. A **security key**, a small thing that you plug in or hold near, is strongest. A code from an app comes next, then a code by text. Each is better than none.
+
+A **passkey** is a sign-in kept on your device or in your password manager. You unlock it with a finger, face or number. It works only at the real address, so there is nothing to type on a false page.
+
+After a slip, change the password on the real site, and everywhere you used the same or a similar one. Tell a grown-up you trust at once. For a card number, a grown-up calls the number on the back of the card. It happens to careful people too, and it is not your fault.

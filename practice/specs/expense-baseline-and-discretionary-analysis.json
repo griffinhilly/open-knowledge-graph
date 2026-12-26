@@ -1,0 +1,1164 @@
+{
+ "topic": "expense-baseline-and-discretionary-analysis",
+ "learner": "self",
+ "understand": {
+  "floor": "the baseline is the lowest a month can cost while all needs are paid",
+  "three": "three groups: set for now (a contract or a fixed bill), needed but the amount moves, free to choose",
+  "lean": "for needs whose amount moves, the baseline takes a lean amount, not zero",
+  "margin": "income less baseline is the room for choices and saving; it can be zero",
+  "person": "what is needed differs: a car, an internet line, a special diet",
+  "no-judgment": "free to choose does not mean wasteful"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "puts a cost into one of three groups"
+  },
+  "floor": {
+   "claim": "produce",
+   "does": "works out the baseline, the room above it and a leaner month"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "finds what is wrong with a baseline"
+  },
+  "build": {
+   "claim": "transfer",
+   "does": "builds two baselines and explains the difference"
+  }
+ },
+ "errors": {
+  "setleanorfree-as-s": {
+   "looks": "puts something else under \"set for now\"",
+   "suggests": "may take a usual cost for a fixed one",
+   "next": "which contract holds the amount?"
+  },
+  "setleanorfree-as-l": {
+   "looks": "puts something else under \"needed, but the amount can move\"",
+   "suggests": "may see a need, or room to move, where there is none",
+   "next": "what happens at zero, and what at a little less?"
+  },
+  "setleanorfree-as-f": {
+   "looks": "puts something else under \"free to choose\"",
+   "suggests": "may take a need or a contract for a free choice",
+   "next": "would a need go unmet without it?"
+  },
+  "counts-all-costs": {
+   "looks": "adds everything that was spent",
+   "suggests": "the total is the easiest sum",
+   "next": "leave out what is free to choose"
+  },
+  "usual-not-lean": {
+   "looks": "takes the usual amount of food in place of the lean one",
+   "suggests": "both amounts are there",
+   "next": "which one is the least that will do?"
+  },
+  "room-from-set": {
+   "looks": "takes only the set bills off",
+   "suggests": "may have missed the needs whose amount moves",
+   "next": "food and heat belong to the floor"
+  },
+  "gives-the-wants": {
+   "looks": "gives what the free part costs",
+   "suggests": "may have answered another question",
+   "next": "what stays when it is gone?"
+  },
+  "cuts-it-out": {
+   "looks": "takes off the whole amount in place of half",
+   "suggests": "may have read past the word half",
+   "next": "half of it goes on"
+  },
+  "gives-the-cut": {
+   "looks": "gives what is saved, not what the month costs",
+   "suggests": "may have stopped early",
+   "next": "take it off the total"
+  },
+  "set-costs-only": {
+   "looks": "counts the set bills and no food",
+   "suggests": "bills with a contract stand out",
+   "next": "what is needed besides?"
+  },
+  "takes-all-for-room": {
+   "looks": "takes income less all costs",
+   "suggests": "this is what is left, not what could be left",
+   "next": "only the baseline comes off"
+  },
+  "counts-one-cut": {
+   "looks": "counts one of the two changes",
+   "suggests": "may have stopped early",
+   "next": "both make the month cheaper"
+  },
+  "lean-part-only": {
+   "looks": "gives the lean needs alone",
+   "suggests": "may have stopped one step early",
+   "next": "the set bills belong to the floor, too"
+  },
+  "gives-the-floor": {
+   "looks": "gives the baseline",
+   "suggests": "may have stopped one step early",
+   "next": "income less this number"
+  },
+  "the-wrong-way": {
+   "looks": "adds what is saved",
+   "suggests": "may have lost the direction",
+   "next": "a cheaper month costs less"
+  },
+  "free-means-waste": {
+   "looks": "takes free to choose for wasteful",
+   "suggests": "it is often said like that",
+   "next": "who decides what a joy is worth?"
+  },
+  "set-means-forever": {
+   "looks": "takes a set cost for one that can never change",
+   "suggests": "it cannot change this week",
+   "next": "what about in a year?"
+  },
+  "zero-for-needs": {
+   "looks": "puts a need at zero",
+   "suggests": "cutting the most looks best",
+   "next": "what happens next week without it?"
+  },
+  "same-floor-for-all": {
+   "looks": "uses one floor for everybody",
+   "suggests": "the own life feels normal",
+   "next": "what does this person need that others do not?"
+  },
+  "trusts-one-month": {
+   "looks": "takes one month for all months",
+   "suggests": "it is the month at hand",
+   "next": "is there a cost that this month did not show?"
+  },
+  "does-not-fit-the-scene": {
+   "looks": "picks something that sounds possible",
+   "suggests": "may have gone by what sounds right",
+   "next": "read the scene again: what follows from it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "set-lean-or-free",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "setleanorfree",
+    "groups": {
+     "s": "set for now",
+     "l": "needed, but the amount can move",
+     "f": "free to choose"
+    },
+    "items": [
+     {
+      "t": "Rent under a lease that runs until May",
+      "g": "s",
+      "e": {
+       "l": "setleanorfree-as-l",
+       "f": "setleanorfree-as-f"
+      }
+     },
+     {
+      "t": "The monthly payment on a car loan",
+      "g": "s",
+      "e": {
+       "l": "setleanorfree-as-l",
+       "f": "setleanorfree-as-f"
+      }
+     },
+     {
+      "t": "Car insurance, paid for six months ahead",
+      "g": "s",
+      "e": {
+       "l": "setleanorfree-as-l",
+       "f": "setleanorfree-as-f"
+      }
+     },
+     {
+      "t": "Child support ordered by a court",
+      "g": "s",
+      "e": {
+       "l": "setleanorfree-as-l",
+       "f": "setleanorfree-as-f"
+      }
+     },
+     {
+      "t": "A phone contract with ten months to go",
+      "g": "s",
+      "e": {
+       "l": "setleanorfree-as-l",
+       "f": "setleanorfree-as-f"
+      }
+     },
+     {
+      "t": "The loan on the house",
+      "g": "s",
+      "e": {
+       "l": "setleanorfree-as-l",
+       "f": "setleanorfree-as-f"
+      }
+     },
+     {
+      "t": "A hospital bill, with set monthly payments",
+      "g": "s",
+      "e": {
+       "l": "setleanorfree-as-l",
+       "f": "setleanorfree-as-f"
+      }
+     },
+     {
+      "t": "School fees that were signed for the year",
+      "g": "s",
+      "e": {
+       "l": "setleanorfree-as-l",
+       "f": "setleanorfree-as-f"
+      }
+     },
+     {
+      "t": "Trash pickup at a fixed yearly price",
+      "g": "s",
+      "e": {
+       "l": "setleanorfree-as-l",
+       "f": "setleanorfree-as-f"
+      }
+     },
+     {
+      "t": "The payment on a student loan",
+      "g": "s",
+      "e": {
+       "l": "setleanorfree-as-l",
+       "f": "setleanorfree-as-f"
+      }
+     },
+     {
+      "t": "Groceries for four people",
+      "g": "l",
+      "e": {
+       "s": "setleanorfree-as-s",
+       "f": "setleanorfree-as-f"
+      }
+     },
+     {
+      "t": "Heating in January",
+      "g": "l",
+      "e": {
+       "s": "setleanorfree-as-s",
+       "f": "setleanorfree-as-f"
+      }
+     },
+     {
+      "t": "Gas for the way to work",
+      "g": "l",
+      "e": {
+       "s": "setleanorfree-as-s",
+       "f": "setleanorfree-as-f"
+      }
+     },
+     {
+      "t": "Water for washing and cooking",
+      "g": "l",
+      "e": {
+       "s": "setleanorfree-as-s",
+       "f": "setleanorfree-as-f"
+      }
+     },
+     {
+      "t": "Soap, toothpaste and toilet paper",
+      "g": "l",
+      "e": {
+       "s": "setleanorfree-as-s",
+       "f": "setleanorfree-as-f"
+      }
+     },
+     {
+      "t": "Clothes for a child who has outgrown everything",
+      "g": "l",
+      "e": {
+       "s": "setleanorfree-as-s",
+       "f": "setleanorfree-as-f"
+      }
+     },
+     {
+      "t": "Electric light and power",
+      "g": "l",
+      "e": {
+       "s": "setleanorfree-as-s",
+       "f": "setleanorfree-as-f"
+      }
+     },
+     {
+      "t": "Lunch on workdays",
+      "g": "l",
+      "e": {
+       "s": "setleanorfree-as-s",
+       "f": "setleanorfree-as-f"
+      }
+     },
+     {
+      "t": "Food for the cat they have",
+      "g": "l",
+      "e": {
+       "s": "setleanorfree-as-s",
+       "f": "setleanorfree-as-f"
+      }
+     },
+     {
+      "t": "Winter shoes: used or new",
+      "g": "l",
+      "e": {
+       "s": "setleanorfree-as-s",
+       "f": "setleanorfree-as-f"
+      }
+     },
+     {
+      "t": "Tickets for the circus",
+      "g": "f",
+      "e": {
+       "s": "setleanorfree-as-s",
+       "l": "setleanorfree-as-l"
+      }
+     },
+     {
+      "t": "A third pair of sneakers",
+      "g": "f",
+      "e": {
+       "s": "setleanorfree-as-s",
+       "l": "setleanorfree-as-l"
+      }
+     },
+     {
+      "t": "Flowers for the table",
+      "g": "f",
+      "e": {
+       "s": "setleanorfree-as-s",
+       "l": "setleanorfree-as-l"
+      }
+     },
+     {
+      "t": "Pizza at a restaurant on Friday",
+      "g": "f",
+      "e": {
+       "s": "setleanorfree-as-s",
+       "l": "setleanorfree-as-l"
+      }
+     },
+     {
+      "t": "A new game for the console",
+      "g": "f",
+      "e": {
+       "s": "setleanorfree-as-s",
+       "l": "setleanorfree-as-l"
+      }
+     },
+     {
+      "t": "Popcorn at the movies",
+      "g": "f",
+      "e": {
+       "s": "setleanorfree-as-s",
+       "l": "setleanorfree-as-l"
+      }
+     },
+     {
+      "t": "Gold paint for the fence",
+      "g": "f",
+      "e": {
+       "s": "setleanorfree-as-s",
+       "l": "setleanorfree-as-l"
+      }
+     },
+     {
+      "t": "A weekend at the lake",
+      "g": "f",
+      "e": {
+       "s": "setleanorfree-as-s",
+       "l": "setleanorfree-as-l"
+      }
+     },
+     {
+      "t": "A poster of a band",
+      "g": "f",
+      "e": {
+       "s": "setleanorfree-as-s",
+       "l": "setleanorfree-as-l"
+      }
+     },
+     {
+      "t": "A second dessert",
+      "g": "f",
+      "e": {
+       "s": "setleanorfree-as-s",
+       "l": "setleanorfree-as-l"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-the-floor",
+   "can": "floor",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "findthefloor",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The month of Hana: set bills $600; food and heat usually $450, at the least $250; fun $200.",
+      "a": "$850",
+      "no": {
+       "$1,250": "counts-all-costs",
+       "$1,050": "usual-not-lean"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Income $1,250. Set bills $750, lean needs $150, free to choose $50.",
+      "a": "$350",
+      "no": {
+       "$500": "room-from-set",
+       "$50": "gives-the-wants"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A month costs $2,900. Rosa halves the $160 for restaurants and ends a $30 hobby fee.",
+      "a": "$2,790",
+      "no": {
+       "$2,710": "cuts-it-out",
+       "$110": "gives-the-cut"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Set costs $1,300. Needs whose amount moves: $500 now, $300 if lean. Free to choose: $250.",
+      "a": "$1,600",
+      "no": {
+       "$1,300": "set-costs-only",
+       "$1,800": "usual-not-lean"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Mateo earns $1,600. The floor is made of $750 in set bills and $300 for food and heat. $350 go to wants.",
+      "a": "$550",
+      "no": {
+       "$200": "takes-all-for-room",
+       "$350": "gives-the-wants"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Total $2,600. Two changes: outings go from $120 to $60, and $30 for a club are gone.",
+      "a": "$2,510",
+      "no": {
+       "$2,540": "counts-one-cut",
+       "$2,570": "counts-one-cut"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Oren lists: rent and loan $600, food $550 (a lean month: $350), concerts $50.",
+      "a": "$950",
+      "no": {
+       "$600": "set-costs-only",
+       "$350": "lean-part-only"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Pay $2,100; rent and loan $1,450; the leanest food and power $250; outings $150.",
+      "a": "$400",
+      "no": {
+       "$1,700": "gives-the-floor",
+       "$650": "room-from-set"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Mateo spends $2,550 a month. From June on, half of the $80 for clothes and all of the $60 for snacks fall away.",
+      "a": "$2,450",
+      "no": {
+       "$2,490": "counts-one-cut",
+       "$2,410": "cuts-it-out"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The month of Jamal: set bills $1,000; food and heat usually $400, at the least $200; fun $300.",
+      "a": "$1,200",
+      "no": {
+       "$1,700": "counts-all-costs",
+       "$200": "lean-part-only"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Income $1,800. Set bills $1,200, lean needs $150, free to choose $150.",
+      "a": "$450",
+      "no": {
+       "$300": "takes-all-for-room",
+       "$150": "gives-the-wants"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A month costs $1,750. Nia halves the $240 for restaurants and ends a $60 hobby fee.",
+      "a": "$1,570",
+      "no": {
+       "$1,690": "counts-one-cut",
+       "$1,930": "the-wrong-way"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Set costs $1,350. Needs whose amount moves: $450 now, $350 if lean. Free to choose: $100.",
+      "a": "$1,700",
+      "no": {
+       "$1,350": "set-costs-only",
+       "$350": "lean-part-only"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Mina earns $2,000. The floor is made of $1,350 in set bills and $300 for food and heat. $50 go to wants.",
+      "a": "$350",
+      "no": {
+       "$1,650": "gives-the-floor",
+       "$650": "room-from-set"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Total $1,500. Two changes: outings go from $280 to $140, and $30 for a club are gone.",
+      "a": "$1,330",
+      "no": {
+       "$1,670": "the-wrong-way",
+       "$170": "gives-the-cut"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Yara lists: rent and loan $700, food $350 (a lean month: $150), concerts $50.",
+      "a": "$850",
+      "no": {
+       "$1,100": "counts-all-costs",
+       "$1,050": "usual-not-lean"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Pay $1,850; rent and loan $1,250; the leanest food and power $200; outings $300.",
+      "a": "$400",
+      "no": {
+       "$100": "takes-all-for-room",
+       "$1,450": "gives-the-floor"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Diego spends $1,700 a month. From June on, half of the $280 for clothes and all of the $90 for snacks fall away.",
+      "a": "$1,470",
+      "no": {
+       "$1,330": "cuts-it-out",
+       "$230": "gives-the-cut"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The month of Uma: set bills $1,000; food and heat usually $350, at the least $150; fun $100.",
+      "a": "$1,150",
+      "no": {
+       "$1,000": "set-costs-only",
+       "$150": "lean-part-only"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Income $1,400. Set bills $650, lean needs $200, free to choose $300.",
+      "a": "$550",
+      "no": {
+       "$850": "gives-the-floor",
+       "$750": "room-from-set"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A month costs $2,800. Wen halves the $80 for restaurants and ends a $150 hobby fee.",
+      "a": "$2,610",
+      "no": {
+       "$2,990": "the-wrong-way",
+       "$2,570": "cuts-it-out"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Set costs $1,100. Needs whose amount moves: $450 now, $250 if lean. Free to choose: $350.",
+      "a": "$1,350",
+      "no": {
+       "$1,900": "counts-all-costs",
+       "$1,550": "usual-not-lean"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Ivo earns $1,950. The floor is made of $1,250 in set bills and $300 for food and heat. $200 go to wants.",
+      "a": "$400",
+      "no": {
+       "$200": "takes-all-for-room",
+       "$700": "room-from-set"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Total $2,300. Two changes: outings go from $280 to $140, and $60 for a club are gone.",
+      "a": "$2,100",
+      "no": {
+       "$1,960": "cuts-it-out",
+       "$200": "gives-the-cut"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Diego lists: rent and loan $1,150, food $250 (a lean month: $150), concerts $300.",
+      "a": "$1,300",
+      "no": {
+       "$1,700": "counts-all-costs",
+       "$1,150": "set-costs-only"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Pay $1,100; rent and loan $650; the leanest food and power $250; outings $50.",
+      "a": "$200",
+      "no": {
+       "$150": "takes-all-for-room",
+       "$50": "gives-the-wants"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Farah spends $2,650 a month. From June on, half of the $80 for clothes and all of the $150 for snacks fall away.",
+      "a": "$2,460",
+      "no": {
+       "$2,500": "counts-one-cut",
+       "$2,840": "the-wrong-way"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The month of Wen: set bills $1,200; food and heat usually $450, at the least $300; fun $200.",
+      "a": "$1,500",
+      "no": {
+       "$1,850": "counts-all-costs",
+       "$1,650": "usual-not-lean"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Income $1,550. Set bills $900, lean needs $300, free to choose $100.",
+      "a": "$350",
+      "no": {
+       "$250": "takes-all-for-room",
+       "$650": "room-from-set"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A month costs $2,200. Zoe halves the $240 for restaurants and ends a $120 hobby fee.",
+      "a": "$1,960",
+      "no": {
+       "$1,840": "cuts-it-out",
+       "$240": "gives-the-cut"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Set costs $1,250. Needs whose amount moves: $450 now, $350 if lean. Free to choose: $100.",
+      "a": "$1,600",
+      "no": {
+       "$1,250": "set-costs-only",
+       "$1,700": "usual-not-lean"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Diego earns $1,400. The floor is made of $850 in set bills and $150 for food and heat. $300 go to wants.",
+      "a": "$400",
+      "no": {
+       "$100": "takes-all-for-room",
+       "$300": "gives-the-wants"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Total $1,800. Two changes: outings go from $240 to $120, and $30 for a club are gone.",
+      "a": "$1,650",
+      "no": {
+       "$1,680": "counts-one-cut",
+       "$1,770": "counts-one-cut"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Kira lists: rent and loan $700, food $350 (a lean month: $300), concerts $50.",
+      "a": "$1,000",
+      "no": {
+       "$700": "set-costs-only",
+       "$300": "lean-part-only"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Pay $1,800; rent and loan $1,250; the leanest food and power $300; outings $200.",
+      "a": "$250",
+      "no": {
+       "$1,550": "gives-the-floor",
+       "$550": "room-from-set"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Mina spends $1,550 a month. From June on, half of the $280 for clothes and all of the $90 for snacks fall away.",
+      "a": "$1,320",
+      "no": {
+       "$1,460": "counts-one-cut",
+       "$1,180": "cuts-it-out"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "is-that-the-floor",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "isthatthefloor",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“My floor is 900.” It holds rent, loan and phone, and nothing else.",
+      "a": "food and other needs",
+      "no": {
+       "the movies": "does-not-fit-the-scene",
+       "nothing, bills are all that counts": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A list for a lean month says: food 0.",
+      "a": "A need cannot be zero.",
+      "no": {
+       "Zero is right, since food has no contract.": "zero-for-needs",
+       "Food belongs to the free part.": "zero-for-needs"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Lena needs insulin. A page says medicine is “free to choose.”",
+      "a": "For her it belongs to the floor.",
+      "no": {
+       "Same floor for all.": "same-floor-for-all",
+       "She should halve it to save.": "zero-for-needs"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“Concerts are free to choose, so they are a waste.”",
+      "a": "a choice with a mistake",
+      "no": {
+       "a concert with a set bill": "does-not-fit-the-scene",
+       "nothing, all choices are waste": "free-means-waste"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Rent is set. “Then it can never change.” The lease ends in August.",
+      "a": "It can change in August, when the lease ends.",
+      "no": {
+       "It can change next Monday.": "does-not-fit-the-scene",
+       "It can never change.": "set-means-forever"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Two homes have a floor of 1,400. Income in one is 1,450, in the other 2,600.",
+      "a": "at most 50",
+      "no": {
+       "at most 1,200": "same-floor-for-all",
+       "as much as the other": "same-floor-for-all"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Tia works out her floor in July. In January heating costs 160 more.",
+      "a": "look at a winter month and at other seasons, too",
+      "no": {
+       "use July for the whole year": "trusts-one-month",
+       "strike the heating": "zero-for-needs"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The floor of a home is 1,700, the pay 1,600.",
+      "a": "Give up some wants.",
+      "no": {
+       "Look for help with the rent.": "does-not-fit-the-scene",
+       "Ask about more hours of work.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Oren lives far from any bus and drives to work.",
+      "a": "to the needs",
+      "no": {
+       "to the free part, as many walk": "same-floor-for-all",
+       "to the set bills with a contract": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“I cut my free part to zero, for good.” After five weeks Hana gives up the plan.",
+      "a": "a smaller free part",
+      "no": {
+       "a free part below zero": "does-not-fit-the-scene",
+       "the same plan with more scolding": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A family spends 420 on food. A lean month took 330.",
+      "a": "90",
+      "no": {
+       "420": "does-not-fit-the-scene",
+       "330": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Ben calls his gym “set,” since he signed for a year.",
+      "a": "Yes, until the year is over.",
+      "no": {
+       "No, sport is always free to choose.": "set-means-forever",
+       "No, a gym is a waste.": "free-means-waste"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Four streaming services. Each can be ended in any month.",
+      "a": "free to choose",
+      "no": {
+       "set for now": "set-means-forever",
+       "needed, but the amount moves": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Internet at home: Zoe works from there each day. Her uncle uses it for card games.",
+      "a": "For her it is a need.",
+      "no": {
+       "Nothing, one bill, one group.": "same-floor-for-all",
+       "For him it is set forever.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A month costs 2,200. The floor is 1,500.",
+      "a": "so much is a matter of choice",
+      "no": {
+       "all wasted": "free-means-waste",
+       "so much is set by contract": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“To save fast, I cut the largest number first.” It is the rent.",
+      "a": "a lease that still runs for some months",
+      "no": {
+       "the small size of the rent": "does-not-fit-the-scene",
+       "a rule that rent is a want": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Uma's floor grew by 200 since she has a baby.",
+      "a": "Her needs have changed.",
+      "no": {
+       "She has become careless.": "does-not-fit-the-scene",
+       "The old floor was the only right one.": "same-floor-for-all"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Priya works out a floor of 1,250 and lives on 1,250 for a month. A tooth breaks.",
+      "a": "rare costs",
+      "no": {
+       "her many small wants": "does-not-fit-the-scene",
+       "the rent of that month": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Shoes for 30 or for 140, and the old ones have holes.",
+      "a": "30 need, 110 choice",
+      "no": {
+       "140 need, 0 choice": "same-floor-for-all",
+       "0 need, 140 choice": "zero-for-needs"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A page says: “Everybody can save 20% of the pay.” For Sam the floor takes 96%.",
+      "a": "For Sam 4% is the most.",
+      "no": {
+       "Sam is not trying.": "does-not-fit-the-scene",
+       "20% works for each floor.": "same-floor-for-all"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Kira wants 60 more each month. Snacks cost 45, a club she loves 60, a box of samples she forgot 25.",
+      "a": "the box, and most of the snacks",
+      "no": {
+       "the club alone": "does-not-fit-the-scene",
+       "the snacks alone": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“My floor is what I spend now.”",
+      "a": "the usual with the least",
+      "no": {
+       "the pay with the rent": "does-not-fit-the-scene",
+       "needs with taxes": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Emre moves into a room with heat included.",
+      "a": "Heat is now inside the rent.",
+      "no": {
+       "Heat has become a want.": "does-not-fit-the-scene",
+       "Heat is free, so it needs no line.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Goran had no pay for a month and paid 1,150 for what he needed.",
+      "a": "about how high it is in a hard month",
+      "no": {
+       "that he needs nothing": "zero-for-needs",
+       "that it is the same for his neighbor": "same-floor-for-all"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-floor-for-two-lives",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper and pencil",
+   "setup": "two invented people with the same income of 2,000: {p}",
+   "ask": "make three rows for each: set for now, needed (lean amount), free to choose | invent an amount for each cost; the set and needed rows must add up to less than 2,000 | add the first two rows: that is the floor | work out the room above it | explain to somebody else why the floors differ, without calling anybody careless | then change one thing: {e} | work out the new floor",
+   "watch": [
+    {
+     "see": "both floors are the same number",
+     "means": "that can happen, but look again",
+     "next": "which need does only one of them have?"
+    },
+    {
+     "see": "a need has the amount zero",
+     "means": "lean is not nothing",
+     "next": "ask what happens after a week without it"
+    },
+    {
+     "see": "your reason says one of them is bad with money",
+     "means": "the floor comes from needs",
+     "next": "name the need that makes the difference"
+    },
+    {
+     "see": "the room is below zero",
+     "means": "then no want is left to cut",
+     "next": "write where help or more income could come from"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "Nia, who walks to work, and Omar, who drives 30 miles",
+      "e": "Omar finds a ride with a neighbor and pays half of the gas"
+     },
+     {
+      "p": "Eve, who lives alone, and Raj, who has two small children",
+      "e": "the older child starts school, and child care costs less"
+     },
+     {
+      "p": "Ito, who is healthy, and Bea, who needs medicine every day",
+      "e": "a cheaper form of the same medicine comes, and her doctor agrees"
+     },
+     {
+      "p": "Sol, who rents a room, and Kim, who has a lease for a whole house",
+      "e": "the lease ends, and Kim shares the house with a friend"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "fixed or variable, needed or wanted, share of the whole": "expense-categorization-and-analysis",
+  "how long savings last": "financial-foundation-assessment",
+  "dates of bills": "cash-flow-analysis-and-management",
+  "which want to give up": "never scored"
+ },
+ "sources": [
+  "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/",
+  "https://www.consumerfinance.gov/ask-cfpb/what-is-an-overdraft-en-1035/"
+ ],
+ "lines": {
+  "setleanorfree": "an invented household must live on less from next week; what is this cost for that week?",
+  "setleanorfree.s": "a contract or a fixed bill holds it, whatever is done this week",
+  "setleanorfree.l": "it cannot be zero, yet there is a leaner way",
+  "setleanorfree.f": "nothing that is needed stops without it",
+  "findthefloor.i1": "What is the baseline?",
+  "findthefloor.i1.why": "600 plus 250 is 850; the free part does not belong to the floor, and the lean amount counts",
+  "findthefloor.i2": "How much room is there above the baseline?",
+  "findthefloor.i2.why": "750 plus 150 is 900; 1,250 less 900 is 350",
+  "findthefloor.i3": "What does the month cost now?",
+  "findthefloor.i3.why": "160 less 80 is 80; 80 plus 30 is 110; 2,900 less 110 is 2,790",
+  "findthefloor.i4": "What is the least this month can cost with all needs paid?",
+  "findthefloor.i4.why": "1,300 plus 300 is 1,600; the free part does not belong to the floor, and the lean amount counts",
+  "findthefloor.i5": "How much of the income is not tied to the floor?",
+  "findthefloor.i5.why": "750 plus 300 is 1,050; 1,600 less 1,050 is 550",
+  "findthefloor.i6": "What is the new total?",
+  "findthefloor.i6.why": "120 less 60 is 60; 60 plus 30 is 90; 2,600 less 90 is 2,510",
+  "findthefloor.i7": "How low is the floor?",
+  "findthefloor.i7.why": "600 plus 350 is 950; the free part does not belong to the floor, and the lean amount counts",
+  "findthefloor.i8": "How large is the part that can be decided freely?",
+  "findthefloor.i8.why": "1,450 plus 250 is 1,700; 2,100 less 1,700 is 400",
+  "findthefloor.i9": "What will a month cost?",
+  "findthefloor.i9.why": "80 less 40 is 40; 40 plus 60 is 100; 2,550 less 100 is 2,450",
+  "findthefloor.i10": "What is the baseline?",
+  "findthefloor.i10.why": "1,000 plus 200 is 1,200; the free part does not belong to the floor, and the lean amount counts",
+  "findthefloor.i11": "How much room is there above the baseline?",
+  "findthefloor.i11.why": "1,200 plus 150 is 1,350; 1,800 less 1,350 is 450",
+  "findthefloor.i12": "What does the month cost now?",
+  "findthefloor.i12.why": "240 less 120 is 120; 120 plus 60 is 180; 1,750 less 180 is 1,570",
+  "findthefloor.i13": "What is the least this month can cost with all needs paid?",
+  "findthefloor.i13.why": "1,350 plus 350 is 1,700; the free part does not belong to the floor, and the lean amount counts",
+  "findthefloor.i14": "How much of the income is not tied to the floor?",
+  "findthefloor.i14.why": "1,350 plus 300 is 1,650; 2,000 less 1,650 is 350",
+  "findthefloor.i15": "What is the new total?",
+  "findthefloor.i15.why": "280 less 140 is 140; 140 plus 30 is 170; 1,500 less 170 is 1,330",
+  "findthefloor.i16": "How low is the floor?",
+  "findthefloor.i16.why": "700 plus 150 is 850; the free part does not belong to the floor, and the lean amount counts",
+  "findthefloor.i17": "How large is the part that can be decided freely?",
+  "findthefloor.i17.why": "1,250 plus 200 is 1,450; 1,850 less 1,450 is 400",
+  "findthefloor.i18": "What will a month cost?",
+  "findthefloor.i18.why": "280 less 140 is 140; 140 plus 90 is 230; 1,700 less 230 is 1,470",
+  "findthefloor.i19": "What is the baseline?",
+  "findthefloor.i19.why": "1,000 plus 150 is 1,150; the free part does not belong to the floor, and the lean amount counts",
+  "findthefloor.i20": "How much room is there above the baseline?",
+  "findthefloor.i20.why": "650 plus 200 is 850; 1,400 less 850 is 550",
+  "findthefloor.i21": "What does the month cost now?",
+  "findthefloor.i21.why": "80 less 40 is 40; 40 plus 150 is 190; 2,800 less 190 is 2,610",
+  "findthefloor.i22": "What is the least this month can cost with all needs paid?",
+  "findthefloor.i22.why": "1,100 plus 250 is 1,350; the free part does not belong to the floor, and the lean amount counts",
+  "findthefloor.i23": "How much of the income is not tied to the floor?",
+  "findthefloor.i23.why": "1,250 plus 300 is 1,550; 1,950 less 1,550 is 400",
+  "findthefloor.i24": "What is the new total?",
+  "findthefloor.i24.why": "280 less 140 is 140; 140 plus 60 is 200; 2,300 less 200 is 2,100",
+  "findthefloor.i25": "How low is the floor?",
+  "findthefloor.i25.why": "1,150 plus 150 is 1,300; the free part does not belong to the floor, and the lean amount counts",
+  "findthefloor.i26": "How large is the part that can be decided freely?",
+  "findthefloor.i26.why": "650 plus 250 is 900; 1,100 less 900 is 200",
+  "findthefloor.i27": "What will a month cost?",
+  "findthefloor.i27.why": "80 less 40 is 40; 40 plus 150 is 190; 2,650 less 190 is 2,460",
+  "findthefloor.i28": "What is the baseline?",
+  "findthefloor.i28.why": "1,200 plus 300 is 1,500; the free part does not belong to the floor, and the lean amount counts",
+  "findthefloor.i29": "How much room is there above the baseline?",
+  "findthefloor.i29.why": "900 plus 300 is 1,200; 1,550 less 1,200 is 350",
+  "findthefloor.i30": "What does the month cost now?",
+  "findthefloor.i30.why": "240 less 120 is 120; 120 plus 120 is 240; 2,200 less 240 is 1,960",
+  "findthefloor.i31": "What is the least this month can cost with all needs paid?",
+  "findthefloor.i31.why": "1,250 plus 350 is 1,600; the free part does not belong to the floor, and the lean amount counts",
+  "findthefloor.i32": "How much of the income is not tied to the floor?",
+  "findthefloor.i32.why": "850 plus 150 is 1,000; 1,400 less 1,000 is 400",
+  "findthefloor.i33": "What is the new total?",
+  "findthefloor.i33.why": "240 less 120 is 120; 120 plus 30 is 150; 1,800 less 150 is 1,650",
+  "findthefloor.i34": "How low is the floor?",
+  "findthefloor.i34.why": "700 plus 300 is 1,000; the free part does not belong to the floor, and the lean amount counts",
+  "findthefloor.i35": "How large is the part that can be decided freely?",
+  "findthefloor.i35.why": "1,250 plus 300 is 1,550; 1,800 less 1,550 is 250",
+  "findthefloor.i36": "What will a month cost?",
+  "findthefloor.i36.why": "280 less 140 is 140; 140 plus 90 is 230; 1,550 less 230 is 1,320",
+  "isthatthefloor.i1": "What is missing?",
+  "isthatthefloor.i1.why": "needs without a contract belong to the floor, too",
+  "isthatthefloor.i2": "What is the slip?",
+  "isthatthefloor.i2.why": "lean means less, not none",
+  "isthatthefloor.i3": "What is right?",
+  "isthatthefloor.i3.why": "what is needed depends on the person; medicine is taken as the doctor says",
+  "isthatthefloor.i4": "What was mixed up?",
+  "isthatthefloor.i4.why": "the group says that it can be changed, not that it is wrong",
+  "isthatthefloor.i5": "What is true?",
+  "isthatthefloor.i5.why": "set for now is not set forever",
+  "isthatthefloor.i6": "What can the first one save by giving up wants?",
+  "isthatthefloor.i6.why": "1,450 less 1,400 is 50",
+  "isthatthefloor.i7": "What should she do?",
+  "isthatthefloor.i7.why": "one month does not show all needs",
+  "isthatthefloor.i8": "What would be unfair advice?",
+  "isthatthefloor.i8.why": "below the floor there is no want left to cut",
+  "isthatthefloor.i9": "Where does his gas belong?",
+  "isthatthefloor.i9.why": "without it the pay stops; the amount can move a little",
+  "isthatthefloor.i10": "What would hold longer?",
+  "isthatthefloor.i10.why": "a plan has to be one a person can live with",
+  "isthatthefloor.i11": "How much of the 420 lies above the floor?",
+  "isthatthefloor.i11.why": "420 less 330 is 90",
+  "isthatthefloor.i12": "Is that right for now?",
+  "isthatthefloor.i12.why": "the contract holds; when it ends, it becomes a choice",
+  "isthatthefloor.i13": "Which group?",
+  "isthatthefloor.i13.why": "no contract holds them, and no need goes unmet",
+  "isthatthefloor.i14": "What is different?",
+  "isthatthefloor.i14.why": "the same bill can stand in two groups for two people",
+  "isthatthefloor.i15": "What does the difference of 700 tell?",
+  "isthatthefloor.i15.why": "2,200 less 1,500 is 700",
+  "isthatthefloor.i16": "What stands in the way?",
+  "isthatthefloor.i16.why": "large does not mean quick to change",
+  "isthatthefloor.i17": "What is a fair reading?",
+  "isthatthefloor.i17.why": "a floor belongs to a life, and lives change",
+  "isthatthefloor.i18": "What did the floor leave out?",
+  "isthatthefloor.i18.why": "a floor for one month does not hold what comes once a year",
+  "isthatthefloor.i19": "How should 140 be split?",
+  "isthatthefloor.i19.why": "140 less 30 is 110; the need is met by the first 30",
+  "isthatthefloor.i20": "What does the sum say?",
+  "isthatthefloor.i20.why": "100 less 96 is 4",
+  "isthatthefloor.i21": "Which way gives 60 and keeps the club?",
+  "isthatthefloor.i21.why": "25 plus 35 is 60",
+  "isthatthefloor.i22": "What was mixed up?",
+  "isthatthefloor.i22.why": "what is spent now holds choices, too",
+  "isthatthefloor.i23": "What happens to his floor?",
+  "isthatthefloor.i23.why": "he still pays for it, as part of a set bill",
+  "isthatthefloor.i24": "What did he learn about his floor?",
+  "isthatthefloor.i24.why": "a hard month shows the least that will do, for him"
+ }
+}

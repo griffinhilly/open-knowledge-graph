@@ -1,0 +1,187 @@
+{
+ "title": "Making one part stand out",
+ "intro": "You are learning to build a sentence so that your reader keeps the part that counts.",
+ "errors": {
+  "mixes-the-tools": {
+   "means": "You named another tool. Two tools can stand close together.",
+   "next": "Point to the words that do the work."
+  },
+  "overlooks-the-short-one": {
+   "means": "You missed the change of length. You may be reading for the sense.",
+   "next": "Count the words of the last two sentences."
+  },
+  "overlooks-the-return": {
+   "means": "You missed the word that comes back. It can look like chance.",
+   "next": "Underline each word that comes twice or more."
+  },
+  "overlooks-the-pointer": {
+   "means": "You missed the pointer, such as “it was … who” or “what … is.” It can look like a plain sentence.",
+   "next": "Say it without “it was” and see what is lost."
+  },
+  "hides-it-in-the-middle": {
+   "means": "This puts the wanted part in the middle. The fact is there, so it can seem enough.",
+   "next": "Cover all but the last words and see what is left."
+  },
+  "puts-it-first": {
+   "means": "This puts the wanted part at the front. The front is easy to see too.",
+   "next": "Read the note again and check which place it asks for."
+  },
+  "changes-the-facts": {
+   "means": "This sentence says something else, though the wanted word is there.",
+   "next": "Compare the facts one by one."
+  }
+ },
+ "tasks": {
+  "which-tool-does-it": {
+   "title": "Which tool?",
+   "about": "This checks that you can name the tool that gives a part its weight."
+  },
+  "leave-them-with-this": {
+   "title": "Leave them with this",
+   "about": "This checks that you can choose the build that puts the wanted part last."
+  },
+  "one-fact-three-headlines": {
+   "title": "One set of facts, three aims",
+   "materials": "paper, pencil",
+   "setup": "Facts, all invented:\n{f}.",
+   "say": "Choose three aims, for example {a}. Write two or three sentences for each aim, with no new facts. Use a different tool each time. Try a late surprise, a short sentence, a returning word or a pointer with “it was.” Cover all but the last three words. Do they carry the aim? Read all three to a partner, or yourself tomorrow. Which aim comes across without its name?",
+   "watch": [
+    {
+     "see": "If you add “sadly” and “luckily”:",
+     "means": "Then the word does the work, not the build.",
+     "next": "Take it out and move the parts."
+    },
+    {
+     "see": "If you use all the tools at once:",
+     "means": "All is loud, and nothing stands out.",
+     "next": "Keep one."
+    },
+    {
+     "see": "If your three versions differ in their facts:",
+     "means": "Then the comparison is lost.",
+     "next": "Go back to the list."
+    },
+    {
+     "see": "If your short sentence says nothing new:",
+     "means": "It stands out all the same, and disappoints.",
+     "next": "Give it the fact that counts."
+    }
+   ]
+  },
+  "what-does-it-hide": {
+   "title": "What does it hide?",
+   "materials": "paper, pencil",
+   "setup": "An invented line:\n{l}",
+   "say": "What are you left with after one reading? Write the plain facts in a list, all with the same weight. Which fact would you move to the end? Why? One view:\n{q}\nRebuild the line for a reader who has to decide something. Is the first version a lie? Find a fair word for it.",
+   "watch": [
+    {
+     "see": "If you say that it is all there, so it is fair:",
+     "means": "The facts are there in unequal light.",
+     "next": "Ask a hurried reader what they remember."
+    },
+    {
+     "see": "If you call it a trick at once:",
+     "means": "Every order gives weight to something.",
+     "next": "Say who gains by this one."
+    },
+    {
+     "see": "If your version stresses the opposite just as strongly:",
+     "means": "It would be fair to give both room.",
+     "next": "Try two sentences of equal length."
+    },
+    {
+     "see": "If you see no other order:",
+     "means": "Start from the last word.",
+     "next": "Let your list help."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "tool": "Which tool gives one part its weight here? Tap one. Then tap the check mark.",
+  "tool.e": "The news waits at the very end of one sentence.",
+  "tool.s": "The pattern breaks, and the short one stands out.",
+  "tool.r": "The same word returns on purpose.",
+  "tool.p": "The build points at one part and sets it apart from others.",
+  "tool.e1": "“A goat” is the last word.",
+  "tool.s1": "One word follows a long line.",
+  "tool.r1": "“Rain” comes three times.",
+  "tool.p1": "It points at the youngest and not the others.",
+  "tool.e2": "“Onions” comes last.",
+  "tool.s2": "Three words follow a long sentence.",
+  "tool.r2": "“We waited” comes three times.",
+  "tool.p2": "“What … is” points at the doctor.",
+  "tool.e3": "“Debts” comes last.",
+  "tool.s3": "Two words follow a long sentence.",
+  "tool.r3": "“No” comes three times.",
+  "tool.p3": "It points at the waiting, not the rest.",
+  "tool.e4": "“The mailman” comes last.",
+  "tool.s4": "Two words follow a long sentence.",
+  "tool.r4": "“Ask” comes three times.",
+  "tool.p4": "“It was … that” points at the time.",
+  "tool.e5": "“Taxes” comes last.",
+  "tool.s5": "Two words follow a long sentence.",
+  "tool.r5": "“With the” and each noun come back.",
+  "tool.p5": "“What … was” points at the sneeze.",
+  "tool.e6": "“Slippers” comes last.",
+  "tool.s6": "Three words follow a long sentence.",
+  "tool.r6": "“Slow” comes three times.",
+  "tool.p6": "It points at this kitchen and nowhere else.",
+  "tool.e7": "“Blank” comes last.",
+  "tool.s7": "Two words follow a long sentence.",
+  "tool.r7": "“Called it art” comes three times.",
+  "tool.p7": "“What … is” points at the noise.",
+  "tool.e8": "“The bride” comes last.",
+  "tool.s8": "Two words follow a long sentence.",
+  "tool.r8": "“Every spring” comes three times.",
+  "tool.p8": "“It is … that” points at “you.”",
+  "end.i1": "Read the note. Which version does what it asks and keeps the facts? Tap one. Then tap the check mark.",
+  "end.i1.why": "“Works” is the last word.",
+  "end.i2": "Read the note. Which version does what it asks and keeps the facts? Tap one. Then tap the check mark.",
+  "end.i2.why": "The passive lets the doer stand last.",
+  "end.i3": "Read the note. Which version does what it asks and keeps the facts? Tap one. Then tap the check mark.",
+  "end.i3.why": "“A meal” comes last.",
+  "end.i4": "Read the note. Which version does what it asks and keeps the facts? Tap one. Then tap the check mark.",
+  "end.i4.why": "The facts are the same, with another end.",
+  "end.i5": "Read the note. Which version does what it asks and keeps the facts? Tap one. Then tap the check mark.",
+  "end.i5.why": "“Nobody was hurt” closes the sentence.",
+  "end.i6": "Read the note. Which version does what it asks and keeps the facts? Tap one. Then tap the check mark.",
+  "end.i6.why": "The first version does it already.",
+  "end.i7": "Read the note. Which version does what it asks and keeps the facts? Tap one. Then tap the check mark.",
+  "end.i7.why": "“Won the race” comes last.",
+  "end.i8": "Read the note. Which version does what it asks and keeps the facts? Tap one. Then tap the check mark.",
+  "end.i8.why": "“His own pocket” comes last.",
+  "end.i9": "Read the note. Which version does what it asks and keeps the facts? Tap one. Then tap the check mark.",
+  "end.i9.why": "“Three” is the last word.",
+  "end.i10": "Read the note. Which version does what it asks and keeps the facts? Tap one. Then tap the check mark.",
+  "end.i10.why": "Nothing has to move.",
+  "end.i11": "Read the note. Which version does what it asks and keeps the facts? Tap one. Then tap the check mark.",
+  "end.i11.why": "“No” is the last word.",
+  "end.i12": "Read the note. Which version does what it asks and keeps the facts? Tap one. Then tap the check mark.",
+  "end.i12.why": "“Clean” is the last word.",
+  "end.i13": "Read the note. Which version does what it asks and keeps the facts? Tap one. Then tap the check mark.",
+  "end.i13.why": "“A single vote” comes last.",
+  "end.i14": "Read the note. Which version does what it asks and keeps the facts? Tap one. Then tap the check mark.",
+  "end.i14.why": "The reason closes the sentence.",
+  "end.i15": "Read the note. Which version does what it asks and keeps the facts? Tap one. Then tap the check mark.",
+  "end.i15.why": "“Soap” comes last.",
+  "end.i16": "Read the note. Which version does what it asks and keeps the facts? Tap one. Then tap the check mark.",
+  "end.i16.why": "“Looked perfect” comes last.",
+  "end.i17": "Read the note. Which version does what it asks and keeps the facts? Tap one. Then tap the check mark.",
+  "end.i17.why": "“Nine floors” comes last.",
+  "end.i18": "Read the note. Which version does what it asks and keeps the facts? Tap one. Then tap the check mark.",
+  "end.i18.why": "“Two strangers” comes last.",
+  "end.i19": "Read the note. Which version does what it asks and keeps the facts? Tap one. Then tap the check mark.",
+  "end.i19.why": "“For years” comes last.",
+  "end.i20": "Read the note. Which version does what it asks and keeps the facts? Tap one. Then tap the check mark.",
+  "end.i20.why": "“Canceled” is the last word.",
+  "end.i21": "Read the note. Which version does what it asks and keeps the facts? Tap one. Then tap the check mark.",
+  "end.i21.why": "“The last second” comes last.",
+  "end.i22": "Read the note. Which version does what it asks and keeps the facts? Tap one. Then tap the check mark.",
+  "end.i22.why": "The condition closes it already.",
+  "end.i23": "Read the note. Which version does what it asks and keeps the facts? Tap one. Then tap the check mark.",
+  "end.i23.why": "“Free” is the last word.",
+  "end.i24": "Read the note. Which version does what it asks and keeps the facts? Tap one. Then tap the check mark.",
+  "end.i24.why": "The name comes last."
+ }
+}

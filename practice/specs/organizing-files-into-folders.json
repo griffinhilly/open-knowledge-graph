@@ -1,0 +1,1014 @@
+{
+ "topic": "organizing-files-into-folders",
+ "learner": "self",
+ "understand": {
+  "tree": "folders can lie in folders: a tree; the way to a file is its path, such as School/Math/fractions.docx",
+  "carry": "what you do to a folder happens to all in it: move, rename, copy, delete",
+  "copy": "move: one file, new place; copy: two files, and from now on each goes its own way",
+  "test": "a good level passes two tests: each file has a place (no gap), and only one (no overlap)",
+  "why": "an overlap comes from two questions on one level, or from one folder that is part of another; a gap from something nobody thought of",
+  "rest": "a folder “Other” closes gaps, but when it becomes the fullest one the tree needs a new branch",
+  "trash": "deleted things usually wait in the trash for a while; from a USB stick or a shared drive they are often gone at once"
+ },
+ "can": {
+  "follow": {
+   "claim": "explain",
+   "does": "follows a file through several steps and names its path"
+  },
+  "level": {
+   "claim": "recognize",
+   "does": "tests one level for overlaps and gaps"
+  },
+  "split": {
+   "claim": "produce",
+   "does": "finds a rule that divides a full folder"
+  },
+  "move": {
+   "claim": "transfer",
+   "does": "plans a move so that nothing is lost and others find their way"
+  }
+ },
+ "errors": {
+  "skips-a-step": {
+   "looks": "gives the place before one of the steps",
+   "suggests": "may have followed the file and not its folder",
+   "next": "write the path anew after each step"
+  },
+  "mixes-copy-and-move": {
+   "looks": "has one file too many or too few",
+   "suggests": "may take copying for moving",
+   "next": "after a copy there are two; after a move there is one"
+  },
+  "loses-a-level": {
+   "looks": "leaves out a folder on the way",
+   "suggests": "may have thought that only the file travels",
+   "next": "does the inner folder still exist? then it stands in the path"
+  },
+  "overlooks-the-overlap": {
+   "looks": "thinks that one folder is right although two fit",
+   "suggests": "may stop at the first folder that fits",
+   "next": "when one fits, try the others as well"
+  },
+  "overlooks-the-gap": {
+   "looks": "puts a file where it does not belong",
+   "suggests": "may feel that it has to go somewhere",
+   "next": "say the folder name and the file together: is it one?"
+  },
+  "doubts-a-clean-level": {
+   "looks": "sees a fault where there is none",
+   "suggests": "may look for a trap",
+   "next": "say for each file: only here, because ..."
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-place-two-or-none",
+   "can": "level",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "level",
+    "silent": true,
+    "groups": {
+     "one": "exactly one place",
+     "two": "two places fit",
+     "no": "no place at all"
+    },
+    "items": [
+     {
+      "t": "Folders: Math, History\nFile: a report on Roman roads",
+      "g": "one",
+      "e": {
+       "two": "doubts-a-clean-level",
+       "no": "doubts-a-clean-level"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Folders: before noon, from noon on\nFile: photo taken at 12:00",
+      "g": "one",
+      "e": {
+       "two": "doubts-a-clean-level",
+       "no": "doubts-a-clean-level"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Folders: Dogs, All other animals\nFile: notes on a snail",
+      "g": "one",
+      "e": {
+       "two": "doubts-a-clean-level",
+       "no": "doubts-a-clean-level"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Folders: done, not done yet\nFile: a poster, half ready",
+      "g": "one",
+      "e": {
+       "two": "doubts-a-clean-level",
+       "no": "doubts-a-clean-level"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Folders: 2025, 2026\nFile: a letter of May 2025",
+      "g": "one",
+      "e": {
+       "two": "doubts-a-clean-level",
+       "no": "doubts-a-clean-level"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Folders: Songs with words, Pieces without words\nFile: a drum solo",
+      "g": "one",
+      "e": {
+       "two": "doubts-a-clean-level",
+       "no": "doubts-a-clean-level"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Folders: Kim, Noor, Both together\nFile: the poster by Kim and Noor",
+      "g": "one",
+      "e": {
+       "two": "doubts-a-clean-level",
+       "no": "doubts-a-clean-level"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Folders: under 10 pages, 10 pages or more\nFile: a report of exactly 10 pages",
+      "g": "one",
+      "e": {
+       "two": "doubts-a-clean-level",
+       "no": "doubts-a-clean-level"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Folders: Letters I got, Letters I wrote\nFile: my answer to Grandma’s card",
+      "g": "one",
+      "e": {
+       "two": "doubts-a-clean-level",
+       "no": "doubts-a-clean-level"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Folders: Soups, Cakes, Other recipes\nFile: a recipe for flat bread",
+      "g": "one",
+      "e": {
+       "two": "doubts-a-clean-level",
+       "no": "doubts-a-clean-level"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Folders: Lake trip, City trip\nFile: a photo of the boat on the lake trip",
+      "g": "one",
+      "e": {
+       "two": "doubts-a-clean-level",
+       "no": "doubts-a-clean-level"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Folders: Trips, Photos\nFile: a photo from a trip",
+      "g": "two",
+      "e": {
+       "one": "overlooks-the-overlap",
+       "no": "overlooks-the-overlap"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Folders: Animals, Pets\nFile: notes on my cat",
+      "g": "two",
+      "e": {
+       "one": "overlooks-the-overlap",
+       "no": "overlooks-the-overlap"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Folders: Homework, Biology\nFile: biology homework",
+      "g": "two",
+      "e": {
+       "one": "overlooks-the-overlap",
+       "no": "overlooks-the-overlap"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Folders: 1 to 10, 10 to 20\nFile: photo number 10",
+      "g": "two",
+      "e": {
+       "one": "overlooks-the-overlap",
+       "no": "overlooks-the-overlap"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Folders: Important, School\nFile: your school report",
+      "g": "two",
+      "e": {
+       "one": "overlooks-the-overlap",
+       "no": "overlooks-the-overlap"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Folders: Winter, December\nFile: a picture of December 28",
+      "g": "two",
+      "e": {
+       "one": "overlooks-the-overlap",
+       "no": "overlooks-the-overlap"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Folders: From Dad, Music\nFile: a song that Dad sent",
+      "g": "two",
+      "e": {
+       "one": "overlooks-the-overlap",
+       "no": "overlooks-the-overlap"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Folders: New, Garden\nFile: today’s plan of the garden",
+      "g": "two",
+      "e": {
+       "one": "overlooks-the-overlap",
+       "no": "overlooks-the-overlap"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Folders: Sports, Swimming\nFile: times of the swimming race",
+      "g": "two",
+      "e": {
+       "one": "overlooks-the-overlap",
+       "no": "overlooks-the-overlap"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Folders: Pictures, Finished\nFile: a finished drawing, scanned",
+      "g": "two",
+      "e": {
+       "one": "overlooks-the-overlap",
+       "no": "overlooks-the-overlap"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Folders: Science, Math\nFile: a table of measurements with averages, made for both subjects",
+      "g": "two",
+      "e": {
+       "one": "overlooks-the-overlap",
+       "no": "overlooks-the-overlap"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Folders: Club, Friends\nFile: a letter from your friend about the club",
+      "g": "two",
+      "e": {
+       "one": "overlooks-the-overlap",
+       "no": "overlooks-the-overlap"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Folders: Cats, Dogs\nFile: notes on horses",
+      "g": "no",
+      "e": {
+       "one": "overlooks-the-gap",
+       "two": "overlooks-the-gap"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Folders: Monday, Tuesday, Wednesday\nFile: the plan for Friday",
+      "g": "no",
+      "e": {
+       "one": "overlooks-the-gap",
+       "two": "overlooks-the-gap"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Folders: under 10 pages, more than 10 pages\nFile: a story of exactly 10 pages",
+      "g": "no",
+      "e": {
+       "one": "overlooks-the-gap",
+       "two": "overlooks-the-gap"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Folders: Spring, Summer, Fall\nFile: a photo of the frozen pond in January",
+      "g": "no",
+      "e": {
+       "one": "overlooks-the-gap",
+       "two": "overlooks-the-gap"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Folders: Songs, Poems\nFile: a recipe for soup",
+      "g": "no",
+      "e": {
+       "one": "overlooks-the-gap",
+       "two": "overlooks-the-gap"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Folders: Math, History, Biology\nFile: the lunch menu",
+      "g": "no",
+      "e": {
+       "one": "overlooks-the-gap",
+       "two": "overlooks-the-gap"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Folders: Letters from 2024, Letters from 2026\nFile: a letter of May 2025",
+      "g": "no",
+      "e": {
+       "one": "overlooks-the-gap",
+       "two": "overlooks-the-gap"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Folders: Mom, Dad\nFile: a drawing by your sister",
+      "g": "no",
+      "e": {
+       "one": "overlooks-the-gap",
+       "two": "overlooks-the-gap"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Folders: Drums, Flute\nFile: notes for the violin",
+      "g": "no",
+      "e": {
+       "one": "overlooks-the-gap",
+       "two": "overlooks-the-gap"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "Folders: PDF, Pictures\nFile: a recording of your voice",
+      "g": "no",
+      "e": {
+       "one": "overlooks-the-gap",
+       "two": "overlooks-the-gap"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "Folders: Europe, Asia, Africa\nFile: a report on Peru",
+      "g": "no",
+      "e": {
+       "one": "overlooks-the-gap",
+       "two": "overlooks-the-gap"
+      },
+      "w": "r34"
+     }
+    ]
+   }
+  },
+  {
+   "id": "follow-the-file",
+   "can": "follow",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "trace",
+    "silent": true,
+    "items": [
+     {
+      "id": "i1",
+      "show": "At the start: Party/list.txt\n1. You move list.txt into the folder Home.\n2. You rename the folder Home to June.",
+      "a": "June/list.txt",
+      "no": {
+       "June/list.txt and Party/list.txt": "mixes-copy-and-move",
+       "Party/list.txt": "skips-a-step"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "At the start: Band/song.mp3\n1. You move song.mp3 into the folder Music.\n2. You rename the folder Music to Concert.",
+      "a": "Concert/song.mp3",
+      "no": {
+       "Band/song.mp3 and Concert/song.mp3": "mixes-copy-and-move",
+       "Band/song.mp3": "skips-a-step"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "At the start: Fair/plan.docx\n1. You move plan.docx into the folder Tasks.\n2. You rename the folder Tasks to Team.",
+      "a": "Team/plan.docx",
+      "no": {
+       "Fair/plan.docx and Team/plan.docx": "mixes-copy-and-move",
+       "Fair/plan.docx": "skips-a-step"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "At the start: Party/list.txt\n1. You copy list.txt into the folder Home.\n2. You rename the folder Party to June.",
+      "a": "Home/list.txt and June/list.txt",
+      "no": {
+       "Home/list.txt and Party/list.txt": "skips-a-step",
+       "Home/list.txt": "mixes-copy-and-move"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "At the start: Texts/poem.txt\n1. You copy poem.txt into the folder Club.\n2. You rename the folder Texts to May.",
+      "a": "Club/poem.txt and May/poem.txt",
+      "no": {
+       "Club/poem.txt and Texts/poem.txt": "skips-a-step",
+       "Club/poem.txt": "mixes-copy-and-move"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "At the start: Trip/map.pdf\n1. You copy map.pdf into the folder School.\n2. You rename the folder Trip to Lake.",
+      "a": "Lake/map.pdf and School/map.pdf",
+      "no": {
+       "School/map.pdf and Trip/map.pdf": "skips-a-step",
+       "School/map.pdf": "mixes-copy-and-move"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "At the start: Trip/map.pdf\n1. You move the folder Trip into the folder School.\n2. You rename the folder School to Lake.",
+      "a": "Lake/Trip/map.pdf",
+      "no": {
+       "Lake/map.pdf": "loses-a-level",
+       "Trip/map.pdf": "skips-a-step"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "At the start: Party/list.txt\n1. You move the folder Party into the folder Home.\n2. You rename the folder Home to June.",
+      "a": "June/Party/list.txt",
+      "no": {
+       "June/list.txt": "loses-a-level",
+       "June/Party/list.txt and Party/list.txt": "mixes-copy-and-move"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "At the start: Band/song.mp3\n1. You move the folder Band into the folder Music.\n2. You rename the folder Music to Concert.",
+      "a": "Concert/Band/song.mp3",
+      "no": {
+       "Concert/song.mp3": "loses-a-level",
+       "Band/song.mp3 and Concert/Band/song.mp3": "mixes-copy-and-move"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "At the start: Party/list.txt\n1. You copy list.txt into the folder Home.\n2. You delete the list.txt in the folder Party.",
+      "a": "Home/list.txt",
+      "no": {
+       "nowhere: only in the trash": "skips-a-step",
+       "Home/list.txt and Party/list.txt": "skips-a-step"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "At the start: Fair/plan.docx\n1. You copy plan.docx into the folder Tasks.\n2. You delete the plan.docx in the folder Fair.",
+      "a": "Tasks/plan.docx",
+      "no": {
+       "nowhere: only in the trash": "skips-a-step",
+       "Fair/plan.docx and Tasks/plan.docx": "skips-a-step"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "At the start: Band/song.mp3\n1. You copy song.mp3 into the folder Music.\n2. You delete the song.mp3 in the folder Band.",
+      "a": "Music/song.mp3",
+      "no": {
+       "nowhere: only in the trash": "skips-a-step",
+       "Band/song.mp3 and Music/song.mp3": "skips-a-step"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "At the start: Fair/plan.docx\n1. You delete the folder Fair.\n2. You take it back out of the trash.\n3. You move plan.docx into the folder Later.",
+      "a": "Later/plan.docx",
+      "no": {
+       "Fair/plan.docx and Later/plan.docx": "mixes-copy-and-move",
+       "nowhere: only in the trash": "skips-a-step"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "At the start: Birds/owl.jpg\n1. You delete the folder Birds.\n2. You take it back out of the trash.\n3. You move owl.jpg into the folder Best.",
+      "a": "Best/owl.jpg",
+      "no": {
+       "Best/owl.jpg and Birds/owl.jpg": "mixes-copy-and-move",
+       "nowhere: only in the trash": "skips-a-step"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "At the start: Band/song.mp3\n1. You delete the folder Band.\n2. You take it back out of the trash.\n3. You move song.mp3 into the folder Old.",
+      "a": "Old/song.mp3",
+      "no": {
+       "Band/song.mp3 and Old/song.mp3": "mixes-copy-and-move",
+       "nowhere: only in the trash": "skips-a-step"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "At the start: Band/song.mp3\n1. You rename song.mp3 to final-song.mp3.\n2. You copy final-song.mp3 into the folder Music.",
+      "a": "Band/final-song.mp3 and Music/final-song.mp3",
+      "no": {
+       "Band/final-song.mp3 and Music/song.mp3": "skips-a-step",
+       "Music/final-song.mp3": "mixes-copy-and-move"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "At the start: Party/list.txt\n1. You rename list.txt to final-list.txt.\n2. You copy final-list.txt into the folder Home.",
+      "a": "Home/final-list.txt and Party/final-list.txt",
+      "no": {
+       "Home/final-list.txt and Party/list.txt": "skips-a-step",
+       "Home/final-list.txt": "mixes-copy-and-move"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "At the start: Trip/map.pdf\n1. You rename map.pdf to final-map.pdf.\n2. You copy final-map.pdf into the folder School.",
+      "a": "School/final-map.pdf and Trip/final-map.pdf",
+      "no": {
+       "School/final-map.pdf and Trip/map.pdf": "skips-a-step",
+       "School/final-map.pdf": "mixes-copy-and-move"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "At the start: School/Trip/map.pdf\n1. You move the folder Trip into the folder Done.\n2. You rename the folder Done to Lake.",
+      "a": "Lake/Trip/map.pdf",
+      "no": {
+       "Lake/map.pdf": "loses-a-level",
+       "School/Trip/map.pdf": "skips-a-step"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "At the start: Tasks/Fair/plan.docx\n1. You move the folder Fair into the folder Later.\n2. You rename the folder Later to Team.",
+      "a": "Team/Fair/plan.docx",
+      "no": {
+       "Team/plan.docx": "loses-a-level",
+       "Tasks/Fair/plan.docx and Team/Fair/plan.docx": "mixes-copy-and-move"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "At the start: Music/Band/song.mp3\n1. You move the folder Band into the folder Old.\n2. You rename the folder Old to Concert.",
+      "a": "Concert/Band/song.mp3",
+      "no": {
+       "Concert/song.mp3": "loses-a-level",
+       "Concert/Band/song.mp3 and Music/Band/song.mp3": "mixes-copy-and-move"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "At the start: Tasks/Fair/plan.docx\n1. You move plan.docx into the folder Tasks.\n2. You delete the folder Fair.",
+      "a": "Tasks/plan.docx",
+      "no": {
+       "nowhere: only in the trash": "skips-a-step",
+       "Tasks/Fair/plan.docx": "skips-a-step"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "At the start: School/Trip/map.pdf\n1. You move map.pdf into the folder School.\n2. You delete the folder Trip.",
+      "a": "School/map.pdf",
+      "no": {
+       "nowhere: only in the trash": "skips-a-step",
+       "School/Trip/map.pdf": "skips-a-step"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "At the start: Photos/Birds/owl.jpg\n1. You move owl.jpg into the folder Photos.\n2. You delete the folder Birds.",
+      "a": "Photos/owl.jpg",
+      "no": {
+       "nowhere: only in the trash": "skips-a-step",
+       "Photos/Birds/owl.jpg": "skips-a-step"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "At the start: Trip/map.pdf\n1. You copy the folder Trip into the folder School.\n2. You rename the map.pdf in the folder Trip to new-map.pdf.",
+      "a": "School/Trip/map.pdf and Trip/new-map.pdf",
+      "no": {
+       "School/Trip/map.pdf and Trip/map.pdf": "skips-a-step",
+       "Trip/new-map.pdf": "mixes-copy-and-move"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "At the start: Birds/owl.jpg\n1. You copy the folder Birds into the folder Photos.\n2. You rename the owl.jpg in the folder Birds to new-owl.jpg.",
+      "a": "Birds/new-owl.jpg and Photos/Birds/owl.jpg",
+      "no": {
+       "Birds/owl.jpg and Photos/Birds/owl.jpg": "skips-a-step",
+       "Birds/new-owl.jpg": "mixes-copy-and-move"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "At the start: Texts/poem.txt\n1. You copy the folder Texts into the folder Club.\n2. You rename the poem.txt in the folder Texts to new-poem.txt.",
+      "a": "Club/Texts/poem.txt and Texts/new-poem.txt",
+      "no": {
+       "Club/Texts/poem.txt and Texts/poem.txt": "skips-a-step",
+       "Texts/new-poem.txt": "mixes-copy-and-move"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "At the start: Band/song.mp3\n1. You move song.mp3 into the folder Music.\n2. You move the folder Music into the folder Old.\n3. You rename the folder Old to Concert.",
+      "a": "Concert/Music/song.mp3",
+      "no": {
+       "Concert/song.mp3": "loses-a-level",
+       "Band/song.mp3 and Concert/Music/song.mp3": "mixes-copy-and-move"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "At the start: Trip/map.pdf\n1. You move map.pdf into the folder School.\n2. You move the folder School into the folder Done.\n3. You rename the folder Done to Lake.",
+      "a": "Lake/School/map.pdf",
+      "no": {
+       "Lake/map.pdf": "loses-a-level",
+       "Lake/School/map.pdf and Trip/map.pdf": "mixes-copy-and-move"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "At the start: Birds/owl.jpg\n1. You move owl.jpg into the folder Photos.\n2. You move the folder Photos into the folder Best.\n3. You rename the folder Best to Zoo.",
+      "a": "Zoo/Photos/owl.jpg",
+      "no": {
+       "Zoo/owl.jpg": "loses-a-level",
+       "Birds/owl.jpg and Zoo/Photos/owl.jpg": "mixes-copy-and-move"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "At the start: Texts/poem.txt\n1. You copy poem.txt into the folder Club.\n2. You move the folder Club into the folder Archive.",
+      "a": "Archive/Club/poem.txt and Texts/poem.txt",
+      "no": {
+       "Club/poem.txt and Texts/poem.txt": "skips-a-step",
+       "Archive/Club/poem.txt": "mixes-copy-and-move"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "At the start: Party/list.txt\n1. You copy list.txt into the folder Home.\n2. You move the folder Home into the folder Shop.",
+      "a": "Party/list.txt and Shop/Home/list.txt",
+      "no": {
+       "Home/list.txt and Party/list.txt": "skips-a-step",
+       "Shop/Home/list.txt": "mixes-copy-and-move"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "At the start: Trip/map.pdf\n1. You copy map.pdf into the folder School.\n2. You move the folder School into the folder Done.",
+      "a": "Done/School/map.pdf and Trip/map.pdf",
+      "no": {
+       "School/map.pdf and Trip/map.pdf": "skips-a-step",
+       "Done/School/map.pdf": "mixes-copy-and-move"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "At the start: School/Trip/map.pdf\n1. You rename the folder Trip to Lake.\n2. You move the folder Lake into the folder Done.",
+      "a": "Done/Lake/map.pdf",
+      "no": {
+       "Done/map.pdf": "loses-a-level",
+       "Done/Lake/map.pdf and School/Trip/map.pdf": "mixes-copy-and-move"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "At the start: Club/Texts/poem.txt\n1. You rename the folder Texts to May.\n2. You move the folder May into the folder Archive.",
+      "a": "Archive/May/poem.txt",
+      "no": {
+       "Archive/poem.txt": "loses-a-level",
+       "Archive/May/poem.txt and Club/Texts/poem.txt": "mixes-copy-and-move"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "At the start: Music/Band/song.mp3\n1. You rename the folder Band to Concert.\n2. You move the folder Concert into the folder Old.",
+      "a": "Old/Concert/song.mp3",
+      "no": {
+       "Old/song.mp3": "loses-a-level",
+       "Music/Band/song.mp3": "skips-a-step"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "At the start: Band/song.mp3\n1. You move song.mp3 into the folder Music.\n2. You delete the folder Music.",
+      "a": "nowhere: only in the trash",
+      "no": {
+       "Band/song.mp3": "skips-a-step",
+       "Music/song.mp3": "skips-a-step"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "At the start: Birds/owl.jpg\n1. You move owl.jpg into the folder Photos.\n2. You delete the folder Photos.",
+      "a": "nowhere: only in the trash",
+      "no": {
+       "Birds/owl.jpg": "skips-a-step",
+       "Photos/owl.jpg": "skips-a-step"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "At the start: Party/list.txt\n1. You move list.txt into the folder Home.\n2. You delete the folder Home.",
+      "a": "nowhere: only in the trash",
+      "no": {
+       "Party/list.txt": "skips-a-step",
+       "Home/list.txt": "skips-a-step"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "split-the-full-folder",
+   "can": "split",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "Photos of a year",
+      "f": "lake in July, three birthdays, the new cat, snow, a school play, forty of the garden, two of a lost key, a sunset",
+      "a": "by month",
+      "b": "by event",
+      "q": "the picture of the key; all pictures for Grandma’s calendar"
+     },
+     {
+      "n": "Files of a school newspaper",
+      "f": "articles for issue 1 and 2, photos for both, a list of writers, two letters from readers, the logo, a bill from the printer",
+      "a": "by issue",
+      "b": "by kind",
+      "q": "everything that the printer needs for issue 2; the logo"
+     },
+     {
+      "n": "Files of a drummer",
+      "f": "exercises, nine songs, films of concerts, a list of dates, manuals, a bill, a letter from the teacher",
+      "a": "by band",
+      "b": "by kind",
+      "q": "all for tonight’s concert; the manual"
+     },
+     {
+      "n": "Recipes, 60 of them",
+      "f": "soups, breads, cakes, two for people who must not eat nuts, five from Aunt Lin, one that nobody understands",
+      "a": "by dish",
+      "b": "by season",
+      "q": "something without nuts; what Aunt Lin sent"
+     }
+    ]
+   },
+   "materials": "paper and a pencil; slips of paper help",
+   "setup": "a folder that has grown too full: {n} | in it: {f}",
+   "ask": "draw two trees for it: one divides {a}, the other {b} | test both for gaps and overlaps: where does each file go? | now two searches: {q}; count the folders one has to open in each tree | which tree wins, and for whose searches? | write the rule in one sentence, so that a stranger would file the next thing in the same place | where will this rule break in a year?",
+   "watch": [
+    {
+     "see": "one folder “Other” holds half of the files",
+     "means": "the rule does not fit what is there",
+     "next": "look into “Other”: which three things belong together?"
+    },
+    {
+     "see": "both trees are equally good",
+     "means": "that happens; then the searches decide",
+     "next": "which question do you ask most often?"
+    },
+    {
+     "see": "the tree has five levels",
+     "means": "each level costs a step",
+     "next": "can two levels be one name, such as 2026-05-lake?"
+    },
+    {
+     "see": "files could go into two places",
+     "means": "two questions on one level",
+     "next": "choose one question; put the other into the file name"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-move-with-a-plan",
+   "can": "move",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "four people share a folder with 80 files, and one of them wants to put it in order",
+      "x": "the others know the old places by heart",
+      "v": "ask first, agree on the tree, choose an hour when nobody works in it"
+     },
+     {
+      "c": "you want to sort your own school folder on a laptop, and there is no copy of it",
+      "x": "a slip with the trash would cost a year of work",
+      "v": "make a copy on another drive first, then sort, then throw away"
+     },
+     {
+      "c": "a club gets a new secretary",
+      "x": "the old one alone knows where everything is",
+      "v": "write one page: what lies where, and the rule for new files"
+     },
+     {
+      "c": "a text links to pictures that lie beside it in the same folder",
+      "x": "if only the text moves, it may no longer find its pictures",
+      "v": "move the whole folder, then open the text and look"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the case: {c} | the difficulty: {x}",
+   "ask": "write a plan in five steps; the first one makes sure that nothing can be lost | one important point: {v}; is it in your plan? | mark the step that cannot be undone, and put a check in front of it | what do you tell the others: two sentences | read the plan as somebody who was away last week: would they find their file?",
+   "watch": [
+    {
+     "see": "begins with deleting",
+     "means": "the one step that hurts",
+     "next": "put it last, after a look"
+    },
+    {
+     "see": "forgets the others",
+     "means": "for them the files have vanished",
+     "next": "one line in the group before, one after"
+    },
+    {
+     "see": "wants to do it all at once",
+     "means": "long moves are often left half done",
+     "next": "one folder a day, and the old and the new tree never mixed"
+    }
+   ],
+   "safety": "carry it out only with files that are yours or that you were asked to sort; look before you delete"
+  }
+ ],
+ "left_out": {
+  "where one file has its home, how many folders": "file-management-and-organization",
+  "names": "file-naming-and-organization-practices",
+  "copies against loss": "backup-and-data-protection",
+  "read a drawn tree": "what-is-a-folder",
+  "find the error": "inside the game one-place-two-or-none",
+  "the paths in follow-the-file": "worked out by a script"
+ },
+ "sources": [
+  "the paths: worked out by script",
+  "https://learn.microsoft.com/en-us/answers/questions/5911995/deleted-files (summary only: files from USB and network drives often skip the Recycle Bin)",
+  "overlap and gap: plain reasoning",
+  "https://askleo.com/why-arent-deleted-files-always-moved-into-the-recycle-bin/ (opened: USB sticks and network drives typically have no recycle bin)"
+ ],
+ "lines": {
+  "level": "how many of the folders can the file go into?",
+  "level.one": "the file fits one folder only",
+  "level.two": "the file fits both folders",
+  "level.no": "none of the folders fits",
+  "level.r1": "Roads are no sum, so it can only be history.",
+  "level.r2": "“From noon on” takes in noon itself. Every hour lies on one side only.",
+  "level.r3": "One folder takes dogs, the other takes the rest, so nothing falls between.",
+  "level.r4": "A task is done or it is not. Half ready is not done.",
+  "level.r5": "The letter has one date, and there is a folder for that year.",
+  "level.r6": "There are words or there are none.",
+  "level.r7": "The third folder takes what the first two would quarrel about.",
+  "level.r8": "The rule says where exactly 10 belongs.",
+  "level.r9": "I wrote it. That a card came before changes nothing.",
+  "level.r10": "“Other recipes” catches what is neither soup nor cake.",
+  "level.r11": "It comes from one of the two trips only.",
+  "level.r12": "It is a photo, and it is from a trip. The folders answer two different questions.",
+  "level.r13": "Every pet is an animal, so the one folder lies inside the other.",
+  "level.r14": "One folder asks what kind of thing it is, the other what it is about.",
+  "level.r15": "The number 10 stands in both.",
+  "level.r16": "It is from school and it matters.",
+  "level.r17": "In the north December 28 is in winter and in December.",
+  "level.r18": "One folder goes by the person, the other by the kind.",
+  "level.r19": "It is new today and about the garden. “New” also stops being true.",
+  "level.r20": "Swimming is a sport, so both names fit.",
+  "level.r21": "It is a picture and it is finished.",
+  "level.r22": "It was made for both, so two folders have the same right to it.",
+  "level.r23": "The sender is a friend, and the topic is the club.",
+  "level.r24": "A horse is neither. A folder for other animals is missing.",
+  "level.r25": "Two working days have no folder.",
+  "level.r26": "“Under” and “more than” both leave out the 10 itself.",
+  "level.r27": "One season has been forgotten.",
+  "level.r28": "It has neither tune nor verse.",
+  "level.r29": "It belongs to no subject. Life at school needs a folder of its own.",
+  "level.r30": "There is a hole between the years.",
+  "level.r31": "She is a third person, and nobody made a folder for her.",
+  "level.r32": "A third instrument has come, and the folders have not grown with it.",
+  "level.r33": "A sound is neither a PDF nor a picture.",
+  "level.r34": "Peru lies in South America.",
+  "trace.i1": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i1.why": "The file goes along when its folder gets a new name.",
+  "trace.i2": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i2.why": "The file goes along when its folder gets a new name.",
+  "trace.i3": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i3.why": "The file goes along when its folder gets a new name.",
+  "trace.i4": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i4.why": "A copy leaves the first one where it was; the new folder name counts for the first one only.",
+  "trace.i5": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i5.why": "A copy leaves the first one where it was; the new folder name counts for the first one only.",
+  "trace.i6": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i6.why": "A copy leaves the first one where it was; the new folder name counts for the first one only.",
+  "trace.i7": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i7.why": "Whatever lies in a folder travels with it, and the new name is part of the way.",
+  "trace.i8": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i8.why": "Whatever lies in a folder travels with it, and the new name is part of the way.",
+  "trace.i9": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i9.why": "Whatever lies in a folder travels with it, and the new name is part of the way.",
+  "trace.i10": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i10.why": "The copy stays when the first one is deleted.",
+  "trace.i11": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i11.why": "The copy stays when the first one is deleted.",
+  "trace.i12": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i12.why": "The copy stays when the first one is deleted.",
+  "trace.i13": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i13.why": "Back out of the trash means back in its old place; then it moves on.",
+  "trace.i14": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i14.why": "Back out of the trash means back in its old place; then it moves on.",
+  "trace.i15": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i15.why": "Back out of the trash means back in its old place; then it moves on.",
+  "trace.i16": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i16.why": "The new name comes first, so the copy has it too.",
+  "trace.i17": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i17.why": "The new name comes first, so the copy has it too.",
+  "trace.i18": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i18.why": "The new name comes first, so the copy has it too.",
+  "trace.i19": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i19.why": "The inner folder leaves the outer one and takes the file along; then the outside gets a new name.",
+  "trace.i20": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i20.why": "The inner folder leaves the outer one and takes the file along; then the outside gets a new name.",
+  "trace.i21": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i21.why": "The inner folder leaves the outer one and takes the file along; then the outside gets a new name.",
+  "trace.i22": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i22.why": "The file had gone one level up before its old folder was deleted.",
+  "trace.i23": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i23.why": "The file had gone one level up before its old folder was deleted.",
+  "trace.i24": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i24.why": "The file had gone one level up before its old folder was deleted.",
+  "trace.i25": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i25.why": "The folder was copied with the old file name; only the first file gets the new name.",
+  "trace.i26": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i26.why": "The folder was copied with the old file name; only the first file gets the new name.",
+  "trace.i27": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i27.why": "The folder was copied with the old file name; only the first file gets the new name.",
+  "trace.i28": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i28.why": "File into folder, folder into folder: the way gets one step longer, and the outermost name changes last.",
+  "trace.i29": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i29.why": "File into folder, folder into folder: the way gets one step longer, and the outermost name changes last.",
+  "trace.i30": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i30.why": "File into folder, folder into folder: the way gets one step longer, and the outermost name changes last.",
+  "trace.i31": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i31.why": "Only the copy lies in the folder that moves. The first one stays.",
+  "trace.i32": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i32.why": "Only the copy lies in the folder that moves. The first one stays.",
+  "trace.i33": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i33.why": "Only the copy lies in the folder that moves. The first one stays.",
+  "trace.i34": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i34.why": "The folder has its new name already when it moves.",
+  "trace.i35": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i35.why": "The folder has its new name already when it moves.",
+  "trace.i36": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i36.why": "The folder has its new name already when it moves.",
+  "trace.i37": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i37.why": "The file was moved, not copied. So it went into the trash together with its new folder.",
+  "trace.i38": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i38.why": "The file was moved, not copied. So it went into the trash together with its new folder.",
+  "trace.i39": "where is the file now? the names show the way from the outer folder to the file; tap one, then the check mark",
+  "trace.i39.why": "The file was moved, not copied. So it went into the trash together with its new folder."
+ }
+}

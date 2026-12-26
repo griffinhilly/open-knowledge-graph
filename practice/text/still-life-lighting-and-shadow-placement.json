@@ -1,0 +1,202 @@
+{
+ "title": "Lighting a still life",
+ "intro": "You are learning what a move of the lamp does to shadows, and how to choose a light for an aim.",
+ "errors": {
+  "mixes-up-height": {
+   "means": "You may be expecting long shadows from a high lamp.",
+   "next": "Think of noon and evening."
+  },
+  "mixes-up-distance": {
+   "means": "You may be thinking that a closer lamp gives sharper edges.",
+   "next": "Remember: the closer the lamp, the wider it looks from the table."
+  },
+  "thinks-brightness-changes-shape": {
+   "means": "You may be expecting brighter light or another color to change length or side.",
+   "next": "Look at where lamp, thing and table are."
+  },
+  "adds-more-lamps": {
+   "means": "You may be mending with a second lamp.",
+   "next": "Count the shadows, because they multiply."
+  },
+  "forgets-the-aim": {
+   "means": "You may be choosing a light by habit.",
+   "next": "Say first what the picture should tell."
+  },
+  "overlooks-a-move": {
+   "means": "You may be overlooking that the light now comes in at another slant, or that the thing has another height.",
+   "next": "Ask: did the lamp or the cup move, or did the height of the thing change?"
+  },
+  "expects-a-change-each-time": {
+   "means": "You may be expecting another length because something looks different.",
+   "next": "Ask: are lamp, cup and table still in the same places to each other?"
+  },
+  "covers-a-lamp": {
+   "means": "You may be thinking that a thin cloth or a short time makes it safe.",
+   "next": "Leave every lamp bare. Choose a wide window for soft light."
+  }
+ },
+ "tasks": {
+  "longer-shorter-or-same": {
+   "title": "Longer, shorter or same",
+   "about": "This checks that you can tell what a change does to the length of a shadow."
+  },
+  "plan-the-light": {
+   "title": "Plan the light",
+   "about": "This checks that you can predict side, length and edge, and find what spoils a setup."
+  },
+  "hit-the-mark": {
+   "title": "Hit the mark",
+   "materials": "A cup that cannot break, a small box, paper on the table, a flashlight, books to raise it, pencil, ruler.",
+   "setup": "On the paper, draw a cross {m}.",
+   "say": "1. Bet first: high or low, near or far? Write it down.\n2. Put the flashlight on the books, higher than the cup and tipped a little down. Move it until the tip of the shadow touches the cross.\n3. Measure lamp height and sideways distance. Check: {c}.\n4. Hit the same cross with the lamp at another distance. What did you have to do with the height?\n5. Look at the edge of the shadow. In which setup is it sharper?\n6. Write a note with which somebody could set up the light again.",
+   "watch": [
+    {
+     "see": "If the shadow is too short:",
+     "means": "The light comes in too steeply.",
+     "next": "Lower the light or move it away."
+    },
+    {
+     "see": "If the shadow lies beside the cross:",
+     "means": "The side is wrong.",
+     "next": "Put the cup between the lamp and the cross."
+    },
+    {
+     "see": "If the tip is blurred:",
+     "means": "That is normal far from the cup.",
+     "next": "Take the middle of the soft edge."
+    },
+    {
+     "see": "If the light slides off the books:",
+     "means": "The pile is shaky.",
+     "next": "Use fewer, larger books."
+    }
+   ],
+   "safety": "Use a flashlight or a cool LED lamp, never into eyes. Use no candle and no bulb that gets hot. Lay no cloth or paper over a lamp. Clear the floor before you darken the room, and put the cord where nobody trips.\nKeep the pile of books low and steady.\nDo not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade."
+  },
+  "three-lights-one-aim": {
+   "title": "Three lights, one aim",
+   "materials": "Three things that cannot break and a cloth, a flashlight or a window, a white card, a dark cloth, pencil, paper.",
+   "setup": "Your aim is this: {a}. Draw three frames, each 6 cm wide.",
+   "say": "1. Choose three lights that differ in one thing only: height, side, or card and cloth.\n2. For each, draw a sketch with three tones, three minutes. Draw the shadows as shapes.\n3. For each, name where the longest shadow leads.\n4. Choose one for the aim. Give two reasons that can be seen in the sketch.\n5. Say what the second best does better.\n6. Write the note for the setup: side, height, distance, card or cloth.",
+   "watch": [
+    {
+     "see": "If all three sketches look alike:",
+     "means": "The light changed too little.",
+     "next": "Go from high to low, or from front to side."
+    },
+    {
+     "see": "If your reasons say only that it is nicer:",
+     "means": "That cannot be checked.",
+     "next": "Name a shadow, an edge or a tone."
+    },
+    {
+     "see": "If two things were changed at once:",
+     "means": "Then you do not know which one helped.",
+     "next": "Set one back."
+    },
+    {
+     "see": "If the shadow leads out of the picture:",
+     "means": "The lamp is on the wrong side for that.",
+     "next": "Move it round the table."
+    }
+   ],
+   "safety": "Use a flashlight or a cool LED lamp, never into eyes. Use no candle and no bulb that gets hot. Lay no cloth or paper over a lamp. Clear the floor before you darken the room, and put the cord where nobody trips.\nUse nothing of glass, no knife and no fire in the setup.\nDo not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade."
+  }
+ },
+ "lines": {
+  "length": "A cup stands on a wide, flat table, and one lamp stands higher than the cup, off to one side. One thing is changed. What does the shadow on the table do? Tap one. Then tap the check mark.",
+  "length.l": "The light now comes in flatter, or the thing is taller.",
+  "length.s": "The light now comes in steeper, or the thing is lower.",
+  "length.n": "The angle of the light and the height of the thing are as before.",
+  "length.w1": "Flat light makes long shadows.",
+  "length.w2": "From far off, the light comes in flatter.",
+  "length.w3": "A taller thing blocks light that would land farther out.",
+  "length.w4": "The lamp is lower now.",
+  "length.w5": "The pile is taller.",
+  "length.w6": "The light reaches the cup at a flatter slant.",
+  "length.w7": "Lower lamp, flatter light.",
+  "length.w8": "The spoon blocks light above the rim.",
+  "length.w9": "The Sun is lower, so the light comes in flatter.",
+  "length.w10": "The box is higher now.",
+  "length.w11": "The light comes in steeper.",
+  "length.w12": "Now it shines down more steeply.",
+  "length.w13": "A low thing blocks little.",
+  "length.w14": "The lamp is higher now.",
+  "length.w15": "The cup stands more nearly under the lamp.",
+  "length.w16": "Only the rim blocks the light now.",
+  "length.w17": "Light from above makes short shadows.",
+  "length.w18": "A lower thing blocks less.",
+  "length.w19": "The box is lower now.",
+  "length.w20": "The Sun is higher, so the light comes in steeper.",
+  "length.w21": "Color does not block more or less light.",
+  "length.w22": "The place of the lamp has not changed.",
+  "length.w23": "The shadow turns, but keeps its length.",
+  "length.w24": "The dark gets lighter, no more.",
+  "length.w25": "The apple has a shadow of its own.",
+  "length.w26": "The cloth is not between lamp and table.",
+  "length.w27": "You moved, not lamp or cup.",
+  "length.w28": "Nothing changed among the three.",
+  "length.w29": "The outline that blocks the light is the same.",
+  "length.w30": "The color changes, not the places.",
+  "plan.i1": "What do you try? Tap one. Then tap the check mark.",
+  "plan.i1.why": "One lamp gives one light side, one dark side and one shadow.",
+  "plan.i2": "Where do you put the lamp? Tap one. Then tap the check mark.",
+  "plan.i2.why": "Flat light from the side makes long shadows. From behind you, they would hide behind the things.",
+  "plan.i3": "What happens to the edges of the shadows? Tap one. Then tap the check mark.",
+  "plan.i3.why": "From far away the lamp looks smaller to the table, and small lamps make sharp edges.",
+  "plan.i4": "Where does it stand? Tap one. Then tap the check mark.",
+  "plan.i4.why": "Close up, the shade is a wide source of light.",
+  "plan.i5": "How can you test it? Tap one. Then tap the check mark.",
+  "plan.i5.why": "Move only the lamp, near and then far, and watch the edge of the shadow. You will see that the page is wrong.",
+  "plan.i6": "What do you change first? Tap one. Then tap the check mark.",
+  "plan.i6.why": "The shadow turns with the lamp and lets the plum go.",
+  "plan.i7": "What could join them? Tap one. Then tap the check mark.",
+  "plan.i7.why": "If the shadow of one reaches the other, it bridges the gap.",
+  "plan.i8": "What helps without a second lamp? Tap one. Then tap the check mark.",
+  "plan.i8.why": "The card throws light back into the dark.",
+  "plan.i9": "What could you do? Tap one. Then tap the check mark.",
+  "plan.i9.why": "The wall lights up the dark side. A dark cloth stops that.",
+  "plan.i10": "Which light fits best? Tap one. Then tap the check mark.",
+  "plan.i10.why": "A wide light gives soft edges and smaller steps of tone.",
+  "plan.i11": "Which light helps most? Tap one. Then tap the check mark.",
+  "plan.i11.why": "Light that grazes the skin gives every bump a light side and a dark side.",
+  "plan.i12": "What went wrong? Tap one. Then tap the check mark.",
+  "plan.i12.why": "One lamp throws all shadows away from itself.",
+  "plan.i13": "What helps? Tap one. Then tap the check mark.",
+  "plan.i13.why": "The Sun moves, a lamp stays where it is.",
+  "plan.i14": "What happens to the vase’s shadow on the table? Tap one. Then tap the check mark.",
+  "plan.i14.why": "Light that comes from below the top never brings the top’s shadow down to the table.",
+  "plan.i15": "What is a fair answer? Tap one. Then tap the check mark.",
+  "plan.i15.why": "A shadow takes up room and has weight in the picture.",
+  "plan.i16": "Choose one. Tap one. Then tap the check mark.",
+  "plan.i16.why": "Side, height and distance fix length, direction and edge.",
+  "plan.i17": "What do you do? Tap one. Then tap the check mark.",
+  "plan.i17.why": "Lower light comes in flatter and makes the shadow longer.",
+  "plan.i18": "What do you say? Tap one. Then tap the check mark.",
+  "plan.i18.why": "Nothing goes on a lamp. For soft light use a wide window or light thrown back from a wall.",
+  "plan.i19": "What do the round things gain? Tap one. Then tap the check mark.",
+  "plan.i19.why": "From the front, the dark sides are hidden behind the things.",
+  "plan.i20": "What can the light do? Tap one. Then tap the check mark.",
+  "plan.i20.why": "What lies in shadow gets less attention.",
+  "plan.i21": "What is different, most likely? Tap one. Then tap the check mark.",
+  "plan.i21.why": "High light makes short shadows.",
+  "plan.i22": "What gives it an edge? Tap one. Then tap the check mark.",
+  "plan.i22.why": "A dark side and a shadow set white off from white.",
+  "plan.i23": "How do you choose? Tap one. Then tap the check mark.",
+  "plan.i23.why": "No side is right for all pictures. Name the aim, then choose.",
+  "plan.i24": "What do you do? Tap one. Then tap the check mark.",
+  "plan.i24.why": "Flat light carries the shadow back to the wall.",
+  "plan.i25": "Where is a lamp for the paper better? Tap one. Then tap the check mark.",
+  "plan.i25.why": "Then your hand’s shadow falls away from the place where you draw.",
+  "plan.i26": "Shadow = sideways distance × height of the thing ÷ (lamp height − height of the thing). How long is it? Tap one. Then tap the check mark.",
+  "plan.i26.why": "40 × 10 ÷ (30 − 10) = 20.",
+  "plan.i27": "Shadow = sideways distance × height of the thing ÷ (lamp height − height of the thing). How long is it? Tap one. Then tap the check mark.",
+  "plan.i27.why": "40 × 10 ÷ (50 − 10) = 10.",
+  "plan.i28": "Shadow = sideways distance × height of the thing ÷ (lamp height − height of the thing). How long is it? Tap one. Then tap the check mark.",
+  "plan.i28.why": "60 × 10 ÷ (30 − 10) = 30.",
+  "plan.i29": "Shadow = sideways distance × height of the thing ÷ (lamp height − height of the thing). How long is it? Tap one. Then tap the check mark.",
+  "plan.i29.why": "30 × 20 ÷ (50 − 20) = 20.",
+  "plan.i30": "Shadow = sideways distance × height of the thing ÷ (lamp height − height of the thing). How long is it? Tap one. Then tap the check mark.",
+  "plan.i30.why": "50 × 15 ÷ (40 − 15) = 30."
+ }
+}

@@ -1,0 +1,179 @@
+{
+ "title": "Four aims of a text",
+ "intro": "You are learning to find what a text mainly does: tell, show, explain or win you over.",
+ "errors": {
+  "tells": {
+   "means": "You saw a story. The text may have people or a past tense.",
+   "next": "Ask whether one event leads to the next."
+  },
+  "shows": {
+   "means": "You saw a description. The text has details.",
+   "next": "Ask whether the details make a picture or serve something else."
+  },
+  "explains": {
+   "means": "You saw an explanation. The text sounds factual.",
+   "next": "Ask whether you now understand how or why something works."
+  },
+  "argues": {
+   "means": "You saw an attempt to persuade. The text has a judgment or a strong word.",
+   "next": "Ask whether it wants you to think or do something."
+  },
+  "another-mode": {
+   "means": "You chose a sentence in another mode. It is on the same subject.",
+   "next": "Ask what the sentence does: tell, show, explain or urge."
+  }
+ },
+ "tasks": {
+  "what-does-it-mainly-do": {
+   "title": "What does it mainly do?",
+   "about": "This checks that you can find the main aim of a short text."
+  },
+  "same-subject-another-mode": {
+   "title": "Same subject, another mode",
+   "about": "This checks that you can find the sentence that treats a subject in the mode asked for."
+  },
+  "one-thing-four-ways": {
+   "title": "One thing, four ways",
+   "materials": "paper, pencil",
+   "setup": "Your thing: {t}.",
+   "say": "Write two or three sentences that tell something that happened with it. Then show how it is, with nothing happening. Then explain how or why it works. Then try to win your reader over. Write two or three sentences each time. Which was easiest? Which needed facts that you had to look up? Let somebody match the four texts to the four aims. Or mix the slips and do it yourself tomorrow.",
+   "watch": [
+    {
+     "see": "If something happens in your description:",
+     "means": "Texts slide into telling.",
+     "next": "Keep one still moment."
+    },
+    {
+     "see": "If your explanation says only that the thing is great:",
+     "means": "That is a judgment.",
+     "next": "Finish this: “It works because …”"
+    },
+    {
+     "see": "If two of your texts could be swapped:",
+     "means": "The main aim is not clear yet.",
+     "next": "Write the aim on the back and cut what does not serve it."
+    },
+    {
+     "see": "If you find the four boxes too narrow:",
+     "means": "Many teachers do too.",
+     "next": "Name a text that fits none."
+    }
+   ]
+  },
+  "color-the-blend": {
+   "title": "Color the blend",
+   "materials": "a printed text or a copy, four colors",
+   "setup": "Take {t}.",
+   "say": "What is the main aim of the whole? Write it in one sentence. Color what tells, what shows, what explains and what wants to win you over. Choose one patch that differs from the main color. What does it do for the main aim? Leave it out. What does the text lose? Is there a place where you cannot decide? Write both readings. Who might be glad to know that a “report” has a patch that tries to persuade?",
+   "watch": [
+    {
+     "see": "If you color word by word:",
+     "means": "A mode is a matter of sentences and parts.",
+     "next": "Take whole sentences."
+    },
+    {
+     "see": "If all is one color:",
+     "means": "That is rare, but it happens in short texts.",
+     "next": "Look at the opening and at the end."
+    },
+    {
+     "see": "If you call the text bad because it blends:",
+     "means": "Nearly all good texts blend.",
+     "next": "Ask what the blend is for."
+    },
+    {
+     "see": "If you and a friend color differently:",
+     "means": "Some sentences do two things.",
+     "next": "Keep both and give reasons."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "aim": "What does this short text mainly do? Tap one. Then tap the check mark.",
+  "aim.n": "One event leads to the next.",
+  "aim.d": "Details make a picture, and nothing has to happen.",
+  "aim.e": "You know afterward how or why something works.",
+  "aim.p": "It takes a side and gives reasons or a call.",
+  "aim.n1": "“Left,” “sat” and “heard” give one event after the other.",
+  "aim.d1": "It gives things to see and to smell.",
+  "aim.e1": "It says why bread rises.",
+  "aim.p1": "It says “should” and gives two reasons.",
+  "aim.n2": "It gives an event and what came of it.",
+  "aim.d2": "It gives details of how the hands look.",
+  "aim.e2": "It says how a lock works.",
+  "aim.p2": "It calls on you to do something.",
+  "aim.n3": "It gives three acts in a row.",
+  "aim.d3": "It is a picture of a moment.",
+  "aim.e3": "It says why there are leap years.",
+  "aim.p3": "It takes a side and gives reasons.",
+  "aim.n4": "It gives two days and two events.",
+  "aim.d4": "It gives details of the bus.",
+  "aim.e4": "It puts things in order.",
+  "aim.p4": "It is a call with a reason.",
+  "aim.n5": "It gives a bet, an event and a result.",
+  "aim.d5": "It is a picture of a place.",
+  "aim.e5": "It says what an echo is.",
+  "aim.p5": "It is a judgment with reasons.",
+  "aim.n6": "One thing leads to the next.",
+  "aim.d6": "It shows how the voice sounds.",
+  "aim.e6": "It says how to read the map.",
+  "aim.p6": "It is a demand with a reason.",
+  "aim.n7": "The words “first,” “then” and “in the evening” set the steps.",
+  "aim.d7": "It shows what one sees in the attic.",
+  "aim.e7": "It says why cats see well.",
+  "aim.p7": "It asks for your vote.",
+  "aim.n8": "It gives a search and its end.",
+  "aim.d8": "It shows how the soup looks and feels.",
+  "aim.e8": "It says what the word means.",
+  "aim.p8": "It wants you to do something.",
+  "change.i1": "Which sentence does what is asked? Tap one. Then tap the check mark.",
+  "change.i1.why": "It gives a week and then the eighth day. These are events.",
+  "change.i2": "Which sentence does what is asked? Tap one. Then tap the check mark.",
+  "change.i2.why": "It says why rain falls.",
+  "change.i3": "Which sentence does what is asked? Tap one. Then tap the check mark.",
+  "change.i3.why": "It gives things to see, and nothing has to happen.",
+  "change.i4": "Which sentence does what is asked? Tap one. Then tap the check mark.",
+  "change.i4.why": "It says “should” and gives a reason.",
+  "change.i5": "Which sentence does what is asked? Tap one. Then tap the check mark.",
+  "change.i5.why": "It says how gears work.",
+  "change.i6": "Which sentence does what is asked? Tap one. Then tap the check mark.",
+  "change.i6.why": "It gives color, scratches and sound.",
+  "change.i7": "Which sentence does what is asked? Tap one. Then tap the check mark.",
+  "change.i7.why": "It gives an event and its result.",
+  "change.i8": "Which sentence does what is asked? Tap one. Then tap the check mark.",
+  "change.i8.why": "It is a call with reasons, even if in fun.",
+  "change.i9": "Which sentence does what is asked? Tap one. Then tap the check mark.",
+  "change.i9.why": "It lets you feel the silence.",
+  "change.i10": "Which sentence does what is asked? Tap one. Then tap the check mark.",
+  "change.i10.why": "The word “because” gives the cause.",
+  "change.i11": "Which sentence does what is asked? Tap one. Then tap the check mark.",
+  "change.i11.why": "It gives what one sees and hears there.",
+  "change.i12": "Which sentence does what is asked? Tap one. Then tap the check mark.",
+  "change.i12.why": "It gives three events.",
+  "change.i13": "Which sentence does what is asked? Tap one. Then tap the check mark.",
+  "change.i13.why": "It gives a cause.",
+  "change.i14": "Which sentence does what is asked? Tap one. Then tap the check mark.",
+  "change.i14.why": "It is a demand with three reasons.",
+  "change.i15": "Which sentence does what is asked? Tap one. Then tap the check mark.",
+  "change.i15.why": "It gives an event and a find.",
+  "change.i16": "Which sentence does what is asked? Tap one. Then tap the check mark.",
+  "change.i16.why": "It gives shape, warmth and snails.",
+  "change.i17": "Which sentence does what is asked? Tap one. Then tap the check mark.",
+  "change.i17.why": "It is advice with a reason.",
+  "change.i18": "Which sentence does what is asked? Tap one. Then tap the check mark.",
+  "change.i18.why": "It says what scale means.",
+  "change.i19": "Which sentence does what is asked? Tap one. Then tap the check mark.",
+  "change.i19.why": "It makes you hear the sound.",
+  "change.i20": "Which sentence does what is asked? Tap one. Then tap the check mark.",
+  "change.i20.why": "It says how the sound gets out.",
+  "change.i21": "Which sentence does what is asked? Tap one. Then tap the check mark.",
+  "change.i21.why": "It calls on the reader to do something.",
+  "change.i22": "Which sentence does what is asked? Tap one. Then tap the check mark.",
+  "change.i22.why": "It tells what happened, or rather what passed him by.",
+  "change.i23": "Which sentence does what is asked? Tap one. Then tap the check mark.",
+  "change.i23.why": "It says how the bridge holds.",
+  "change.i24": "Which sentence does what is asked? Tap one. Then tap the check mark.",
+  "change.i24.why": "It gives width, color and how the bridge feels."
+ }
+}

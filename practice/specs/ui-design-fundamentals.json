@@ -1,0 +1,837 @@
+{
+ "topic": "ui-design-fundamentals",
+ "learner": "self",
+ "understand": {
+  "ui": "a user interface (UI) is the part of a machine or program that you see, touch or hear when you use it",
+  "states": "a button is not one drawing but several: at rest, chosen by the keyboard (focus), pressed, working, not available, error; each must be told apart without color alone",
+  "feedback": "after each action something must answer; Nielsen’s limits: up to 0.1 second feels immediate, about 1 second keeps your train of thought, after about 10 seconds people drift off, so show progress",
+  "stretch": "real content is longer, shorter or missing; a layout must bear a long name, large type, a narrow screen",
+  "task": "start from the task and its steps, not from the look; pretty and easy to use are two things",
+  "study": "people tend to think that a pretty screen is easier to use, so watch what they do and not only what they say",
+  "access": "keyboard, screen reader, large type, clear words: part of the work from the start"
+ },
+ "can": {
+  "state": {
+   "claim": "recognize",
+   "does": "tells which state of a button a user has met"
+  },
+  "screen": {
+   "claim": "explain",
+   "does": "finds the weak spot of a small screen, with numbers where they decide"
+  },
+  "six": {
+   "claim": "produce",
+   "does": "draws one button in all its states"
+  },
+  "flow": {
+   "claim": "transfer",
+   "does": "draws a task as three screens and lets real content strain them"
+  }
+ },
+ "errors": {
+  "mixes-up-two-states": {
+   "looks": "takes one state for another",
+   "suggests": "two states may look alike",
+   "next": "can the person act now, or has the machine to finish?"
+  },
+  "draws-the-best-case-only": {
+   "looks": "plans for short names, fast lines and good eyes only",
+   "suggests": "the sample content fits so well",
+   "next": "what happens with the longest name?"
+  },
+  "forgets-the-answer": {
+   "looks": "leaves the user without a sign that something happened",
+   "suggests": "the maker knows that it worked",
+   "next": "how would you know with your eyes on this screen only?"
+  },
+  "takes-pretty-for-usable": {
+   "looks": "goes by the look",
+   "suggests": "looks please at once",
+   "next": "what did the person want to get done?"
+  },
+  "slips-in-the-sum": {
+   "looks": "adds wrongly or forgets the gaps",
+   "suggests": "gaps are easy to overlook",
+   "next": "write widths and gaps in one row"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-state-is-it",
+   "can": "state",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "state",
+    "groups": {
+     "r": "at rest: ready, nobody is on it",
+     "f": "chosen: the next press of Enter hits it",
+     "w": "working: pressed, not finished",
+     "n": "not available: something is missing first"
+    },
+    "items": [
+     {
+      "t": "The page has just opened. “Search” waits for the first visitor.",
+      "g": "r",
+      "e": {
+       "f": "mixes-up-two-states",
+       "w": "mixes-up-two-states",
+       "n": "mixes-up-two-states"
+      }
+     },
+     {
+      "t": "Lea reads the text above it; “Play” is there for whenever she wants.",
+      "g": "r",
+      "e": {
+       "f": "mixes-up-two-states",
+       "w": "mixes-up-two-states",
+       "n": "mixes-up-two-states"
+      }
+     },
+     {
+      "t": "No finger near it, no key pressed, and it would work.",
+      "g": "r",
+      "e": {
+       "f": "mixes-up-two-states",
+       "w": "mixes-up-two-states",
+       "n": "mixes-up-two-states"
+      }
+     },
+     {
+      "t": "You come back after lunch. “Print” looks as inviting as in the morning.",
+      "g": "r",
+      "e": {
+       "f": "mixes-up-two-states",
+       "w": "mixes-up-two-states",
+       "n": "mixes-up-two-states"
+      }
+     },
+     {
+      "t": "“Buy” could be tapped. Omar is still comparing prices.",
+      "g": "r",
+      "e": {
+       "f": "mixes-up-two-states",
+       "w": "mixes-up-two-states",
+       "n": "mixes-up-two-states"
+      }
+     },
+     {
+      "t": "Everything is filled in. The button stands there, and Kai has gone to fetch a drink.",
+      "g": "r",
+      "e": {
+       "f": "mixes-up-two-states",
+       "w": "mixes-up-two-states",
+       "n": "mixes-up-two-states"
+      }
+     },
+     {
+      "t": "The doorbell on a quiet evening.",
+      "g": "r",
+      "e": {
+       "f": "mixes-up-two-states",
+       "w": "mixes-up-two-states",
+       "n": "mixes-up-two-states"
+      }
+     },
+     {
+      "t": "A row of five keys on the screen; this one is as pale as its ready neighbors.",
+      "g": "r",
+      "e": {
+       "f": "mixes-up-two-states",
+       "w": "mixes-up-two-states",
+       "n": "mixes-up-two-states"
+      }
+     },
+     {
+      "t": "Ida steps through the page with Tab. A frame now lies around “Send”.",
+      "g": "f",
+      "e": {
+       "r": "mixes-up-two-states",
+       "w": "mixes-up-two-states",
+       "n": "mixes-up-two-states"
+      }
+     },
+     {
+      "t": "The screen reader says: “Send, button.” Ravi has not decided yet.",
+      "g": "f",
+      "e": {
+       "r": "mixes-up-two-states",
+       "w": "mixes-up-two-states",
+       "n": "mixes-up-two-states"
+      }
+     },
+     {
+      "t": "With the arrows on the remote, Nia has moved the bright border to “Play”.",
+      "g": "f",
+      "e": {
+       "r": "mixes-up-two-states",
+       "w": "mixes-up-two-states",
+       "n": "mixes-up-two-states"
+      }
+     },
+     {
+      "t": "A thick line has jumped from “Cancel” to “OK”. If Tom hits Enter now, OK it is.",
+      "g": "f",
+      "e": {
+       "r": "mixes-up-two-states",
+       "w": "mixes-up-two-states",
+       "n": "mixes-up-two-states"
+      }
+     },
+     {
+      "t": "Sam uses a mouth stick to step along; the mark now sits on “Call”.",
+      "g": "f",
+      "e": {
+       "r": "mixes-up-two-states",
+       "w": "mixes-up-two-states",
+       "n": "mixes-up-two-states"
+      }
+     },
+     {
+      "t": "Two buttons are there. The dotted border tells which one Enter would set off.",
+      "g": "f",
+      "e": {
+       "r": "mixes-up-two-states",
+       "w": "mixes-up-two-states",
+       "n": "mixes-up-two-states"
+      }
+     },
+     {
+      "t": "The game pad has walked to “New game”. Nothing has begun.",
+      "g": "f",
+      "e": {
+       "r": "mixes-up-two-states",
+       "w": "mixes-up-two-states",
+       "n": "mixes-up-two-states"
+      }
+     },
+     {
+      "t": "She hears a soft click at each stop; now the mark is on “Save”, untouched.",
+      "g": "f",
+      "e": {
+       "r": "mixes-up-two-states",
+       "w": "mixes-up-two-states",
+       "n": "mixes-up-two-states"
+      }
+     },
+     {
+      "t": "“Upload” has turned into “Uploading, 40 percent”.",
+      "g": "w",
+      "e": {
+       "r": "mixes-up-two-states",
+       "f": "mixes-up-two-states",
+       "n": "mixes-up-two-states"
+      }
+     },
+     {
+      "t": "He has paid; three dots run along the button.",
+      "g": "w",
+      "e": {
+       "r": "mixes-up-two-states",
+       "f": "mixes-up-two-states",
+       "n": "mixes-up-two-states"
+      }
+     },
+     {
+      "t": "The label now says “Sending ...” and a second press does nothing.",
+      "g": "w",
+      "e": {
+       "r": "mixes-up-two-states",
+       "f": "mixes-up-two-states",
+       "n": "mixes-up-two-states"
+      }
+     },
+     {
+      "t": "A bar fills up slowly under “Install”.",
+      "g": "w",
+      "e": {
+       "r": "mixes-up-two-states",
+       "f": "mixes-up-two-states",
+       "n": "mixes-up-two-states"
+      }
+     },
+     {
+      "t": "She let go of “Call elevator” a moment ago. It glows and the cabin is on its way.",
+      "g": "w",
+      "e": {
+       "r": "mixes-up-two-states",
+       "f": "mixes-up-two-states",
+       "n": "mixes-up-two-states"
+      }
+     },
+     {
+      "t": "“Translate” shows a small clock; the text has 200 pages.",
+      "g": "w",
+      "e": {
+       "r": "mixes-up-two-states",
+       "f": "mixes-up-two-states",
+       "n": "mixes-up-two-states"
+      }
+     },
+     {
+      "t": "The printer has the order and the first page is not out yet.",
+      "g": "w",
+      "e": {
+       "r": "mixes-up-two-states",
+       "f": "mixes-up-two-states",
+       "n": "mixes-up-two-states"
+      }
+     },
+     {
+      "t": "The words “One moment, please” stand where “Reserve” stood.",
+      "g": "w",
+      "e": {
+       "r": "mixes-up-two-states",
+       "f": "mixes-up-two-states",
+       "n": "mixes-up-two-states"
+      }
+     },
+     {
+      "t": "“Send” is pale, with a note: “Please add an address.”",
+      "g": "n",
+      "e": {
+       "r": "mixes-up-two-states",
+       "f": "mixes-up-two-states",
+       "w": "mixes-up-two-states"
+      }
+     },
+     {
+      "t": "The box “I agree” is empty, so “Go on” does not react.",
+      "g": "n",
+      "e": {
+       "r": "mixes-up-two-states",
+       "f": "mixes-up-two-states",
+       "w": "mixes-up-two-states"
+      }
+     },
+     {
+      "t": "No paper in the tray: “Copy” is crossed out.",
+      "g": "n",
+      "e": {
+       "r": "mixes-up-two-states",
+       "f": "mixes-up-two-states",
+       "w": "mixes-up-two-states"
+      }
+     },
+     {
+      "t": "The team has only one player. “Start match” is faint and says “2 players needed”.",
+      "g": "n",
+      "e": {
+       "r": "mixes-up-two-states",
+       "f": "mixes-up-two-states",
+       "w": "mixes-up-two-states"
+      }
+     },
+     {
+      "t": "“Undo” is gray, for nothing has been done so far.",
+      "g": "n",
+      "e": {
+       "r": "mixes-up-two-states",
+       "f": "mixes-up-two-states",
+       "w": "mixes-up-two-states"
+      }
+     },
+     {
+      "t": "The shop is closed; “Order” reads “from 9 o’clock”.",
+      "g": "n",
+      "e": {
+       "r": "mixes-up-two-states",
+       "f": "mixes-up-two-states",
+       "w": "mixes-up-two-states"
+      }
+     },
+     {
+      "t": "You are offline. “Refresh” is dimmed until there is a signal.",
+      "g": "n",
+      "e": {
+       "r": "mixes-up-two-states",
+       "f": "mixes-up-two-states",
+       "w": "mixes-up-two-states"
+      }
+     },
+     {
+      "t": "The last ticket is gone, and “Book” has a line through it.",
+      "g": "n",
+      "e": {
+       "r": "mixes-up-two-states",
+       "f": "mixes-up-two-states",
+       "w": "mixes-up-two-states"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-the-weak-spot",
+   "can": "screen",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "weak",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A phone screen is 320 pixels wide. Three buttons of 90 pixels, with gaps of 15 between them.",
+      "a": "yes: they need 300",
+      "no": {
+       "no: they need 330": "slips-in-the-sum",
+       "no: they need 345": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A phone screen is 320 pixels wide. Three buttons of 100 pixels, with gaps of 20 between them.",
+      "a": "no: they need 340",
+      "no": {
+       "yes: they need 300": "slips-in-the-sum",
+       "yes: they need 320": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A screen is 320 pixels wide. Four buttons of 70 pixels, with gaps of 10 between them.",
+      "a": "10 pixels",
+      "no": {
+       "40 pixels": "slips-in-the-sum",
+       "none": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Names on the test page: Ann, Bo, Li.\nEach name has room for 8 letters.\nA real user is called Maximiliane.",
+      "a": "The last 3 letters have no room.",
+      "no": {
+       "Nothing: most names are short.": "draws-the-best-case-only",
+       "The name is wrong for a page.": "draws-the-best-case-only"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“Save” works in 0.05 seconds. The page looks exactly the same before and after.",
+      "a": "a sign that it is saved",
+      "no": {
+       "a bar that shows the percent": "forgets-the-answer",
+       "nothing, since it is so fast": "forgets-the-answer"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Making a video takes about 40 seconds.",
+      "a": "how far it is, and a way to stop",
+      "no": {
+       "a button that looks as it did before": "forgets-the-answer",
+       "a new picture to look at each second": "takes-pretty-for-usable"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "After “Order” nothing changes for four seconds.",
+      "a": "They think that the first press was lost.",
+      "no": {
+       "They have changed their minds and want two of them.": "takes-pretty-for-usable",
+       "They like to press it.": "takes-pretty-for-usable"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The frame around the chosen button was removed “because it looks ugly”.",
+      "a": "people who move by keyboard",
+      "no": {
+       "people with a slow connection": "mixes-up-two-states",
+       "people with a very large screen": "mixes-up-two-states"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A field with an error turns from gray to red. There is no word and no sign.",
+      "a": "Some users will not notice the change.",
+      "no": {
+       "Red is a color that people do not like to see.": "takes-pretty-for-usable",
+       "Errors should not be shown.": "forgets-the-answer"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“Go on” is pale. A user has filled in nine of ten fields and cannot see what is wrong.",
+      "a": "“Phone number is missing.”",
+      "no": {
+       "“This button is not active.”": "forgets-the-answer",
+       "“Please try again later.”": "forgets-the-answer"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Twelve people try a pretty new screen. All say it is easy. Seven do not finish the task.",
+      "a": "that seven got stuck",
+      "no": {
+       "that all twelve called it easy": "takes-pretty-for-usable",
+       "that it is pretty": "takes-pretty-for-usable"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "In 1995, 252 people rated 26 versions of a cash machine screen. Prettier versions were rated as easier to use, more than they really were.",
+      "a": "Looks sway how easy we think a thing is.",
+      "no": {
+       "Pretty screens are always the easier ones.": "takes-pretty-for-usable",
+       "Looks make no difference to anyone.": "takes-pretty-for-usable"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "You are to design an app for borrowing tools from neighbors.",
+      "a": "with the steps of borrowing a drill",
+      "no": {
+       "with the color of the start page": "takes-pretty-for-usable",
+       "with a logo that neighbors will remember": "takes-pretty-for-usable"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "List of tools > one tool > “Ask for it” > ?",
+      "a": "one that says whether the question was sent",
+      "no": {
+       "one that thanks the people who made the app and its pictures": "takes-pretty-for-usable",
+       "a second list of tools": "forgets-the-answer"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A page shows a list of messages. The drawing has six messages in it.",
+      "a": "how it looks with none",
+      "no": {
+       "how it looks with six": "draws-the-best-case-only",
+       "the name of the font": "takes-pretty-for-usable"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A user sets the type to twice the size. Each line had room for 40 letters, and the box cannot grow.",
+      "a": "Only about 20 letters fit in a line.",
+      "no": {
+       "About 80 letters fit in a line.": "slips-in-the-sum",
+       "Nothing: the user will scroll.": "draws-the-best-case-only"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "[ Save ]  [ Save a copy ]  [ Close ]",
+      "a": "apart from these, with a question first",
+      "no": {
+       "between “Save” and “Close”": "draws-the-best-case-only",
+       "in place of “Close”": "draws-the-best-case-only"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The button shows only an arrow. In the program its name is “btn_7”.",
+      "a": "“btn 7, button”",
+      "no": {
+       "“Next page, button”": "draws-the-best-case-only",
+       "“arrow to the right”": "draws-the-best-case-only"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Name\nStreet\nTown\n[ Send ]",
+      "a": "from top to bottom",
+      "no": {
+       "“Send” first, for it matters most": "draws-the-best-case-only",
+       "the order in which they were drawn": "draws-the-best-case-only"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“Do you want to leave without saving?”\n[ Yes ]  [ No ]",
+      "a": "You must read twice to know what “No” does.",
+      "no": {
+       "There should be six buttons to choose from.": "takes-pretty-for-usable",
+       "The question ought to be in capital letters.": "takes-pretty-for-usable"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A game page: a huge green “Yes, buy coins”. Below it, tiny and pale: “no thanks”.",
+      "a": "steer you to “buy”; look for the pale line",
+      "no": {
+       "save room on the page; press the green one": "takes-pretty-for-usable",
+       "help weak eyes; ask for more color": "takes-pretty-for-usable"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The page works on the maker’s large screen with a mouse.",
+      "a": "using it on a phone, with one thumb",
+      "no": {
+       "looking at it again on the large screen": "draws-the-best-case-only",
+       "asking the maker whether it works": "draws-the-best-case-only"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The buttons “Next” of ten pages:\npages 1 to 9: bottom right.\npage 10: top left.",
+      "a": "across the whole screen on page 10",
+      "no": {
+       "not at all: it is the same button each time": "draws-the-best-case-only",
+       "the same way on every page": "draws-the-best-case-only"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A toaster with a lever, a number wheel and a window.",
+      "a": "the click when the lever locks",
+      "no": {
+       "the shape of the lever": "mixes-up-two-states",
+       "the numbers on the wheel": "mixes-up-two-states"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A video starts with sound as soon as the page opens. Noor uses a screen reader.",
+      "a": "She cannot hear the page being read.",
+      "no": {
+       "She will need a screen that is larger and brighter.": "draws-the-best-case-only",
+       "She has to choose the video first.": "draws-the-best-case-only"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“Your changes were saved” shows for half a second and then is gone.",
+      "a": "that some people read more slowly",
+      "no": {
+       "that nobody wants to know this": "forgets-the-answer",
+       "that the words should blink": "takes-pretty-for-usable"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A plain page. Eight of eight users find the opening hours in ten seconds. Three call it boring.",
+      "a": "The page has failed.",
+      "no": {
+       "The page does its job.": "takes-pretty-for-usable",
+       "The look could be better.": "takes-pretty-for-usable"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A tap on “Like” takes two seconds to show. Users tap again and take their like back.",
+      "a": "the heart fills at once",
+      "no": {
+       "the heart becomes larger": "takes-pretty-for-usable",
+       "the tap is not counted": "forgets-the-answer"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "One kind of button: at rest, chosen, pressed, working, not available. The page has a light and a dark version.",
+      "a": "10",
+      "no": {
+       "5": "slips-in-the-sum",
+       "7": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“We could not send your photo: it is larger than 5 megabytes. Choose a smaller one.”",
+      "a": "It says what happened and what to do.",
+      "no": {
+       "It is polite and it is short.": "takes-pretty-for-usable",
+       "It blames nobody but the photo, which is friendly.": "takes-pretty-for-usable"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-button-six-times",
+   "can": "six",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "“Send” in a message app"
+     },
+     {
+      "x": "“Open” on a locker at a pool"
+     },
+     {
+      "x": "“Start” on a dishwasher"
+     },
+     {
+      "x": "“Borrow” in a library app"
+     }
+    ]
+   },
+   "materials": "paper, pencil, scissors with round tips",
+   "setup": "button: {x}",
+   "ask": "draw the button six times on paper: at rest, chosen by the keyboard, pressed, working, not available, after an error | use no color: change the frame, the words, a sign or the thickness | write under each what a screen reader should say | cut the six apart, mix them and lay them down; can a partner, or you tomorrow, name each state? | redraw the two that were mixed up",
+   "watch": [
+    {
+     "see": "two drawings look nearly the same",
+     "means": "often “at rest” and “not available”",
+     "next": "Write into the pale one what is missing."
+    },
+    {
+     "see": "“working” has no end",
+     "means": "the user will wait forever",
+     "next": "Add how far it is, or what comes next."
+    },
+    {
+     "see": "the error says only “Error”",
+     "means": "the maker knows more than the user",
+     "next": "Write what went wrong and what to do."
+    },
+    {
+     "see": "someone names all six",
+     "means": "your signs work without color",
+     "next": "Try it with the smallest size you would use."
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "three-screens-and-a-very-long-name",
+   "can": "flow",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "borrow a drill from a neighbor",
+      "h": "the neighbor’s name has 24 letters"
+     },
+     {
+      "t": "sign up for a chess afternoon",
+      "h": "the list of free places is empty"
+     },
+     {
+      "t": "report a broken street lamp",
+      "h": "the user has set the type to twice the size"
+     },
+     {
+      "t": "choose a film for Friday with friends",
+      "h": "the connection drops in the middle"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "task: {t}\nhard case: {h}",
+   "ask": "write the steps of the task as short lines, before you draw anything | draw three screens on paper, each about as large as a phone | point at a spot and say what happens; draw an arrow to the next screen | now put the hard case in: write it into your screens as it is | change the layout until it bears the hard case and the easy one | mark where the user gets an answer",
+   "watch": [
+    {
+     "see": "you began with colors and frames",
+     "means": "drawing is more fun than listing steps",
+     "next": "Can you say the task in four short lines?"
+    },
+    {
+     "see": "the hard case spoils only one screen",
+     "means": "that is the spot to mend",
+     "next": "Let the box grow, or break the line."
+    },
+    {
+     "see": "a screen has no way on or back",
+     "means": "easy to overlook on paper",
+     "next": "Point with a finger: where would you press now?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "signs and what they allow": "affordance-signifiers-usability",
+  "the ten rules of thumb": "heuristic-evaluation-in-design",
+  "motion between screens": "motion-design-and-animation-principles"
+ },
+ "sources": [
+  "https://www.nngroup.com/articles/response-times-3-important-limits/",
+  "https://www.nngroup.com/articles/aesthetic-usability-effect/",
+  "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+  "https://www.deceptive.design/types"
+ ],
+ "lines": {
+  "state": "Which state of a button does this person meet?",
+  "state.r": "The button could be used, and nobody has reached it yet.",
+  "state.f": "The button is chosen but not yet pressed; it has the focus.",
+  "state.w": "The press has arrived, and the machine is still busy with it.",
+  "state.n": "The button cannot be used yet, and it should say why.",
+  "weak.i1": "Do they fit side by side?",
+  "weak.i1.why": "3 × 90 = 270. There are two gaps: 2 × 15 = 30. Together 300.",
+  "weak.i2": "Do they fit side by side?",
+  "weak.i2.why": "3 × 100 = 300, and two gaps of 20 make 40. 340 is too wide.",
+  "weak.i3": "How much room is left?",
+  "weak.i3.why": "4 × 70 = 280, three gaps make 30, together 310.",
+  "weak.i4": "What will go wrong with this row?",
+  "weak.i4.why": "Maximiliane has 11 letters, and 11 − 8 = 3. Try the longest real name, not only the handy ones.",
+  "weak.i5": "What does the page need after the press?",
+  "weak.i5.why": "It is too fast for a progress bar, but without any change nobody knows that it worked.",
+  "weak.i6": "What should the screen show meanwhile?",
+  "weak.i6.why": "After about 10 seconds people drift off, by Nielsen’s limits. They want to know how long it will last.",
+  "weak.i7": "Why do some people order twice?",
+  "weak.i7.why": "No answer looks the same as no press. The button should change at once.",
+  "weak.i8": "Who is shut out?",
+  "weak.i8.why": "Without the frame they cannot see where they are. The frame can be redrawn; it must not vanish.",
+  "weak.i9": "What is the fault?",
+  "weak.i9.why": "Color alone does not reach everyone. A word such as “Year missing” does.",
+  "weak.i10": "Which sentence belongs beside the pale button?",
+  "weak.i10.why": "It says what to do. The others leave the user searching.",
+  "weak.i11": "What would you trust more?",
+  "weak.i11.why": "A pleasing look makes people forgive. What they did shows how it works.",
+  "weak.i12": "What did the study show?",
+  "weak.i12.why": "The ratings followed the looks more closely than the real ease of use.",
+  "weak.i13": "Where do you start?",
+  "weak.i13.why": "Ask, find, agree, fetch, bring back: the screens follow from the steps.",
+  "weak.i14": "Which screen is missing?",
+  "weak.i14.why": "After an action the user wants an answer, and to know what comes next.",
+  "weak.i15": "What is forgotten in this drawing?",
+  "weak.i15.why": "On the first day the list is empty. A blank page looks broken; a line such as “No messages yet” helps.",
+  "weak.i16": "What happens to the page?",
+  "weak.i16.why": "Twice as wide, so half as many. A good layout lets the box grow downward.",
+  "weak.i17": "Where do you put “Delete my page”?",
+  "weak.i17.why": "A step with great harm should not lie where the finger goes by habit.",
+  "weak.i18": "What will a screen reader say?",
+  "weak.i18.why": "It reads the name that was written in. So write “Next page” there.",
+  "weak.i19": "Which order should Tab follow?",
+  "weak.i19.why": "People expect the order in which they read.",
+  "weak.i20": "What is odd about this pair?",
+  "weak.i20.why": "“Leave” and “Stay” would say what they do by themselves.",
+  "weak.i21": "What does the maker want, and what should you do?",
+  "weak.i21.why": "Hiding the choice they do not like is a known trick, called visual interference.",
+  "weak.i22": "Which test finds the fault?",
+  "weak.i22.why": "Test where and how others will use it.",
+  "weak.i23": "How far must the thumb travel?",
+  "weak.i23.why": "A button that jumps breaks the rhythm, and on page 10 people press the wrong spot.",
+  "weak.i24": "Which of these is feedback?",
+  "weak.i24.why": "Feedback comes after the action and says that it has worked.",
+  "weak.i25": "What is the problem for this user?",
+  "weak.i25.why": "Two voices speak at once. Let people start the sound themselves.",
+  "weak.i26": "What did the maker forget?",
+  "weak.i26.why": "An answer that cannot be read in time is no answer.",
+  "weak.i27": "Which claim is wrong?",
+  "weak.i27.why": "Its task is done. Looks may be improved, as long as the hours stay easy to find.",
+  "weak.i28": "What is the least that has to change?",
+  "weak.i28.why": "A visible answer within about a tenth of a second feels immediate.",
+  "weak.i29": "How many drawings does the team owe?",
+  "weak.i29.why": "5 states × 2 versions = 10. If a rule covers them, nobody has to draw each one afresh.",
+  "weak.i30": "What makes this message useful?",
+  "weak.i30.why": "Politeness is fine, but the user needs the cause and the next step."
+ }
+}

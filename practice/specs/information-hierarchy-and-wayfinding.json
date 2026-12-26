@@ -1,0 +1,924 @@
+{
+ "topic": "information-hierarchy-and-wayfinding",
+ "learner": "self",
+ "understand": {
+  "four": "four questions on the way: where am I? where can I go? which way is it? have I arrived? (researchers describe four stages: orientation, route decision, route monitoring, recognizing the destination)",
+  "point": "signs belong where people must decide, and they answer the choice of that place, not everything",
+  "chain": "a place that is named on the first sign must stay on every sign until it is reached, with the same name",
+  "two": "say it in more than one way: word, symbol, color, form; color alone fails for some people",
+  "other": "light, floors, landmarks and open views also guide people, not only signs",
+  "list": "a full directory is useful at the entrance for looking things up; at a fork a short sign is better",
+  "web": "websites have the same questions: the page title says where you are, the menu where you can go"
+ },
+ "can": {
+  "four": {
+   "claim": "recognize",
+   "does": "names the question that a sign or a hint answers"
+  },
+  "chain": {
+   "claim": "transfer",
+   "does": "follows a goal from sign to sign and finds the gap"
+  },
+  "lead": {
+   "claim": "produce",
+   "does": "writes signs for a drawn building and tests them with a finger"
+  },
+  "web": {
+   "claim": "explain",
+   "does": "checks a book or a printed guide with the four questions"
+  }
+ },
+ "errors": {
+  "mixes-the-questions": {
+   "looks": "mixes the four questions",
+   "suggests": "they come close together on the way",
+   "next": "is it about this place, the choices, the way, or the end?"
+  },
+  "loses-the-chain": {
+   "looks": "does not notice where a name drops out or changes",
+   "suggests": "reads each sign alone",
+   "next": "take one goal and look for it on every sign"
+  },
+  "more-is-better": {
+   "looks": "puts everything on each sign",
+   "suggests": "fears to leave something out",
+   "next": "what must be decided right here?"
+  },
+  "one-channel": {
+   "looks": "relies on color or on words alone",
+   "suggests": "thinks of people like oneself",
+   "next": "who cannot read or see this?"
+  },
+  "turns-wrong": {
+   "looks": "follows the first sign and forgets the second",
+   "suggests": "the number seems to fit",
+   "next": "read the ranges again, sign by sign"
+  },
+  "takes-it-for-here": {
+   "looks": "takes a sign for \"Where am I?\"",
+   "suggests": "every sign stands where you are",
+   "next": "does it name the place where you stand?"
+  },
+  "takes-it-for-a-choice": {
+   "looks": "takes a sign for \"Where can I go?\"",
+   "suggests": "a named place looks like somewhere to go",
+   "next": "does it offer several things to choose from?"
+  },
+  "takes-it-for-the-way": {
+   "looks": "takes a sign for \"Which way is it?\"",
+   "suggests": "every sign seems to help on the way",
+   "next": "does it send you in a direction?"
+  },
+  "takes-it-for-the-goal": {
+   "looks": "takes a sign for \"Have I arrived?\"",
+   "suggests": "a clear name looks like the end of the search",
+   "next": "was this the thing you were looking for?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-question-is-answered",
+   "can": "four",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "four",
+    "groups": {
+     "w": "Where am I?",
+     "c": "Where can I go?",
+     "d": "Which way is it?",
+     "a": "Have I arrived?"
+    },
+    "items": [
+     {
+      "t": "A red dot on the wall map, and beside it “You are here”.",
+      "g": "w",
+      "e": {
+       "c": "takes-it-for-a-choice",
+       "d": "takes-it-for-the-way",
+       "a": "takes-it-for-the-goal"
+      }
+     },
+     {
+      "t": "On the stairs, between two floors, a large “3 / 4”.",
+      "g": "w",
+      "e": {
+       "c": "takes-it-for-a-choice",
+       "d": "takes-it-for-the-way",
+       "a": "takes-it-for-the-goal"
+      }
+     },
+     {
+      "t": "The train passes a board with the name of a village where you will not get off.",
+      "g": "w",
+      "e": {
+       "c": "takes-it-for-a-choice",
+       "d": "takes-it-for-the-way",
+       "a": "takes-it-for-the-goal"
+      }
+     },
+     {
+      "t": "At the top of the web page: Home > Garden > Tools.",
+      "g": "w",
+      "e": {
+       "c": "takes-it-for-a-choice",
+       "d": "takes-it-for-the-way",
+       "a": "takes-it-for-the-goal"
+      }
+     },
+     {
+      "t": "Every pillar on this parking deck is green and says “Deck C”.",
+      "g": "w",
+      "e": {
+       "c": "takes-it-for-a-choice",
+       "d": "takes-it-for-the-way",
+       "a": "takes-it-for-the-goal"
+      }
+     },
+     {
+      "t": "You are lost and read the street sign at the corner.",
+      "g": "w",
+      "e": {
+       "c": "takes-it-for-a-choice",
+       "d": "takes-it-for-the-way",
+       "a": "takes-it-for-the-goal"
+      }
+     },
+     {
+      "t": "A stone by the hiking path: “1,240 meters above the sea”.",
+      "g": "w",
+      "e": {
+       "c": "takes-it-for-a-choice",
+       "d": "takes-it-for-the-way",
+       "a": "takes-it-for-the-goal"
+      }
+     },
+     {
+      "t": "The dot on the phone’s map moves along with you.",
+      "g": "w",
+      "e": {
+       "c": "takes-it-for-a-choice",
+       "d": "takes-it-for-the-way",
+       "a": "takes-it-for-the-goal"
+      }
+     },
+     {
+      "t": "In the long book, the chapter’s name stands at the top of each page.",
+      "g": "w",
+      "e": {
+       "c": "takes-it-for-a-choice",
+       "d": "takes-it-for-the-way",
+       "a": "takes-it-for-the-goal"
+      }
+     },
+     {
+      "t": "Lost in the shop, you look up: “Shoes”. You wanted coats.",
+      "g": "w",
+      "e": {
+       "c": "takes-it-for-a-choice",
+       "d": "takes-it-for-the-way",
+       "a": "takes-it-for-the-goal"
+      }
+     },
+     {
+      "t": "The menu of a website: News, Pictures, Shop, Help.",
+      "g": "c",
+      "e": {
+       "w": "takes-it-for-here",
+       "d": "takes-it-for-the-way",
+       "a": "takes-it-for-the-goal"
+      }
+     },
+     {
+      "t": "The table of contents of a cookbook, read before you cook.",
+      "g": "c",
+      "e": {
+       "w": "takes-it-for-here",
+       "d": "takes-it-for-the-way",
+       "a": "takes-it-for-the-goal"
+      }
+     },
+     {
+      "t": "At the zoo entrance: a list of all the houses and animals.",
+      "g": "c",
+      "e": {
+       "w": "takes-it-for-here",
+       "d": "takes-it-for-the-way",
+       "a": "takes-it-for-the-goal"
+      }
+     },
+     {
+      "t": "A board in the lobby names the offices on every floor.",
+      "g": "c",
+      "e": {
+       "w": "takes-it-for-here",
+       "d": "takes-it-for-the-way",
+       "a": "takes-it-for-the-goal"
+      }
+     },
+     {
+      "t": "A leaflet lists the day trips that start from this town.",
+      "g": "c",
+      "e": {
+       "w": "takes-it-for-here",
+       "d": "takes-it-for-the-way",
+       "a": "takes-it-for-the-goal"
+      }
+     },
+     {
+      "t": "The elevator shows its buttons: 1 to 7 and a roof garden.",
+      "g": "c",
+      "e": {
+       "w": "takes-it-for-here",
+       "d": "takes-it-for-the-way",
+       "a": "takes-it-for-the-goal"
+      }
+     },
+     {
+      "t": "The screen asks: photo, video or sound?",
+      "g": "c",
+      "e": {
+       "w": "takes-it-for-here",
+       "d": "takes-it-for-the-way",
+       "a": "takes-it-for-the-goal"
+      }
+     },
+     {
+      "t": "A poster at the station shows every city with a direct train.",
+      "g": "c",
+      "e": {
+       "w": "takes-it-for-here",
+       "d": "takes-it-for-the-way",
+       "a": "takes-it-for-the-goal"
+      }
+     },
+     {
+      "t": "The library’s shelf plan lists its subjects from Art to Zoology.",
+      "g": "c",
+      "e": {
+       "w": "takes-it-for-here",
+       "d": "takes-it-for-the-way",
+       "a": "takes-it-for-the-goal"
+      }
+     },
+     {
+      "t": "The first page of an app shows four pictures to tap.",
+      "g": "c",
+      "e": {
+       "w": "takes-it-for-here",
+       "d": "takes-it-for-the-way",
+       "a": "takes-it-for-the-goal"
+      }
+     },
+     {
+      "t": "An arrow to the left with the word “Library”.",
+      "g": "d",
+      "e": {
+       "w": "takes-it-for-here",
+       "c": "takes-it-for-a-choice",
+       "a": "takes-it-for-the-goal"
+      }
+     },
+     {
+      "t": "Yellow footprints on the floor run around the corner.",
+      "g": "d",
+      "e": {
+       "w": "takes-it-for-here",
+       "c": "takes-it-for-a-choice",
+       "a": "takes-it-for-the-goal"
+      }
+     },
+     {
+      "t": "“Follow the blue line to the X-ray room.”",
+      "g": "d",
+      "e": {
+       "w": "takes-it-for-here",
+       "c": "takes-it-for-a-choice",
+       "a": "takes-it-for-the-goal"
+      }
+     },
+     {
+      "t": "A painted hand on a post points down the valley.",
+      "g": "d",
+      "e": {
+       "w": "takes-it-for-here",
+       "c": "takes-it-for-a-choice",
+       "a": "takes-it-for-the-goal"
+      }
+     },
+     {
+      "t": "White blazes on the trees, one every fifty steps.",
+      "g": "d",
+      "e": {
+       "w": "takes-it-for-here",
+       "c": "takes-it-for-a-choice",
+       "a": "takes-it-for-the-goal"
+      }
+     },
+     {
+      "t": "“Stairs up, then second door on the right.”",
+      "g": "d",
+      "e": {
+       "w": "takes-it-for-here",
+       "c": "takes-it-for-a-choice",
+       "a": "takes-it-for-the-goal"
+      }
+     },
+     {
+      "t": "Lamps along the path draw you toward the lake.",
+      "g": "d",
+      "e": {
+       "w": "takes-it-for-here",
+       "c": "takes-it-for-a-choice",
+       "a": "takes-it-for-the-goal"
+      }
+     },
+     {
+      "t": "A voice in the phone: “Turn right after the bridge.”",
+      "g": "d",
+      "e": {
+       "w": "takes-it-for-here",
+       "c": "takes-it-for-a-choice",
+       "a": "takes-it-for-the-goal"
+      }
+     },
+     {
+      "t": "At the fork a signpost has the name of your village on its left arm.",
+      "g": "d",
+      "e": {
+       "w": "takes-it-for-here",
+       "c": "takes-it-for-a-choice",
+       "a": "takes-it-for-the-goal"
+      }
+     },
+     {
+      "t": "The corridor narrows, and a row of arrows runs toward gate 9.",
+      "g": "d",
+      "e": {
+       "w": "takes-it-for-here",
+       "c": "takes-it-for-a-choice",
+       "a": "takes-it-for-the-goal"
+      }
+     },
+     {
+      "t": "You look for Dr. Amari. The plate on the door reads “Dr. Amari”.",
+      "g": "a",
+      "e": {
+       "w": "takes-it-for-here",
+       "c": "takes-it-for-a-choice",
+       "d": "takes-it-for-the-way"
+      }
+     },
+     {
+      "t": "You have bought a ticket. The page says: “Done. Your seat is 14.”",
+      "g": "a",
+      "e": {
+       "w": "takes-it-for-here",
+       "c": "takes-it-for-a-choice",
+       "d": "takes-it-for-the-way"
+      }
+     },
+     {
+      "t": "The number over the door is the one on your note.",
+      "g": "a",
+      "e": {
+       "w": "takes-it-for-here",
+       "c": "takes-it-for-a-choice",
+       "d": "takes-it-for-the-way"
+      }
+     },
+     {
+      "t": "You wanted the summit. A cross and a book for names stand at the top.",
+      "g": "a",
+      "e": {
+       "w": "takes-it-for-here",
+       "c": "takes-it-for-a-choice",
+       "d": "takes-it-for-the-way"
+      }
+     },
+     {
+      "t": "“Welcome to the swimming class” on the board of the room you were sent to.",
+      "g": "a",
+      "e": {
+       "w": "takes-it-for-here",
+       "c": "takes-it-for-a-choice",
+       "d": "takes-it-for-the-way"
+      }
+     },
+     {
+      "t": "You typed “owls”. The new page is headed “Owls”.",
+      "g": "a",
+      "e": {
+       "w": "takes-it-for-here",
+       "c": "takes-it-for-a-choice",
+       "d": "takes-it-for-the-way"
+      }
+     },
+     {
+      "t": "At the end of the blue line hangs a blue sign: “X-ray”.",
+      "g": "a",
+      "e": {
+       "w": "takes-it-for-here",
+       "c": "takes-it-for-a-choice",
+       "d": "takes-it-for-the-way"
+      }
+     },
+     {
+      "t": "You search for shelf 598. Its label shows 598.",
+      "g": "a",
+      "e": {
+       "w": "takes-it-for-here",
+       "c": "takes-it-for-a-choice",
+       "d": "takes-it-for-the-way"
+      }
+     },
+     {
+      "t": "Your stop is Mill Lane. The bus halts, and the sign outside says Mill Lane.",
+      "g": "a",
+      "e": {
+       "w": "takes-it-for-here",
+       "c": "takes-it-for-a-choice",
+       "d": "takes-it-for-the-way"
+      }
+     },
+     {
+      "t": "You were told to find the bench with the brass plate. There is the plate.",
+      "g": "a",
+      "e": {
+       "w": "takes-it-for-here",
+       "c": "takes-it-for-a-choice",
+       "d": "takes-it-for-the-way"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "follow-the-chain",
+   "can": "chain",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "chain",
+    "items": [
+     {
+      "id": "i1",
+      "show": "You follow the signs to: Lockers.\nSign 1: Lockers, First aid, Kitchen\nSign 2: Lockers, Garden, First aid\nSign 3: Garden, Lockers, First aid\nSign 4: Lockers, Garden, Kitchen",
+      "a": "nowhere: it is on every sign",
+      "no": {
+       "at sign 2": "loses-the-chain",
+       "at sign 3": "loses-the-chain"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "You follow the signs to: Station.\nSign 1: Station, Gym, Lockers\nSign 2: Garden, First aid, Gym\nSign 3: Gym, Garden, Museum\nSign 4: Library, Lockers, Garden",
+      "a": "at sign 2",
+      "no": {
+       "at sign 4": "loses-the-chain",
+       "nowhere: it is on every sign": "loses-the-chain"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "You follow the signs to: Garden.\nSign 1: Pool, Garden, Station\nSign 2: Museum, Station, Garden\nSign 3: Theater, Museum, Station\nSign 4: Museum, First aid, Pool",
+      "a": "at sign 3",
+      "no": {
+       "at sign 2": "loses-the-chain",
+       "nowhere: it is on every sign": "loses-the-chain"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "You follow the signs to: Theater.\nSign 1: Theater, Lockers, First aid\nSign 2: First aid, Theater, Café\nSign 3: Theater, Café, First aid\nSign 4: Kitchen, Lockers, Café",
+      "a": "at sign 4",
+      "no": {
+       "at sign 3": "loses-the-chain",
+       "nowhere: it is on every sign": "loses-the-chain"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "You follow the signs to: Pool.\nSign 1: Kitchen, Pool, Theater\nSign 2: Pool, Theater, Lockers\nSign 3: Lockers, Pool, Theater\nSign 4: Lockers, Kitchen, Pool",
+      "a": "nowhere: it is on every sign",
+      "no": {
+       "at sign 3": "loses-the-chain",
+       "at sign 4": "loses-the-chain"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "You follow the signs to: Museum.\nSign 1: Gym, Café, Museum\nSign 2: Garden, Gym, Station\nSign 3: Lockers, Station, Gym\nSign 4: Pool, Station, Café",
+      "a": "at sign 2",
+      "no": {
+       "at sign 4": "loses-the-chain",
+       "nowhere: it is on every sign": "loses-the-chain"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "You follow the signs to: Lockers.\nSign 1: Kitchen, Lockers, Garden\nSign 2: Kitchen, Lockers, First aid\nSign 3: Kitchen, First aid, Gym\nSign 4: Museum, First aid, Garden",
+      "a": "at sign 3",
+      "no": {
+       "at sign 2": "loses-the-chain",
+       "nowhere: it is on every sign": "loses-the-chain"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "You follow the signs to: Lockers.\nSign 1: Garden, Lockers, Museum\nSign 2: Museum, Lockers, Library\nSign 3: Museum, Library, Lockers\nSign 4: Garden, Pool, Library",
+      "a": "at sign 4",
+      "no": {
+       "at sign 3": "loses-the-chain",
+       "nowhere: it is on every sign": "loses-the-chain"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "You follow the signs to: Gym.\nSign 1: Gym, Lockers, Pool\nSign 2: Station, Lockers, Gym\nSign 3: Gym, Station, Lockers\nSign 4: Station, Pool, Gym",
+      "a": "nowhere: it is on every sign",
+      "no": {
+       "at sign 4": "loses-the-chain",
+       "at sign 2": "loses-the-chain"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You follow the signs to: Theater.\nSign 1: Theater, Garden, Lockers\nSign 2: Library, Tickets, Garden\nSign 3: Garden, Café, Tickets\nSign 4: Lockers, Tickets, Pool",
+      "a": "at sign 2",
+      "no": {
+       "at sign 4": "loses-the-chain",
+       "nowhere: it is on every sign": "loses-the-chain"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You follow the signs to: Theater.\nSign 1: Pool, Café, Theater\nSign 2: Theater, Café, Gym\nSign 3: Gym, Café, Lockers\nSign 4: Gym, Pool, First aid",
+      "a": "at sign 3",
+      "no": {
+       "at sign 2": "loses-the-chain",
+       "nowhere: it is on every sign": "loses-the-chain"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You follow the signs to: Pool.\nSign 1: Pool, Kitchen, Library\nSign 2: Pool, Library, Lockers\nSign 3: Library, Pool, Lockers\nSign 4: Lockers, Kitchen, Café",
+      "a": "at sign 4",
+      "no": {
+       "at sign 3": "loses-the-chain",
+       "nowhere: it is on every sign": "loses-the-chain"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Sign 1: rooms 1 to 60 left, 61 to 99 right.\nSign 2, on the left: rooms 1 to 20 straight on, 21 to 60 stairs up.",
+      "a": "left, then stairs up",
+      "no": {
+       "left, then straight on": "turns-wrong",
+       "right, then stairs up": "turns-wrong"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Sign 1: rooms 1 to 40 left, 41 to 90 right.\nSign 2, on the right: rooms 41 to 60 straight on, 61 to 90 stairs up.",
+      "a": "right, then stairs up",
+      "no": {
+       "right, then straight on": "turns-wrong",
+       "left, then stairs up": "turns-wrong"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Sign 1: rooms 1 to 50 left, 51 to 80 right.\nSign 2, on the left: rooms 1 to 25 straight on, 26 to 50 stairs up.",
+      "a": "left, then straight on",
+      "no": {
+       "left, then stairs up": "turns-wrong",
+       "right, then straight on": "turns-wrong"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Sign 1: rooms 1 to 30 left, 31 to 75 right.\nSign 2, on the left: rooms 1 to 10 straight on, 11 to 30 stairs up.",
+      "a": "left, then stairs up",
+      "no": {
+       "left, then straight on": "turns-wrong",
+       "right, then stairs up": "turns-wrong"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Sign 1: rooms 1 to 45 left, 46 to 95 right.\nSign 2, on the right: rooms 46 to 60 straight on, 61 to 95 stairs up.",
+      "a": "right, then stairs up",
+      "no": {
+       "right, then straight on": "turns-wrong",
+       "left, then stairs up": "turns-wrong"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Sign 1: rooms 1 to 55 left, 56 to 99 right.\nSign 2, on the right: rooms 56 to 70 straight on, 71 to 99 stairs up.",
+      "a": "right, then straight on",
+      "no": {
+       "right, then stairs up": "turns-wrong",
+       "left, then straight on": "turns-wrong"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Sign 1 says “Radiology”. Sign 2 says “X-ray”. It is the same place.",
+      "a": "The name changes on the way.",
+      "no": {
+       "The signs name too few places.": "more-is-better",
+       "The signs have no arrows.": "mixes-the-questions"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "At a fork hangs a list of all 200 rooms, from A to Z.",
+      "a": "two arrows with groups of rooms",
+      "no": {
+       "a longer list with all the names": "more-is-better",
+       "the same list in five colors": "more-is-better"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Line 1 is red and line 2 is green on the floor. There are no other marks.",
+      "a": "for some color-blind people",
+      "no": {
+       "for people who are in a hurry": "one-channel",
+       "for people who know the way": "mixes-the-questions"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A symbol of a cup points to the café.",
+      "a": "people who do not read the language",
+      "no": {
+       "people who already sit in the café": "mixes-the-questions",
+       "people who listen to a description": "one-channel"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You reach a white door without a name. The last arrow pointed here.",
+      "a": "Have I arrived?",
+      "no": {
+       "Where can I go?": "mixes-the-questions",
+       "Which way is it?": "mixes-the-questions"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A long corridor has one arrow at its start and nothing for 200 steps.",
+      "a": "whether they are still right",
+      "no": {
+       "whether the goal exists on the list": "mixes-the-questions",
+       "whether arrows are allowed here": "more-is-better"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A museum hall has no signs. From the door you see a bright stair and hear a fountain.",
+      "a": "light, sound and an open view",
+      "no": {
+       "nothing, for signs are missing": "one-channel",
+       "the memory of the museum guards": "mixes-the-questions"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A website has 60 links on its first page. A new version has 6 groups, and each opens its own links.",
+      "a": "progressive disclosure",
+      "no": {
+       "a full directory": "more-is-better",
+       "redundant coding": "one-channel"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A stop sign: eight corners, red, the word STOP.",
+      "a": "by its form and color",
+      "no": {
+       "by its height above ground": "one-channel",
+       "by the street it stands in": "mixes-the-questions"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Deck A, Deck B, Deck C: all gray, all alike, with a tiny letter at the stairs.",
+      "a": "to know which deck you are on",
+      "no": {
+       "to know which decks there are": "mixes-the-questions",
+       "to know that this is a parking garage": "mixes-the-questions"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "An arrow with two names: “Pool / Exit”. Behind the corner the two ways part, without a sign.",
+      "a": "a sign where the ways part",
+      "no": {
+       "a third name on the first arrow": "more-is-better",
+       "a larger arrow at the first sign": "more-is-better"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Signs in a clinic are in one language. A third of the visitors do not read it.",
+      "a": "symbols and numbers added to words",
+      "no": {
+       "the same words in larger letters": "one-channel",
+       "all words left out, only colors": "one-channel"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "A tester walks from the gate to room 12 and speaks every doubt aloud.",
+      "a": "where a sign is missing",
+      "no": {
+       "which room is the largest": "mixes-the-questions",
+       "how many signs the house has": "more-is-better"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "lead-somebody-through",
+   "can": "lead",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "the owl room and the washroom"
+     },
+     {
+      "g": "the ticket desk and the roof garden"
+     },
+     {
+      "g": "the lost-and-found and the music room"
+     }
+    ]
+   },
+   "materials": "paper, pencil, small slips",
+   "setup": "your building: at least eight rooms and four forks. two goals: {g}",
+   "ask": "draw the plan of the building on a whole sheet | mark every fork with a dot | write a slip for each dot: not more than three names, with arrows | put a name on each goal | lay a sheet of paper over the plan with a small hole; look only through the hole and move it from the entrance to a goal, or let a partner do it | speak every doubt aloud and mark the place | mend only there",
+   "watch": [
+    {
+     "see": "a slip has six names",
+     "means": "too much for one glance",
+     "next": "join some under one word, or name them later"
+    },
+    {
+     "see": "the way out is not signed",
+     "means": "visitors go home too",
+     "next": "add it at each fork"
+    },
+    {
+     "see": "you know the plan by heart",
+     "means": "then the test is too easy",
+     "next": "let somebody else go, or turn the plan upside down"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "four-questions-on-a-page",
+   "can": "web",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a thick schoolbook; goal: one certain topic"
+     },
+     {
+      "x": "a cookbook or a craft book; goal: one certain recipe or model"
+     },
+     {
+      "x": "a printed catalog or a TV guide; goal: one certain thing"
+     }
+    ]
+   },
+   "materials": "the book, paper, pencil",
+   "setup": "look at: {x}",
+   "ask": "open it anywhere: what tells you where you are? | where does it list what there is? | which marks lead you to the goal: page numbers, colors, tabs? | when you are there, what confirms it? | write one line for each question, with a grade: clear, weak, missing | choose the weakest and draw a better one | explain to a partner, or aloud, which question it answers now",
+   "watch": [
+    {
+     "see": "page numbers are named for all four",
+     "means": "they mainly say where you are; with an index they also show the way",
+     "next": "give each question a thing of its own, or write “missing”"
+    },
+    {
+     "see": "everything is graded clear",
+     "means": "you may know the book",
+     "next": "try a goal you have never looked up"
+    },
+    {
+     "see": "the better version adds a lot of text",
+     "means": "signs live from being short",
+     "next": "cut it to five words"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "ranks on one page": "visual-hierarchy-structure",
+  "signs on doors and buttons": "affordance-signifiers-usability",
+  "fire exits and emergencies": "left to home safety topics; no drill here"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Wayfinding",
+  "https://www.nngroup.com/articles/progressive-disclosure/",
+  "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html"
+ ],
+ "lines": {
+  "four": "Which question does this answer for a visitor?",
+  "four.w": "It tells the place where you stand now, also if it is not your goal.",
+  "four.c": "It names what there is to choose from, without a direction.",
+  "four.d": "It leads you from here toward a goal.",
+  "four.a": "It confirms that this is the goal you were looking for.",
+  "chain.i1": "Where is the chain broken for the first time?",
+  "chain.i1.why": "Lockers is on all four signs, so you never have to guess.",
+  "chain.i2": "Where is the chain broken for the first time?",
+  "chain.i2.why": "Station is on sign 1, but not on sign 2. There you do not know what to do.",
+  "chain.i3": "Where is the chain broken for the first time?",
+  "chain.i3.why": "Garden is on sign 2, but not on sign 3. There you do not know what to do.",
+  "chain.i4": "Where is the chain broken for the first time?",
+  "chain.i4.why": "Theater is on sign 3, but not on sign 4. There you do not know what to do.",
+  "chain.i5": "Where is the chain broken for the first time?",
+  "chain.i5.why": "Pool is on all four signs, so you never have to guess.",
+  "chain.i6": "Where is the chain broken for the first time?",
+  "chain.i6.why": "Museum is on sign 1, but not on sign 2. There you do not know what to do.",
+  "chain.i7": "Where is the chain broken for the first time?",
+  "chain.i7.why": "Lockers is on sign 2, but not on sign 3. There you do not know what to do.",
+  "chain.i8": "Where is the chain broken for the first time?",
+  "chain.i8.why": "Lockers is on sign 3, but not on sign 4. There you do not know what to do.",
+  "chain.i9": "Where is the chain broken for the first time?",
+  "chain.i9.why": "Gym is on all four signs, so you never have to guess.",
+  "chain.i10": "Where is the chain broken for the first time?",
+  "chain.i10.why": "Theater is on sign 1, but not on sign 2. There you do not know what to do.",
+  "chain.i11": "Where is the chain broken for the first time?",
+  "chain.i11.why": "Theater is on sign 2, but not on sign 3. There you do not know what to do.",
+  "chain.i12": "Where is the chain broken for the first time?",
+  "chain.i12.why": "Pool is on sign 3, but not on sign 4. There you do not know what to do.",
+  "chain.i13": "You look for room 34. Which way?",
+  "chain.i13.why": "34 lies between 1 and 60, so left. On sign 2 it lies between 21 and 60.",
+  "chain.i14": "You look for room 72. Which way?",
+  "chain.i14.why": "72 lies between 41 and 90, so right. On sign 2 it lies between 61 and 90.",
+  "chain.i15": "You look for room 12. Which way?",
+  "chain.i15.why": "12 lies between 1 and 50, so left. On sign 2 it lies between 1 and 25.",
+  "chain.i16": "You look for room 28. Which way?",
+  "chain.i16.why": "28 lies between 1 and 30, so left. On sign 2 it lies between 11 and 30.",
+  "chain.i17": "You look for room 88. Which way?",
+  "chain.i17.why": "88 lies between 46 and 95, so right. On sign 2 it lies between 61 and 95.",
+  "chain.i18": "You look for room 61. Which way?",
+  "chain.i18.why": "61 lies between 56 and 99, so right. On sign 2 it lies between 56 and 70.",
+  "chain.i19": "What goes wrong for a visitor?",
+  "chain.i19.why": "Someone who follows “Radiology” does not know that X-ray is meant. One name for one place, from the first sign to the door.",
+  "chain.i20": "What would help more at this spot?",
+  "chain.i20.why": "Here you only choose left or right. The full list is useful at the entrance.",
+  "chain.i21": "For whom does this fail?",
+  "chain.i21.why": "Some people cannot tell red from green. Numbers or patterns on the lines would help everyone.",
+  "chain.i22": "Whom does the symbol help most?",
+  "chain.i22.why": "A picture needs no language. For people who cannot see it, a word that can be felt or heard is needed.",
+  "chain.i23": "Which question stays open?",
+  "chain.i23.why": "The way was shown to the end, but nothing confirms the goal. A sign on the door is missing.",
+  "chain.i24": "What do walkers begin to doubt?",
+  "chain.i24.why": "A mark now and then tells them to go on. Hikers know this from paint marks on trees.",
+  "chain.i25": "What guides the visitors here?",
+  "chain.i25.why": "Places can guide without words. Signs still help, since not everybody can see the stair or hear the water.",
+  "chain.i26": "What is this way of showing things called?",
+  "chain.i26.why": "You see first what you need for the first choice. The rest comes when you ask for it.",
+  "chain.i27": "You cannot read the word. How can you still know it?",
+  "chain.i27.why": "Three signs say the same thing. If one fails, the others remain.",
+  "chain.i28": "You come back from shopping. What is hard?",
+  "chain.i28.why": "Nothing answers “Where am I?”. A large letter, a color and a picture on each deck would.",
+  "chain.i29": "What is missing?",
+  "chain.i29.why": "Every place where you must choose needs an answer. The corner is such a place.",
+  "chain.i30": "What helps without longer signs?",
+  "chain.i30.why": "Numbers and clear symbols work across languages. Color alone would leave others out.",
+  "chain.i31": "What do you learn from the doubts?",
+  "chain.i31.why": "A doubt marks a place where a question stayed open."
+ }
+}

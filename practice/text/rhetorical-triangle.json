@@ -1,0 +1,188 @@
+{
+ "title": "Speaker, listeners, message",
+ "intro": "You are learning which part of an attempt to persuade your listeners doubt, and how to answer it.",
+ "errors": {
+  "speaker-for-listener": {
+   "means": "You took a question about the speaker for one about the listeners. Both are about people.",
+   "next": "Ask whose honesty, skill or gain is in doubt."
+  },
+  "speaker-for-message": {
+   "means": "You took a question about the speaker for one about the case. Who says it and what is said lie close.",
+   "next": "Ask whether the question would remain if somebody else said the same."
+  },
+  "listener-for-speaker": {
+   "means": "You took a question about the listeners for one about the speaker. The speaker has to answer it.",
+   "next": "Ask whose life, wish or fear it is about."
+  },
+  "listener-for-message": {
+   "means": "You took a question about the listeners for one about the case. It asks for a reason.",
+   "next": "Ask whether other listeners would ask it too."
+  },
+  "message-for-speaker": {
+   "means": "You took a question about the case for one about the speaker. Doubt can sound like distrust.",
+   "next": "Ask whether the question would remain if somebody else said the same."
+  },
+  "message-for-listener": {
+   "means": "You took a question about the case for one about the listeners. The listener is the one asking.",
+   "next": "Ask whether it is about the proof or about what it means to them."
+  },
+  "answers-another-doubt": {
+   "means": "You chose something good that answers another doubt. It would help with other listeners.",
+   "next": "Say the doubt again and ask what would make it go away."
+  },
+  "only-louder": {
+   "means": "You chose more force, not an answer. Strong words can feel strong.",
+   "next": "Ask what the listener knows now that they did not know before."
+  }
+ },
+ "tasks": {
+  "which-corner-is-in-doubt": {
+   "title": "Which corner?",
+   "about": "This checks that you can tell which corner of the triangle a listener’s question tests."
+  },
+  "answer-this-doubt": {
+   "title": "Answer this doubt",
+   "about": "This checks that you can choose the addition that answers what a listener doubts."
+  },
+  "one-wish-three-corners": {
+   "title": "One wish, three corners",
+   "materials": "paper, pencil",
+   "setup": "You want: {w}.",
+   "say": "Write one line for each corner: why trust you, why it matters to them, what shows that it would work. Your listeners are {l}. Write for the first, then the others. Which corner changed most? Take one corner away. What falls down? Give a speech of one minute, spoken, signed or written. Mark every line that you could not prove if somebody asked.",
+   "watch": [
+    {
+     "see": "If your trust line is only “trust me”:",
+     "means": "That gives nothing to go by.",
+     "next": "Show what you know, what it costs you, or what speaks against you."
+    },
+    {
+     "see": "If you frighten your listeners:",
+     "means": "A feeling should fit the facts.",
+     "next": "Ask whether you would say it if they knew everything."
+    },
+    {
+     "see": "If all your lines are numbers:",
+     "means": "Then nobody knows what it means to them.",
+     "next": "Add one person or one day."
+    },
+    {
+     "see": "If both versions are alike:",
+     "means": "You see your wish, not the listeners.",
+     "next": "Write down their first worry."
+    }
+   ]
+  },
+  "borrowed-trust": {
+   "title": "Borrowed trust",
+   "materials": "paper, pencil",
+   "setup": "A message:\n{m}.",
+   "say": "Why might somebody trust it? Name what is shown, worn or said. Does this trust reach the subject? Think about this: {t}. Aristotle asks that trust should come from what is said, not from what people thought before. What in this message would pass? What could you ask to test the case itself? Find a message around you, in print or on a wall, and do the same.",
+   "watch": [
+    {
+     "see": "If you say, “Famous, so it is a lie”:",
+     "means": "The soup can be good all the same.",
+     "next": "Separate the person from the case."
+    },
+    {
+     "see": "If you decide to trust nobody:",
+     "means": "One cannot test everything alone.",
+     "next": "Ask who knows the subject and what they gain."
+    },
+    {
+     "see": "If you say, “A feeling, so it is a trick”:",
+     "means": "Feelings can fit.",
+     "next": "Ask whether the case supports this feeling."
+    },
+    {
+     "see": "If you only name ethos, pathos and logos:",
+     "means": "Names are a beginning.",
+     "next": "Say what each does to whom."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "corner": "A listener asks this. Which corner of the triangle does the question test? Tap one. Then tap the check mark.",
+  "corner.s": "It asks about the knowledge, honesty or gain of the one who speaks.",
+  "corner.a": "It asks about the life, worries or wishes of those who listen.",
+  "corner.m": "It asks about facts, numbers or steps, whoever speaks.",
+  "corner.s1": "It asks about her experience.",
+  "corner.a1": "It asks what the law means for renters.",
+  "corner.m1": "It asks what the number shows.",
+  "corner.s2": "It asks about his gain.",
+  "corner.a2": "It is about their own day and night.",
+  "corner.m2": "It asks whether the proof is enough.",
+  "corner.s3": "It asks about their honesty.",
+  "corner.a3": "It is about their own need.",
+  "corner.m3": "It asks about a step.",
+  "corner.s4": "It asks what he would gain.",
+  "corner.a4": "The talk misses these listeners.",
+  "corner.m4": "A word like “more” needs something beside it.",
+  "corner.s5": "It asks how well she knows the place.",
+  "corner.a5": "It is about what they care for.",
+  "corner.m5": "It asks about the cause.",
+  "corner.s6": "It asks whether he lives by what he says.",
+  "corner.a6": "It is about the language of the listeners.",
+  "corner.m6": "It asks whether the parts fit.",
+  "corner.s7": "It asks about his openness.",
+  "corner.a7": "It is about the state they are in.",
+  "corner.m7": "It asks for the source of a fact.",
+  "corner.s8": "It asks about the doctor’s skill.",
+  "corner.a8": "It is about a feeling in the room.",
+  "corner.m8": "It asks for the sense of a word.",
+  "corner.s9": "It asks in whose name she speaks.",
+  "corner.a9": "It is about what they lived through.",
+  "corner.m9": "A part of the case is missing.",
+  "corner.s10": "It asks about his gain.",
+  "corner.a10": "It is about their fear.",
+  "corner.m10": "It asks what the result rests on.",
+  "answer.i1": "Which addition answers the doubt? Tap one. Then tap the check mark.",
+  "answer.i1.why": "The doubt is about his gain, and he shows a cost to himself.",
+  "answer.i2": "Which addition answers the doubt? Tap one. Then tap the check mark.",
+  "answer.i2.why": "The doubt is about the case, and a trial with a count speaks to it.",
+  "answer.i3": "Which addition answers the doubt? Tap one. Then tap the check mark.",
+  "answer.i3.why": "The doubt is that she does not know their life.",
+  "answer.i4": "Which addition answers the doubt? Tap one. Then tap the check mark.",
+  "answer.i4.why": "The doubt is about her knowledge.",
+  "answer.i5": "Which addition answers the doubt? Tap one. Then tap the check mark.",
+  "answer.i5.why": "It gives two numbers that can be checked.",
+  "answer.i6": "Which addition answers the doubt? Tap one. Then tap the check mark.",
+  "answer.i6.why": "It gives this listener a place in the plan.",
+  "answer.i7": "Which addition answers the doubt? Tap one. Then tap the check mark.",
+  "answer.i7.why": "The doubt asks what the speaker knows.",
+  "answer.i8": "Which addition answers the doubt? Tap one. Then tap the check mark.",
+  "answer.i8.why": "The doubt asks for the facts of the case.",
+  "answer.i9": "Which addition answers the doubt? Tap one. Then tap the check mark.",
+  "answer.i9.why": "The doubt is about her good will.",
+  "answer.i10": "Which addition answers the doubt? Tap one. Then tap the check mark.",
+  "answer.i10.why": "It tells how the claim was tested.",
+  "answer.i11": "Which addition answers the doubt? Tap one. Then tap the check mark.",
+  "answer.i11.why": "It speaks to what these listeners worry about.",
+  "answer.i12": "Which addition answers the doubt? Tap one. Then tap the check mark.",
+  "answer.i12.why": "It gives a case from the same soil.",
+  "answer.i13": "Which addition answers the doubt? Tap one. Then tap the check mark.",
+  "answer.i13.why": "It shows what the choir is to these listeners.",
+  "answer.i14": "Which addition answers the doubt? Tap one. Then tap the check mark.",
+  "answer.i14.why": "He says something against his own gain.",
+  "answer.i15": "Which addition answers the doubt? Tap one. Then tap the check mark.",
+  "answer.i15.why": "The doubt is about her motive.",
+  "answer.i16": "Which addition answers the doubt? Tap one. Then tap the check mark.",
+  "answer.i16.why": "The doubt asks for the case.",
+  "answer.i17": "Which addition answers the doubt? Tap one. Then tap the check mark.",
+  "answer.i17.why": "It names the lamp that the new one is compared to.",
+  "answer.i18": "Which addition answers the doubt? Tap one. Then tap the check mark.",
+  "answer.i18.why": "It takes up their situation.",
+  "answer.i19": "Which addition answers the doubt? Tap one. Then tap the check mark.",
+  "answer.i19.why": "He owns the mistake and shows the change, which can earn trust.",
+  "answer.i20": "Which addition answers the doubt? Tap one. Then tap the check mark.",
+  "answer.i20.why": "It shows what it means to a listener on the hill.",
+  "answer.i21": "Which addition answers the doubt? Tap one. Then tap the check mark.",
+  "answer.i21.why": "The doubt is about what will happen, and the trial speaks to it.",
+  "answer.i22": "Which addition answers the doubt? Tap one. Then tap the check mark.",
+  "answer.i22.why": "It ties the barn to the listener. It should be true, of course.",
+  "answer.i23": "Which addition answers the doubt? Tap one. Then tap the check mark.",
+  "answer.i23.why": "The doubt is about the state of the roof.",
+  "answer.i24": "Which addition answers the doubt? Tap one. Then tap the check mark.",
+  "answer.i24.why": "The doubt is about what he can know."
+ }
+}

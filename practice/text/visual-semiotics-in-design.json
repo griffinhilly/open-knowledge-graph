@@ -1,0 +1,144 @@
+{
+ "title": "How signs mean",
+ "intro": "You are learning how a sign stands for something. You see how place and group change what it means.",
+ "errors": {
+  "takes-agreement-for-nature": {
+   "means": "You may be mixing up signs that must be learned with signs that show something by themselves.",
+   "next": "Ask: what would somebody guess who never saw it?"
+  },
+  "takes-link-for-likeness": {
+   "means": "You may be mixing up a trace with a picture.",
+   "next": "Ask: was it made by the thing, or does it only resemble it?"
+  },
+  "skips-the-place": {
+   "means": "You may be forgetting where the sign stands.",
+   "next": "Ask: where is it, and who is looking?"
+  },
+  "adds-to-what-is-shown": {
+   "means": "You may be telling a meaning when asked what is shown.",
+   "next": "Ask: what would a camera record?"
+  }
+ },
+ "tasks": {
+  "likeness-link-or-agreement": {
+   "title": "Likeness, link or agreement",
+   "about": "This checks that you can tell likeness, real link and agreement apart."
+  },
+  "what-does-it-say-here": {
+   "title": "What does it say here?",
+   "about": "This checks that you can explain how place and group change a meaning."
+  },
+  "three-signs-for-one-message": {
+   "title": "Three signs, one message",
+   "materials": "pencil and paper",
+   "setup": "Message: {x}",
+   "say": "Say it by likeness, with a drawing and no letters. Say it by a real link: a trace, a thing or a pointer that would be there. Say it by agreement: invent a mark that nobody could guess, and write its key. Add words to one of them for people who do not see it or cannot guess it. Show the first two without the key to a partner, or look again tomorrow. Which would you hang up, where and for whom?",
+   "watch": [
+    {
+     "see": "If your real link is a drawing again.",
+     "means": "A drawn trace is a likeness.",
+     "next": "Ask what would really lie, smell or sound there."
+    },
+    {
+     "see": "If your partner reads something else.",
+     "means": "That tells you about the sign, not a fault of your partner.",
+     "next": "Find what led them there."
+    },
+    {
+     "see": "If your invented mark can be guessed.",
+     "means": "Likeness has crept in.",
+     "next": "Try a plain shape with a color."
+    }
+   ]
+  },
+  "camera-first-story-second": {
+   "title": "Camera first, story second",
+   "materials": "pencil and paper",
+   "setup": "Picture to look at: {x}",
+   "say": "Draw a line down the middle of a page. On the left, list ten things a camera would record, with no guess. On the right, write what you link with them, one line each. Draw an arrow from each link to what it comes from. Mark links another person might not share: someone older, from elsewhere or new to the thing. Write what the picture wants you to link, and what it leaves out.",
+   "watch": [
+    {
+     "see": "If “happy family” stands on the left.",
+     "means": "Both “happy” and “family” are guesses.",
+     "next": "Write what you see: how many people, which faces."
+    },
+    {
+     "see": "If the right side is empty.",
+     "means": "You may be used to the picture.",
+     "next": "Ask what would change if the color or place were another."
+    },
+    {
+     "see": "If a link has no arrow.",
+     "means": "It may come from you alone, which is fine.",
+     "next": "Mark it as your own."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "way": "How does this sign mainly work? Tap one. Then tap the check mark.",
+  "way.i": "It looks or sounds like what it stands for.",
+  "way.x": "It is caused by the thing or points right at it.",
+  "way.s": "People have agreed on it or learned it; nothing in the shape tells you.",
+  "read.i1": "What is shown, with nothing added? Tap one. Then tap the check mark.",
+  "read.i1.why": "That is the denotation. The journey and the secret are what people may link with it.",
+  "read.i2": "What may people link with it? Tap one. Then tap the check mark.",
+  "read.i2.why": "These are connotations: linked by stories, not lying on the table.",
+  "read.i3": "Why did some schools and clinics choose another sign for poison? Tap one. Then tap the check mark.",
+  "read.i3.why": "In the United States a green frowning face, Mr. Yuk, was made for that reason.",
+  "read.i4": "Why did they want a sign without a meaning? Tap one. Then tap the check mark.",
+  "read.i4.why": "An empty sign brings no wrong meaning with it. But it has to be learned.",
+  "read.i5": "Who will not understand it? Tap one. Then tap the check mark.",
+  "read.i5.why": "It works by agreement. A word beside it helps everybody else.",
+  "read.i6": "What has changed? Tap one. Then tap the check mark.",
+  "read.i6.why": "Same form, another place: “not allowed” there, “not right” here.",
+  "read.i7": "What kind of sign is the footprint in the snow? Tap one. Then tap the check mark.",
+  "read.i7.why": "It resembles the sole too, but it counts as evidence because the boot was there.",
+  "read.i8": "What kind of sign is it now? Tap one. Then tap the check mark.",
+  "read.i8.why": "Nobody walked there with paint. They look like feet, and we have learned to follow such marks.",
+  "read.i9": "Which word means something else in daily speech? Tap one. Then tap the check mark.",
+  "read.i9.why": "In daily speech an icon is any small picture. In semiotics it is a sign by likeness, and a letter is not one.",
+  "read.i10": "What would you check first? Tap one. Then tap the check mark.",
+  "read.i10.why": "Hand signs are often learned, and the same one can be an insult elsewhere.",
+  "read.i11": "Why does the arrow work? Tap one. Then tap the check mark.",
+  "read.i11.why": "Pointing is a real link. That the tip and not the tail shows the way is learned.",
+  "read.i12": "What does the designer rely on? Tap one. Then tap the check mark.",
+  "read.i12.why": "It is a connotation. It may hold for some readers and not for others, so ask them.",
+  "read.i13": "What is the fault in the reasoning? Tap one. Then tap the check mark.",
+  "read.i13.why": "A color speaks within a custom. On the tennis court it says something else.",
+  "read.i14": "Which pair works in the same way? Tap one. Then tap the check mark.",
+  "read.i14.why": "Both are caused by the thing. The drawing resembles it, the word is agreed on.",
+  "read.i15": "Which pair works in the same way? Tap one. Then tap the check mark.",
+  "read.i15.why": "Likeness can also be heard. The feather is a trace, the name an agreement.",
+  "read.i16": "Which pair works in the same way? Tap one. Then tap the check mark.",
+  "read.i16.why": "Somebody set both as a rule. Steam comes from the heat, and the drawing resembles the cup.",
+  "read.i17": "What has to be tested? Tap one. Then tap the check mark.",
+  "read.i17.why": "A likeness helps only those who know the original.",
+  "read.i18": "What did the sign lose over the years? Tap one. Then tap the check mark.",
+  "read.i18.why": "It still works, but now by habit more than by likeness.",
+  "read.i19": "Which note describes and does not explain? Tap one. Then tap the check mark.",
+  "read.i19.why": "Describe first. Then you see which part of the story is your own.",
+  "read.i20": "What does the ad want you to link? Tap one. Then tap the check mark.",
+  "read.i20.why": "Nothing in the photo says it. The picture leaves the link to you, so notice it.",
+  "read.i21": "What is a fair question about that ad? Tap one. Then tap the check mark.",
+  "read.i21.why": "Traffic, fuel and price are left out. A connotation is not a fact about the car.",
+  "read.i22": "Who has to learn the sign afresh? Tap one. Then tap the check mark.",
+  "read.i22.why": "Both meanings are agreed on. The place tells which one holds.",
+  "read.i23": "What would make this sign clearer to more people? Tap one. Then tap the check mark.",
+  "read.i23.why": "The likeness is no help if people do not know that a flake warns of ice.",
+  "read.i24": "What can someone who cannot see it still use? Tap one. Then tap the check mark.",
+  "read.i24.why": "A sign for the eye alone leaves some people out.",
+  "read.i25": "Which sentence is too strong? Tap one. Then tap the check mark.",
+  "read.i25.why": "You must know the thing that is shown, and how drawings are read.",
+  "read.i26": "Which kind of sign is the word “splash”? Tap one. Then tap the check mark.",
+  "read.i26.why": "Other languages have other words for the sound, so habit does most of the work.",
+  "read.i27": "Where does the meaning come from? Tap one. Then tap the check mark.",
+  "read.i27.why": "Each trail has made its own agreement, so read the key.",
+  "read.i28": "What did the visitor do wrong? Tap one. Then tap the check mark.",
+  "read.i28.why": "What it looks like to you does not tell what it meant to its makers. Ask people from there, or leave it open.",
+  "read.i29": "Which change keeps the meaning best? Tap one. Then tap the check mark.",
+  "read.i29.why": "A smile does not change what the bird stands for. A word can be translated.",
+  "read.i30": "What is the best way to find out what a sign says? Tap one. Then tap the check mark.",
+  "read.i30.why": "A sign means what its readers take from it, in that place."
+ }
+}

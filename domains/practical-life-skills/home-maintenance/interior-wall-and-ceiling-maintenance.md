@@ -21,53 +21,79 @@ status: validated
 # Interior Wall and Ceiling Assessment and Repair
 
 ## Core Idea
-Interior walls and ceilings define your home's living spaces and can be made of drywall, plaster, tile, or wood paneling. These surfaces protect insulation and utilities behind them and indicate the home's condition when they show water stains, cracks, or deterioration. Most interior damage is cosmetic but can indicate underlying problems like water leaks or structural movement. Understanding how to assess damage and perform basic repairs keeps your home looking good and helps identify serious issues early.
+Walls and ceilings show marks for different reasons. Sort each mark into one of three piles: photo and watch, find the water first, or keep away and call. A crack that stands still is mostly harmless; one that grows, steps or sags is not. Stains mean water, and paint does not stop water. You look and write; the repair is for grown-ups.
 
 ## Questions
 
 ```yaml
-- question: "You notice diagonal hairline cracks radiating from the corners of several windows and door frames. What should you do first?"
+- question: "A brown ring shows up on the ceiling. What does a grown-up do before any painting?"
   type: multiple-choice
   options:
-    - "Immediately call a structural engineer — diagonal cracks always signal foundation problems"
-    - "Photograph and date them, then watch; hairline cracks at corners are typically seasonal movement"
-    - "Remove the drywall to inspect the framing — surface cracks always hide deeper damage"
-    - "Fill with expanding foam sealant to prevent moisture intrusion through the cracks"
+    - "Choose a paint that covers brown"
+    - "Find out where the water comes from"
+    - "Wait for one more ring, to be sure"
   answer: 1
-  explanation: "Diagonal cracks at door and window corners are among the most common and cosmetic blemishes in homes, caused by seasonal expansion and contraction. The explainer specifically distinguishes these from structural cracks — patterned, wide, or stair-step cracks in masonry, or horizontal cracks in basement walls, which can indicate foundation settlement. Photograph and date the cracks, watch them for some months, and patch them when they stay the same. Call a structural engineer if they widen, are wider than 1/4 inch, if one side stands out, or if doors and windows begin to stick."
+  explanation: "The ring is a trace of water. If the leak goes on, the ring comes back through each new coat, and the board above gets softer."
 
-- question: "You find a large brown ring stain on the ceiling. It looks dry, and the ceiling is flat. What is the best next step?"
+- question: "Which crack should an engineer see soon?"
   type: multiple-choice
   options:
-    - "Repaint with a stain-blocking primer right away, since a dry look proves the leak is over"
-    - "Find out whether the water source is still active before repairing the surface"
-    - "Replace the whole ceiling section, since any stain means that the ceiling has failed"
-    - "Buy a dehumidifier, since brown rings like this on a ceiling are never caused by leaks"
-  answer: 1
-  explanation: "A dry look does not prove that the leak has stopped. Find and fix the source first; paint over an active leak hides the damage. A ceiling that sags, bulges or drips is not touched: keep everybody out from under it and call a professional."
+    - "A hairline over a door that has not changed for a year"
+    - "A thin line that opens each winter and closes in spring"
+    - "One that got wider each month since May"
+  answer: 2
+  explanation: "Growth is the strongest sign. A step between its two sides, or doors that begin to stick, count too."
 
-- question: "Stair-step cracks following the mortar joints of a brick chimney are more serious than typical diagonal hairline cracks at drywall corners."
-  type: true-false
-  answer: true
-  explanation: "The explainer distinguishes cosmetic cracking (diagonal corner cracks, random spider-web patterns) from structural cracking (patterned, stair-step following mortar joints, horizontal basement wall cracks). Stair-step cracks in masonry can indicate foundation settlement or lateral soil pressure — fundamentally different from the seasonal thermal movement that causes hairline corner cracks in drywall. The former warrants professional evaluation, and the fireplace or heater on that chimney stays off until then, since a cracked chimney can leak fire and carbon monoxide. The latter typically warrants watching and then a patch."
-
-- question: "The best approach for an invisible wall repair is to apply joint compound only directly over the patched area and then touch up the paint just on that spot."
+- question: "Paint made for bathrooms cures a ceiling that has mold on it."
   type: true-false
   answer: false
-  explanation: "The explainer states the opposite: smooth walls show every imperfection, and even a perfectly patched area can be visible if texture or paint sheen doesn't match. The recommended technique is to feather joint compound broadly — 12 to 18 inches — and repaint the full wall rather than spot-patching. Sheen differences and texture variation at the patch edges are often more visible than the patch itself. Wide feathering and full-wall painting produce the most invisible results."
+  explanation: "The EPA says not to paint over mold. First the damp has to go, then the mold is cleaned off, then paint makes sense."
 
-- question: "A ceiling stain looks dry. Why should you still look for the source before painting over it?"
+- question: "Before anybody sands or scrapes an old painted wall, the paint should be tested for lead."
+  type: true-false
+  answer: true
+  explanation: "In homes built before 1978 the paint may hold lead. The dust is harmful, above all for small children. Without a test nobody scrapes."
+
+- question: "Your log says: May 1/16 inch, June 1/8, July 3/16. What does it show, and what should happen?"
   type: short-answer
-  answer: "A dry look does not show that the water has stopped; the leak may come and go. Paint seals in moisture and hides damage while rot, mold and weakening go on."
-  explanation: "The stain is a record of past water, and the source may still be active. Repair the source first."
+  answer: "The crack grows by 1/16 inch each month. An engineer or another professional should look at it before anybody fills it."
+  explanation: "Filling hides the sign and does not stop the movement. The dates show how fast it goes."
 ```
 
 ## Explainer
 
-Your walls and ceilings function as both the finished surface of your living space and the diagnostic dashboard of your home. Cosmetic damage — small holes, scuffs, minor cracks — is expected over time and repairable with the drywall and painting skills from your prerequisites. The higher-order skill developed in this topic is reading damage as evidence: determining whether what you see on the surface reflects a surface-only problem or a symptom of something more significant happening behind or above it.
+Behind the paint there is usually drywall: paper over gypsum, fixed to wooden studs. Older homes may have plaster, a hard coat on thin wood strips.
 
-The most important diagnostic question is: **where is the damage, and what is above or behind it?** A hairline crack running diagonally from the corner of a window or door opening is extremely common and almost always cosmetic — caused by the slight seasonal movement of the building as humidity and temperature change. **Stair-step cracks** following the mortar joints in a brick chimney, or horizontal cracks in a basement wall, are different: these can indicate foundation settlement or lateral soil pressure and warrant professional evaluation. The distinction between cosmetic cracking (random, spider-web, or corner-diagonal) and structural cracking (patterned, wide, or with displacement on one side) is the most important judgment you'll develop through observation.
+Marks go into three piles. Photo and watch: a hairline crack or a small dent. Find the water first: a brown ring or bubbling paint. Keep away and call: a sagging ceiling or a crack that grows fast.
 
-Water stains deserve the most immediate attention. A **brown or yellow ring stain** on a ceiling directly below a bathroom, or along an exterior wall, is telling you that water has traveled through a material and evaporated, leaving minerals behind. The ring marks the perimeter of repeated wet-dry cycles. The critical question is not the stain — it's whether the source is still active. Do not press the stain: soaked drywall is heavy and can fall. Look from the side of the room: sagging, bulging, dripping or a growing stain means water is there now. Then keep everybody out from under it, stop the water if that is safe, stay away from lights and switches near the water, and call a professional. If the stain is flat, dry-looking and has not grown for weeks (mark its edge on a photo), the leak may have stopped, but that is not proof. Either way, identify and fix the source before repairing the surface — painting over an active leak just hides the evidence while damage continues behind the wall.
+Some cracks get no log. One wider than about 1/4 inch, or with one side standing out, is such a crack. A grown-up calls an engineer now.
 
-For the actual repairs, your drywall and painting prerequisites cover the mechanics. In a home built after 1978, small holes (under 4 inches) get a self-adhesive mesh patch and joint compound, then light sanding and paint. In a home built before 1978, or if the age is not known, no cutting, sanding, scraping or power tool on old paint, filler or caulk until lead and asbestos have been tested; nobody can tell by looking. If the test finds either, or nobody tests, a certified contractor does the job, and children and pregnant women stay away. For larger holes, a backing piece is needed to support the patch. The hardest part of wall repair is not the structural patching but the **texture matching** and paint blending — smooth walls show every imperfection, and even perfectly repaired drywall can be visible if the paint sheen or texture doesn't match the surrounding area. Feathering joint compound broadly (12–18 inches) rather than just over the hole, and repainting the full wall rather than spot-patching, produces the most invisible results. On older homes with **plaster walls**, the material is more brittle and repairs require compatible plaster or setting-type compounds rather than standard joint compound, which doesn't adhere as well to the lime-based substrate.
+For other cracks, a crack log shows whether they move. Mark one spot on your drawing. Measure the width there on fixed dates, and write each number down.
+
+Here is one example from start to end. A slanting crack crosses a living room wall. In May it is 1/16 inch wide, in June 1/8, in July 3/16 and in August 1/4. Each month adds 1/16 inch. A door begins to stick. The family does not fill the crack. An engineer finds that a downspout has washed out soil. The water is led away first, and then the wall is mended.
+
+With a stain, find the water first and paint last. A grown-up does small repairs with filler and a damp sponge. The new paint has to match in color and in shine.
+
+To keep your own log:
+
+1. Choose one room and stand in the middle.
+2. Look at the ceiling and corners, and above doors and windows.
+3. Draw the room from above and mark each place.
+4. Write place, length, width and date. Use a ruler only where you can stand on the floor.
+5. Put each mark into one of the three piles.
+6. Look again on the same day next month.
+7. Show stains and moving cracks to a grown-up the same day.
+
+If you are stuck, ask three things: is it dry, is it still, is it flat? Three times yes means photo and watch.
+
+If a ceiling sags, bulges or drips: do not touch it, keep everybody out from under it, stay away from lights and switches near the water, and call a grown-up, who calls a professional.
+
+Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up.
+
+Old wall filler, bumpy ceilings, old floor tiles and their glue, and pipe wrap may hold asbestos. Nobody can tell by looking, and a lead test does not show it. Do not sand, scrape, drill, break or sweep it; a trained professional takes the sample.
+
+Drywall dust: a grown-up smooths new filler with a barely damp sponge. Where sanding is needed, a grown-up does it with dust mask and eye protection, windows open, children out of the room; dust is wiped up damp, not swept.
+
+A wall can hide live cables, pipes and gas lines. Nobody cuts, drills or screws into it before knowing what is behind it.
+
+If you rent: tell the landlord in writing, with a dated photo; change nothing yourself.

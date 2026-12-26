@@ -1,0 +1,786 @@
+{
+ "topic": "emotional-tone-and-visual-personality",
+ "learner": "self",
+ "understand": {
+  "tone": "tone is how a design comes across: calm, cheeky, strict, warm; it is made by words, letters, colors, space and pictures together",
+  "words": "say it first in words: three traits, and for each a “not”: friendly, not childish",
+  "parts": "links between forms and traits are habits and tendencies, not laws; readers from another place or age may link otherwise",
+  "study": "in one study with 917 speakers of 25 languages, people matched the made-up word bouba with a round shape and kiki with a spiky one more often than by chance; in three of the languages the match was below half; so: shared in part, and not by all",
+  "type": "a summary of typeface studies says that people gave typefaces traits such as stable or casual, and called some more fitting for some uses (known from the summary only)",
+  "whole": "one part that speaks another language is noticed; that can be a slip or a joke on purpose",
+  "first": "tone never comes before use: a message that cannot be read has no nice tone; a warning must be plain"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells trait, choice and finding apart"
+  },
+  "fit": {
+   "claim": "explain",
+   "does": "judges whether parts and traits fit, and what the evidence allows"
+  },
+  "two": {
+   "claim": "produce",
+   "does": "gives one text two tones without changing the facts"
+  },
+  "ask": {
+   "claim": "transfer",
+   "does": "asks others how a page comes across"
+  }
+ },
+ "errors": {
+  "trait-for-choice": {
+   "looks": "takes a trait for something one can draw",
+   "suggests": "“friendly” sounds like a plan",
+   "next": "what exactly would you change on the page?"
+  },
+  "own-taste-for-tone": {
+   "looks": "takes what it feels like to oneself as what it says to all",
+   "suggests": "the feeling is quick",
+   "next": "what did others say, before you told them?"
+  },
+  "law-for-tendency": {
+   "looks": "makes a rule out of a habit",
+   "suggests": "examples are easy to find",
+   "next": "for whom, and how often?"
+  },
+  "tone-before-use": {
+   "looks": "puts mood above being understood",
+   "suggests": "mood is fun to design",
+   "next": "can it be read, by everyone who needs it?"
+  },
+  "mixes-up-the-notes": {
+   "looks": "takes a wish, a choice or a finding for one of the others",
+   "suggests": "all three speak about the same poster",
+   "next": "who says it, and can you point to it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "trait-choice-or-finding",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "t": "a trait: how it should come across",
+     "c": "a choice: what is on the page",
+     "f": "a finding: what readers said or did"
+    },
+    "items": [
+     {
+      "t": "Calm, but not so calm that one falls asleep.",
+      "g": "t",
+      "e": {
+       "c": "trait-for-choice",
+       "f": "mixes-up-the-notes"
+      }
+     },
+     {
+      "t": "A little mysterious, as if a door stood ajar.",
+      "g": "t",
+      "e": {
+       "c": "trait-for-choice",
+       "f": "mixes-up-the-notes"
+      }
+     },
+     {
+      "t": "Like a friend who knows the woods.",
+      "g": "t",
+      "e": {
+       "c": "trait-for-choice",
+       "f": "mixes-up-the-notes"
+      }
+     },
+     {
+      "t": "Brave without showing off.",
+      "g": "t",
+      "e": {
+       "c": "trait-for-choice",
+       "f": "mixes-up-the-notes"
+      }
+     },
+     {
+      "t": "More curious than clever.",
+      "g": "t",
+      "e": {
+       "c": "trait-for-choice",
+       "f": "mixes-up-the-notes"
+      }
+     },
+     {
+      "t": "Serious about safety, light about everything else.",
+      "g": "t",
+      "e": {
+       "c": "trait-for-choice",
+       "f": "mixes-up-the-notes"
+      }
+     },
+     {
+      "t": "Old-fashioned in a warm way.",
+      "g": "t",
+      "e": {
+       "c": "trait-for-choice",
+       "f": "mixes-up-the-notes"
+      }
+     },
+     {
+      "t": "It should feel as if nobody had to hurry.",
+      "g": "t",
+      "e": {
+       "c": "trait-for-choice",
+       "f": "mixes-up-the-notes"
+      }
+     },
+     {
+      "t": "On no account cute, and not like a toy either.",
+      "g": "t",
+      "e": {
+       "c": "trait-for-choice",
+       "f": "mixes-up-the-notes"
+      }
+     },
+     {
+      "t": "Honest and a bit dry, like a good old map.",
+      "g": "t",
+      "e": {
+       "c": "trait-for-choice",
+       "f": "mixes-up-the-notes"
+      }
+     },
+     {
+      "t": "Dark blue ground, and one pale yellow window.",
+      "g": "c",
+      "e": {
+       "t": "mixes-up-the-notes",
+       "f": "mixes-up-the-notes"
+      }
+     },
+     {
+      "t": "All words in small letters, except names.",
+      "g": "c",
+      "e": {
+       "t": "mixes-up-the-notes",
+       "f": "mixes-up-the-notes"
+      }
+     },
+     {
+      "t": "The margin is as wide as a hand.",
+      "g": "c",
+      "e": {
+       "t": "mixes-up-the-notes",
+       "f": "mixes-up-the-notes"
+      }
+     },
+     {
+      "t": "A drawn owl, seen from behind.",
+      "g": "c",
+      "e": {
+       "t": "mixes-up-the-notes",
+       "f": "mixes-up-the-notes"
+      }
+     },
+     {
+      "t": "Two sentences, each with fewer than ten words.",
+      "g": "c",
+      "e": {
+       "t": "mixes-up-the-notes",
+       "f": "mixes-up-the-notes"
+      }
+     },
+     {
+      "t": "Lines with soft ends, 3 points thick.",
+      "g": "c",
+      "e": {
+       "t": "mixes-up-the-notes",
+       "f": "mixes-up-the-notes"
+      }
+     },
+     {
+      "t": "The time stands at the bottom, twice as large as the rest.",
+      "g": "c",
+      "e": {
+       "t": "mixes-up-the-notes",
+       "f": "mixes-up-the-notes"
+      }
+     },
+     {
+      "t": "No exclamation mark anywhere.",
+      "g": "c",
+      "e": {
+       "t": "mixes-up-the-notes",
+       "f": "mixes-up-the-notes"
+      }
+     },
+     {
+      "t": "A photo of boots in wet leaves.",
+      "g": "c",
+      "e": {
+       "t": "mixes-up-the-notes",
+       "f": "mixes-up-the-notes"
+      }
+     },
+     {
+      "t": "Typewriter letters for the list of things to bring.",
+      "g": "c",
+      "e": {
+       "t": "mixes-up-the-notes",
+       "f": "mixes-up-the-notes"
+      }
+     },
+     {
+      "t": "Four of six called it “spooky”.",
+      "g": "f",
+      "e": {
+       "t": "mixes-up-the-notes",
+       "c": "mixes-up-the-notes"
+      }
+     },
+     {
+      "t": "A boy asked whether there would be ghosts.",
+      "g": "f",
+      "e": {
+       "t": "mixes-up-the-notes",
+       "c": "mixes-up-the-notes"
+      }
+     },
+     {
+      "t": "Nobody noticed the owl until I pointed to it.",
+      "g": "f",
+      "e": {
+       "t": "mixes-up-the-notes",
+       "c": "mixes-up-the-notes"
+      }
+     },
+     {
+      "t": "“Like a bedtime story,” said Ms. Aziz.",
+      "g": "f",
+      "e": {
+       "t": "mixes-up-the-notes",
+       "c": "mixes-up-the-notes"
+      }
+     },
+     {
+      "t": "Two people thought it was only for grown-ups.",
+      "g": "f",
+      "e": {
+       "t": "mixes-up-the-notes",
+       "c": "mixes-up-the-notes"
+      }
+     },
+     {
+      "t": "Three used the word “quiet” without being asked.",
+      "g": "f",
+      "e": {
+       "t": "mixes-up-the-notes",
+       "c": "mixes-up-the-notes"
+      }
+     },
+     {
+      "t": "The word chosen most often from the list was “cold”.",
+      "g": "f",
+      "e": {
+       "t": "mixes-up-the-notes",
+       "c": "mixes-up-the-notes"
+      }
+     },
+     {
+      "t": "Readers from the next village took it for a film poster.",
+      "g": "f",
+      "e": {
+       "t": "mixes-up-the-notes",
+       "c": "mixes-up-the-notes"
+      }
+     },
+     {
+      "t": "Half of them guessed that it cost money.",
+      "g": "f",
+      "e": {
+       "t": "mixes-up-the-notes",
+       "c": "mixes-up-the-notes"
+      }
+     },
+     {
+      "t": "One woman said the letters reminded her of old bills.",
+      "g": "f",
+      "e": {
+       "t": "mixes-up-the-notes",
+       "c": "mixes-up-the-notes"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-the-tone-fit",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tone",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A leaflet for people who have lost a pet: soft gray, a small drawing, much space, and the headline “HEY THERE, PET PEOPLE!!!”",
+      "a": "the headline",
+      "no": {
+       "the space": "own-taste-for-tone",
+       "the color": "own-taste-for-tone"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Traits for a page that helps with forms: patient, clear, not childish.",
+      "a": "one question at a time, with an example",
+      "no": {
+       "a cartoon pencil that cheers and does cartwheels": "trait-for-choice",
+       "the whole form at once, in small type": "tone-before-use"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“It should be nice.”",
+      "a": "what nice looks like, and what it is not",
+      "no": {
+       "a nicer word, such as beautiful or lovely": "trait-for-choice",
+       "the opinion of somebody with good taste": "own-taste-for-tone"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "917 speakers of 25 languages heard the made-up words “bouba” and “kiki” and saw a round and a spiky shape. Taken together, they gave bouba to the round one more often than by chance. In three languages it was less than half.",
+      "a": "a shared leaning with exceptions",
+      "no": {
+       "a law that holds in every language": "law-for-tendency",
+       "that shapes and sounds have no link": "law-for-tendency"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Bouba and kiki: most groups linked round with one sound and spiky with the other.",
+      "a": "Try rounder forms for “soft”, and ask.",
+      "no": {
+       "Round forms make each reader feel safe.": "law-for-tendency",
+       "Use only made-up words for soft things.": "own-taste-for-tone"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A summary of one study says that people gave typefaces traits such as “stable” or “casual”.",
+      "a": "Letters can come across in different ways.",
+      "no": {
+       "This typeface makes a firm honest.": "law-for-tendency",
+       "Everybody feels the same about a letter.": "law-for-tendency"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Trait words of the pool: cheerful, splashy, young.",
+      "a": "“The pool is closed today. We will tell you more by noon.”",
+      "no": {
+       "“Oops! No splashing today, water rats!”": "tone-before-use",
+       "“Closed!!! Come back soon, it’s going to be great!!!”": "tone-before-use"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "You write one notice twice: once cheeky, once formal. “The fridge will be emptied on Friday at 3.”",
+      "a": "what, which day and what time",
+      "no": {
+       "the length and the number of words": "trait-for-choice",
+       "the jokes and the greeting": "trait-for-choice"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Formal: “Bags may be left in room 4 until 5 o’clock.”\nCheeky: “Got a heavy bag? We’ve got a room for it!”",
+      "a": "the place and the time",
+      "no": {
+       "the kind way of speaking": "own-taste-for-tone",
+       "the word “bag”": "trait-for-choice"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You wanted “calm”. Of eight readers, five say “empty”, two “calm”, one “clean”.",
+      "a": "give the space something to hold",
+      "no": {
+       "explain to them what calm means": "own-taste-for-tone",
+       "keep it, since two said calm": "own-taste-for-tone"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You want to know how your poster comes across.",
+      "a": "Your words would put words in their mouths.",
+      "no": {
+       "The list might be too long to be read aloud.": "trait-for-choice",
+       "They would find mistakes in the list.": "own-taste-for-tone"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Ten readers each choose two words from a list:\nstrict 7, warm 1, old 6, funny 0, clear 6.",
+      "a": "It comes across as strict, old and clear.",
+      "no": {
+       "It is a bad page, since nobody laughed.": "own-taste-for-tone",
+       "Six of the ten readers are old people.": "law-for-tendency"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Ten readers each choose two words from a list:\nstrict 7, warm 1, old 6, funny 0, clear 6.",
+      "a": "find out what makes it look old",
+      "no": {
+       "add something funny": "own-taste-for-tone",
+       "start again from nothing": "own-taste-for-tone"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Advice from a web page about letters and moods.",
+      "a": "“Thin letters always feel elegant.”",
+      "no": {
+       "“Some readers link thin letters with fashion.”": "law-for-tendency",
+       "“Test thin letters: they may be hard to read.”": "tone-before-use"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A label for a medicine cabinet: “gentle and dreamy” in pale pink on white. Two of five cannot read the warning.",
+      "a": "the warning must be readable",
+      "no": {
+       "the pink must be a warmer one": "tone-before-use",
+       "the dreamy feeling must stay": "tone-before-use"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A very stiff, old-looking certificate: “Awarded to Uncle Joe for eating the last pancake.”",
+      "a": "a solemn look with a silly message",
+      "no": {
+       "a silly look with a silly message": "trait-for-choice",
+       "the old look, which is always funny": "law-for-tendency"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You want “handmade” in the picture and in the words.",
+      "a": "ink drawing; “We cut each one by hand.”",
+      "no": {
+       "ink drawing; “Units ship within 24 h.”": "trait-for-choice",
+       "smooth 3-D ball; “We cut each one by hand.”": "trait-for-choice"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Brief for a chemistry set: “For girls, so pink and sparkly.”",
+      "a": "It is a cliché and tells nothing about a character.",
+      "no": {
+       "Pink cannot be printed on a box of that size.": "trait-for-choice",
+       "Chemistry is too serious for any color.": "law-for-tendency"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A page is cheerful through colors and round letters only. The words are dry.",
+      "a": "not at all: a screen reader reads the words",
+      "no": {
+       "through the colors, which are read aloud": "tone-before-use",
+       "through a round voice": "tone-before-use"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Three notes from a talk about a tea label.",
+      "a": "“One leaf, cut off at the edge.”",
+      "no": {
+       "“Somehow more like autumn, please.”": "trait-for-choice",
+       "“As honest as my grandfather.”": "trait-for-choice"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You have one label.",
+      "a": "make it twice, only the corners differ",
+      "no": {
+       "make a round red one and a sharp gray one": "own-taste-for-tone",
+       "ask a friend if round is friendlier": "own-taste-for-tone"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Rosa says: “I am sad today, and this blue page is sad too.”",
+      "a": "her own mood and the tone of the page",
+      "no": {
+       "the color blue and the color gray": "law-for-tendency",
+       "a page and a poster": "trait-for-choice"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“You must hand in the form.”\n“Please hand in the form.”",
+      "a": "The same order sounds less strict.",
+      "no": {
+       "The form no longer has to be handed in.": "tone-before-use",
+       "The sentence is now untrue in part.": "trait-for-choice"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Short sentences. Black on white. No picture, no greeting.",
+      "a": "matter-of-fact",
+      "no": {
+       "playful": "own-taste-for-tone",
+       "homesick": "own-taste-for-tone"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "All five funeral homes in a made-up town use black and lilies. A sixth wants to be “plain and near”.",
+      "a": "if the families find it fitting",
+      "no": {
+       "if the designer is tired of lilies": "own-taste-for-tone",
+       "never: black is the rule": "law-for-tendency"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Trait for a club of young builders: “bold”.",
+      "a": "bold, not reckless",
+      "no": {
+       "bold, not timid": "trait-for-choice",
+       "bold, and it is not a color": "trait-for-choice"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The page is finished: narrow lines, tiny type, long hard words. “Now make it friendly!”",
+      "a": "Lines, type and words already speak.",
+      "no": {
+       "Friendly pages have to be drawn by hand.": "law-for-tendency",
+       "Friendliness needs a color all of its own.": "trait-for-choice"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A page was meant to be “cheeky”. In the town it was made for, people laughed. In another country many were hurt.",
+      "a": "that tone depends on who reads",
+      "no": {
+       "that cheeky pages are bad": "law-for-tendency",
+       "that people there have no humor": "own-taste-for-tone"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Version A: seven of ten say “warm”, and all find the date.\nVersion B: ten of ten say “warm”, and four find the date.\nIt invites people to a meal.",
+      "a": "A: guests must know when to come",
+      "no": {
+       "B: it has the best score for warm": "tone-before-use",
+       "B: the date can be told by phone": "tone-before-use"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You cover one part of the page after the other and ask people for a trait each time.",
+      "a": "They name about the same trait.",
+      "no": {
+       "They name the same color.": "trait-for-choice",
+       "They name a new trait each time.": "own-taste-for-tone"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-news-two-voices",
+   "can": "two",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "The bridge is closed on Tuesday from 8 to 12.",
+      "a": "dry and exact",
+      "b": "like a good neighbor"
+     },
+     {
+      "n": "Chess for beginners, Thursday at 4, room 2.",
+      "a": "solemn, like an old order",
+      "b": "quick and curious"
+     },
+     {
+      "n": "Found: one red mitten. It is at the front desk until Friday.",
+      "a": "like a police report",
+      "b": "tender"
+     },
+     {
+      "n": "Soup for all on Saturday at noon, under the old oak.",
+      "a": "plain and calm",
+      "b": "like a market crier"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "news: {n}\nvoice one: {a}\nvoice two: {b}",
+   "ask": "write down the facts: what, where, when; they may not change | write the news in voice one, at most 25 words | write it in voice two, at most 25 words | choose for each: letters, line, space, one picture or none | underline the word in each version that carries the voice most | check: would a reader of either version turn up at the right place and time? | hide the names of the voices and look at both tomorrow, or show them to a partner: which three words do they call up?",
+   "watch": [
+    {
+     "see": "one version has lost a fact",
+     "means": "the voice ran away with you",
+     "next": "Read the list of facts again."
+    },
+    {
+     "see": "only the colors differ",
+     "means": "words and letters can do more",
+     "next": "Read both aloud: do you hear two voices?"
+    },
+    {
+     "see": "a partner hears something else",
+     "means": "that is what you wanted to know",
+     "next": "Which word or line made them think so?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "three-words-from-strangers-eyes",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "the front page of a school or town paper"
+     },
+     {
+      "x": "a card that you have made yourself"
+     },
+     {
+      "x": "the sign of a shop or an office you often pass"
+     },
+     {
+      "x": "the cover of an old schoolbook"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "thing to ask about: {x}",
+   "ask": "write three traits that you think it should have, and hide the sheet | write a list of ten words, half of them not what you hope for: strict, warm, old, loud, calm, cheap, careful, funny, cold, clear | ask three people you know, one at a time, to choose two words; do not say what you hope for | alone: choose two words yourself today and two in three days | count | compare with your hidden sheet: what came across, and what did not? | name one part of the thing you would change, and why",
+   "watch": [
+    {
+     "see": "everybody chose other words",
+     "means": "the thing speaks with several voices, or the readers differ",
+     "next": "Ask each for the spot that made them choose."
+    },
+    {
+     "see": "all chose exactly your words",
+     "means": "nice; check that you gave nothing away",
+     "next": "Were your words the only friendly ones on the list?"
+    },
+    {
+     "see": "you want to argue",
+     "means": "it is their impression, so it cannot be wrong",
+     "next": "Write it down first."
+    }
+   ],
+   "safety": "Ask only people you know. The question is about the thing, never about how a person looks."
+  }
+ ],
+ "left_out": {
+  "marks and rules of an identity": "branding-and-identity-design",
+  "color links and their evidence": "color-psychology-and-association",
+  "feelings used as pressure": "emotional-resonance-design"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Bouba/kiki_effect",
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8591387/fullTextXML (Cwiek 2022, opened)",
+  "https://portfolio.erau.edu/en/publications/perception-of-fonts-perceived-personality-traits-and-appropriate-/ (summary only)",
+  "plain reasoning"
+ ],
+ "lines": {
+  "kind": "Notes on a poster for a night walk. What kind of note is this?",
+  "kind.t": "It names a character. It does not yet say what to draw.",
+  "kind.c": "One can see it, measure it or draw it.",
+  "kind.f": "It came from other people, after they had seen it.",
+  "tone.i1": "Which part speaks another language?",
+  "tone.i1.why": "Capitals and three exclamation marks shout, while all the rest speaks quietly.",
+  "tone.i2": "Which choice goes with “patient”?",
+  "tone.i2.why": "You can see patience in it: nobody is rushed, and each step is shown.",
+  "tone.i3": "What is missing to work with this?",
+  "tone.i3.why": "A trait helps when it shuts something out: “warm, not sweet”.",
+  "tone.i4": "What did the study show?",
+  "tone.i4.why": "Many people lean the same way, but not all groups do.",
+  "tone.i5": "What may a designer take from that study?",
+  "tone.i5.why": "It is a hint to start from. It says nothing about safety or about your readers.",
+  "tone.i6": "Which sentence is fair?",
+  "tone.i6.why": "They were asked how it seems. The firm behind it may be anything.",
+  "tone.i7": "Which words fit a pool that is closed after an accident?",
+  "tone.i7.why": "Tone bends to the moment. The same voice can be serious when something serious has happened.",
+  "tone.i8": "Which facts must stay the same?",
+  "tone.i8.why": "Tone may change how you say it. Whoever reads either one must know the same.",
+  "tone.i9": "What got lost?",
+  "tone.i9.why": "It is lively, but nobody knows where to go or until when.",
+  "tone.i10": "What would you do with this answer?",
+  "tone.i10.why": "For most of them it does not come across as planned. One picture or line may be enough.",
+  "tone.i11": "Why ask before you show your list?",
+  "tone.i11.why": "Asked “Is it calm?”, many people simply nod.",
+  "tone.i12": "What does this count tell you?",
+  "tone.i12.why": "Whether that is good depends on the traits you wanted.",
+  "tone.i13": "The aim was “strict and clear”. What now?",
+  "tone.i13.why": "Two of the three fit. Only “old” was not planned.",
+  "tone.i14": "Which claim is too strong?",
+  "tone.i14.why": "“Always” makes a law of a habit. On a small screen thin letters may only feel hard to read.",
+  "tone.i15": "What comes first here?",
+  "tone.i15.why": "No mood is worth a warning that cannot be read.",
+  "tone.i16": "What makes the joke work?",
+  "tone.i16.why": "The clash is meant. A clash by accident only confuses.",
+  "tone.i17": "Which pair says the same trait?",
+  "tone.i17.why": "Eye and ear get one message. In the others, one half speaks like a factory.",
+  "tone.i18": "What is the trouble with “for girls” as a trait?",
+  "tone.i18.why": "Ask what the set should be like: daring, exact, surprising? Many people like that, of any gender.",
+  "tone.i19": "How does a listener get the tone?",
+  "tone.i19.why": "Tone in the words reaches readers and listeners alike.",
+  "tone.i20": "Which note can be drawn at once?",
+  "tone.i20.why": "The other two are traits or moods. Somebody still has to find a form for them.",
+  "tone.i21": "What would be a fair test of “round looks friendlier”?",
+  "tone.i21.why": "If color changes too, you do not know which of the two did it.",
+  "tone.i22": "What did she mix up?",
+  "tone.i22.why": "Ask several people, on other days.",
+  "tone.i23": "What does the change of one word do?",
+  "tone.i23.why": "The fact is the same; the voice has changed.",
+  "tone.i24": "Which trait do these three choices share?",
+  "tone.i24.why": "Nothing decorates or chats. Whether it seems cold or clear, your readers will tell.",
+  "tone.i25": "When should a designer go against the usual look?",
+  "tone.i25.why": "Custom is a habit and may be left, but the people it is for decide how it feels.",
+  "tone.i26": "Which “not” helps most?",
+  "tone.i26.why": "It marks where too much of the trait begins. “Not timid” only says bold again.",
+  "tone.i27": "Why can that not be added at the end?",
+  "tone.i27.why": "A smiling sun on top would not make the words easier.",
+  "tone.i28": "What did the readers show?",
+  "tone.i28.why": "A joke needs shared habits. For other readers, ask those readers.",
+  "tone.i29": "Which of the two would you print?",
+  "tone.i29.why": "Both come across as warm. Only one brings the guests on the right day.",
+  "tone.i30": "What is a good sign that the parts agree?",
+  "tone.i30.why": "Then type, picture and words speak with one voice."
+ }
+}

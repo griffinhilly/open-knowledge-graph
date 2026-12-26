@@ -1,0 +1,261 @@
+{
+ "title": "Numbers about money",
+ "intro": "You are learning to ask what a number about money really says. You ask percent of what, for how long and whether the size can be right.",
+ "errors": {
+  "straightorfast-as-l": {
+   "means": "You may have seen that it changes, but not how.",
+   "next": "Is the step the same in dollars, or in percent?"
+  },
+  "straightorfast-as-p": {
+   "means": "You may think that every steady growth is by percent.",
+   "next": "Is the next step larger than the last one?"
+  },
+  "straightorfast-as-n": {
+   "means": "You may have missed the rule in it.",
+   "next": "Can you work out the next step from the last one?"
+  },
+  "gives-the-growth": {
+   "means": "You may have given what was added, not the whole.",
+   "next": "Add it to the start."
+  },
+  "one-year-too-many": {
+   "means": "You may have counted one year too many.",
+   "next": "Two years means two steps."
+  },
+  "years-as-percent": {
+   "means": "You may have given the percent as the years.",
+   "next": "Share 72 by the percent to get the years."
+  },
+  "points-as-percent": {
+   "means": "You may have given the points, not the percent.",
+   "next": "Compare the step with where it began."
+  },
+  "wrong-whole": {
+   "means": "You may have compared with the new number.",
+   "next": "Where did it begin?"
+  },
+  "one-year-only": {
+   "means": "You may have stopped after one year.",
+   "next": "One more year to go."
+  },
+  "whole-ratio": {
+   "means": "You may have compared the two numbers and stopped there.",
+   "next": "How much is on top of 100%?"
+  },
+  "adds-the-same": {
+   "means": "You may have added the same amount each year.",
+   "next": "The second year starts from more."
+  },
+  "percent-as-dollars": {
+   "means": "You may have taken the percent for dollars.",
+   "next": "Work out the percent of the amount first."
+  },
+  "too-long": {
+   "means": "You may have given the time for two doublings.",
+   "next": "How long until it is twice as much, not four times?"
+  },
+  "divides-hundred": {
+   "means": "You may have shared 100 instead of 72.",
+   "next": "Share 72 by the percent."
+  },
+  "percent-of-nothing": {
+   "means": "You may have taken a percent without its whole.",
+   "next": "Percent of what?"
+  },
+  "fooled-by-frame": {
+   "means": "You may have been led by the way it is told.",
+   "next": "Say it once more for a year, in dollars."
+  },
+  "wrong-size": {
+   "means": "You may have accepted a size that cannot be right.",
+   "next": "Is it tens, hundreds or thousands?"
+  },
+  "line-not-curve": {
+   "means": "You may be thinking in a straight line.",
+   "next": "The same percent of a larger number is more."
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again. What follows from it?"
+  }
+ },
+ "tasks": {
+  "straight-or-faster": {
+   "title": "Straight or faster?",
+   "about": "This checks that you can tell growth by the same amount from growth by the same percent."
+  },
+  "percent-over-time": {
+   "title": "Percent over time",
+   "about": "This checks that you can work out percent changes, two years of growth and doubling time."
+  },
+  "can-that-number-be-right": {
+   "title": "Can that be right?",
+   "about": "This checks that you can find what a number hides or where it goes wrong."
+  },
+  "say-it-three-ways": {
+   "title": "Say it three ways",
+   "materials": "Paper and pencil.",
+   "setup": "An invented number:\n{p}",
+   "say": "1. Guess first: tens, hundreds or thousands? Write it down.\n2. Say the number for a day, a month and a year.\n3. Say it as a percent of an invented monthly pay of 2,000 dollars.\n4. Write two true ads: one makes it sound small, one large.\n5. Mark the words that do it.\n6. Write the fairest sentence you can.\n7. Then test this claim:\n{e}",
+   "watch": [
+    {
+     "see": "If your guess was ten times off:",
+     "means": "That is what guessing first is for.",
+     "next": "Count the zeros and go on."
+    },
+    {
+     "see": "If one of the ads is not true:",
+     "means": "Then it is no longer just a way of telling.",
+     "next": "Change it until each word is right."
+    },
+    {
+     "see": "If you gave a percent without a whole:",
+     "means": "Nobody can check it.",
+     "next": "Write “of” and what it belongs to."
+    },
+    {
+     "see": "If your fairest sentence has no time in it:",
+     "means": "A day and a year differ a lot.",
+     "next": "Add how long."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home.",
+   "values": {
+    "a drink for 3 dollars, bought every day": "A drink for 3 dollars, bought every day.",
+    "“That is a third of the pay.”": "“That is a third of the pay.”",
+    "a fee of 15 dollars a month": "A fee of 15 dollars a month.",
+    "“In five years that is 900 dollars.”": "“In five years that is 900 dollars.”",
+    "a raise of 50 dollars a month": "A raise of 50 dollars a month.",
+    "“That is 5% more.”": "“That is 5% more.”",
+    "a saving of 1 dollar a day": "A saving of 1 dollar a day.",
+    "“In ten years you are a millionaire.”": "“In ten years you are a millionaire.”"
+   }
+  }
+ },
+ "lines": {
+  "straightorfast": "How does this amount change from year to year? Tap one. Then tap the check mark.",
+  "straightorfast.l": "The same amount is added or taken each time.",
+  "straightorfast.p": "Each step is worked out from the new amount, so the steps change in size.",
+  "straightorfast.n": "The steps are not the same, in dollars or in percent.",
+  "percentovertim.i1": "What is there after two years? Tap one. Then tap the check mark.",
+  "percentovertim.i1.why": "After one year 105. 5% of 105 is 5.25. 105 plus 5.25 is 110.25.",
+  "percentovertim.i2": "After about how many years are they twice as high? Tap one. Then tap the check mark.",
+  "percentovertim.i2.why": "72 shared by 12 is 6. It is a rule of thumb.",
+  "percentovertim.i3": "By how many percent has the rate itself grown? Tap one. Then tap the check mark.",
+  "percentovertim.i3.why": "The step is 1 point. 1 is 25% of 4.",
+  "percentovertim.i4": "How high is the debt after two years? Tap one. Then tap the check mark.",
+  "percentovertim.i4.why": "After one year 300. 50% of 300 is 150. 300 plus 150 is 450.",
+  "percentovertim.i5": "After about how long is it $4,800? Tap one. Then tap the check mark.",
+  "percentovertim.i5.why": "72 shared by 4 is 18. It is a rule of thumb.",
+  "percentovertim.i6": "How much more is that, measured by where it began? Tap one. Then tap the check mark.",
+  "percentovertim.i6.why": "The step is 10 points. 10 is 50% of 20.",
+  "percentovertim.i7": "Where does it stand? Tap one. Then tap the check mark.",
+  "percentovertim.i7.why": "After one year 6,500. 30% of 6,500 is 1,950. 6,500 plus 1,950 is 8,450.",
+  "percentovertim.i8": "How long until it has about twice as many people? Tap one. Then tap the check mark.",
+  "percentovertim.i8.why": "72 shared by 2 is 36. It is a rule of thumb.",
+  "percentovertim.i9": "What is the rise in percent of the old fee? Tap one. Then tap the check mark.",
+  "percentovertim.i9.why": "The step is 5 points. 5 is 25% of 20.",
+  "percentovertim.i10": "What is there after two years? Tap one. Then tap the check mark.",
+  "percentovertim.i10.why": "After one year 7,500. 50% of 7,500 is 3,750. 7,500 plus 3,750 is 11,250.",
+  "percentovertim.i11": "After about how many years are they twice as high? Tap one. Then tap the check mark.",
+  "percentovertim.i11.why": "72 shared by 3 is 24. It is a rule of thumb.",
+  "percentovertim.i12": "By how many percent has the rate itself grown? Tap one. Then tap the check mark.",
+  "percentovertim.i12.why": "The step is 8 points. 8 is 80% of 10.",
+  "percentovertim.i13": "How high is the debt after two years? Tap one. Then tap the check mark.",
+  "percentovertim.i13.why": "After one year 600. 20% of 600 is 120. 600 plus 120 is 720.",
+  "percentovertim.i14": "After about how long is it $2,200? Tap one. Then tap the check mark.",
+  "percentovertim.i14.why": "72 shared by 18 is 4. It is a rule of thumb.",
+  "percentovertim.i15": "How much more is that, measured by where it began? Tap one. Then tap the check mark.",
+  "percentovertim.i15.why": "The step is 2 points. 2 is 40% of 5.",
+  "percentovertim.i16": "Where does it stand? Tap one. Then tap the check mark.",
+  "percentovertim.i16.why": "After one year 300. 50% of 300 is 150. 300 plus 150 is 450.",
+  "percentovertim.i17": "How long until it has about twice as many people? Tap one. Then tap the check mark.",
+  "percentovertim.i17.why": "72 shared by 9 is 8. It is a rule of thumb.",
+  "percentovertim.i18": "What is the rise in percent of the old fee? Tap one. Then tap the check mark.",
+  "percentovertim.i18.why": "The step is 3 points. 3 is 60% of 5.",
+  "percentovertim.i19": "What is there after two years? Tap one. Then tap the check mark.",
+  "percentovertim.i19.why": "After one year 260. 30% of 260 is 78. 260 plus 78 is 338.",
+  "percentovertim.i20": "After about how many years are they twice as high? Tap one. Then tap the check mark.",
+  "percentovertim.i20.why": "72 shared by 9 is 8. It is a rule of thumb.",
+  "percentovertim.i21": "By how many percent has the rate itself grown? Tap one. Then tap the check mark.",
+  "percentovertim.i21.why": "The step is 2 points. 2 is 20% of 10.",
+  "percentovertim.i22": "How high is the debt after two years? Tap one. Then tap the check mark.",
+  "percentovertim.i22.why": "After one year 880. 10% of 880 is 88. 880 plus 88 is 968.",
+  "percentovertim.i23": "After about how long is it $4,000? Tap one. Then tap the check mark.",
+  "percentovertim.i23.why": "72 shared by 8 is 9. It is a rule of thumb.",
+  "percentovertim.i24": "How much more is that, measured by where it began? Tap one. Then tap the check mark.",
+  "percentovertim.i24.why": "The step is 3 points. 3 is 75% of 4.",
+  "percentovertim.i25": "Where does it stand? Tap one. Then tap the check mark.",
+  "percentovertim.i25.why": "After one year 2,400. 20% of 2,400 is 480. 2,400 plus 480 is 2,880.",
+  "percentovertim.i26": "How long until it has about twice as many people? Tap one. Then tap the check mark.",
+  "percentovertim.i26.why": "72 shared by 4 is 18. It is a rule of thumb.",
+  "percentovertim.i27": "What is the rise in percent of the old fee? Tap one. Then tap the check mark.",
+  "percentovertim.i27.why": "The step is 2 points. 2 is 25% of 8.",
+  "percentovertim.i28": "What is there after two years? Tap one. Then tap the check mark.",
+  "percentovertim.i28.why": "After one year 750. 50% of 750 is 375. 750 plus 375 is 1,125.",
+  "percentovertim.i29": "After about how many years are they twice as high? Tap one. Then tap the check mark.",
+  "percentovertim.i29.why": "72 shared by 6 is 12. It is a rule of thumb.",
+  "percentovertim.i30": "By how many percent has the rate itself grown? Tap one. Then tap the check mark.",
+  "percentovertim.i30.why": "The step is 3 points. 3 is 30% of 10.",
+  "percentovertim.i31": "How high is the debt after two years? Tap one. Then tap the check mark.",
+  "percentovertim.i31.why": "After one year 6,000. 20% of 6,000 is 1,200. 6,000 plus 1,200 is 7,200.",
+  "percentovertim.i32": "After about how long is it $5,200? Tap one. Then tap the check mark.",
+  "percentovertim.i32.why": "72 shared by 3 is 24. It is a rule of thumb.",
+  "percentovertim.i33": "How much more is that, measured by where it began? Tap one. Then tap the check mark.",
+  "percentovertim.i33.why": "The step is 2 points. 2 is 10% of 20.",
+  "percentovertim.i34": "Where does it stand? Tap one. Then tap the check mark.",
+  "percentovertim.i34.why": "After one year 5,500. 10% of 5,500 is 550. 5,500 plus 550 is 6,050.",
+  "percentovertim.i35": "How long until it has about twice as many people? Tap one. Then tap the check mark.",
+  "percentovertim.i35.why": "72 shared by 24 is 3. It is a rule of thumb.",
+  "percentovertim.i36": "What is the rise in percent of the old fee? Tap one. Then tap the check mark.",
+  "percentovertim.i36.why": "The step is 4 points. 4 is 50% of 8.",
+  "canthatnumberb.i1": "What does the ad hide? Tap one. Then tap the check mark.",
+  "canthatnumberb.i1.why": "3 is 30% of 10.",
+  "canthatnumberb.i2": "What is it in a year? Tap one. Then tap the check mark.",
+  "canthatnumberb.i2.why": "2 times 365 is 730.",
+  "canthatnumberb.i3": "How many are there now? Tap one. Then tap the check mark.",
+  "canthatnumberb.i3.why": "50% of 4 is 2.\n4 plus 2 is 6.",
+  "canthatnumberb.i4": "What is it in truth? Tap one. Then tap the check mark.",
+  "canthatnumberb.i4.why": "From 100 to 80, then to 64. 100 less 64 is 36.",
+  "canthatnumberb.i5": "What is right? Tap one. Then tap the check mark.",
+  "canthatnumberb.i5.why": "Twice as much means: the same again on top.",
+  "canthatnumberb.i6": "Which sentence is true for both? Tap one. Then tap the check mark.",
+  "canthatnumberb.i6.why": "In percent of the start the two are far apart.",
+  "canthatnumberb.i7": "What is likely? Tap one. Then tap the check mark.",
+  "canthatnumberb.i7.why": "45.00 without its point is 4500.",
+  "canthatnumberb.i8": "Is that so? Tap one. Then tap the check mark.",
+  "canthatnumberb.i8.why": "1 percent of the whole can be a large part of the gain.",
+  "canthatnumberb.i9": "What do the payments add up to? Tap one. Then tap the check mark.",
+  "canthatnumberb.i9.why": "249 times 72 is 17,928.",
+  "canthatnumberb.i10": "What is wrong? Tap one. Then tap the check mark.",
+  "canthatnumberb.i10.why": "With interest on interest it is about 259.",
+  "canthatnumberb.i11": "What is weak? Tap one. Then tap the check mark.",
+  "canthatnumberb.i11.why": "One more no would change it by ten points.",
+  "canthatnumberb.i12": "Where is the larger share taken off? Tap one. Then tap the check mark.",
+  "canthatnumberb.i12.why": "3 is 25% of 12.\n5 is 2.5% of 200.",
+  "canthatnumberb.i13": "What is it? Tap one. Then tap the check mark.",
+  "canthatnumberb.i13.why": "100, then 90, then 99.",
+  "canthatnumberb.i14": "What does the average hide? Tap one. Then tap the check mark.",
+  "canthatnumberb.i14.why": "Nine of ten gave 10 dollars.",
+  "canthatnumberb.i15": "What should be said as well? Tap one. Then tap the check mark.",
+  "canthatnumberb.i15.why": "Doubled is true, and says nothing about the size.",
+  "canthatnumberb.i16": "Which one costs less in all? Tap one. Then tap the check mark.",
+  "canthatnumberb.i16.why": "40 times 12 is 480.\n25 times 24 is 600.",
+  "canthatnumberb.i17": "What is the true share? Tap one. Then tap the check mark.",
+  "canthatnumberb.i17.why": "80 less 60 is 20.\n20 is 25% of 80.",
+  "canthatnumberb.i18": "What do you say? Tap one. Then tap the check mark.",
+  "canthatnumberb.i18.why": "A person eats a few pounds of rice at most.",
+  "canthatnumberb.i19": "What fits the usual rent better? Tap one. Then tap the check mark.",
+  "canthatnumberb.i19.why": "The middle of 850 and 900 is 875. One very high rent pulls the average up.",
+  "canthatnumberb.i20": "What is it nearer to? Tap one. Then tap the check mark.",
+  "canthatnumberb.i20.why": "100, 124, about 154, about 191.",
+  "canthatnumberb.i21": "Can that be? Tap one. Then tap the check mark.",
+  "canthatnumberb.i21.why": "100% of a price is all of it.",
+  "canthatnumberb.i22": "Which one is cheaper for an ounce? Tap one. Then tap the check mark.",
+  "canthatnumberb.i22.why": "3 shared by 12 is 0.25.\n4 shared by 20 is 0.20.",
+  "canthatnumberb.i23": "How was that done? Tap one. Then tap the check mark.",
+  "canthatnumberb.i23.why": "The axis begins near 98, so a small step looks large.",
+  "canthatnumberb.i24": "Does the size fit? Tap one. Then tap the check mark.",
+  "canthatnumberb.i24.why": "400 times 52 is 20,800."
+ }
+}

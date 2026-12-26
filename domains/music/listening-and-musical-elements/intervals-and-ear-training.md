@@ -23,52 +23,89 @@ status: draft
 # Intervals and Ear Training
 
 ## Core Idea
-An interval is the distance between two notes. Learning to recognize intervals by ear is called ear training. You can associate each interval with the opening notes of a familiar song: a perfect fifth sounds like "Twinkle Twinkle," a perfect fourth like "Here Comes the Bride." Training your ear to identify intervals strengthens all aspects of musicianship.
+An interval is the distance between two notes. Its number comes from the letters, with both ends counted, so C to G is a fifth. Its kind comes from the half steps: 3 for a minor third, 4 for a major one. Ear training is practice, and a tune you know can be an anchor. You need no perfect pitch.
 
 ## How It's Best Learned
-Learn song associations for each common interval and practice identifying them when played on a keyboard. Start with just two or three intervals and add more as they become reliable. Practice singing intervals up and down from any given note.
+You can work alone or with any partner.
+
+1. Choose two intervals that are far apart, such as a major second (2 half steps) and a perfect fifth (7).
+2. Play each from three start notes on a keyboard app, or count frets on one string.
+3. Let a coin choose. Play it, look away, say near or far, then the name.
+4. Do twelve rounds. Six right can be luck.
+5. Find an anchor in a tune you know. Check it: write its first notes and look for the first change.
+6. Add a third interval when you get ten of twelve.
+
+If you do not use hearing, train with letters and half steps. You can also have two keys covered after one second and name the interval. If you are stuck, fill the gap with steps and count them.
+
+Keep the volume so low that you can talk over it; headphones low, or none; sing, do not shout.
 
 ## Common Misconceptions
-- Thinking ear training is an innate talent; it is a skill that anyone can develop with consistent practice.
-- Believing you must have perfect pitch to do ear training; relative pitch (recognizing intervals) is what matters and is learnable.
-- Confusing the interval name with its sound; a "third" does not always sound the same because thirds can be major or minor.
+- “C to E is a second, for it is two steps on.” Count both ends: C D E, a third.
+- A tempting thought: “all thirds are alike.” A minor third has 3 half steps, a major third 4.
+- “You are born with it.” Practice brings most people forward.
+- “An anchor is the first two notes.” In “Twinkle” they are the same. The fifth comes between notes 2 and 3.
+- Not so: “turned over, a third becomes a fifth.” The numbers make 9, so a third becomes a sixth.
+- “The half step is the smallest step.” In Arabic music quarter tones are written too.
 
 ## Questions
 
 ```yaml
-- question: "What is an interval in music?"
+- question: "Which interval is it from D up to the next A?"
   type: multiple-choice
-  options: ["A break or rest between musical phrases", "The distance in pitch between two notes", "The time signature of a piece", "A key change within a piece"]
-  answer: 1
-  explanation: "An interval is the specific distance (in steps or half-steps) between two pitches. Common intervals have names like major third, perfect fifth, etc."
+  options: ["A fourth", "A sixth", "A third", "A fifth"]
+  answer: 3
+  explanation: "Count the letters, both ends too: D E F G A. That makes five."
 
-- question: "Training your ear to recognize intervals by ear alone (without looking at notation) is impossible."
+- question: "“Twinkle, Twinkle” starts C C G G. Its first change of note is a perfect fifth."
+  type: true-false
+  answer: true
+  explanation: "C up to G is 5 letters and 7 half steps. The change comes between the second and the third note."
+
+- question: "C to E has 4 half steps, C to E♭ has 3. What do you call the smaller one?"
+  type: multiple-choice
+  options: ["A minor second", "A minor third", "A perfect third", "A major third"]
+  answer: 1
+  explanation: "Both have three letters, so both are thirds. The narrower one is minor."
+
+- question: "A major third that is turned over becomes a major sixth."
   type: true-false
   answer: false
-  explanation: "Ear training is a learnable skill. Many musicians can hear two notes and identify the interval between them with practice."
+  explanation: "It becomes a minor sixth. The half steps add up to 12: 4 and 8."
 
-- question: "Which of these intervals might be described as sounding 'bright' or 'open'?"
-  type: multiple-choice
-  options: ["Minor second (very close notes)", "Perfect fifth (very consonant interval)", "Minor seventh (dark-sounding interval)", "Diminished interval"]
-  answer: 1
-  explanation: "Perfect fifths and perfect fourths sound open, bright, and stable because they are very consonant (pleasing together)."
-
-- question: "All intervals smaller than an octave have the same emotional quality regardless of context."
-  type: true-false
-  answer: false
-  explanation: "While intervals have characteristic sounds, how they function in music depends heavily on context—what comes before, what comes after, and the harmonic setting."
-
-- question: "Listen to or sing two notes that are a perfect fifth apart, then a minor second apart. Describe the difference in how they sound and feel."
+- question: "Take E and G. Name the interval, turn it over, and show that the half steps add up to 12."
   type: short-answer
-  answer: "A perfect fifth sounds open, stable, and harmonious—two notes that fit well together. A minor second sounds very close, tense, and slightly dissonant—the notes seem to clash or create tension. The fifth feels resolved; the second feels unresolved and wants to move."
-  explanation: "A good answer recognizes consonance (openness/fit) versus dissonance (tension/clash) and begins to connect interval sound-quality to emotional effect."
+  answer: "E to G is a minor third: 3 letters, 3 half steps. G up to E is a major sixth: 6 letters, 9 half steps. 3 + 9 = 12. Another way to count, on frets or keys, is right too."
+  explanation: "A good answer uses letters for the number and half steps for the kind."
 
 ```
 
 ## Explainer
 
-An **interval** is the distance in pitch between any two notes. Every interval has a specific size (measured in half-steps or semitones) and a specific sound. Learning to recognize and understand intervals is foundational to ear training and to understanding how melodies, chords, and harmonies are built.
+An **interval** is the distance between two notes. Its number comes from the letters, with both ends counted. Its kind comes from the **half steps**, the smallest moves on a piano keyboard.
 
-Intervals have different qualities. Some intervals sound **consonant**—they fit together smoothly and comfortably, like a major third or perfect fifth. Other intervals sound **dissonant**—they create tension or clash, like a minor second or tritone. Consonant intervals feel resolved; dissonant intervals feel like they want to move or resolve. Composers use this quality strategically: dissonant intervals create tension, and consonant intervals provide stability or resolution.
+| Interval | Half steps |
+|---|---|
+| minor second | 1 |
+| major second | 2 |
+| minor third | 3 |
+| major third | 4 |
+| perfect fourth | 5 |
+| tritone | 6 |
+| perfect fifth | 7 |
+| minor sixth | 8 |
+| major sixth | 9 |
+| minor seventh | 10 |
+| major seventh | 11 |
+| octave | 12 |
 
-**Ear training** is the practice of developing your ability to hear and identify intervals without looking at notation. You can train yourself to recognize intervals by hearing them in familiar songs—the opening of "Twinkle, Twinkle, Little Star" is a perfect fourth; "The Star-Spangled Banner" begins with a major sixth. With practice, you can hear two notes played or sung and immediately identify what interval they are. This skill is incredibly valuable for musicians because it connects what you hear directly to your hands or voice, making it easier to play or sing what you're thinking.
+**A worked example.** Take F up to D. The letters are F G A B C D: six, so it is a sixth. F to C is 7 half steps and C to D is 2, so there are 9. It is a major sixth. Turn it over: D up to F has three letters and 3 half steps, a minor third.
+
+**The rule for turning over.** The two numbers make 9 (here 6 + 3), because one note is counted twice. The half steps make 12 (here 9 + 3). Major and minor swap. Perfect stays perfect.
+
+**Anchors** are tunes that help you. Check each by its notes. “Twinkle, Twinkle” (C C G G): the first change is a perfect fifth. “Auld Lang Syne” (C F): a perfect fourth. “The Star-Spangled Banner” (G E C): a falling minor third. “My Bonnie” (G E): a rising major sixth. “Greensleeves” (A C): a minor third. “When the Saints” (C E): a major third. “Swing Low” (A F): a falling major third. Take anchors from the music you grew up with too.
+
+**To train,** use few intervals and many start notes, and count your hits. Six of twelve can be luck. On a guitar, one fret is one half step.
+
+There are smaller steps too. Quarter tones, half of a half step, are used in writing much Arabic music. Hearing them takes practice.
+
+Which intervals sound pleasant depends at least partly on what people are used to.

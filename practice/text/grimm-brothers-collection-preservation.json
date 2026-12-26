@@ -88,7 +88,7 @@
   }
  },
  "lines": {
-  "change": "What has the editor mainly done between the first and the later version? Lines from real tales are shortened here, not word for word.",
+  "change": "What has the editor mainly done between the first and the later version? Lines from real tales are shortened here, not word for word. Tap one. Then tap the check mark.",
   "change.h": "A matter that readers might object to is gone or covered up.",
   "change.g": "God, prayer or good advice is new.",
   "change.b": "Another person is now the guilty one.",
@@ -125,7 +125,7 @@
   "change.w30": "Sounds and speech, but the same event.",
   "change.w31": "The same three days, told more slowly.",
   "change.w32": "The size is now something you can see.",
-  "print": "An evening of tales becomes a printed book: what is this an example of?",
+  "print": "An evening of tales becomes a printed book: what is this an example of? Tap one. Then tap the check mark.",
   "print.s": "People far away or much later still have it.",
   "print.l": "It lived in the voice, the room or the moment.",
   "print.c": "The editor chose, joined or rewrote.",

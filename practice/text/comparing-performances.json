@@ -1,0 +1,184 @@
+{
+ "title": "Comparing performances",
+ "intro": "You are learning to compare two performances of one piece. You find what differs in the sound, and you keep that apart from what you like.",
+ "errors": {
+  "mixed-up": {
+   "means": "You may have mixed up the words, or not heard the difference.",
+   "next": "Try the games without sound. They train the same idea by eye."
+  },
+  "picks-faster-always": {
+   "means": "You may be listening for one word only.",
+   "next": "Read the question again before you tap."
+  },
+  "picks-slower-always": {
+   "means": "You may be listening for one word only.",
+   "next": "Read the question again before you tap."
+  },
+  "follows-the-loudness": {
+   "means": "The two takes are not equally loud, and that can trap you.",
+   "next": "Ask only how fast the beats follow each other."
+  },
+  "forgets-the-beats-in-a-bar": {
+   "means": "You may have counted bars where tempo counts beats.",
+   "next": "Multiply the bars by the beats in a bar first."
+  },
+  "forgets-the-seconds": {
+   "means": "You may have mixed up minutes and seconds.",
+   "next": "A minute has 60 seconds. Find the beats in one second first."
+  },
+  "one-off": {
+   "means": "Your answer is close, so a small slip in the sum is likely.",
+   "next": "Work the sum once more, backward."
+  },
+  "takes-length-for-tempo": {
+   "means": "The longer take can seem to be the slower one, but it may have repeats or pauses.",
+   "next": "Compare the same passage in both."
+  },
+  "names-another-feature": {
+   "means": "Two features go together so often that they can seem like one.",
+   "next": "Keep the other three the same in your head, and ask what is left."
+  },
+  "takes-taste-for-evidence": {
+   "means": "Liking and hearing are easy to mix.",
+   "next": "Ask whether another person could check it in the recording."
+  },
+  "misses-the-unfair-setup": {
+   "means": "The setup can look fine while something else differs.",
+   "next": "List what was the same for both takes."
+  },
+  "doubts-a-fair-comparison": {
+   "means": "You may expect a winner before you accept a comparison.",
+   "next": "Check that it names a place and a feature, under the same conditions."
+  }
+ },
+ "lines": {
+  "calc.i1": "How many beats a minute is that? Tap one. Then tap the check mark.",
+  "calc.i1.why": "There are 16 × 3 = 48 beats. 48 ÷ 40 × 60 = 72 beats a minute.",
+  "calc.i2": "How many seconds does it last? Tap one. Then tap the check mark.",
+  "calc.i2.why": "There are 40 × 4 = 160 beats. 160 ÷ 96 × 60 = 100 seconds.",
+  "calc.i3": "How many beats a minute is that? Tap one. Then tap the check mark.",
+  "calc.i3.why": "There are 12 × 2 = 24 beats. 24 ÷ 15 × 60 = 96 beats a minute.",
+  "calc.i4": "How many seconds does it last? Tap one. Then tap the check mark.",
+  "calc.i4.why": "There are 24 × 3 = 72 beats. 72 ÷ 90 × 60 = 48 seconds.",
+  "calc.i5": "How many beats a minute is that? Tap one. Then tap the check mark.",
+  "calc.i5.why": "There are 40 × 3 = 120 beats. 120 ÷ 120 × 60 = 60 beats a minute.",
+  "calc.i6": "How many seconds does it last? Tap one. Then tap the check mark.",
+  "calc.i6.why": "There are 8 × 3 = 24 beats. 24 ÷ 80 × 60 = 18 seconds.",
+  "calc.i7": "How many beats a minute is that? Tap one. Then tap the check mark.",
+  "calc.i7.why": "There are 32 × 4 = 128 beats. 128 ÷ 128 × 60 = 60 beats a minute.",
+  "calc.i8": "How many seconds does it last? Tap one. Then tap the check mark.",
+  "calc.i8.why": "There are 32 × 2 = 64 beats. 64 ÷ 60 × 60 = 64 seconds.",
+  "calc.i9": "How many beats a minute is that? Tap one. Then tap the check mark.",
+  "calc.i9.why": "There are 12 × 3 = 36 beats. 36 ÷ 18 × 60 = 120 beats a minute.",
+  "calc.i10": "How many seconds does it last? Tap one. Then tap the check mark.",
+  "calc.i10.why": "There are 16 × 3 = 48 beats. 48 ÷ 60 × 60 = 48 seconds.",
+  "calc.i11": "How many beats a minute is that? Tap one. Then tap the check mark.",
+  "calc.i11.why": "There are 24 × 2 = 48 beats. 48 ÷ 40 × 60 = 72 beats a minute.",
+  "calc.i12": "How many seconds does it last? Tap one. Then tap the check mark.",
+  "calc.i12.why": "There are 20 × 3 = 60 beats. 60 ÷ 100 × 60 = 36 seconds.",
+  "calc.i13": "How many beats a minute is that? Tap one. Then tap the check mark.",
+  "calc.i13.why": "There are 24 × 2 = 48 beats. 48 ÷ 30 × 60 = 96 beats a minute.",
+  "calc.i14": "How many seconds does it last? Tap one. Then tap the check mark.",
+  "calc.i14.why": "There are 8 × 2 = 16 beats. 16 ÷ 96 × 60 = 10 seconds.",
+  "calc.i15": "How many beats a minute is that? Tap one. Then tap the check mark.",
+  "calc.i15.why": "There are 24 × 2 = 48 beats. 48 ÷ 24 × 60 = 120 beats a minute.",
+  "calc.i16": "How many seconds does it last? Tap one. Then tap the check mark.",
+  "calc.i16.why": "There are 30 × 4 = 120 beats. 120 ÷ 72 × 60 = 100 seconds.",
+  "calc.i17": "How many beats a minute is that? Tap one. Then tap the check mark.",
+  "calc.i17.why": "There are 32 × 3 = 96 beats. 96 ÷ 48 × 60 = 120 beats a minute.",
+  "calc.i18": "How many seconds does it last? Tap one. Then tap the check mark.",
+  "calc.i18.why": "There are 20 × 3 = 60 beats. 60 ÷ 120 × 60 = 30 seconds.",
+  "calc.i19": "How many beats a minute is that? Tap one. Then tap the check mark.",
+  "calc.i19.why": "There are 40 × 3 = 120 beats. 120 ÷ 50 × 60 = 144 beats a minute.",
+  "calc.i20": "How many seconds does it last? Tap one. Then tap the check mark.",
+  "calc.i20.why": "There are 20 × 2 = 40 beats. 40 ÷ 80 × 60 = 30 seconds.",
+  "calc.i21": "How many beats a minute is that? Tap one. Then tap the check mark.",
+  "calc.i21.why": "There are 20 × 4 = 80 beats. 80 ÷ 40 × 60 = 120 beats a minute.",
+  "calc.i22": "How many seconds does it last? Tap one. Then tap the check mark.",
+  "calc.i22.why": "There are 8 × 2 = 16 beats. 16 ÷ 120 × 60 = 8 seconds.",
+  "calc.i23": "How many beats a minute is that? Tap one. Then tap the check mark.",
+  "calc.i23.why": "There are 12 × 3 = 36 beats. 36 ÷ 27 × 60 = 80 beats a minute.",
+  "calc.i24": "How many seconds does it last? Tap one. Then tap the check mark.",
+  "calc.i24.why": "There are 40 × 3 = 120 beats. 120 ÷ 90 × 60 = 80 seconds.",
+  "calc.i25": "In which one does the beat go faster? Tap one. Then tap the check mark.",
+  "calc.i25.why": "64 seconds for 32 bars and 32 seconds for 16 bars both give 2 seconds a bar.",
+  "calc.i26": "In which one does the beat go faster? Tap one. Then tap the check mark.",
+  "calc.i26.why": "A needs 2 seconds a bar. B plays 48 bars in 80 seconds, which is less than 2 seconds a bar.",
+  "calc.i27": "In which one does the beat go faster? Tap one. Then tap the check mark.",
+  "calc.i27.why": "Without the applause, both last 4 minutes.",
+  "calc.i28": "In which one does the beat go faster? Tap one. Then tap the check mark.",
+  "calc.i28.why": "Amal plays for 60 seconds and Ben for 75.",
+  "calc.i29": "In which one does the beat go faster? Tap one. Then tap the check mark.",
+  "calc.i29.why": "Record 1 needs 2 seconds a bar. Record 2 plays 24 bars in 60 seconds, which is 2 1/2 seconds a bar.",
+  "calc.i30": "In which one does the beat go faster? Tap one. Then tap the check mark.",
+  "calc.i30.why": "The long version plays twice the music in twice the time.",
+  "calc.i31": "In which one does the beat go faster? Tap one. Then tap the check mark.",
+  "calc.i31.why": "Dana came to the last chord first. The long last chord hides that.",
+  "diff": "Take 1 and take 2 differ in one thing. Which is it? Tap one. Then tap the check mark.",
+  "diff.t": "The difference is in when the notes come.",
+  "diff.d": "The difference is in how loud it is.",
+  "diff.a": "The difference is in how notes are joined or cut apart.",
+  "diff.c": "The difference is in the kind of sound, with pitch and loudness the same.",
+  "diff.w1": "Borrowing time like this is called rubato.",
+  "diff.w2": "Balance between tune and chords is a matter of loudness.",
+  "diff.w3": "Stopping the string shortens the note and leaves the pitch alone.",
+  "diff.w4": "A note that is stopped early leaves a gap before the next one.",
+  "fair": "Somebody compares two performances. What do you say to it? Tap one. Then tap the check mark.",
+  "fair.f": "It says where and what, and somebody else can check it.",
+  "fair.o": "Others may feel otherwise, and no recording can settle it.",
+  "fair.u": "The setting differs, so we do not know what makes the difference.",
+  "fair.w1": "Repeats are the usual trap with length, and here they are ruled out.",
+  "fair.w2": "Changing your mind after a check is good practice.",
+  "fair.w3": "Goose bumps are real, but they belong to one listener. Another person may have none.",
+  "fair.w4": "People often like the louder of two clips better, so make them equally loud first.",
+  "fair.w5": "Seeing the player changes how we judge.",
+  "fair.w6": "The room makes the notes ring longer."
+ },
+ "tasks": {
+  "which-take-is-faster": {
+   "title": "Which take is faster?",
+   "about": "This checks that you can hear which of two takes has the faster beat."
+  },
+  "tempo-with-a-stopwatch": {
+   "title": "Tempo with a stopwatch",
+   "about": "This checks that you can work out tempo and length from bars, beats and seconds."
+  },
+  "what-is-different": {
+   "title": "What is different?",
+   "about": "This checks that you can name the one thing in which two takes differ."
+  },
+  "is-the-comparison-fair": {
+   "title": "Is it fair?",
+   "about": "This checks that you can tell a finding from an opinion and from an unfair test."
+  },
+  "two-takes-of-one-line": {
+   "title": "Two takes of one line",
+   "materials": "paper, pencil, a phone or recorder if you have one",
+   "setup": "Your line:\n{l}",
+   "say": "Read it aloud twice, or sign it, or tap its rhythm twice.\nChange only this between the takes: {f}.\nDraw a table with two columns, one for each take: tempo, loudness, joining, pauses.\nFill it in from a recording or film, not from memory.\nGive both takes to a partner with no hint, or wait a day and judge them yourself.\nWas your change noticed first?\nWrite one sentence anybody can check, and one saying what you like.",
+   "watch": [
+    {
+     "see": "If more than one thing changed:",
+     "means": "That happens to professionals too, as slower often gets softer.",
+     "next": "Do the second take again and watch only that point."
+    },
+    {
+     "see": "If your table has words like “nice”:",
+     "means": "Those words belong in the last sentence.",
+     "next": "Write what a stopwatch or a sound picture could show."
+    },
+    {
+     "see": "If your partner hears no difference:",
+     "means": "The change may be too small.",
+     "next": "Double it."
+    },
+    {
+     "see": "If you like neither take:",
+     "means": "The comparison still counts.",
+     "next": "Say what a third take should change."
+    }
+   ],
+   "safety": "Record only yourself, or people who said yes. Keep the recording to yourself. Keep the volume so low that you can talk over it; headphones low, or none; sing, do not shout. Nothing loud close to an ear."
+  }
+ }
+}

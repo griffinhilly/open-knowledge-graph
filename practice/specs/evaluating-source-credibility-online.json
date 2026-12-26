@@ -1,0 +1,871 @@
+{
+ "topic": "evaluating-source-credibility-online",
+ "learner": "self",
+ "understand": {
+  "fit": "no source is good for everything: ask what this one can know about this question",
+  "four": "four points: near (was there, or has the papers), able (knows this field), free (gains nothing by one answer), open (says how it knows and corrects mistakes)",
+  "indep": "many sources count only as far as they found it out separately; copies add nothing",
+  "fame": "fame, followers and a prize in another field are no knowledge of this one",
+  "gain": "somebody who gains can still be right; look for a second one who does not",
+  "lateral": "lateral reading: leave the page and look in new tabs what others say about it",
+  "chain": "on the way from mouth to mouth a claim often grows; go back to its beginning",
+  "date": "a good source can be out of date"
+ },
+ "can": {
+  "count": {
+   "claim": "recognize",
+   "does": "counts how many found it out themselves"
+  },
+  "who": {
+   "claim": "explain",
+   "does": "says who is in the best place to know"
+  },
+  "profile": {
+   "claim": "produce",
+   "does": "writes a short portrait of a source from what others say"
+  },
+  "chain": {
+   "claim": "transfer",
+   "does": "finds the link in a chain where a claim changed"
+  }
+ },
+ "errors": {
+  "counts-copies": {
+   "looks": "counts one that only repeats",
+   "suggests": "may count pages and not finders",
+   "next": "ask of each: how does it know? cross out “from another one here”"
+  },
+  "joins-what-is-separate": {
+   "looks": "counts too few",
+   "suggests": "may think that the same result means copying",
+   "next": "did one of them need the other to know it?"
+  },
+  "falls-for-the-big-name": {
+   "looks": "picks somebody famous or clever from another field",
+   "suggests": "skill in one field shines on all others",
+   "next": "what has this person learned, seen or measured about just this?"
+  },
+  "overlooks-the-gain": {
+   "looks": "picks somebody who gains by one answer",
+   "suggests": "may not have asked what they want",
+   "next": "what would they lose if the answer were the other one?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-many-found-out",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "own",
+    "silent": true,
+    "groups": {
+     "1": "one",
+     "2": "two",
+     "3": "three"
+    },
+    "items": [
+     {
+      "t": "A page reports that a swan nests on the station roof. Three blogs print the same text with a link to the page.",
+      "g": "1",
+      "e": {
+       "2": "counts-copies",
+       "3": "counts-copies"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Two papers write about the well. Both end with: “as the Milltown News reports”.",
+      "g": "1",
+      "e": {
+       "2": "counts-copies",
+       "3": "counts-copies"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Ana saw the light in the sky. She told Ben, Ben told Cem, and Cem wrote about it.",
+      "g": "1",
+      "e": {
+       "2": "counts-copies",
+       "3": "counts-copies"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Ten sites give the same number of owls. Each names the count of 2024 by the bird club.",
+      "g": "1",
+      "e": {
+       "2": "counts-copies",
+       "3": "counts-copies"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "The maker says the lamp lasts ten years. A shop, a leaflet and a video repeat it.",
+      "g": "1",
+      "e": {
+       "2": "counts-copies",
+       "3": "counts-copies"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Two classmates have the same wrong year in their reports. Both used the same page.",
+      "g": "1",
+      "e": {
+       "2": "counts-copies",
+       "3": "counts-copies"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "An encyclopedia took a date from an old diary. A book took it from the encyclopedia. The new edition now names the book.",
+      "g": "1",
+      "e": {
+       "2": "counts-copies",
+       "3": "counts-copies"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A radio station reads out a news agency’s report. A paper prints the same agency’s report.",
+      "g": "1",
+      "e": {
+       "2": "counts-copies",
+       "3": "counts-copies"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A film, a comic and a poster tell how the knight won. All follow one old song.",
+      "g": "1",
+      "e": {
+       "2": "counts-copies",
+       "3": "counts-copies"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Four people swear the shop is closed. Each has read the same note on a wall.",
+      "g": "1",
+      "e": {
+       "2": "counts-copies",
+       "3": "counts-copies"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "One reporter writes on the fire for three newspapers, under her own name each time.",
+      "g": "1",
+      "e": {
+       "2": "counts-copies",
+       "3": "counts-copies"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The town measured the bridge at 88 meters. A school class measured it too and got 87. A paper printed both numbers.",
+      "g": "2",
+      "e": {
+       "1": "joins-what-is-separate",
+       "3": "counts-copies"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The museum has the bill for the clock. A diary in another town names the same day. A blog quotes the diary.",
+      "g": "2",
+      "e": {
+       "1": "joins-what-is-separate",
+       "3": "counts-copies"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Two neighbors who do not know each other each called to report a fallen tree. A blog passed it on.",
+      "g": "2",
+      "e": {
+       "1": "joins-what-is-separate",
+       "3": "counts-copies"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "One doctor counted the ill from the hospital’s list. Another went from door to door and counted anew. A paper put both reports together.",
+      "g": "2",
+      "e": {
+       "1": "joins-what-is-separate",
+       "3": "counts-copies"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Lab A tested the water. Lab B took its own bottle and tested again. Five sites quote lab A.",
+      "g": "2",
+      "e": {
+       "1": "joins-what-is-separate",
+       "3": "counts-copies"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A camera filmed the goal. The referee wrote it down before seeing the film. A fan site quotes the referee.",
+      "g": "2",
+      "e": {
+       "1": "joins-what-is-separate",
+       "3": "counts-copies"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Kim counted the cars from the window, Omar from the bridge. Lea copied Omar’s list.",
+      "g": "2",
+      "e": {
+       "1": "joins-what-is-separate",
+       "3": "counts-copies"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A letter from the ship names the storm. The harbor’s book has the storm on the same day. A novel uses both.",
+      "g": "2",
+      "e": {
+       "1": "joins-what-is-separate",
+       "3": "counts-copies"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Two teams dug in two valleys and found the same kind of pot. A magazine reports on both.",
+      "g": "2",
+      "e": {
+       "1": "joins-what-is-separate",
+       "3": "counts-copies"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A page says the singer was born in 1931. The town’s book of births says so too. A fan site copied the page. The page names her passport.",
+      "g": "2",
+      "e": {
+       "1": "joins-what-is-separate",
+       "3": "counts-copies"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Noor read the thermometer in the yard, Finn the one on the roof. Finn told Mei.",
+      "g": "2",
+      "e": {
+       "1": "joins-what-is-separate",
+       "3": "counts-copies"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Three schools each planted their own beans, wrote down the height and sent in their numbers.",
+      "g": "3",
+      "e": {
+       "1": "joins-what-is-separate",
+       "2": "joins-what-is-separate"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The pilot, a farmer and a train driver each reported the same hole in the dam, before the news did.",
+      "g": "3",
+      "e": {
+       "1": "joins-what-is-separate",
+       "2": "joins-what-is-separate"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A tree’s rings, a church book and a diary all point to a cold summer in 1816.",
+      "g": "3",
+      "e": {
+       "1": "joins-what-is-separate",
+       "2": "joins-what-is-separate"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Two reporters went there themselves. A third asked the company and got the same figure from its books. Six sites copied.",
+      "g": "3",
+      "e": {
+       "1": "joins-what-is-separate",
+       "2": "joins-what-is-separate"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Ida weighed the stone, Leo weighed it on another scale, and Pia worked it out from its size.",
+      "g": "3",
+      "e": {
+       "1": "joins-what-is-separate",
+       "2": "joins-what-is-separate"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Museums in three countries each tested their own piece of the cloth. All got about the same age.",
+      "g": "3",
+      "e": {
+       "1": "joins-what-is-separate",
+       "2": "joins-what-is-separate"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A cat was seen by the baker at six, by the guard at seven and by Mr. Lim at eight. They have not spoken.",
+      "g": "3",
+      "e": {
+       "1": "joins-what-is-separate",
+       "2": "joins-what-is-separate"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "The bus company’s list, a rider’s photo of the clock and the driver’s own notes give the same time.",
+      "g": "3",
+      "e": {
+       "1": "joins-what-is-separate",
+       "2": "joins-what-is-separate"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Three children in three tents each woke up and heard the owl. In the morning they compared.",
+      "g": "3",
+      "e": {
+       "1": "joins-what-is-separate",
+       "2": "joins-what-is-separate"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "One team counted fish with nets, one with sound, one from a boat with cameras. A leaflet sums up all three.",
+      "g": "3",
+      "e": {
+       "1": "joins-what-is-separate",
+       "2": "joins-what-is-separate"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-can-know",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "know",
+    "silent": true,
+    "items": [
+     {
+      "id": "i1",
+      "show": "Is the ice on the lake thick enough to walk on today?",
+      "a": "the town’s ice inspector, who drilled this morning",
+      "no": {
+       "a hockey star who has loved the lake for years": "falls-for-the-big-name",
+       "a shop that rents out skates": "overlooks-the-gain"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Did the referee say “offside” or “outside”?",
+      "a": "a player who stood beside him",
+      "no": {
+       "a famous coach in another city": "falls-for-the-big-name",
+       "the fan club of the losing team": "overlooks-the-gain"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Does this tooth need a filling?",
+      "a": "the dentist who has looked at it",
+      "no": {
+       "a professor of history with a white coat": "falls-for-the-big-name",
+       "an ad for a toothpaste": "overlooks-the-gain"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "How does it feel to live with a wheelchair in this town?",
+      "a": "people here who use one every day",
+      "no": {
+       "an engineer who designs bridges": "falls-for-the-big-name",
+       "a leaflet by the town’s own advertising office": "overlooks-the-gain"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "How strong must the beam of a roof be?",
+      "a": "an engineer who builds roofs",
+      "no": {
+       "an actor who has played a carpenter for years": "falls-for-the-big-name",
+       "a seller of beams who has one left": "overlooks-the-gain"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "What did the letter of 1908 really say?",
+      "a": "the letter itself, in the archive",
+      "no": {
+       "a famous novelist who wrote about the letter": "falls-for-the-big-name",
+       "a site that sells copies of old letters": "overlooks-the-gain"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Is the new game too hard for beginners?",
+      "a": "three beginners who have tried it",
+      "no": {
+       "the world champion of the last game": "falls-for-the-big-name",
+       "the company that made it": "overlooks-the-gain"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "How many whales live in the bay?",
+      "a": "biologists who have counted there for years",
+      "no": {
+       "a poet who writes about whales": "falls-for-the-big-name",
+       "a boat owner who sells whale trips": "overlooks-the-gain"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Did the store cheat with the scale?",
+      "a": "the office that checks scales",
+      "no": {
+       "a cook with a TV show": "falls-for-the-big-name",
+       "the owner’s brother": "overlooks-the-gain"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "What does this law on bikes mean?",
+      "a": "a lawyer who works on traffic law",
+      "no": {
+       "a cyclist who won many races": "falls-for-the-big-name",
+       "a maker of helmets": "overlooks-the-gain"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Which way does the new road lead?",
+      "a": "the plan at the town’s building office",
+      "no": {
+       "a well-known architect who lives abroad": "falls-for-the-big-name",
+       "a house seller who praises the quiet": "overlooks-the-gain"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Does the vaccine for dogs have side effects?",
+      "a": "an animal doctor who follows the studies",
+      "no": {
+       "a dog trainer with a million followers": "falls-for-the-big-name",
+       "a page that sells “natural” drops instead": "overlooks-the-gain"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "How old is this painting?",
+      "a": "a museum lab that tested the paint",
+      "no": {
+       "a famous writer who adores this painter": "falls-for-the-big-name",
+       "the dealer who wants to sell it": "overlooks-the-gain"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "What was the mood in the hall that evening?",
+      "a": "five guests with different tickets",
+      "no": {
+       "a sound engineer who measured the hall in summer": "falls-for-the-big-name",
+       "the poster for the next show": "overlooks-the-gain"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "What did the actor say in the interview?",
+      "a": "the full recording of the interview",
+      "no": {
+       "a language professor who has not heard it": "falls-for-the-big-name",
+       "a gossip page with half a sentence": "overlooks-the-gain"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Is it true that this bread has no nuts in it?",
+      "a": "the bakery’s list of what is in it, for that very bread",
+      "no": {
+       "a prize-winning baker from another shop": "falls-for-the-big-name",
+       "a seller who wants to get rid of the last loaf": "overlooks-the-gain"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "How fast does this kind of glacier move?",
+      "a": "researchers who set poles in it and measured",
+      "no": {
+       "a mountain climber famous for his films": "falls-for-the-big-name",
+       "a hotel with a view of the ice": "overlooks-the-gain"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Was the exam in 1995 harder than today?",
+      "a": "the two exams, side by side",
+      "no": {
+       "a minister who took it in 1970": "falls-for-the-big-name",
+       "a school that wants more pupils": "overlooks-the-gain"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Why did the club change its name?",
+      "a": "the minutes of the meeting",
+      "no": {
+       "a historian who studies kings": "falls-for-the-big-name",
+       "the shop that prints the new shirts": "overlooks-the-gain"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Does the medicine work for children?",
+      "a": "a review of all trials with children",
+      "no": {
+       "a Nobel Prize winner in physics": "falls-for-the-big-name",
+       "the firm’s own advertisement": "overlooks-the-gain"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Where does the word “piano” come from?",
+      "a": "a dictionary of word history",
+      "no": {
+       "a pianist with golden records": "falls-for-the-big-name",
+       "a piano shop’s calendar": "overlooks-the-gain"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "How noisy is the street at night?",
+      "a": "somebody who has slept there for a year",
+      "no": {
+       "a noise researcher who has never been there": "falls-for-the-big-name",
+       "the owner who wants to rent out the room": "overlooks-the-gain"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Which mushroom is this?",
+      "a": "a mushroom expert who holds it in the hand",
+      "no": {
+       "a star chef who has seen a photo": "falls-for-the-big-name",
+       "an app that wants a five-star rating": "overlooks-the-gain"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Did the space probe land safely?",
+      "a": "the control room that receives its signals",
+      "no": {
+       "a writer of space novels": "falls-for-the-big-name",
+       "a shop with rocket T-shirts": "overlooks-the-gain"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "How do bees find their way home?",
+      "a": "a team that tracked bees with tiny tags",
+      "no": {
+       "an athlete who eats honey each day": "falls-for-the-big-name",
+       "a honey maker’s leaflet": "overlooks-the-gain"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "What does the graph on page 3 show?",
+      "a": "the table with the numbers behind it",
+      "no": {
+       "a painter who likes its colors": "falls-for-the-big-name",
+       "the speaker who used it to win a debate": "overlooks-the-gain"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "What do people your age here want from a youth club?",
+      "a": "a survey of all who could go there",
+      "no": {
+       "the best-known youth writer of the country": "falls-for-the-big-name",
+       "a firm that sells pool tables": "overlooks-the-gain"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Can one drink from this spring?",
+      "a": "the health office’s last test of it",
+      "no": {
+       "a marathon runner who drinks from it": "falls-for-the-big-name",
+       "a firm that wants to bottle it": "overlooks-the-gain"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Why did the bridge fall in 1952?",
+      "a": "the report of the engineers who looked into it",
+      "no": {
+       "a film star in a film about it": "falls-for-the-big-name",
+       "the firm that built it, in its own magazine": "overlooks-the-gain"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Which of the two phones has the better camera?",
+      "a": "a tester who took the same picture with both",
+      "no": {
+       "a photographer who died before phones had cameras": "falls-for-the-big-name",
+       "the maker of one of them": "overlooks-the-gain"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "portrait-of-a-source",
+   "can": "profile",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Institute for Good Sleep, page on beds",
+      "a": "its own page: “independent experts since 2019”",
+      "n": "a news report: it is paid by three makers of beds; a health service: two of its numbers are right, one is not known elsewhere",
+      "v": "may know something, gains by it; use only what others confirm"
+     },
+     {
+      "s": "Moss Bay Bird Diary, by one woman",
+      "a": "its own page: “just me, my bench and my binoculars”",
+      "n": "the bird club: she has sent in counts for 20 years; a local paper: once she took a decoy for a duck and said so herself",
+      "v": "near, able and open about mistakes; good for birds in Moss Bay"
+     },
+     {
+      "s": "Truth About Food, a video channel",
+      "a": "its own page: “what they do not want you to know”",
+      "n": "a page by food scientists: four of its videos leave out half of the study; the shop below the videos sells powder by the same person",
+      "v": "able to talk, not shown to know; sells what it praises"
+     },
+     {
+      "s": "Milltown Water Office, water report",
+      "a": "its own page: numbers for each month, with the way they were measured",
+      "n": "a paper: in 2020 it was late with a warning; a university lab: its own bottles gave the same numbers",
+      "v": "near and able; an outside lab agrees; on its own mistakes ask others too"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the source: {s}\nabout itself: {a}\nwhat others say in new tabs: {n}\nall of it is made up",
+   "ask": "give 0, 1 or 2 points for each: near, able, free, open; write half a sentence for each | which line told you most: its own words or those of others? | one view: {v} | write a portrait in three sentences: what is it good for, what is it not good for? | which question would you still take to this source, and which one to somebody else? | what single new fact would change your points most?",
+   "watch": [
+    {
+     "see": "adds up the points and stops there",
+     "means": "eight points are no stamp",
+     "next": "say for which question the source is good"
+    },
+    {
+     "see": "gives nothing to a source that sells something",
+     "means": "to gain is a reason to check, not a proof",
+     "next": "who without a gain says the same?"
+    },
+    {
+     "see": "trusts it because it admits a mistake",
+     "means": "that is a good sign, not a pass",
+     "next": "what about this very claim?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-claim-that-grew",
+   "can": "chain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "1 The study: “In a trial with 24 people, those with a plant on the desk felt a little calmer.”\n2 The university’s page: “Plants on the desk may calm.”\n3 A magazine: “Plants on the desk calm you.”\n4 A shop: “Science proves: this plant takes away all stress.”",
+      "w": "at 3 “may” is lost; at 4 come “proves”, “all” and “this plant”"
+     },
+     {
+      "c": "1 The diver: “I saw a fish as long as my arm.”\n2 His friend: “He saw a fish about a meter long.”\n3 The harbor cafe: “A fish of more than a meter, they say.”\n4 A post: “Monster fish scares divers!”",
+      "w": "at 2 the arm grows to a meter; at 3 to more; at 4 one diver becomes many, and nobody was scared"
+     },
+     {
+      "c": "1 The town: “We are checking whether the pool can open later.”\n2 A parent: “The pool may open later.”\n3 A group chat: “The pool will open later.”\n4 A leaflet: “They are closing our pool!”",
+      "w": "at 2 checking becomes may, at 3 will; at 4 later becomes never"
+     },
+     {
+      "c": "1 The count: “31 owls, 4 more than last year.”\n2 The club: “More owls than last year.”\n3 A paper: “Owls are on the rise.”\n4 A page: “Owls everywhere: twice as many!”",
+      "w": "at 2 the numbers go; at 3 one year becomes a trend; at 4 “twice” is invented, since 31 is no double of 27"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "a claim on its way:\n{c}",
+   "ask": "go from line to line and underline the word that is new or gone | which step changed the most? which one was the first to go beyond the study or the witness? | compare: {w} | who in the chain meant to deceive? perhaps nobody; say what each may have wanted | write an honest headline of ten words or fewer from line 1 | with friends: whisper a sentence with a “may” and a number round the circle and see what is left; alone: write it from memory tomorrow",
+   "watch": [
+    {
+     "see": "blames only the last one",
+     "means": "each step did a little",
+     "next": "stop at the first word that line 1 does not carry"
+    },
+    {
+     "see": "finds line 2 fine because it is shorter",
+     "means": "short is fine if nothing changes",
+     "next": "could line 2 be true and line 1 false?"
+    },
+    {
+     "see": "wants to trust nothing any more",
+     "means": "the first line is still there, and it is good",
+     "next": "the way back to it is the skill"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "signs on the page itself, and the next step": "evaluating-online-information",
+  "choosing from a list of results": "picking-the-right-search-result",
+  "which newspaper is good": "not scored; no real outlet, party or firm is named",
+  "find the error": "the card the-claim-that-grew"
+ },
+ "sources": [
+  "https://ed.stanford.edu/news/stanford-scholars-observe-experts-see-how-they-evaluate-credibility-information-online (opened: 10 historians, 10 fact checkers, 25 students; fact checkers fastest and most accurate, read the results before clicking, opened new tabs)",
+  "https://plato.stanford.edu/entries/fallacies/ (authority: the right field)",
+  "1816 was a cold summer in Europe and North America: from memory",
+  "all else invented; plain reasoning"
+ ],
+ "lines": {
+  "own": "how many found it out themselves, without the others?",
+  "own.1": "all the rest repeat it",
+  "own.2": "two did not need each other to know it",
+  "own.3": "three did not need one another to know it",
+  "own.r1": "Three times copied, once found.",
+  "own.r2": "Both lean on the Milltown News.",
+  "own.r3": "Only Ana saw it. The others tell it on.",
+  "own.r4": "One count stands behind all ten.",
+  "own.r5": "It all goes back to the maker.",
+  "own.r6": "The shared mistake gives the common source away.",
+  "own.r7": "The encyclopedia and the book point at each other. Behind both stands one diary.",
+  "own.r8": "The agency found it out; the others passed it on.",
+  "own.r9": "Behind the three stands a single song.",
+  "own.r10": "They checked nothing but one note.",
+  "own.r11": "Three papers, one pair of eyes.",
+  "own.r12": "Two groups went out with a tape.",
+  "own.r13": "Bill and diary count. The blog only quotes.",
+  "own.r14": "Each saw it on their own.",
+  "own.r15": "Two counted, the paper gathered.",
+  "own.r16": "The five add nothing new.",
+  "own.r17": "The camera and the referee did not need each other.",
+  "own.r18": "Lea’s list is Omar’s.",
+  "own.r19": "One was written at sea, one on land.",
+  "own.r20": "Two digs; the magazine tells of them.",
+  "own.r21": "Passport and book of births are two; the fan site copied.",
+  "own.r22": "Two people read two instruments. Mei heard it.",
+  "own.r23": "Each school did the trial itself.",
+  "own.r24": "Three looked from three places.",
+  "own.r25": "Three traces that did not copy from one another.",
+  "own.r26": "Three did the work. The six did not.",
+  "own.r27": "Three ways to the same weight.",
+  "own.r28": "Three pieces, three tests.",
+  "own.r29": "Three people saw it, each at another hour.",
+  "own.r30": "List, photo and notes came about separately.",
+  "own.r31": "They compared only afterward.",
+  "own.r32": "Three methods; the leaflet is not a fourth.",
+  "know.i1": "whom do you ask first?",
+  "know.i1.why": "The inspector measured it today. The shop earns when people skate. Without a yes from the town, nobody goes on the ice.",
+  "know.i2": "whom do you ask first?",
+  "know.i2.why": "Whoever stood near could hear it.",
+  "know.i3": "whom do you ask first?",
+  "know.i3.why": "She has the training, and she has seen the tooth.",
+  "know.i4": "whom do you ask first?",
+  "know.i4.why": "They know it from their own days. An engineer knows bridges.",
+  "know.i5": "whom do you ask first?",
+  "know.i5.why": "It is a matter of calculation, and that is an engineer’s field.",
+  "know.i6": "whom do you ask first?",
+  "know.i6.why": "Nothing is nearer than the letter.",
+  "know.i7": "whom do you ask first?",
+  "know.i7.why": "Beginners can say it best, and they earn nothing by it.",
+  "know.i8": "whom do you ask first?",
+  "know.i8.why": "They count year after year. The boat owner needs many whales.",
+  "know.i9": "whom do you ask first?",
+  "know.i9.why": "It tests scales and belongs to neither side.",
+  "know.i10": "whom do you ask first?",
+  "know.i10.why": "Fast riding is one field, the law is another.",
+  "know.i11": "whom do you ask first?",
+  "know.i11.why": "The plan shows it. The seller would rather not speak of a road.",
+  "know.i12": "whom do you ask first?",
+  "know.i12.why": "Followers are not training, and the page wants to sell its drops.",
+  "know.i13": "whom do you ask first?",
+  "know.i13.why": "A lab can test paint. The dealer gains when it is old.",
+  "know.i14": "whom do you ask first?",
+  "know.i14.why": "Mood is something that people who were there can tell.",
+  "know.i15": "whom do you ask first?",
+  "know.i15.why": "You can hear every word yourself.",
+  "know.i16": "whom do you ask first?",
+  "know.i16.why": "With an allergy only this bread’s own list will do. If in doubt, a grown-up asks.",
+  "know.i17": "whom do you ask first?",
+  "know.i17.why": "They measured it. Films show ice, not meters per year.",
+  "know.i18": "whom do you ask first?",
+  "know.i18.why": "Lay them side by side, and you can see.",
+  "know.i19": "whom do you ask first?",
+  "know.i19.why": "Minutes note what was said and decided.",
+  "know.i20": "whom do you ask first?",
+  "know.i20.why": "A prize in physics is no training in medicine, and all trials say more than one ad.",
+  "know.i21": "whom do you ask first?",
+  "know.i21.why": "To play it is one art, to know the word’s past another.",
+  "know.i22": "whom do you ask first?",
+  "know.i22.why": "The researcher knows noise, not this street. The owner wants a tenant.",
+  "know.i23": "whom do you ask first?",
+  "know.i23.why": "She sees, smells and cuts it. Nobody eats a mushroom because of a photo.",
+  "know.i24": "whom do you ask first?",
+  "know.i24.why": "The signals arrive there first.",
+  "know.i25": "whom do you ask first?",
+  "know.i25.why": "They followed the bees and wrote down how.",
+  "know.i26": "whom do you ask first?",
+  "know.i26.why": "The table holds what was counted. The speaker picked the picture.",
+  "know.i27": "whom do you ask first?",
+  "know.i27.why": "The question is about these people. So ask these people.",
+  "know.i28": "whom do you ask first?",
+  "know.i28.why": "Germs cannot be seen or tasted. A test finds them.",
+  "know.i29": "whom do you ask first?",
+  "know.i29.why": "They examined the pieces. The firm had its name to protect.",
+  "know.i30": "whom do you ask first?",
+  "know.i30.why": "Same scene, both phones, nothing to sell."
+ }
+}

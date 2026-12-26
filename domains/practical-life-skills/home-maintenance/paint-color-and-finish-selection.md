@@ -26,59 +26,81 @@ status: validated
 # Paint Color and Finish Selection
 
 ## Core Idea
-Choosing paint color and finish type requires understanding how lighting affects appearance, the function of the room, and how surface conditions impact results. Different finishes (flat, eggshell, satin, semi-gloss) serve different purposes based on durability and washability needs.
+A color on a wall is paint plus light, so the same paint looks different in another room. The colors around it change it too. Finish, or sheen, is a second choice: flat hides bumps, and more shine is easier to wipe. Choose the finish by what happens in the room and the color by a large sample. Look at the sample in the morning, at noon and in the evening.
 
 ## How It's Best Learned
-Get small samples and paint large swatches on walls in the actual room. Observe how colors look in different lighting throughout the day. Test finishes on inconspicuous areas before committing to full walls.
+1. Write what happens in the room, and at which hours.
+2. Choose the finish from that.
+3. Choose three colors from cards.
+4. A grown-up paints each on a large piece of white cardboard, two coats, and lets it dry.
+5. Move the pieces along the wall: beside the window, in the corner and above the floor.
+6. Look in the morning, at noon and in the evening with the lamps on. Write one line each time.
+7. Compare the notes, then decide together.
+
+If you are stuck, take away the sample you like least and look again tomorrow.
+
+Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up.
 
 ## Common Misconceptions
-Paint color will look exactly like it does in the paint can or store; all finishes are equally durable for high-traffic areas; flat finish is best for all walls (actually shows dirt easily in bathrooms/kitchens).
+- “The can shows the color.” It shows it in the light of the store.
+- “All finishes wear the same.” Flat marks easily; satin and semi-gloss can be wiped.
+- “Flat is best for every wall.” It is hard to clean in a kitchen or hall.
+- “More shine is always better.” It shows every bump.
+- “Same color number, same look.” Light, shine and neighbors differ.
 
 ## Questions
 
 ```yaml
-- question: "You're painting a kitchen where walls will regularly get splattered with grease and food. Which finish should you choose for the kitchen walls?"
+- question: "Kitchen walls get splashed and are wiped each week. Which finish fits?"
   type: multiple-choice
   options:
-    - "Flat, because it hides surface imperfections and looks elegant"
-    - "Matte, because it absorbs light and reduces glare near bright kitchen fixtures"
-    - "Satin or semi-gloss, because these finishes can be wiped clean repeatedly without degrading"
-    - "The finish doesn't matter as long as you use two coats"
-  answer: 2
-  explanation: "Kitchen walls require a finish that can withstand repeated cleaning. Satin and semi-gloss finishes are durable and washable — you can wipe grease and food off without damaging the surface. Flat and matte finishes absorb both light and liquid; they look good in low-traffic areas but are difficult or impossible to clean effectively. Finish choice must be driven by the room's function, not aesthetics alone."
-
-- question: "You choose a paint color from a chip at the hardware store under fluorescent lighting and love it. What is the correct next step before purchasing multiple gallons for your living room?"
-  type: multiple-choice
-  options:
-    - "Buy the full amount immediately — paint chips are standardized and the color will match"
-    - "Get a small sample jar, paint a large swatch on the actual wall, and observe it at different times of day"
-    - "Hold the chip against a piece of white paper at home to check accuracy"
-    - "Ask the store employee if the color looks accurate under natural light"
+    - "Flat, since it hides bumps so well that nobody sees the stains"
+    - "Satin or semi-gloss"
+    - "Any finish, with one more coat"
   answer: 1
-  explanation: "Color is not a fixed property of the pigment — it is an interaction between pigment, light source, and surrounding surfaces. The same paint can look warm under incandescent lamps, nearly gray in a north-facing room, and accurate under store fluorescent lights. The only reliable method is testing an actual painted swatch in the room itself, observed across different lighting conditions throughout the day. Paint chips are useful for narrowing candidates but cannot substitute for in-context testing."
+  explanation: "These finishes can be wiped often. Flat paint marks and can rub off. A second coat does not change how a finish stands wiping."
 
-- question: "Flat finish paint is the best all-purpose choice for interior walls because it hides surface imperfections and works well in any room."
+- question: "You love a color on a small card in the store. What is the best next step?"
+  type: multiple-choice
+  options:
+    - "Buy all the paint, because cards are exact"
+    - "Look at a large, dry sample at home for a day"
+    - "Ask the clerk whether it is pretty"
+  answer: 1
+  explanation: "The store has other lamps, another floor and other walls. A large sample in the room shows what you will really see."
+
+- question: "Flat paint is the best choice for every wall, because it hides bumps."
   type: true-false
   answer: false
-  explanation: "Flat finish is effective at hiding imperfections because it absorbs light, but it is only appropriate for low-traffic areas that will rarely need cleaning — like bedroom ceilings or formal dining rooms. In bathrooms, kitchens, hallways, and children's rooms, flat paint absorbs moisture, shows dirty marks, and degrades when wiped. Higher-sheen finishes (eggshell, satin, semi-gloss) are required wherever durability and washability matter. Finish choice must match the room's function."
+  explanation: "It does hide bumps. But it marks easily and is hard to wipe, so it suits ceilings and quiet rooms."
 
-- question: "The same paint color can look noticeably different in a north-facing room versus a south-facing room, even when the same bulbs are used for artificial lighting."
+- question: "In the United States, the same paint can look grayer in a north room than in a south room."
   type: true-false
   answer: true
-  explanation: "True. Natural light varies significantly by compass direction. South-facing rooms receive warm, direct sunlight for much of the day; north-facing rooms receive cooler, indirect light. These differences shift how colors are perceived — a warm white appears creamy in warm light and grayish in cool northern light. This is why observing test swatches in the actual room at different times of day is the only reliable way to judge a color before committing to full gallons."
+  explanation: "A south room gets direct sun. A north room gets mostly light from the sky, which is cooler. South of the equator it is the other way around."
 
-- question: "Why can't you rely on a paint chip from the store to accurately predict how a color will look on your wall at home?"
+- question: "A yellow sample is painted on a green wall and looks odd. The buyer says: “Bad yellow.” What could be wrong with the test?"
   type: short-answer
-  answer: "Color appearance is determined by the interaction of pigment, the specific light source, and surrounding surfaces — not by the pigment alone. Store lighting (typically fluorescent) differs from home lighting (incandescent, LED, or natural), and the actual room's orientation, size, and adjacent colors all shift how the paint reads. A chip that looks perfect in the store may appear too warm, too cool, or too muted once applied to your wall. The only reliable check is a painted swatch tested in the actual room under real conditions."
-  explanation: "This is the key insight: color is perceptual, not fixed. The swatch-testing step is not optional fussiness — it is the only method that gives accurate information about how the color will actually appear in your specific environment. Skipping it and relying on chips is the most common reason people end up repainting."
+  answer: "The green around it changes how the yellow looks. The sample needs a white border or its own white board, and a look at different hours."
+  explanation: "The eye compares neighbors. A fair test takes the old color out of the picture."
 ```
 
 ## Explainer
 
-From your work on paint product selection, you know the difference between interior and exterior formulations, and between latex and oil-based paints. Now you're choosing *which specific paint* for a specific room — and that decision has two independent dimensions: color and finish. Getting either wrong wastes time and money, because repainting to correct a mistake means buying more paint and doing all the prep work again.
+Painting a room takes two choices: a color and a finish.
 
-**Color selection** is harder than it looks because color is not a property of the paint chip — it's an interaction between pigment, light, and surrounding surfaces. A warm white that looks creamy under fluorescent store lighting may appear yellowish under warm incandescent bulbs at home, and almost gray in a north-facing room with little direct sunlight. The correct selection process is: get paint chip samples, buy small test jars of your top candidates, and paint 6×6 inch swatches on the actual wall. Observe those swatches at different times of day — morning light versus afternoon versus evening with lamps on. Colors shift dramatically between these conditions. A color that "wins" across all lighting conditions is the right choice. Colors chosen from a chip in a paint store under fluorescent lights frequently disappoint in context.
+A color needs light to be seen. Morning, noon and lamps each change it. Bulbs carry a K number, and a lower number means warmer, yellower light. Neighbors count too. A gray beside a red sofa can look greenish.
 
-**Finish type** — also called **sheen** — is a separate decision that should be driven by the room's use, not aesthetic preference. The finish spectrum runs from flat (no sheen) through matte, eggshell, satin, semi-gloss, and gloss, with increasing sheen, washability, and durability in that order. **Flat and matte** finishes absorb light and hide surface imperfections beautifully — ideal for low-traffic bedroom ceilings and walls where you won't be wiping them down. **Eggshell** has a slight sheen and is the workhorse finish for most living room and bedroom walls, balancing appearance with light washability. **Satin** is more durable and easier to clean, making it appropriate for hallways, children's rooms, and furniture. **Semi-gloss** and **gloss** are highly washable and moisture-resistant — the right choice for bathrooms, kitchens, trim, doors, and window frames where you need a surface that can be wiped repeatedly without degrading.
+Paint makers give a light reflectance value (LRV). It tells how much light comes back, from 0 for black to 100 for white.
 
-The reason ratios appear as a soft prerequisite is sheen consistency: if you're painting multiple rooms and want them to feel cohesive, you'll likely use one gallon of one finish and smaller quantities of another for trim, and you need to estimate coverage correctly. A standard formula is one gallon per 400 square feet of wall space for a single coat — measure wall height times perimeter, subtract doors and windows, and budget for two coats on most applications. Mixing the correct ratio of paint to primer is also relevant when using a paint-and-primer-in-one product. Get the ratios right, test swatches before committing, and match sheen to function — and you'll paint once rather than twice.
+The finishes run from little shine to much. Flat suits a quiet ceiling. Eggshell suits a bedroom wall. Satin suits a busy hall. Semi-gloss suits bathroom trim, and gloss suits a door that gets wiped often. Makers draw the lines between these names a little differently.
+
+Here is one example from start to end. A hall has no window, is used in the evening and holds bikes along one wall. First comes use: the wall will need wiping, so satin. It has few bumps, so satin is fine. Then come three color samples, with an LRV of 72, 55 and 30. Under the hall lamp, the 55 looks dull, and the 72 looks warm and light. The family picks the 72. As a last check, the sample stands on the brown floor beside the white door.
+
+A fair test uses two coats on a large white board. Let it dry, and hold it on the wall where the color is meant to go. Look at it beside the floor, the furniture and the next wall. Look in the morning, at noon and in the evening, and write one line each time. Then the family decides from the notes.
+
+Stores mix colors by machine, using parts. 2 parts white to 1 part blue gives the same color in a cup or a bucket. Never pour different products together.
+
+Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up.
+
+If you rent: tell the landlord in writing, with a dated photo; change nothing yourself.

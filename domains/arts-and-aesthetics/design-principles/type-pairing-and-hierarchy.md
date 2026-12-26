@@ -35,60 +35,86 @@ status: validated
 # Type Pairing and Typographic Hierarchy
 
 ## Core Idea
-Typographic hierarchy structures text into levels — headline, subhead, body, caption, label — that guide the reader through content in a deliberate sequence. Each level is differentiated by size, weight, style (italic), color, or typeface variation, using the minimum number of distinctions needed for clarity. Type pairing combines two or more typefaces that create productive contrast without clashing: a common strategy is pairing a serif display face with a sans-serif body, or a geometric sans with a humanist sans. The rules for effective pairing are rooted in contrast and similarity: too similar creates monotony, too different creates chaos. A well-calibrated type system feels inevitable — the reader never notices it, they simply understand the content faster.
+A page often has several kinds of lines, such as title, heading, text and caption. One typeface can show them: larger, bold or slanted. A second typeface is useful if it has a job of its own and does that job everywhere. The two must clearly differ, or the change looks like a mistake. There is no list of right pairs, so write down what the partner must do and then check.
 
 ## How It's Best Learned
-Build a 4-level typographic scale (headline, subhead, body, caption) using a modular scale ratio (e.g., 1.25 or 1.618) and apply it consistently across a long-form document. Then experiment with type pairings by substituting the display face while keeping all other variables constant.
+Work alone or with any partner. You need a page with several kinds of lines.
+
+1. List the kinds of lines on your page.
+2. Try to show them all in one family first: size, bold, italic.
+3. Is a job left over? Write it in one sentence.
+4. Write three conditions for a partner that you can check. For example: other ends, equal height of the small x, all accents.
+5. Test the pair as a heading above text, not side by side.
+6. Go through all pages. Does each type keep to its job?
+7. Take the second type away. What is lost?
+
+If you are stuck, cover the words. Ask whether you can still point to the headings.
 
 ## Common Misconceptions
-- Using many different fonts shows typographic skill — professional designers typically use one or two typefaces throughout an entire project.
-- Size alone establishes hierarchy — weight, spacing, and color are often more powerful differentiators than size at adjacent scale levels.
+- “More typefaces show more skill.” Each new one is one more look to learn; many good pages use one or two.
+- “Two that are nearly alike go well together.” The difference looks like a slip.
+- “A heading needs serifs and the text must have none, or the reverse.” Both are in use, and so are pages with one family.
+- “Equal size looks equal.” In one type the small letters are taller than in another at the same number of points.
 
 ## Questions
 
 ```yaml
-- question: "A designer uses five different typefaces — one for each level of a typographic hierarchy. What is the most likely problem with this approach?"
+- question: "A booklet uses five typefaces, one for each kind of line. What is the best first repair?"
   type: multiple-choice
   options:
-    - "The design will appear too boring and uniform"
-    - "The type scale will be mathematically inconsistent"
-    - "Multiple typefaces create visual noise rather than demonstrating skill; professionals typically use one or two"
-    - "The hierarchy levels will be indistinguishable from each other"
+    - "Take a sixth for the page numbers."
+    - "Print all five in the same size."
+    - "Keep one or two and use size and bold."
+    - "Give each page its own typeface and color."
   answer: 2
-  explanation: "Professional typographic design typically uses one or two typefaces throughout a project. Using many faces signals design inexperience, not sophistication — each new typeface introduces a competing visual personality that overwhelms the content. Hierarchy is achieved through variation *within* a limited typeface set (weight, size, spacing, color), not by multiplying typefaces. Option D is the opposite of the real problem: too many typefaces makes each level feel *different*, not the same — the problem is incoherence, not indistinguishability."
+  explanation: "Size and thickness can show most levels. Then readers have fewer looks to learn."
 
-- question: "A designer pairs two geometric sans-serif typefaces — one for headlines, one for body text. Readers report the design feels 'somehow off' but can't explain why. What best describes the problem?"
+- question: "Headings and text are in two typefaces that look nearly the same. What will most readers see?"
   type: multiple-choice
   options:
-    - "The typefaces are too different in proportion and x-height, creating too much contrast"
-    - "The two faces are too similar, creating vague unease rather than the clear contrast needed for role differentiation"
-    - "Geometric sans-serifs should never be used in body text"
-    - "Headlines always require a serif typeface"
-  answer: 1
-  explanation: "The 'too similar' pairing is the most common type-pairing mistake. When two faces share the same classification (both geometric sans-serifs), the reader senses something is different but can't articulate what — which reads as inconsistency rather than intentional contrast. Effective pairing requires clear differentiation, typically across classifications (serif + sans, geometric + humanist). The goal is contrast with kinship: different enough to clearly signal different roles, similar enough to feel coherent. Options C and D state non-rules — both serifs and sans-serifs work in both positions."
+    - "a small mistake"
+    - "two clear jobs"
+    - "two languages"
+    - "a page with larger text"
+  answer: 0
+  explanation: "The difference is too small to mean anything, so it looks like a slip. Use one of them for both, or a partner that clearly differs."
 
-- question: "In a typographic hierarchy, increasing font size is the most reliable way to differentiate adjacent levels such as subhead and body text."
+- question: "Two typefaces at 16 px always look equally large."
   type: true-false
   answer: false
-  explanation: "Size alone is often insufficient at adjacent scale levels. A 20px subhead and a 16px body block can look nearly identical at a glance. Weight contrast (bold subhead, regular body), spacing differences, and subtle color shifts create more reliable differentiation. The most robust hierarchies use redundant visual coding — multiple attributes that reinforce the same distinction simultaneously. A reader can perceive 'this is important' more quickly when size, weight, and spacing all signal the same thing than when size alone does the work."
+  explanation: "The small letters can fill more or less of the type size. With an x of 8 px in one and 6.4 px in the other, the second looks smaller."
 
-- question: "A typographic hierarchy that works well should be invisible to the reader — they navigate it without consciously noticing its structure."
+- question: "One typeface with regular, bold and italic can show three kinds of lines."
   type: true-false
   answer: true
-  explanation: "This is exactly the success criterion. When a typographic system works, the reader simply understands content faster — they know what to read first, what supports it, and what is secondary detail, without consciously analyzing how they know. Visible typographic structure is a failure mode: if the design calls attention to itself, it has interrupted the reading experience it was meant to facilitate. 'The reader never notices it, they simply understand the content faster' is the goal."
+  explanation: "Each style can have its own job. A second typeface is a choice, not a duty."
 
-- question: "What does 'contrast with kinship' mean in type pairing, and why does neither extreme — too similar or too different — work?"
+- question: "A quiz booklet has questions, answers and hints. Write three conditions for a second typeface that somebody else could check, and say what its job is."
   type: short-answer
-  answer: "'Contrast with kinship' means paired typefaces should differ enough in classification or character to clearly signal different roles, but share enough structural DNA — similar x-heights, proportions, or historical tradition — to feel like they belong together. Too similar and the reader senses inconsistency without understanding why (no clear role contrast). Too different and the visual personalities compete rather than collaborate (no coherent identity). The sweet spot is faces that create productive visual tension — like a serif display face and a humanist sans-serif that differ in character but harmonize in proportions."
-  explanation: "The pairing rule is fundamentally about communication: each typeface in a pair should clearly do a different job. The serif says 'look here,' the sans says 'read me.' When both faces try to occupy the same role, the pairing creates confusion; when they are so different that neither anchors the other, the pairing creates chaos. Contrast with kinship navigates between these failures."
+  answer: "For example: job: all questions, nothing else. Conditions: its ends differ from those of the text type; its small letters are as high as those of the text type, within a tenth; it has a question mark and all accents we need."
+  explanation: "Good conditions name something that can be seen or measured. “It should be nice” is a wish, not a condition."
 ```
 
 ## Explainer
 
-You already understand visual hierarchy — the principle that some elements should attract the eye before others — and typography fundamentals like typeface classification, weight, and spacing. **Typographic hierarchy** applies visual hierarchy specifically to text, creating a system of distinct levels (headline, subhead, body, caption) that tells the reader what to read first, what supports it, and what is secondary detail. Each level needs to be instantly distinguishable from its neighbors without being so different that the page feels chaotic. The goal is a clear visual rhythm that the reader follows effortlessly.
+Begin with one family of type: regular, bold and italic, in two sizes. That already gives you several looks.
 
-The most reliable way to build a typographic scale is with a **modular ratio** — a consistent multiplier between each level. If your body text is 16px and you choose a ratio of 1.25, your subhead becomes 20px, your headline 25px, and your display headline 31px. This mathematical relationship creates visual harmony the same way musical intervals create tonal harmony. But size alone is rarely enough to differentiate adjacent levels. A 20px subhead and a 16px body paragraph can look nearly identical at a glance. Adding weight contrast (bold subhead, regular body), spacing differences (more space above a subhead than below it), or subtle color shifts creates the redundant visual coding that makes the hierarchy instantly legible.
+A second typeface needs a job of its own, such as all headings, all code or all quotations. It must do that job everywhere. One heading in the wrong type makes readers doubt.
 
-**Type pairing** — combining two or more typefaces in a single design — is where typographic hierarchy gains its expressive range. The fundamental rule is that paired typefaces should be different enough to create clear contrast but share enough structural DNA to feel coherent. The classic pairing is a serif display face for headlines with a sans-serif for body text: the serif draws the eye and establishes character, while the sans-serif recedes into comfortable readability. What makes this work is that the two faces serve different roles — one says "look here," the other says "read me." When both faces try to do the same job, the pairing creates tension instead of clarity.
+Here is an example. You make a guide to birds with three kinds of lines: names, descriptions and places. The text type has serifs, the small feet at the ends of strokes. The height of its small x, called the x-height, is 48 percent of the type size.
 
-The most common pairing mistake is combining typefaces that are too similar — two geometric sans-serifs, or two transitional serifs. The result is a vague unease: the reader senses something is different but can't articulate what, which reads as inconsistency rather than intentional contrast. The opposite mistake, pairing wildly different faces (a blackletter with a rounded sans, for instance), creates visual noise that overwhelms the content. The sweet spot is **contrast with kinship**: faces that differ in classification but share similar x-heights, similar proportions, or come from the same historical design tradition. Once you have a working pair, apply it consistently everywhere — the same face for every headline, the same face for every body block. Typographic hierarchy works through repetition and predictability. The reader learns the system once and then navigates by it unconsciously, which is exactly what good design should feel like.
+You write a brief for the names. The partner has no serifs. Its x-height is between 46 and 50 percent. It has all the accents you need.
+
+Finch has no serifs, an x of 49 and the accents, so it passes. Heron has no serifs, but its x is 56, which is too tall. Robin has serifs and an x of 48. Its ends are the same, and it would be hard to tell from the text. So you take Finch.
+
+Then test it. Set a name above a description on a real page.
+
+Why do near twins fail? A difference is seen, but no job can be read from it.
+
+Sizes can fool you. Say the x is 50 percent in one type and 40 percent in another. Then 16 px of the first matches 20 px of the second, since both give an x of 8 px.
+
+Some families have one branch with serifs and one without, drawn on the same letter shapes.
+
+Whether a pair is beautiful is a matter of taste. Whether it keeps the brief can be checked.
+
+One last test: take the second type away. If nothing is lost, leave it out.

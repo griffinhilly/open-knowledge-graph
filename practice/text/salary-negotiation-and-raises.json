@@ -1,0 +1,265 @@
+{
+ "title": "Asking for more pay",
+ "intro": "You are learning to ask about pay with a number and a reason. You also work out what a raise is worth.",
+ "errors": {
+  "reasonneedorpr-as-w": {
+   "means": "You may have taken a true need for a reason about the work.",
+   "next": "Could the boss check it in the work or in the pay of others?"
+  },
+  "reasonneedorpr-as-n": {
+   "means": "You may hear a private wish where there is a fact about the job, or a threat.",
+   "next": "Could the boss check it, or is it meant to frighten?"
+  },
+  "reasonneedorpr-as-p": {
+   "means": "You may hear a threat where there is none.",
+   "next": "What is supposed to make the boss say yes?"
+  },
+  "point-slipped": {
+   "means": "You may have moved the decimal point one place.",
+   "next": "Find 10% first."
+  },
+  "raise-twice": {
+   "means": "You may have added the raise twice.",
+   "next": "Add one raise once."
+  },
+  "adds-the-percents": {
+   "means": "You may have added the percents and used the first pay.",
+   "next": "The second raise starts from the new pay."
+  },
+  "one-raise-too-many": {
+   "means": "You may have added the second raise once more.",
+   "next": "Two raises mean two steps."
+  },
+  "ignores-the-raise": {
+   "means": "You may have looked at the prices only.",
+   "next": "The pay rose as well."
+  },
+  "percent-as-dollars": {
+   "means": "You may have taken the percent for dollars.",
+   "next": "Work out the percent of the pay first."
+  },
+  "gives-the-raise": {
+   "means": "You may have given the raise alone.",
+   "next": "Add it to the pay."
+  },
+  "adds-the-two": {
+   "means": "You may have added the raise and the prices.",
+   "next": "One lifts the pay and the other eats it."
+  },
+  "goes-down": {
+   "means": "You may have taken the raise off.",
+   "next": "A raise makes the pay larger."
+  },
+  "first-raise-only": {
+   "means": "You may have stopped after the first raise.",
+   "next": "One more year to go."
+  },
+  "ignores-prices": {
+   "means": "You may have trusted the pay stub, which does not show prices.",
+   "next": "What does the same basket cost now?"
+  },
+  "threat": {
+   "means": "You may think that pressure works.",
+   "next": "What stays between you after this sentence?"
+  },
+  "vague": {
+   "means": "You may feel that a number is rude.",
+   "next": "What exactly is asked for?"
+  },
+  "no-is-the-end": {
+   "means": "You may take a no for the end, or for a judgment.",
+   "next": "What could be asked next?"
+  },
+  "need-as-reason": {
+   "means": "You may give a need as the reason.",
+   "next": "What does the employer get for the money?"
+  },
+  "all-can-ask-alike": {
+   "means": "You may think that everybody can ask in the same way.",
+   "next": "Who risks more by asking?"
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again. What follows from it?"
+  }
+ },
+ "tasks": {
+  "reason-need-or-pressure": {
+   "title": "Reason, need or pressure?",
+   "about": "This checks that you can tell a work reason from a need and a threat."
+  },
+  "what-is-the-raise-worth": {
+   "title": "What is the raise worth?",
+   "about": "This checks that you can work out new pay and what higher prices take."
+  },
+  "what-would-be-the-better-step": {
+   "title": "The better step",
+   "about": "This checks that you can find what was weak in a talk about pay."
+  },
+  "play-the-talk": {
+   "title": "Play the talk",
+   "materials": "Paper and pencil.",
+   "setup": "An invented talk:\n{p}",
+   "say": "1. Write three numbers: usual pay, your request, and where you say no.\n2. Write two reasons that the other side can check.\n3. Write the request in one sentence with a number.\n4. Write the hardest question they could ask, and your answer.\n5. Say the talk aloud, alone in two voices or with a partner.\n6. The other side now says:\n{e}\n7. Answer without a threat and without giving up at once.",
+   "watch": [
+    {
+     "see": "If your reason is a need of your own:",
+     "means": "It is true, but it is no measure.",
+     "next": "Say what the work brings."
+    },
+    {
+     "see": "If you have no number:",
+     "means": "A number can feel rude at first.",
+     "next": "Write one that stands near the usual pay."
+    },
+    {
+     "see": "If you said yes to the first no:",
+     "means": "That is common.",
+     "next": "Ask what would have to change for a yes."
+    },
+    {
+     "see": "If you got loud:",
+     "means": "It happens when it matters.",
+     "next": "Stop, breathe and say the reason again in one sentence."
+    }
+   ],
+   "safety": "Invented people and amounts only. Nobody has to say what anybody at home earns. A real job of a learner under 18 is talked over with a parent first.",
+   "values": {
+    "a baker’s helper earns 16 dollars an hour; nearby 17 to 19 are paid; she now opens the shop alone": "A baker’s helper earns 16 dollars an hour.\nNearby 17 to 19 are paid.\nShe now opens the shop alone.",
+    "“There is no money for that now.”": "“There is no money for that now.”",
+    "a teenager feeds a neighbor’s two horses for 10 dollars a day; now there are three horses": "A teenager feeds a neighbor’s two horses for 10 dollars a day.\nNow there are three horses.",
+    "“But it is only one horse more.”": "“But it is only one horse more.”",
+    "a driver is offered a new job at 2,100 a month; similar jobs pay 2,200 to 2,500": "A driver is offered a new job at 2,100 a month.\nSimilar jobs pay 2,200 to 2,500.",
+    "“Other people would take it at once.”": "“Other people would take it at once.”",
+    "a web designer asked for 300 dollars for a page; the customer now wants four pages": "A web designer asked for 300 dollars for a page.\nThe customer now wants four pages.",
+    "“I thought that was included.”": "“I thought that was included.”"
+   }
+  }
+ },
+ "lines": {
+  "reasonneedorpr": "An invented worker asks for more pay. What kind of sentence is this? Tap one. Then tap the check mark.",
+  "reasonneedorpr.w": "It can be checked, and it tells what the work is worth.",
+  "reasonneedorpr.n": "It is true and human, but it says nothing about the work.",
+  "reasonneedorpr.p": "It pushes or threatens instead of giving a measure.",
+  "whatistheraise.i1": "What is the new pay? Tap one. Then tap the check mark.",
+  "whatistheraise.i1.why": "10% of 3,600 is 360.\n3,600 plus 360 is 3,960.",
+  "whatistheraise.i2": "What is the pay after both? Tap one. Then tap the check mark.",
+  "whatistheraise.i2.why": "2,000 plus 10% of it is 2,200.\n10% of 2,200 is 220.\n2,200 plus 220 is 2,420.",
+  "whatistheraise.i3": "How many dollars of the raise are left for something new? Tap one. Then tap the check mark.",
+  "whatistheraise.i3.why": "6% of 3,000 is 180.\n2% of 3,000 is 60.\n180 less 60 is 120.",
+  "whatistheraise.i4": "What does the next pay stub say? Tap one. Then tap the check mark.",
+  "whatistheraise.i4.why": "5% of 3,900 is 195.\n3,900 plus 195 is 4,095.",
+  "whatistheraise.i5": "Where does the pay stand then? Tap one. Then tap the check mark.",
+  "whatistheraise.i5.why": "1,000 plus 4% of it is 1,040.\n5% of 1,040 is 52.\n1,040 plus 52 is 1,092.",
+  "whatistheraise.i6": "How much more can Rosa really buy, in dollars? Tap one. Then tap the check mark.",
+  "whatistheraise.i6.why": "6% of 3,400 is 204.\n4% of 3,400 is 136.\n204 less 136 is 68.",
+  "whatistheraise.i7": "How much is it from now on? Tap one. Then tap the check mark.",
+  "whatistheraise.i7.why": "6% of 1,850 is 111.\n1,850 plus 111 is 1,961.",
+  "whatistheraise.i8": "What is the last pay? Tap one. Then tap the check mark.",
+  "whatistheraise.i8.why": "4,000 plus 10% of it is 4,400.\n5% of 4,400 is 220.\n4,400 plus 220 is 4,620.",
+  "whatistheraise.i9": "What stays over after the higher prices? Tap one. Then tap the check mark.",
+  "whatistheraise.i9.why": "8% of 2,300 is 184.\n4% of 2,300 is 92.\n184 less 92 is 92.",
+  "whatistheraise.i10": "What is the new pay? Tap one. Then tap the check mark.",
+  "whatistheraise.i10.why": "10% of 2,800 is 280.\n2,800 plus 280 is 3,080.",
+  "whatistheraise.i11": "What is the pay after both? Tap one. Then tap the check mark.",
+  "whatistheraise.i11.why": "4,000 plus 5% of it is 4,200.\n10% of 4,200 is 420.\n4,200 plus 420 is 4,620.",
+  "whatistheraise.i12": "How many dollars of the raise are left for something new? Tap one. Then tap the check mark.",
+  "whatistheraise.i12.why": "8% of 2,600 is 208.\n2% of 2,600 is 52.\n208 less 52 is 156.",
+  "whatistheraise.i13": "What does the next pay stub say? Tap one. Then tap the check mark.",
+  "whatistheraise.i13.why": "3% of 1,950 is 58.50.\n1,950 plus 58.50 is 2,008.50.",
+  "whatistheraise.i14": "Where does the pay stand then? Tap one. Then tap the check mark.",
+  "whatistheraise.i14.why": "2,000 plus 5% of it is 2,100.\n20% of 2,100 is 420.\n2,100 plus 420 is 2,520.",
+  "whatistheraise.i15": "How much more can Goran really buy, in dollars? Tap one. Then tap the check mark.",
+  "whatistheraise.i15.why": "5% of 3,100 is 155.\n4% of 3,100 is 124.\n155 less 124 is 31.",
+  "whatistheraise.i16": "How much is it from now on? Tap one. Then tap the check mark.",
+  "whatistheraise.i16.why": "2% of 3,750 is 75.\n3,750 plus 75 is 3,825.",
+  "whatistheraise.i17": "What is the last pay? Tap one. Then tap the check mark.",
+  "whatistheraise.i17.why": "3,000 plus 10% of it is 3,300.\n10% of 3,300 is 330.\n3,300 plus 330 is 3,630.",
+  "whatistheraise.i18": "What stays over after the higher prices? Tap one. Then tap the check mark.",
+  "whatistheraise.i18.why": "7% of 3,000 is 210.\n3% of 3,000 is 90.\n210 less 90 is 120.",
+  "whatistheraise.i19": "What is the new pay? Tap one. Then tap the check mark.",
+  "whatistheraise.i19.why": "10% of 2,350 is 235.\n2,350 plus 235 is 2,585.",
+  "whatistheraise.i20": "What is the pay after both? Tap one. Then tap the check mark.",
+  "whatistheraise.i20.why": "30,000 plus 20% of it is 36,000.\n5% of 36,000 is 1,800.\n36,000 plus 1,800 is 37,800.",
+  "whatistheraise.i21": "How many dollars of the raise are left for something new? Tap one. Then tap the check mark.",
+  "whatistheraise.i21.why": "8% of 3,400 is 272.\n7% of 3,400 is 238.\n272 less 238 is 34.",
+  "whatistheraise.i22": "What does the next pay stub say? Tap one. Then tap the check mark.",
+  "whatistheraise.i22.why": "3% of 2,600 is 78.\n2,600 plus 78 is 2,678.",
+  "whatistheraise.i23": "Where does the pay stand then? Tap one. Then tap the check mark.",
+  "whatistheraise.i23.why": "3,000 plus 5% of it is 3,150.\n10% of 3,150 is 315.\n3,150 plus 315 is 3,465.",
+  "whatistheraise.i24": "How much more can Rosa really buy, in dollars? Tap one. Then tap the check mark.",
+  "whatistheraise.i24.why": "8% of 3,200 is 256.\n3% of 3,200 is 96.\n256 less 96 is 160.",
+  "whatistheraise.i25": "How much is it from now on? Tap one. Then tap the check mark.",
+  "whatistheraise.i25.why": "6% of 1,250 is 75.\n1,250 plus 75 is 1,325.",
+  "whatistheraise.i26": "What is the last pay? Tap one. Then tap the check mark.",
+  "whatistheraise.i26.why": "20,000 plus 2% of it is 20,400.\n5% of 20,400 is 1,020.\n20,400 plus 1,020 is 21,420.",
+  "whatistheraise.i27": "What stays over after the higher prices? Tap one. Then tap the check mark.",
+  "whatistheraise.i27.why": "4% of 2,800 is 112.\n3% of 2,800 is 84.\n112 less 84 is 28.",
+  "whatistheraise.i28": "What is the new pay? Tap one. Then tap the check mark.",
+  "whatistheraise.i28.why": "4% of 3,050 is 122.\n3,050 plus 122 is 3,172.",
+  "whatistheraise.i29": "What is the pay after both? Tap one. Then tap the check mark.",
+  "whatistheraise.i29.why": "1,000 plus 5% of it is 1,050.\n4% of 1,050 is 42.\n1,050 plus 42 is 1,092.",
+  "whatistheraise.i30": "How many dollars of the raise are left for something new? Tap one. Then tap the check mark.",
+  "whatistheraise.i30.why": "7% of 1,600 is 112.\n3% of 1,600 is 48.\n112 less 48 is 64.",
+  "whatistheraise.i31": "What does the next pay stub say? Tap one. Then tap the check mark.",
+  "whatistheraise.i31.why": "6% of 2,950 is 177.\n2,950 plus 177 is 3,127.",
+  "whatistheraise.i32": "Where does the pay stand then? Tap one. Then tap the check mark.",
+  "whatistheraise.i32.why": "40,000 plus 20% of it is 48,000.\n5% of 48,000 is 2,400.\n48,000 plus 2,400 is 50,400.",
+  "whatistheraise.i33": "How much more can Goran really buy, in dollars? Tap one. Then tap the check mark.",
+  "whatistheraise.i33.why": "7% of 2,100 is 147.\n2% of 2,100 is 42.\n147 less 42 is 105.",
+  "whatistheraise.i34": "How much is it from now on? Tap one. Then tap the check mark.",
+  "whatistheraise.i34.why": "4% of 3,250 is 130.\n3,250 plus 130 is 3,380.",
+  "whatistheraise.i35": "What is the last pay? Tap one. Then tap the check mark.",
+  "whatistheraise.i35.why": "4,000 plus 2% of it is 4,080.\n5% of 4,080 is 204.\n4,080 plus 204 is 4,284.",
+  "whatistheraise.i36": "What stays over after the higher prices? Tap one. Then tap the check mark.",
+  "whatistheraise.i36.why": "6% of 3,100 is 186.\n3% of 3,100 is 93.\n186 less 93 is 93.",
+  "whatwouldbethe.i1": "What is missing? Tap one. Then tap the check mark.",
+  "whatwouldbethe.i1.why": "Without a number nobody can say yes.",
+  "whatwouldbethe.i2": "What is a good next question? Tap one. Then tap the check mark.",
+  "whatwouldbethe.i2.why": "It turns a no into something one can work on.",
+  "whatwouldbethe.i3": "What is weak? Tap one. Then tap the check mark.",
+  "whatwouldbethe.i3.why": "A number holds when it stands near the facts.",
+  "whatwouldbethe.i4": "What would have helped more? Tap one. Then tap the check mark.",
+  "whatwouldbethe.i4.why": "The need is real. The boss still needs a measure.",
+  "whatwouldbethe.i5": "What does this show? Tap one. Then tap the check mark.",
+  "whatwouldbethe.i5.why": "That is one reason why some firms use open pay tables.",
+  "whatwouldbethe.i6": "What was poor? Tap one. Then tap the check mark.",
+  "whatwouldbethe.i6.why": "The same request may do better on a calm day.",
+  "whatwouldbethe.i7": "What can be asked about? Tap one. Then tap the check mark.",
+  "whatwouldbethe.i7.why": "With a table the steps are the thing to talk about.",
+  "whatwouldbethe.i8": "What is fair to say? Tap one. Then tap the check mark.",
+  "whatwouldbethe.i8.why": "A polite question is ordinary. Some people risk more than others.",
+  "whatwouldbethe.i9": "What is right in most cases? Tap one. Then tap the check mark.",
+  "whatwouldbethe.i9.why": "The labor board (NLRB) says so for workers covered by its law.",
+  "whatwouldbethe.i10": "Which one brings more in a week? Tap one. Then tap the check mark.",
+  "whatwouldbethe.i10.why": "15 times 40 is 600.\n17 times 30 is 510.",
+  "whatwouldbethe.i11": "What is good about this line? Tap one. Then tap the check mark.",
+  "whatwouldbethe.i11.why": "The boss can check both.",
+  "whatwouldbethe.i12": "What happened? Tap one. Then tap the check mark.",
+  "whatwouldbethe.i12.why": "Looking first at what others pay costs an hour.",
+  "whatwouldbethe.i13": "What is true? Tap one. Then tap the check mark.",
+  "whatwouldbethe.i13.why": "5% more is needed only to buy the same things.",
+  "whatwouldbethe.i14": "What is the risk? Tap one. Then tap the check mark.",
+  "whatwouldbethe.i14.why": "Only say it if you would really do it.",
+  "whatwouldbethe.i15": "What did she do? Tap one. Then tap the check mark.",
+  "whatwouldbethe.i15.why": "Pay is more than the wage.",
+  "whatwouldbethe.i16": "What would have helped? Tap one. Then tap the check mark.",
+  "whatwouldbethe.i16.why": "“Thank you for our talk. As I understood ...” is enough.",
+  "whatwouldbethe.i17": "What was lost? Tap one. Then tap the check mark.",
+  "whatwouldbethe.i17.why": "A reason is strongest when it is fresh.",
+  "whatwouldbethe.i18": "Which is the larger share? Tap one. Then tap the check mark.",
+  "whatwouldbethe.i18.why": "1,000 is 5% of 20,000 and 2% of 50,000.",
+  "whatwouldbethe.i19": "What would help more? Tap one. Then tap the check mark.",
+  "whatwouldbethe.i19.why": "The boss will ask, so an answer should be ready.",
+  "whatwouldbethe.i20": "What is true in the US? Tap one. Then tap the check mark.",
+  "whatwouldbethe.i20.why": "The equal pay law is from 1963. The EEOC, a federal office, takes complaints.",
+  "whatwouldbethe.i21": "What is still to do? Tap one. Then tap the check mark.",
+  "whatwouldbethe.i21.why": "A line in writing helps if somebody forgets.",
+  "whatwouldbethe.i22": "When may this be wrong? Tap one. Then tap the check mark.",
+  "whatwouldbethe.i22.why": "Rules with always leave out the case.",
+  "whatwouldbethe.i23": "What is a polite line? Tap one. Then tap the check mark.",
+  "whatwouldbethe.i23.why": "A number and a reason, without blame.",
+  "whatwouldbethe.i24": "What can he answer? Tap one. Then tap the check mark.",
+  "whatwouldbethe.i24.why": "In some states of the US the question is not allowed. A lie can cost trust."
+ }
+}

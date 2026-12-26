@@ -22,52 +22,77 @@ status: draft
 # Scales and Key Signatures
 
 ## Core Idea
-A scale is a set of notes arranged in order from low to high that serves as the raw material for a melody. A key signature is the set of sharps or flats at the beginning of a piece that tells you which scale the music is based on. The key of C major has no sharps or flats, while G major has one sharp. Key signatures save musicians from writing accidentals on every note.
+A scale is a set of notes in order of height. A major scale goes whole, whole, half, whole, whole, whole, half. The key signature lists the sharps or flats that this pattern needs. Each signature serves one major and one minor key, and the home note decides which.
 
 ## How It's Best Learned
-Play the C major scale on a keyboard or xylophone, then play G major and notice the one note that changes. Practice reading key signatures by identifying which notes are sharp or flat. Sing melodies in different keys and notice that the pattern of intervals stays the same even though the starting note changes.
+You can work alone or with any partner.
+
+1. Draw 13 keys of a keyboard, C to C, with the black ones, or use a free keyboard app.
+2. Start on G and take the steps: whole, whole, half, whole, whole, whole, half.
+3. Write the notes: G A B C D E F♯ G. The pattern needs one sharp.
+4. Do the same from F: F G A B♭ C D E F. That needs one flat.
+5. Do it from D and count the sharps.
+6. Check with the order of sharps: F C G D A E B.
+
+If you do not use hearing, you lose nothing here: this is all counting, and the drawing is enough. If you are stuck, remember that E to F and B to C have no black key between them. Each is a half step.
+
+Keep the volume so low that you can talk over it; headphones low, or none; sing, do not shout.
 
 ## Common Misconceptions
-- Thinking each key sounds completely different from the others; the same melody in different keys has the same relative sound but at different pitch levels.
-- Believing sharp keys are harder than flat keys; they are equally straightforward once you learn the pattern.
-- Assuming the key never changes during a piece; many pieces modulate, or change key, for dramatic effect.
+- “The signature tells the key.” It leaves two. With no signs they are C major and A minor.
+- A tempting thought: “a sharp counts only on its own line.” It holds for that letter in every octave.
+- “Two sharps can be any two.” Sharps come in one order, F C G D A E B. Flats go B E A D G C F.
+- “More sharps mean a brighter or happier piece.” The signature says nothing about mood or speed.
+- Not so: “these are the scales of the world.” Maqam, raga and slendro work with other steps and rules.
 
 ## Questions
 
 ```yaml
-- question: "What is a key signature?"
+- question: "The key signature shows one sharp, on the F line. Which notes does it change?"
   type: multiple-choice
-  options: ["A symbol that indicates which notes to play first", "Sharps or flats placed after the clef that indicate which notes are consistently raised or lowered throughout the piece", "A musical form used in classical music", "A symbol that indicates the tempo of the piece"]
-  answer: 1
-  explanation: "The key signature uses sharps or flats to show which scale (and thus key) the piece is based on, avoiding the need to write accidentals repeatedly."
+  options: ["Every F, high or low", "Only the first F", "Every note on a line", "Every F in the first bar"]
+  answer: 0
+  explanation: "The sharp holds for the letter F in all octaves. It holds until a new signature or another sign."
 
-- question: "A major scale and a minor scale with the same number of sharps in the key signature always sound identical."
+- question: "C major and A minor have the same key signature."
   type: true-false
-  answer: false
-  explanation: "Relative major and minor keys have the same key signature but different tonal centers and emotional characters. C major and A minor, for example, both have no sharps or flats but sound very different."
+  answer: true
+  explanation: "Both have no sharps and no flats. The home note is different: C or A."
 
-- question: "Why do scales matter in understanding music?"
+- question: "A tune has no sharps or flats and comes to rest on A again and again. Which key is most likely?"
   type: multiple-choice
-  options: ["They don't matter; music isn't based on scales", "Scales show which notes belong together in a piece and form the basis for melody, harmony, and understanding how pieces are organized", "Scales are only for classical music", "Scales are just exercise material with no real musical relevance"]
-  answer: 1
-  explanation: "Scales define the pitch universe of a piece. Understanding what scale a piece uses helps you understand its harmonic language and predict what notes might come next."
+  options: ["C major", "F major", "A minor", "G major"]
+  answer: 2
+  explanation: "No signs leaves C major or A minor. The home note A decides."
 
 - question: "Every musical style uses the same major and minor scales that Western classical music uses."
   type: true-false
   answer: false
   explanation: "Different musical traditions use different scales. Indian classical music, for example, uses a different scale system (ragas) than Western music."
 
-- question: "Choose a major scale (C major, for example) and explain which notes belong to that scale. Then explain how knowing the key signature helps a musician understand what notes are likely in a piece."
+- question: "Build a major scale on D. Write the notes and say how many sharps the key signature has."
   type: short-answer
-  answer: "Example: C major scale uses C-D-E-F-G-A-B (no sharps or flats). If a piece has no sharps or flats in the key signature, it's likely in C major (or A minor). Knowing this helps musicians predict which notes fit the piece's harmonic world and understand the tonal center and likely harmonic movement."
-  explanation: "A good answer identifies a specific scale, lists the notes, and explains how the key signature provides information that helps performers understand and play the piece."
+  answer: "D E F♯ G A B C♯ D, with two sharps, F♯ and C♯. The steps are whole, whole, half, whole, whole, whole, half. Drawing the keys or counting frets are both good ways to find it."
+  explanation: "A good answer uses every letter once and shows the steps."
 
 ```
 
 ## Explainer
 
-A **scale** is an ordered sequence of notes. The most common scales in Western music are the **major scale** and the **minor scale**, each with a specific pattern of intervals that creates its characteristic sound. A major scale sounds bright and stable; a minor scale sounds darker and more introspective. Other scales exist in Western music (modes, chromatic scale) and in musical traditions worldwide (ragas in Indian music, pentatonic scales in many cultures).
+A **scale** is a set of notes in order of height. On a keyboard, a **half step** goes from one key to the very next, black or white. A **whole step** is two of them.
 
-The **key** of a piece is determined by its scale. If a piece is based on the C major scale, it's in the key of C major. The **key signature** at the beginning of a staff shows which scale the piece uses by displaying sharps or flats. The key signature eliminates the need to write a sharp or flat every time a note appears. Instead, all instances of that note throughout the piece are automatically raised or lowered. Understanding key signatures helps musicians quickly identify which key a piece is in and which notes belong to that key's scale.
+A **major scale** goes whole, whole, half, whole, whole, whole, half. Each letter is used once.
 
-Mastering scales is crucial because they form the foundation of melody, harmony, and musical structure. When you understand what notes belong to a scale, you can predict chord progressions, recognize patterns in melodies, and understand why certain notes feel like "home" (the tonic) and others feel like they want to resolve. Scales connect abstract music theory to the actual sounds you hear, making music much more understandable and learnable.
+**A worked example: D major.** Start on D. A whole step gives E, a whole step F♯, a half step G. Then a whole step gives A, a whole step B, a whole step C♯, and a half step D. That makes two sharps.
+
+The **key signature** writes those sharps once, after the clef (the sign at the start of the line). Each one holds for its letter in every octave. It lasts until a new signature. A sign before a note changes it only to the end of the bar.
+
+Sharps come in the order F C G D A E B. Flats come in the order B E A D G C F.
+
+Move the home note up a fifth, which is seven half steps. You get one sharp more, or one flat less. C has none, G has 1 sharp, D has 2, A has 3 and E has 4. Downward, F has 1 flat, B♭ has 2 and E♭ has 3.
+
+Each signature also serves a **minor** key, three half steps lower. G major and E minor share one sharp. So ask two things: which signature, and where does the tune come home?
+
+The signature does not tell you the speed, the meter or the mood. It does not even tell the key for sure, and a piece can change key on the way.
+
+Other musics use other sets of notes. Slendro on Java has five steps of nearly equal size. Arabic maqam uses quarter tones too. A raga has rules for how to move, not only a set of notes.

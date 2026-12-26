@@ -1,0 +1,829 @@
+{
+ "topic": "constraints-and-tradeoffs",
+ "learner": "self",
+ "understand": {
+  "constraint": "a constraint is a limit that a solution has to keep: a law of nature, money and time, a rule, or the people who will use it",
+  "trade": "a tradeoff is giving up some of one good thing to get more of another",
+  "firm": "first drop what breaks a firm limit, then compare the rest; no strong point makes up for a broken limit",
+  "worse": "an option that is no better in anything and worse in something can go: nobody would choose it (it is “dominated”)",
+  "price": "say the price of a gain in numbers: 15 dollars more for each kilogram less",
+  "soft": "ask of each limit whether it is firm or only a habit; some can be moved, a law of nature cannot",
+  "who": "one person may get the gain and another bear the cost; safety limits are not for trading",
+  "ideas": "a limit can push people to a new idea, but it does not do so by itself"
+ },
+ "can": {
+  "from": {
+   "claim": "recognize",
+   "does": "tells where a limit comes from"
+  },
+  "weigh": {
+   "claim": "explain",
+   "does": "drops, compares and says the price of a choice, with numbers"
+  },
+  "rank": {
+   "claim": "transfer",
+   "does": "turns a daily choice into limits and tradeoffs"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "builds under a limit and reports what was given up"
+  }
+ },
+ "errors": {
+  "breaks-a-firm-limit": {
+   "looks": "chooses an option that breaks a limit because it is strong elsewhere",
+   "suggests": "a high value attracts the eye",
+   "next": "does it keep every limit?"
+  },
+  "wants-it-all": {
+   "looks": "looks for the option that is best at everything",
+   "suggests": "that would be nice",
+   "next": "what does it cost, and who pays?"
+  },
+  "cheapest-or-dearest": {
+   "looks": "goes by price alone",
+   "suggests": "price is one easy number",
+   "next": "what else do you need it to do?"
+  },
+  "slips-in-the-numbers": {
+   "looks": "compares the wrong numbers",
+   "suggests": "several columns stand side by side",
+   "next": "which number belongs to which option?"
+  },
+  "mixes-the-sources": {
+   "looks": "takes a rule for a law of nature, or a wish for a limit",
+   "suggests": "all of them say “must”",
+   "next": "who or what would stop you?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-does-the-limit-come-from",
+   "can": "from",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "from",
+    "groups": {
+     "n": "from nature",
+     "m": "from money and time",
+     "r": "from a rule or law",
+     "u": "from the people who use it"
+    },
+    "items": [
+     {
+      "t": "At minus 5 degrees the water in the pipe freezes.",
+      "g": "n",
+      "e": {
+       "m": "mixes-the-sources",
+       "r": "mixes-the-sources",
+       "u": "mixes-the-sources"
+      }
+     },
+     {
+      "t": "The rope snaps above 300 kilograms.",
+      "g": "n",
+      "e": {
+       "m": "mixes-the-sources",
+       "r": "mixes-the-sources",
+       "u": "mixes-the-sources"
+      }
+     },
+     {
+      "t": "Solar cells give nothing at midnight.",
+      "g": "n",
+      "e": {
+       "m": "mixes-the-sources",
+       "r": "mixes-the-sources",
+       "u": "mixes-the-sources"
+      }
+     },
+     {
+      "t": "This glue lets go when it gets wet.",
+      "g": "n",
+      "e": {
+       "m": "mixes-the-sources",
+       "r": "mixes-the-sources",
+       "u": "mixes-the-sources"
+      }
+     },
+     {
+      "t": "A radio signal needs over a second to the Moon.",
+      "g": "n",
+      "e": {
+       "m": "mixes-the-sources",
+       "r": "mixes-the-sources",
+       "u": "mixes-the-sources"
+      }
+     },
+     {
+      "t": "Sand slides when the heap gets too steep.",
+      "g": "n",
+      "e": {
+       "m": "mixes-the-sources",
+       "r": "mixes-the-sources",
+       "u": "mixes-the-sources"
+      }
+     },
+     {
+      "t": "In salt water, plain steel rusts.",
+      "g": "n",
+      "e": {
+       "m": "mixes-the-sources",
+       "r": "mixes-the-sources",
+       "u": "mixes-the-sources"
+      }
+     },
+     {
+      "t": "The battery can store no more than it holds now, however long you charge.",
+      "g": "n",
+      "e": {
+       "m": "mixes-the-sources",
+       "r": "mixes-the-sources",
+       "u": "mixes-the-sources"
+      }
+     },
+     {
+      "t": "The club has 200 dollars for the ramp.",
+      "g": "m",
+      "e": {
+       "n": "mixes-the-sources",
+       "r": "mixes-the-sources",
+       "u": "mixes-the-sources"
+      }
+     },
+     {
+      "t": "The stage has to stand by Friday at noon.",
+      "g": "m",
+      "e": {
+       "n": "mixes-the-sources",
+       "r": "mixes-the-sources",
+       "u": "mixes-the-sources"
+      }
+     },
+     {
+      "t": "Two people can work on it, and only in the evening.",
+      "g": "m",
+      "e": {
+       "n": "mixes-the-sources",
+       "r": "mixes-the-sources",
+       "u": "mixes-the-sources"
+      }
+     },
+     {
+      "t": "The dearer hinge would eat up half of what we have.",
+      "g": "m",
+      "e": {
+       "n": "mixes-the-sources",
+       "r": "mixes-the-sources",
+       "u": "mixes-the-sources"
+      }
+     },
+     {
+      "t": "There are three weeks left until the opening day.",
+      "g": "m",
+      "e": {
+       "n": "mixes-the-sources",
+       "r": "mixes-the-sources",
+       "u": "mixes-the-sources"
+      }
+     },
+     {
+      "t": "The workshop is ours for one afternoon.",
+      "g": "m",
+      "e": {
+       "n": "mixes-the-sources",
+       "r": "mixes-the-sources",
+       "u": "mixes-the-sources"
+      }
+     },
+     {
+      "t": "For the good paint the sum is 15 dollars short.",
+      "g": "m",
+      "e": {
+       "n": "mixes-the-sources",
+       "r": "mixes-the-sources",
+       "u": "mixes-the-sources"
+      }
+     },
+     {
+      "t": "The rented crane goes back at five.",
+      "g": "m",
+      "e": {
+       "n": "mixes-the-sources",
+       "r": "mixes-the-sources",
+       "u": "mixes-the-sources"
+      }
+     },
+     {
+      "t": "Doors on the way out must open outward here, says the building code.",
+      "g": "r",
+      "e": {
+       "n": "mixes-the-sources",
+       "m": "mixes-the-sources",
+       "u": "mixes-the-sources"
+      }
+     },
+     {
+      "t": "The town allows no fence above 6 feet.",
+      "g": "r",
+      "e": {
+       "n": "mixes-the-sources",
+       "m": "mixes-the-sources",
+       "u": "mixes-the-sources"
+      }
+     },
+     {
+      "t": "Toys for toddlers may have no small parts.",
+      "g": "r",
+      "e": {
+       "n": "mixes-the-sources",
+       "m": "mixes-the-sources",
+       "u": "mixes-the-sources"
+      }
+     },
+     {
+      "t": "Without a permit nobody may dig in this street.",
+      "g": "r",
+      "e": {
+       "n": "mixes-the-sources",
+       "m": "mixes-the-sources",
+       "u": "mixes-the-sources"
+      }
+     },
+     {
+      "t": "The judges take away every robot wider than 45 centimeters.",
+      "g": "r",
+      "e": {
+       "n": "mixes-the-sources",
+       "m": "mixes-the-sources",
+       "u": "mixes-the-sources"
+      }
+     },
+     {
+      "t": "After ten at night the machine may not run in this quarter.",
+      "g": "r",
+      "e": {
+       "n": "mixes-the-sources",
+       "m": "mixes-the-sources",
+       "u": "mixes-the-sources"
+      }
+     },
+     {
+      "t": "The label has to list what may cause allergies.",
+      "g": "r",
+      "e": {
+       "n": "mixes-the-sources",
+       "m": "mixes-the-sources",
+       "u": "mixes-the-sources"
+      }
+     },
+     {
+      "t": "The bridge has to carry four times the load that is expected; so the standard says.",
+      "g": "r",
+      "e": {
+       "n": "mixes-the-sources",
+       "m": "mixes-the-sources",
+       "u": "mixes-the-sources"
+      }
+     },
+     {
+      "t": "Kim has the use of one hand.",
+      "g": "u",
+      "e": {
+       "n": "mixes-the-sources",
+       "m": "mixes-the-sources",
+       "r": "mixes-the-sources"
+      }
+     },
+     {
+      "t": "The top shelf is out of reach for half the guests.",
+      "g": "u",
+      "e": {
+       "n": "mixes-the-sources",
+       "m": "mixes-the-sources",
+       "r": "mixes-the-sources"
+      }
+     },
+     {
+      "t": "Nurses wear gloves when they press the buttons.",
+      "g": "u",
+      "e": {
+       "n": "mixes-the-sources",
+       "m": "mixes-the-sources",
+       "r": "mixes-the-sources"
+      }
+     },
+     {
+      "t": "Riders with a stroller cannot fold it up first.",
+      "g": "u",
+      "e": {
+       "n": "mixes-the-sources",
+       "m": "mixes-the-sources",
+       "r": "mixes-the-sources"
+      }
+     },
+     {
+      "t": "Some of the players cannot tell red from green.",
+      "g": "u",
+      "e": {
+       "n": "mixes-the-sources",
+       "m": "mixes-the-sources",
+       "r": "mixes-the-sources"
+      }
+     },
+     {
+      "t": "In the dark, sleepy people have to find the switch.",
+      "g": "u",
+      "e": {
+       "n": "mixes-the-sources",
+       "m": "mixes-the-sources",
+       "r": "mixes-the-sources"
+      }
+     },
+     {
+      "t": "The hikers will not carry more than 3 kilograms each.",
+      "g": "u",
+      "e": {
+       "n": "mixes-the-sources",
+       "m": "mixes-the-sources",
+       "r": "mixes-the-sources"
+      }
+     },
+     {
+      "t": "Most visitors do not read the language of the signs.",
+      "g": "u",
+      "e": {
+       "n": "mixes-the-sources",
+       "m": "mixes-the-sources",
+       "r": "mixes-the-sources"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "drop-compare-and-price",
+   "can": "weigh",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "weigh",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Limits: at most 12 dollars, at most 1,000 grams, at least 7 liters.\n(dollars, grams, liters)\nA: 12, 900, 8\nB: 9, 1100, 10\nC: 15, 800, 6",
+      "a": "A",
+      "no": {
+       "B": "breaks-a-firm-limit",
+       "C": "breaks-a-firm-limit"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "(dollars, hours of light)\nA: 20, 5\nB: 25, 4",
+      "a": "B",
+      "no": {
+       "A": "slips-in-the-numbers",
+       "neither can be left out": "wants-it-all"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "(dollars, hours of light)\nA: 20, 5\nB: 25, 4\nC: 18, 7",
+      "a": "C beats both: cheaper and longer",
+      "no": {
+       "nothing: A is still the best buy": "slips-in-the-numbers",
+       "B wins, for it has the highest price": "cheapest-or-dearest"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Three benches (dollars, years it lasts, kilograms)\nA: 30, 6, 2\nB: 34, 6, 3\nC: 28, 4, 1\nFewer dollars, more years and fewer kilograms are better.",
+      "a": "B",
+      "no": {
+       "A": "slips-in-the-numbers",
+       "C": "cheapest-or-dearest"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Three tents (dollars, kilograms)\nA: 40, 3\nB: 55, 2\nC: 70, 1",
+      "a": "15 dollars",
+      "no": {
+       "55 dollars": "slips-in-the-numbers",
+       "70 dollars": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Three tents (dollars, kilograms)\nA: 40, 3\nB: 55, 2\nC: 70, 1",
+      "a": "someone who carries it for two weeks",
+      "no": {
+       "someone who drives up to the camp": "slips-in-the-numbers",
+       "everyone, for it has the best weight": "wants-it-all"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "(own weight in kilograms, load in kilograms)\nplank: 2, 90\nbeam: 5, 240\ntube: 3, 210",
+      "a": "the tube",
+      "no": {
+       "the beam": "slips-in-the-numbers",
+       "the plank": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "(own weight in kilograms, load in kilograms)\nplank: 2, 90\nbeam: 5, 240\ntube: 3, 210",
+      "a": "the beam",
+      "no": {
+       "the tube, for it is the best for its weight": "breaks-a-firm-limit",
+       "the plank, for it is the lightest": "breaks-a-firm-limit"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A thicker mattress is softer. It no longer fits through the attic door.",
+      "a": "softness against size",
+      "no": {
+       "softness against the price": "mixes-the-sources",
+       "the door against the attic": "mixes-the-sources"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A new shape makes the cart lighter and stronger and costs the same.",
+      "a": "no: nothing is given up, as far as we know",
+      "no": {
+       "yes: every change is a tradeoff by its nature": "wants-it-all",
+       "yes: lighter always means weaker": "wants-it-all"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A sign in a repair shop.",
+      "a": "that a small job can be all three",
+      "no": {
+       "that good work has to be slow": "wants-it-all",
+       "that nobody wants cheap work": "cheapest-or-dearest"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Limits for a new mailbox: keeps rain out; fits a large letter; is a gray box “like the old ones”; costs under 60 dollars.",
+      "a": "that it is a gray box",
+      "no": {
+       "that it keeps the rain out": "mixes-the-sources",
+       "that a large letter fits": "mixes-the-sources"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“It has to be done by Monday!”",
+      "a": "what happens if it is done on Tuesday",
+      "no": {
+       "whether Monday is a good day to work": "mixes-the-sources",
+       "how to be ready on Sunday": "breaks-a-firm-limit"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A cheaper crib. Ideas: thinner paint, no wheels, wider gaps between the bars than the standard allows.",
+      "a": "the gaps that the standard sets",
+      "no": {
+       "the wheels under the four legs": "breaks-a-firm-limit",
+       "the thickness of the paint": "breaks-a-firm-limit"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A shop takes thinner bags. It saves 200 dollars a year. More bags tear on the way home.",
+      "a": "the shop gains; the customers pay",
+      "no": {
+       "the customers gain; the shop pays": "slips-in-the-numbers",
+       "both gain the same": "wants-it-all"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“Our chair has no drawbacks at all.”",
+      "a": "They have not said, or not seen, what was given up.",
+      "no": {
+       "They should have said that it is cheap.": "cheapest-or-dearest",
+       "They have clearly found a chair without limits.": "wants-it-all"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A team had to build a bridge model with no glue. They found a way to fold the paper so that it locks.",
+      "a": "It pushed them to look elsewhere.",
+      "no": {
+       "It proved that glue is always bad.": "wants-it-all",
+       "It did the work in their place.": "wants-it-all"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Four teams get an hour, no money and no tools.",
+      "a": "Three teams hand in nothing.",
+      "no": {
+       "One team has a new idea.": "wants-it-all",
+       "All teams use the full hour.": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "They fell in love with the glass roof, bought it, and then learned that the wall carries only half its weight.",
+      "a": "looked at the limit last",
+      "no": {
+       "asked too many people": "mixes-the-sources",
+       "bought the cheapest one": "cheapest-or-dearest"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A kite can be light and tear in strong wind, or heavy and need strong wind. She builds it light, for beginners in a park.",
+      "a": "what matters most for these users",
+      "no": {
+       "that light kites are the better ones": "wants-it-all",
+       "that wind should not matter": "mixes-the-sources"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Limit: 50 dollars. Wood 28, screws 7, better paint 21.",
+      "a": "6 dollars",
+      "no": {
+       "1 dollar": "slips-in-the-numbers",
+       "nothing: they stay within it": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Limits: at most 24 kilograms in all, at most 40 dollars. One shelf weighs 5 kilograms and costs 9 dollars.",
+      "a": "4",
+      "no": {
+       "5": "slips-in-the-numbers",
+       "8": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You bake for a fair. Flour is there for 60 rolls, tins for 45, time for 80.",
+      "a": "the tins",
+      "no": {
+       "the flour": "slips-in-the-numbers",
+       "the time": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You bake for a fair. Flour is there for 60 rolls, tins for 45, time for 80.",
+      "a": "borrow another tin",
+      "no": {
+       "buy more flour": "slips-in-the-numbers",
+       "start an hour earlier": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Boots A: 30 dollars, last 1 winter. Boots B: 75 dollars, last 3 winters.",
+      "a": "A costs more over three winters",
+      "no": {
+       "A costs less over three winters": "slips-in-the-numbers",
+       "both cost the same over time": "slips-in-the-numbers"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Boots A: 30 dollars, last 1 winter. Boots B: 75 dollars, last 3 winters.",
+      "a": "if your feet will soon outgrow them",
+      "no": {
+       "if you like to have the best": "cheapest-or-dearest",
+       "never: B is the better buy": "cheapest-or-dearest"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "You chose the lighter door and gave up some quiet.",
+      "a": "what you gave up, and why",
+      "no": {
+       "only that the door is light": "wants-it-all",
+       "the names of all the doors": "mixes-the-sources"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The brief said “at most 2 kilograms”. Now a rider with weak hands joins: 1 kilogram is the most she can lift.",
+      "a": "a tighter limit from a user",
+      "no": {
+       "a wish that costs too much": "mixes-the-sources",
+       "a new law of nature": "mixes-the-sources"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "No idea keeps all five limits.",
+      "a": "find out which limit can be moved",
+      "no": {
+       "take the idea that breaks only two": "breaks-a-firm-limit",
+       "hide the limits from the client": "breaks-a-firm-limit"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Notes from a course.",
+      "a": "“The dearest part is the most reliable one.”",
+      "no": {
+       "“A simple part has fewer things that can break.”": "cheapest-or-dearest",
+       "“A price is one limit among several.”": "mixes-the-sources"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-ways-to-get-it-done",
+   "can": "rank",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a present for somebody in hospital",
+      "f": "under 10 dollars, no flowers, by tomorrow"
+     },
+     {
+      "x": "an evening for five friends indoors",
+      "f": "no money, one of them uses a wheelchair, over by nine"
+     },
+     {
+      "x": "getting 40 books to the other end of town",
+      "f": "no car, at most three trips, they must stay dry"
+     },
+     {
+      "x": "a shelter from the sun for a small sandbox",
+      "f": "under 25 dollars, no digging, can be taken down by one person"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "decision: {x}\nfirm limits: {f}",
+   "ask": "write three quite different ways to do it | cross out each way that breaks a firm limit; if all are gone, find one more | make a table for the rest: time, money, effort, what it is like for the others | is one of them worse in everything? cross it out | write for your choice: I get more ..., I give up ... | write who else pays or gains | change one limit: twice the time, or no money at all; does your choice change?",
+   "watch": [
+    {
+     "see": "all three ways are nearly the same",
+     "means": "the first idea pulls the others along",
+     "next": "One way without buying, one without carrying, one with help."
+    },
+    {
+     "see": "you wrote “no drawbacks”",
+     "means": "one is usually hiding",
+     "next": "Ask it about time, money, noise and repair."
+    },
+    {
+     "see": "the changed limit changes your choice",
+     "means": "that shows which limit was the tight one",
+     "next": "Write it down: this one decides."
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "tower-with-two-masters",
+   "can": "build",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "six sheets of used paper",
+      "r": "folding and rolling only, no glue"
+     },
+     {
+      "m": "six sheets of used paper and an arm’s length of tape",
+      "r": "nothing may touch the wall"
+     },
+     {
+      "m": "one old newspaper",
+      "r": "only one hand of yours may build at any time"
+     }
+    ]
+   },
+   "materials": "used paper, ruler, some coins, a table",
+   "setup": "material: {m}\nrule: {r}",
+   "ask": "write down which two good things may clash: height, strength, amount of paper, time | set a limit of 15 minutes | build one tower for height; measure it | build one that holds more; put coins on top, one by one, until it gives way, and count | build a third that is a fair middle | make a table with the three towers: height, coins, paper used | write one sentence: from tower 1 to tower 2 I gave up ... and got ...",
+   "watch": [
+    {
+     "see": "the tallest one also held the most",
+     "means": "then you found a better idea, or the others were not at their limit",
+     "next": "Try to make the second one stronger still."
+    },
+    {
+     "see": "the tower falls before you measure",
+     "means": "that is a result as well",
+     "next": "Write height 0 and what gave way."
+    },
+    {
+     "see": "you broke your rule",
+     "means": "it happens when time runs out",
+     "next": "Which rule? Was it a firm one?"
+    }
+   ],
+   "safety": "Build on a table or on the floor, no higher than you can reach while standing on the ground. Coins stay away from small children: they could swallow them."
+  }
+ ],
+ "left_out": {
+  "points and weights for comparing ideas": "formal-engineering-design-cycle",
+  "the steps of a project": "design-process-and-iteration"
+ },
+ "sources": [
+  "plain reasoning"
+ ],
+ "lines": {
+  "from": "Where does this limit come from?",
+  "from.n": "No law and no money can change it. The thing itself or its surroundings set it.",
+  "from.m": "With a larger purse or a later date, it could be otherwise.",
+  "from.r": "People have set it down, and somebody checks it.",
+  "from.u": "It follows from what users can do, reach, see or carry.",
+  "weigh.i1": "Which backpack keeps all the limits?",
+  "weigh.i1.why": "B is too heavy with 1,100 grams. C costs 15 dollars and holds only 6 liters.",
+  "weigh.i2": "Which lamp would nobody have a reason to buy, if only these numbers count?",
+  "weigh.i2.why": "B costs more and shines for less time than A.",
+  "weigh.i3": "Lamp C is new. What changes?",
+  "weigh.i3.why": "If only these two numbers count, there is nothing to trade: C is better in both.",
+  "weigh.i4": "Which one can be left out at once?",
+  "weigh.i4.why": "B costs more than A, lasts no longer and weighs more. C is cheaper and lighter than A but lasts for less time, so it stays in.",
+  "weigh.i5": "What does each kilogram less cost, from A to B?",
+  "weigh.i5.why": "55 − 40 = 15 dollars more, for 3 − 2 = 1 kilogram less.",
+  "weigh.i6": "Who would rather take tent C?",
+  "weigh.i6.why": "C costs 30 dollars more than A and is 2 kilograms lighter. That pays only if weight matters.",
+  "weigh.i7": "Which one carries most for its own weight?",
+  "weigh.i7.why": "90 ÷ 2 = 45, 240 ÷ 5 = 48, 210 ÷ 3 = 70. The tube carries 70 times its own weight.",
+  "weigh.i8": "Which one do you take if the load is 230 kilograms?",
+  "weigh.i8.why": "The load is a firm limit. Only the beam, with 240, keeps it.",
+  "weigh.i9": "What is the tradeoff here?",
+  "weigh.i9.why": "More of the one means that the other gets worse.",
+  "weigh.i10": "Is that a tradeoff?",
+  "weigh.i10.why": "Sometimes a better idea wins on all points you looked at. Then look for one that you have not measured.",
+  "weigh.i11": "What does “fast, cheap, good: pick two” leave out?",
+  "weigh.i11.why": "It is a joke with a true core. Whether they clash depends on the job.",
+  "weigh.i12": "Which limit is only a habit?",
+  "weigh.i12.why": "Nothing goes wrong if it is round and yellow. Ask whose wish it is before you treat it as firm.",
+  "weigh.i13": "What would you ask first?",
+  "weigh.i13.why": "Some dates are firm, such as a wedding. Others are a wish.",
+  "weigh.i14": "Which of these may not be traded away?",
+  "weigh.i14.why": "A baby could get stuck in a wider gap. A safety limit is not a price to bargain over.",
+  "weigh.i15": "Who gains, and who pays?",
+  "weigh.i15.why": "Ask about each choice: who has the good side, who the bad one?",
+  "weigh.i16": "What is wrong with this praise?",
+  "weigh.i16.why": "Ask about weight, price, repair, material. One of them will have cost something.",
+  "weigh.i17": "What did the limit do?",
+  "weigh.i17.why": "Without glue the easy way was closed. The idea still had to be found.",
+  "weigh.i18": "Which story speaks against “limits always make you creative”?",
+  "weigh.i18.why": "A tight limit can also simply stop people.",
+  "weigh.i19": "What did they do in the wrong order?",
+  "weigh.i19.why": "Check the firm limits before you compare beauty.",
+  "weigh.i20": "What has the engineer decided?",
+  "weigh.i20.why": "For a storm on the coast the same person might choose the other way.",
+  "weigh.i21": "How much must be saved elsewhere?",
+  "weigh.i21.why": "28 + 7 + 21 = 56, and 56 − 50 = 6.",
+  "weigh.i22": "What is the largest number of shelves?",
+  "weigh.i22.why": "By weight 24 ÷ 5 allows 4, by money 40 ÷ 9 allows 4 as well. A fifth would break both.",
+  "weigh.i23": "Which limit stops you first?",
+  "weigh.i23.why": "At 45 rolls the tins are full. More flour would not help before you have more tins.",
+  "weigh.i24": "What helps to get more rolls?",
+  "weigh.i24.why": "Loosen the limit that binds. After that, flour is the next one.",
+  "weigh.i25": "What does the cheaper choice really cost?",
+  "weigh.i25.why": "Three pairs of A are 90 dollars. But you must have the 75 dollars at once: that is a limit too.",
+  "weigh.i26": "When is A still a sensible choice?",
+  "weigh.i26.why": "What is best depends on what you need, not only on the sum.",
+  "weigh.i27": "What belongs in the report?",
+  "weigh.i27.why": "Whoever reads it later can see that it was a choice, and may choose anew if things change.",
+  "weigh.i28": "What is new for the team?",
+  "weigh.i28.why": "People who will use it set limits too. It is better to know that before the building starts.",
+  "weigh.i29": "What is the best next step?",
+  "weigh.i29.why": "A date or a sum may be moved with the client’s consent. A law of nature or a safety rule may not.",
+  "weigh.i30": "Which statement is too strong?",
+  "weigh.i30.why": "A cheap plain hinge may outlive a dear one with a motor. Look at the tests, not the price."
+ }
+}

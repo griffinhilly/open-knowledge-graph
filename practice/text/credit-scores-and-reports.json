@@ -1,0 +1,266 @@
+{
+ "title": "Credit reports and scores",
+ "intro": "You are learning what a credit report holds and how a score is worked out from it. You also learn what the number cannot know.",
+ "errors": {
+  "whichofthefive-as-p": {
+   "means": "You may have thought of any money matter.",
+   "next": "Was something paid on the due date, or not?"
+  },
+  "whichofthefive-as-o": {
+   "means": "You may have mixed up how much with how punctual.",
+   "next": "Is it a question of how much?"
+  },
+  "whichofthefive-as-l": {
+   "means": "You may have thought of the date of a payment.",
+   "next": "Is it about age in years?"
+  },
+  "whichofthefive-as-c": {
+   "means": "You may have taken something recent for new credit.",
+   "next": "Was credit asked for just now?"
+  },
+  "one-card-only": {
+   "means": "You may have looked at one card only.",
+   "next": "Add all balances and all limits first."
+  },
+  "free-share": {
+   "means": "You may have given the part that is not used.",
+   "next": "Which part is owed?"
+  },
+  "gives-the-mark": {
+   "means": "You may have given the amount that may stay.",
+   "next": "Take that amount away from what is owed."
+  },
+  "share-of-the-debt": {
+   "means": "You may have taken the percent of the debt, not of the limit.",
+   "next": "Take the percent of the limit."
+  },
+  "takes-one-rate": {
+   "means": "You may have worked out one loan only.",
+   "next": "Work out the other rate too, and compare."
+  },
+  "gives-the-points": {
+   "means": "You may have given percents instead of dollars.",
+   "next": "Percent of what sum?"
+  },
+  "averages-the-shares": {
+   "means": "You may have taken the middle of the two percents.",
+   "next": "Share all balances by all limits."
+  },
+  "gives-the-free-limit": {
+   "means": "You may have given what is left of the limit.",
+   "next": "How much has to go?"
+  },
+  "adds-both": {
+   "means": "You may have added the two costs.",
+   "next": "How far apart are the two costs?"
+  },
+  "pays-it-all": {
+   "means": "You may have paid the card down to zero.",
+   "next": "How much may stay at this mark?"
+  },
+  "adds-the-shares": {
+   "means": "You may have added the percents of the cards.",
+   "next": "Share all balances by all limits."
+  },
+  "score-knows-all": {
+   "means": "You may think that the score knows pay, job or character.",
+   "next": "Which of the five parts would hold it?"
+  },
+  "report-is-score": {
+   "means": "You may take the report for the score.",
+   "next": "One is a record, one is a number."
+  },
+  "one-true-score": {
+   "means": "You may think that there is one true score.",
+   "next": "Who worked it out, from which report, and when?"
+  },
+  "promise": {
+   "means": "You may read a promise into the number.",
+   "next": "Does the lender decide by this number alone?"
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again. What follows from it?"
+  }
+ },
+ "tasks": {
+  "which-of-the-five": {
+   "title": "Which part is it?",
+   "about": "This checks that you can put a fact under the right part of one score."
+  },
+  "what-the-number-costs": {
+   "title": "Shares and costs",
+   "about": "This checks that you can work out the used share, a payment or the cost of a rate."
+  },
+  "what-can-the-number-tell": {
+   "title": "What can the number tell?",
+   "about": "This checks that you can say what a score does and does not show."
+  },
+  "explain-the-number": {
+   "title": "Explain the number",
+   "materials": "Paper and pencil.",
+   "setup": "An invented adult says:\n{p}",
+   "say": "1. Draw two boxes, “record” and “number”, and join them with an arrow.\n2. Beside the record, write five events of an invented life.\n3. Under the number, write which part each event belongs to.\n4. Answer what the adult said in at most five sentences.\n5. Mark one thing that the number cannot know.\n6. The next question comes:\n{e}\n7. Answer it in two sentences.",
+   "watch": [
+    {
+     "see": "If your arrow goes from the number to the record:",
+     "means": "The number is made from the record.",
+     "next": "Turn it around."
+    },
+    {
+     "see": "If pay or savings stand in the record:",
+     "means": "They are not in it.",
+     "next": "Put them outside both boxes."
+    },
+    {
+     "see": "If you promised a yes or a certain rate:",
+     "means": "Each lender decides alone.",
+     "next": "Write “may” and say what else they look at."
+    },
+    {
+     "see": "If your answer sounds like a grade for a person:",
+     "means": "A score is a guess about paying back.",
+     "next": "Say what the number does not know."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home.",
+   "values": {
+    "“I earn a lot, so my score must be high.”": "“I earn a lot, so my score must be high.”",
+    "“Then what does count?”": "“Then what does count?”",
+    "“They told me 690 here and 715 there. Who is lying?”": "“They told me 690 here and 715 there. Who is lying?”",
+    "“Which one will the bank use?”": "“Which one will the bank use?”",
+    "“My score is low, I am ashamed.”": "“My score is low, I am ashamed.”",
+    "“There is a late payment in it that is not mine. What now?”": "“There is a late payment in it that is not mine. What now?”",
+    "“I never owed anybody a cent. Why do I have no score?”": "“I never owed anybody a cent. Why do I have no score?”",
+    "“Should I borrow just for that?”": "“Should I borrow just for that?”"
+   }
+  }
+ },
+ "lines": {
+  "whichofthefive": "One maker of scores, FICO, names five parts. Under which would this fall? Tap one. Then tap the check mark.",
+  "whichofthefive.p": "It is about paying on time or late.",
+  "whichofthefive.o": "It is about how much is owed, or how full the limits are.",
+  "whichofthefive.l": "It is about how old the accounts are.",
+  "whichofthefive.c": "It is about requests and accounts of the last months.",
+  "whatthenumberc.i1": "What share of all limits is in use? Tap one. Then tap the check mark.",
+  "whatthenumberc.i1.why": "800 plus 1,100 is 1,900.\n2,000 plus 3,000 is 5,000.\n1,900 is 38% of 5,000.",
+  "whatthenumberc.i2": "How much has to be paid back? Tap one. Then tap the check mark.",
+  "whatthenumberc.i2.why": "10% of 2,700 is 270.\n870 less 270 is 600.",
+  "whatthenumberc.i3": "How much more does the higher rate cost in that year? Tap one. Then tap the check mark.",
+  "whatthenumberc.i3.why": "5% of 2,000 is 100.\n11% of 2,000 is 220.\n220 less 100 is 120.",
+  "whatthenumberc.i4": "How many percent of both limits together are used? Tap one. Then tap the check mark.",
+  "whatthenumberc.i4.why": "50 plus 800 is 850.\n500 plus 2,000 is 2,500.\n850 is 34% of 2,500.",
+  "whatthenumberc.i5": "By how much must the balance fall? Tap one. Then tap the check mark.",
+  "whatthenumberc.i5.why": "20% of 2,500 is 500.\n2,050 less 500 is 1,550.",
+  "whatthenumberc.i6": "What does the difference cost in the first year? Tap one. Then tap the check mark.",
+  "whatthenumberc.i6.why": "7% of 12,500 is 875.\n13% of 12,500 is 1,625.\n1,625 less 875 is 750.",
+  "whatthenumberc.i7": "How full are the two cards together? Tap one. Then tap the check mark.",
+  "whatthenumberc.i7.why": "400 plus 1,400 is 1,800.\n500 plus 1,500 is 2,000.\n1,800 is 90% of 2,000.",
+  "whatthenumberc.i8": "What payment brings it down to 10% of the limit? Tap one. Then tap the check mark.",
+  "whatthenumberc.i8.why": "10% of 3,200 is 320.\n2,320 less 320 is 2,000.",
+  "whatthenumberc.i9": "How many dollars lie between the two? Tap one. Then tap the check mark.",
+  "whatthenumberc.i9.why": "7% of 6,500 is 455.\n14% of 6,500 is 910.\n910 less 455 is 455.",
+  "whatthenumberc.i10": "What share of all limits is in use? Tap one. Then tap the check mark.",
+  "whatthenumberc.i10.why": "850 plus 150 is 1,000.\n1,000 plus 1,000 is 2,000.\n1,000 is 50% of 2,000.",
+  "whatthenumberc.i11": "How much has to be paid back? Tap one. Then tap the check mark.",
+  "whatthenumberc.i11.why": "20% of 2,300 is 460.\n1,560 less 460 is 1,100.",
+  "whatthenumberc.i12": "How much more does the higher rate cost in that year? Tap one. Then tap the check mark.",
+  "whatthenumberc.i12.why": "5% of 2,500 is 125.\n8% of 2,500 is 200.\n200 less 125 is 75.",
+  "whatthenumberc.i13": "How many percent of both limits together are used? Tap one. Then tap the check mark.",
+  "whatthenumberc.i13.why": "50 plus 1,550 is 1,600.\n500 plus 2,000 is 2,500.\n1,600 is 64% of 2,500.",
+  "whatthenumberc.i14": "By how much must the balance fall? Tap one. Then tap the check mark.",
+  "whatthenumberc.i14.why": "30% of 2,200 is 660.\n1,660 less 660 is 1,000.",
+  "whatthenumberc.i15": "What does the difference cost in the first year? Tap one. Then tap the check mark.",
+  "whatthenumberc.i15.why": "5% of 13,000 is 650.\n12% of 13,000 is 1,560.\n1,560 less 650 is 910.",
+  "whatthenumberc.i16": "How full are the two cards together? Tap one. Then tap the check mark.",
+  "whatthenumberc.i16.why": "200 plus 400 is 600.\n1,000 plus 1,000 is 2,000.\n600 is 30% of 2,000.",
+  "whatthenumberc.i17": "What payment brings it down to 10% of the limit? Tap one. Then tap the check mark.",
+  "whatthenumberc.i17.why": "10% of 2,800 is 280.\n2,730 less 280 is 2,450.",
+  "whatthenumberc.i18": "How many dollars lie between the two? Tap one. Then tap the check mark.",
+  "whatthenumberc.i18.why": "5% of 6,500 is 325.\n12% of 6,500 is 780.\n780 less 325 is 455.",
+  "whatthenumberc.i19": "What share of all limits is in use? Tap one. Then tap the check mark.",
+  "whatthenumberc.i19.why": "800 plus 3,800 is 4,600.\n1,000 plus 4,000 is 5,000.\n4,600 is 92% of 5,000.",
+  "whatthenumberc.i20": "How much has to be paid back? Tap one. Then tap the check mark.",
+  "whatthenumberc.i20.why": "30% of 1,500 is 450.\n1,000 less 450 is 550.",
+  "whatthenumberc.i21": "How much more does the higher rate cost in that year? Tap one. Then tap the check mark.",
+  "whatthenumberc.i21.why": "6% of 2,500 is 150.\n13% of 2,500 is 325.\n325 less 150 is 175.",
+  "whatthenumberc.i22": "How many percent of both limits together are used? Tap one. Then tap the check mark.",
+  "whatthenumberc.i22.why": "750 plus 300 is 1,050.\n1,000 plus 4,000 is 5,000.\n1,050 is 21% of 5,000.",
+  "whatthenumberc.i23": "By how much must the balance fall? Tap one. Then tap the check mark.",
+  "whatthenumberc.i23.why": "20% of 1,400 is 280.\n1,330 less 280 is 1,050.",
+  "whatthenumberc.i24": "What does the difference cost in the first year? Tap one. Then tap the check mark.",
+  "whatthenumberc.i24.why": "4% of 3,500 is 140.\n10% of 3,500 is 350.\n350 less 140 is 210.",
+  "whatthenumberc.i25": "How full are the two cards together? Tap one. Then tap the check mark.",
+  "whatthenumberc.i25.why": "150 plus 2,250 is 2,400.\n1,000 plus 3,000 is 4,000.\n2,400 is 60% of 4,000.",
+  "whatthenumberc.i26": "What payment brings it down to 30% of the limit? Tap one. Then tap the check mark.",
+  "whatthenumberc.i26.why": "30% of 2,700 is 810.\n2,610 less 810 is 1,800.",
+  "whatthenumberc.i27": "How many dollars lie between the two? Tap one. Then tap the check mark.",
+  "whatthenumberc.i27.why": "6% of 11,000 is 660.\n8% of 11,000 is 880.\n880 less 660 is 220.",
+  "whatthenumberc.i28": "What share of all limits is in use? Tap one. Then tap the check mark.",
+  "whatthenumberc.i28.why": "600 plus 900 is 1,500.\n1,500 plus 1,000 is 2,500.\n1,500 is 60% of 2,500.",
+  "whatthenumberc.i29": "How much has to be paid back? Tap one. Then tap the check mark.",
+  "whatthenumberc.i29.why": "20% of 1,400 is 280.\n1,030 less 280 is 750.",
+  "whatthenumberc.i30": "How much more does the higher rate cost in that year? Tap one. Then tap the check mark.",
+  "whatthenumberc.i30.why": "4% of 3,500 is 140.\n10% of 3,500 is 350.\n350 less 140 is 210.",
+  "whatthenumberc.i31": "How many percent of both limits together are used? Tap one. Then tap the check mark.",
+  "whatthenumberc.i31.why": "700 plus 600 is 1,300.\n1,000 plus 1,000 is 2,000.\n1,300 is 65% of 2,000.",
+  "whatthenumberc.i32": "By how much must the balance fall? Tap one. Then tap the check mark.",
+  "whatthenumberc.i32.why": "10% of 1,000 is 100.\n750 less 100 is 650.",
+  "whatthenumberc.i33": "What does the difference cost in the first year? Tap one. Then tap the check mark.",
+  "whatthenumberc.i33.why": "5% of 14,000 is 700.\n7% of 14,000 is 980.\n980 less 700 is 280.",
+  "whatthenumberc.i34": "How full are the two cards together? Tap one. Then tap the check mark.",
+  "whatthenumberc.i34.why": "250 plus 1,650 is 1,900.\n500 plus 2,000 is 2,500.\n1,900 is 76% of 2,500.",
+  "whatthenumberc.i35": "What payment brings it down to 20% of the limit? Tap one. Then tap the check mark.",
+  "whatthenumberc.i35.why": "20% of 1,500 is 300.\n900 less 300 is 600.",
+  "whatthenumberc.i36": "How many dollars lie between the two? Tap one. Then tap the check mark.",
+  "whatthenumberc.i36.why": "7% of 7,500 is 525.\n11% of 7,500 is 825.\n825 less 525 is 300.",
+  "whatcanthenumb.i1": "What did he mix up? Tap one. Then tap the check mark.",
+  "whatcanthenumb.i1.why": "The score is worked out from the report and seldom stands in it.",
+  "whatcanthenumb.i2": "What is the likely reason? Tap one. Then tap the check mark.",
+  "whatcanthenumb.i2.why": "There are many scores, not one.",
+  "whatcanthenumb.i3": "What does the raise itself do to his score? Tap one. Then tap the check mark.",
+  "whatcanthenumb.i3.why": "Pay is not in the report.",
+  "whatcanthenumb.i4": "What do both have in common? Tap one. Then tap the check mark.",
+  "whatcanthenumb.i4.why": "The score judges paying back, not wealth.",
+  "whatcanthenumb.i5": "How can that be? Tap one. Then tap the check mark.",
+  "whatcanthenumb.i5.why": "The number is one part of the decision.",
+  "whatcanthenumb.i6": "What is wrong? Tap one. Then tap the check mark.",
+  "whatcanthenumb.i6.why": "Each lender draws its own lines.",
+  "whatcanthenumb.i7": "Why might that be? Tap one. Then tap the check mark.",
+  "whatcanthenumb.i7.why": "The score is a guess about paying back.",
+  "whatcanthenumb.i8": "What does it mean? Tap one. Then tap the check mark.",
+  "whatcanthenumb.i8.why": "Without accounts there is nothing to count.",
+  "whatcanthenumb.i9": "What does the difference of 3% mean on 10,000 dollars for a year? Tap one. Then tap the check mark.",
+  "whatcanthenumb.i9.why": "3% of 10,000 is 300.",
+  "whatcanthenumb.i10": "Why so fast? Tap one. Then tap the check mark.",
+  "whatcanthenumb.i10.why": "The used share looks at today. Late payments look back for years.",
+  "whatcanthenumb.i11": "What does it do to the score? Tap one. Then tap the check mark.",
+  "whatcanthenumb.i11.why": "The number is only as right as the record behind it.",
+  "whatcanthenumb.i12": "What is missing here? Tap one. Then tap the check mark.",
+  "whatcanthenumb.i12.why": "The score sees a late payment and never the reason.",
+  "whatcanthenumb.i13": "Why can the share still look high? Tap one. Then tap the check mark.",
+  "whatcanthenumb.i13.why": "The bank often reports the balance on the day of the bill.",
+  "whatcanthenumb.i14": "What was the share, and what is it now? Tap one. Then tap the check mark.",
+  "whatcanthenumb.i14.why": "1,000 of 5,000 is one fifth.\n1,000 of 2,000 is one half.",
+  "whatcanthenumb.i15": "Must they be equal? Tap one. Then tap the check mark.",
+  "whatcanthenumb.i15.why": "Makers weigh the same record in different ways.",
+  "whatcanthenumb.i16": "What do the five add up to? Tap one. Then tap the check mark.",
+  "whatcanthenumb.i16.why": "35 plus 30 is 65.\n65 plus 15 is 80.\n80 plus 20 is 100.",
+  "whatcanthenumb.i17": "Which word is too strong? Tap one. Then tap the check mark.",
+  "whatcanthenumb.i17.why": "Rates also depend on the loan, the time and the lender.",
+  "whatcanthenumb.i18": "What can he learn? Tap one. Then tap the check mark.",
+  "whatcanthenumb.i18.why": "Pay and habits at home are not in it.",
+  "whatcanthenumb.i19": "Which part moved first? Tap one. Then tap the check mark.",
+  "whatcanthenumb.i19.why": "Requests count as new credit.",
+  "whatcanthenumb.i20": "What follows for the scores? Tap one. Then tap the check mark.",
+  "whatcanthenumb.i20.why": "Each score is worked out from one record.",
+  "whatcanthenumb.i21": "What is wrong with this sum? Tap one. Then tap the check mark.",
+  "whatcanthenumb.i21.why": "It is no test with points. It ranks how likely paying back is.",
+  "whatcanthenumb.i22": "Why? Tap one. Then tap the check mark.",
+  "whatcanthenumb.i22.why": "Nobody can hurry the age of an account.",
+  "whatcanthenumb.i23": "What is a careful step? Tap one. Then tap the check mark.",
+  "whatcanthenumb.i23.why": "A free score needs no card number. Often a paid plan hides behind it.",
+  "whatcanthenumb.i24": "What is sensible? Tap one. Then tap the check mark.",
+  "whatcanthenumb.i24.why": "Small moves are normal, since balances change."
+ }
+}

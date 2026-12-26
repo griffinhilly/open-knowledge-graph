@@ -90,7 +90,7 @@
   }
  },
  "lines": {
-  "reason": "Why does somebody go down to the land of the dead here?",
+  "reason": "Why does somebody go down to the land of the dead here? Tap one. Then tap the check mark.",
   "reason.l": "An answer is wanted.",
   "reason.b": "A person who has died is to return.",
   "reason.t": "Somebody has ordered it, or a thing is needed.",
@@ -124,7 +124,7 @@
   "reason.w28": "A stone, because of a bet.",
   "reason.w29": "They are after the bell.",
   "reason.w30": "A thing on a list of errands.",
-  "partof": "Which part of the journey does this scene show?",
+  "partof": "Which part of the journey does this scene show? Tap one. Then tap the check mark.",
   "partof.g": "Somebody shows or knows the way.",
   "partof.w": "Somebody or something bars the way.",
   "partof.p": "Something must be given.",

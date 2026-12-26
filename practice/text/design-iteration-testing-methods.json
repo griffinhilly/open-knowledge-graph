@@ -1,0 +1,159 @@
+{
+ "title": "Testing a design",
+ "intro": "You are learning how to find out whether a design works for people. You choose a method, watch fairly and say what the result allows.",
+ "errors": {
+  "wrong-tool-for-the-question": {
+   "means": "You may be choosing a method that cannot answer the question.",
+   "next": "Ask: do you need to know how many, or why?"
+  },
+  "believes-what-is-said": {
+   "means": "You may be trusting opinions more than behavior.",
+   "next": "Ask: what did they do?"
+  },
+  "helps-or-leads": {
+   "means": "You may be giving the tester the answer.",
+   "next": "Ask: what would they do if you were not there?"
+  },
+  "overreads-the-numbers": {
+   "means": "You may be taking a small or unfair difference for proof.",
+   "next": "Ask: how many people, and was all else the same?"
+  },
+  "forgets-the-tester": {
+   "means": "You may be testing people without a yes, or as if they were the fault.",
+   "next": "Ask: do they know what it is for, and may they stop?"
+  },
+  "mixes-up-the-methods": {
+   "means": "You may be mixing up the four methods.",
+   "next": "Ask: who found it: people who know design, a list, a user at a task or a count?"
+  }
+ },
+ "tasks": {
+  "which-method-brought-this": {
+   "title": "Which method found it?",
+   "about": "This checks that you can tell which method brought a finding."
+  },
+  "plan-it-fairly": {
+   "title": "Plan it fairly",
+   "about": "This checks that you can plan a fair test and say what its result allows."
+  },
+  "paper-app-two-rounds": {
+   "title": "A paper app, two rounds",
+   "materials": "paper, pencil",
+   "setup": "App on paper: {x}\nTask for the tester: {t}",
+   "say": "Draw three screens on three sheets, with only the words that would stand there. Ask somebody you know to help. Say that you are testing the paper and that they may stop at any time. Your notes have no name. Give the task and say nothing more. Change the sheet when they press with a finger. Write where they stop, go back or ask. Change the worst thing and test with another person. Alone: do the task tomorrow, reading only what is written, and note each guess.",
+   "watch": [
+    {
+     "see": "If you want to help the tester.",
+     "means": "Holding back is the hardest part.",
+     "next": "Put your hand on your mouth and count to ten."
+    },
+    {
+     "see": "If the tester says it is all fine.",
+     "means": "People are kind.",
+     "next": "Look at what their finger did."
+    },
+    {
+     "see": "If nobody gets stuck.",
+     "means": "The task may have given the way away.",
+     "next": "Check for a task word on a button, and ask in other words."
+    },
+    {
+     "see": "If a new problem shows after your change.",
+     "means": "This happens in every project.",
+     "next": "Plan a third round for it."
+    }
+   ],
+   "safety": "Test only with people you know and who agree. No photos, no film, no names in the notes, nothing posted online."
+  },
+  "from-notes-to-one-change": {
+   "title": "From notes to one change",
+   "materials": "pencil and paper",
+   "setup": "Notes from a test of {x}:\n{n}",
+   "say": "Underline what the people did. Put brackets around what they said or what somebody thought of them. Which trouble did more than one person have? Write it as a finding: where, what happened, and how many of how many. Write one change that could help, and the question for the next test. Then write one sentence that would go too far with so few people, and cross it out.",
+   "watch": [
+    {
+     "see": "If you underlined “A clever one”.",
+     "means": "That is a thought about a person.",
+     "next": "Write down what T4 did."
+    },
+    {
+     "see": "If your finding has no numbers.",
+     "means": "Numbers are easy to forget.",
+     "next": "Say how many of the four."
+    },
+    {
+     "see": "If you wrote three changes.",
+     "means": "You would not know which one helped.",
+     "next": "Keep the one that helps most people."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "method": "Which method brought this finding? Tap one. Then tap the check mark.",
+  "method.c": "Trained people judge the idea in talk, before anybody uses it.",
+  "method.h": "Somebody went through the design rule by rule.",
+  "method.u": "Real users tried it, one at a time, and someone saw what they did.",
+  "method.n": "It is a number from many people who used the finished thing.",
+  "plan.i1": "Which method answers this? Tap one. Then tap the check mark.",
+  "plan.i1.why": "Counting tells how many stop. Watching shows what they stumble over.",
+  "plan.i2": "Which method answers this? Tap one. Then tap the check mark.",
+  "plan.i2.why": "The question is “how many”, both versions are ready, and there are enough visitors.",
+  "plan.i3": "Which method fits today? Tap one. Then tap the check mark.",
+  "plan.i3.why": "A rough piece can answer a question about the idea. There is nothing to count yet.",
+  "plan.i4": "What must happen first? Tap one. Then tap the check mark.",
+  "plan.i4.why": "People decide before, and they may stop at any time.",
+  "plan.i5": "What do you do? Tap one. Then tap the check mark.",
+  "plan.i5.why": "Taking part is free. The test is there for the design, not the other way around.",
+  "plan.i6": "What do you say? Tap one. Then tap the check mark.",
+  "plan.i6.why": "A place where someone gets stuck is what you came to find.",
+  "plan.i7": "Which task can be used? Tap one. Then tap the check mark.",
+  "plan.i7.why": "It gives an aim and does not name the button.",
+  "plan.i8": "What is wrong with this question? Tap one. Then tap the check mark.",
+  "plan.i8.why": "It takes for granted that the page is better. “What was different?” leaves it open.",
+  "plan.i9": "Which note is worth most? Tap one. Then tap the check mark.",
+  "plan.i9.why": "It says what happened and where. The others judge a person or repeat a kindness.",
+  "plan.i10": "What can the team conclude? Tap one. Then tap the check mark.",
+  "plan.i10.why": "With such small numbers, the next day may turn it around.",
+  "plan.i11": "Why is this test unfair? Tap one. Then tap the check mark.",
+  "plan.i11.why": "Both must run at the same time, and chance must decide who sees which.",
+  "plan.i12": "What does this result not tell? Tap one. Then tap the check mark.",
+  "plan.i12.why": "Counting shows that. For the reason, watch people or ask them after the task.",
+  "plan.i13": "What could the clicks hide? Tap one. Then tap the check mark.",
+  "plan.i13.why": "A number can go up because of a trick. Count also what happens afterward.",
+  "plan.i14": "What did the maker forget to fix before the test? Tap one. Then tap the check mark.",
+  "plan.i14.why": "Among 20 numbers, one will often differ by chance. Choose the one that matters beforehand.",
+  "plan.i15": "How many people finished it? Tap one. Then tap the check mark.",
+  "plan.i15.why": "8 − 2 = 6 took part. 6 − 1 = 5 finished.",
+  "plan.i16": "What do you make of it? Tap one. Then tap the check mark.",
+  "plan.i16.why": "What tripped one person may trip many others later.",
+  "plan.i17": "Who is missing? Tap one. Then tap the check mark.",
+  "plan.i17.why": "Test with the kinds of people who will stand there.",
+  "plan.i18": "What is the least you need for this test? Tap one. Then tap the check mark.",
+  "plan.i18.why": "The order can be tried on paper, and paper is quickly changed.",
+  "plan.i19": "What is the least you need for this test? Tap one. Then tap the check mark.",
+  "plan.i19.why": "Here size, distance and light are the question, so they must be real.",
+  "plan.i20": "What do you do in the silence? Tap one. Then tap the check mark.",
+  "plan.i20.why": "The pause is a finding. Help would wipe it out.",
+  "plan.i21": "What do you ask back? Tap one. Then tap the check mark.",
+  "plan.i21.why": "At home nobody will answer. You want to see what they would do.",
+  "plan.i22": "Which plan is best? Tap one. Then tap the check mark.",
+  "plan.i22.why": "The first testers know the way by now, and so do you.",
+  "plan.i23": "What does this mean? Tap one. Then tap the check mark.",
+  "plan.i23.why": "How people understand a word can hardly be read off a list of rules.",
+  "plan.i24": "Which sentence goes too far? Tap one. Then tap the check mark.",
+  "plan.i24.why": "Three of five show a problem. They do not tell how large the share is among thousands.",
+  "plan.i25": "What belongs in the notes? Tap one. Then tap the check mark.",
+  "plan.i25.why": "You need to know what matters for the page, not who it was.",
+  "plan.i26": "Why is this no usability test? Tap one. Then tap the check mark.",
+  "plan.i26.why": "Give a task: “Find the way from the gate to the pond.”",
+  "plan.i27": "What did the team do wrong? Tap one. Then tap the check mark.",
+  "plan.i27.why": "A test pays when it leads to a change and to a new test.",
+  "plan.i28": "What should be changed first? Tap one. Then tap the check mark.",
+  "plan.i28.why": "It hits most testers, and without “Send” nothing works.",
+  "plan.i29": "When may you test with a child from the neighborhood? Tap one. Then tap the check mark.",
+  "plan.i29.why": "A parent stays nearby, and the child may stop at any time.",
+  "plan.i30": "What would show that the change worked? Tap one. Then tap the check mark.",
+  "plan.i30.why": "Same task, new people, and more of them reach the aim. More than one round makes it surer."
+ }
+}

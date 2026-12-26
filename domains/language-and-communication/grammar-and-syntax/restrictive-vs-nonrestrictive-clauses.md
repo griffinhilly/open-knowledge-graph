@@ -20,60 +20,89 @@ status: validated
 # Restrictive vs. Nonrestrictive Relative Clauses
 
 ## Core Idea
-Restrictive clauses limit or define the noun they modify and are essential to meaning: "The student who finished first won a prize" (which student? the one who finished first). Nonrestrictive clauses add extra information about an already-identified noun and are set off by commas: "Maria, who finished first, won a prize" (Maria is identified; the clause adds information).
+A clause can tell which one is meant: “Anyone who is late must ring.” Then it needs no commas. Or it adds something about somebody you know already: “My mother, who is a nurse, …” Then it stands between two commas. The same words can do both, and it depends on the facts. Ask whether it is clear who is meant before the clause begins.
 
 ## How It's Best Learned
-Test whether the clause is essential by removing it. If removing it changes the meaning significantly, it's restrictive (no commas). If the noun is already clear and the clause merely adds extra information, it's nonrestrictive (use commas).
+1. Find the clause and lift it out.
+2. Ask whether it is still clear who or what is meant.
+3. Ask whether the sentence is still true.
+4. If both answers are yes, the clause adds. Put commas on both sides.
+5. If one answer is no, it picks out. Use no commas.
+6. If you cannot tell, ask for the facts. Is there one brother or three?
+
+Try it on “Nobody who has seen the pit goes near it.” Without the clause you get “Nobody goes near it,” which is not what is meant. If you are stuck, say “by the way” before the clause. If it fits, the clause adds. Alone, write the sentence for two worlds. A partner can guess which world you had in mind.
 
 ## Common Misconceptions
-- Not using commas for nonrestrictive clauses (causing ambiguity or changing meaning).
-- Thinking all relative clauses are the same (the distinction changes both meaning and punctuation).
+- “If I can leave it out, it needs commas.” Check whether the sentence is still true, as in “People who fear heights should take the lower path.”
+- “An added clause does not count.” It is a statement and has to be true.
+- On the idea that one comma is enough: use two or none. At the end, the period takes the place of the second.
+- “‘Which’ without commas is a mistake.” Many American school books ask for “that.” Good writers, above all in Britain, use both.
+- “A long clause needs commas.” Length has nothing to do with it.
 
 ## Questions
 
 ```yaml
-- question: "A school announcement reads: 'Students who failed the exam must retake it.' What does this sentence imply?"
+- question: "Which sentence tells you that all the hikers had no water?"
   type: multiple-choice
   options:
-    - "All students must retake the exam"
-    - "Only students who failed must retake it — implying some students did not fail"
-    - "The clause 'who failed the exam' is extra information; all students must retake it regardless"
-    - "The sentence is ambiguous and could mean either interpretation"
-  answer: 1
-  explanation: "The clause 'who failed the exam' is restrictive — no commas, so it identifies which students must retake it, narrowing the noun from 'all students' to 'the subset who failed.' This implies some students did not fail (otherwise the clause would be needlessly identifying). If all students had failed, the announcement would read: 'Students, who failed the exam, must retake it' — a nonrestrictive clause noting that fact about all students."
+    - "Hikers who had no water turned back."
+    - "The hikers who had no water turned back."
+    - "The hikers, who had no water, turned back."
+    - "Only hikers who had no water turned back."
+  answer: 2
+  explanation: "The two commas say, by the way, the hikers had no water. Without them, the clause picks some out."
 
-- question: "What is the most reliable test for whether a relative clause is restrictive or nonrestrictive?"
+- question: "“My brother who lives in Quito is a potter.” What do you need to know before you set commas?"
   type: multiple-choice
   options:
-    - "Check whether the relative pronoun is 'who' (nonrestrictive) or 'that' (restrictive)"
-    - "Remove the clause and see whether the noun's identity is still clear without it"
-    - "Count the length of the clause — longer clauses tend to be nonrestrictive"
-    - "Check whether the sentence is about a person (nonrestrictive) or a thing (restrictive)"
-  answer: 1
-  explanation: "The remove-and-test method is the most reliable diagnostic. If you remove the clause and the noun's reference is still clear — you still know exactly which person or thing is meant — the clause is nonrestrictive (add commas). If removing the clause leaves the noun without clear identity ('which student?' 'which car?'), the clause is restrictive (no commas). The 'who/that' heuristic is a useful shortcut but has exceptions and doesn't reveal the underlying logic."
+    - "how far away the city of Quito is"
+    - "whether the brother is a good potter"
+    - "how many brothers the speaker has"
+    - "how long the clause in the line is"
+  answer: 2
+  explanation: "With one brother, the clause only adds, with commas. With several, it picks one out, without commas."
 
-- question: "The sentence 'The doctors who volunteered were praised' implies that only some doctors volunteered."
-  type: true-false
-  answer: true
-  explanation: "The restrictive clause 'who volunteered' distinguishes a subset of doctors (those who volunteered) from others. If all doctors had volunteered, the clause would be needlessly identifying — you would say 'The doctors, who volunteered, were praised' (nonrestrictive, with commas), noting it as an additional fact about all doctors. The absence of commas signals that the clause is identifying which doctors, implying others exist who did not volunteer."
-
-- question: "Whether to use commas around a relative clause is a stylistic preference that doesn't affect the sentence's factual meaning."
+- question: "“The keys, which hung by the door, are gone” says that some keys hung elsewhere."
   type: true-false
   answer: false
-  explanation: "Comma placement is not stylistic — it determines meaning. 'The professors who supported the proposal were rewarded' (no commas, restrictive) claims only some professors supported it. 'The professors, who supported the proposal, were rewarded' (commas, nonrestrictive) claims all professors supported it. These are two different factual claims. Using or omitting commas incorrectly doesn't just look wrong — it says something different."
+  explanation: "With commas, it speaks of all the keys."
 
-- question: "Why does the presence or absence of commas around a relative clause change the factual meaning of the sentence rather than just its style?"
+- question: "If a clause between commas is false, the sentence tells the reader something false."
+  type: true-false
+  answer: true
+  explanation: "“Her uncle, whom she has never met, sent a drum.” The clause adds, but it still makes a statement."
+
+- question: "Why must “Nobody who has seen the pit goes near it” stand without commas?"
   type: short-answer
-  answer: "Commas signal whether the clause is essential to identifying the noun (restrictive, no commas) or merely supplemental (nonrestrictive, with commas). Restrictive clauses narrow down which member of a larger group is meant — implying other members exist who don't fit the description. Nonrestrictive clauses assume the noun is already fully identified — implying no such narrowing. Same words, different commas, different factual claims about who or what belongs to the described group."
-  explanation: "The classic example: 'professors who supported the proposal' vs. 'professors, who supported the proposal' makes different claims about how many professors supported it. The comma choice is doing real logical work — encoding whether the clause is part of the noun's definition or a separate comment about an already-identified noun."
+  answer: "With commas the sentence would say that nobody goes near it, and that nobody has seen it. Without them, it speaks only of those who have seen it."
+  explanation: "After “nobody,” “anyone” and “every,” the clause mostly picks out."
 ```
 
 ## Explainer
 
-You have learned how relative clauses work: they modify nouns, are introduced by relative pronouns, and add information about the noun they follow. Now consider a critical question those lessons left open: when does a relative clause identify *which* noun you mean, and when does it merely provide additional information about a noun already identified? This distinction — between **restrictive** and **nonrestrictive** relative clauses — determines both meaning and punctuation.
+Some clauses tell which one is meant. Others only add something. Commas show your reader the difference.
 
-A restrictive clause restricts the reference of the noun — it narrows down which particular instance you mean from a larger set. "The student who finished first won a prize" is not about students in general; it is about a specific one, identified by the clause "who finished first." Remove the clause and you don't just lose information — you lose identification: "The student won a prize" becomes a different sentence that leaves the reader asking "which student?" The clause is essential to the meaning. Restrictive clauses are written without commas because they are integrated into the noun phrase.
+Try it with this sentence: “My brother who lives in Quito is a potter.” Should it have commas?
 
-A nonrestrictive clause adds supplementary information about a noun already uniquely identified. "Maria, who finished first, won a prize" — Maria is identified by name before the clause begins. The clause "who finished first" adds a fact but is not needed to know who we are talking about. Remove it and you lose a detail, not the identity: "Maria won a prize" refers to the same person. Nonrestrictive clauses are set off by commas because they are parenthetical — information the sentence could do without.
+1. Lift the clause out: “My brother is a potter.”
+2. Is it clear who is meant? That depends on the facts.
+3. If there is one brother, yes. Write: “My brother, who lives in Quito, is a potter.”
+4. If there are three brothers, no. The clause picks one out, so use no commas.
 
-The comma difference carries real meaning stakes. "The professors who supported the proposal were rewarded" (restrictive) implies that some professors did not support it — only the ones who did were rewarded. "The professors, who supported the proposal, were rewarded" (nonrestrictive) implies all professors supported it, with the clause noting that in passing. Same words, two different commas, two different factual claims. A reliable test: read the sentence without the clause. If the noun's reference is still clear, the clause is nonrestrictive — use commas. If the noun now floats unanchored, the clause is restrictive — omit the commas.
+So the writer needs the facts, and the reader learns the facts from the commas.
+
+Try the same steps on “Nobody who has seen the pit goes near it.” Lift the clause out, and you get “Nobody goes near it.” That is not what is meant, because people who have not seen the pit may go near. So the clause picks out, and no commas are used.
+
+Some words settle it. After “anyone,” “nobody,” “every” or “the only,” the clause mostly picks out. After a full name, or a thing of which there is one, it adds.
+
+An added clause is still a statement. It must be true.
+
+The same holds for a noun beside a noun: “The captain, a quiet man, said nothing.” Compare “my friend Kojo,” which tells which friend.
+
+Read your sentence with “by the way” before the clause. If it fits, the clause only adds. If you need to say “only those” instead, it picks out.
+
+Where a lot hangs on it, do not trust a comma alone. Write “every tool that belongs to the club.”
+
+Books call a clause that picks out restrictive, and one that adds nonrestrictive. Other books say defining and nondefining.
+
+Before you set a comma, ask whether your reader already knows who you mean.

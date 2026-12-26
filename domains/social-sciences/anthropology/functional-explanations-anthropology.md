@@ -20,61 +20,77 @@ status: validated
 # Functionalism in Anthropology
 
 ## Core Idea
-Functionalism, pioneered by Bronislaw Malinowski, explains cultural and social practices by reference to the needs they fulfill in a society—whether biological (food production), social (coordination, solidarity), or psychological (reducing anxiety, providing meaning). Every cultural feature serves a function in maintaining the whole system. While functionalism has been critiqued for overlooking conflict and change, it offers a systematic way to understand why particular practices persist.
+Functionalism asks what a custom does for the people who keep it. Some effects are meant and named, others happen without a plan, and some do harm. The question often helps you understand a custom that looks odd at first. But a use does not tell how the custom began, whether it is fair, or whether something else could do the job.
 
 ## How It's Best Learned
-Analyze a cultural practice (ritual, kinship rule, art form) and identify multiple levels of function it serves: Does it produce food, distribute resources, create solidarity, transmit knowledge, or provide psychological comfort?
+1. Take a custom from your own week, such as standing in line.
+2. Write what people say it is for.
+3. Write what else happens there each time.
+4. Write who pays or is left out.
+5. Think it away. What would be missed?
+6. Name something else that could do the job.
+7. Write one claim that could turn out to be false.
+
+You can do this alone or talk it through with a partner. If you are stuck, ask what people do before and after the custom, not only during it.
 
 ## Common Misconceptions
-- Assuming that identifying a function explains why something exists (confusing function with cause).
-- Treating all functions as equally important or adaptive.
-- Ignoring that practices may have maladaptive or unintended consequences.
+- “It is useful, so that is why it began.” A use today says nothing about the beginning.
+- “It is useful, so it is good.” Useful for whom, and who pays?
+- “It has lasted, so it must be useful.” That runs in a circle; show the use in another way.
+- “Only this custom could do it.” Often something else can.
+- “People do not know why they do it.” Ask them; their own reason counts too.
 
 ## Questions
 
 ```yaml
-- question: "A community holds elaborate multi-day funeral rituals that appear economically costly. A functionalist anthropologist would primarily explain their persistence by asking:"
+- question: "A village holds a costly funeral of three days. What does a functionalist ask first?"
   type: multiple-choice
   options:
-    - "What historical event originally gave rise to these rituals?"
-    - "Whether community members consciously believe the rituals are necessary"
-    - "What social, psychological, or biological needs the rituals serve for the community"
-    - "Whether the rituals are rational given their time and resource cost"
-  answer: 2
-  explanation: "Functionalism asks what needs a practice fulfills — not how it originated, whether participants are conscious of its functions, or whether it is economically rational. The functionalist move is to look past surface-level explanations to the underlying needs the practice serves: solidarity, collective mourning, transmission of values, marking status. The historical origin question belongs to a different explanatory framework entirely."
-
-- question: "Rain dances persist in a community even though they are not effective at producing rainfall. A functionalist explanation would most likely attribute their persistence to:"
-  type: multiple-choice
-  options:
-    - "Community members' irrational refusal to update their beliefs despite evidence"
-    - "Latent functions such as building social cohesion and marking the agricultural calendar"
-    - "The manifest function of producing rainfall through spiritual mechanisms"
-    - "Government subsidies or religious institutions that fund the practice"
+    - "Who held the first one?"
+    - "What does it do for the people there?"
+    - "Is it too expensive?"
+    - "Why do they not know any better than that?"
   answer: 1
-  explanation: "This is the Merton distinction in action. The manifest function (the stated purpose — producing rain) fails, yet the practice continues. The explanation lies in latent functions: unintended but real consequences like social bonding, rehearsing community coordination, and organizing the seasonal calendar. Focusing only on the stated purpose would predict the practice should collapse once inefficacy is recognized. Functionalism explains why it doesn't."
+  explanation: "The origin is another question, and a judgment comes later, if at all."
 
-- question: "A functionalist explanation for a cultural practice can tell us both why the practice originally arose and why it continues to exist."
+- question: "A library is there to lend books. Many people also find company there. What is the company?"
+  type: multiple-choice
+  options:
+    - "its stated purpose"
+    - "a harm"
+    - "an effect that nobody had planned"
+    - "the reason why libraries began"
+  answer: 2
+  explanation: "Merton called this a latent function. The lending is the manifest one."
+
+- question: "If you know what a custom is good for today, you know how it began."
   type: true-false
   answer: false
-  explanation: "This is one of functionalism's key limitations. Identifying that a practice currently serves a function tells you why it is maintained — why it persists once established. It says nothing about why it arose in the first place. Something can be maintained because it is functional even if it originated for entirely different reasons, or even by accident. Confusing these questions leads to circular reasoning: the practice exists because it's functional, and we know it's functional because it exists."
+  explanation: "It may have begun for quite another reason, or by chance."
 
-- question: "Identifying the latent functions of a practice — the unintended but real consequences — can reveal why it persists even when its manifest (stated) purpose fails."
+- question: "Two quite different customs can do the same job."
   type: true-false
   answer: true
-  explanation: "Merton's manifest/latent distinction is one of functionalism's most valuable tools precisely for this reason. When a practice's explicit rationale is undermined (rain dances don't reliably produce rain; elaborate rituals are economically costly), the persistence that puzzles outside observers often makes sense once latent functions are identified. The real functional load may be entirely in the latent consequences — social solidarity, calendar marking, community coordination — rather than in the stated purpose."
+  explanation: "A choir and a market can both bring neighbors together. Merton spoke of functional alternatives."
 
-- question: "What is the circularity problem in functionalist explanation, and why does it matter for how we use functionalism?"
+- question: "What is wrong with this argument? “The custom has lasted because it is useful, and it must be useful because it has lasted.”"
   type: short-answer
-  answer: "The circularity is: 'This practice persists because it is functional' — but how do we know it's functional? Because it persists. The reasoning goes in a circle without explaining the mechanism that links function to persistence. It matters because a robust functional explanation must go further: specifying who benefits, how that benefit sustains the practice, and what would happen if it were removed. Without this, functionalism describes an equilibrium without explaining how it was established or why it doesn't change — and it risks naturalizing harmful or unjust practices by treating them as necessary simply because they exist."
-  explanation: "The circularity critique is why functionalism is best used as a diagnostic tool — a first move when confronting a puzzling practice — rather than a complete theory. Asking 'what function might this serve?' redirects attention productively; treating that answer as sufficient explanation leads to tautology. The fix is always to specify the mechanism: who benefits, how that benefit flows back to maintain the practice, and whether the practice could be replaced by something that serves the same function differently."
+  answer: "It runs in a circle. Each half is proved by the other. Better: show who gains from it and how, for example by comparing with a village that does not have it."
+  explanation: "A good explanation could turn out to be false."
 ```
 
 ## Explainer
 
-You've already studied how cultures can be analyzed as integrated wholes — the holistic approach means that practices in one domain (kinship, religion, economics) tend to connect to practices in others. Functionalism gives you a specific explanatory framework for why those connections exist: cultural elements persist because they serve functions for the system. The key intuition is borrowed from biology. A biologist studying the spleen doesn't ask "how did it get there?" but "what does it do?" — it filters blood, supports the immune system, stores platelets. Malinowski applied the same question to culture. Why do the Trobriand Islanders perform the elaborate **Kula ring** exchange — circling precious ornaments across hundreds of miles of ocean for no material gain? A purely economic account finds it irrational. A functionalist account asks: what needs does it serve? Kula creates alliances, reduces inter-island conflict, builds networks of trust, and confers status. The exchange functions to maintain social solidarity across a dispersed island network.
+A town ends its winter ball. Later, the fire brigade gets no new members. Was the ball doing more than anyone said?
 
-A critical distinction separates **manifest functions** (the stated purpose of a practice) from **latent functions** (the unintended but real consequences). Rain dances are said to bring rain — that is the manifest function. But rain dances also build community solidarity, rehearse coordination, and mark the agricultural calendar — those are latent functions. Robert Merton's distinction matters because societies often maintain practices whose real functional load is latent. If you only ask "does the rain dance actually bring rain?", you'll miss why it persists. The true explanation is in what it does for social cohesion, not in its explicit rationale.
+**Functionalism** asks of a custom: what does it do for the people who keep it, and how does that keep it going? Bronisław Malinowski looked at the needs of people. A. R. Radcliffe-Brown looked at how customs hold a society together. The sociologist Robert K. Merton made the idea more careful.
 
-The main vulnerability of functionalist explanation is circularity: "This practice persists because it's functional" — but how do we know it's functional? Because it persists. This describes an equilibrium without explaining how it was established or why it doesn't change. A robust functional explanation must specify the mechanism: who benefits from the function, how that benefit sustains the practice, and what would happen if the practice were removed. Functionalism also struggles with conflict and change — if every element serves the whole, how do institutions break down, revolutions happen, or cultures transform? Critics noted that a purely functionalist account tends to naturalize existing arrangements by explaining them as necessary, even when they primarily serve dominant groups.
+Here is one example from start to end. Malinowski described the **kula** in 1922, among islands of Milne Bay, Papua New Guinea. Red shell necklaces traveled clockwise from island to island. White armbands traveled the other way round. The gifts made partners across the sea and could bring a person fame. Ordinary barter went along on the same trips. This does not tell you how the kula began, or whether everyone gained the same.
 
-The enduring value of functionalism is as a diagnostic tool rather than a complete theory. When you encounter an unfamiliar practice that initially seems irrational, strange, or wasteful, asking "what function might this serve?" is a useful first move. It redirects attention from surface appearances to underlying social dynamics. The limitation is remembering that identifying a function tells you why a practice is maintained, not why it originally arose, and not whether it is the only or best way to serve that function.
+One custom can have three kinds of effect. A library lends books: that is the effect people intend, its **manifest function**. Many people also find company there, which nobody planned: a **latent function**. If its short hours shut out night workers, that harm is a **dysfunction**.
+
+Watch out for a circle. “It lasts because it is useful, and it must be useful because it lasts” proves nothing. Name who gains and how. Then ask what would happen if the custom stopped.
+
+Critics say this view made societies look calmer than they are. They say it overlooked conflict, change and power. Defenders answer that conflicts and costs can be studied as effects too. Some writers compared a society to a body with organs. That comparison breaks down, since parts of a society can want different things.
+
+So use the question as a first one, not as the last word. A use does not show how a custom began, or that it is fair. Something else might do the same job.

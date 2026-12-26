@@ -22,60 +22,84 @@ status: validated
 # Typeface Classification and Selection
 
 ## Core Idea
-Typefaces are classified into families—serif, sans-serif, display, script, and monospace—each with distinct characteristics and appropriate use cases. Serif fonts project tradition and formality; sans-serif feels modern and clean; display types add personality; script and monospace serve specialized roles.
+Typefaces can be sorted by what you see. Serif types have small strokes at the ends of the letters, and sans-serif types do not. Script types look like handwriting, and in monospaced types every character takes the same width. Display types are made for large sizes, which is a job and not a form. Choose by the job: who reads it, how large it is, and which letters and signs it needs.
 
 ## How It's Best Learned
-Collect examples of each typeface family across print and digital media. Analyze why each was chosen for its context—luxury brand vs. tech startup vs. academic journal.
+Work alone or with any partner. You need paper, a pencil and five packages with print.
+
+1. Copy a capital I, h and T from the five packages. Leave them shut.
+2. Look at the ends: feet or plain?
+3. Compare i with m. Are they equally wide?
+4. Look for letters that join or lean.
+5. Write the kind beside each, or write that it is a mixture.
+6. For a page of your own, set the real words in the real size in two typefaces.
+7. Check 1, l, I and 0, O, all accents and all digits you need.
+
+If you are stuck, put a ruler under the letters and look only at the feet of the h.
 
 ## Common Misconceptions
-- Thinking serifs are always formal and sans-serifs always modern; context and execution matter infinitely more.
-- Using too many typeface families in one design; typically 1–2 complementary families suffice.
+- “Serif means old, sans-serif means new.” Printed sans-serif types go back to 1816, and new serif types appear every year.
+- “Text with serifs is read faster.” When only the serifs differed, two studies found no difference in speed.
+- “Monospaced is the opposite of serif.” One is about width, the other about ends; a type can be both.
+- “If I like it, it fits.” Check the letters, signs and sizes that the job needs; then taste may decide.
 
 ## Questions
 
 ```yaml
-- question: "A luxury watch brand is redesigning its website. The designer proposes using a geometric sans-serif (like Futura) for body text throughout. The creative director rejects it as a poor fit. What is the most likely reason?"
+- question: "A type has small feet at the ends of its letters, and i is as wide as m. What is it?"
   type: multiple-choice
   options:
-    - "Geometric sans-serifs are categorically inappropriate for any luxury brand — the rule is absolute"
-    - "Sans-serif typefaces cannot be used for body text on websites because they are not legible at small sizes"
-    - "Futura's precise, modernist personality conflicts with the traditional craftsmanship associations a luxury watch brand typically wants to project"
-    - "Futura is a display typeface and is technically restricted to headline use"
+    - "serif, but not monospaced"
+    - "monospaced, but not serif"
+    - "both serif and monospaced"
+    - "neither, since that cannot be"
   answer: 2
-  explanation: "Typeface selection is about matching the typeface's personality to the message, audience, and medium. Geometric sans-serifs like Futura communicate precision, modernity, and clinical efficiency — associations that conflict with luxury watch brands, which typically want to evoke heritage, craftsmanship, and timeless tradition. Option A states this as an absolute rule, which is wrong: a contemporary luxury tech brand might use a geometric sans-serif perfectly well. Context and execution determine fit, not category alone."
+  explanation: "Ends and widths are two separate questions. The feet make it a serif type, the equal widths make it monospaced."
 
-- question: "A designer is selecting a serif typeface for a law firm's annual report headings. Should they choose Garamond (old-style serif) or Didot (modern serif)?"
+- question: "A leaflet has many codes such as O0I1l. What should you check first in a typeface?"
   type: multiple-choice
   options:
-    - "Always Garamond — old-style serifs are categorically more appropriate for legal documents"
-    - "Always Didot — modern serifs are more legible at large heading sizes"
-    - "The choice should match the tone the firm wants to project: Garamond for tradition and reliability, Didot for editorial elegance — not a categorical rule"
-    - "Neither — law firms should always use sans-serif typefaces for professional credibility"
+    - "whether it looks serious enough"
+    - "whether it has serifs"
+    - "whether these characters differ"
+    - "whether it is new"
   answer: 2
-  explanation: "Both are serif typefaces and both can work in professional contexts, but they signal different things. Garamond's organic, gentle contrast evokes centuries of book printing and suggests tradition and reliability. Didot's dramatic thick-thin contrast feels editorial and fashionable. The right choice depends on the firm's brand positioning — a century-old firm with traditional values might prefer Garamond; a boutique firm wanting to signal sophistication might prefer Didot. There is no categorical rule, only fit-to-context."
+  explanation: "If two characters look alike, readers copy the code wrongly. A type with or without serifs can pass this check."
 
-- question: "A sans-serif typeface always projects a more modern feeling than a serif typeface, regardless of how it is used or which specific typeface is chosen."
+- question: "A sans-serif type always seems more modern than a serif type."
   type: true-false
   answer: false
-  explanation: "Classification gives you a starting tendency, not a guarantee. A slab-serif like Rockwell can feel bold and contemporary in the right context; a humanist sans-serif like Gill Sans reads warmer and more traditional than a grotesque. Context matters enormously: the same Helvetica that feels sleekly modern on a tech company's website can feel cold and institutional on a children's charity's brochure. Execution, pairing, size, color, and surrounding content all shape the perceived tone — sometimes overriding the categorical expectation."
+  explanation: "Sans-serif types have been printed since 1816. How a type seems depends on the words, the size, the place and the reader."
 
-- question: "Professional design practice generally recommends limiting a layout to one or two complementary typeface families rather than mixing many different families."
+- question: "Display is a form of letter, like serif or script."
   type: true-false
-  answer: true
-  explanation: "Using too many typeface families creates visual noise and incoherence — the eye is pulled in multiple directions, and the design loses unity. One to two complementary families (typically one for headings, one for body) provide enough contrast to establish hierarchy while maintaining cohesion. The constraint of choosing well from fewer options tends to produce stronger work than the freedom of using many families indiscriminately. This is one of the most practical and widely violated rules in amateur design."
+  answer: false
+  explanation: "Display names a job: large sizes. A display type may have serifs, plain ends or loops."
 
-- question: "Why is 'I like this typeface' insufficient reasoning for selecting a typeface in a design project?"
+- question: "Someone says: “I like this typeface, so we take it for the bus timetable.” Name three checks that should come first."
   type: short-answer
-  answer: "Typeface selection is a communication decision, not a personal preference. Every typeface carries a personality shaped by its historical context, subcategory, weight, and form — and that personality either aligns with or undermines the message, audience, and medium of the design. A typeface the designer finds beautiful may signal the wrong tone to the target audience, be unreadable on the target medium at the required sizes, or conflict with the client's brand identity. Good selection requires asking: what tone does this project need to communicate, who is the audience, what is the medium, and does this typeface serve those constraints — not whether it appeals to the designer's taste."
-  explanation: "The point is that typefaces are functional tools, not decorative choices. A chef selecting a knife chooses based on what they are cutting, not which knife they find aesthetically pleasing in the abstract. Similarly, a designer selecting a typeface is solving a specific communication problem for a specific audience in a specific context. Personal preference is relevant only insofar as it aligns with the design requirements — and when they conflict, the requirements win."
+  answer: "For example: can the digits be read at the real size? Do 1 and 7, 6 and 8 differ clearly? Do the digits have the same width, so that the columns stay straight? Does it have every letter of the place names?"
+  explanation: "Each check can be done on a printed sample. Liking the type may decide between two that pass."
 ```
 
 ## Explainer
 
-From typography fundamentals, you understand that type carries meaning beyond the words it spells — weight, spacing, and form all communicate tone. Typeface classification gives you a vocabulary for those differences and a framework for choosing the right tool for each job. The major families are not arbitrary groupings; they reflect centuries of evolving technology, reading contexts, and aesthetic goals.
+Sorting typefaces into kinds helps you to talk about letters and to look closely. Ask a few questions.
 
-**Serif** typefaces have small strokes (serifs) extending from the ends of letterforms. They originated in carved Roman inscriptions and evolved through centuries of book printing. Subcategories matter: **old-style serifs** like Garamond have gentle, organic contrast between thick and thin strokes, evoking tradition and readability in long text. **Modern serifs** like Didot have dramatic thick-thin contrast and feel elegant and editorial. **Slab serifs** like Rockwell have heavy, blocky serifs that project strength and industrial character. Each subcategory creates a different emotional register even though they all share the serif feature.
+The first is about the ends. Serif types have small strokes at the ends of their letters. Sans-serif types do not, and “sans” is French for without.
 
-**Sans-serif** typefaces lack those extending strokes, producing a cleaner silhouette. **Grotesque** sans-serifs like Helvetica are neutral and utilitarian. **Geometric** sans-serifs like Futura are built from circles and straight lines, feeling precise and modern. **Humanist** sans-serifs like Gill Sans incorporate subtle stroke variation inspired by handwriting, making them warmer and more readable at small sizes. Beyond these two major families, **display** typefaces are designed for headlines and large sizes where personality matters more than extended readability; **script** typefaces mimic handwriting or calligraphy for formal or decorative contexts; and **monospace** typefaces give each character equal width, originally for typewriters and now standard in code editors.
+Among serif types, a slab serif has thick blocks. A Didone has hairlines beside thick uprights. An old style type has softer feet. Among sans-serif types, geometric ones come near circles. Humanist ones are closer to letters written with a broad pen.
 
-Selecting a typeface is not about finding one you like — it is about matching the typeface's personality to the message, audience, and medium. A legal firm's website using a playful script typeface sends the wrong signal. A children's app using a severe modern serif feels cold. Start by asking what tone you need (authoritative, friendly, elegant, technical), then narrow to a family and subcategory that matches. Check readability at your target sizes, test on the actual medium (screen vs. print), and pair no more than two families — one for headings and one for body — to maintain coherence without monotony. The constraint of choosing well from a few options produces stronger results than the freedom of using many.
+The second question is about widths. In a monospaced type every character takes the same width.
+
+The third question is whether it follows handwriting. Then it is a script. Scripts are good for a few words but tiring for whole pages.
+
+Display is not a kind of form. It names a job: large sizes.
+
+Here is an example. You choose a type for the timetable at a bus stop. People read it at arm’s length, in bad light, and it has many digits.
+
+You check that 1 and 7, 6 and 8, and 3 and 8 differ. You check that the digits have equal widths. You check the accents in the names of the stops. Two types pass.
+
+Now you print both at the real size. Three people each try to find a bus. You take the type with fewer slips.
+
+What a type feels like comes from habit and place, and people differ. And do serifs speed up reading? When only the serifs differed, two studies found no difference in reading speed.

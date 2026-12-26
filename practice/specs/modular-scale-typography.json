@@ -1,0 +1,1004 @@
+{
+ "topic": "modular-scale-typography",
+ "learner": "self",
+ "understand": {
+  "rule": "a modular scale: start with one size (the base) and multiply by the same number (the ratio) again and again; divide to go down",
+  "plus": "adding the same amount is another rule: 12, 16, 20, 24; at the top the steps look smaller and smaller compared with the size, with multiplying they do not",
+  "free": "any ratio above 1 works; a small one gives many close sizes, a large one a few far apart",
+  "names": "some ratios are named after steps in music, such as 3 to 2, the fifth, and 4 to 3, the fourth; that is a name, and no proof that eyes like them",
+  "round": "round at the end, not at each step; leave out a size that is too close to the next one",
+  "limit": "the scale gives you fewer sizes to choose from; whether readers find their way is a question for a test"
+ },
+ "can": {
+  "step": {
+   "claim": "produce",
+   "does": "steps up and down a scale, finds a wrong size, judges claims about ratios"
+  },
+  "row": {
+   "claim": "recognize",
+   "does": "tells rows made by multiplying from rows made by adding and from rows with no rule"
+  },
+  "grow": {
+   "claim": "explain",
+   "does": "builds both kinds of rows and explains how they differ"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "makes a scale, gives each step a job, and leaves the scale for a reason"
+  }
+ },
+ "errors": {
+  "tests-one-step": {
+   "looks": "tests only the first step of the row",
+   "suggests": "the first two numbers fit a rule",
+   "next": "does the same hold for every step?"
+  },
+  "misses-the-rule": {
+   "looks": "sees no rule, though one holds all through",
+   "suggests": "the steps look uneven at first sight",
+   "next": "write down the differences, then divide each size by the one before"
+  },
+  "adds-instead": {
+   "looks": "adds where the scale multiplies",
+   "suggests": "sees steps as equal amounts",
+   "next": "divide each size by the one before it"
+  },
+  "wrong-number-of-steps": {
+   "looks": "takes one step too many or too few",
+   "suggests": "counts the base as a step",
+   "next": "write the row and put your finger on the base"
+  },
+  "wrong-direction": {
+   "looks": "multiplies to go down or divides to go up",
+   "suggests": "mixes the two ends",
+   "next": "should the result be larger or smaller?"
+  },
+  "does-not-divide": {
+   "looks": "picks a ratio or a size without checking neighbors",
+   "suggests": "goes by the look of the numbers",
+   "next": "divide each size by the one before it"
+  },
+  "ratio-as-magic": {
+   "looks": "believes that one ratio is the right one or guarantees beauty",
+   "suggests": "has read that a number brings harmony",
+   "next": "which reader said so?"
+  },
+  "scale-as-law": {
+   "looks": "keeps a size that does not work because the scale made it",
+   "suggests": "takes a helper for a law",
+   "next": "what does the reader need here?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-step-up-one-step-down",
+   "can": "step",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "step",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Base 17 px, ratio 1.5.",
+      "a": "25.5 px",
+      "no": {
+       "38.25 px": "wrong-number-of-steps",
+       "42.5 px": "adds-instead"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Base 15 px, ratio 1.25.",
+      "a": "18.75 px",
+      "no": {
+       "16.25 px": "adds-instead",
+       "23.44 px": "wrong-number-of-steps"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Base 14 px, ratio 1.2.",
+      "a": "16.8 px",
+      "no": {
+       "15.2 px": "adds-instead",
+       "11.67 px": "wrong-direction"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Base 11 px, ratio 1.5.",
+      "a": "16.5 px",
+      "no": {
+       "24.75 px": "wrong-number-of-steps",
+       "27.5 px": "adds-instead"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Base 13 px, ratio 1.4.",
+      "a": "18.2 px",
+      "no": {
+       "14.4 px": "adds-instead",
+       "25.48 px": "wrong-number-of-steps"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Base 18 px, ratio 1.25.",
+      "a": "22.5 px",
+      "no": {
+       "19.25 px": "adds-instead",
+       "14.4 px": "wrong-direction"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Base 22 px, ratio 1.2.",
+      "a": "26.4 px",
+      "no": {
+       "31.68 px": "wrong-number-of-steps",
+       "48.4 px": "adds-instead"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Text 10 px, ratio 1.5. The title stands two steps higher.",
+      "a": "22.5 px",
+      "no": {
+       "15 px": "wrong-number-of-steps",
+       "33.75 px": "wrong-number-of-steps"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Text 9 px, ratio 1.5. The title stands two steps higher.",
+      "a": "20.25 px",
+      "no": {
+       "13.5 px": "wrong-number-of-steps",
+       "12 px": "adds-instead"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Text 20 px, ratio 1.25. The title stands two steps higher.",
+      "a": "31.25 px",
+      "no": {
+       "39.06 px": "wrong-number-of-steps",
+       "48.83 px": "wrong-number-of-steps"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Text 15 px, ratio 1.2. The title stands two steps higher.",
+      "a": "21.6 px",
+      "no": {
+       "18 px": "wrong-number-of-steps",
+       "25.92 px": "wrong-number-of-steps"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Text 10 px, ratio 1.4. The title stands two steps higher.",
+      "a": "19.6 px",
+      "no": {
+       "14 px": "wrong-number-of-steps",
+       "12.8 px": "adds-instead"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Text 9 px, ratio 2. The title stands two steps higher.",
+      "a": "36 px",
+      "no": {
+       "72 px": "wrong-number-of-steps",
+       "144 px": "wrong-number-of-steps"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Text 20 px, ratio 1.5. The caption stands one step below the text.",
+      "a": "13.33 px",
+      "no": {
+       "8.89 px": "wrong-number-of-steps",
+       "18.5 px": "adds-instead"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Text 18 px, ratio 1.25. The caption stands one step below the text.",
+      "a": "14.4 px",
+      "no": {
+       "11.52 px": "wrong-number-of-steps",
+       "9.22 px": "wrong-number-of-steps"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Text 30 px, ratio 1.2. The caption stands one step below the text.",
+      "a": "25 px",
+      "no": {
+       "28.8 px": "adds-instead",
+       "36 px": "wrong-direction"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Text 28 px, ratio 1.4. The caption stands one step below the text.",
+      "a": "20 px",
+      "no": {
+       "14.29 px": "wrong-number-of-steps",
+       "26.6 px": "adds-instead"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Text 33 px, ratio 1.5. The caption stands one step below the text.",
+      "a": "22 px",
+      "no": {
+       "14.67 px": "wrong-number-of-steps",
+       "9.78 px": "wrong-number-of-steps"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "12 px, 18 px, 27 px",
+      "a": "1.5",
+      "no": {
+       "1.2": "does-not-divide",
+       "1.6": "does-not-divide"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "32 px, 40 px, 50 px",
+      "a": "1.25",
+      "no": {
+       "1.1": "does-not-divide",
+       "1.5": "does-not-divide"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "25 px, 35 px, 49 px",
+      "a": "1.4",
+      "no": {
+       "1.1": "does-not-divide",
+       "1.2": "does-not-divide"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "27 px, 36 px, 48 px",
+      "a": "about 1.33",
+      "no": {
+       "about 1.5": "does-not-divide",
+       "about 1.9": "does-not-divide"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Ratio 1.5. Sara wrote: 8, 12, 18, 30, 40.5.",
+      "a": "30",
+      "no": {
+       "12": "does-not-divide",
+       "18": "does-not-divide"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Ratio 1.2. Sara wrote: 10, 12, 15, 17.28.",
+      "a": "15",
+      "no": {
+       "12": "does-not-divide",
+       "17.28": "does-not-divide"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Ratio 2. Sara wrote: 8, 16, 24, 64.",
+      "a": "24",
+      "no": {
+       "16": "does-not-divide",
+       "64": "does-not-divide"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Ratio 1.25. Sara wrote: 16, 22, 25, 31.25.",
+      "a": "22",
+      "no": {
+       "25": "does-not-divide",
+       "31.25": "does-not-divide"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Kim: “Base 16, ratio 1.5. The next size is 17.5.”",
+      "a": "added the ratio",
+      "no": {
+       "divided by the ratio": "wrong-direction",
+       "took one step too many": "wrong-number-of-steps"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Two scales start at 16 px. A has the ratio 1.1, B has 1.6.",
+      "a": "A, for its steps are small",
+      "no": {
+       "B, for its steps are large": "wrong-direction",
+       "neither, since both start at 16": "ratio-as-magic"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“My scale has the golden ratio, so the page must look good.”",
+      "a": "No ratio can promise that.",
+      "no": {
+       "The ratio should have been 1.5.": "ratio-as-magic",
+       "It only holds for large pages.": "ratio-as-magic"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A scale gives 13 px and 15 px next to each other. On the page nobody can tell them apart.",
+      "a": "Use only one of the two.",
+      "no": {
+       "Use both, for the scale made them.": "scale-as-law",
+       "Look for a more musical ratio.": "ratio-as-magic"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "A scale gives 16, 24, 36, 54. On a phone the title of 54 px breaks into six lines.",
+      "a": "Take 36 px for the title on phones.",
+      "no": {
+       "Keep 54 px, or the scale is broken.": "scale-as-law",
+       "Add 1.5 px to each size on the page.": "adds-instead"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "One designer rounds after every step, another only at the end. Their rows differ slightly.",
+      "a": "the one rounded at the end",
+      "no": {
+       "the one rounded after every step": "scale-as-law",
+       "both are equally close to it": "ratio-as-magic"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Three to two is called a fifth in music. A designer uses it as the ratio of a type scale.",
+      "a": "nothing yet",
+      "no": {
+       "that it pleases the eye": "ratio-as-magic",
+       "that no other ratio fits": "ratio-as-magic"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Five people work on one school paper. Each picks title sizes by eye.",
+      "a": "All choose from the same few sizes.",
+      "no": {
+       "Nobody has to look at the page any more.": "scale-as-law",
+       "The titles all get the same size.": "wrong-number-of-steps"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Steps of 4: 12, 16, 20 ... 60, 64.",
+      "a": "4 is a small part of 60",
+      "no": {
+       "4 is less at the top of a page": "adds-instead",
+       "60 and 64 share no ratio": "ratio-as-magic"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-made-this-row",
+   "can": "row",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "row",
+    "groups": {
+     "t": "times the same number",
+     "p": "plus the same amount",
+     "n": "neither of the two"
+    },
+    "items": [
+     {
+      "t": "8, 12, 18, 27",
+      "g": "t",
+      "e": {
+       "p": "adds-instead",
+       "n": "misses-the-rule"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "16, 24, 36, 54",
+      "g": "t",
+      "e": {
+       "p": "adds-instead",
+       "n": "misses-the-rule"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "8, 16, 32, 64",
+      "g": "t",
+      "e": {
+       "p": "adds-instead",
+       "n": "misses-the-rule"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "16, 20, 25",
+      "g": "t",
+      "e": {
+       "p": "adds-instead",
+       "n": "misses-the-rule"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "32, 40, 50",
+      "g": "t",
+      "e": {
+       "p": "adds-instead",
+       "n": "misses-the-rule"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "10, 11, 12.1",
+      "g": "t",
+      "e": {
+       "p": "adds-instead",
+       "n": "misses-the-rule"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "20, 22, 24.2",
+      "g": "t",
+      "e": {
+       "p": "adds-instead",
+       "n": "misses-the-rule"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "9, 12, 16",
+      "g": "t",
+      "e": {
+       "p": "adds-instead",
+       "n": "misses-the-rule"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "27, 36, 48, 64",
+      "g": "t",
+      "e": {
+       "p": "adds-instead",
+       "n": "misses-the-rule"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "25, 30, 36",
+      "g": "t",
+      "e": {
+       "p": "adds-instead",
+       "n": "misses-the-rule"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "50, 60, 72",
+      "g": "t",
+      "e": {
+       "p": "adds-instead",
+       "n": "misses-the-rule"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "10, 14, 19.6",
+      "g": "t",
+      "e": {
+       "p": "adds-instead",
+       "n": "misses-the-rule"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "25, 35, 49",
+      "g": "t",
+      "e": {
+       "p": "adds-instead",
+       "n": "misses-the-rule"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "12, 16, 20, 24",
+      "g": "p",
+      "e": {
+       "t": "tests-one-step",
+       "n": "misses-the-rule"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "10, 14, 18, 22",
+      "g": "p",
+      "e": {
+       "t": "tests-one-step",
+       "n": "misses-the-rule"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "16, 24, 32, 40",
+      "g": "p",
+      "e": {
+       "t": "tests-one-step",
+       "n": "misses-the-rule"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "9, 12, 15, 18",
+      "g": "p",
+      "e": {
+       "t": "tests-one-step",
+       "n": "misses-the-rule"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "14, 21, 28, 35",
+      "g": "p",
+      "e": {
+       "t": "tests-one-step",
+       "n": "misses-the-rule"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "20, 30, 40, 50",
+      "g": "p",
+      "e": {
+       "t": "tests-one-step",
+       "n": "misses-the-rule"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "11, 13, 15, 17",
+      "g": "p",
+      "e": {
+       "t": "tests-one-step",
+       "n": "misses-the-rule"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "18, 24, 30, 36",
+      "g": "p",
+      "e": {
+       "t": "tests-one-step",
+       "n": "misses-the-rule"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "8, 16, 24, 32",
+      "g": "p",
+      "e": {
+       "t": "tests-one-step",
+       "n": "misses-the-rule"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "12, 24, 36, 48",
+      "g": "p",
+      "e": {
+       "t": "tests-one-step",
+       "n": "misses-the-rule"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "10, 11, 12, 13",
+      "g": "p",
+      "e": {
+       "t": "tests-one-step",
+       "n": "misses-the-rule"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "25, 30, 35, 40",
+      "g": "p",
+      "e": {
+       "t": "tests-one-step",
+       "n": "misses-the-rule"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "16, 20, 24, 28",
+      "g": "p",
+      "e": {
+       "t": "tests-one-step",
+       "n": "misses-the-rule"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "12, 14, 21, 24",
+      "g": "n",
+      "e": {
+       "t": "tests-one-step",
+       "p": "tests-one-step"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "10, 15, 18, 27",
+      "g": "n",
+      "e": {
+       "t": "tests-one-step",
+       "p": "tests-one-step"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "16, 18, 24, 48",
+      "g": "n",
+      "e": {
+       "t": "tests-one-step",
+       "p": "tests-one-step"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "8, 12, 16, 24",
+      "g": "n",
+      "e": {
+       "t": "tests-one-step",
+       "p": "tests-one-step"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "14, 16, 24, 28",
+      "g": "n",
+      "e": {
+       "t": "tests-one-step",
+       "p": "tests-one-step"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "9, 12, 18, 21",
+      "g": "n",
+      "e": {
+       "t": "tests-one-step",
+       "p": "tests-one-step"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "16, 20, 30, 34",
+      "g": "n",
+      "e": {
+       "t": "tests-one-step",
+       "p": "tests-one-step"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "10, 20, 25, 50",
+      "g": "n",
+      "e": {
+       "t": "tests-one-step",
+       "p": "tests-one-step"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "12, 18, 22, 33",
+      "g": "n",
+      "e": {
+       "t": "tests-one-step",
+       "p": "tests-one-step"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "11, 12, 16, 32",
+      "g": "n",
+      "e": {
+       "t": "tests-one-step",
+       "p": "tests-one-step"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "20, 24, 36, 40",
+      "g": "n",
+      "e": {
+       "t": "tests-one-step",
+       "p": "tests-one-step"
+      },
+      "w": "w37"
+     },
+     {
+      "t": "15, 18, 27, 30",
+      "g": "n",
+      "e": {
+       "t": "tests-one-step",
+       "p": "tests-one-step"
+      },
+      "w": "w38"
+     },
+     {
+      "t": "18, 20, 30, 60",
+      "g": "n",
+      "e": {
+       "t": "tests-one-step",
+       "p": "tests-one-step"
+      },
+      "w": "w39"
+     }
+    ]
+   }
+  },
+  {
+   "id": "strips-that-grow",
+   "can": "grow",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "2 centimeters",
+      "r": "1.5",
+      "d": "1 centimeter",
+      "t": "2, 3, 4.5, 6.75, about 10.1",
+      "p": "2, 3, 4, 5, 6"
+     },
+     {
+      "b": "4 centimeters",
+      "r": "1.25",
+      "d": "1 centimeter",
+      "t": "4, 5, 6.25, about 7.8, about 9.8",
+      "p": "4, 5, 6, 7, 8"
+     },
+     {
+      "b": "1 centimeter",
+      "r": "2",
+      "d": "1 centimeter",
+      "t": "1, 2, 4, 8, 16",
+      "p": "1, 2, 3, 4, 5"
+     }
+    ]
+   },
+   "materials": "paper, ruler, pencil, scissors",
+   "setup": "shortest strip: {b} | row one: times {r} | row two: plus {d}",
+   "ask": "work out five lengths for each row, then cut five strips for each | stand each row on one line, like stairs | cover the numbers; look only at the last two strips of each row: where is the step easier to see? | complete the sentence aloud: with adding, the steps look ... at the top, because ... | check your lengths: times gives {t}; plus gives {p}",
+   "watch": [
+    {
+     "see": "both rows look alike at the start",
+     "means": "the first step is the same in both",
+     "next": "compare the last two strips, not the first two"
+    },
+    {
+     "see": "a length was rounded at each step",
+     "means": "small errors pile up",
+     "next": "keep the full number and round only when you cut"
+    },
+    {
+     "see": "you say that one row is prettier",
+     "means": "that is taste, and allowed",
+     "next": "say also which one keeps its steps in proportion"
+    }
+   ],
+   "safety": "scissors: cut at a table, away from your fingers"
+  },
+  {
+   "id": "a-notice-on-four-sizes",
+   "can": "use",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "a chess evening: title, date, room, what to bring, who runs it",
+      "r": "1.5"
+     },
+     {
+      "n": "a lost scarf: title, what it looks like, where it was lost, thank you",
+      "r": "2"
+     },
+     {
+      "n": "a plant swap: title, day, place, three rules, small print",
+      "r": "1.4"
+     }
+    ]
+   },
+   "materials": "paper, pencil, ruler",
+   "setup": "notice: {n} | height of the small text: 5 millimeters | ratio: {r}",
+   "ask": "work out four letter heights: one step down or up from 5 millimeters until you have four | write beside each height which line of the notice gets it, and why | draw light lines at these heights and letter the notice by hand | hang it up and look from the other side of the room: which two heights can you not tell apart? | change one height against the scale if that helps, and write down your reason",
+   "watch": [
+    {
+     "see": "every line got its own height",
+     "means": "the scale was used up because it was there",
+     "next": "let lines with the same job share a height"
+    },
+    {
+     "see": "the lowest step is too small to write",
+     "means": "dividing goes below what a hand or an eye can manage",
+     "next": "stop one step earlier"
+    },
+    {
+     "see": "the changed height is off the scale",
+     "means": "fine, if the reason names the reader",
+     "next": "say the reason in one sentence"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the golden ratio itself": "golden-ratio-in-design",
+  "which level looks stronger": "typography-as-hierarchy-element",
+  "pairs of typefaces": "type-pairing-and-hierarchy"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Interval_(music)",
+  "plain arithmetic, computed by script"
+ ],
+ "lines": {
+  "step.i1": "Which size comes next, one step up?",
+  "step.i1.why": "One step up is one multiplication: 17 × 1.5 = 25.5.",
+  "step.i2": "You go up one step from the base. Where do you land?",
+  "step.i2.why": "One step up is one multiplication: 15 × 1.25 = 18.75.",
+  "step.i3": "Which size comes next, one step up?",
+  "step.i3.why": "One step up is one multiplication: 14 × 1.2 = 16.8.",
+  "step.i4": "You go up one step from the base. Where do you land?",
+  "step.i4.why": "One step up is one multiplication: 11 × 1.5 = 16.5.",
+  "step.i5": "Which size comes next, one step up?",
+  "step.i5.why": "One step up is one multiplication: 13 × 1.4 = 18.2.",
+  "step.i6": "You go up one step from the base. Where do you land?",
+  "step.i6.why": "One step up is one multiplication: 18 × 1.25 = 22.5.",
+  "step.i7": "Which size comes next, one step up?",
+  "step.i7.why": "One step up is one multiplication: 22 × 1.2 = 26.4.",
+  "step.i8": "How large is the title?",
+  "step.i8.why": "Multiply twice: 10 × 1.5 = 15, and 15 × 1.5 = 22.5.",
+  "step.i9": "How large is the title?",
+  "step.i9.why": "Multiply twice: 9 × 1.5 = 13.5, and 13.5 × 1.5 = 20.25.",
+  "step.i10": "How large is the title?",
+  "step.i10.why": "Multiply twice: 20 × 1.25 = 25, and 25 × 1.25 = 31.25.",
+  "step.i11": "How large is the title?",
+  "step.i11.why": "Multiply twice: 15 × 1.2 = 18, and 18 × 1.2 = 21.6.",
+  "step.i12": "How large is the title?",
+  "step.i12.why": "Multiply twice: 10 × 1.4 = 14, and 14 × 1.4 = 19.6.",
+  "step.i13": "How large is the title?",
+  "step.i13.why": "Multiply twice: 9 × 2 = 18, and 18 × 2 = 36.",
+  "step.i14": "How large is the caption?",
+  "step.i14.why": "Going down means dividing: 20 ÷ 1.5 = 13.33, rounded.",
+  "step.i15": "How large is the caption?",
+  "step.i15.why": "Going down means dividing: 18 ÷ 1.25 = 14.4.",
+  "step.i16": "How large is the caption?",
+  "step.i16.why": "Going down means dividing: 30 ÷ 1.2 = 25.",
+  "step.i17": "How large is the caption?",
+  "step.i17.why": "Going down means dividing: 28 ÷ 1.4 = 20.",
+  "step.i18": "How large is the caption?",
+  "step.i18.why": "Going down means dividing: 33 ÷ 1.5 = 22.",
+  "step.i19": "Which ratio made this row?",
+  "step.i19.why": "18 ÷ 12 and 27 ÷ 18 both give 1.5.",
+  "step.i20": "Which ratio made this row?",
+  "step.i20.why": "40 ÷ 32 and 50 ÷ 40 both give 1.25.",
+  "step.i21": "Which ratio made this row?",
+  "step.i21.why": "35 ÷ 25 and 49 ÷ 35 both give 1.4.",
+  "step.i22": "Which ratio made this row?",
+  "step.i22.why": "36 ÷ 27 and 48 ÷ 36 both give four thirds, about 1.33.",
+  "step.i23": "One size is wrong. Which one?",
+  "step.i23.why": "With ratio 1.5 it should be 27; all the other sizes follow the rule.",
+  "step.i24": "One size is wrong. Which one?",
+  "step.i24.why": "With ratio 1.2 it should be 14.4; all the other sizes follow the rule.",
+  "step.i25": "One size is wrong. Which one?",
+  "step.i25.why": "With ratio 2 it should be 32; all the other sizes follow the rule.",
+  "step.i26": "One size is wrong. Which one?",
+  "step.i26.why": "With ratio 1.25 it should be 20; all the other sizes follow the rule.",
+  "step.i27": "What did Kim do?",
+  "step.i27.why": "16 + 1.5 is 17.5. A scale multiplies: 16 × 1.5 = 24.",
+  "step.i28": "Which one gives sizes that are hard to tell apart?",
+  "step.i28.why": "A goes 16, 17.6, 19.4; B goes 16, 25.6, 41. Small ratios give close neighbors.",
+  "step.i29": "What is wrong with this “so”?",
+  "step.i29.why": "The ratio decides how far the sizes lie apart. Whether the page works depends on much else, and readers can tell you.",
+  "step.i30": "What is a sensible step?",
+  "step.i30.why": "A scale is a list to choose from. You need not use every size on it.",
+  "step.i31": "What may you do?",
+  "step.i31.why": "You can use a lower step on a small screen and still stay on the scale.",
+  "step.i32": "Which row stays closer to the ratio?",
+  "step.i32.why": "Each rounding adds a small error, and the next multiplication carries it on.",
+  "step.i33": "What does the name prove about the page?",
+  "step.i33.why": "Tones and type sizes are different things. The name only tells you the number 1.5.",
+  "step.i34": "What would a shared scale change?",
+  "step.i34.why": "It makes the list of sizes short and common to all. Which size goes where is still a decision.",
+  "step.i35": "From 12 to 16 you see a difference. Why hardly from 60 to 64?",
+  "step.i35.why": "From 12 to 16 the size grows by a third, from 60 to 64 only by a fifteenth.",
+  "row": "How was this row of type sizes made?",
+  "row.t": "Each size divided by the one before gives the same number.",
+  "row.p": "Each size minus the one before gives the same amount.",
+  "row.n": "Neither the quotients nor the differences stay the same.",
+  "row.w1": "Divide neighbors: 12 ÷ 8 and 18 ÷ 12 give the same number, 1.5.",
+  "row.w2": "Divide neighbors: 24 ÷ 16 and 36 ÷ 24 give the same number, 1.5.",
+  "row.w3": "Divide neighbors: 16 ÷ 8 and 32 ÷ 16 give the same number, 2.",
+  "row.w4": "Divide neighbors: 20 ÷ 16 and 25 ÷ 20 give the same number, 1.25.",
+  "row.w5": "Divide neighbors: 40 ÷ 32 and 50 ÷ 40 give the same number, 1.25.",
+  "row.w6": "Divide neighbors: 11 ÷ 10 and 12.1 ÷ 11 give the same number, 1.1.",
+  "row.w7": "Divide neighbors: 22 ÷ 20 and 24.2 ÷ 22 give the same number, 1.1.",
+  "row.w8": "Divide neighbors: 12 ÷ 9 and 16 ÷ 12 give the same number, about 1.33.",
+  "row.w9": "Divide neighbors: 36 ÷ 27 and 48 ÷ 36 give the same number, about 1.33.",
+  "row.w10": "Divide neighbors: 30 ÷ 25 and 36 ÷ 30 give the same number, 1.2.",
+  "row.w11": "Divide neighbors: 60 ÷ 50 and 72 ÷ 60 give the same number, 1.2.",
+  "row.w12": "Divide neighbors: 14 ÷ 10 and 19.6 ÷ 14 give the same number, 1.4.",
+  "row.w13": "Divide neighbors: 35 ÷ 25 and 49 ÷ 35 give the same number, 1.4.",
+  "row.w14": "Each size is 4 more than the one before. Dividing gives 1.33, then 1.25.",
+  "row.w15": "Each size is 4 more than the one before. Dividing gives 1.4, then 1.29.",
+  "row.w16": "Each size is 8 more than the one before. Dividing gives 1.5, then 1.33.",
+  "row.w17": "Each size is 3 more than the one before. Dividing gives 1.33, then 1.25.",
+  "row.w18": "Each size is 7 more than the one before. Dividing gives 1.5, then 1.33.",
+  "row.w19": "Each size is 10 more than the one before. Dividing gives 1.5, then 1.33.",
+  "row.w20": "Each size is 2 more than the one before. Dividing gives 1.18, then 1.15.",
+  "row.w21": "Each size is 6 more than the one before. Dividing gives 1.33, then 1.25.",
+  "row.w22": "Each size is 8 more than the one before. Dividing gives 2, then 1.5.",
+  "row.w23": "Each size is 12 more than the one before. Dividing gives 2, then 1.5.",
+  "row.w24": "Each size is 1 more than the one before. Dividing gives 1.1, then 1.09.",
+  "row.w25": "Each size is 5 more than the one before. Dividing gives 1.2, then 1.17.",
+  "row.w26": "Each size is 4 more than the one before. Dividing gives 1.25, then 1.2.",
+  "row.w27": "The steps are 2, 7, 3. Dividing gives 1.17, 1.5, 1.14. Neither stays the same.",
+  "row.w28": "The steps are 5, 3, 9. Dividing gives 1.5, 1.2, 1.5. Neither stays the same.",
+  "row.w29": "The steps are 2, 6, 24. Dividing gives 1.13, 1.33, 2. Neither stays the same.",
+  "row.w30": "The steps are 4, 4, 8. Dividing gives 1.5, 1.33, 1.5. Neither stays the same.",
+  "row.w31": "The steps are 2, 8, 4. Dividing gives 1.14, 1.5, 1.17. Neither stays the same.",
+  "row.w32": "The steps are 3, 6, 3. Dividing gives 1.33, 1.5, 1.17. Neither stays the same.",
+  "row.w33": "The steps are 4, 10, 4. Dividing gives 1.25, 1.5, 1.13. Neither stays the same.",
+  "row.w34": "The steps are 10, 5, 25. Dividing gives 2, 1.25, 2. Neither stays the same.",
+  "row.w35": "The steps are 6, 4, 11. Dividing gives 1.5, 1.22, 1.5. Neither stays the same.",
+  "row.w36": "The steps are 1, 4, 16. Dividing gives 1.09, 1.33, 2. Neither stays the same.",
+  "row.w37": "The steps are 4, 12, 4. Dividing gives 1.2, 1.5, 1.11. Neither stays the same.",
+  "row.w38": "The steps are 3, 9, 3. Dividing gives 1.2, 1.5, 1.11. Neither stays the same.",
+  "row.w39": "The steps are 2, 10, 30. Dividing gives 1.11, 1.5, 2. Neither stays the same."
+ }
+}

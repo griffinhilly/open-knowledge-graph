@@ -27,56 +27,84 @@ status: validated
 # Applying Gestalt Principles to Design
 
 ## Core Idea
-Gestalt principles describe how humans naturally group visual elements: proximity (nearness), similarity (shared attributes), continuity (smooth paths), closure (completing incomplete shapes), and figure-ground (distinguishing foreground from background). Designers apply these principles intentionally to create harmonious compositions and clear information structures that feel intuitive to users.
+People join things that are near, alike, in one field, or on one smooth line. They do this whether you meant it or not. So compare what is meant to belong together with what seems to. Where the two differ, a sign misleads. Mend that sign first, before you add new ones.
 
 ## How It's Best Learned
-Redesign an existing layout using Gestalt principles. Identify how proximity, similarity, and other laws are either supporting or undermining the intended organization and reorganize accordingly.
+Work alone or with any partner. Choose a page, and take paper and a pencil.
+
+1. Write a list: what on the page belongs together by its meaning?
+2. Turn the page upside down. Circle what seems to belong together.
+3. Compare the circles with your list.
+4. For each difference, name the sign: near, alike, one field or smooth line.
+5. Change only that sign, on a sketch, and look again.
+6. Imagine the page copied in black and white. Which sign is lost?
+
+If you are stuck, take one color. Ask whether it means the same in every place.
+
+## Common Misconceptions
+
+- “If I did not mean it, nobody will read it.” An accident of color or place is read as a message.
+- “More lines and boxes make it clearer.” They can work against a grouping that was fine.
+- “A sign with one exception is still a good sign.” After one exception readers cannot trust it.
+- “Color is enough.” It is lost in a gray copy, and some people cannot tell certain colors apart.
 
 ## Questions
 
 ```yaml
-- question: "A web form has five input fields. The designer wants users to perceive them as two groups: Name/Email/Phone, then Message/Subject. What is the most effective way to achieve this using Gestalt principles?"
+- question: "Four cards: two on the left are blue, two on the right are red. Left are “open” and “done”, right are “open” and “done”. Which sign shows the kind?"
   type: multiple-choice
   options:
-    - "Make all five fields the same color to signal they belong to the same form"
-    - "Add a visible border around each group"
-    - "Ensure the vertical space between the two groups is noticeably larger than the space between fields within each group"
-    - "Label each group with a bold header"
-  answer: 2
-  explanation: "Proximity is the most powerful grouping principle — elements closer together are automatically perceived as belonging together. The key is *relative* spacing: the gap between the two groups must be noticeably larger than the gaps within each group. Labels and borders can reinforce grouping but if the spatial relationships don't already convey it, users will struggle. When within-group and between-group spacing are similar, the grouping becomes ambiguous regardless of other visual cues."
+    - "the color"
+    - "the place"
+    - "both of the signs"
+    - "neither sign"
+  answer: 3
+  explanation: "Each side and each color holds both kinds. Color and place agree with each other, but not with the meaning."
 
-- question: "A designer uses the same shade of blue for both hyperlinks and section headers. Which Gestalt principle is being violated, and what is the likely consequence?"
+- question: "Links are blue, and two plain headings are blue too. What will some readers do, and why?"
   type: multiple-choice
   options:
-    - "Continuity — the eye will not follow the intended reading path"
-    - "Similarity — users will automatically group headers with links and expect them to be clickable"
-    - "Closure — the page will feel visually incomplete"
-    - "Figure-ground — foreground and background will be confused"
-  answer: 1
-  explanation: "Similarity groups elements that share visual attributes (color, shape, size). Giving headers and links the same blue causes users to categorize them together — meaning they will try to click on headers expecting interaction. Gestalt principles operate automatically; when they work against your design intent, users experience confusion even when the information is technically present. The fix is to use distinct colors to create categorical separation between interactive and non-interactive elements."
+    - "Skip the headings, since blue is pale."
+    - "Read the links first, since they are longer."
+    - "Leave the page at once, since blue is a cold color."
+    - "Tap the headings, since they look like links."
+  answer: 3
+  explanation: "Things that look alike are taken for the same kind. A second color for headings ends the confusion."
 
-- question: "Gestalt principles operate automatically in human perception — they work whether or not a designer intended them to."
-  type: true-false
-  answer: true
-  explanation: "Gestalt principles are not design rules imposed from outside — they describe how the human visual system actually organizes sensory input into coherent wholes. Proximity, similarity, continuity, closure, and figure-ground occur automatically in response to whatever visual field a person encounters. This is why understanding them is so powerful for designers: you can't prevent them from operating, so you must channel them to support your intended organization rather than work against it."
-
-- question: "Adding more visual elements — borders, icons, labels, dividers — always makes a layout clearer by giving users more information to understand the structure."
+- question: "If you did not mean anything by a color, readers will ignore it."
   type: true-false
   answer: false
-  explanation: "More visual elements can introduce noise that competes with or overrides the natural perceptual groupings that Gestalt principles would otherwise produce. Closure allows designers to imply boundaries without drawing them: a card layout with good spacing communicates its structure clearly without needing borders on all four sides. Visual complexity can actually undermine clarity when the added elements fight against the automatic perceptual groupings that proximity, similarity, and continuity already create."
+  explanation: "They see one red card among blue ones and look for the reason. Signs work without your intention."
 
-- question: "Explain how proximity works in layout design and why the *relative* amount of spacing matters more than the absolute amount of space."
+- question: "When a layout confuses people, the best first step is to add boxes and icons."
+  type: true-false
+  answer: false
+  explanation: "First find the sign that says something false, and change it. New signs on top of a wrong one make more noise."
+
+- question: "A plan uses circles for free seats and squares for taken ones. One taken seat is drawn as a circle. Why does a single slip matter, and what second sign could help?"
   type: short-answer
-  answer: "Proximity works by making physical nearness signal group membership — elements that are close together are perceived as belonging together. What matters is the ratio of within-group spacing to between-group spacing, not the absolute pixel values. If fields within a group are 8px apart and groups are 16px apart, the grouping reads clearly. If both are 12px apart, the grouping disappears even though both spacings are individually 'reasonable.' The visual system compares relationships, not absolute distances."
-  explanation: "This relational nature of proximity is what makes it tricky to apply in practice. A designer can have generous spacing throughout a layout and still produce visual confusion if the relative ratios don't support the intended grouping. The practical rule is: the space between groups must be visibly, unambiguously larger than the space within groups — not just a little larger, but clearly larger."
+  answer: "Now a circle can mean free or taken, so nobody can trust any circle. A second sign, for example a cross or the word “taken”, would catch the slip."
+  explanation: "A sign is only useful if it holds in every case. Two signs that agree also survive if one of them is lost."
 ```
 
 ## Explainer
 
-From your study of Gestalt principles in visual perception, you understand the core laws — proximity, similarity, continuity, closure, and figure-ground — as descriptions of how the human visual system automatically organizes sensory input into coherent wholes. Applying these principles to design means deliberately structuring layouts so that the viewer's automatic perceptual grouping aligns with the intended information structure. When Gestalt principles work with your design, everything feels intuitive. When they work against it, users struggle even if the information is technically present.
+A page sends signs. Things that are near seem to belong together. That is called closeness, or proximity. Things that are alike do too, which is likeness, or similarity. So do things in one field, called common region, and things on one smooth line, called continuity. Closure means that a shape with a gap can still look closed. Figure and ground means that some things stand out as figures on a background.
 
-**Proximity** is the most powerful and frequently used principle in layout design. Elements that are close together are perceived as belonging to the same group. A form with a label directly above its input field reads as a single unit; the same label positioned equidistant between two fields creates ambiguity. In practice, this means the space *between* groups must be noticeably larger than the space *within* groups. If you have a list of contact cards, the vertical gap between cards should be larger than the gap between elements inside each card (name, email, phone). Violating this ratio — making internal spacing too generous or external spacing too tight — confuses the grouping and forces users to read rather than scan.
+These signs work whether you meant them or not. So check your work in four steps. What is meant? What is seen? Where do they differ? Which sign must change?
 
-**Similarity** reinforces grouping through shared visual attributes: color, shape, size, or orientation. In a dashboard with multiple data widgets, giving all "status" indicators the same icon shape and all "action" buttons the same color creates instant categorical grouping without any explicit labels. Combined with proximity, similarity creates a two-layer organizational system — proximity groups items spatially, similarity groups them categorically. This is how a well-designed navigation bar works: items are grouped by spatial proximity into sections, and within sections, the active item is distinguished by a change in color or weight (similarity breaking to signal state).
+Here is an example. A board has eight cards for club duties: four “kitchen” and four “garden”. You mean two groups. The maker used yellow and white paper as it came. Kitchen has three yellow cards and one white. Garden has two of each. All the gaps are equal.
 
-**Closure** and **continuity** are particularly useful in more complex compositions. Closure — the tendency to perceive incomplete shapes as complete — allows designers to imply boundaries without drawing them. A card layout does not need a visible border on all four sides if the content alignment and spacing already imply the rectangle. Continuity — the preference for smooth, flowing paths — guides the eye along intended reading sequences. Aligning elements along a shared axis or edge creates a visual path that the eye follows naturally. When you understand these principles as design tools rather than just perceptual curiosities, layout decisions become more deliberate: you are not just placing elements where they fit, you are orchestrating the viewer's automatic perceptual response to create the reading order, groupings, and emphasis you intend.
+What is seen? Yellow cards and white cards. The color has nothing to do with the meaning.
+
+A first repair: put kitchen on the left and garden on the right, with a wide gap between. Now place tells the truth, but the colors still pull the other way.
+
+A second repair: make all kitchen cards yellow and all garden cards white. Now both signs agree. Test it in a gray copy. The color is weak there, but place still works.
+
+One exception spoils a sign. A single yellow garden card would make readers doubt the color.
+
+You often need less than you think. Three sides of a frame, or just the corners, can be enough, since the eye closes the rest. Often the gaps alone do the job.
+
+Text needs a calm ground behind it. On a busy picture, letters and background mix.
+
+To test your page, cover the words. Then ask somebody what belongs together, or ask yourself the next day.

@@ -1,0 +1,1166 @@
+{
+ "topic": "tax-planning-and-liability-management",
+ "learner": "self",
+ "understand": {
+  "plan": "planning looks ahead: what will the tax of the year be, and what is set aside for it?",
+  "lawful": "using a rule that the law offers is allowed; hiding income or making up costs is a crime",
+  "hold": "withholding is what is taken off each pay; W-4 is the form that sets it; the aim is close to the tax of the year",
+  "choice": "some people like a refund, some like more each month; both are fair",
+  "time": "some accounts are taxed now, some later; which one is better depends on the rate then, and nobody knows it",
+  "life": "a child, a second job, a wedding, a move: look again"
+ },
+ "can": {
+  "law": {
+   "claim": "recognize",
+   "does": "tells planning from cheating and from what does not matter"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "works out what must be set aside and what a deduction saves"
+  },
+  "plan": {
+   "claim": "explain",
+   "does": "finds what a tax plan overlooks"
+  },
+  "look": {
+   "claim": "transfer",
+   "does": "makes a half-year check for an invented worker"
+  }
+ },
+ "errors": {
+  "allowedornot-as-a": {
+   "looks": "puts something else under \"allowed: the law offers it\"",
+   "suggests": "may think that each saving is lawful, or look for the lowest number",
+   "next": "would it be written down just as it happened?"
+  },
+  "allowedornot-as-x": {
+   "looks": "puts something else under \"against the law\"",
+   "suggests": "may think that paying less is always cheating",
+   "next": "is anything on the form untrue?"
+  },
+  "allowedornot-as-n": {
+   "looks": "puts something else under \"it changes nothing in the tax\"",
+   "suggests": "may have missed that it changes the form",
+   "next": "is there a line for it?"
+  },
+  "gives-the-year": {
+   "looks": "gives the sum for all that is left",
+   "suggests": "may have stopped one step early",
+   "next": "share it by the months or paydays that are left"
+  },
+  "gives-paid": {
+   "looks": "gives what was paid already",
+   "suggests": "may have answered another question",
+   "next": "what is still missing?"
+  },
+  "gives-the-rate": {
+   "looks": "gives the rate",
+   "suggests": "may have mixed up percent and amount",
+   "next": "percent of what?"
+  },
+  "cost-not-saving": {
+   "looks": "gives what it costs in the end",
+   "suggests": "may have answered another question",
+   "next": "what is saved in tax?"
+  },
+  "thinks-nothing-is-saved": {
+   "looks": "gives the full amount",
+   "suggests": "may have missed that the tax gets smaller",
+   "next": "what does the tax office not get now?"
+  },
+  "saving-not-cost": {
+   "looks": "gives the saving",
+   "suggests": "may have answered another question",
+   "next": "the price less this"
+  },
+  "shares-by-all": {
+   "looks": "shares by all paydays of the year",
+   "suggests": "may have shared by the whole year",
+   "next": "only the months or paydays that are left can carry it"
+  },
+  "point-slipped": {
+   "looks": "the digits fit, the size does not",
+   "suggests": "the point may have moved one place",
+   "next": "find 10% first"
+  },
+  "adds-the-saving": {
+   "looks": "adds the saving",
+   "suggests": "may have lost the direction",
+   "next": "less tax makes it cheaper"
+  },
+  "percent-as-dollars": {
+   "looks": "takes the percent off as dollars",
+   "suggests": "both are numbers",
+   "next": "work out the percent of the amount first"
+  },
+  "takes-the-sum-for-the-saving": {
+   "looks": "takes the whole deduction for the saving",
+   "suggests": "the number is there",
+   "next": "the rate decides how much of it is saved"
+  },
+  "spends-to-save": {
+   "looks": "spends a dollar to save a part of it",
+   "suggests": "the word deduction sounds like money",
+   "next": "how much is left in the pocket?"
+  },
+  "set-once": {
+   "looks": "sets it once and forgets it",
+   "suggests": "the form is done",
+   "next": "what has changed since?"
+  },
+  "hiding-is-planning": {
+   "looks": "takes hiding for planning",
+   "suggests": "both make the tax smaller",
+   "next": "would it stand on the form as it is?"
+  },
+  "planning-is-cheating": {
+   "looks": "takes a lawful rule for a trick",
+   "suggests": "less tax sounds wrong",
+   "next": "does the law offer it?"
+  },
+  "one-taste-for-all": {
+   "looks": "takes the own taste for the rule",
+   "suggests": "it feels right",
+   "next": "what does the other person need?"
+  },
+  "sure-of-the-future": {
+   "looks": "is sure of a rate that nobody knows",
+   "suggests": "a guess is said like a fact",
+   "next": "what if it turns out the other way?"
+  },
+  "does-not-fit-the-scene": {
+   "looks": "picks something that sounds possible",
+   "suggests": "may have gone by what sounds right",
+   "next": "read the scene again: what follows from it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "allowed-or-not",
+   "can": "law",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "allowedornot",
+    "groups": {
+     "a": "allowed: the law offers it",
+     "x": "against the law",
+     "n": "it changes nothing in the tax"
+    },
+    "items": [
+     {
+      "t": "Asking for a credit for a child who lives there",
+      "g": "a",
+      "e": {
+       "x": "allowedornot-as-x",
+       "n": "allowedornot-as-n"
+      }
+     },
+     {
+      "t": "Taking the standard deduction",
+      "g": "a",
+      "e": {
+       "x": "allowedornot-as-x",
+       "n": "allowedornot-as-n"
+      }
+     },
+     {
+      "t": "Paying into a retirement account that lowers this year's tax",
+      "g": "a",
+      "e": {
+       "x": "allowedornot-as-x",
+       "n": "allowedornot-as-n"
+      }
+     },
+     {
+      "t": "Taking off student loan interest that was really paid, within the limits",
+      "g": "a",
+      "e": {
+       "x": "allowedornot-as-x",
+       "n": "allowedornot-as-n"
+      }
+     },
+     {
+      "t": "Using the credit for child care while both parents work",
+      "g": "a",
+      "e": {
+       "x": "allowedornot-as-x",
+       "n": "allowedornot-as-n"
+      }
+     },
+     {
+      "t": "Listing gifts one by one, when that comes to more",
+      "g": "a",
+      "e": {
+       "x": "allowedornot-as-x",
+       "n": "allowedornot-as-n"
+      }
+     },
+     {
+      "t": "Using the credit for workers with low pay",
+      "g": "a",
+      "e": {
+       "x": "allowedornot-as-x",
+       "n": "allowedornot-as-n"
+      }
+     },
+     {
+      "t": "Counting the real cost of flour in a cake business",
+      "g": "a",
+      "e": {
+       "x": "allowedornot-as-x",
+       "n": "allowedornot-as-n"
+      }
+     },
+     {
+      "t": "Using a credit for a year of college",
+      "g": "a",
+      "e": {
+       "x": "allowedornot-as-x",
+       "n": "allowedornot-as-n"
+      }
+     },
+     {
+      "t": "Paying into a health savings account that counts",
+      "g": "a",
+      "e": {
+       "x": "allowedornot-as-x",
+       "n": "allowedornot-as-n"
+      }
+     },
+     {
+      "t": "Leaving cash jobs off the return",
+      "g": "x",
+      "e": {
+       "a": "allowedornot-as-a",
+       "n": "allowedornot-as-n"
+      }
+     },
+     {
+      "t": "Naming a niece who lives elsewhere as one's own child",
+      "g": "x",
+      "e": {
+       "a": "allowedornot-as-a",
+       "n": "allowedornot-as-n"
+      }
+     },
+     {
+      "t": "Writing 40 trips where there were 10",
+      "g": "x",
+      "e": {
+       "a": "allowedornot-as-a",
+       "n": "allowedornot-as-n"
+      }
+     },
+     {
+      "t": "Using the number of a person who has died",
+      "g": "x",
+      "e": {
+       "a": "allowedornot-as-a",
+       "n": "allowedornot-as-n"
+      }
+     },
+     {
+      "t": "Paying a worker in secret, so that nobody counts it",
+      "g": "x",
+      "e": {
+       "a": "allowedornot-as-a",
+       "n": "allowedornot-as-n"
+      }
+     },
+     {
+      "t": "Making up a gift to a church",
+      "g": "x",
+      "e": {
+       "a": "allowedornot-as-a",
+       "n": "allowedornot-as-n"
+      }
+     },
+     {
+      "t": "Keeping two sets of books, one of them for the tax office",
+      "g": "x",
+      "e": {
+       "a": "allowedornot-as-a",
+       "n": "allowedornot-as-n"
+      }
+     },
+     {
+      "t": "Calling the family's vacation a business trip",
+      "g": "x",
+      "e": {
+       "a": "allowedornot-as-a",
+       "n": "allowedornot-as-n"
+      }
+     },
+     {
+      "t": "Signing for somebody else without asking",
+      "g": "x",
+      "e": {
+       "a": "allowedornot-as-a",
+       "n": "allowedornot-as-n"
+      }
+     },
+     {
+      "t": "Saying that a job ended, though it goes on",
+      "g": "x",
+      "e": {
+       "a": "allowedornot-as-a",
+       "n": "allowedornot-as-n"
+      }
+     },
+     {
+      "t": "Using a blue pen and not a black one",
+      "g": "n",
+      "e": {
+       "a": "allowedornot-as-a",
+       "x": "allowedornot-as-x"
+      }
+     },
+     {
+      "t": "Buying groceries in another town",
+      "g": "n",
+      "e": {
+       "a": "allowedornot-as-a",
+       "x": "allowedornot-as-x"
+      }
+     },
+     {
+      "t": "Moving 100 dollars from checking to savings",
+      "g": "n",
+      "e": {
+       "a": "allowedornot-as-a",
+       "x": "allowedornot-as-x"
+      }
+     },
+     {
+      "t": "Being paid on Friday and not on Thursday, in the same month",
+      "g": "n",
+      "e": {
+       "a": "allowedornot-as-a",
+       "x": "allowedornot-as-x"
+      }
+     },
+     {
+      "t": "Paying rent for an apartment to live in, on the federal return",
+      "g": "n",
+      "e": {
+       "a": "allowedornot-as-a",
+       "x": "allowedornot-as-x"
+      }
+     },
+     {
+      "t": "Checking the sums a second time",
+      "g": "n",
+      "e": {
+       "a": "allowedornot-as-a",
+       "x": "allowedornot-as-x"
+      }
+     },
+     {
+      "t": "Keeping the papers in a green folder",
+      "g": "n",
+      "e": {
+       "a": "allowedornot-as-a",
+       "x": "allowedornot-as-x"
+      }
+     },
+     {
+      "t": "A haircut before a job interview",
+      "g": "n",
+      "e": {
+       "a": "allowedornot-as-a",
+       "x": "allowedornot-as-x"
+      }
+     },
+     {
+      "t": "Giving a birthday gift to a friend",
+      "g": "n",
+      "e": {
+       "a": "allowedornot-as-a",
+       "x": "allowedornot-as-x"
+      }
+     },
+     {
+      "t": "Filing on a Tuesday",
+      "g": "n",
+      "e": {
+       "a": "allowedornot-as-a",
+       "x": "allowedornot-as-x"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "plan-the-year",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "plantheyear",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Tax for the year: $660. 6 months are over, $180 are paid. 6 months are left.",
+      "a": "$80",
+      "no": {
+       "$480": "gives-the-year",
+       "$180": "gives-paid"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Oren may take $1,650 off the taxed income. All of it would have been taxed at 22%.",
+      "a": "$363",
+      "no": {
+       "$22": "gives-the-rate",
+       "$1,287": "cost-not-saving"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Ivo pays $1,550 into an account that lowers this year’s taxed income. The rate is 10%.",
+      "a": "$1,395",
+      "no": {
+       "$1,550": "thinks-nothing-is-saved",
+       "$155": "saving-not-cost"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Ben expects a tax of $740. So far $380 went in. Equal parts for the last 6 months.",
+      "a": "$60",
+      "no": {
+       "$360": "gives-the-year",
+       "$30": "shares-by-all"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Rate 20%. A deduction of $450.",
+      "a": "$90",
+      "no": {
+       "$20": "gives-the-rate",
+       "$9": "point-slipped"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A lawful deduction costs $350 and saves 20% of that in tax.",
+      "a": "$280",
+      "no": {
+       "$420": "adds-the-saving",
+       "$330": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Needed by December: $540. Paid by now: $300. Months to go: 4.",
+      "a": "$60",
+      "no": {
+       "$45": "shares-by-all",
+       "$20": "shares-by-all"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "$200 less of income is taxed. The rate on this part is 10%.",
+      "a": "$20",
+      "no": {
+       "$200": "takes-the-sum-for-the-saving",
+       "$180": "cost-not-saving"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Paid out: $950. The tax falls by 12% of it.",
+      "a": "$836",
+      "no": {
+       "$114": "saving-not-cost",
+       "$1,064": "adds-the-saving"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Tax for the year: $1,300. 3 months are over, $400 are paid. 9 months are left.",
+      "a": "$100",
+      "no": {
+       "$900": "gives-the-year",
+       "$75": "shares-by-all"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Goran may take $650 off the taxed income. All of it would have been taxed at 20%.",
+      "a": "$130",
+      "no": {
+       "$20": "gives-the-rate",
+       "$13": "point-slipped"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Zoe pays $750 into an account that lowers this year’s taxed income. The rate is 12%.",
+      "a": "$660",
+      "no": {
+       "$840": "adds-the-saving",
+       "$738": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Mateo expects a tax of $380. So far $80 went in. Equal parts for the last 3 months.",
+      "a": "$100",
+      "no": {
+       "$25": "shares-by-all",
+       "$80": "gives-paid"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Rate 22%. A deduction of $800.",
+      "a": "$176",
+      "no": {
+       "$800": "takes-the-sum-for-the-saving",
+       "$624": "cost-not-saving"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A lawful deduction costs $400 and saves 12% of that in tax.",
+      "a": "$352",
+      "no": {
+       "$48": "saving-not-cost",
+       "$388": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Needed by December: $1,620. Paid by now: $500. Months to go: 8.",
+      "a": "$140",
+      "no": {
+       "$1,120": "gives-the-year",
+       "$500": "gives-paid"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "$350 less of income is taxed. The rate on this part is 20%.",
+      "a": "$70",
+      "no": {
+       "$350": "takes-the-sum-for-the-saving",
+       "$7": "point-slipped"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Paid out: $900. The tax falls by 20% of it.",
+      "a": "$720",
+      "no": {
+       "$900": "thinks-nothing-is-saved",
+       "$180": "saving-not-cost"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Tax for the year: $1,500. 3 months are over, $240 are paid. 9 months are left.",
+      "a": "$140",
+      "no": {
+       "$125": "shares-by-all",
+       "$105": "shares-by-all"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Uma may take $200 off the taxed income. All of it would have been taxed at 22%.",
+      "a": "$44",
+      "no": {
+       "$200": "takes-the-sum-for-the-saving",
+       "$156": "cost-not-saving"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Leo pays $1,100 into an account that lowers this year’s taxed income. The rate is 10%.",
+      "a": "$990",
+      "no": {
+       "$1,100": "thinks-nothing-is-saved",
+       "$110": "saving-not-cost"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Oren expects a tax of $880. So far $400 went in. Equal parts for the last 6 months.",
+      "a": "$80",
+      "no": {
+       "$480": "gives-the-year",
+       "$400": "gives-paid"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Rate 22%. A deduction of $300.",
+      "a": "$66",
+      "no": {
+       "$300": "takes-the-sum-for-the-saving",
+       "$22": "gives-the-rate"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A lawful deduction costs $1,850 and saves 20% of that in tax.",
+      "a": "$1,480",
+      "no": {
+       "$1,850": "thinks-nothing-is-saved",
+       "$370": "saving-not-cost"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Needed by December: $560. Paid by now: $320. Months to go: 6.",
+      "a": "$40",
+      "no": {
+       "$20": "shares-by-all",
+       "$320": "gives-paid"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "$900 less of income is taxed. The rate on this part is 20%.",
+      "a": "$180",
+      "no": {
+       "$20": "gives-the-rate",
+       "$18": "point-slipped"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Paid out: $350. The tax falls by 22% of it.",
+      "a": "$273",
+      "no": {
+       "$427": "adds-the-saving",
+       "$328": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Tax for the year: $1,830. 3 months are over, $480 are paid. 9 months are left.",
+      "a": "$150",
+      "no": {
+       "$1,350": "gives-the-year",
+       "$480": "gives-paid"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Mina may take $1,850 off the taxed income. All of it would have been taxed at 10%.",
+      "a": "$185",
+      "no": {
+       "$1,850": "takes-the-sum-for-the-saving",
+       "$10": "gives-the-rate"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Wen pays $1,950 into an account that lowers this year’s taxed income. The rate is 12%.",
+      "a": "$1,716",
+      "no": {
+       "$1,950": "thinks-nothing-is-saved",
+       "$234": "saving-not-cost"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Emre expects a tax of $1,020. So far $420 went in. Equal parts for the last 10 months.",
+      "a": "$60",
+      "no": {
+       "$50": "shares-by-all",
+       "$420": "gives-paid"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Rate 10%. A deduction of $500.",
+      "a": "$50",
+      "no": {
+       "$10": "gives-the-rate",
+       "$5": "point-slipped"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "A lawful deduction costs $1,400 and saves 20% of that in tax.",
+      "a": "$1,120",
+      "no": {
+       "$1,680": "adds-the-saving",
+       "$1,380": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Needed by December: $720. Paid by now: $240. Months to go: 3.",
+      "a": "$160",
+      "no": {
+       "$60": "shares-by-all",
+       "$40": "shares-by-all"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "$1,100 less of income is taxed. The rate on this part is 20%.",
+      "a": "$220",
+      "no": {
+       "$1,100": "takes-the-sum-for-the-saving",
+       "$880": "cost-not-saving"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Paid out: $450. The tax falls by 10% of it.",
+      "a": "$405",
+      "no": {
+       "$45": "saving-not-cost",
+       "$440": "percent-as-dollars"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-the-plan-think-far-enough",
+   "can": "plan",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "doestheplanthi",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“I buy a machine for 1,000 that I do not need. It is a deduction, so I save 1,000.” The rate is 20%.",
+      "a": "It saves 200 and costs 1,000.",
+      "no": {
+       "It saves 800 and costs nothing.": "spends-to-save",
+       "Nothing, a deduction is free money.": "spends-to-save"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Mara had her second child in March. Her W-4 is from 2019.",
+      "a": "whether the form still fits her life",
+      "no": {
+       "nothing, since such a form is filled in only once": "set-once",
+       "how to leave the child off": "hiding-is-planning"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“Paying less tax is always cheating.”",
+      "a": "Some rules are made to be used.",
+      "no": {
+       "Cheating is fine if it is small.": "hiding-is-planning",
+       "Nothing, it is always wrong.": "planning-is-cheating"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Eli gets 2,400 back each spring and loves it. Fay wants 200 more each month.",
+      "a": "both, for themselves",
+      "no": {
+       "only Eli, for a refund is a gift": "one-taste-for-all",
+       "only Fay": "one-taste-for-all"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Account A is taxed when the money comes out, B before it goes in.",
+      "a": "the rate now and the rate later",
+      "no": {
+       "the name of the bank": "does-not-fit-the-scene",
+       "nothing, for account A always wins in the end": "sure-of-the-future"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“When I am old my rate will be 12%, I know it.”",
+      "a": "Nobody knows the rates of 40 years from now.",
+      "no": {
+       "The rate is always 12%.": "sure-of-the-future",
+       "Old people pay no tax.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Joel starts a second job. Each boss takes off tax as if it were his only pay.",
+      "a": "Too little is taken off in all.",
+      "no": {
+       "Too much is taken off, and that for sure.": "does-not-fit-the-scene",
+       "The second pay is free of tax.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A friend offers a paper for a gift that was never made.",
+      "a": "a crime, for both",
+      "no": {
+       "a clever plan": "hiding-is-planning",
+       "a deduction like any other": "hiding-is-planning"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Nora sets 100 a month aside for a tax of 1,500 in the spring.",
+      "a": "300 will be missing.",
+      "no": {
+       "It is just enough.": "does-not-fit-the-scene",
+       "300 are too much.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "1,000 before tax, or 780 after a tax of 22% now. Later the rate is 22% as well.",
+      "a": "780 in both ways",
+      "no": {
+       "1,000 in the first way": "does-not-fit-the-scene",
+       "nothing is lost either way": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“My cousin saves 900 with a special rule, so I will, too.”",
+      "a": "whether the rule fits this life",
+      "no": {
+       "how old the cousin is": "does-not-fit-the-scene",
+       "nothing, since rules are the same for all": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A shop owner writes his son's toys under “supplies.”",
+      "a": "They are private and do not belong there.",
+      "no": {
+       "They count as supplies if the shop is a small one.": "hiding-is-planning",
+       "They count half.": "hiding-is-planning"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "In November Rita sees that 50 a week too much was taken off all year.",
+      "a": "hand in a new W-4",
+      "no": {
+       "stop filing a return": "hiding-is-planning",
+       "nothing until she retires": "set-once"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A deduction of 500: person A has a rate of 10%, person B one of 24%.",
+      "a": "B saves more dollars.",
+      "no": {
+       "A saves more dollars.": "does-not-fit-the-scene",
+       "Both save 500.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“We can only plan taxes if we are rich.”",
+      "a": "Workers with low pay can claim credits.",
+      "no": {
+       "Only the rich have to pay any tax at all.": "does-not-fit-the-scene",
+       "Planning costs at least 1,000.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Ty plans with last year's numbers. This year he works half of the hours.",
+      "a": "Too much is set aside.",
+      "no": {
+       "Too little is set aside.": "does-not-fit-the-scene",
+       "The tax stays the same.": "set-once"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Whoever pays far too little during the year may owe a penalty.",
+      "a": "a look at the numbers in summer",
+      "no": {
+       "hiding the pay of the summer months": "hiding-is-planning",
+       "waiting for April": "set-once"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“I will move to a place with no income tax, and all will be cheaper.”",
+      "a": "other taxes, rent and pay there",
+      "no": {
+       "the color of the houses": "does-not-fit-the-scene",
+       "nothing, no tax means cheap": "sure-of-the-future"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "An ad: “A secret rule the tax office hates! 99 dollars.”",
+      "a": "It is public, or it is not lawful.",
+      "no": {
+       "It works only because it is still a secret.": "does-not-fit-the-scene",
+       "The office has to obey the ad.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Dina puts 40 of each payment from her small business into a separate envelope.",
+      "a": "the tax that nobody takes off for her",
+      "no": {
+       "hiding 40 from the office": "hiding-is-planning",
+       "a tax that is due only once in life": "set-once"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Gus could be paid 600 in December or in January. In both years his rate is 12%.",
+      "a": "It moves the tax by a year.",
+      "no": {
+       "It wipes the tax out.": "does-not-fit-the-scene",
+       "It doubles the tax.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A parent pays 3,000 for child care so that both can work.",
+      "a": "Is there a credit for this?",
+      "no": {
+       "Can we call it food?": "hiding-is-planning",
+       "Should we pay more, to save more?": "spends-to-save"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The plan says: “No tax will be due in April.” It leaves out 700 of interest.",
+      "a": "Some tax will be due.",
+      "no": {
+       "Interest does not count.": "hiding-is-planning",
+       "The plan will come true anyway.": "set-once"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Two years, the same total income. One tax bill is 900, the other 1,100. The rules changed.",
+      "a": "A plan needs the rules of its year.",
+      "no": {
+       "The first of the two bills was a crime.": "does-not-fit-the-scene",
+       "Rules never change twice.": "does-not-fit-the-scene"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-year-looked-at-in-june",
+   "can": "look",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper and pencil",
+   "setup": "an invented worker, June 30: {p}",
+   "ask": "write three numbers: tax expected for the year, paid so far, still missing | share what is missing by the paydays that are left | compare it with what is taken off now | then this happens: {e} | write which of the three numbers changes, and in which direction | write one step that is allowed and one that is not | say what this person may like better: more each month, or a refund, and why both are fair",
+   "watch": [
+    {
+     "see": "you shared the whole tax by the paydays left",
+     "means": "a part is paid already",
+     "next": "take it off first"
+    },
+    {
+     "see": "your step “not allowed” is only unusual",
+     "means": "unusual is not unlawful",
+     "next": "what on the form would be untrue?"
+    },
+    {
+     "see": "you wrote that a refund is best, or worst",
+     "means": "people differ",
+     "next": "name a life in which the other one fits"
+    },
+    {
+     "see": "you changed all three numbers",
+     "means": "most events touch one or two",
+     "next": "ask which one it touches first"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "Ola: tax expected 1,800, paid 700, 11 paydays left, 80 taken off each time",
+      "e": "she gets a second job for the weekends"
+     },
+     {
+      "p": "Per: tax expected 2,400, paid 1,500, 6 paydays left, 250 taken off each time",
+      "e": "he works half of the hours from August on"
+     },
+     {
+      "p": "Quin: tax expected 900, nothing taken off, works for herself, has paid 300, 6 months left",
+      "e": "a large order comes in"
+     },
+     {
+      "p": "Ray: tax expected 1,300, paid 800, 10 paydays left, 50 taken off each time",
+      "e": "a child is born in September"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "brackets, credit and deduction, the return": "tax-filing-basics",
+  "self-employment tax and its dates": "gig-economy-and-side-income-management",
+  "which retirement account to choose": "no advice; only how each is taxed",
+  "bunching gifts, timing income": "left out: too special for this age"
+ },
+ "sources": [
+  "https://www.irs.gov/individuals/tax-withholding-estimator",
+  "https://www.irs.gov/retirement-plans/traditional-and-roth-iras",
+  "https://www.irs.gov/newsroom/tax-credits-and-deductions-for-individuals",
+  "https://www.irs.gov/faqs/estimated-tax/individuals/individuals-2"
+ ],
+ "lines": {
+  "allowedornot": "an invented person in the US wants to pay less tax; what is this?",
+  "allowedornot.a": "the rule stands in the law, and the form has a line for it",
+  "allowedornot.x": "it hides something or makes something up",
+  "allowedornot.n": "the income tax does not ask about it",
+  "plantheyear.i1": "How much must each month that is left bring?",
+  "plantheyear.i1.why": "660 less 180 is 480; 480 shared by 6 is 80",
+  "plantheyear.i2": "How much tax is saved?",
+  "plantheyear.i2.why": "22% of 1,650 is 363",
+  "plantheyear.i3": "How much less is in the pocket now, tax saved counted?",
+  "plantheyear.i3.why": "10% of 1,550 is 155; 1,550 less 155 is 1,395",
+  "plantheyear.i4": "How large is one part?",
+  "plantheyear.i4.why": "740 less 380 is 360; 360 shared by 6 is 60",
+  "plantheyear.i5": "By how much does the tax fall?",
+  "plantheyear.i5.why": "20% of 450 is 90",
+  "plantheyear.i6": "What does it really cost Sam?",
+  "plantheyear.i6.why": "20% of 350 is 70; 350 less 70 is 280",
+  "plantheyear.i7": "What has to be set aside each month?",
+  "plantheyear.i7.why": "540 less 300 is 240; 240 shared by 4 is 60",
+  "plantheyear.i8": "What is the saving in tax?",
+  "plantheyear.i8.why": "10% of 200 is 20",
+  "plantheyear.i9": "What is the cost after the saving?",
+  "plantheyear.i9.why": "12% of 950 is 114; 950 less 114 is 836",
+  "plantheyear.i10": "How much must each month that is left bring?",
+  "plantheyear.i10.why": "1,300 less 400 is 900; 900 shared by 9 is 100",
+  "plantheyear.i11": "How much tax is saved?",
+  "plantheyear.i11.why": "20% of 650 is 130",
+  "plantheyear.i12": "How much less is in the pocket now, tax saved counted?",
+  "plantheyear.i12.why": "12% of 750 is 90; 750 less 90 is 660",
+  "plantheyear.i13": "How large is one part?",
+  "plantheyear.i13.why": "380 less 80 is 300; 300 shared by 3 is 100",
+  "plantheyear.i14": "By how much does the tax fall?",
+  "plantheyear.i14.why": "22% of 800 is 176",
+  "plantheyear.i15": "What does it really cost Uma?",
+  "plantheyear.i15.why": "12% of 400 is 48; 400 less 48 is 352",
+  "plantheyear.i16": "What has to be set aside each month?",
+  "plantheyear.i16.why": "1,620 less 500 is 1,120; 1,120 shared by 8 is 140",
+  "plantheyear.i17": "What is the saving in tax?",
+  "plantheyear.i17.why": "20% of 350 is 70",
+  "plantheyear.i18": "What is the cost after the saving?",
+  "plantheyear.i18.why": "20% of 900 is 180; 900 less 180 is 720",
+  "plantheyear.i19": "How much must each month that is left bring?",
+  "plantheyear.i19.why": "1,500 less 240 is 1,260; 1,260 shared by 9 is 140",
+  "plantheyear.i20": "How much tax is saved?",
+  "plantheyear.i20.why": "22% of 200 is 44",
+  "plantheyear.i21": "How much less is in the pocket now, tax saved counted?",
+  "plantheyear.i21.why": "10% of 1,100 is 110; 1,100 less 110 is 990",
+  "plantheyear.i22": "How large is one part?",
+  "plantheyear.i22.why": "880 less 400 is 480; 480 shared by 6 is 80",
+  "plantheyear.i23": "By how much does the tax fall?",
+  "plantheyear.i23.why": "22% of 300 is 66",
+  "plantheyear.i24": "What does it really cost Chloe?",
+  "plantheyear.i24.why": "20% of 1,850 is 370; 1,850 less 370 is 1,480",
+  "plantheyear.i25": "What has to be set aside each month?",
+  "plantheyear.i25.why": "560 less 320 is 240; 240 shared by 6 is 40",
+  "plantheyear.i26": "What is the saving in tax?",
+  "plantheyear.i26.why": "20% of 900 is 180",
+  "plantheyear.i27": "What is the cost after the saving?",
+  "plantheyear.i27.why": "22% of 350 is 77; 350 less 77 is 273",
+  "plantheyear.i28": "How much must each month that is left bring?",
+  "plantheyear.i28.why": "1,830 less 480 is 1,350; 1,350 shared by 9 is 150",
+  "plantheyear.i29": "How much tax is saved?",
+  "plantheyear.i29.why": "10% of 1,850 is 185",
+  "plantheyear.i30": "How much less is in the pocket now, tax saved counted?",
+  "plantheyear.i30.why": "12% of 1,950 is 234; 1,950 less 234 is 1,716",
+  "plantheyear.i31": "How large is one part?",
+  "plantheyear.i31.why": "1,020 less 420 is 600; 600 shared by 10 is 60",
+  "plantheyear.i32": "By how much does the tax fall?",
+  "plantheyear.i32.why": "10% of 500 is 50",
+  "plantheyear.i33": "What does it really cost Kira?",
+  "plantheyear.i33.why": "20% of 1,400 is 280; 1,400 less 280 is 1,120",
+  "plantheyear.i34": "What has to be set aside each month?",
+  "plantheyear.i34.why": "720 less 240 is 480; 480 shared by 3 is 160",
+  "plantheyear.i35": "What is the saving in tax?",
+  "plantheyear.i35.why": "20% of 1,100 is 220",
+  "plantheyear.i36": "What is the cost after the saving?",
+  "plantheyear.i36.why": "10% of 450 is 45; 450 less 45 is 405",
+  "doestheplanthi.i1": "What is wrong?",
+  "doestheplanthi.i1.why": "20% of 1,000 is 200; the other 800 are gone",
+  "doestheplanthi.i2": "What should she look at?",
+  "doestheplanthi.i2.why": "a child can change the tax, so the amount taken off should follow",
+  "doestheplanthi.i3": "What is missing?",
+  "doestheplanthi.i3.why": "the law itself offers deductions and credits",
+  "doestheplanthi.i4": "Who plans in the right way?",
+  "doestheplanthi.i4.why": "200 times 12 is 2,400; it is the same money at another time",
+  "doestheplanthi.i5": "What decides which costs less tax?",
+  "doestheplanthi.i5.why": "if both rates are equal, both come to the same",
+  "doestheplanthi.i6": "What is the weak place?",
+  "doestheplanthi.i6.why": "laws and lives change; it is a guess",
+  "doestheplanthi.i7": "What could happen?",
+  "doestheplanthi.i7.why": "both pays together may reach a higher rate",
+  "doestheplanthi.i8": "What is this?",
+  "doestheplanthi.i8.why": "something on the form would be untrue",
+  "doestheplanthi.i9": "What does the plan show?",
+  "doestheplanthi.i9.why": "100 times 12 is 1,200; 1,500 less 1,200 is 300",
+  "doestheplanthi.i10": "What is left in the end?",
+  "doestheplanthi.i10.why": "22% of 1,000 is 220; 1,000 less 220 is 780",
+  "doestheplanthi.i11": "What must be checked?",
+  "doestheplanthi.i11.why": "many rules ask for a child, a school or a kind of work",
+  "doestheplanthi.i12": "What is right?",
+  "doestheplanthi.i12.why": "only what the business needs is a cost of the business",
+  "doestheplanthi.i13": "What can she do now?",
+  "doestheplanthi.i13.why": "the form can be changed during the year; the rest comes back with the return",
+  "doestheplanthi.i14": "What is different?",
+  "doestheplanthi.i14.why": "10% of 500 is 50; 24% of 500 is 120",
+  "doestheplanthi.i15": "What speaks against it?",
+  "doestheplanthi.i15.why": "in the US some of the larger credits are made for low pay",
+  "doestheplanthi.i16": "What is likely?",
+  "doestheplanthi.i16.why": "less pay means less tax",
+  "doestheplanthi.i17": "What does this ask for?",
+  "doestheplanthi.i17.why": "in summer there is still time to fix it",
+  "doestheplanthi.i18": "What should be added up as well?",
+  "doestheplanthi.i18.why": "states without income tax raise money in other ways",
+  "doestheplanthi.i19": "What is a fair guess?",
+  "doestheplanthi.i19.why": "the rules are printed for everybody",
+  "doestheplanthi.i20": "What is the envelope for?",
+  "doestheplanthi.i20.why": "without a boss nobody sets it aside for you",
+  "doestheplanthi.i21": "What does waiting do?",
+  "doestheplanthi.i21.why": "12% of 600 is 72 in either year",
+  "doestheplanthi.i22": "What is a good first question?",
+  "doestheplanthi.i22.why": "the US has a credit for such care, with limits",
+  "doestheplanthi.i23": "What is likely?",
+  "doestheplanthi.i23.why": "a plan is as good as the list of income in it",
+  "doestheplanthi.i24": "What does this teach?",
+  "doestheplanthi.i24.why": "amounts are set anew every year"
+ }
+}

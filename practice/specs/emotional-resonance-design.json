@@ -1,0 +1,823 @@
+{
+ "topic": "emotional-resonance-design",
+ "learner": "self",
+ "understand": {
+  "idea": "a design can stir feelings: a photo, a story, a color, a gap; feelings are part of how people understand and remember",
+  "honest": "the feeling is fair when it fits the facts, the reader could know how it is done, and the choice stays free",
+  "tricks": "persuasive tricks (often called dark or deceptive patterns) press or mislead: fake urgency, fake scarcity, shaming words, hidden costs, a box ticked for you, nagging, hard to cancel",
+  "spot": "three questions: what do they want me to feel? what do they want me to do? what are they not telling me?",
+  "time": "a real deadline is a fact; an invented one is a trick; wait a while, and see whether the clock starts again",
+  "evidence": "what a design makes people feel must be asked; one person’s feeling is no law; pretty screens are judged easier than they are",
+  "care": "bad news needs clear words and help, not mood; pictures of people in need show them with dignity and with their consent"
+ },
+ "can": {
+  "trick": {
+   "claim": "recognize",
+   "does": "names persuasive tricks and tells them from honest news"
+  },
+  "weigh": {
+   "claim": "explain",
+   "does": "asks whether a feeling fits the facts"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "rewrites a pressing screen so that the choice is free"
+  },
+  "stir": {
+   "claim": "produce",
+   "does": "tells one true thing so that it touches, without a trick"
+  }
+ },
+ "errors": {
+  "falls-for-the-clock": {
+   "looks": "takes an invented deadline or shortage for real",
+   "suggests": "hurry leaves no time to check",
+   "next": "what happens if you come back tomorrow?"
+  },
+  "sees-tricks-everywhere": {
+   "looks": "takes honest news for a trick",
+   "suggests": "once you know tricks, you see them all over",
+   "next": "is it true, and does it help you to choose?"
+  },
+  "feeling-for-fact": {
+   "looks": "takes a strong feeling as proof",
+   "suggests": "feelings come first and fast",
+   "next": "what would you know with the picture covered?"
+  },
+  "mixes-up-two-tricks": {
+   "looks": "names another trick",
+   "suggests": "many pages use several at once",
+   "next": "is it time, shame, or something hidden?"
+  },
+  "one-for-all": {
+   "looks": "takes one person’s feeling for that of all",
+   "suggests": "one’s own feeling is so clear",
+   "next": "who else was asked?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "honest-or-a-trick",
+   "can": "trick",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "trick",
+    "groups": {
+     "h": "honest: true, and you stay free",
+     "u": "false hurry or shortage",
+     "g": "shaming words",
+     "s": "something hidden or chosen for you"
+    },
+    "items": [
+     {
+      "t": "The hall has 80 seats. A plan shows which 12 are still free.",
+      "g": "h",
+      "e": {
+       "u": "sees-tricks-everywhere",
+       "g": "sees-tricks-everywhere",
+       "s": "sees-tricks-everywhere"
+      }
+     },
+     {
+      "t": "“We are sorry you are leaving. Your page is closed now.”",
+      "g": "h",
+      "e": {
+       "u": "sees-tricks-everywhere",
+       "g": "sees-tricks-everywhere",
+       "s": "sees-tricks-everywhere"
+      }
+     },
+     {
+      "t": "“The sale ends May 3.” On May 4 the old price is back.",
+      "g": "h",
+      "e": {
+       "u": "sees-tricks-everywhere",
+       "g": "sees-tricks-everywhere",
+       "s": "sees-tricks-everywhere"
+      }
+     },
+     {
+      "t": "“With delivery it costs 14 dollars” stands beside the first picture.",
+      "g": "h",
+      "e": {
+       "u": "sees-tricks-everywhere",
+       "g": "sees-tricks-everywhere",
+       "s": "sees-tricks-everywhere"
+      }
+     },
+     {
+      "t": "Two buttons of the same size: “Accept” and “Refuse”.",
+      "g": "h",
+      "e": {
+       "u": "sees-tricks-everywhere",
+       "g": "sees-tricks-everywhere",
+       "s": "sees-tricks-everywhere"
+      }
+     },
+     {
+      "t": "“This medicine may make you sleepy” in large type.",
+      "g": "h",
+      "e": {
+       "u": "sees-tricks-everywhere",
+       "g": "sees-tricks-everywhere",
+       "s": "sees-tricks-everywhere"
+      }
+     },
+     {
+      "t": "A photo of the real room, with the crack in the wall.",
+      "g": "h",
+      "e": {
+       "u": "sees-tricks-everywhere",
+       "g": "sees-tricks-everywhere",
+       "s": "sees-tricks-everywhere"
+      }
+     },
+     {
+      "t": "“You can stop at any time: tap here.” One tap does it.",
+      "g": "h",
+      "e": {
+       "u": "sees-tricks-everywhere",
+       "g": "sees-tricks-everywhere",
+       "s": "sees-tricks-everywhere"
+      }
+     },
+     {
+      "t": "The clock runs down to zero, then jumps back to ten minutes.",
+      "g": "u",
+      "e": {
+       "h": "falls-for-the-clock",
+       "g": "mixes-up-two-tricks",
+       "s": "mixes-up-two-tricks"
+      }
+     },
+     {
+      "t": "“Only 1 left!” It has said so since last year.",
+      "g": "u",
+      "e": {
+       "h": "falls-for-the-clock",
+       "g": "mixes-up-two-tricks",
+       "s": "mixes-up-two-tricks"
+      }
+     },
+     {
+      "t": "“23 people are looking at this now.” A program makes up the number.",
+      "g": "u",
+      "e": {
+       "h": "falls-for-the-clock",
+       "g": "mixes-up-two-tricks",
+       "s": "mixes-up-two-tricks"
+      }
+     },
+     {
+      "t": "“Last day!” stands on the shop window every single day.",
+      "g": "u",
+      "e": {
+       "h": "falls-for-the-clock",
+       "g": "mixes-up-two-tricks",
+       "s": "mixes-up-two-tricks"
+      }
+     },
+     {
+      "t": "“Offer dies tonight.” It costs the same next week.",
+      "g": "u",
+      "e": {
+       "h": "falls-for-the-clock",
+       "g": "mixes-up-two-tricks",
+       "s": "mixes-up-two-tricks"
+      }
+     },
+     {
+      "t": "A red bar “almost gone” is a picture that never changes.",
+      "g": "u",
+      "e": {
+       "h": "falls-for-the-clock",
+       "g": "mixes-up-two-tricks",
+       "s": "mixes-up-two-tricks"
+      }
+     },
+     {
+      "t": "“Order in 4:59 or lose your place.” There is no line and no place.",
+      "g": "u",
+      "e": {
+       "h": "falls-for-the-clock",
+       "g": "mixes-up-two-tricks",
+       "s": "mixes-up-two-tricks"
+      }
+     },
+     {
+      "t": "“The last seat!” The bus has thirty empty ones.",
+      "g": "u",
+      "e": {
+       "h": "falls-for-the-clock",
+       "g": "mixes-up-two-tricks",
+       "s": "mixes-up-two-tricks"
+      }
+     },
+     {
+      "t": "To refuse, you must tap “No, I like to waste money”.",
+      "g": "g",
+      "e": {
+       "h": "mixes-up-two-tricks",
+       "u": "mixes-up-two-tricks",
+       "s": "mixes-up-two-tricks"
+      }
+     },
+     {
+      "t": "“Skip, I don’t care about animals.”",
+      "g": "g",
+      "e": {
+       "h": "mixes-up-two-tricks",
+       "u": "mixes-up-two-tricks",
+       "s": "mixes-up-two-tricks"
+      }
+     },
+     {
+      "t": "The way out reads: “I would rather stay stupid.”",
+      "g": "g",
+      "e": {
+       "h": "mixes-up-two-tricks",
+       "u": "mixes-up-two-tricks",
+       "s": "mixes-up-two-tricks"
+      }
+     },
+     {
+      "t": "“Leave us? The little fox will cry all night.”",
+      "g": "g",
+      "e": {
+       "h": "mixes-up-two-tricks",
+       "u": "mixes-up-two-tricks",
+       "s": "mixes-up-two-tricks"
+      }
+     },
+     {
+      "t": "“No thanks, my friends are not worth a gift.”",
+      "g": "g",
+      "e": {
+       "h": "mixes-up-two-tricks",
+       "u": "mixes-up-two-tricks",
+       "s": "mixes-up-two-tricks"
+      }
+     },
+     {
+      "t": "At “Cancel” a sad face says: “So you are giving up on us.”",
+      "g": "g",
+      "e": {
+       "h": "mixes-up-two-tricks",
+       "u": "mixes-up-two-tricks",
+       "s": "mixes-up-two-tricks"
+      }
+     },
+     {
+      "t": "“Good parents take the large pack.” Below: “small pack”.",
+      "g": "g",
+      "e": {
+       "h": "mixes-up-two-tricks",
+       "u": "mixes-up-two-tricks",
+       "s": "mixes-up-two-tricks"
+      }
+     },
+     {
+      "t": "“Fine, go. After all we did for you.”",
+      "g": "g",
+      "e": {
+       "h": "mixes-up-two-tricks",
+       "u": "mixes-up-two-tricks",
+       "s": "mixes-up-two-tricks"
+      }
+     },
+     {
+      "t": "A box is already ticked: “Yes, send me the magazine for 5 dollars a month.”",
+      "g": "s",
+      "e": {
+       "h": "mixes-up-two-tricks",
+       "u": "mixes-up-two-tricks",
+       "g": "mixes-up-two-tricks"
+      }
+     },
+     {
+      "t": "A “service fee” of 9 dollars shows up on the last page.",
+      "g": "s",
+      "e": {
+       "h": "mixes-up-two-tricks",
+       "u": "mixes-up-two-tricks",
+       "g": "mixes-up-two-tricks"
+      }
+     },
+     {
+      "t": "The page shows how to join. How to leave stands nowhere.",
+      "g": "s",
+      "e": {
+       "h": "mixes-up-two-tricks",
+       "u": "mixes-up-two-tricks",
+       "g": "mixes-up-two-tricks"
+      }
+     },
+     {
+      "t": "In pale gray, below the fold: “After 7 days we charge you.”",
+      "g": "s",
+      "e": {
+       "h": "mixes-up-two-tricks",
+       "u": "mixes-up-two-tricks",
+       "g": "mixes-up-two-tricks"
+      }
+     },
+     {
+      "t": "“Accept all” is a large button; “Refuse” hides behind three menus.",
+      "g": "s",
+      "e": {
+       "h": "mixes-up-two-tricks",
+       "u": "mixes-up-two-tricks",
+       "g": "mixes-up-two-tricks"
+      }
+     },
+     {
+      "t": "An ad is drawn like the “Next” button of the page.",
+      "g": "s",
+      "e": {
+       "h": "mixes-up-two-tricks",
+       "u": "mixes-up-two-tricks",
+       "g": "mixes-up-two-tricks"
+      }
+     },
+     {
+      "t": "The insurance lies in your bag, though you never chose it.",
+      "g": "s",
+      "e": {
+       "h": "mixes-up-two-tricks",
+       "u": "mixes-up-two-tricks",
+       "g": "mixes-up-two-tricks"
+      }
+     },
+     {
+      "t": "Prices are in “gems”; nowhere does it say what a gem costs.",
+      "g": "s",
+      "e": {
+       "h": "mixes-up-two-tricks",
+       "u": "mixes-up-two-tricks",
+       "g": "mixes-up-two-tricks"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-the-feeling-fit",
+   "can": "weigh",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "weigh",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A page says: “This price only for the next 9 minutes!”",
+      "a": "leave and look again an hour later",
+      "no": {
+       "order now and ask later": "falls-for-the-clock",
+       "read the page aloud three times": "falls-for-the-clock"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A bakery bakes 40 loaves a day. At noon a sign says: “4 loaves left.” There are four on the shelf.",
+      "a": "no: it is true, and you can see it",
+      "no": {
+       "yes: every number of this kind is a trick": "sees-tricks-everywhere",
+       "yes: a baker should bake more loaves": "sees-tricks-everywhere"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“Get the coat” is a large green button. Below it in pale gray: “No, I’ll just be cold.”",
+      "a": "that refusing feels silly",
+      "no": {
+       "that you dress warmly enough": "feeling-for-fact",
+       "that you can read gray type": "mixes-up-two-tricks"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "You may join a newsletter or not.",
+      "a": "“Join” / “No, thanks”",
+      "no": {
+       "“Join” / “I hate good news”": "mixes-up-two-tricks",
+       "“Join” / “Ask me each day”": "mixes-up-two-tricks"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Ticket 12 dollars. On page 4: “booking 3 dollars”. On page 5: “printing 2 dollars”.",
+      "a": "17 dollars",
+      "no": {
+       "12 dollars": "feeling-for-fact",
+       "15 dollars": "feeling-for-fact"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“First week free.” Then 4 dollars a month, said in tiny type. You forget it for 12 months.",
+      "a": "48 dollars",
+      "no": {
+       "4 dollars": "feeling-for-fact",
+       "nothing, since it was free": "falls-for-the-clock"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“☑ Yes, also send me the magazine.” It was ticked before you came.",
+      "a": "Someone chose in your place.",
+      "no": {
+       "A box should be round and not square.": "mixes-up-two-tricks",
+       "Magazines are not worth reading.": "one-for-all"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A shelter shows a wet dog behind a fence. “He waits only for you.”",
+      "a": "that there is a photo of a wet dog",
+      "no": {
+       "that he waits for you and no one else": "feeling-for-fact",
+       "that the shelter treats dogs badly": "feeling-for-fact"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A group collects money after a flood.",
+      "a": "if it is true, and the person agreed",
+      "no": {
+       "if it makes as many people cry as can be": "feeling-for-fact",
+       "never: feelings have no place there": "sees-tricks-everywhere"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A poster for a well in a dry region. The people in the pictures have agreed.",
+      "a": "women who plan the well, named",
+      "no": {
+       "a crying child without a name": "feeling-for-fact",
+       "an empty hand held up to the camera": "feeling-for-fact"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“Our quiet green page makes people trust us.”",
+      "a": "whether anybody asked those people",
+      "no": {
+       "whether the green is dark enough": "one-for-all",
+       "whether other firms are green as well": "one-for-all"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You show a page to ten people. Six choose the word “safe”, three “dull”, one “cold”.",
+      "a": "To six of these ten it seemed safe.",
+      "no": {
+       "The page is safe.": "feeling-for-fact",
+       "People feel safe on such pages.": "one-for-all"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A bank page: calm blue, a smiling pair, “You are in good hands.”",
+      "a": "What does it cost, and what if I leave?",
+      "no": {
+       "Do the two people really like each other?": "feeling-for-fact",
+       "Is the blue the same as on the door?": "one-for-all"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A window says: “Decide now! Others are already ahead of you.”",
+      "a": "close it and sleep on it",
+      "no": {
+       "decide fast to get it over with": "falls-for-the-clock",
+       "ask the page for more time": "falls-for-the-clock"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You say no. Next day it asks again, and the day after, and each time you open the app.",
+      "a": "nagging",
+      "no": {
+       "hidden costs": "mixes-up-two-tricks",
+       "fake scarcity": "mixes-up-two-tricks"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "To join: one tap. To leave: call between 9 and 10 on a Monday.",
+      "a": "hard to cancel",
+      "no": {
+       "fake urgency": "mixes-up-two-tricks",
+       "shaming words": "mixes-up-two-tricks"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“4,812 happy customers!” The shop opened yesterday.",
+      "a": "made-up praise from others",
+      "no": {
+       "a ticked box": "mixes-up-two-tricks",
+       "a hidden cost": "mixes-up-two-tricks"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A game asks after each lost round: “Your team is disappointed. Buy a life?”",
+      "a": "“You lost. Play again or stop?”",
+      "no": {
+       "“Your team is really very sad now.”": "mixes-up-two-tricks",
+       "“Buy two lives at a lower price!”": "falls-for-the-clock"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A free app shows ads and sells what it learns about you.",
+      "a": "You pay with something other than money.",
+      "no": {
+       "Free things are always of poor quality.": "one-for-all",
+       "It must cost money, or it is against the law.": "sees-tricks-everywhere"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Three texts for one hospital page.",
+      "a": "“Your visit has been moved to Friday.”",
+      "no": {
+       "“Welcome to our green garden!”": "one-for-all",
+       "“Our cook’s soup of the month.”": "one-for-all"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“Good news!” in gold letters. Below: “Your bus line will stop on June 1.”",
+      "a": "The letters cheer, the news is bad.",
+      "no": {
+       "Gold letters are hard to print well.": "one-for-all",
+       "June is a month in which few people ride.": "feeling-for-fact"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A page warns of thin ice.",
+      "a": "what the danger is and what to do",
+      "no": {
+       "the most frightening picture that exists": "feeling-for-fact",
+       "twelve exclamation marks and a siren": "feeling-for-fact"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“People cried at our film, so all that it says is true.”",
+      "a": "being moved and being right",
+      "no": {
+       "a film and a page on the web": "mixes-up-two-tricks",
+       "crying and laughing": "one-for-all"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Three signs at the door of a library.",
+      "a": "“Please close the door softly. People are reading.”",
+      "no": {
+       "“Only rude and careless people let this door bang.”": "mixes-up-two-tricks",
+       "“Shut it now, or the books will be ruined!”": "falls-for-the-clock"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You notice a trick on a page that you want to use anyway.",
+      "a": "slow down and read the small print",
+      "no": {
+       "press everything to see what happens": "falls-for-the-clock",
+       "trust it, since you saw through it": "feeling-for-fact"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“After 7 days we charge you” stands in pale gray, tiny, at the bottom.",
+      "a": "people with low vision or little time",
+      "no": {
+       "people who read every line twice": "one-for-all",
+       "people who do not have a printer": "one-for-all"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A page wants people to feel “calm and well informed”.",
+      "a": "ask what they felt and what they know now",
+      "no": {
+       "ask whether the page is calm or very calm": "one-for-all",
+       "count how many stay longer than a minute": "one-for-all"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "In a study with 252 people and 26 versions of a cash machine screen, prettier ones were thought easier than they were.",
+      "a": "swayed their judgment",
+      "no": {
+       "made the machine faster": "feeling-for-fact",
+       "taught them how to save": "feeling-for-fact"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“Sale until Sunday.” Added: “After that it costs 20 dollars, as it did before.”",
+      "a": "You can check whether it is true.",
+      "no": {
+       "It turns into a trick.": "sees-tricks-everywhere",
+       "It gets a more cheerful tone.": "one-for-all"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Ben has read about tricks on web pages.",
+      "a": "“Every page that stirs a feeling is lying.”",
+      "no": {
+       "“Some pages invent a hurry that is not there.”": "falls-for-the-clock",
+       "“A true story can be told to help people.”": "feeling-for-fact"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "take-the-pressure-out",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "“ONLY 2 LEFT! 03:12 minutes!”\n[ YES, SAVE ME MONEY ]\n[ no, I like paying more ]\n(costs from month 2: see page 9)"
+     },
+     {
+      "x": "“Your bear is hungry and cries.”\n[ Buy honey ]\n[ Let him starve ]\n(100 gems; you have 40)"
+     },
+     {
+      "x": "“You want to leave us?”\n[ STAY ]\n(to leave, write a letter)\n[x] send me the monthly box"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "a made-up screen:\n{x}",
+   "ask": "read it and write down three things: what should I feel? what should I do? what am I not told? | name each trick in your own words | write the screen anew so that it says all that is true, and both answers are plain | keep one feeling that is fair, if there is one | make both buttons the same size | with a partner: one reads the old screen, one the new; which one would the shop like better, and which one would you?",
+   "watch": [
+    {
+     "see": "the new screen has no hurry and is a little boring",
+     "means": "that is what a free choice often looks like",
+     "next": "What true thing about it is really good?"
+    },
+    {
+     "see": "you left the cost out",
+     "means": "it is easy to miss, and that is why they hide it",
+     "next": "Put it beside the button."
+    },
+    {
+     "see": "you feel a bit caught yourself",
+     "means": "these tricks work on nearly everybody",
+     "next": "Nothing to be ashamed of; now you know the name."
+    }
+   ],
+   "safety": "Use only the made-up screens here. Do not open shops or games for this, and type in no data. If a real page has taken money or scares you, tell an adult you trust."
+  },
+  {
+   "id": "one-true-thing-that-touches",
+   "can": "stir",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "A bench in the park was mended by the people who sit on it."
+     },
+     {
+      "x": "The last bus of the day often drives without a single passenger."
+     },
+     {
+      "x": "A tree in the yard is older than the house."
+     },
+     {
+      "x": "Somebody waters the plants in the hall, and nobody knows who."
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "true thing: {x}",
+   "ask": "write it as one dry sentence | look for a detail that can be seen, heard or smelled and that is true | write three sentences or make a small page with one picture, so that somebody stops and feels something | now test yourself: is every word true? is anything left out that the reader ought to know? may the reader say no? | read it aloud tomorrow; which word is too much? | give it a name that promises no more than it holds",
+   "watch": [
+    {
+     "see": "many big words: wonderful, heartbreaking",
+     "means": "they tell the reader what to feel",
+     "next": "Cut them and show the detail."
+    },
+    {
+     "see": "you added something that is not known",
+     "means": "stories pull that way",
+     "next": "Mark it with “perhaps”, or leave it out."
+    },
+    {
+     "see": "it is dry, and yet it touches",
+     "means": "then the detail does the work",
+     "next": "Leave it as it is."
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "traits and voices of a page": "emotional-tone-and-visual-personality",
+  "color and feeling, with evidence": "color-psychology-and-association",
+  "a message for a certain reader": "visual-communication-strategy"
+ },
+ "sources": [
+  "https://www.deceptive.design/types",
+  "https://www.nngroup.com/articles/aesthetic-usability-effect/"
+ ],
+ "lines": {
+  "trick": "All pages are made up. What is this page doing?",
+  "trick.h": "It tells something true that helps you to choose, and nothing pushes.",
+  "trick.u": "A clock or a number that is not true is meant to stop you from thinking.",
+  "trick.g": "The words make one of the choices feel stupid or mean.",
+  "trick.s": "The page hides a cost or a way out, or has already ticked a box in your place.",
+  "weigh.i1": "Which is the quickest way to find out?",
+  "weigh.i1.why": "If the clock starts afresh, the hurry was made up. If it does not, you have lost little by thinking.",
+  "weigh.i2": "Is that fake scarcity?",
+  "weigh.i2.why": "A shortage may be real. The trick is to invent one.",
+  "weigh.i3": "What does the page want from you?",
+  "weigh.i3.why": "The words shame the choice they do not want. The usual name is confirmshaming.",
+  "weigh.i4": "Which wording leaves the choice free?",
+  "weigh.i4.why": "Both answers are plain, and neither makes you look bad.",
+  "weigh.i5": "What do you really pay?",
+  "weigh.i5.why": "12 + 3 + 2 = 17. Costs that turn up late are called hidden costs.",
+  "weigh.i6": "What is paid in a year if you do not notice?",
+  "weigh.i6.why": "12 × 4 = 48. Look for what happens after “free”.",
+  "weigh.i7": "Why is the ticked box unfair?",
+  "weigh.i7.why": "Many people do not see it. A free choice starts with an empty box.",
+  "weigh.i8": "What does the photo prove?",
+  "weigh.i8.why": "The feeling may be right. What he needs, and from whom, you must ask.",
+  "weigh.i9": "When is a sad story fair in a call for help?",
+  "weigh.i9.why": "A feeling can fit the facts. Then it also says what the money is for.",
+  "weigh.i10": "Which picture shows dignity?",
+  "weigh.i10.why": "It shows them as people who act, not as a sad backdrop.",
+  "weigh.i11": "What is missing in this claim?",
+  "weigh.i11.why": "What readers feel is found out from readers.",
+  "weigh.i12": "What may you say?",
+  "weigh.i12.why": "It seems safe to them. Whether it is safe has to be checked in another way.",
+  "weigh.i13": "Which question gets behind the feeling?",
+  "weigh.i13.why": "The mood is not wrong, but it does not answer what you need to know.",
+  "weigh.i14": "What works against pressure best?",
+  "weigh.i14.why": "What is good today is mostly still good tomorrow. For anything with money, talk to a grown-up you trust.",
+  "weigh.i15": "Which trick is this?",
+  "weigh.i15.why": "It hopes that you will give in one day just to be left alone.",
+  "weigh.i16": "Which trick is this?",
+  "weigh.i16.why": "Leaving should be as easy as joining.",
+  "weigh.i17": "Which trick is this?",
+  "weigh.i17.why": "We look at what others do. That is why such numbers are invented.",
+  "weigh.i18": "What would an honest page change?",
+  "weigh.i18.why": "No team is there to be disappointed. The page puts guilt in the way of stopping.",
+  "weigh.i19": "Why is the word “free” not enough?",
+  "weigh.i19.why": "Time, attention and facts about you have a price too. Ask what they get.",
+  "weigh.i20": "Which news needs plain words most?",
+  "weigh.i20.why": "Here a mistake costs something. First the news, then a kind word.",
+  "weigh.i21": "Where is the feeling at odds with the facts?",
+  "weigh.i21.why": "A cheerful frame around bad news makes readers feel mocked or miss it.",
+  "weigh.i22": "What makes people trust a warning?",
+  "weigh.i22.why": "Fear alone can make people look away. A clear step helps.",
+  "weigh.i23": "What did the maker mix up?",
+  "weigh.i23.why": "Made-up stories can move us deeply. That is no fault, but it is no proof.",
+  "weigh.i24": "Which feeling is asked for fairly?",
+  "weigh.i24.why": "It gives a reason and a way to do it better. The others shame or frighten.",
+  "weigh.i25": "What is your best next step?",
+  "weigh.i25.why": "To know a trick helps, but it still works on people who know it. So take your time.",
+  "weigh.i26": "Who is hit hardest by hidden words?",
+  "weigh.i26.why": "What is hard to see shuts some people out completely. That makes the trick worse.",
+  "weigh.i27": "Which test would show that the mood is fair?",
+  "weigh.i27.why": "Calm without knowing would be only half, and half of the aim was to inform.",
+  "weigh.i28": "What did the pretty screen do?",
+  "weigh.i28.why": "A pleasant look rubs off on what we think of the rest.",
+  "weigh.i29": "What changes if this line is added?",
+  "weigh.i29.why": "A clear date and a clear price can be looked up on Monday.",
+  "weigh.i30": "Which sentence is too hard on designers?",
+  "weigh.i30.why": "A birthday card stirs feelings too. The question is whether it is true and leaves you free."
+ }
+}

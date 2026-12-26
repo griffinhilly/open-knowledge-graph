@@ -1,0 +1,797 @@
+{
+ "topic": "question-formation-inverted-word-order",
+ "learner": "self",
+ "understand": {
+  "yes": "a yes-or-no question in school English: the first helper goes before the subject: They can stay; Can they stay?",
+  "be": "a form of “be” goes to the front itself, also as the only verb: You are ready; Are you ready?",
+  "do": "no helper and no “be”: do, does or did comes in, and the main verb goes back to its plain form",
+  "tag": "a tag at the end borrows the helper of the statement, turns yes to no or no to yes, and uses a pronoun: The soup is hot, isn’t it?",
+  "inside": "a question inside a statement keeps the usual order: Do you know where she is?",
+  "other": "a rising voice makes a question of a statement: You’re coming? And dialects have their own rules, for example Do Stefan be coming home late? in African American English (does he usually come home late?)"
+ },
+ "can": {
+  "front": {
+   "claim": "explain",
+   "does": "finds the word that opens the yes-or-no question"
+  },
+  "tag": {
+   "claim": "produce",
+   "does": "adds the small question that belongs to a statement"
+  },
+  "quiz": {
+   "claim": "produce",
+   "does": "writes questions that have exactly the given answer"
+  },
+  "inside": {
+   "claim": "transfer",
+   "does": "puts a direct question into a polite sentence and sees what turns back"
+  }
+ },
+ "errors": {
+  "forgets-do": {
+   "looks": "moves the main verb or a helper that is not there",
+   "suggests": "in many languages the main verb moves",
+   "next": "is there a helper or a form of “be”? if not, “do” comes in"
+  },
+  "brings-do-too-often": {
+   "looks": "brings in “do” though something can move",
+   "suggests": "“do” feels like the sign of a question",
+   "next": "can a word of the statement go to the front itself?"
+  },
+  "takes-be-for-a-helper": {
+   "looks": "does not see that “be” is the only verb",
+   "suggests": "the form is the same",
+   "next": "is there another verb after it?"
+  },
+  "takes-a-helper-for-be": {
+   "looks": "takes a helper for the main verb",
+   "suggests": "“is,” “was” and “were” do both jobs",
+   "next": "look for a second verb"
+  },
+  "takes-another-helper": {
+   "looks": "borrows the wrong helper",
+   "suggests": "takes the one that is heard most",
+   "next": "turn the statement into a question: which word goes first?"
+  },
+  "takes-another-pronoun": {
+   "looks": "borrows the right helper, but not the right pronoun",
+   "suggests": "may look at the nearest noun",
+   "next": "who or what is the subject?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-goes-to-the-front",
+   "can": "front",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "front",
+    "groups": {
+     "h": "A helping verb that is there",
+     "b": "A form of “be,” the only verb",
+     "d": "Do, does or did, which comes in"
+    },
+    "items": [
+     {
+      "t": "The swans are building a nest.",
+      "g": "h",
+      "w": "h1",
+      "e": {
+       "b": "takes-a-helper-for-be",
+       "d": "brings-do-too-often"
+      }
+     },
+     {
+      "t": "The river is deep here.",
+      "g": "b",
+      "w": "b1",
+      "e": {
+       "h": "takes-be-for-a-helper",
+       "d": "brings-do-too-often"
+      }
+     },
+     {
+      "t": "The swans built a nest.",
+      "g": "d",
+      "w": "d1",
+      "e": {
+       "h": "forgets-do",
+       "b": "forgets-do"
+      }
+     },
+     {
+      "t": "Your uncle has been to Mongolia.",
+      "g": "h",
+      "w": "h2",
+      "e": {
+       "b": "takes-a-helper-for-be",
+       "d": "brings-do-too-often"
+      }
+     },
+     {
+      "t": "Those boots were on sale.",
+      "g": "b",
+      "w": "b2",
+      "e": {
+       "h": "takes-be-for-a-helper",
+       "d": "brings-do-too-often"
+      }
+     },
+     {
+      "t": "Your uncle has a boat.",
+      "g": "d",
+      "w": "d2",
+      "e": {
+       "h": "forgets-do",
+       "b": "forgets-do"
+      }
+     },
+     {
+      "t": "The choir will sing outside.",
+      "g": "h",
+      "w": "h3",
+      "e": {
+       "b": "takes-a-helper-for-be",
+       "d": "brings-do-too-often"
+      }
+     },
+     {
+      "t": "Mr. Alvarez is the new conductor.",
+      "g": "b",
+      "w": "b3",
+      "e": {
+       "h": "takes-be-for-a-helper",
+       "d": "brings-do-too-often"
+      }
+     },
+     {
+      "t": "The choir sings outside.",
+      "g": "d",
+      "w": "d3",
+      "e": {
+       "h": "forgets-do",
+       "b": "forgets-do"
+      }
+     },
+     {
+      "t": "We should have turned left.",
+      "g": "h",
+      "w": "h4",
+      "e": {
+       "b": "takes-a-helper-for-be",
+       "d": "brings-do-too-often"
+      }
+     },
+     {
+      "t": "You are tired of this song.",
+      "g": "b",
+      "w": "b4",
+      "e": {
+       "h": "takes-be-for-a-helper",
+       "d": "brings-do-too-often"
+      }
+     },
+     {
+      "t": "She does her homework on the bus.",
+      "g": "d",
+      "w": "d4",
+      "e": {
+       "h": "forgets-do",
+       "b": "forgets-do"
+      }
+     },
+     {
+      "t": "The cake was eaten by noon.",
+      "g": "h",
+      "w": "h5",
+      "e": {
+       "b": "takes-a-helper-for-be",
+       "d": "brings-do-too-often"
+      }
+     },
+     {
+      "t": "The twins were in the kitchen.",
+      "g": "b",
+      "w": "b5",
+      "e": {
+       "h": "takes-be-for-a-helper",
+       "d": "brings-do-too-often"
+      }
+     },
+     {
+      "t": "They had soup at noon.",
+      "g": "d",
+      "w": "d5",
+      "e": {
+       "h": "forgets-do",
+       "b": "forgets-do"
+      }
+     },
+     {
+      "t": "Tomás can hold his breath for a minute.",
+      "g": "h",
+      "w": "h6",
+      "e": {
+       "b": "takes-a-helper-for-be",
+       "d": "brings-do-too-often"
+      }
+     },
+     {
+      "t": "It was a good idea.",
+      "g": "b",
+      "w": "b6",
+      "e": {
+       "h": "takes-be-for-a-helper",
+       "d": "brings-do-too-often"
+      }
+     },
+     {
+      "t": "Tomás held his breath.",
+      "g": "d",
+      "w": "d6",
+      "e": {
+       "h": "forgets-do",
+       "b": "forgets-do"
+      }
+     },
+     {
+      "t": "They have had soup already.",
+      "g": "h",
+      "w": "h7",
+      "e": {
+       "b": "takes-a-helper-for-be",
+       "d": "brings-do-too-often"
+      }
+     },
+     {
+      "t": "Her shoes are wet.",
+      "g": "b",
+      "w": "b7",
+      "e": {
+       "h": "takes-be-for-a-helper",
+       "d": "brings-do-too-often"
+      }
+     },
+     {
+      "t": "You need a new lamp.",
+      "g": "d",
+      "w": "d7",
+      "e": {
+       "h": "forgets-do",
+       "b": "forgets-do"
+      }
+     },
+     {
+      "t": "She is having a bad day.",
+      "g": "h",
+      "w": "h8",
+      "e": {
+       "b": "takes-a-helper-for-be",
+       "d": "brings-do-too-often"
+      }
+     },
+     {
+      "t": "The museum is near the station.",
+      "g": "b",
+      "w": "b8",
+      "e": {
+       "h": "takes-be-for-a-helper",
+       "d": "brings-do-too-often"
+      }
+     },
+     {
+      "t": "The bell rings at eight.",
+      "g": "d",
+      "w": "d8",
+      "e": {
+       "h": "forgets-do",
+       "b": "forgets-do"
+      }
+     },
+     {
+      "t": "The tickets must be printed.",
+      "g": "h",
+      "w": "h9",
+      "e": {
+       "b": "takes-a-helper-for-be",
+       "d": "brings-do-too-often"
+      }
+     },
+     {
+      "t": "There is a fox in the yard.",
+      "g": "b",
+      "w": "b9",
+      "e": {
+       "h": "takes-be-for-a-helper",
+       "d": "brings-do-too-often"
+      }
+     },
+     {
+      "t": "He did a good job.",
+      "g": "d",
+      "w": "d9",
+      "e": {
+       "h": "forgets-do",
+       "b": "forgets-do"
+      }
+     },
+     {
+      "t": "It has done some harm.",
+      "g": "h",
+      "w": "h10",
+      "e": {
+       "b": "takes-a-helper-for-be",
+       "d": "brings-do-too-often"
+      }
+     },
+     {
+      "t": "My answer was wrong.",
+      "g": "b",
+      "w": "b10",
+      "e": {
+       "h": "takes-be-for-a-helper",
+       "d": "brings-do-too-often"
+      }
+     },
+     {
+      "t": "Those boots cost too much.",
+      "g": "d",
+      "w": "d10",
+      "e": {
+       "h": "forgets-do",
+       "b": "forgets-do"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "add-the-tag",
+   "can": "tag",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tag",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The soup is hot, ___",
+      "a": "isn’t it?",
+      "no": {
+       "doesn’t it?": "takes-another-helper",
+       "isn’t he?": "takes-another-pronoun"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Your aunts live in Hanoi, ___",
+      "a": "don’t they?",
+      "no": {
+       "aren’t they?": "takes-another-helper",
+       "doesn’t she?": "takes-another-pronoun"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Marta can’t swim, ___",
+      "a": "can she?",
+      "no": {
+       "does she?": "takes-another-helper",
+       "can it?": "takes-another-pronoun"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "They won the cup, ___",
+      "a": "didn’t they?",
+      "no": {
+       "weren’t they?": "takes-another-helper",
+       "didn’t it?": "takes-another-pronoun"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The keys were on the hook, ___",
+      "a": "weren’t they?",
+      "no": {
+       "didn’t they?": "takes-another-helper",
+       "wasn’t it?": "takes-another-pronoun"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "You have met my cousin, ___",
+      "a": "haven’t you?",
+      "no": {
+       "don’t you?": "takes-another-helper",
+       "haven’t they?": "takes-another-pronoun"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The bus never comes on time, ___",
+      "a": "does it?",
+      "no": {
+       "is it?": "takes-another-helper",
+       "does he?": "takes-another-pronoun"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Mr. Kaya won’t mind, ___",
+      "a": "will he?",
+      "no": {
+       "does he?": "takes-another-helper",
+       "will it?": "takes-another-pronoun"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "There is some bread left, ___",
+      "a": "isn’t there?",
+      "no": {
+       "hasn’t there?": "takes-another-helper",
+       "isn’t he?": "takes-another-pronoun"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The children should be asleep, ___",
+      "a": "shouldn’t they?",
+      "no": {
+       "aren’t they?": "takes-another-helper",
+       "shouldn’t it?": "takes-another-pronoun"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Nothing broke, ___",
+      "a": "did it?",
+      "no": {
+       "was it?": "takes-another-helper",
+       "did she?": "takes-another-pronoun"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Olga plays the harp, ___",
+      "a": "doesn’t she?",
+      "no": {
+       "isn’t she?": "takes-another-helper",
+       "doesn’t it?": "takes-another-pronoun"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "We don’t need a map, ___",
+      "a": "do we?",
+      "no": {
+       "are we?": "takes-another-helper",
+       "do they?": "takes-another-pronoun"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The dogs have been fed, ___",
+      "a": "haven’t they?",
+      "no": {
+       "weren’t they?": "takes-another-helper",
+       "haven’t we?": "takes-another-pronoun"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You would tell me, ___",
+      "a": "wouldn’t you?",
+      "no": {
+       "didn’t you?": "takes-another-helper",
+       "wouldn’t I?": "takes-another-pronoun"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "It hardly rained in May, ___",
+      "a": "did it?",
+      "no": {
+       "was it?": "takes-another-helper",
+       "did we?": "takes-another-pronoun"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Your brother has a drum, ___",
+      "a": "doesn’t he?",
+      "no": {
+       "isn’t he?": "takes-another-helper",
+       "doesn’t it?": "takes-another-pronoun"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "This hat isn’t yours, ___",
+      "a": "is it?",
+      "no": {
+       "does it?": "takes-another-helper",
+       "are you?": "takes-another-pronoun"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The lights went out, ___",
+      "a": "didn’t they?",
+      "no": {
+       "weren’t they?": "takes-another-helper",
+       "didn’t it?": "takes-another-pronoun"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Ada couldn’t have known, ___",
+      "a": "could she?",
+      "no": {
+       "did she?": "takes-another-helper",
+       "could it?": "takes-another-pronoun"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The film starts at six, ___",
+      "a": "doesn’t it?",
+      "no": {
+       "isn’t it?": "takes-another-helper",
+       "doesn’t he?": "takes-another-pronoun"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Those are your gloves, ___",
+      "a": "aren’t they?",
+      "no": {
+       "don’t they?": "takes-another-helper",
+       "aren’t you?": "takes-another-pronoun"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Rosa was waiting for us, ___",
+      "a": "wasn’t she?",
+      "no": {
+       "didn’t she?": "takes-another-helper",
+       "wasn’t it?": "takes-another-pronoun"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Kim and Lee are cousins, ___",
+      "a": "aren’t they?",
+      "no": {
+       "don’t they?": "takes-another-helper",
+       "aren’t we?": "takes-another-pronoun"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-answer-came-first",
+   "can": "quiz",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "“Yes, but only on Sundays.” “No, he has two.” “Yes, she did, twice.”",
+      "x": "“Is the pool open?” “Does he have one horse?” “Did she call?”"
+     },
+     {
+      "a": "“No, they aren’t.” “Yes, in 1990.” “No, never.”",
+      "x": "“Are the shoes dry?” “Were you born here?” “Have you tried snails?”"
+     },
+     {
+      "a": "“Yes, they can.” “No, it was the wind.” “Yes, every day.”",
+      "x": "“Can owls turn their heads far?” “Was that a knock?” “Does the bus stop here?”"
+     },
+     {
+      "a": "“No, I won’t.” “Yes, it has.” “No, we didn’t.”",
+      "x": "“Will you tell?” “Has the rain stopped?” “Did you see it?”"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "three answers: {a}",
+   "ask": "write a question for each that wants a yes or a no | compare; other questions fit too: {x} | ring the first word of your questions: a helper, a form of “be,” or “do”? | which word of the answer told you the helper? | write three answers for a partner, or for yourself tomorrow; use “did,” “has” and “are”",
+   "watch": [
+    {
+     "see": "your question fits, but has another helper",
+     "means": "a short answer borrows the helper: “Yes, she did”",
+     "next": "let question and answer share it"
+    },
+    {
+     "see": "you write “Did she called?”",
+     "means": "the past stands twice",
+     "next": "“did” shows it already: “call”"
+    },
+    {
+     "see": "two questions fit one answer",
+     "means": "of course",
+     "next": "write both; which one would you ask a stranger?"
+    },
+    {
+     "see": "you began with “why”",
+     "means": "then a yes does not answer it",
+     "next": "begin with the helper"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "inside-and-outside",
+   "can": "inside",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "“Where is the exit?”",
+      "a": "“Could you tell me where the exit is?”",
+      "p": "a guard in a museum"
+     },
+     {
+      "q": "“Did my parcel come?”",
+      "a": "“Do you know if my parcel came?”",
+      "p": "a neighbor"
+     },
+     {
+      "q": "“How much does this cost?”",
+      "a": "“May I ask how much this costs?”",
+      "p": "a seller at a market"
+     },
+     {
+      "q": "“When will the doctor be free?”",
+      "a": "“Do you know when the doctor will be free?”",
+      "p": "somebody at a desk"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a short question: {q} you ask: {p}",
+   "ask": "put it inside a longer one that begins with “Could you tell me,” “Do you know” or “May I ask” | compare: {a} | what moved back? where did “do” or “did” go? | where is the question now, in the frame or inside? which part has the turned order? | in some kinds of English people say “Do you know where is the exit?”: they turn both; who would understand it? everybody | write three polite questions for a place where you are shy to ask",
+   "watch": [
+    {
+     "see": "you write “where is the exit” inside",
+     "means": "the turned order stayed; many speakers of other Englishes do so",
+     "next": "for school writing: subject first, “where the exit is”"
+    },
+    {
+     "see": "“did” is still there: “if my parcel did come”",
+     "means": "“did” is needed only to turn",
+     "next": "take it out and make it “came”"
+    },
+    {
+     "see": "you put two question marks",
+     "means": "one sentence, one mark",
+     "next": "the frame asks"
+    },
+    {
+     "see": "you find the long form better in every case",
+     "means": "it is softer, not better",
+     "next": "would you shout it if a pot boiled over?"
+    }
+   ],
+   "safety": "practice on paper or with a partner; no need to speak to strangers"
+  }
+ ],
+ "left_out": {
+  "who called and who did you call; what a question takes for granted": "interrogative-sentences",
+  "turned order after never, in place of if, in echoes": "subject-auxiliary-inversion",
+  "tags such as innit, or right?": "good in talk; named, not scored",
+  "You are leaving, are you?": "a tag of the same kind shows surprise; not used as a wrong answer"
+ },
+ "sources": [
+  "https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/questions-and-negatives",
+  "https://ygdp.yale.edu/phenomena/invariant-be"
+ ],
+ "lines": {
+  "front": "Turn it into a yes-or-no question in school English. What goes to the front?",
+  "front.h": "the first helper steps before the subject; the main verb stays",
+  "front.b": "“be” moves by itself, although it is the main verb",
+  "front.d": "there is no helper and no “be,” so a form of “do” comes in",
+  "front.h1": "Are the swans building a nest?",
+  "front.b1": "Is the river deep here?",
+  "front.d1": "Did the swans build a nest?",
+  "front.h2": "Has your uncle been to Mongolia?",
+  "front.b2": "Were those boots on sale?",
+  "front.d2": "Does your uncle have a boat? “has” is the main verb here",
+  "front.h3": "Will the choir sing outside?",
+  "front.b3": "Is Mr. Alvarez the new conductor?",
+  "front.d3": "Does the choir sing outside?",
+  "front.h4": "Should we have turned left? only the first of two helpers moves",
+  "front.b4": "Are you tired of this song? “tired” is a description",
+  "front.d4": "Does she do her homework on the bus? “does” is the main verb and becomes “do”",
+  "front.h5": "Was the cake eaten by noon? “was” helps “eaten”",
+  "front.b5": "Were the twins in the kitchen?",
+  "front.d5": "Did they have soup at noon? “had” is the main verb here",
+  "front.h6": "Can Tomás hold his breath for a minute?",
+  "front.b6": "Was it a good idea?",
+  "front.d6": "Did Tomás hold his breath?",
+  "front.h7": "Have they had soup already? “had” is the main verb",
+  "front.b7": "Are her shoes wet?",
+  "front.d7": "Do you need a new lamp?",
+  "front.h8": "Is she having a bad day?",
+  "front.b8": "Is the museum near the station?",
+  "front.d8": "Does the bell ring at eight?",
+  "front.h9": "Must the tickets be printed?",
+  "front.b9": "Is there a fox in the yard?",
+  "front.d9": "Did he do a good job? “did” is the main verb here",
+  "front.h10": "Has it done some harm? “done” is the main verb",
+  "front.b10": "Was my answer wrong?",
+  "front.d10": "Do those boots cost too much?",
+  "tag.i1": "Which tag do most school books put here?",
+  "tag.i1.why": "the statement has “is,” and the soup is “it”",
+  "tag.i2": "Which tag do most school books put here?",
+  "tag.i2.why": "“live” has no helper, so “do” comes in; two aunts are “they”",
+  "tag.i3": "Which tag do most school books put here?",
+  "tag.i3.why": "the statement is a no, so the tag is a yes, with the same helper",
+  "tag.i4": "Which tag do most school books put here?",
+  "tag.i4.why": "“won” is past with no helper, so “did”",
+  "tag.i5": "Which tag do most school books put here?",
+  "tag.i5.why": "“were” is the only verb and moves itself",
+  "tag.i6": "Which tag do most school books put here?",
+  "tag.i6.why": "“have” is the helper of “met”",
+  "tag.i7": "Which tag do most school books put here?",
+  "tag.i7.why": "“never” makes the statement a no; “comes” has no helper",
+  "tag.i8": "Which tag do most school books put here?",
+  "tag.i8.why": "“won’t” is “will not”",
+  "tag.i9": "Which tag do most school books put here?",
+  "tag.i9.why": "after “there is,” the tag keeps “there”",
+  "tag.i10": "Which tag do most school books put here?",
+  "tag.i10.why": "the first helper is “should”",
+  "tag.i11": "Which tag do most school books put here?",
+  "tag.i11.why": "“nothing” makes the statement a no, and it is taken up by “it”",
+  "tag.i12": "Which tag do most school books put here?",
+  "tag.i12.why": "“plays” has no helper; the harp is not the subject",
+  "tag.i13": "Which tag do most school books put here?",
+  "tag.i13.why": "a no with “do”",
+  "tag.i14": "Which tag do most school books put here?",
+  "tag.i14.why": "the first helper is “have”",
+  "tag.i15": "Which tag do most school books put here?",
+  "tag.i15.why": "the helper is “would”",
+  "tag.i16": "Which tag do most school books put here?",
+  "tag.i16.why": "“hardly” counts as a no",
+  "tag.i17": "Which tag do most school books put here?",
+  "tag.i17.why": "here “has” is the main verb; Americans use “does”; some British speakers say “hasn’t he?”",
+  "tag.i18": "Which tag do most school books put here?",
+  "tag.i18.why": "the hat is the subject",
+  "tag.i19": "Which tag do most school books put here?",
+  "tag.i19.why": "“went” has no helper; “the lights” are “they”",
+  "tag.i20": "Which tag do most school books put here?",
+  "tag.i20.why": "only the first helper is borrowed",
+  "tag.i21": "Which tag do most school books put here?",
+  "tag.i21.why": "“starts” has no helper; in some kinds of English “isn’t it?” fits every statement, but not in school books",
+  "tag.i22": "Which tag do most school books put here?",
+  "tag.i22.why": "the gloves are the subject",
+  "tag.i23": "Which tag do most school books put here?",
+  "tag.i23.why": "“was” is the helper of “waiting”",
+  "tag.i24": "Which tag do most school books put here?",
+  "tag.i24.why": "two people, spoken about: “they”"
+ }
+}

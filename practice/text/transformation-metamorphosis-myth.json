@@ -88,7 +88,7 @@
   }
  },
  "lines": {
-  "cause": "Why does this change of shape happen?",
+  "cause": "Why does this change of shape happen? Tap one. Then tap the check mark.",
   "cause.p": "Somebody did something, and this is the answer to it.",
   "cause.h": "The change saves or honors somebody.",
   "cause.s": "Somebody does it to a person who has not earned it.",
@@ -125,7 +125,7 @@
   "cause.w30": "The animal has this gift by itself.",
   "cause.w31": "He chooses the shape for the job.",
   "cause.w32": "Nobody has made her do it.",
-  "mind": "What does this passage show about the mind in the new shape?",
+  "mind": "What does this passage show about the mind in the new shape? Tap one. Then tap the check mark.",
   "mind.k": "Thoughts, memories or wishes of the person are there.",
   "mind.c": "The being feels and wants like its new shape.",
   "mind.u": "It tells only what can be seen from outside.",

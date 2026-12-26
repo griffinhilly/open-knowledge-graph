@@ -1,0 +1,145 @@
+{
+ "title": "The design principles",
+ "intro": "You are learning seven questions you can ask about any page or thing. They help you say what is off, where, and why.",
+ "errors": {
+  "mixes-up-principles": {
+   "means": "You may be naming a neighbor principle.",
+   "next": "Ask: is it about weight, order, repeats or sizes?"
+  },
+  "law-not-tool": {
+   "means": "You may be treating a principle as a law.",
+   "next": "Ask: what is the page for?"
+  },
+  "names-no-effect": {
+   "means": "You may be giving a name and stopping there.",
+   "next": "Say what happens to a reader in that place."
+  },
+  "counts-wrong": {
+   "means": "You may have read the text drawing or the numbers wrongly.",
+   "next": "Count row by row."
+  }
+ },
+ "tasks": {
+  "which-principle-is-meant": {
+   "title": "Which principle is meant?",
+   "about": "This checks that you can tell which principle a remark is about."
+  },
+  "name-it-and-weigh-it": {
+   "title": "Name it and weigh it",
+   "about": "This checks that you can name principle, place and effect, and weigh two against each other."
+  },
+  "one-thing-seven-questions": {
+   "title": "One thing, seven questions",
+   "materials": "pencil and paper",
+   "setup": "Look at: {x}",
+   "say": "Answer each with one line and one place. What is heavy, and what holds against it? What differs strongly from its neighbor? What comes first? Where does your eye go next? What comes back? Which two sizes would you compare? What makes it one whole? Mark the question that told you the most. Mark one that had nothing to say here; that is allowed. For the weakest point write place, principle and what happens to a reader. Write what you would change and what must stay.",
+   "watch": [
+    {
+     "see": "If the same place answers three questions.",
+     "means": "A large title can do that.",
+     "next": "Decide which of the three matters most for the aim."
+    },
+    {
+     "see": "If you wrote names without places.",
+     "means": "The names are new and tempting.",
+     "next": "Put a finger on the spot."
+    },
+    {
+     "see": "If all seven seem “good”.",
+     "means": "A reader in a hurry may see it differently.",
+     "next": "Ask where that reader would get lost."
+    }
+   ]
+  },
+  "change-one-thing-only": {
+   "title": "Change one thing only",
+   "materials": "paper in two colors, a pencil, scissors with round tips",
+   "setup": "Words for a small poster: {w}\nPrinciple to change: {p}",
+   "say": "Cut out five or six paper shapes: strips for the words and one larger shape for a picture. Lay them on a sheet so it works for you. Sketch it quickly. Now change only {p}. Make it as weak as you can and sketch. Then make it as strong as you can and sketch. Under each sketch write what a reader would do first. Choose one of the three for a real wall, and say why.",
+   "watch": [
+    {
+     "see": "If other things have changed as well.",
+     "means": "These things hang together.",
+     "next": "Put them back and change only the one."
+    },
+    {
+     "see": "If the weak version is the nicest.",
+     "means": "It can be, for a quiet message.",
+     "next": "Check that the news still arrives."
+    },
+    {
+     "see": "If weak and strong look alike.",
+     "means": "Your change was too small.",
+     "next": "Go twice as far."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "which": "Which principle is this remark about? Tap one. Then tap the check mark.",
+  "which.b": "It is about heavy and light parts and where they lie.",
+  "which.m": "It is about the path that the eye takes through the page.",
+  "which.p": "It is about something that is repeated by a rule.",
+  "which.s": "It is about one size compared with another.",
+  "why.i1": "Which remark can the maker use? Tap one. Then tap the check mark.",
+  "why.i1.why": "It names the place and what happened to a reader. A row of names does not.",
+  "why.i2": "Which principle is weak here? Tap one. Then tap the check mark.",
+  "why.i2.why": "Nothing comes first. The lines are even and repeat well enough.",
+  "why.i3": "What would help the reader most? Tap one. Then tap the check mark.",
+  "why.i3.why": "If one line grows, there is a first. If all grow, nothing has changed between them.",
+  "why.i4": "On which side is more weight? Tap one. Then tap the check mark.",
+  "why.i4.why": "Full squares: 8 in the left half, 1 in the right half.",
+  "why.i5": "On which side is more weight? Tap one. Then tap the check mark.",
+  "why.i5.why": "Three full squares on each side, and the halves mirror each other.",
+  "why.i6": "What comes next? Tap one. Then tap the check mark.",
+  "why.i6.why": "One full, two empty, again and again. That is a pattern.",
+  "why.i7": "How do the sizes relate? Tap one. Then tap the check mark.",
+  "why.i7.why": "48 divided by 12 is 4. Proportion compares by dividing.",
+  "why.i8": "Which two pull against each other? Tap one. Then tap the check mark.",
+  "why.i8.why": "Pattern wants it like the others, emphasis wants it to stand out. Here safety decides.",
+  "why.i9": "Is that a fault? Tap one. Then tap the check mark.",
+  "why.i9.why": "To break a principle can say something, if it is done on purpose and the news still arrives.",
+  "why.i10": "What is wrong with this note? Tap one. Then tap the check mark.",
+  "why.i10.why": "Better: “The third box has another type and color; I took it for an ad.”",
+  "why.i11": "Which list is the right one? Tap one. Then tap the check mark.",
+  "why.i11.why": "Emphasis in one book may be part of contrast in another. Ask what each name means.",
+  "why.i12": "Why is contrast in lightness safer than in hue? Tap one. Then tap the check mark.",
+  "why.i12.why": "A difference between light and dark is seen by nearly everyone who sees.",
+  "why.i13": "How does emphasis reach a listener? Tap one. Then tap the check mark.",
+  "why.i13.why": "A screen reader follows order and headings, not size.",
+  "why.i14": "What unites these three? Tap one. Then tap the check mark.",
+  "why.i14.why": "The wave comes back, so three things read as one family: pattern in the service of unity.",
+  "why.i15": "Which question belongs to movement? Tap one. Then tap the check mark.",
+  "why.i15.why": "Second, third, fourth: that is a path. The others ask about balance and pattern.",
+  "why.i16": "Which question belongs to unity? Tap one. Then tap the check mark.",
+  "why.i16.why": "Unity asks about the whole. The others ask about proportion and emphasis.",
+  "why.i17": "What happens if you follow this advice? Tap one. Then tap the check mark.",
+  "why.i17.why": "To stand out needs quiet neighbors.",
+  "why.i18": "What did the change do? Tap one. Then tap the check mark.",
+  "why.i18.why": "One repeated frame ties them together. None is now stronger than the rest.",
+  "why.i19": "What is the cause of the trouble? Tap one. Then tap the check mark.",
+  "why.i19.why": "Every second row on a pale ground would help: a pattern with a job.",
+  "why.i20": "Which sentence is true? Tap one. Then tap the check mark.",
+  "why.i20.why": "How we group things has been studied since the early 1900s. Other rules are habits that have worked.",
+  "why.i21": "Which one would you mend first? Tap one. Then tap the check mark.",
+  "why.i21.why": "The aim of the page decides which principle weighs most.",
+  "why.i22": "What do these words describe? Tap one. Then tap the check mark.",
+  "why.i22.why": "Tall against low, narrow against wide: differences side by side.",
+  "why.i23": "What makes this a pattern, not just many things? Tap one. Then tap the check mark.",
+  "why.i23.why": "A pattern has a rule. Six things without a rule are only many.",
+  "why.i24": "Which test shows what comes first? Tap one. Then tap the check mark.",
+  "why.i24.why": "What comes first happens in readers. So ask readers.",
+  "why.i25": "What is the simplest way to more unity here? Tap one. Then tap the check mark.",
+  "why.i25.why": "Fewer kinds that come back tie a page together.",
+  "why.i26": "Which principle has the least to say here? Tap one. Then tap the check mark.",
+  "why.i26.why": "Nothing on it comes back. Its height and width, and whether it stands well, can still be looked at.",
+  "why.i27": "What is the mistake in this reasoning? Tap one. Then tap the check mark.",
+  "why.i27.why": "It may be balanced, and the date may be missing.",
+  "why.i28": "Which word fits the whole best? Tap one. Then tap the check mark.",
+  "why.i28.why": "The halves do not belong together. Something shared would help, such as one type.",
+  "why.i29": "Which is a reason and not only a rule? Tap one. Then tap the check mark.",
+  "why.i29.why": "It tells what the margin does for a reader. The others repeat a rule.",
+  "why.i30": "What do the names alone not tell you yet? Tap one. Then tap the check mark.",
+  "why.i30.why": "Names are the start. Then each principle is tried out alone and with the others."
+ }
+}

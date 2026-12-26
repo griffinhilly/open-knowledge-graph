@@ -1,0 +1,205 @@
+{
+ "title": "False, missing or loaded?",
+ "intro": "You are learning to tell three faults apart: something false, something left out and words that judge. You also fix a tilted report.",
+ "errors": {
+  "calls-it-false": {
+   "means": "You may feel the tilt and take it for a lie.",
+   "next": "Check each word against the facts. Is one of them wrong?"
+  },
+  "misses-the-false-part": {
+   "means": "You may have read past a number or a small word.",
+   "next": "Lay the report beside the facts, piece by piece."
+  },
+  "misses-what-is-gone": {
+   "means": "What is not there is hard to see.",
+   "next": "Tick off each fact. Is it in the report?"
+  },
+  "overlooks-the-loaded-word": {
+   "means": "The facts are complete, so the report may seem fair.",
+   "next": "Take the word out. Does a fact get lost?"
+  },
+  "finds-a-fault-in-a-fair-one": {
+   "means": "You may have become suspicious of everything.",
+   "next": "Name the fault aloud. If you cannot, there may be none."
+  },
+  "goes-too-far": {
+   "means": "The stronger line may sound better, but it says more than the text.",
+   "next": "Look for “all”, “never”, “always” and “proves”. Does the text say it?"
+  },
+  "turns-it-round": {
+   "means": "You may have read quickly. The headline says the opposite, or swaps cause and effect.",
+   "next": "Say the text again in your own words first."
+  }
+ },
+ "tasks": {
+  "fair-false-or-tilted": {
+   "title": "Fair, false or tilted?",
+   "about": "This checks that you can tell what is wrong with a report, if anything."
+  },
+  "what-the-text-carries": {
+   "title": "What the text carries",
+   "about": "This checks that you can find the headline that the text supports."
+  },
+  "put-the-missing-line-back": {
+   "title": "Put the missing line back",
+   "materials": "paper and a pencil",
+   "setup": "The facts:\n{f}\nThe report: {r}",
+   "say": "Tick each fact that the report tells. Circle those that it leaves out. Underline each word that judges.\nCompare: {m}.\nWrite a fair report in two or three sentences.\nNow write the opposite tilt, with true facts only: praise what was blamed, or the other way round.\nLay the three side by side. Which one would be passed on most, and why?\nWho could honestly have written each? What did they care about?",
+   "watch": [
+    {
+     "see": "If your fair report has become very long:",
+     "means": "Fair does not mean everything.",
+     "next": "Keep the facts that would change a reader’s mind."
+    },
+    {
+     "see": "If you call the writer a liar:",
+     "means": "A report can tilt without one false word, and without anyone meaning to.",
+     "next": "Say, “It leaves out ...”"
+    },
+    {
+     "see": "If you give both sides the same room although the facts are clear:",
+     "means": "Fair is not half and half.",
+     "next": "Give each point the weight that the facts give it."
+    }
+   ],
+   "values": {
+    "1 the club room moves to a smaller house; 2 it costs half as much; 3 it is 15 minutes farther away; 4 all groups can stay": "1. the club room moves to a smaller house\n2. it costs half as much\n3. it is 15 minutes farther away\n4. all groups can stay",
+    "1 the lunch room serves soup on Mondays now; 2 it wastes less food; 3 a third of the pupils bring their own lunch on that day; 4 before it was a tenth": "1. the lunch room serves soup on Mondays now\n2. it wastes less food\n3. a third of the pupils bring their own lunch on that day\n4. before it was a tenth",
+    "1 the library will close on Saturdays; 2 it will open until eight on three evenings; 3 it has one worker fewer": "1. the library will close on Saturdays\n2. it will open until eight on three evenings\n3. it has one worker fewer",
+    "1 the band played for two hours; 2 the sound failed for ten minutes; 3 people clapped until they came back": "1. the band played for two hours\n2. the sound failed for ten minutes\n3. people clapped until they came back"
+   }
+  },
+  "tell-a-friend-kindly": {
+   "title": "Tell a friend kindly",
+   "materials": "paper and a pencil",
+   "setup": "A friend passed this on: {p}\nYou looked it up: {k}.\nAll of it is made up.",
+   "say": "Write what your friend may have felt when passing it on.\nWrite an answer of two sentences: what is so, and how you know. Use no “you” that blames.\nOne way:\n{v}\nWould you write it to the group or only to your friend? Give a reason for each.\nSay it aloud. Does it sound like help or like a win?\nWhat do you do when you are the one who passed on something wrong? Write that sentence too.",
+   "watch": [
+    {
+     "see": "If your answer begins with “You always ...”:",
+     "means": "Then your friend defends themselves and not the claim.",
+     "next": "Begin with what you found."
+    },
+    {
+     "see": "If you repeat the false claim in large letters:",
+     "means": "Readers may keep only that.",
+     "next": "Say first what is so."
+    },
+    {
+     "see": "If your friend does not believe it:",
+     "means": "That happens.",
+     "next": "Name your source and leave it. You need not win."
+    },
+    {
+     "see": "If you say nothing, to keep the peace:",
+     "means": "That is often fine. With something dangerous it is not.",
+     "next": "Ask whether somebody could get hurt. If so, write, or tell a grown-up."
+    }
+   ],
+   "safety": "Post nothing for this exercise. If a post threatens you or somebody else, or shows a private picture, do not pass it on. Tell a grown-up you trust today. It is not your fault."
+  }
+ },
+ "lines": {
+  "rep": "Compare the report with the facts. What is it? Tap one. Then tap the check mark.",
+  "rep.c": "Nothing is wrong, missing or loaded.",
+  "rep.f": "At least one thing in it is not so.",
+  "rep.s": "What it says is right; what is missing changes the picture.",
+  "rep.w": "The facts are there, and the words push.",
+  "rep.r1": "Both facts are there, and no word pushes.",
+  "rep.r2": "Both prices stand side by side.",
+  "rep.r3": "It shows who won and how close it was.",
+  "rep.r4": "Gain and loss are both named.",
+  "rep.r5": "“Small” and the two numbers let you judge for yourself.",
+  "rep.r6": "It says openly what nobody knows.",
+  "rep.r7": "You learn both halves.",
+  "rep.r8": "Two comparisons keep the picture straight.",
+  "rep.r9": "Six of forty are far fewer than half.",
+  "rep.r10": "Two of the five chose Ben.",
+  "rep.r11": "Nobody knows the reason, so this one is made up.",
+  "rep.r12": "The picture is real. What is said about it is not.",
+  "rep.r13": "Not decided is not yes.",
+  "rep.r14": "Three days are not weeks.",
+  "rep.r15": "Twice 4 would be 8.",
+  "rep.r16": "It was one town and 60 people.",
+  "rep.r17": "It happened, but you do not learn that 34 stayed.",
+  "rep.r18": "The number is right. That a repair costs nearly as much is missing.",
+  "rep.r19": "The lost seats are not mentioned.",
+  "rep.r20": "You do not hear about the other five.",
+  "rep.r21": "It is true, and the thirty new ones are missing.",
+  "rep.r22": "The better year before has been left out.",
+  "rep.r23": "Ten did, but the 190 others are not named.",
+  "rep.r24": "It is true. One day in ninety gives another picture.",
+  "rep.r25": "Both numbers are there. “Fled” and “torture” tell you what to feel.",
+  "rep.r26": "The count is right. “Scraped” and “miserable” make it small.",
+  "rep.r27": "“Throw at” says that it is a waste, without a reason.",
+  "rep.r28": "Nothing is left out, but the picture words judge.",
+  "rep.r29": "To ask is not to whine.",
+  "rep.r30": "“Greedy” is a verdict slipped in among the facts.",
+  "rep.r31": "Praise can load a sentence as well as blame can.",
+  "rep.r32": "“Rescued” and “finally” take the side of the six.",
+  "head.i1": "Which headline does the text support? Tap one. Then tap the check mark.",
+  "head.i1.why": "Few people, a small gain: the headline says no more than that.",
+  "head.i2": "Which headline does the text support? Tap one. Then tap the check mark.",
+  "head.i2.why": "The heat explains both. Neither causes the other here.",
+  "head.i3": "Which headline does the text support? Tap one. Then tap the check mark.",
+  "head.i3.why": "Only a chess club was asked.",
+  "head.i4": "Which headline does the text support? Tap one. Then tap the check mark.",
+  "head.i4.why": "Twice as many sounds large, and it is two bikes. The headline shows the numbers.",
+  "head.i5": "Which headline does the text support? Tap one. Then tap the check mark.",
+  "head.i5.why": "“May” stays in, because they are still measuring.",
+  "head.i6": "Which headline does the text support? Tap one. Then tap the check mark.",
+  "head.i6.why": "So far they have only talked.",
+  "head.i7": "Which headline does the text support? Tap one. Then tap the check mark.",
+  "head.i7.why": "A year is not forever, and three did fail.",
+  "head.i8": "Which headline does the text support? Tap one. Then tap the check mark.",
+  "head.i8.why": "One patient and one doctor: we cannot know whether it was the tea.",
+  "head.i9": "Which headline does the text support? Tap one. Then tap the check mark.",
+  "head.i9.why": "48 of 100 is a little less than half.",
+  "head.i10": "Which headline does the text support? Tap one. Then tap the check mark.",
+  "head.i10.why": "Two results, and the headline carries both.",
+  "head.i11": "Which headline does the text support? Tap one. Then tap the check mark.",
+  "head.i11.why": "An average says what was, not what each person needs.",
+  "head.i12": "Which headline does the text support? Tap one. Then tap the check mark.",
+  "head.i12.why": "Two things changed at once, so nobody can tell yet which one did it.",
+  "head.i13": "Which headline does the text support? Tap one. Then tap the check mark.",
+  "head.i13.why": "The photo shows the festival. How many came to the speech, we do not learn.",
+  "head.i14": "Which headline does the text support? Tap one. Then tap the check mark.",
+  "head.i14.why": "The bars look 2 and 6 high. The numbers are 92 and 96.",
+  "head.i15": "Which headline does the text support? Tap one. Then tap the check mark.",
+  "head.i15.why": "12 of 400 is 3 of 100.",
+  "head.i16": "Which headline does the text support? Tap one. Then tap the check mark.",
+  "head.i16.why": "Both halves of the sentence count.",
+  "head.i17": "Which headline does the text support? Tap one. Then tap the check mark.",
+  "head.i17.why": "One cheap helmet did well. That says little about all the others.",
+  "head.i18": "Which headline does the text support? Tap one. Then tap the check mark.",
+  "head.i18.why": "It went down and then up. Three numbers make no steady line.",
+  "head.i19": "Which headline does the text support? Tap one. Then tap the check mark.",
+  "head.i19.why": "Those who never go were not asked, and “would not return” is not “hated”.",
+  "head.i20": "Which headline does the text support? Tap one. Then tap the check mark.",
+  "head.i20.why": "A third thing, money, can help with both.",
+  "head.i21": "Which headline does the text support? Tap one. Then tap the check mark.",
+  "head.i21.why": "It names the good weeks and the bad ones.",
+  "head.i22": "Which headline does the text support? Tap one. Then tap the check mark.",
+  "head.i22.why": "It helps some and costs others.",
+  "head.i23": "Which headline does the text support? Tap one. Then tap the check mark.",
+  "head.i23.why": "Two against one is not settled.",
+  "head.i24": "Which headline does the text support? Tap one. Then tap the check mark.",
+  "head.i24.why": "They looked at more water, so the two numbers cannot be compared.",
+  "head.i25": "Which headline does the text support? Tap one. Then tap the check mark.",
+  "head.i25.why": "Without the joke the words mean something else.",
+  "head.i26": "Which headline does the text support? Tap one. Then tap the check mark.",
+  "head.i26.why": "It is neither perfect nor falling.",
+  "head.i27": "Which headline does the text support? Tap one. Then tap the check mark.",
+  "head.i27.why": "45 of 100 is the largest group but less than half.",
+  "head.i28": "Which headline does the text support? Tap one. Then tap the check mark.",
+  "head.i28.why": "“Up to” can hang on a single lamp.",
+  "head.i29": "Which headline does the text support? Tap one. Then tap the check mark.",
+  "head.i29.why": "Nobody has tried it on people, so nobody knows either way.",
+  "head.i30": "Which headline does the text support? Tap one. Then tap the check mark.",
+  "head.i30.why": "A tenth of a question is next to nothing.",
+  "head.i31": "Which headline does the text support? Tap one. Then tap the check mark.",
+  "head.i31.why": "A correction shows one mistake, and that somebody checks.",
+  "head.i32": "Which headline does the text support? Tap one. Then tap the check mark.",
+  "head.i32.why": "It looks good, and one year is a short time."
+ }
+}

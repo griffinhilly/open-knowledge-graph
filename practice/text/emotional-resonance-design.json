@@ -1,0 +1,150 @@
+{
+ "title": "Design that stirs feelings",
+ "intro": "You are learning how pages stir feelings. You tell a fair feeling from a trick that presses you.",
+ "errors": {
+  "falls-for-the-clock": {
+   "means": "You may be taking an invented deadline or shortage for real.",
+   "next": "Ask: what happens if you come back tomorrow?"
+  },
+  "sees-tricks-everywhere": {
+   "means": "You may be taking honest news for a trick.",
+   "next": "Ask: is it true, and does it help you choose?"
+  },
+  "feeling-for-fact": {
+   "means": "You may be taking a strong feeling as proof.",
+   "next": "Ask: what would you know with the picture covered?"
+  },
+  "mixes-up-two-tricks": {
+   "means": "You may have missed which trick is at work.",
+   "next": "Ask: is it about time, shame or something hidden?"
+  },
+  "one-for-all": {
+   "means": "You may be taking one person’s feeling for that of everyone.",
+   "next": "Ask: who else was asked?"
+  }
+ },
+ "tasks": {
+  "honest-or-a-trick": {
+   "title": "Honest or a trick?",
+   "about": "This checks that you can name tricks that press you and tell them from honest news."
+  },
+  "does-the-feeling-fit": {
+   "title": "Does the feeling fit?",
+   "about": "This checks that you can ask whether a feeling fits the facts."
+  },
+  "take-the-pressure-out": {
+   "title": "Take the pressure out",
+   "materials": "pencil and paper",
+   "setup": "A made-up screen:\n{x}",
+   "say": "Read the screen and write three things. What should you feel? What should you do? What are you not told? Name each trick in your own words. Write the screen anew, so that it says all that is true and both answers are plain. Keep one fair feeling, if there is one. Make both buttons the same size. With a partner, read the old screen and the new. Which would the shop like better, and which would you?",
+   "watch": [
+    {
+     "see": "If your new screen has no hurry and seems a little boring.",
+     "means": "A free choice often looks like that.",
+     "next": "Say what true thing about the offer is really good."
+    },
+    {
+     "see": "If you left the cost out.",
+     "means": "It is easy to miss, and that is why a trick hides it.",
+     "next": "Put the cost beside the button."
+    },
+    {
+     "see": "If you feel a bit caught yourself.",
+     "means": "These tricks work on nearly everybody, so there is nothing to be ashamed of.",
+     "next": "Use the name of the trick you now know."
+    }
+   ],
+   "safety": "Use only the made-up screens here. Do not open shops or games for this, and type in no data. If a real page has taken money or scares you, tell an adult you trust."
+  },
+  "one-true-thing-that-touches": {
+   "title": "A true thing that touches",
+   "materials": "pencil and paper",
+   "setup": "True thing: {x}",
+   "say": "Write it as one dry sentence. Look for a true detail that can be seen, heard or smelled. Then write three sentences, or make a small page with one picture, so that somebody stops and feels something. Test yourself: is every word true? Is anything left out that the reader ought to know? May the reader say no? Read it aloud tomorrow. Which word is too much? Give it a name that promises no more than it holds.",
+   "watch": [
+    {
+     "see": "If you wrote many big words like “wonderful” or “heartbreaking”.",
+     "means": "They tell the reader what to feel.",
+     "next": "Cut them and show the detail."
+    },
+    {
+     "see": "If you added something that is not known.",
+     "means": "Stories pull that way.",
+     "next": "Mark it with “perhaps”, or leave it out."
+    },
+    {
+     "see": "If it is dry and yet it touches.",
+     "means": "The detail does the work.",
+     "next": "Leave it as it is."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "trick": "All pages are made up. What is this page doing? Tap one. Then tap the check mark.",
+  "trick.h": "It tells something true that helps you to choose, and nothing pushes.",
+  "trick.u": "A clock or a number that is not true is meant to stop you from thinking.",
+  "trick.g": "The words make one of the choices feel stupid or mean.",
+  "trick.s": "The page hides a cost or a way out, or has already ticked a box in your place.",
+  "weigh.i1": "Which is the quickest way to find out? Tap one. Then tap the check mark.",
+  "weigh.i1.why": "If the clock starts afresh, the hurry was made up. If it does not, you have lost little by thinking.",
+  "weigh.i2": "Is that fake scarcity? Tap one. Then tap the check mark.",
+  "weigh.i2.why": "A shortage may be real. The trick is to invent one.",
+  "weigh.i3": "What does the page want from you? Tap one. Then tap the check mark.",
+  "weigh.i3.why": "The words shame the choice they do not want. The usual name is confirmshaming.",
+  "weigh.i4": "Which wording leaves the choice free? Tap one. Then tap the check mark.",
+  "weigh.i4.why": "Both answers are plain, and neither makes you look bad.",
+  "weigh.i5": "What do you really pay? Tap one. Then tap the check mark.",
+  "weigh.i5.why": "12 + 3 + 2 = 17. Costs that turn up late are called hidden costs.",
+  "weigh.i6": "What is paid in a year if you do not notice? Tap one. Then tap the check mark.",
+  "weigh.i6.why": "12 × 4 = 48. Look for what happens after “free”.",
+  "weigh.i7": "Why is the ticked box unfair? Tap one. Then tap the check mark.",
+  "weigh.i7.why": "Many people do not see it. A free choice starts with an empty box.",
+  "weigh.i8": "What does the photo prove? Tap one. Then tap the check mark.",
+  "weigh.i8.why": "The feeling may be right. What he needs, and from whom, you must ask.",
+  "weigh.i9": "When is a sad story fair in a call for help? Tap one. Then tap the check mark.",
+  "weigh.i9.why": "A feeling can fit the facts. Then it also says what the money is for.",
+  "weigh.i10": "Which picture shows dignity? Tap one. Then tap the check mark.",
+  "weigh.i10.why": "It shows them as people who act, not as a sad backdrop.",
+  "weigh.i11": "What is missing in this claim? Tap one. Then tap the check mark.",
+  "weigh.i11.why": "What readers feel is found out from readers.",
+  "weigh.i12": "What may you say? Tap one. Then tap the check mark.",
+  "weigh.i12.why": "It seems safe to them. Whether it is safe has to be checked in another way.",
+  "weigh.i13": "Which question gets behind the feeling? Tap one. Then tap the check mark.",
+  "weigh.i13.why": "The mood is not wrong, but it does not answer what you need to know.",
+  "weigh.i14": "What works against pressure best? Tap one. Then tap the check mark.",
+  "weigh.i14.why": "What is good today is mostly still good tomorrow. For anything with money, talk to a grown-up you trust.",
+  "weigh.i15": "Which trick is this? Tap one. Then tap the check mark.",
+  "weigh.i15.why": "It hopes that you will give in one day just to be left alone.",
+  "weigh.i16": "Which trick is this? Tap one. Then tap the check mark.",
+  "weigh.i16.why": "Leaving should be as easy as joining.",
+  "weigh.i17": "Which trick is this? Tap one. Then tap the check mark.",
+  "weigh.i17.why": "We look at what others do. That is why such numbers are invented.",
+  "weigh.i18": "What would an honest page change? Tap one. Then tap the check mark.",
+  "weigh.i18.why": "No team is there to be disappointed. The page puts guilt in the way of stopping.",
+  "weigh.i19": "Why is the word “free” not enough? Tap one. Then tap the check mark.",
+  "weigh.i19.why": "Time, attention and facts about you have a price too. Ask what they get.",
+  "weigh.i20": "Which news needs plain words most? Tap one. Then tap the check mark.",
+  "weigh.i20.why": "Here a mistake costs something. First the news, then a kind word.",
+  "weigh.i21": "Where is the feeling at odds with the facts? Tap one. Then tap the check mark.",
+  "weigh.i21.why": "A cheerful frame around bad news makes readers feel mocked or miss it.",
+  "weigh.i22": "What makes people trust a warning? Tap one. Then tap the check mark.",
+  "weigh.i22.why": "Fear alone can make people look away. A clear step helps.",
+  "weigh.i23": "What did the maker mix up? Tap one. Then tap the check mark.",
+  "weigh.i23.why": "Made-up stories can move us deeply. That is no fault, but it is no proof.",
+  "weigh.i24": "Which feeling is asked for fairly? Tap one. Then tap the check mark.",
+  "weigh.i24.why": "It gives a reason and a way to do it better. The others shame or frighten.",
+  "weigh.i25": "What is your best next step? Tap one. Then tap the check mark.",
+  "weigh.i25.why": "To know a trick helps, but it still works on people who know it. So take your time.",
+  "weigh.i26": "Who is hit hardest by hidden words? Tap one. Then tap the check mark.",
+  "weigh.i26.why": "What is hard to see shuts some people out completely. That makes the trick worse.",
+  "weigh.i27": "Which test would show that the mood is fair? Tap one. Then tap the check mark.",
+  "weigh.i27.why": "Calm without knowing would be only half, and half of the aim was to inform.",
+  "weigh.i28": "What did the pretty screen do? Tap one. Then tap the check mark.",
+  "weigh.i28.why": "A pleasant look rubs off on what we think of the rest.",
+  "weigh.i29": "What changes if this line is added? Tap one. Then tap the check mark.",
+  "weigh.i29.why": "A clear date and a clear price can be looked up on Monday.",
+  "weigh.i30": "Which sentence is too hard on designers? Tap one. Then tap the check mark.",
+  "weigh.i30.why": "A birthday card stirs feelings too. The question is whether it is true and leaves you free."
+ }
+}

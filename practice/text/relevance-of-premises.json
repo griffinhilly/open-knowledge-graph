@@ -1,0 +1,196 @@
+{
+ "title": "Does the reason bear on it?",
+ "intro": "You are learning to tell whether a reason touches the claim at all. You also name the question and write the missing link.",
+ "errors": {
+  "does-not-see-the-person": {
+   "means": "A dislike can feel like an argument. The word was about a person.",
+   "next": "Cover the name. What is left about the thing?"
+  },
+  "is-moved": {
+   "means": "Feeling, habit or number does move us, and that is no shame.",
+   "next": "Ask whether the claim would still be so if nobody felt it."
+  },
+  "trusts-the-name": {
+   "means": "A big name can shine, even from another field.",
+   "next": "Ask what this person’s field is."
+  },
+  "rejects-a-good-one": {
+   "means": "You may think that a word about a person or a crowd is never allowed.",
+   "next": "Ask whether the claim would be weaker without it."
+  },
+  "follows-another-thought": {
+   "means": "One good thing can seem to bring others with it.",
+   "next": "Ask what exactly was counted or seen."
+  },
+  "judges-people": {
+   "means": "It is tempting to decide who is to blame.",
+   "next": "Ask whether the fact says a word about the person."
+  }
+ },
+ "tasks": {
+  "does-it-bear-on-the-claim": {
+   "title": "Does it bear on the claim?",
+   "about": "This checks that you can tell which reasons touch a claim."
+  },
+  "what-is-it-a-reason-for": {
+   "title": "What is it a reason for?",
+   "about": "This checks that you can find the claim on which a fact bears."
+  },
+  "back-to-the-question": {
+   "title": "Back to the question",
+   "materials": "paper and a pencil",
+   "setup": "A made-up talk:\n{t}",
+   "say": "Write the question at issue in one sentence, ending in a question mark.\nGive each line a tick, a cross or “counts for another question”, and say which question.\nCompare your question with this one: {q}\nWhat bears on it: {g}.\nWrite a kind sentence that brings the talk back without calling anybody silly.\nThink of one more relevant reason for each side.\nWhich of the crossed lines would be good in another talk?",
+   "watch": [
+    {
+     "see": "If you cross out all feelings:",
+     "means": "For the question “Is it dear to us?” they count.",
+     "next": "Ask which question this line answers."
+    },
+    {
+     "see": "If the question has two halves:",
+     "means": "Then half the lines may seem to miss.",
+     "next": "Write two questions and sort anew."
+    },
+    {
+     "see": "If you write “That is irrelevant!”:",
+     "means": "It may be right, but it ends the talk.",
+     "next": "Try “Good point for later. First: ...”"
+    }
+   ],
+   "values": {
+    "A: “Should our club meet on Fridays?” B: “Friday comes from an old goddess.” A: “I never liked Ben’s plan anyway.” B: “Ben has a new bike.” A: “Two of us have choir on Fridays.”": "A: “Should our club meet on Fridays?”\nB: “Friday comes from an old goddess.”\nA: “I never liked Ben’s plan anyway.”\nB: “Ben has a new bike.”\nA: “Two of us have choir on Fridays.”",
+    "A: “Is the old tree still safe?” B: “My grandmother kissed there.” A: “It has a crack as wide as a hand.” B: “People who cut trees have no heart.” A: “The tree expert comes on Monday.”": "A: “Is the old tree still safe?”\nB: “My grandmother kissed there.”\nA: “It has a crack as wide as a hand.”\nB: “People who cut trees have no heart.”\nA: “The tree expert comes on Monday.”",
+    "A: “Shall we buy the cheaper tent?” B: “Last time it leaked.” A: “You always complain.” B: “It weighs 2 kilos more.” A: “All my friends have it.”": "A: “Shall we buy the cheaper tent?”\nB: “Last time it leaked.”\nA: “You always complain.”\nB: “It weighs 2 kilos more.”\nA: “All my friends have it.”",
+    "A: “Did the well dry up in 1911?” B: “The mayor then was a bad man.” A: “The church book says: carried water from the river, July 1911.” B: “Wells are romantic.” A: “It rained in 1912.”": "A: “Did the well dry up in 1911?”\nB: “The mayor then was a bad man.”\nA: “The church book says: carried water from the river, July 1911.”\nB: “Wells are romantic.”\nA: “It rained in 1912.”"
+   }
+  },
+  "the-missing-bridge": {
+   "title": "The missing bridge",
+   "materials": "paper and a pencil",
+   "setup": "The reason: {r}\nThe claim: {c}",
+   "say": "Write the unspoken sentence that must be true so that the reason leads to the claim.\nChoose the mildest one that is enough, such as “often” and not “always.”\nDoes it hold? Look for a case against it.\nCompare this bridge: {b}.\nAnd this verdict: it {n}.\nChange the reason so that it bears on the claim better.\nWrite a pair of your own: one with a bridge that holds and one with a bridge that breaks.",
+   "watch": [
+    {
+     "see": "If your bridge only repeats the claim:",
+     "means": "Then nothing has been linked.",
+     "next": "Put something of both into it."
+    },
+    {
+     "see": "If you write a very strong bridge with “all” or “always”:",
+     "means": "That is easy to break, and unfair.",
+     "next": "Find the mildest one that would do."
+    },
+    {
+     "see": "If you take a true reason for a good one:",
+     "means": "True and relevant are two things.",
+     "next": "Ask whether the claim would be weaker if the reason were false."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "bear": "Does the reason bear on the claim? Tap one. Then tap the check mark.",
+  "bear.pe": "The thing itself is not touched.",
+  "bear.cr": "It moves us but does not show it.",
+  "bear.fi": "The person is good at something else.",
+  "bear.ye": "Without it the claim would be weaker.",
+  "bear.r1": "It speaks of the other side and not of the path.",
+  "bear.r2": "One can come late and add up well.",
+  "bear.r3": "A plan has no socks.",
+  "bear.r4": "A rude person can write a good book.",
+  "bear.r5": "New people can have good ideas. What is the idea?",
+  "bear.r6": "A rule is fair or not, whoever made it.",
+  "bear.r7": "He does not follow his own advice. It can still be right.",
+  "bear.r8": "A gap can be shown in the proof itself.",
+  "bear.r9": "Many can repeat one mistake. A test of the water would count.",
+  "bear.r10": "It moves the heart and says nothing about the bag.",
+  "bear.r11": "That it was so does not show that it is the best.",
+  "bear.r12": "It shows that they like it, not what it does.",
+  "bear.r13": "The feeling is real. The mark is for the essay.",
+  "bear.r14": "Many can use a poor way. Is it quicker, or more often right?",
+  "bear.r15": "Much sung is not the same as well written.",
+  "bear.r16": "It plays on fear. How awful a thing is does not show that it is there.",
+  "bear.r17": "She knows rackets and balls, not skin.",
+  "bear.r18": "A song is no test of a bridge.",
+  "bear.r19": "Teeth are the dentist’s field, not old poems.",
+  "bear.r20": "The prize is for something else. Ask somebody who studies whales.",
+  "bear.r21": "He plays pilots. He does not test cars.",
+  "bear.r22": "The rules of chess are not the law of the land.",
+  "bear.r23": "To cook well is not to know what a growing body needs.",
+  "bear.r24": "For this one asks people who examine paintings.",
+  "bear.r25": "Light helps against just this.",
+  "bear.r26": "It is about a person, and it counts: he could not see it.",
+  "bear.r27": "That is just what the claim is about.",
+  "bear.r28": "Here the number counts, for it is about what suits them.",
+  "bear.r29": "It is her field, and she has looked.",
+  "bear.r30": "What he did with bikes bears on the next bike.",
+  "bear.r31": "Rain and soup outside: the link is plain.",
+  "bear.r32": "It is about sharing fairly, and this shows who has had how much.",
+  "claim.i1": "For which claim is this a reason? Tap one. Then tap the check mark.",
+  "claim.i1.why": "Faster is about time. Of money and of the driver we hear nothing.",
+  "claim.i2": "For which claim is this a reason? Tap one. Then tap the check mark.",
+  "claim.i2.why": "Less power, less cost. How fine the light is stays open.",
+  "claim.i3": "For which claim is this a reason? Tap one. Then tap the check mark.",
+  "claim.i3.why": "A poll shows what people want, not what does them good.",
+  "claim.i4": "For which claim is this a reason? Tap one. Then tap the check mark.",
+  "claim.i4.why": "Without glasses one sees badly. One hears just as well.",
+  "claim.i5": "For which claim is this a reason? Tap one. Then tap the check mark.",
+  "claim.i5.why": "The hour tells of its age.",
+  "claim.i6": "For which claim is this a reason? Tap one. Then tap the check mark.",
+  "claim.i6.why": "He may want to feel that he chose well. That is a reason to ask on, not a proof.",
+  "claim.i7": "For which claim is this a reason? Tap one. Then tap the check mark.",
+  "claim.i7.why": "Two numbers show that room is lacking.",
+  "claim.i8": "For which claim is this a reason? Tap one. Then tap the check mark.",
+  "claim.i8.why": "The two numbers are about whether it holds.",
+  "claim.i9": "For which claim is this a reason? Tap one. Then tap the check mark.",
+  "claim.i9.why": "Number and rhyme are about the form.",
+  "claim.i10": "For which claim is this a reason? Tap one. Then tap the check mark.",
+  "claim.i10.why": "Germs are about drinking. Of hiding there is no word.",
+  "claim.i11": "For which claim is this a reason? Tap one. Then tap the check mark.",
+  "claim.i11.why": "Wins speak for speed, not for fairness.",
+  "claim.i12": "For which claim is this a reason? Tap one. Then tap the check mark.",
+  "claim.i12.why": "Age is a reason to look.",
+  "claim.i13": "For which claim is this a reason? Tap one. Then tap the check mark.",
+  "claim.i13.why": "It is about ways in the forest.",
+  "claim.i14": "For which claim is this a reason? Tap one. Then tap the check mark.",
+  "claim.i14.why": "What is not in it matters to people who must avoid it.",
+  "claim.i15": "For which claim is this a reason? Tap one. Then tap the check mark.",
+  "claim.i15.why": "It is about the time that it shows.",
+  "claim.i16": "For which claim is this a reason? Tap one. Then tap the check mark.",
+  "claim.i16.why": "If both did it, both can make it good.",
+  "claim.i17": "For which claim is this a reason? Tap one. Then tap the check mark.",
+  "claim.i17.why": "The day tells how near it was, not how good.",
+  "claim.i18": "For which claim is this a reason? Tap one. Then tap the check mark.",
+  "claim.i18.why": "Soft metal and a stiff lock: that is about force.",
+  "claim.i19": "For which claim is this a reason? Tap one. Then tap the check mark.",
+  "claim.i19.why": "It is about when they can, not about what is nice.",
+  "claim.i20": "For which claim is this a reason? Tap one. Then tap the check mark.",
+  "claim.i20.why": "It shows what the dog does at the bowl.",
+  "claim.i21": "For which claim is this a reason? Tap one. Then tap the check mark.",
+  "claim.i21.why": "It tells about the price. It may even be full.",
+  "claim.i22": "For which claim is this a reason? Tap one. Then tap the check mark.",
+  "claim.i22.why": "We know the plan, not the end.",
+  "claim.i23": "For which claim is this a reason? Tap one. Then tap the check mark.",
+  "claim.i23.why": "For today it is too slow. It may be excellent.",
+  "claim.i24": "For which claim is this a reason? Tap one. Then tap the check mark.",
+  "claim.i24.why": "She can compare them, since she knows them all.",
+  "claim.i25": "For which claim is this a reason? Tap one. Then tap the check mark.",
+  "claim.i25.why": "Two are a reason to ask, not a verdict.",
+  "claim.i26": "For which claim is this a reason? Tap one. Then tap the check mark.",
+  "claim.i26.why": "It is about which came first.",
+  "claim.i27": "For which claim is this a reason? Tap one. Then tap the check mark.",
+  "claim.i27.why": "What was not tested stays open, either way.",
+  "claim.i28": "For which claim is this a reason? Tap one. Then tap the check mark.",
+  "claim.i28.why": "Three hundred years lie between the two.",
+  "claim.i29": "For which claim is this a reason? Tap one. Then tap the check mark.",
+  "claim.i29.why": "It is about what he did afterward.",
+  "claim.i30": "For which claim is this a reason? Tap one. Then tap the check mark.",
+  "claim.i30.why": "Steps matter to wheels."
+ },
+ "words": {
+  "The other 30 have bad taste": "The other 30 chose less wisely",
+  "She is telling lies about what she saw": "She did not mean to say what she saw",
+  "The town does not like skaters": "The town wants to have fewer skaters"
+ }
+}

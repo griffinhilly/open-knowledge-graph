@@ -1,0 +1,261 @@
+{
+ "title": "Saving or investing?",
+ "intro": "You are learning how keeping money safe differs from buying something that may gain or lose. You ask what the money has to do, and when.",
+ "errors": {
+  "savinginvestin-as-s": {
+   "means": "You may have thought only of putting money away.",
+   "next": "Could the number itself fall?"
+  },
+  "savinginvestin-as-i": {
+   "means": "You may think that every good use of money is an investment.",
+   "next": "Can it be worth less next year?"
+  },
+  "savinginvestin-as-n": {
+   "means": "You may have missed that something is left that can be turned back into money.",
+   "next": "Is there something left to turn back into money?"
+  },
+  "goes-up-not-down": {
+   "means": "You may have added the fall.",
+   "next": "A fall makes it less."
+  },
+  "percent-as-dollars": {
+   "means": "You may have taken the percent for dollars.",
+   "next": "Work out the percent of the amount first."
+  },
+  "adds-both": {
+   "means": "You may have added the interest and the rise in prices.",
+   "next": "One helps and the other eats it."
+  },
+  "stops-after-one": {
+   "means": "You may have stopped after the first year.",
+   "next": "There is one more year to go."
+  },
+  "two-falls": {
+   "means": "You may have taken the second percent off too.",
+   "next": "The second year went up."
+  },
+  "gives-the-loss": {
+   "means": "You may have given what was lost.",
+   "next": "What is still there?"
+  },
+  "ignores-interest": {
+   "means": "You may have looked at the prices only.",
+   "next": "The savings grew as well."
+  },
+  "adds-the-percents": {
+   "means": "You may think that the two percents cancel each other.",
+   "next": "The second percent is worked out from another number."
+  },
+  "forgets-the-fall": {
+   "means": "You may have counted the gain only.",
+   "next": "What happened in the first year?"
+  },
+  "ignores-prices": {
+   "means": "You may have looked at the interest only.",
+   "next": "What does the same thing cost now?"
+  },
+  "gain-is-promised": {
+   "means": "You may read a promise of gain into it.",
+   "next": "Who pays if it falls?"
+  },
+  "time-is-no-matter": {
+   "means": "You may have left out when the money is needed.",
+   "next": "When is the money needed?"
+  },
+  "saving-never-loses": {
+   "means": "You may think that saved money keeps its full worth.",
+   "next": "What does it buy after ten years?"
+  },
+  "one-is-better": {
+   "means": "You may take one of the two as always better.",
+   "next": "What is this money for?"
+  },
+  "blames-the-person": {
+   "means": "You may take the choice for a sign of character.",
+   "next": "What does this life allow?"
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again. What follows from it?"
+  }
+ },
+ "tasks": {
+  "saving-investing-or-neither": {
+   "title": "Saving, investing or neither?",
+   "about": "This checks that you can tell what a person is doing with money."
+  },
+  "what-is-there-on-the-day": {
+   "title": "What is there on the day?",
+   "about": "This checks that you can work out what is left after a fall, a rise or higher prices."
+  },
+  "what-does-the-money-have-to-do": {
+   "title": "What must the money do?",
+   "about": "This checks that you can see when a loss could not be borne."
+  },
+  "jobs-for-money": {
+   "title": "Jobs for money",
+   "materials": "Paper, a pencil and a coin.",
+   "setup": "An invented person with three sums:\n{p}",
+   "say": "1. For each sum: when is it needed, how sure is the date, how bad is losing a third?\n2. Sort them from “must be there” to “can wait”.\n3. For the sum that can wait longest, toss a coin five times: heads up 20%, tails down 20%.\n4. Play it again and compare.\n5. In year two:\n{e}\nWhich sum pays, and what would a fall have meant?\n6. For each sum, finish “This money has to ...”.",
+   "watch": [
+    {
+     "see": "If all three sums got the same job:",
+     "means": "Look at the dates again.",
+     "next": "Which one is needed first?"
+    },
+    {
+     "see": "If heads and tails came equally often and you have less than at the start:",
+     "means": "20% of a smaller number is smaller.",
+     "next": "Work out one up and one down on 100."
+    },
+    {
+     "see": "If your two games end far apart:",
+     "means": "That is what risk means.",
+     "next": "No coin remembers the last toss."
+    },
+    {
+     "see": "If you wrote which one a real person should buy:",
+     "means": "That is advice nobody can give here.",
+     "next": "Write only what the money has to do."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home. Nobody buys or sells anything for this, and nobody gets advice from it.",
+   "values": {
+    "300 for a trip in June; 1,200 for rent, always kept; 1,000 for something in fifteen years": "300 for a trip in June.\n1,200 for rent, always kept.\n1,000 for something in fifteen years.",
+    "the trip is moved forward": "The trip is moved forward.",
+    "80 for a gift next week; 900 for a used car in a year; 500 for old age": "80 for a gift next week.\n900 for a used car in a year.\n500 for old age.",
+    "the old car breaks down": "The old car breaks down.",
+    "2,000 for school fees in fall; 400 for repairs; 700 for a far dream": "2,000 for school fees in fall.\n400 for repairs.\n700 for a far dream.",
+    "the roof leaks, and the repair costs 600": "The roof leaks, and the repair costs 600.",
+    "150 for a dentist; 600 for a sewing machine in ten months; 1,500 for a child who is now one year old": "150 for a dentist.\n600 for a sewing machine in ten months.\n1,500 for a child who is now one year old.",
+    "the machine is on sale, today only": "The machine is on sale, today only."
+   }
+  }
+ },
+ "lines": {
+  "savinginvestin": "What is an invented person doing with money here? Tap one. Then tap the check mark.",
+  "savinginvestin.s": "The money is kept so that it is there, and its number does not fall.",
+  "savinginvestin.i": "Something is bought that may be worth more or less later.",
+  "savinginvestin.n": "The money is used up, given away or owed.",
+  "whatisthereont.i1": "How much is there? Tap one. Then tap the check mark.",
+  "whatisthereont.i1.why": "30% of 1,750 is 525.\n1,750 less 525 is 1,225.",
+  "whatisthereont.i2": "How many dollars are left after buying it? Tap one. Then tap the check mark.",
+  "whatisthereont.i2.why": "4% of 1,000 is 40.\n2% of 1,000 is 20.\n40 less 20 is 20.",
+  "whatisthereont.i3": "What are they worth then? Tap one. Then tap the check mark.",
+  "whatisthereont.i3.why": "50% less than 2,400 leaves 1,200.\n50% of 1,200 is 600.\n1,200 plus 600 is 1,800.",
+  "whatisthereont.i4": "What are they worth now? Tap one. Then tap the check mark.",
+  "whatisthereont.i4.why": "30% of 2,800 is 840.\n2,800 less 840 is 1,960.",
+  "whatisthereont.i5": "What stays over? Tap one. Then tap the check mark.",
+  "whatisthereont.i5.why": "6% of 800 is 48.\n2% of 800 is 16.\n48 less 16 is 32.",
+  "whatisthereont.i6": "How much is there after two years? Tap one. Then tap the check mark.",
+  "whatisthereont.i6.why": "20% less than 1,200 leaves 960.\n10% of 960 is 96.\n960 plus 96 is 1,056.",
+  "whatisthereont.i7": "What would selling bring today? Tap one. Then tap the check mark.",
+  "whatisthereont.i7.why": "10% of 1,450 is 145.\n1,450 less 145 is 1,305.",
+  "whatisthereont.i8": "How much more can be bought, in dollars? Tap one. Then tap the check mark.",
+  "whatisthereont.i8.why": "3% of 1,600 is 48.\n1% of 1,600 is 16.\n48 less 16 is 32.",
+  "whatisthereont.i9": "Where does the value stand? Tap one. Then tap the check mark.",
+  "whatisthereont.i9.why": "20% less than 1,200 leaves 960.\n50% of 960 is 480.\n960 plus 480 is 1,440.",
+  "whatisthereont.i10": "How much is there? Tap one. Then tap the check mark.",
+  "whatisthereont.i10.why": "25% of 2,900 is 725.\n2,900 less 725 is 2,175.",
+  "whatisthereont.i11": "How many dollars are left after buying it? Tap one. Then tap the check mark.",
+  "whatisthereont.i11.why": "6% of 400 is 24.\n1% of 400 is 4.\n24 less 4 is 20.",
+  "whatisthereont.i12": "What are they worth then? Tap one. Then tap the check mark.",
+  "whatisthereont.i12.why": "20% less than 1,500 leaves 1,200.\n20% of 1,200 is 240.\n1,200 plus 240 is 1,440.",
+  "whatisthereont.i13": "What are they worth now? Tap one. Then tap the check mark.",
+  "whatisthereont.i13.why": "50% of 2,350 is 1,175.\n2,350 less 1,175 is 1,175.",
+  "whatisthereont.i14": "What stays over? Tap one. Then tap the check mark.",
+  "whatisthereont.i14.why": "3% of 2,500 is 75.\n1% of 2,500 is 25.\n75 less 25 is 50.",
+  "whatisthereont.i15": "How much is there after two years? Tap one. Then tap the check mark.",
+  "whatisthereont.i15.why": "40% less than 600 leaves 360.\n50% of 360 is 180.\n360 plus 180 is 540.",
+  "whatisthereont.i16": "What would selling bring today? Tap one. Then tap the check mark.",
+  "whatisthereont.i16.why": "20% of 2,850 is 570.\n2,850 less 570 is 2,280.",
+  "whatisthereont.i17": "How much more can be bought, in dollars? Tap one. Then tap the check mark.",
+  "whatisthereont.i17.why": "6% of 2,000 is 120.\n3% of 2,000 is 60.\n120 less 60 is 60.",
+  "whatisthereont.i18": "Where does the value stand? Tap one. Then tap the check mark.",
+  "whatisthereont.i18.why": "50% less than 1,500 leaves 750.\n50% of 750 is 375.\n750 plus 375 is 1,125.",
+  "whatisthereont.i19": "How much is there? Tap one. Then tap the check mark.",
+  "whatisthereont.i19.why": "50% of 1,950 is 975.\n1,950 less 975 is 975.",
+  "whatisthereont.i20": "How many dollars are left after buying it? Tap one. Then tap the check mark.",
+  "whatisthereont.i20.why": "3% of 2,200 is 66.\n1% of 2,200 is 22.\n66 less 22 is 44.",
+  "whatisthereont.i21": "What are they worth then? Tap one. Then tap the check mark.",
+  "whatisthereont.i21.why": "20% less than 300 leaves 240.\n20% of 240 is 48.\n240 plus 48 is 288.",
+  "whatisthereont.i22": "What are they worth now? Tap one. Then tap the check mark.",
+  "whatisthereont.i22.why": "30% of 2,400 is 720.\n2,400 less 720 is 1,680.",
+  "whatisthereont.i23": "What stays over? Tap one. Then tap the check mark.",
+  "whatisthereont.i23.why": "5% of 1,600 is 80.\n4% of 1,600 is 64.\n80 less 64 is 16.",
+  "whatisthereont.i24": "How much is there after two years? Tap one. Then tap the check mark.",
+  "whatisthereont.i24.why": "20% less than 1,600 leaves 1,280.\n50% of 1,280 is 640.\n1,280 plus 640 is 1,920.",
+  "whatisthereont.i25": "What would selling bring today? Tap one. Then tap the check mark.",
+  "whatisthereont.i25.why": "10% of 2,250 is 225.\n2,250 less 225 is 2,025.",
+  "whatisthereont.i26": "How much more can be bought, in dollars? Tap one. Then tap the check mark.",
+  "whatisthereont.i26.why": "6% of 400 is 24.\n2% of 400 is 8.\n24 less 8 is 16.",
+  "whatisthereont.i27": "Where does the value stand? Tap one. Then tap the check mark.",
+  "whatisthereont.i27.why": "20% less than 2,800 leaves 2,240.\n50% of 2,240 is 1,120.\n2,240 plus 1,120 is 3,360.",
+  "whatisthereont.i28": "How much is there? Tap one. Then tap the check mark.",
+  "whatisthereont.i28.why": "10% of 2,750 is 275.\n2,750 less 275 is 2,475.",
+  "whatisthereont.i29": "How many dollars are left after buying it? Tap one. Then tap the check mark.",
+  "whatisthereont.i29.why": "5% of 200 is 10.\n4% of 200 is 8.\n10 less 8 is 2.",
+  "whatisthereont.i30": "What are they worth then? Tap one. Then tap the check mark.",
+  "whatisthereont.i30.why": "20% less than 1,300 leaves 1,040.\n10% of 1,040 is 104.\n1,040 plus 104 is 1,144.",
+  "whatisthereont.i31": "What are they worth now? Tap one. Then tap the check mark.",
+  "whatisthereont.i31.why": "20% of 900 is 180.\n900 less 180 is 720.",
+  "whatisthereont.i32": "What stays over? Tap one. Then tap the check mark.",
+  "whatisthereont.i32.why": "6% of 2,000 is 120.\n1% of 2,000 is 20.\n120 less 20 is 100.",
+  "whatisthereont.i33": "How much is there after two years? Tap one. Then tap the check mark.",
+  "whatisthereont.i33.why": "40% less than 2,900 leaves 1,740.\n50% of 1,740 is 870.\n1,740 plus 870 is 2,610.",
+  "whatisthereont.i34": "What would selling bring today? Tap one. Then tap the check mark.",
+  "whatisthereont.i34.why": "50% of 350 is 175.\n350 less 175 is 175.",
+  "whatisthereont.i35": "How much more can be bought, in dollars? Tap one. Then tap the check mark.",
+  "whatisthereont.i35.why": "4% of 200 is 8.\n1% of 200 is 2.\n8 less 2 is 6.",
+  "whatisthereont.i36": "Where does the value stand? Tap one. Then tap the check mark.",
+  "whatisthereont.i36.why": "50% less than 1,700 leaves 850.\n20% of 850 is 170.\n850 plus 170 is 1,020.",
+  "whatdoesthemon.i1": "What is the danger? Tap one. Then tap the check mark.",
+  "whatdoesthemon.i1.why": "Four months may be too short to wait for a rise.",
+  "whatdoesthemon.i2": "What is the slip? Tap one. Then tap the check mark.",
+  "whatdoesthemon.i2.why": "Nobody knows next year.",
+  "whatdoesthemon.i3": "What happened to the 100 dollars in the jar? Tap one. Then tap the check mark.",
+  "whatdoesthemon.i3.why": "100 shared by 2 is 50.\n100 shared by 4 is 25.",
+  "whatdoesthemon.i4": "What happens to his money? Tap one. Then tap the check mark.",
+  "whatdoesthemon.i4.why": "The US deposit insurance covers up to 250,000 dollars a person at each bank, for each kind of ownership.",
+  "whatdoesthemon.i5": "Who pays her back? Tap one. Then tap the check mark.",
+  "whatdoesthemon.i5.why": "Shares are not insured against loss.",
+  "whatdoesthemon.i6": "What is missing? Tap one. Then tap the check mark.",
+  "whatdoesthemon.i6.why": "Rent for next month has to be there, whoever one is.",
+  "whatdoesthemon.i7": "What is a fair answer? Tap one. Then tap the check mark.",
+  "whatdoesthemon.i7.why": "A lottery ticket is worth nothing after the draw. A share goes on being a part of a company.",
+  "whatdoesthemon.i8": "What is the main difference? Tap one. Then tap the check mark.",
+  "whatdoesthemon.i8.why": "Time decides if one can wait after a fall.",
+  "whatdoesthemon.i9": "What happens to the savings? Tap one. Then tap the check mark.",
+  "whatdoesthemon.i9.why": "101 dollars are there, where 104 would be needed.",
+  "whatdoesthemon.i10": "Which one needs a second look? Tap one. Then tap the check mark.",
+  "whatdoesthemon.i10.why": "A high gain without risk is a sign of fraud.",
+  "whatdoesthemon.i11": "Why might he keep it in savings? Tap one. Then tap the check mark.",
+  "whatdoesthemon.i11.why": "What may be needed tomorrow has to be there tomorrow.",
+  "whatdoesthemon.i12": "What is it in truth? Tap one. Then tap the check mark.",
+  "whatdoesthemon.i12.why": "50% of 100 is 50, that leaves 50.\n50% of 50 is 25.\n50 plus 25 is 75.",
+  "whatdoesthemon.i13": "Who is hit harder? Tap one. Then tap the check mark.",
+  "whatdoesthemon.i13.why": "Kai loses a small part. Eve loses all.",
+  "whatdoesthemon.i14": "What does it leave out? Tap one. Then tap the check mark.",
+  "whatdoesthemon.i14.why": "Money for next month and for old age have different jobs.",
+  "whatdoesthemon.i15": "What has she lost for certain so far? Tap one. Then tap the check mark.",
+  "whatdoesthemon.i15.why": "The value has fallen. What it will be in 25 years nobody knows.",
+  "whatdoesthemon.i16": "What does the fall mean for him? Tap one. Then tap the check mark.",
+  "whatdoesthemon.i16.why": "Whoever has to sell today takes the price of today.",
+  "whatdoesthemon.i17": "Who is missing from this story? Tap one. Then tap the check mark.",
+  "whatdoesthemon.i17.why": "One hears more of those who won.",
+  "whatdoesthemon.i18": "What is there after the year? Tap one. Then tap the check mark.",
+  "whatdoesthemon.i18.why": "3% of 200 is 6.\n200 plus 6 is 206.",
+  "whatdoesthemon.i19": "What is the honest answer? Tap one. Then tap the check mark.",
+  "whatdoesthemon.i19.why": "First there has to be something left over. That is no fault.",
+  "whatdoesthemon.i20": "What does it push people to do? Tap one. Then tap the check mark.",
+  "whatdoesthemon.i20.why": "What is needed in twenty years does not change by the minute.",
+  "whatdoesthemon.i21": "What is he doing? Tap one. Then tap the check mark.",
+  "whatdoesthemon.i21.why": "Saving and investing do not shut each other out.",
+  "whatdoesthemon.i22": "About what is left of the growth? Tap one. Then tap the check mark.",
+  "whatdoesthemon.i22.why": "5 less 2 is 3. The fee is taken in bad years, too.",
+  "whatdoesthemon.i23": "Which question matters? Tap one. Then tap the check mark.",
+  "whatdoesthemon.i23.why": "It is saving, but it is not there on every day.",
+  "whatdoesthemon.i24": "What is true in the US? Tap one. Then tap the check mark.",
+  "whatdoesthemon.i24.why": "Until 18 an adult has to open and watch it. Talk it over at home."
+ }
+}

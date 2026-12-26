@@ -1,0 +1,154 @@
+{
+ "title": "Check a design by rules",
+ "intro": "You are learning to check a design against a short list of rules of thumb. You also learn what such a check cannot show.",
+ "errors": {
+  "names-another-rule": {
+   "means": "You may be picking a rule that is not the one broken.",
+   "next": "Ask: what exactly was the user unable to do?"
+  },
+  "trusts-the-list-alone": {
+   "means": "You may be taking the check for a test with users.",
+   "next": "Ask: who has actually used it?"
+  },
+  "joins-too-early": {
+   "means": "You may be letting the checkers talk before each has looked.",
+   "next": "Ask: what might the second person no longer notice?"
+  },
+  "counts-twice": {
+   "means": "You may be adding the lists without looking for repeats.",
+   "next": "Write each problem number once."
+  },
+  "judges-by-looks": {
+   "means": "You may be going by taste or by looks.",
+   "next": "Ask: what can a user not do?"
+  }
+ },
+ "tasks": {
+  "which-rule-is-broken": {
+   "title": "Which rule is broken?",
+   "about": "This checks that you can tell which rule of thumb a screen breaks."
+  },
+  "plan-join-and-judge": {
+   "title": "Plan, join, judge",
+   "about": "This checks that you can plan a check, join lists and say what a check cannot show."
+  },
+  "check-a-screen-of-words": {
+   "title": "Check a screen of words",
+   "materials": "pencil and paper",
+   "setup": "Screen, as a text drawing:\n{x}",
+   "say": "Copy the screen on paper. Go through it once for each of five rules. The rules: show what is going on; give a way back; recognize, not remember; prevent errors; say errors plainly. For each problem write place, rule and what happens to the user. Give each a number from 0 (none) to 4 (catastrophe) and say why. Redraw the screen with the two worst problems mended. With a partner, check alone first, then lay the lists side by side and count the different problems.",
+   "watch": [
+    {
+     "see": "If you wrote only that it looks bad.",
+     "means": "Looks are the first thing one sees.",
+     "next": "Ask what a user cannot do, or does wrong."
+    },
+    {
+     "see": "If one problem seems to break two rules.",
+     "means": "Rules can overlap.",
+     "next": "Choose the rule that points to the repair."
+    },
+    {
+     "see": "If every problem got a 3 or a 4.",
+     "means": "Each fault feels large when you have just found it.",
+     "next": "Ask who is hit, how often, and whether they can get around it."
+    },
+    {
+     "see": "If your partner found other problems.",
+     "means": "Two pairs of eyes see different things.",
+     "next": "Join the lists and count shared ones once."
+    }
+   ]
+  },
+  "from-grumble-to-finding": {
+   "title": "From grumble to finding",
+   "materials": "pencil and paper",
+   "setup": "Three grumbles by users of {x}:\n{g}",
+   "say": "For each grumble ask what the person was trying to do and what stopped them. Write a finding: place, what goes wrong, and which of Nielsen’s rules. One of the three is only a matter of taste. Which one, and how can you tell? For one finding, write a repair that needs only new words. Say what you still do not know, and whom you would watch to find out.",
+   "watch": [
+    {
+     "see": "If your finding repeats the grumble.",
+     "means": "A feeling is easier to write than a place.",
+     "next": "Name the screen, the button or the word."
+    },
+    {
+     "see": "If you turned the taste into a rule.",
+     "means": "It can sound like one.",
+     "next": "Ask whether another person would fail at the task because of it."
+    },
+    {
+     "see": "If your repair is a whole new machine.",
+     "means": "Big ideas come easily.",
+     "next": "Find three words on the screen that would help already."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "rule": "Which of Nielsen’s rules of thumb is broken here? Tap one. Then tap the check mark.",
+  "rule.s": "The user cannot tell what the system is doing or whether it has done it.",
+  "rule.c": "The user has made a step and cannot undo it or leave.",
+  "rule.m": "The user has to keep something in mind that the screen could show.",
+  "rule.p": "The design lets people walk into a mistake that it could have headed off.",
+  "method.i1": "How many different problems have they found together? Tap one. Then tap the check mark.",
+  "method.i1.why": "Each number counts once, however many people noted it.",
+  "method.i2": "How many different problems have they found together? Tap one. Then tap the check mark.",
+  "method.i2.why": "Write the numbers in one row and cross out repeats.",
+  "method.i3": "How many different problems have they found together? Tap one. Then tap the check mark.",
+  "method.i3.why": "Problem 2 was noted by all three and counts once.",
+  "method.i4": "How many problems did only one of the two see? Tap one. Then tap the check mark.",
+  "method.i4.why": "Problems 4 and 5 are on both lists. The other five are on one list only.",
+  "method.i5": "What would you say about problem 5? Tap one. Then tap the check mark.",
+  "method.i5.why": "Each looked alone. Being seen by all makes it easy to notice; how bad it is, is another question.",
+  "method.i6": "What is lost by this plan? Tap one. Then tap the check mark.",
+  "method.i6.why": "The first remark steers all eyes. Look alone first, then join the lists.",
+  "method.i7": "What may the team say now? Tap one. Then tap the check mark.",
+  "method.i7.why": "No fault found is not the same as no fault there. Nobody has watched a user yet.",
+  "method.i8": "Who is most likely to find this? Tap one. Then tap the check mark.",
+  "method.i8.why": "How words are taken in one place shows when people from there use them.",
+  "method.i9": "Which note can be used best? Tap one. Then tap the check mark.",
+  "method.i9.why": "It names the place, what is wrong and the rule.",
+  "method.i10": "How severe is it on the scale from 0 to 4? Tap one. Then tap the check mark.",
+  "method.i10.why": "It hits everyone, costs them everything, and they cannot get around it.",
+  "method.i11": "How severe is it on the scale from 0 to 4? Tap one. Then tap the check mark.",
+  "method.i11.why": "It can be seen, but it stops nobody from doing anything.",
+  "method.i12": "Which of the two should be mended first? Tap one. Then tap the check mark.",
+  "method.i12.why": "Severity asks how often it happens and what it costs the user.",
+  "method.i13": "Which of the three questions about severity is this? Tap one. Then tap the check mark.",
+  "method.i13.why": "Nielsen names three: frequency, impact and persistence. This is persistence.",
+  "method.i14": "Which claim goes too far? Tap one. Then tap the check mark.",
+  "method.i14.why": "35 is an average. Single people and projects lie above and below it.",
+  "method.i15": "What comes first? Tap one. Then tap the check mark.",
+  "method.i15.why": "The list works on paper too. Then the testers’ time is not spent on faults that anybody could foresee.",
+  "method.i16": "Which rule does the new version serve? Tap one. Then tap the check mark.",
+  "method.i16.why": "It names the problem and the next step in words that anybody knows.",
+  "method.i17": "Which rule speaks for this change? Tap one. Then tap the check mark.",
+  "method.i17.why": "The practiced get faster, and nobody else is disturbed.",
+  "method.i18": "Which rule is broken? Tap one. Then tap the check mark.",
+  "method.i18.why": "The words belong to the engineer, not to the people who live there.",
+  "method.i19": "Which rule is broken? Tap one. Then tap the check mark.",
+  "method.i19.why": "One sign has two jobs, so people must guess.",
+  "method.i20": "What is wrong with this finding? Tap one. Then tap the check mark.",
+  "method.i20.why": "A finding says what a user cannot do or may get wrong, and by which rule.",
+  "method.i21": "What did the checkers’ list not cover? Tap one. Then tap the check mark.",
+  "method.i21.why": "The ten rules are broad. Access for all needs its own check, and people who use such tools.",
+  "method.i22": "What should they do with this? Tap one. Then tap the check mark.",
+  "method.i22.why": "The number is only as good as the reasons behind it. One may know a case that the other has not seen.",
+  "method.i23": "Is that a broken rule? Tap one. Then tap the check mark.",
+  "method.i23.why": "Rules of thumb serve an aim. In a fire exit plan the same hiding would be a grave fault.",
+  "method.i24": "What does the word “heuristic” tell you about the ten rules? Tap one. Then tap the check mark.",
+  "method.i24.why": "A rule of thumb guides your eye. It does not decide by itself.",
+  "method.i25": "What can you tell from these numbers? Tap one. Then tap the check mark.",
+  "method.i25.why": "The other 14 may hit someone else later. The 4 new ones no checker had foreseen.",
+  "method.i26": "How many problems are known now? Tap one. Then tap the check mark.",
+  "method.i26.why": "The 6 are among the 20 already. Only the 4 are new: 20 + 4 = 24.",
+  "method.i27": "Why would you not choose her as the only checker? Tap one. Then tap the check mark.",
+  "method.i27.why": "What you know by heart you no longer stumble over.",
+  "method.i28": "What would you add to the finding? Tap one. Then tap the check mark.",
+  "method.i28.why": "Without place and case nobody can find it or mend it.",
+  "method.i29": "Which rule would the change break? Tap one. Then tap the check mark.",
+  "method.i29.why": "The line tells people where they are. A line that helps is no clutter.",
+  "method.i30": "Which rule asks for this change? Tap one. Then tap the check mark.",
+  "method.i30.why": "Every extra item competes with the one thing people came for."
+ }
+}

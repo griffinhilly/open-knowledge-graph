@@ -1,0 +1,193 @@
+{
+ "title": "A good talk",
+ "intro": "You are learning to talk so that both people can find a better answer. You name the moves, ask good questions and see where a talk breaks.",
+ "errors": {
+  "takes-a-question-for-an-attack": {
+   "means": "You heard a question to understand as something else. Being asked can feel like being tested.",
+   "next": "Ask whether the person needs the answer to go on."
+  },
+  "overlooks-the-reason": {
+   "means": "You may be listening to the tone. Something new to check was given.",
+   "next": "Ask what you know now that was not said before."
+  },
+  "overlooks-the-giving": {
+   "means": "You may be hearing only the “but”. A point was granted.",
+   "next": "Find the words that show they accept something."
+  },
+  "falls-for-the-dodge": {
+   "means": "You took a dodge for an answer. It can sound quick and sure.",
+   "next": "Read the first line again. Has it been answered?"
+  },
+  "asks-beside-it": {
+   "means": "You asked about something that carries nothing. Any question can seem like interest.",
+   "next": "Ask whether an answer either way would make the claim stronger or weaker."
+  },
+  "asks-to-wound": {
+   "means": "You chose a question that goes for the person. It can feel strong.",
+   "next": "Ask whether you would like to answer it."
+  }
+ },
+ "tasks": {
+  "what-does-the-answer-do": {
+   "title": "What does the answer do?",
+   "about": "This checks that you can name the move that an answer makes."
+  },
+  "the-question-that-counts": {
+   "title": "The question that counts",
+   "about": "This checks that you can find a fair question that goes for the weak spot."
+  },
+  "a-talk-with-three-rules": {
+   "title": "A talk with three rules",
+   "materials": "paper and a pencil; a partner, or two colors of pencil for two voices",
+   "setup": "The question: {q}\nVoice A: {a}.\nVoice B: {b}.",
+   "say": "The rules:\n1. Before you answer, say the other’s point back.\n2. Each answer has a reason or a question.\n3. Each voice grants at least one thing.\nHold the talk, or write it, in ten turns. After each turn, write in the margin: understand, reason, grant or dodge.\nAt the end each voice writes: what I see otherwise now, and what I hold on to. On which point do the two really differ?\nSwap voices and find a better reason than the other had. If the rules felt stiff, which one would you keep in a normal talk?",
+   "watch": [
+    {
+     "see": "If one voice wins each time:",
+     "means": "You may like that side better.",
+     "next": "Give the weaker voice the best reason you know."
+    },
+    {
+     "see": "If both end up saying the same:",
+     "means": "That is fine if a reason brought them there.",
+     "next": "Find the turn that did it."
+    },
+    {
+     "see": "If a grant is a trick such as “You are right that you know nothing”:",
+     "means": "That is a dodge in nice clothes.",
+     "next": "Grant something that costs you a little."
+    }
+   ],
+   "safety": "Leave out quarrels that are going on at home or in class. Whoever is insulted or threatened may stop at once."
+  },
+  "where-the-talk-broke": {
+   "title": "Where the talk broke",
+   "materials": "paper and a pencil",
+   "setup": "A made-up talk:\n{t}",
+   "say": "Find the turn at which it broke, and write its number.\nWhat did this turn do? Did it go for the person, stretch the claim, give no reason, change the subject or threaten?\nCompare: {g}.\nWrite the turn anew, then three more turns as they could go on.\nCould the other one have saved the talk one turn later? Write how.\nWhen is leaving the best move? Write your own sign for it.",
+   "watch": [
+    {
+     "see": "If you look for the one to blame:",
+     "means": "Both can do something.",
+     "next": "Find the turn that would have changed the most."
+    },
+    {
+     "see": "If you mend a threat with friendly words:",
+     "means": "Nobody owes a talk to somebody who threatens them.",
+     "next": "Leave, and tell somebody."
+    },
+    {
+     "see": "If your new talk is too polite to be true:",
+     "means": "People do not speak like that.",
+     "next": "Say it aloud and shorten it."
+    }
+   ],
+   "safety": "If somebody threatens or insults you: you need not answer. Tell a grown-up you trust.\nA picture, a threat, sexual talk or somebody who wants to meet: it is never your fault, also when you answered, sent something or paid. You may still tell and get help.\nWhat you can do alone: send nothing more, pay nothing, do not go to meet them. Report the account to the site, then block it. Keep your profile and the messages. Do not copy the picture or send it on.\nWith an adult you trust: tell one today. If the first one does not help, tell another.\nIn the US: report.cybertip.org or 1-800-843-5678, day and night. No adult to turn to: gethelp@ncmec.org.\nFree help to take pictures down without uploading them: takeitdown.ncmec.org.\nA person is hurting you, at home or elsewhere: call Childhelp, 1-800-422-4453, or text GO to that number. A shared device can show what was looked at.\nThoughts of dying or of hurting yourself: call or text 988, day or night.\n911 if there is danger now.",
+   "values": {
+    "1 A: “I would like the window open.” 2 B: “It is cold. Could we open it for five minutes?” 3 A: “You always want to decide everything.” 4 B: “And you are always too hot!”": "1. A: “I would like the window open.”\n2. B: “It is cold. Could we open it for five minutes?”\n3. A: “You always want to decide everything.”\n4. B: “And you are always too hot!”",
+    "1 A: “The story needs another end.” 2 B: “So you hate it.” 3 A: “I didn’t say that.” 4 B: “Then write it yourself!”": "1. A: “The story needs another end.”\n2. B: “So you hate it.”\n3. A: “I didn’t say that.”\n4. B: “Then write it yourself!”",
+    "1 A: “This is the shortest way.” 2 B: “How do you know?” 3 A: “Everybody knows it.” 4 B: “I don’t.” 5 A: “Then you are no help.”": "1. A: “This is the shortest way.”\n2. B: “How do you know?”\n3. A: “Everybody knows it.”\n4. B: “I don’t.”\n5. A: “Then you are no help.”",
+    "1 A: “I think the goal did not count.” 2 B: “If you say that once more, you will be sorry.” 3 A: “I only wanted to ...”": "1. A: “I think the goal did not count.”\n2. B: “If you say that once more, you will be sorry.”\n3. A: “I only wanted to ...”"
+   }
+  }
+ },
+ "lines": {
+  "move": "What does the second person do? Tap one. Then tap the check mark.",
+  "move.un": "The other’s meaning becomes clearer.",
+  "move.re": "Something is put on the table that one can check.",
+  "move.gr": "They accept something and say so.",
+  "move.do": "The point is left lying.",
+  "move.r1": "Ben wants to know which noise is meant before he answers.",
+  "move.r2": "One word can mean two things, and Dana lays both on the table.",
+  "move.r3": "He lets her spell it out.",
+  "move.r4": "How strong is the claim? That comes first.",
+  "move.r5": "Jo says it back and lets Ivo correct it.",
+  "move.r6": "Perhaps they agree on two of the three.",
+  "move.r7": "The answer decides whether there is a quarrel at all.",
+  "move.r8": "Before she judges she wants to hear what happened.",
+  "move.r9": "He brings something they both can check.",
+  "move.r10": "She says what she wants and why.",
+  "move.r11": "One case, but a case.",
+  "move.r12": "A number stands against the claim.",
+  "move.r13": "She shows what happened without it.",
+  "move.r14": "Two times that do not fit together, put as a question.",
+  "move.r15": "It bears on the very thing.",
+  "move.r16": "She answers with something that has happened.",
+  "move.r17": "Ben gives up a piece and goes on from there.",
+  "move.r18": "She takes the point and keeps the rest of her view.",
+  "move.r19": "He sees that his case was weak.",
+  "move.r20": "Something new, and she changes her mind a little.",
+  "move.r21": "She admits it, and she can even use it.",
+  "move.r22": "He was wrong and says so. It costs one sentence.",
+  "move.r23": "She draws the line anew.",
+  "move.r24": "She holds on to her hope, but smaller.",
+  "move.r25": "He speaks of Ana. The noise is still there.",
+  "move.r26": "A nice view, and the question lies there still.",
+  "move.r27": "Eva said nothing of the kind.",
+  "move.r28": "She names no way in which one could know it.",
+  "move.r29": "That may be a fair point, for another time. The question gets no answer.",
+  "move.r30": "He ends the talk where it begins to be of use.",
+  "move.r31": "She guesses at a motive and leaves the barking out.",
+  "move.r32": "It sounds brisk. A plan it is not.",
+  "quest.i1": "Which question goes for the weak spot, and fairly? Tap one. Then tap the check mark.",
+  "quest.i1.why": "All hangs on “nobody comes”, and one can count that.",
+  "quest.i2": "Which question goes for the weak spot, and fairly? Tap one. Then tap the check mark.",
+  "quest.i2.why": "The reason is the storm. So ask about the storm.",
+  "quest.i3": "Which question goes for the weak spot, and fairly? Tap one. Then tap the check mark.",
+  "quest.i3.why": "Many illnesses pass by themselves.",
+  "quest.i4": "Which question goes for the weak spot, and fairly? Tap one. Then tap the check mark.",
+  "quest.i4.why": "One such person is enough to break “whoever”.",
+  "quest.i5": "Which question goes for the weak spot, and fairly? Tap one. Then tap the check mark.",
+  "quest.i5.why": "The comparison carries it. Does it fit?",
+  "quest.i6": "Which question goes for the weak spot, and fairly? Tap one. Then tap the check mark.",
+  "quest.i6.why": "There may be more than the two ways.",
+  "quest.i7": "Which question goes for the weak spot, and fairly? Tap one. Then tap the check mark.",
+  "quest.i7.why": "Between lunch and “nobody” there are many steps.",
+  "quest.i8": "Which question goes for the weak spot, and fairly? Tap one. Then tap the check mark.",
+  "quest.i8.why": "Old can mean solid or worn. A check tells which.",
+  "quest.i9": "Which question goes for the weak spot, and fairly? Tap one. Then tap the check mark.",
+  "quest.i9.why": "From some to all is a large step.",
+  "quest.i10": "Which question goes for the weak spot, and fairly? Tap one. Then tap the check mark.",
+  "quest.i10.why": "The hidden rule is “what hangs there is art”.",
+  "quest.i11": "Which question goes for the weak spot, and fairly? Tap one. Then tap the check mark.",
+  "quest.i11.why": "Fear can make one run as well.",
+  "quest.i12": "Which question goes for the weak spot, and fairly? Tap one. Then tap the check mark.",
+  "quest.i12.why": "Some mushrooms are natural, too.",
+  "quest.i13": "Which question goes for the weak spot, and fairly? Tap one. Then tap the check mark.",
+  "quest.i13.why": "After it does not mean because of it.",
+  "quest.i14": "Which question goes for the weak spot, and fairly? Tap one. Then tap the check mark.",
+  "quest.i14.why": "One page of many is a small sample.",
+  "quest.i15": "Which question goes for the weak spot, and fairly? Tap one. Then tap the check mark.",
+  "quest.i15.why": "The hard case tests the definition.",
+  "quest.i16": "Which question goes for the weak spot, and fairly? Tap one. Then tap the check mark.",
+  "quest.i16.why": "Long use can have a reason. Let us hear it.",
+  "quest.i17": "Which question goes for the weak spot, and fairly? Tap one. Then tap the check mark.",
+  "quest.i17.why": "Four of five may be four people.",
+  "quest.i18": "Which question goes for the weak spot, and fairly? Tap one. Then tap the check mark.",
+  "quest.i18.why": "An expert counts in the field where they are one.",
+  "quest.i19": "Which question goes for the weak spot, and fairly? Tap one. Then tap the check mark.",
+  "quest.i19.why": "“Always” breaks at one case.",
+  "quest.i20": "Which question goes for the weak spot, and fairly? Tap one. Then tap the check mark.",
+  "quest.i20.why": "The step from “joke” to “nobody hurt” is the weak one.",
+  "quest.i21": "Which question goes for the weak spot, and fairly? Tap one. Then tap the check mark.",
+  "quest.i21.why": "Snails, frost, too little light: dry is one of several.",
+  "quest.i22": "Which question goes for the weak spot, and fairly? Tap one. Then tap the check mark.",
+  "quest.i22.why": "Between certain and anything goes there is a lot of room.",
+  "quest.i23": "Which question goes for the weak spot, and fairly? Tap one. Then tap the check mark.",
+  "quest.i23.why": "The whole argument rests on that.",
+  "quest.i24": "Which question goes for the weak spot, and fairly? Tap one. Then tap the check mark.",
+  "quest.i24.why": "A smile can be many things. Ask her.",
+  "quest.i25": "Which question goes for the weak spot, and fairly? Tap one. Then tap the check mark.",
+  "quest.i25.why": "One equal thing does not make all equal.",
+  "quest.i26": "Which question goes for the weak spot, and fairly? Tap one. Then tap the check mark.",
+  "quest.i26.why": "Fast on the road is not yet fast from door to door.",
+  "quest.i27": "Which question goes for the weak spot, and fairly? Tap one. Then tap the check mark.",
+  "quest.i27.why": "The hurry is a premise, too. Is it so?",
+  "quest.i28": "Which question goes for the weak spot, and fairly? Tap one. Then tap the check mark.",
+  "quest.i28.why": "Silence can have other reasons.",
+  "quest.i29": "Which question goes for the weak spot, and fairly? Tap one. Then tap the check mark.",
+  "quest.i29.why": "If one says 4 and one says 6, it need not be 5.",
+  "quest.i30": "Which question goes for the weak spot, and fairly? Tap one. Then tap the check mark.",
+  "quest.i30.why": "Nearly the same can hold or slip."
+ }
+}

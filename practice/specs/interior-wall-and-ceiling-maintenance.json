@@ -1,0 +1,877 @@
+{
+ "topic": "interior-wall-and-ceiling-maintenance",
+ "learner": "self",
+ "understand": {
+  "three": "marks on walls and ceilings belong to three piles: photo and watch, find the water first, keep away and call",
+  "log": "one look at a crack says little; the same crack with a ruler and dates says whether it moves",
+  "kinds": "drywall is paper over gypsum on studs; old plaster is a hard coat on thin wood strips and breaks in its own way",
+  "ceiling": "a ceiling is heavy, and a wet one is heavier: nobody stands under a sagging place",
+  "old": "old paint may hold lead, and bumpy ceilings and old filler may hold asbestos; nobody can tell by looking",
+  "who": "you look, measure from the floor, write and draw; grown-ups wash, patch and paint; engineers, plumbers and asbestos professionals do the rest"
+ },
+ "can": {
+  "pile": {
+   "claim": "recognize",
+   "does": "sorts a described mark into the right pile"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "reads a crack log and finds the weak step in a plan"
+  },
+  "grow": {
+   "claim": "produce",
+   "does": "reads a width on an inch that is cut into sixteenths"
+  },
+  "log": {
+   "claim": "transfer",
+   "does": "keeps a crack log and says what it shows"
+  }
+ },
+ "errors": {
+  "sure-too-soon": {
+   "looks": "calls something proved that is only possible",
+   "suggests": "may take one sign for the whole story",
+   "next": "name one other cause that would leave the same sign"
+  },
+  "too-careful": {
+   "looks": "stops or hands over something that is safe and simple",
+   "suggests": "may think that every sign in a house is an emergency",
+   "next": "write down what was seen and what would really go wrong"
+  },
+  "waits-too-long": {
+   "looks": "puts off something that gets worse by itself",
+   "suggests": "may look at today and not at next month",
+   "next": "ask: what does water, weight or weather do to this in a year?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "reads-past-the-case": {
+   "looks": "overlooks a word or a number in the case",
+   "suggests": "may have read fast",
+   "next": "read the case again and put a finger on each number, time and place"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer that does not fit the case",
+   "suggests": "may not have met this fact yet",
+   "next": "read the reason, then find the word in the case that points to it"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or a bigger size",
+   "suggests": "may think that more always helps",
+   "next": "ask: where does the extra go?"
+  },
+  "old-rule": {
+   "looks": "uses a rule that many people repeat",
+   "suggests": "may have heard it often and never tested it",
+   "next": "ask: what would have to be true for this rule to work here?"
+  },
+  "treats-the-trace": {
+   "looks": "cleans, covers or paints the sign and leaves the cause",
+   "suggests": "may think that what is out of sight is mended",
+   "next": "ask: what made this, and is it still there?"
+  },
+  "mixes-the-jobs": {
+   "looks": "gives one part or step the job of another",
+   "suggests": "may know the names but not yet what each one does",
+   "next": "say in one sentence what this thing does; then compare with the group names"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that belongs to a grown-up or a licensed professional",
+   "suggests": "may want to help or to save money, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained for it?"
+  },
+  "counts-the-marks": {
+   "looks": "chooses this group by mistake",
+   "suggests": "You counted the marks and not the steps between them.",
+   "next": "Put a finger on 0. Count each time you move on."
+  },
+  "counts-from-the-wrong-end": {
+   "looks": "chooses this group by mistake",
+   "suggests": "You counted from the far end of the inch.",
+   "next": "Start at 0, as with a ruler."
+  },
+  "gives-the-count-only": {
+   "looks": "chooses this group by mistake",
+   "suggests": "You gave the number of steps and not their size.",
+   "next": "Count how many steps make 1 inch. That is the bottom number."
+  }
+ },
+ "tasks": [
+  {
+   "id": "three-piles",
+   "can": "pile",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pile",
+    "groups": {
+     "p": "photo with date, then watch",
+     "w": "a grown-up looks for the water first",
+     "k": "keep away, a professional is called"
+    },
+    "items": [
+     {
+      "t": "A crack as thin as a hair runs from the corner of a door.",
+      "g": "p",
+      "e": {
+       "w": "sure-too-soon",
+       "k": "too-careful"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Two round bumps like shirt buttons sit in a row on the wall.",
+      "g": "p",
+      "e": {
+       "w": "sure-too-soon",
+       "k": "too-careful"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The paint has a scuff where the chair hits it.",
+      "g": "p",
+      "e": {
+       "w": "sure-too-soon",
+       "k": "too-careful"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A thin line opens each winter between wall and ceiling, and closes in spring.",
+      "g": "p",
+      "e": {
+       "w": "sure-too-soon",
+       "k": "too-careful"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "There is a dent from a door handle, not even through the paper.",
+      "g": "p",
+      "e": {
+       "w": "sure-too-soon",
+       "k": "too-careful"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A new home, two years old, has a fine crack over the window.",
+      "g": "p",
+      "e": {
+       "w": "sure-too-soon",
+       "k": "too-careful"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The seam of the wallpaper has lifted by a fingertip, and all is dry.",
+      "g": "p",
+      "e": {
+       "w": "sure-too-soon",
+       "k": "too-careful"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Pinholes from posters dot the wall over the desk.",
+      "g": "p",
+      "e": {
+       "w": "sure-too-soon",
+       "k": "too-careful"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "One corner bead shows a chip where the vacuum hit it.",
+      "g": "p",
+      "e": {
+       "w": "sure-too-soon",
+       "k": "too-careful"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A pencil line from last year has been painted over badly.",
+      "g": "p",
+      "e": {
+       "w": "sure-too-soon",
+       "k": "too-careful"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A brown ring has shown up on the bedroom ceiling since Monday.",
+      "g": "w",
+      "e": {
+       "p": "waits-too-long",
+       "k": "too-careful"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The paint in one corner has bubbles, and it feels cool there.",
+      "g": "w",
+      "e": {
+       "p": "waits-too-long",
+       "k": "too-careful"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "White, powdery salt covers the low part of a brick wall.",
+      "g": "w",
+      "e": {
+       "p": "waits-too-long",
+       "k": "too-careful"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A yellow edge goes along the wall behind the toilet.",
+      "g": "w",
+      "e": {
+       "p": "waits-too-long",
+       "k": "too-careful"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The wallpaper hangs loose below the window after storms.",
+      "g": "w",
+      "e": {
+       "p": "waits-too-long",
+       "k": "too-careful"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Nail heads show rusty dots in the bathroom ceiling.",
+      "g": "w",
+      "e": {
+       "p": "waits-too-long",
+       "k": "too-careful"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The wall behind the shower has turned darker, and its paint peels.",
+      "g": "w",
+      "e": {
+       "p": "waits-too-long",
+       "k": "too-careful"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A stain that was painted in May is back in July.",
+      "g": "w",
+      "e": {
+       "p": "waits-too-long",
+       "k": "too-careful"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Small gray dots grow in the cold corner behind the bed.",
+      "g": "w",
+      "e": {
+       "p": "waits-too-long",
+       "k": "too-careful"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The baseboard has swelled and stands away from the wall.",
+      "g": "w",
+      "e": {
+       "p": "waits-too-long",
+       "k": "too-careful"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The ceiling hangs down in the middle like a hammock.",
+      "g": "k",
+      "e": {
+       "p": "waits-too-long",
+       "w": "stays-in-danger"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Water drips out of the ceiling lamp.",
+      "g": "k",
+      "e": {
+       "p": "waits-too-long",
+       "w": "stays-in-danger"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The wall steps at the crack: its left side lies deeper than its right.",
+      "g": "k",
+      "e": {
+       "p": "waits-too-long",
+       "w": "stays-in-danger"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A piece of the bumpy ceiling from 1970 lies on the rug.",
+      "g": "k",
+      "e": {
+       "p": "waits-too-long",
+       "w": "stays-in-danger"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Old plaster has a hollow belly as wide as a door, and crumbs fall from it.",
+      "g": "k",
+      "e": {
+       "p": "waits-too-long",
+       "w": "stays-in-danger"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The crack was as thin as a hair in June and takes a pencil in September.",
+      "g": "k",
+      "e": {
+       "p": "waits-too-long",
+       "w": "stays-in-danger"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Paint flakes from 1935 lie on the floor of the baby's room.",
+      "g": "k",
+      "e": {
+       "p": "waits-too-long",
+       "w": "stays-in-danger"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A hole in the wall shows a cable with its cover chewed off.",
+      "g": "k",
+      "e": {
+       "p": "waits-too-long",
+       "w": "stays-in-danger"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "After a loud crack, two doors on that floor no longer shut.",
+      "g": "k",
+      "e": {
+       "p": "waits-too-long",
+       "w": "stays-in-danger"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The ceiling creaks and a long seam has opened overnight.",
+      "g": "k",
+      "e": {
+       "p": "waits-too-long",
+       "w": "stays-in-danger"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-the-crack-log",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "crk",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Crack over the door: Jan 1/16 inch, Apr 1/16, Jul 1/16, Oct 1/16.",
+      "a": "It is standing still",
+      "no": {
+       "It goes with the seasons": "sure-too-soon",
+       "It is growing": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Crack in the hall: Jan 1/16 inch, Apr 1/8, Jul 3/16.",
+      "a": "It is growing by the same step each time",
+      "no": {
+       "It is standing still, since all the numbers are small": "goes-by-the-look",
+       "It is closing": "wrong-number"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Crack by the window: Jan 1/8 inch, Jul 1/16, Jan 1/8, Jul 1/16.",
+      "a": "The seasons",
+      "no": {
+       "A nail that works its way out": "does-not-know-it-yet",
+       "A leak in the roof": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "You measure once: 1/8 inch.",
+      "a": "Only how wide it is today",
+      "no": {
+       "That it has been growing since last year": "sure-too-soon",
+       "That it is harmless": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Sam measured at the top of the crack, Kim at the bottom.",
+      "a": "They did not measure at the same place of the crack",
+      "no": {
+       "Kim measures better than Sam": "does-not-know-it-yet",
+       "A crack may only be measured in the middle": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Two photos of the crack, one from close, one from the door.",
+      "a": "A ruler in both pictures",
+      "no": {
+       "A brighter lamp for the picture from the door": "goes-by-the-look",
+       "A frame around each": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“Filler goes in, and the crack is gone.” It opens again in fall, in the same line.",
+      "a": "It still moves here",
+      "no": {
+       "The filler was too white": "goes-by-the-look",
+       "Use a filler that is twice as hard": "more-is-better"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A ceiling stain has a hard brown edge and has kept its size for a year. A grown-up says it is dry.",
+      "a": "An old leak that has stopped since then",
+      "no": {
+       "Paint that was mixed too dark": "sure-too-soon",
+       "A leak that began this week": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The same stain, but after rain it has a second, wider ring.",
+      "a": "Water is coming through again",
+      "no": {
+       "The paint got yellower": "sure-too-soon",
+       "The old ring has dried further": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Water makes a bulge in the ceiling. An online tip: “Poke it, so that it runs out.”",
+      "a": "Everyone out of the room, and call a grown-up",
+      "no": {
+       "Poke it, but hold a bucket right below": "stays-in-danger",
+       "Stand under it and watch until it drips": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Wall number one gives a dull sound at a knock, and it is from 2005. Wall number two is hard as stone, from 1920.",
+      "a": "Plaster",
+      "no": {
+       "Drywall, only painted more often than wall one": "old-rule",
+       "Metal": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A thin crack in old plaster. Dad wants to scrape it wide, to fill it better. The house is from 1920.",
+      "a": "A lead test",
+      "no": {
+       "Safety glasses, and then nothing more": "reads-past-the-case",
+       "A wider scraper": "more-is-better"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A bumpy ceiling from 1975 looks dusty. Aunt Mia wants to brush it.",
+      "a": "“Please don't touch it, it may be asbestos.”",
+      "no": {
+       "“Use the soft brush, so that nothing falls down.”": "stays-in-danger",
+       "“Make it wet and scrape it.”": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Dull paint and shiny paint, the same color. The patch was painted shiny on a dull wall.",
+      "a": "A bright spot when light falls from the side",
+      "no": {
+       "Nothing, for a color is a color": "goes-by-the-look",
+       "The whole wall turning shiny in a week": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A little leftover paint is five years old, and the wall has seen sun since.",
+      "a": "The wall has faded",
+      "no": {
+       "Old paint always turns into another color in the can": "old-rule",
+       "A patch takes a whole year to dry": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Fingerprints around the light switch.",
+      "a": "With a dry cloth, and no water near it",
+      "no": {
+       "With a dripping sponge and plenty of soap": "stays-in-danger",
+       "With a spray straight at the switch": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Buttons in a row on the wall, 16 inches apart.",
+      "a": "Nail heads that have pushed out",
+      "no": {
+       "Drops of water in a very straight line": "sure-too-soon",
+       "Bubbles in the paint": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A nail bump is filled over. It comes back.",
+      "a": "The board was still loose at the stud",
+      "no": {
+       "The filler was not painted": "goes-by-the-look",
+       "Nails grow back each spring": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The crack goes in steps through a brick wall, and it is wider at the top.",
+      "a": "An engineer",
+      "no": {
+       "A painter, who can hide it for good": "treats-the-trace",
+       "A roofer": "mixes-the-jobs"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A renter sees a stain on the ceiling. The neighbor above says it is nothing.",
+      "a": "A dated photo to the landlord",
+      "no": {
+       "A pot of paint, up to the ceiling": "treats-the-trace",
+       "An angry note to the neighbor": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Your ruler shows 1/8 inch in May and 3/16 in August.",
+      "a": "Yes, by 1/16 inch",
+      "no": {
+       "No, because 16 is larger than 8": "wrong-number",
+       "Yes, by 2/8 inch": "wrong-number"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The line on the sheet says “crack in the wall, small”.",
+      "a": "“Hall, left of door, 5 inches long, 1/16 wide, May 3”",
+      "no": {
+       "“Hall, I think it was really small, in spring”": "does-not-know-it-yet",
+       "“Same crack as last time”": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“A crack in a ceiling means that the house is falling down.”",
+      "a": "Most thin cracks come from wood that dries and moves a little",
+      "no": {
+       "Right, all people should leave at once": "too-careful",
+       "Ceilings never crack in good houses": "old-rule"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A piece of ceiling as big as a plate has fallen on the bed.",
+      "a": "Another room, until somebody has looked",
+      "no": {
+       "The same bed, since that part has already fallen": "stays-in-danger",
+       "The same bed, pushed to the other wall": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The family wants to paint. The bathroom ceiling has gray dots.",
+      "a": "Fan and damp first, cleaning next, paint last",
+      "no": {
+       "Paint first, for paint kills what is under it": "old-rule",
+       "Cleaning and paint on one day, fan never": "treats-the-trace"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The date on a crack drawing is missing.",
+      "a": "Little, for nobody knows when it was that wide",
+      "no": {
+       "As much as before, for the width is there": "does-not-know-it-yet",
+       "More, because it can be used every year": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“If it is dry to the eye, it is dry.” A ceiling stain looks dry on Tuesday.",
+      "a": "With a moisture meter",
+      "no": {
+       "By lighting it with a strong lamp": "stays-in-danger",
+       "By waiting for the smell to get stronger": "waits-too-long"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A shelf has pulled its anchors out of the wall. Two holes gape.",
+      "a": "It was too heavy for board alone",
+      "no": {
+       "The wall is too old for it": "sure-too-soon",
+       "The holes were too deep": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You are asked to hold the lamp while a grown-up sands filler.",
+      "a": "“I'll come back when the dust is wiped up.”",
+      "no": {
+       "“Sure, I can hold my breath for a while.”": "stays-in-danger",
+       "“Sure, if I may sand too.”": "does-too-much"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Three rooms have stains. All three lie under the bathroom.",
+      "a": "In the bathroom",
+      "no": {
+       "In the room with the largest stain": "goes-by-the-look",
+       "On the roof": "reads-past-the-case"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "has-it-grown",
+   "can": "grow",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "fracLine",
+   "items": 8,
+   "params": {
+    "parts": [
+     16,
+     16
+    ]
+   },
+   "note": "read as: one inch of a ruler in sixteenths; how wide is the crack? (fracSum gave widths such as 5/11 inch, which no ruler shows)"
+  },
+  {
+   "id": "crack-log",
+   "can": "log",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "a hairline over a bedroom door, home from 2001",
+      "w": "March 1/16, June 1/16, September 1/16, December 1/16 inch",
+      "key": "a flat line: the crack stands still. A grown-up may fill and paint it"
+     },
+     {
+      "case": "a crack at the hall window, home from 1998",
+      "w": "January 1/8, April 1/16, July 1/16, October 1/16, January 1/8 inch",
+      "key": "it swings with the seasons. A filler that stretches fits; note it for one more year"
+     },
+     {
+      "case": "a slanting crack in the living room, home from 1965",
+      "w": "May 1/16, June 1/8, July 3/16, August 1/4 inch",
+      "key": "the line climbs by 1/16 each month. An engineer looks now; nobody fills it"
+     },
+     {
+      "case": "a crack in the ceiling below the bathroom",
+      "w": "week one 1/16, week two 1/16 with a stain, week three 1/8 and a bulge",
+      "key": "you do not wait for week four: keep everybody out from under it; a grown-up calls a professional"
+     }
+    ]
+   },
+   "materials": "paper, a pencil, a ruler, a calendar",
+   "setup": "the case: {case}",
+   "ask": "draw the crack as it was described, with its place in the room | make a table with date, width, and what happened since | fill in the widths: {w} | make a dot for each width on squared paper and join the dots | say in one sentence what the line does | compare: {key} | write what comes next and who does it",
+   "watch": [
+    {
+     "see": "If you filled the crack in your plan before reading the line",
+     "means": "Then the change can no longer be seen.",
+     "next": "Read the log first, then decide."
+    },
+    {
+     "see": "If the line swings up and down",
+     "means": "It may be the season.",
+     "next": "Compare the same month of two years."
+    },
+    {
+     "see": "If you measured at another place the second time",
+     "means": "The two numbers do not belong together.",
+     "next": "Mark the place on your drawing."
+    },
+    {
+     "see": "If there is water, a sag, a step or a crack wider than about 1/4 inch",
+     "means": "The log ends here.",
+     "next": "Write the call, not the next date."
+    }
+   ],
+   "safety": "paper and ruler; at a real wall only from the floor, no chair, no scraping | If a ceiling sags, bulges or drips: do not touch it, keep everybody out from under it, stay away from lights and switches near the water, and call a grown-up, who calls a professional. | Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up. | Old wall filler, bumpy ceilings, old floor tiles and their glue, and pipe wrap may hold asbestos. Nobody can tell by looking, and a lead test does not show it. Do not sand, scrape, drill, break or sweep it; a trained professional takes the sample."
+  }
+ ],
+ "lines": {
+  "pile": "You find this at home. What comes next?",
+  "pile.p": "small, dry and quiet: time will tell",
+  "pile.w": "it is a sign of water; paint can wait",
+  "pile.k": "something may fall, move or harm the lungs",
+  "pile.w1": "frames move a little with the seasons",
+  "pile.w2": "nails have pushed out as the studs dried",
+  "pile.w3": "it is only the color",
+  "pile.w4": "it goes with the dry air of winter",
+  "pile.w5": "dry and small",
+  "pile.w6": "new wood shrinks for a while",
+  "pile.w7": "glue gets old",
+  "pile.w8": "holes with a known cause",
+  "pile.w9": "a knock, and it does not grow",
+  "pile.w10": "nobody gets hurt by it",
+  "pile.w11": "water has come through; where from?",
+  "pile.w12": "damp lifts paint from behind",
+  "pile.w13": "water has carried it to the surface",
+  "pile.w14": "a joint may drip",
+  "pile.w15": "rain gets in at the frame",
+  "pile.w16": "steam or a drip reaches the metal",
+  "pile.w17": "water comes through the joints",
+  "pile.w18": "the source was never found",
+  "pile.w19": "damp air settles there",
+  "pile.w20": "wood has drunk water",
+  "pile.w21": "it may hold water or be coming loose",
+  "pile.w22": "water and current together",
+  "pile.w23": "something under the wall is moving",
+  "pile.w24": "it may hold asbestos",
+  "pile.w25": "it has come off its wood strips",
+  "pile.w26": "it grows fast; an engineer looks",
+  "pile.w27": "it may be lead, and babies put hands in their mouths",
+  "pile.w28": "a bare live wire can kill",
+  "pile.w29": "the frame of the house may have shifted",
+  "pile.w30": "it may be about to come down",
+  "crk.i1": "What does the log say?",
+  "crk.i1.why": "four looks, one width; a grown-up may fill it",
+  "crk.i2": "What does the log say?",
+  "crk.i2.why": "1/16, 2/16, 3/16: a professional looks before anybody fills it",
+  "crk.i3": "What drives this one?",
+  "crk.i3.why": "it opens in the dry winter and closes in the damp summer",
+  "crk.i4": "What can you say?",
+  "crk.i4.why": "one point shows no direction",
+  "crk.i5": "Why does their log not count?",
+  "crk.i5.why": "a small pencil mark shows where the ruler goes, if the family agrees",
+  "crk.i6": "What is missing for comparing?",
+  "crk.i6.why": "with a ruler beside it size can be read at any distance",
+  "crk.i7": "What does the wall say?",
+  "crk.i7.why": "a grown-up asks why, and uses tape or something that stretches",
+  "crk.i8": "What fits best?",
+  "crk.i8.why": "still worth a photo after the next heavy rain",
+  "crk.i9": "What has changed?",
+  "crk.i9.why": "each ring marks how far the water went",
+  "crk.i10": "What do you do?",
+  "crk.i10.why": "wet board is heavy and can come down all at once",
+  "crk.i11": "What is wall two?",
+  "crk.i11.why": "before about 1950, plaster on thin wood strips was common",
+  "crk.i12": "What comes first?",
+  "crk.i12.why": "the paint on it may hold lead; no scraping until it is tested",
+  "crk.i13": "What do you say?",
+  "crk.i13.why": "a trained professional takes a sample; brushing sends fibers into the air",
+  "crk.i14": "What will you see?",
+  "crk.i14.why": "shine has to match as well as color",
+  "crk.i15": "Why may the patch still show?",
+  "crk.i15.why": "a grown-up paints from corner to corner",
+  "crk.i16": "How does a grown-up clean there?",
+  "crk.i16.why": "water and current do not go together; for more than dry wiping, a grown-up switches off the breaker first",
+  "crk.i17": "What are they?",
+  "crk.i17.why": "the studs run there, often 16 inches apart",
+  "crk.i18": "What was forgotten?",
+  "crk.i18.why": "a grown-up fixes the board with a screw beside it, after checking what is behind",
+  "crk.i19": "Whom do the owners call?",
+  "crk.i19.why": "steps and one wide end are signs that a part of the house sinks",
+  "crk.i20": "What goes out today?",
+  "crk.i20.why": "the landlord can look at the pipes above",
+  "crk.i21": "Did the crack grow?",
+  "crk.i21.why": "1/8 is 2/16, and 3/16 is one sixteenth more.",
+  "crk.i22": "What would you write?",
+  "crk.i22.why": "place, length, width and date can be compared",
+  "crk.i23": "What is a calmer answer?",
+  "crk.i23.why": "worry when it grows, steps, sags or is wet",
+  "crk.i24": "What about sleeping there tonight?",
+  "crk.i24.why": "where one piece came loose, the next may follow",
+  "crk.i25": "Which order works?",
+  "crk.i25.why": "the EPA says not to paint over mold",
+  "crk.i26": "What is the drawing worth?",
+  "crk.i26.why": "a log without dates cannot show change",
+  "crk.i27": "How do professionals find out?",
+  "crk.i27.why": "the board can be wet above while its paint looks dry",
+  "crk.i28": "What does this tell about the shelf?",
+  "crk.i28.why": "a grown-up finds the studs for the next try, and checks for cables",
+  "crk.i29": "What do you answer?",
+  "crk.i29.why": "fine dust hurts lungs; children stay out of the room",
+  "crk.i30": "Where do grown-ups look first?",
+  "crk.i30.why": "what the three places share is above them"
+ },
+ "jobs": "counterexample: read-the-crack-log (one measure, dry to the eye); find the error: read-the-crack-log; new place: crack-log",
+ "left_out": {
+  "filling holes of each size": "in wall-and-drywall-repair and drywall-patch-and-hole-repair",
+  "crack shapes in foundations": "in the foundation topics"
+ },
+ "sources": [
+  "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home (opened: do not paint over mold)",
+  "https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos (opened: do not disturb)",
+  "practice/SAFETY-FACTS.md: lead paint, sagging ceilings",
+  "sister topics: when an engineer is called (growth, step between the sides, doors that stick)",
+  "from memory, please check: plaster common before about 1950; studs often 16 inches apart; salt on brick",
+  "logs are invented"
+ ]
+}

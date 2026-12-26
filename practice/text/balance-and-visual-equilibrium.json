@@ -1,0 +1,192 @@
+{
+ "title": "Balance on a page",
+ "intro": "You are learning to check whether a page seems to tip, and in which direction. A seesaw model helps you think about it.",
+ "errors": {
+  "counts-without-distance": {
+   "means": "An equal number of squares can feel like equal weight.",
+   "next": "Count how many steps each square is from the middle."
+  },
+  "checks-one-direction": {
+   "means": "A seesaw has only two sides, so the other direction is easy to forget.",
+   "next": "Check left and right, then above and below."
+  },
+  "mirror-only": {
+   "means": "Sides that look different can seem out of balance.",
+   "next": "Compare the two sums, not the shapes."
+  },
+  "model-is-truth": {
+   "means": "Numbers look certain, but the sum is only a model.",
+   "next": "Ask somebody how the page looks to them."
+  },
+  "level-is-always-best": {
+   "means": "Balance sounds like a good thing in every case.",
+   "next": "Ask what the page should tell."
+  }
+ },
+ "tasks": {
+  "tips-which-way": {
+   "title": "Which way does it tip?",
+   "about": "This checks that you can test both directions of a grid."
+  },
+  "one-square-levels-it": {
+   "title": "Level the seesaw",
+   "about": "This checks that you can use distance to level a row and judge claims about balance."
+  },
+  "move-the-frame": {
+   "title": "Move the frame",
+   "materials": "two L-shaped strips of paper as a frame, pencil",
+   "setup": "Your picture: {p}.",
+   "say": "Lay two L-shaped paper strips so that they form a window. Slide it until the picture seems level from left to right, and mark the place. Do the same up and down. Turn everything upside down. Do you still agree with your marks?\nNow slide the window until the picture tips strongly. Which story would fit that? Let somebody find their level place without seeing your marks. Compare. Alone, try again tomorrow before you look.",
+   "watch": [
+    {
+     "see": "If your marks differ from another person’s:",
+     "means": "Visual weight is judged, not measured.",
+     "next": "Talk about what each of you counted as heavy."
+    },
+    {
+     "see": "If you always put the thing in the middle:",
+     "means": "That is one way of balancing.",
+     "next": "Put the thing at one side and something small far out on the other."
+    },
+    {
+     "see": "If it tips when upside down:",
+     "means": "The meaning of the picture had helped before.",
+     "next": "Say what you had read into it."
+    }
+   ]
+  },
+  "level-by-turns": {
+   "title": "Level it by turns",
+   "materials": "squared paper, ten equal small pieces such as beans or coins",
+   "setup": "Your field: {n}.",
+   "say": "Draw the field on squared paper. Mark the middle row and middle column. Put one bean or coin anywhere else. Each next piece must bring the sums closer, counting steps sideways and up and down. Take turns with a partner, or play both sides.\nStop when both pairs of sums are equal. Write down how many pieces you needed. Can you do it with three pieces, none on a middle line? Then level a field without any mirror image.",
+   "watch": [
+    {
+     "see": "If left and right are equal but it tips down:",
+     "means": "Only one direction was checked.",
+     "next": "Count above and below as well."
+    },
+    {
+     "see": "If you put every piece opposite the last one:",
+     "means": "That always works.",
+     "next": "Try one piece against two pieces at smaller distances."
+    },
+    {
+     "see": "If three pieces seem impossible:",
+     "means": "It can be done.",
+     "next": "Try one piece two steps out against two that are one step out."
+    }
+   ],
+   "safety": "Keep small pieces away from children under 3, anyone who mouths things, and pets."
+  }
+ },
+ "lines": {
+  "tip": "Row 3 and column 3 are the middle lines. Each dark square counts its steps from the line. Does the page tip? Tap one. Then tap the check mark.",
+  "tip.b": "Both pairs of sums are equal.",
+  "tip.x": "Left and right differ, above and below are equal.",
+  "tip.y": "Above and below differ, left and right are equal.",
+  "tip.z": "Both pairs of sums differ.",
+  "tip.w1": "Left 3, right 1. Above 0, below 4.",
+  "tip.w2": "Left 4, right 2. Above 7, below 0.",
+  "tip.w3": "Left 5, right 2. Above 1, below 4.",
+  "tip.w4": "Left 2, right 0. Above 4, below 1.",
+  "tip.w5": "Left 1, right 4. Above 3, below 0.",
+  "tip.w6": "Left 4, right 0. Above 3, below 1.",
+  "tip.w7": "Left 1, right 5. Above 5, below 0.",
+  "tip.w8": "Left 0, right 2. Above 2, below 4.",
+  "tip.w9": "Left 5, right 0. Above 2, below 5.",
+  "tip.w10": "Left 4, right 2. Above 2, below 2.",
+  "tip.w11": "Left 1, right 3. Above 3, below 3.",
+  "tip.w12": "Left 1, right 4. Above 6, below 2.",
+  "tip.w13": "Left 2, right 2. Above 1, below 4.",
+  "tip.w14": "Left 5, right 1. Above 1, below 1.",
+  "tip.w15": "Left 2, right 2. Above 0, below 5.",
+  "tip.w16": "Left 3, right 3. Above 2, below 2.",
+  "tip.w17": "Left 4, right 2. Above 3, below 3.",
+  "tip.w18": "Left 2, right 2. Above 3, below 0.",
+  "tip.w19": "Left 4, right 0. Above 1, below 1.",
+  "tip.w20": "Left 2, right 2. Above 1, below 1.",
+  "tip.w21": "Left 3, right 3. Above 0, below 5.",
+  "tip.w22": "Left 7, right 2. Above 3, below 3.",
+  "tip.w23": "Left 3, right 3. Above 4, below 1.",
+  "tip.w24": "Left 3, right 3. Above 2, below 4.",
+  "tip.w25": "Left 3, right 3. Above 8, below 0.",
+  "tip.w26": "Left 0, right 5. Above 1, below 1.",
+  "tip.w27": "Left 3, right 3. Above 4, below 2.",
+  "tip.w28": "Left 1, right 1. Above 0, below 3.",
+  "tip.w29": "Left 1, right 4. Above 3, below 3.",
+  "tip.w30": "Left 3, right 3. Above 3, below 5.",
+  "tip.w31": "Left 0, right 2. Above 2, below 2.",
+  "tip.w32": "Left 3, right 1. Above 2, below 2.",
+  "tip.w33": "Left 3, right 3. Above 4, below 4.",
+  "tip.w34": "Left 2, right 2. Above 1, below 1.",
+  "tip.w35": "Left 2, right 2. Above 2, below 2.",
+  "tip.w36": "Left 2, right 2. Above 3, below 3.",
+  "tip.w37": "Left 2, right 2. Above 2, below 2.",
+  "tip.w38": "Left 2, right 2. Above 2, below 2.",
+  "tip.w39": "Left 1, right 1. Above 1, below 1.",
+  "tip.w40": "Left 4, right 4. Above 3, below 3.",
+  "seesaw.i1": "Where must one more dark square go to make it level? Tap one. Then tap the check mark.",
+  "seesaw.i1.why": "Left 2, right 3. The left lacks 1, so go 1 step from the middle: square 4.",
+  "seesaw.i2": "You may darken one more square. Which one levels it? Tap one. Then tap the check mark.",
+  "seesaw.i2.why": "Left 4, right 1. The right lacks 3, so go 3 steps from the middle: square 8.",
+  "seesaw.i3": "Which square brings both sums together? Tap one. Then tap the check mark.",
+  "seesaw.i3.why": "Left 3, right 1. The right lacks 2, so go 2 steps from the middle: square 7.",
+  "seesaw.i4": "Where must one more dark square go to make it level? Tap one. Then tap the check mark.",
+  "seesaw.i4.why": "Left 0, right 3. The left lacks 3, so go 3 steps from the middle: square 2.",
+  "seesaw.i5": "You may darken one more square. Which one levels it? Tap one. Then tap the check mark.",
+  "seesaw.i5.why": "Left 5, right 2. The right lacks 3, so go 3 steps from the middle: square 8.",
+  "seesaw.i6": "Which square brings both sums together? Tap one. Then tap the check mark.",
+  "seesaw.i6.why": "Left 1, right 3. The left lacks 2, so go 2 steps from the middle: square 3.",
+  "seesaw.i7": "Where must one more dark square go to make it level? Tap one. Then tap the check mark.",
+  "seesaw.i7.why": "Left 3, right 5. The left lacks 2, so go 2 steps from the middle: square 3.",
+  "seesaw.i8": "You may darken one more square. Which one levels it? Tap one. Then tap the check mark.",
+  "seesaw.i8.why": "Left 2, right 5. The left lacks 3, so go 3 steps from the middle: square 2.",
+  "seesaw.i9": "Which square brings both sums together? Tap one. Then tap the check mark.",
+  "seesaw.i9.why": "Left 4, right 0. The right lacks 4, so go 4 steps from the middle: square 9.",
+  "seesaw.i10": "Where must one more dark square go to make it level? Tap one. Then tap the check mark.",
+  "seesaw.i10.why": "Left 1, right 5. The left lacks 4, so go 4 steps from the middle: square 1.",
+  "seesaw.i11": "You may darken one more square. Which one levels it? Tap one. Then tap the check mark.",
+  "seesaw.i11.why": "Left 3, right 1. The right lacks 2, so go 2 steps from the middle: square 7.",
+  "seesaw.i12": "Which square brings both sums together? Tap one. Then tap the check mark.",
+  "seesaw.i12.why": "Left 5, right 1. The right lacks 4, so go 4 steps from the middle: square 9.",
+  "seesaw.i13": "Where must one more dark square go to make it level? Tap one. Then tap the check mark.",
+  "seesaw.i13.why": "Left 4, right 5. The left lacks 1, so go 1 step from the middle: square 4.",
+  "seesaw.i14": "You may darken one more square. Which one levels it? Tap one. Then tap the check mark.",
+  "seesaw.i14.why": "Left 2, right 3. The left lacks 1, so go 1 step from the middle: square 4.",
+  "seesaw.i15": "Which square brings both sums together? Tap one. Then tap the check mark.",
+  "seesaw.i15.why": "Left 4, right 3. The right lacks 1, so go 1 step from the middle: square 6.",
+  "seesaw.i16": "A friend says: “It tips. Mend it.” What do you ask first? Tap one. Then tap the check mark.",
+  "seesaw.i16.why": "A page about falling may well look as if it falls. The purpose decides whether tipping is a fault.",
+  "seesaw.i17": "What do you trust more? Tap one. Then tap the check mark.",
+  "seesaw.i17.why": "The sum is a simple model. It leaves out detail, tone and meaning, and the page is made for viewers.",
+  "seesaw.i18": "Can this be level? Tap one. Then tap the check mark.",
+  "seesaw.i18.why": "On a seesaw a light person can lift a heavy one by sitting farther out.",
+  "seesaw.i19": "What has not been checked? Tap one. Then tap the check mark.",
+  "seesaw.i19.why": "A page has two directions. Turn it by a quarter and do the same check again.",
+  "seesaw.i20": "How do you know it is level without a sum? Tap one. Then tap the check mark.",
+  "seesaw.i20.why": "Partners on opposite sides, equally far out, cancel each other in every direction.",
+  "seesaw.i21": "Which way does the flower tip now? Tap one. Then tap the check mark.",
+  "seesaw.i21.why": "The lowest petal has lost its partner. All other pairs still cancel out.",
+  "seesaw.i22": "Which change can level it? Tap one. Then tap the check mark.",
+  "seesaw.i22.why": "Shifting weight changes the distances. At the right edge it would count even more.",
+  "seesaw.i23": "How would you test it? Tap one. Then tap the check mark.",
+  "seesaw.i23.why": "It is a claim about what viewers feel. A sum tells nothing about feelings.",
+  "seesaw.i24": "Must both be level? Tap one. Then tap the check mark.",
+  "seesaw.i24.why": "Balance is a tool. Decide what the page should tell, then choose.",
+  "seesaw.i25": "How can this be? Tap one. Then tap the check mark.",
+  "seesaw.i25.why": "For example 1 and 2 against 6 and 7: on the left 4 + 3 steps, on the right 1 + 2.",
+  "seesaw.i26": "What does balance not provide? Tap one. Then tap the check mark.",
+  "seesaw.i26.why": "Balance spreads weight. Which line comes first is another question.",
+  "seesaw.i27": "Why may this help? Tap one. Then tap the check mark.",
+  "seesaw.i27.why": "Upside down you read less. So you notice where the dark parts gather.",
+  "seesaw.i28": "Are left and right level by the sums? Tap one. Then tap the check mark.",
+  "seesaw.i28.why": "The frame is in the middle, but only its left half is dark. So all the dark weight lies on the left.",
+  "seesaw.i29": "Which question should you ask? Tap one. Then tap the check mark.",
+  "seesaw.i29.why": "A thing without a job gives readers one more thing to look at. Moving costs nothing.",
+  "seesaw.i30": "What does the change do? Tap one. Then tap the check mark.",
+  "seesaw.i30.why": "Level looks calmer when tipping came before. Both pages serve the story.",
+  "seesaw.i31": "How much more does it count now? Tap one. Then tap the check mark.",
+  "seesaw.i31.why": "Its distance grows from 2 steps to 4."
+ }
+}

@@ -25,53 +25,93 @@ status: validated
 # Portrait Mouth and Nose Construction
 
 ## Core Idea
-Noses and mouths are three-dimensional forms: the nose is essentially a pyramid; the mouth a cylinder with a center seam. Accurate construction under different angles requires understanding geometry. Subtle tone and shadow convey form more effectively than outline.
+Build a nose as a wedge and a mouth as a band round a tube. A plane, or flat side, that faces the lamp is light, and one that turns away is dark. With these blocks you can tell what happens when the head turns or tips. Shade the planes instead of drawing an outline. Then change the blocks until they fit this person.
+
+## How It's Best Learned
+
+Work alone or with any partner. Cut with blunt scissors, sitting down. Use a flashlight or a cool LED lamp, never into eyes. Use no candle and no bulb that gets hot. Lay no cloth or paper over a lamp. Clear the floor before you darken the room, and put the cord where nobody trips.
+
+1. Fold a wedge from paper, with a ridge, two sides and an underside.
+2. Put a flashlight to one side and see which planes are dark.
+3. Draw the wedge with three tones and no outline.
+4. Put a paper strip with two lips round a cup. Turn it and watch the far half.
+5. Draw wedge and strip turned a little to one side.
+6. Round the edges and add the nostrils last. Change the width for another person.
+
+Check: say where the lamp is, then name the dark planes.
+
+If you get stuck, hold the paper wedge up in the same position and look.
+
+## Common Misconceptions
+
+- “A nose needs an outline.” A light plane beside a dark one shows the edge.
+- “The underside of the nose is always dark.” With light from below it is lit.
+- “A mouth is flat.” It lies round teeth and jaw, so its corners go back.
+- “In a turned head both nostrils are alike.” The far one is smaller or hidden.
+- “The wedge shows how a nose must look.” It is only a start. Noses are broad, narrow, bent, round.
 
 ## Questions
 
 ```yaml
-- question: "A student draws a nose by outlining its shape with a dark curved line around the edges. The result looks flat and symbol-like rather than three-dimensional. What should they do instead?"
+- question: "Your drawn nose has a dark line all round it and looks flat. What do you try?"
   type: multiple-choice
   options:
-    - "Use a softer pencil to make the outline less harsh and blended"
-    - "Add a dot for each nostril below the outline to reinforce the nose's presence"
-    - "Replace the outline with value shifts that show where the nose's planes turn away from the light source"
-    - "Make the outline much lighter, but keep it as the primary descriptor of the nose's shape"
+    - "a much softer pencil for the line"
+    - "two larger nostrils"
+    - "tones on the planes that turn away"
+    - "a second line inside"
   answer: 2
-  explanation: "The nose's edges are mostly soft transitions between planes — where the side plane turns into the frontal plane, there is no hard line, only a value shift. Beginners default to drawing outlines because that's how we think symbolically about shapes. But the nose is a three-dimensional wedge: rendering the top plane light, the side planes in halfshadow, and the underplane dark creates far more convincing form than any outline can. The only genuinely dark, hard-edged shapes on the nose are the nostrils themselves."
+  explanation: "A wedge has planes. If the one that turns away from the lamp is darker, the nose stands out without a line."
 
-- question: "A student drawing a three-quarter view portrait plans to draw the mouth the same way as a front view — just slightly angled. What important structural principle does this overlook?"
+- question: "The head is turned to the left of the sheet. What happens to the mouth?"
   type: multiple-choice
   options:
-    - "The mouth's color temperature shifts in three-quarter view and must be adjusted"
-    - "The mouth sits on a curved cylindrical dental mound, so the far corner recedes in space relative to the near corner — the shape compresses asymmetrically, not uniformly"
-    - "The Cupid's bow of the upper lip becomes invisible in any view other than straight front"
-    - "The lip seam becomes a straight horizontal line in three-quarter view"
-  answer: 1
-  explanation: "The mouth wraps around the dental mound — the rounded projection of teeth and jaw beneath the lips. This means the mouth follows a curved surface, not a flat plane. In three-quarter view, the far corner physically recedes in space while the near corner stays forward, so the far half of the mouth compresses and the near half remains fuller. Drawing both sides as mirror images in three-quarter view produces the flat, pasted-on look that characterizes weak portrait work."
+    - "The left half gets shorter."
+    - "The right half gets shorter."
+    - "Both halves get shorter alike."
+    - "Nothing, it only moves."
+  answer: 0
+  explanation: "The mouth lies round a tube. The left half is now the far one and turns away. The near half stays long."
 
-- question: "The upper lip typically appears darker than the lower lip in most standard portrait lighting conditions."
-  type: true-false
-  answer: true
-  explanation: "This is because of the upper lip's plane orientation: it faces slightly downward and receives less direct overhead light. The lower lip, in contrast, faces upward and catches more light from above, making it one of the brighter areas on the lower face. Understanding this plane orientation — rather than trying to memorize a rule — lets you predict how any lip will look under any lighting direction."
-
-- question: "The most reliable way to make a nose look convincing in a portrait is to draw a clear, accurate outline around its edges, since the silhouette defines the nose's shape."
+- question: "With a lamp on the floor in front of the face, the underside of the nose is dark."
   type: true-false
   answer: false
-  explanation: "Drawing the nose's edges as outlines creates flatness, not convincing form, because the nose is a three-dimensional pyramid — most of its edges are soft plane transitions where one surface turns into another, not hard contour lines. The only consistently hard, dark-edged shapes on the nose are the nostrils. Rendering the plane changes through value (light top plane, halfshadow side planes, dark underplane) produces convincing three-dimensionality in ways that outline cannot."
+  explanation: "It looks down, right at the lamp, so it is light. The underside is dark only when the light comes from above."
 
-- question: "Why does understanding the nose as a geometric pyramid help you draw it more convincingly at different angles, compared to trying to copy its surface appearance directly?"
+- question: "When the head tips back, you see more of the underside of the nose."
+  type: true-false
+  answer: true
+  explanation: "The wedge shows its bottom, and the bridge looks shorter. Try it with a folded paper wedge."
+
+- question: "The lamp stands at the upper left. Name two planes of the nose that are dark and say why."
   type: short-answer
-  answer: "The pyramid gives you a predictable structural framework: you know which planes face the light source (and will be lighter) and which face away (and will be darker) regardless of viewing angle. When the head turns or tilts, you can reason about which planes become visible or hidden, and how the shadow shapes change — rather than being confused by an unfamiliar silhouette. Observation then adds individual character on top of this reliable geometric foundation."
-  explanation: "Surface copying works at one specific angle but collapses when the angle changes, because you're memorizing appearance rather than understanding structure. Geometric thinking generalizes: a pyramid viewed from below will show its underplane prominently; viewed from the side, one side plane dominates. This predictability is what 'construction' means in portrait drawing — building from known structural principles outward to observed surface details."
+  answer: "The right side plane and the underside. The right side looks away from the lamp, and the underside looks down."
+  explanation: "You do not have to learn tones by heart. Ask for each plane where it looks and where the lamp is."
 ```
 
 ## Explainer
 
-From your work on basic facial proportions, you know where the nose and mouth sit on the head — the base of the nose at roughly the halfway point between the brow line and the chin, the mouth roughly one-third of the way from the nose to the chin. Now the challenge shifts from placement to construction: how to draw these features as convincing three-dimensional forms rather than flat symbols. The single most important mental shift is to stop thinking of the nose as two dots and a line, and the mouth as a curved slit. Both are complex volumes that catch light and cast shadow in specific, predictable ways.
+A nose is hard to copy and easy to build.
 
-The **nose** is best understood as a **wedge or pyramid** with four distinct planes: a top plane (the bridge) that catches direct light, two side planes that turn away into halfshadow, and a bottom plane (the underside) that is usually the darkest because it faces away from overhead light. At the tip, this pyramid transitions into rounded forms — the **ball of the nose** and the **wings** (alae) on either side. The key to drawing the nose convincingly is rendering these plane changes through value shifts rather than outline. Beginners tend to draw the contour of the nose with a dark line, but in reality the nose's edges are mostly soft transitions where one plane turns into another. The only consistently hard, dark shapes are the **nostrils** — and even these are not symmetrical holes but crescent-shaped openings whose visible shape changes dramatically with viewing angle.
+Build it as a wedge. A ridge runs from the brows to the tip. There are two side planes and an underside, and the nostrils sit in the underside. A plane is one flat side of a block.
 
-The **mouth** sits on a curved cylindrical form — the **dental mound** created by the teeth and jawbone beneath the lips. This curvature means the corners of the mouth recede in space relative to the center, which is critical for avoiding the flat, pasted-on look that plagues beginner portraits. The upper lip typically has a distinct **Cupid's bow** shape with a central dip and two peaks, and because it faces slightly downward, it usually appears darker than the lower lip. The lower lip is a fuller, rounder form that faces upward and catches more light, often appearing as one of the brighter areas on the lower face. Between the lips, the **lip seam** is not a hard line but a shadow created by the meeting of two forms — it is darkest at the center and lightens toward the corners.
+Build the mouth as a band round a tube, because the teeth stand in a curve. The middle comes forward, and the corners go back. The upper lip slants down. The lower lip swells and looks up.
 
-When constructing both features at different angles, your understanding of basic geometric forms becomes essential. As the head turns in three-quarter view, the nose's pyramid reveals more of one side plane and less of the other. The far nostril may become partially or fully hidden. The mouth's cylindrical form means the far corner compresses and recedes while the near corner remains fuller. In a looking-up view, the bottom plane of the nose becomes prominently visible while the bridge shortens due to foreshortening. Building these features on top of their geometric scaffolding — pyramid for nose, cylinder for mouth — and then refining with observed shadow shapes is far more reliable than attempting to copy surface appearances directly. The geometry gives you a predictable structure that holds up at any angle; observation then adds the individual character that makes a portrait look like a specific person.
+The rule of light is short. A plane that faces the lamp is light. One that turns away is dark. One in between is middle.
+
+Here is one example from start to end. You see the head from the front, and the lamp is at the upper left.
+
+1. The left side plane of the nose is light.
+2. The ridge is light to middle.
+3. The right side plane is dark.
+4. The underside is dark.
+5. The upper lip is middle to dark.
+6. The lower lip is light on its upper left.
+7. The shadow of the nose falls to the lower right.
+8. No outline is needed.
+
+Now move the lamp to the floor. The underside and the upper lip become light.
+
+Turn the head to the left. The left side plane gets narrow or vanishes, the far nostril hides, and the left half of the mouth gets shorter. Tip the head back: you see more underside and a short bridge. Bend it down: the underside vanishes.
+
+At the end, round the edges and look at the person. A nose may be broad or narrow, straight or bent. Lips may be full or thin. Skin may be any color. The tones start lighter or darker, but their order follows the planes.

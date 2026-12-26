@@ -1,0 +1,185 @@
+{
+ "title": "Exact words and their marks",
+ "intro": "You are learning what quotation marks promise, and who is asking when a question mark sits next to them.",
+ "errors": {
+  "takes-it-for-the-speaker": {
+   "means": "You gave the question to the quoted words. The mark does not always go inside.",
+   "next": "Read only the words in the marks and ask whether they are a question."
+  },
+  "takes-it-for-the-sentence": {
+   "means": "You gave the question to the whole sentence. A question word in the quotation can pull the eye.",
+   "next": "Cover the quoted words and ask whether the rest is a question."
+  },
+  "overlooks-the-second-question": {
+   "means": "You saw only one of two questions. One may be easy to see and hide the other.",
+   "next": "Test the frame alone, then the quoted words alone."
+  },
+  "sees-two-questions": {
+   "means": "You took both parts for questions. One of them may be a statement.",
+   "next": "Test each part alone."
+  },
+  "changes-the-words": {
+   "means": "You accepted words in the marks that nobody said. The sense is close, so it feels the same.",
+   "next": "Lay the recording beside it, word by word."
+  },
+  "marks-on-told-speech": {
+   "means": "You put marks round told speech. Not every report needs marks.",
+   "next": "Look for “she” where the speaker said “I.”"
+  },
+  "turns-the-sense": {
+   "means": "You accepted a cut that turns the sense round. Each word is exact, so it looks honest.",
+   "next": "Ask whether the speaker would nod at it."
+  }
+ },
+ "tasks": {
+  "whose-question-is-it": {
+   "title": "Whose question?",
+   "about": "This checks that you can tell whether the quoted words ask, the whole sentence asks, or both."
+  },
+  "the-promise-of-the-marks": {
+   "title": "The promise of the marks",
+   "about": "This checks that you can compare a quotation with what was really said."
+  },
+  "three-questions-on-paper": {
+   "title": "A short interview",
+   "materials": "paper, pencil; a partner, or a page of your own diary or an old letter of yours",
+   "setup": "Ask a partner:\n{q}\nNo partner? Answer it aloud and write down your exact words.",
+   "say": "Write the exact words, also “um” and half sentences. Then write a report of five or six sentences with {p}. Lay your notes beside it. Is every word inside the marks in your notes? Test each question mark: who asks? Let your partner read it. Would they nod?",
+   "safety": "Ask only about small daily things, and show the page to your partner before anyone else reads it.",
+   "watch": [
+    {
+     "see": "If you tidied the words inside the marks:",
+     "means": "They are no longer the exact words.",
+     "next": "Take the marks away, or put the exact words back."
+    },
+    {
+     "see": "If you put marks round “that she …”:",
+     "means": "This is told speech.",
+     "next": "Take the marks out, or go back to “I.”"
+    },
+    {
+     "see": "If a mark stands on both sides at the end:",
+     "means": "One is enough.",
+     "next": "Ask whose question it is."
+    },
+    {
+     "see": "If your partner says, “I did not mean that”:",
+     "means": "The words may be exact and the cut unfair.",
+     "next": "Add what came before or after."
+    }
+   ]
+  },
+  "two-countries-one-line": {
+   "title": "Two countries, one line",
+   "materials": "paper, pencil",
+   "setup": "A line with marks missing:\n{l}",
+   "say": "Set it for an American book, then for a British one. Compare. American:\n{a}\nBritish, as many publishers do it:\n{b}\nWhat differs, and what is the same in both? Open two or three books at home or in a library. Which custom do they follow? Explain to a friend in two sentences why neither is a mistake.",
+   "watch": [
+    {
+     "see": "If you mix both customs in one line:",
+     "means": "Readers trip over it.",
+     "next": "Choose one country and check every mark."
+    },
+    {
+     "see": "If you put the American period outside:",
+     "means": "That goes by whose mark it is, and many British books do it.",
+     "next": "Follow the American custom: comma and period always inside."
+    },
+    {
+     "see": "If you find a British book with double marks:",
+     "means": "Publishers there differ too.",
+     "next": "Note it as a custom, not a law."
+    },
+    {
+     "see": "If the question mark moves between your two versions:",
+     "means": "Here both countries agree.",
+     "next": "Ask only who asks."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "own": "The question mark is missing at the end. Who asks here? Tap one. Then tap the check mark.",
+  "own.i": "The frame only tells. The quoted words are the question.",
+  "own.o": "The frame is the question. The quoted words are no question.",
+  "own.b": "The frame asks, and the quoted words ask too.",
+  "own.i1": "The words “Farah asked” only report.",
+  "own.o1": "“The bridge is safe” is a statement.",
+  "own.b1": "She asked a question, and you ask about it.",
+  "own.i2": "The parrot asks, and the frame reports.",
+  "own.o2": "“Close the gate” is an order.",
+  "own.b2": "“Who” asks, and the call asks too.",
+  "own.i3": "The frame says where it was written.",
+  "own.o3": "“Wet paint” asks nothing.",
+  "own.b3": "“Why” asks, and so do the children.",
+  "own.i4": "The frame reports a habit.",
+  "own.o4": "“I was wrong” is a statement.",
+  "own.b4": "You are asked, and the thought is a question.",
+  "own.i5": "The frame tells what he did.",
+  "own.o5": "“Tigers can swim” is a statement.",
+  "own.b5": "The frame asks, and so does the judge.",
+  "own.i6": "“What a letter!” is a call, not a question.",
+  "own.o6": "His words are a statement.",
+  "own.b6": "“Shall we” asks inside, and “Which guide” asks outside.",
+  "own.i7": "“I don’t know why” is a statement.",
+  "own.o7": "“I know what you did” has a “what,” but it tells.",
+  "own.b7": "Both parts ask.",
+  "own.i8": "The form asks inside the marks.",
+  "own.o8": "A greeting is no question.",
+  "own.b8": "The frame asks, and the note asked.",
+  "own.i9": "“Whoever” does not ask here.",
+  "own.o9": "“I am sorry” is a statement.",
+  "own.b9": "Both parts ask.",
+  "own.i10": "“Tell me” is an order.",
+  "own.o10": "“I have no idea” is a statement.",
+  "own.b10": "“How often” asks, and he asks too.",
+  "exact.i1": "Which sentence reports it honestly? Tap one. Then tap the check mark.",
+  "exact.i1.why": "Told speech without marks may use other words. “Will” and “she” are not on the recording.",
+  "exact.i2": "Which sentence reports it honestly? Tap one. Then tap the check mark.",
+  "exact.i2.why": "One exact word may be quoted. Nobody said “empty.”",
+  "exact.i3": "Which sentence reports it honestly? Tap one. Then tap the check mark.",
+  "exact.i3.why": "The cut turns a joke into praise.",
+  "exact.i4": "Which sentence reports it honestly? Tap one. Then tap the check mark.",
+  "exact.i4.why": "It gives the recording word for word.",
+  "exact.i5": "Which sentence reports it honestly? Tap one. Then tap the check mark.",
+  "exact.i5.why": "The cut leaves out the “not.” The honest report has no marks and keeps the sense.",
+  "exact.i6": "Which sentence reports it honestly? Tap one. Then tap the check mark.",
+  "exact.i6.why": "Told speech may join the parts anew, but then it has no marks.",
+  "exact.i7": "Which sentence reports it honestly? Tap one. Then tap the check mark.",
+  "exact.i7.why": "The dots show a cut, and the sense stays.",
+  "exact.i8": "Which sentence reports it honestly? Tap one. Then tap the check mark.",
+  "exact.i8.why": "It uses other words with the same sense, and no marks.",
+  "exact.i9": "Which sentence reports it honestly? Tap one. Then tap the check mark.",
+  "exact.i9.why": "The words “most of” matter, so they must stay.",
+  "exact.i10": "Which sentence reports it honestly? Tap one. Then tap the check mark.",
+  "exact.i10.why": "A tag may stand between two sentences. Not a word is new.",
+  "exact.i11": "Which sentence reports it honestly? Tap one. Then tap the check mark.",
+  "exact.i11.why": "Without “not,” the sense turns round.",
+  "exact.i12": "Which sentence reports it honestly? Tap one. Then tap the check mark.",
+  "exact.i12.why": "Even one “we” belongs to the exact words.",
+  "exact.i13": "Which sentence reports it honestly? Tap one. Then tap the check mark.",
+  "exact.i13.why": "“Visit” is your word, not his, so it has no marks.",
+  "exact.i14": "Which sentence reports it honestly? Tap one. Then tap the check mark.",
+  "exact.i14.why": "A cut would join the word about the soup to the praise of the view.",
+  "exact.i15": "Which sentence reports it honestly? Tap one. Then tap the check mark.",
+  "exact.i15.why": "A told question has no marks and no question mark.",
+  "exact.i16": "Which sentence reports it honestly? Tap one. Then tap the check mark.",
+  "exact.i16.why": "The “but” part belongs to the judgment.",
+  "exact.i17": "Which sentence reports it honestly? Tap one. Then tap the check mark.",
+  "exact.i17.why": "Rafael was unsure, and the quotation keeps that.",
+  "exact.i18": "Which sentence reports it honestly? Tap one. Then tap the check mark.",
+  "exact.i18.why": "Without marks, you may report it in short.",
+  "exact.i19": "Which sentence reports it honestly? Tap one. Then tap the check mark.",
+  "exact.i19.why": "The quoted piece is exact, and the limit stays.",
+  "exact.i20": "Which sentence reports it honestly? Tap one. Then tap the check mark.",
+  "exact.i20.why": "Three words are exact, and the rest is told.",
+  "exact.i21": "Which sentence reports it honestly? Tap one. Then tap the check mark.",
+  "exact.i21.why": "Told in your own words, both halves are kept. “But” is not in the review.",
+  "exact.i22": "Which sentence reports it honestly? Tap one. Then tap the check mark.",
+  "exact.i22.why": "The tag stands between two sentences, and no word is added.",
+  "exact.i23": "Which sentence reports it honestly? Tap one. Then tap the check mark.",
+  "exact.i23.why": "The “if” is half of the message. Without it, the owner promises more.",
+  "exact.i24": "Which sentence reports it honestly? Tap one. Then tap the check mark.",
+  "exact.i24.why": "Three exact words are fitted into your sentence."
+ }
+}

@@ -1,0 +1,981 @@
+{
+ "topic": "advanced-search-operators-and-filters",
+ "learner": "self",
+ "understand": {
+  "sign": "operators: signs in a search that mean more than a word: “ ” - site: filetype: before: after:",
+  "touch": "no space between a sign and what belongs to it: site:zoo.example, -car",
+  "quote": "quotation marks: just these words in this order; the engine Google says it then returns only pages with them, though they may stand where you cannot see them, and it can read a comma like a space",
+  "minus": "minus: throws out every page with the word, also the good ones",
+  "site": "site: only one site or one part of it; it need not show every page there is",
+  "time": "before: and after: go by the date of the last change; under Tools you can also pick a time",
+  "and": "several signs at once: a page must pass each of them; so each one makes the list shorter",
+  "when": "start with plain words; add one sign when the list shows what is wrong; signs differ from engine to engine: look at its help page"
+ },
+ "can": {
+  "run": {
+   "claim": "explain",
+   "does": "works out which pages a search lets through"
+  },
+  "slip": {
+   "claim": "recognize",
+   "does": "finds the slip in a search"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "turns a wish into a search and tests it"
+  },
+  "log": {
+   "claim": "transfer",
+   "does": "narrows a real search one sign at a time and judges the loss"
+  }
+ },
+ "errors": {
+  "ignores-a-sign": {
+   "looks": "lets a page through that a sign throws out, or the other way round",
+   "suggests": "may read the sign as decoration",
+   "next": "take one sign at a time and cross out what fails"
+  },
+  "forgets-a-word": {
+   "looks": "lets a page through that lacks a plain word, or loses one that has it",
+   "suggests": "may look at the signs only",
+   "next": "the plain words must be there as well"
+  },
+  "misses-the-gap": {
+   "looks": "does not see the space after a sign",
+   "suggests": "it is easy to overlook",
+   "next": "point at the sign: does it touch the next letter?"
+  },
+  "mixes-up-the-signs": {
+   "looks": "does not see that the sign does another job",
+   "suggests": "may know the signs by look, not by use",
+   "next": "say aloud what the sign keeps and what it throws out"
+  },
+  "does-not-see-the-loss": {
+   "looks": "finds a search good that loses good pages",
+   "suggests": "may think that shorter is always better",
+   "next": "invent a good page that this search would throw out"
+  },
+  "suspects-a-good-search": {
+   "looks": "finds a slip where there is none",
+   "suggests": "may not trust the look of it",
+   "next": "compare each piece with the wish"
+  },
+  "leaves-a-page-out": {
+   "looks": "leaves out a page that passes",
+   "suggests": "may have stopped at the first page that fits",
+   "next": "go through all four pages, also after one has passed"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-pages-pass",
+   "can": "run",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "pass",
+    "silent": true,
+    "items": [
+     {
+      "id": "i1",
+      "show": "A zoo.example, 2026: the snowy owl sleeps by day\nB birds.example, 2019, PDF: an owl in a snowy wood\nC zoo.example, 2020, PDF: snowy paths in the zoo\nD toys.example, 2025: snowy owl made of wool\nSearch: \"snowy owl\"",
+      "a": "A and D",
+      "no": {
+       "only D": "leaves-a-page-out",
+       "only A": "leaves-a-page-out"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A zoo.example, 2026: the snowy owl sleeps by day\nB birds.example, 2019, PDF: an owl in a snowy wood\nC zoo.example, 2020, PDF: snowy paths in the zoo\nD toys.example, 2025: snowy owl made of wool\nSearch: snowy -wool",
+      "a": "A, B and C",
+      "no": {
+       "only D": "ignores-a-sign",
+       "B and C": "leaves-a-page-out"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A zoo.example, 2026: the snowy owl sleeps by day\nB birds.example, 2019, PDF: an owl in a snowy wood\nC zoo.example, 2020, PDF: snowy paths in the zoo\nD toys.example, 2025: snowy owl made of wool\nSearch: owl site:zoo.example",
+      "a": "only A",
+      "no": {
+       "A and C": "forgets-a-word",
+       "A and B": "ignores-a-sign"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A zoo.example, 2026: the snowy owl sleeps by day\nB birds.example, 2019, PDF: an owl in a snowy wood\nC zoo.example, 2020, PDF: snowy paths in the zoo\nD toys.example, 2025: snowy owl made of wool\nSearch: snowy filetype:pdf",
+      "a": "B and C",
+      "no": {
+       "A, B and C": "ignores-a-sign",
+       "only C": "leaves-a-page-out"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A cars.example, 2025: jaguar top speed on the road\nB zoo.example, 2024: jaguar and lion at night\nC cats.example, 2018, PDF: speed of the jaguar in water\nD zoo.example, 2017, PDF: top ten animals by speed\nSearch: jaguar -speed",
+      "a": "only B",
+      "no": {
+       "A and C": "ignores-a-sign",
+       "A and B": "ignores-a-sign"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A cars.example, 2025: jaguar top speed on the road\nB zoo.example, 2024: jaguar and lion at night\nC cats.example, 2018, PDF: speed of the jaguar in water\nD zoo.example, 2017, PDF: top ten animals by speed\nSearch: \"top speed\"",
+      "a": "only A",
+      "no": {
+       "A and D": "ignores-a-sign",
+       "A and B": "ignores-a-sign"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A cars.example, 2025: jaguar top speed on the road\nB zoo.example, 2024: jaguar and lion at night\nC cats.example, 2018, PDF: speed of the jaguar in water\nD zoo.example, 2017, PDF: top ten animals by speed\nSearch: speed filetype:pdf",
+      "a": "C and D",
+      "no": {
+       "only D": "leaves-a-page-out",
+       "only C": "leaves-a-page-out"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A cars.example, 2025: jaguar top speed on the road\nB zoo.example, 2024: jaguar and lion at night\nC cats.example, 2018, PDF: speed of the jaguar in water\nD zoo.example, 2017, PDF: top ten animals by speed\nSearch: site:zoo.example after:2020",
+      "a": "only B",
+      "no": {
+       "A and B": "ignores-a-sign",
+       "B and D": "ignores-a-sign"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A recipes.example, 2026: pumpkin soup with coconut\nB recipes.example, 2021, PDF: pumpkin soup without cream\nC garden.example, 2023: when to pick a pumpkin\nD kitchen.example, 2016: soup from a pumpkin and coconut milk\nSearch: pumpkin soup -coconut",
+      "a": "only B",
+      "no": {
+       "B and C": "forgets-a-word",
+       "A and D": "ignores-a-sign"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A recipes.example, 2026: pumpkin soup with coconut\nB recipes.example, 2021, PDF: pumpkin soup without cream\nC garden.example, 2023: when to pick a pumpkin\nD kitchen.example, 2016: soup from a pumpkin and coconut milk\nSearch: \"pumpkin soup\"",
+      "a": "A and B",
+      "no": {
+       "A, B and D": "ignores-a-sign",
+       "only B": "leaves-a-page-out"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A recipes.example, 2026: pumpkin soup with coconut\nB recipes.example, 2021, PDF: pumpkin soup without cream\nC garden.example, 2023: when to pick a pumpkin\nD kitchen.example, 2016: soup from a pumpkin and coconut milk\nSearch: pumpkin after:2022",
+      "a": "A and C",
+      "no": {
+       "only C": "leaves-a-page-out",
+       "only A": "leaves-a-page-out"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A recipes.example, 2026: pumpkin soup with coconut\nB recipes.example, 2021, PDF: pumpkin soup without cream\nC garden.example, 2023: when to pick a pumpkin\nD kitchen.example, 2016: soup from a pumpkin and coconut milk\nSearch: pumpkin site:recipes.example -cream",
+      "a": "only A",
+      "no": {
+       "only B": "ignores-a-sign",
+       "A and B": "ignores-a-sign"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A museum.example, 2024: the old mill bridge\nB town.example, 2026, PDF: bridge near the old mill\nC museum.example, 2015, PDF: mill bridge plan of 1911\nD hotel.example, 2025: sleep in the old mill\nSearch: \"mill bridge\"",
+      "a": "A and C",
+      "no": {
+       "A, B and C": "ignores-a-sign",
+       "only C": "leaves-a-page-out"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A museum.example, 2024: the old mill bridge\nB town.example, 2026, PDF: bridge near the old mill\nC museum.example, 2015, PDF: mill bridge plan of 1911\nD hotel.example, 2025: sleep in the old mill\nSearch: mill -bridge",
+      "a": "only D",
+      "no": {
+       "A and D": "ignores-a-sign",
+       "B and D": "ignores-a-sign"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A museum.example, 2024: the old mill bridge\nB town.example, 2026, PDF: bridge near the old mill\nC museum.example, 2015, PDF: mill bridge plan of 1911\nD hotel.example, 2025: sleep in the old mill\nSearch: \"old mill\" before:2026",
+      "a": "A and D",
+      "no": {
+       "only D": "leaves-a-page-out",
+       "only A": "leaves-a-page-out"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A museum.example, 2024: the old mill bridge\nB town.example, 2026, PDF: bridge near the old mill\nC museum.example, 2015, PDF: mill bridge plan of 1911\nD hotel.example, 2025: sleep in the old mill\nSearch: bridge site:museum.example filetype:pdf",
+      "a": "only C",
+      "no": {
+       "B and C": "ignores-a-sign",
+       "A and C": "ignores-a-sign"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A music.example, 2022: paper moon song and notes\nB craft.example, 2026: a moon of paper\nC music.example, 2017, PDF: notes for the song\nD craft.example, 2014, PDF: paper moon to cut out\nSearch: \"paper moon\"",
+      "a": "A and D",
+      "no": {
+       "A, B and D": "ignores-a-sign",
+       "only D": "leaves-a-page-out"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A music.example, 2022: paper moon song and notes\nB craft.example, 2026: a moon of paper\nC music.example, 2017, PDF: notes for the song\nD craft.example, 2014, PDF: paper moon to cut out\nSearch: moon -song",
+      "a": "B and D",
+      "no": {
+       "only A": "ignores-a-sign",
+       "only D": "leaves-a-page-out"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A music.example, 2022: paper moon song and notes\nB craft.example, 2026: a moon of paper\nC music.example, 2017, PDF: notes for the song\nD craft.example, 2014, PDF: paper moon to cut out\nSearch: site:music.example -moon",
+      "a": "only C",
+      "no": {
+       "only A": "ignores-a-sign",
+       "A and C": "ignores-a-sign"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A music.example, 2022: paper moon song and notes\nB craft.example, 2026: a moon of paper\nC music.example, 2017, PDF: notes for the song\nD craft.example, 2014, PDF: paper moon to cut out\nSearch: paper before:2020",
+      "a": "only D",
+      "no": {
+       "C and D": "forgets-a-word",
+       "A and D": "ignores-a-sign"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A bees.example, 2025, PDF: the bee dance explained\nB dance.example, 2023: dance like a bee\nC bees.example, 2016: the bee in winter\nD school.example, 2026: bee dance film for class\nSearch: \"bee dance\"",
+      "a": "A and D",
+      "no": {
+       "A, B and D": "ignores-a-sign",
+       "only D": "leaves-a-page-out"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A bees.example, 2025, PDF: the bee dance explained\nB dance.example, 2023: dance like a bee\nC bees.example, 2016: the bee in winter\nD school.example, 2026: bee dance film for class\nSearch: bee -site:bees.example",
+      "a": "B and D",
+      "no": {
+       "only D": "leaves-a-page-out",
+       "only B": "leaves-a-page-out"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A bees.example, 2025, PDF: the bee dance explained\nB dance.example, 2023: dance like a bee\nC bees.example, 2016: the bee in winter\nD school.example, 2026: bee dance film for class\nSearch: bee after:2024",
+      "a": "A and D",
+      "no": {
+       "only D": "leaves-a-page-out",
+       "A, B and D": "ignores-a-sign"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A bees.example, 2025, PDF: the bee dance explained\nB dance.example, 2023: dance like a bee\nC bees.example, 2016: the bee in winter\nD school.example, 2026: bee dance film for class\nSearch: dance -film",
+      "a": "A and B",
+      "no": {
+       "only D": "ignores-a-sign",
+       "only B": "leaves-a-page-out"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A sky.example, 2026: mercury the smallest planet\nB lab.example, 2020, PDF: mercury in an old thermometer\nC sky.example, 2018, PDF: planet tables\nD myth.example, 2024: mercury messenger of the gods\nSearch: mercury -planet",
+      "a": "B and D",
+      "no": {
+       "A, B and D": "ignores-a-sign",
+       "only A": "ignores-a-sign"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A sky.example, 2026: mercury the smallest planet\nB lab.example, 2020, PDF: mercury in an old thermometer\nC sky.example, 2018, PDF: planet tables\nD myth.example, 2024: mercury messenger of the gods\nSearch: mercury -planet -gods",
+      "a": "only B",
+      "no": {
+       "only A": "ignores-a-sign",
+       "only D": "ignores-a-sign"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A sky.example, 2026: mercury the smallest planet\nB lab.example, 2020, PDF: mercury in an old thermometer\nC sky.example, 2018, PDF: planet tables\nD myth.example, 2024: mercury messenger of the gods\nSearch: planet site:sky.example",
+      "a": "A and C",
+      "no": {
+       "only C": "leaves-a-page-out",
+       "only A": "leaves-a-page-out"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A sky.example, 2026: mercury the smallest planet\nB lab.example, 2020, PDF: mercury in an old thermometer\nC sky.example, 2018, PDF: planet tables\nD myth.example, 2024: mercury messenger of the gods\nSearch: mercury after:2022",
+      "a": "A and D",
+      "no": {
+       "A, B and D": "ignores-a-sign",
+       "only D": "leaves-a-page-out"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A chess.example, 2023, PDF: queen gambit for beginners\nB film.example, 2021: the queen and her gambit\nC chess.example, 2026: openings for beginners\nD bees.example, 2019: the queen in the hive\nSearch: queen -site:chess.example",
+      "a": "B and D",
+      "no": {
+       "only A": "ignores-a-sign",
+       "only D": "leaves-a-page-out"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A chess.example, 2023, PDF: queen gambit for beginners\nB film.example, 2021: the queen and her gambit\nC chess.example, 2026: openings for beginners\nD bees.example, 2019: the queen in the hive\nSearch: beginners filetype:pdf",
+      "a": "only A",
+      "no": {
+       "A and C": "ignores-a-sign",
+       "A and B": "forgets-a-word"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "A chess.example, 2023, PDF: queen gambit for beginners\nB film.example, 2021: the queen and her gambit\nC chess.example, 2026: openings for beginners\nD bees.example, 2019: the queen in the hive\nSearch: \"queen gambit\"",
+      "a": "only A",
+      "no": {
+       "A and B": "ignores-a-sign",
+       "A and C": "ignores-a-sign"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "A chess.example, 2023, PDF: queen gambit for beginners\nB film.example, 2021: the queen and her gambit\nC chess.example, 2026: openings for beginners\nD bees.example, 2019: the queen in the hive\nSearch: queen before:2022",
+      "a": "B and D",
+      "no": {
+       "A, B and D": "ignores-a-sign",
+       "only D": "leaves-a-page-out"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "A trains.example, 2026, PDF: night train to the sea\nB trains.example, 2018: train by night and by day\nC film.example, 2024: the night train mystery\nD sea.example, 2025: the sea at night\nSearch: \"night train\"",
+      "a": "A and C",
+      "no": {
+       "only C": "leaves-a-page-out",
+       "only A": "leaves-a-page-out"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "A trains.example, 2026, PDF: night train to the sea\nB trains.example, 2018: train by night and by day\nC film.example, 2024: the night train mystery\nD sea.example, 2025: the sea at night\nSearch: night -train",
+      "a": "only D",
+      "no": {
+       "A and D": "ignores-a-sign",
+       "B and D": "ignores-a-sign"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "A trains.example, 2026, PDF: night train to the sea\nB trains.example, 2018: train by night and by day\nC film.example, 2024: the night train mystery\nD sea.example, 2025: the sea at night\nSearch: train site:trains.example",
+      "a": "A and B",
+      "no": {
+       "A, B and C": "ignores-a-sign",
+       "only B": "leaves-a-page-out"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "A trains.example, 2026, PDF: night train to the sea\nB trains.example, 2018: train by night and by day\nC film.example, 2024: the night train mystery\nD sea.example, 2025: the sea at night\nSearch: night train after:2024 -film",
+      "a": "only A",
+      "no": {
+       "A and D": "forgets-a-word",
+       "A and B": "ignores-a-sign"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-is-the-slip",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "slip",
+    "silent": true,
+    "groups": {
+     "ok": "it does what was wished",
+     "sp": "a space is in the wrong place",
+     "wr": "a sign does the wrong job",
+     "st": "it is too strict: good pages get lost"
+    },
+    "items": [
+     {
+      "t": "Only pages from the zoo’s site about owls.\nowl site:zoo.example",
+      "g": "ok",
+      "e": {
+       "sp": "suspects-a-good-search",
+       "wr": "suspects-a-good-search",
+       "st": "suspects-a-good-search"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The exact line of a poem.\n\"the moon forgot its hat\"",
+      "g": "ok",
+      "e": {
+       "sp": "suspects-a-good-search",
+       "wr": "suspects-a-good-search",
+       "st": "suspects-a-good-search"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Jaguars, the animals, without cars.\njaguar -car",
+      "g": "ok",
+      "e": {
+       "sp": "suspects-a-good-search",
+       "wr": "suspects-a-good-search",
+       "st": "suspects-a-good-search"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A leaflet about bees as a PDF file.\nbee leaflet filetype:pdf",
+      "g": "ok",
+      "e": {
+       "sp": "suspects-a-good-search",
+       "wr": "suspects-a-good-search",
+       "st": "suspects-a-good-search"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Pages on the new bridge, 2025 or later.\nmoss bridge after:2024",
+      "g": "ok",
+      "e": {
+       "sp": "suspects-a-good-search",
+       "wr": "suspects-a-good-search",
+       "st": "suspects-a-good-search"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Owls, but nothing from the toy shop’s site.\nowl -site:toys.example",
+      "g": "ok",
+      "e": {
+       "sp": "suspects-a-good-search",
+       "wr": "suspects-a-good-search",
+       "st": "suspects-a-good-search"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "What the paper wrote on the flood before 2010.\nflood site:milltown-news.example before:2010",
+      "g": "ok",
+      "e": {
+       "sp": "suspects-a-good-search",
+       "wr": "suspects-a-good-search",
+       "st": "suspects-a-good-search"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The band Paper Moon, not things made of paper.\n\"paper moon\" band",
+      "g": "ok",
+      "e": {
+       "sp": "suspects-a-good-search",
+       "wr": "suspects-a-good-search",
+       "st": "suspects-a-good-search"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Only pages from the zoo’s site about owls.\nowl site: zoo.example",
+      "g": "sp",
+      "e": {
+       "ok": "misses-the-gap",
+       "wr": "misses-the-gap",
+       "st": "misses-the-gap"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Jaguars, the animals, without cars.\njaguar - car",
+      "g": "sp",
+      "e": {
+       "ok": "misses-the-gap",
+       "wr": "misses-the-gap",
+       "st": "misses-the-gap"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A leaflet about bees as a PDF file.\nbee leaflet filetype: pdf",
+      "g": "sp",
+      "e": {
+       "ok": "misses-the-gap",
+       "wr": "misses-the-gap",
+       "st": "misses-the-gap"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Pages on the new bridge, 2025 or later.\nmoss bridge after: 2024",
+      "g": "sp",
+      "e": {
+       "ok": "misses-the-gap",
+       "wr": "misses-the-gap",
+       "st": "misses-the-gap"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Soup without coconut.\npumpkin soup - coconut",
+      "g": "sp",
+      "e": {
+       "ok": "misses-the-gap",
+       "wr": "misses-the-gap",
+       "st": "misses-the-gap"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The town’s own pages on trash.\ntrash days site: milltown.example",
+      "g": "sp",
+      "e": {
+       "ok": "misses-the-gap",
+       "wr": "misses-the-gap",
+       "st": "misses-the-gap"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Films on knots, before 2020.\nknots film before: 2020",
+      "g": "sp",
+      "e": {
+       "ok": "misses-the-gap",
+       "wr": "misses-the-gap",
+       "st": "misses-the-gap"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Mercury, not the planet.\nmercury - planet",
+      "g": "sp",
+      "e": {
+       "ok": "misses-the-gap",
+       "wr": "misses-the-gap",
+       "st": "misses-the-gap"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Only pages from the zoo’s site about owls.\nowl filetype:zoo.example",
+      "g": "wr",
+      "e": {
+       "ok": "mixes-up-the-signs",
+       "sp": "mixes-up-the-signs",
+       "st": "mixes-up-the-signs"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A leaflet about bees as a PDF file.\nbee leaflet site:pdf",
+      "g": "wr",
+      "e": {
+       "ok": "mixes-up-the-signs",
+       "sp": "mixes-up-the-signs",
+       "st": "mixes-up-the-signs"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Jaguars, the animals, without cars.\njaguar \"car\"",
+      "g": "wr",
+      "e": {
+       "ok": "mixes-up-the-signs",
+       "sp": "mixes-up-the-signs",
+       "st": "mixes-up-the-signs"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "The exact title The Last Lamp.\nthe -last -lamp",
+      "g": "wr",
+      "e": {
+       "ok": "mixes-up-the-signs",
+       "sp": "mixes-up-the-signs",
+       "st": "mixes-up-the-signs"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Pages on the new bridge, 2025 or later.\nmoss bridge before:2025",
+      "g": "wr",
+      "e": {
+       "ok": "mixes-up-the-signs",
+       "sp": "mixes-up-the-signs",
+       "st": "mixes-up-the-signs"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Everything except the toy shop’s site.\nowl site:toys.example",
+      "g": "wr",
+      "e": {
+       "ok": "mixes-up-the-signs",
+       "sp": "mixes-up-the-signs",
+       "st": "mixes-up-the-signs"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "What the paper wrote on the flood before 2010.\nflood site:milltown-news.example after:2010",
+      "g": "wr",
+      "e": {
+       "ok": "mixes-up-the-signs",
+       "sp": "mixes-up-the-signs",
+       "st": "mixes-up-the-signs"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Soup that has coconut in it.\npumpkin soup -coconut",
+      "g": "wr",
+      "e": {
+       "ok": "mixes-up-the-signs",
+       "sp": "mixes-up-the-signs",
+       "st": "mixes-up-the-signs"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "How do owls turn their heads?\n\"how do owls turn their heads so far around\"",
+      "g": "st",
+      "e": {
+       "ok": "does-not-see-the-loss",
+       "sp": "does-not-see-the-loss",
+       "wr": "does-not-see-the-loss"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Any good page on mending a tire.\nmend bicycle tire site:my-cousins-blog.example",
+      "g": "st",
+      "e": {
+       "ok": "does-not-see-the-loss",
+       "sp": "does-not-see-the-loss",
+       "wr": "does-not-see-the-loss"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Recipes for pumpkin soup.\npumpkin soup -water -salt -onion",
+      "g": "st",
+      "e": {
+       "ok": "does-not-see-the-loss",
+       "sp": "does-not-see-the-loss",
+       "wr": "does-not-see-the-loss"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "What people know about the bee dance.\nbee dance filetype:pdf after:2025",
+      "g": "st",
+      "e": {
+       "ok": "does-not-see-the-loss",
+       "sp": "does-not-see-the-loss",
+       "wr": "does-not-see-the-loss"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A map of the lake path.\n\"map\" \"lake\" \"path\" \"free\" \"good\"",
+      "g": "st",
+      "e": {
+       "ok": "does-not-see-the-loss",
+       "sp": "does-not-see-the-loss",
+       "wr": "does-not-see-the-loss"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Why is the sky blue?\n\"why\" \"is\" \"the\" \"sky\" \"blue\" site:zoo.example",
+      "g": "st",
+      "e": {
+       "ok": "does-not-see-the-loss",
+       "sp": "does-not-see-the-loss",
+       "wr": "does-not-see-the-loss"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "All that the museum has on ships.\nship site:museum.example/tickets",
+      "g": "st",
+      "e": {
+       "ok": "does-not-see-the-loss",
+       "sp": "does-not-see-the-loss",
+       "wr": "does-not-see-the-loss"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Jaguars, the animals.\njaguar -car -fast",
+      "g": "st",
+      "e": {
+       "ok": "does-not-see-the-loss",
+       "sp": "does-not-see-the-loss",
+       "wr": "does-not-see-the-loss"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "from-wish-to-search",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "what the town museum itself has on the flood of 1908, but not its shop pages",
+      "g": "flood 1908 site:town-museum.example -shop"
+     },
+     {
+      "w": "the exact error text “paper tray not found”, on pages newer than 2023",
+      "g": "\"paper tray not found\" after:2023"
+     },
+     {
+      "w": "a work sheet on volcanoes as a PDF, not from the site volcano-toys.example",
+      "g": "volcano work sheet filetype:pdf -site:volcano-toys.example"
+     },
+     {
+      "w": "the animal seal, not the ring of rubber and not the singer",
+      "g": "seal animal -rubber -singer"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the wish: {w}",
+   "ask": "write it as a search, on paper, letter by letter | mark each sign and say: this keeps ..., this throws out ... | invent three titles: one that should come, one that should not, and a good one that gets lost by mistake; does your search do what you want with each? | compare: {g}; yours may be different and just as good | make the wish one step harder and add one sign | with a partner: they write a wish, you write the search, they play the engine and take every sign at its word",
+   "watch": [
+    {
+     "see": "a space after the colon or the minus",
+     "means": "the commonest slip",
+     "next": "write sign and word without lifting the pencil"
+    },
+    {
+     "see": "five signs in one search",
+     "means": "each may throw out something good",
+     "next": "which one could go without harm?"
+    },
+    {
+     "see": "the lost good page cannot be found",
+     "means": "every sign loses something",
+     "next": "take the minus: which good page might mention that word once?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-sign-at-a-time",
+   "can": "log",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "what people in your area call the bread roll, and other names for it",
+      "s": "bread roll names"
+     },
+     {
+      "t": "how a sundial works, as a drawing that you may print",
+      "s": "sundial how it works"
+     },
+     {
+      "t": "what a certain museum, chosen by you, says about its oldest object",
+      "s": "oldest object museum"
+     },
+     {
+      "t": "the first machine that washed clothes",
+      "s": "first washing machine"
+     }
+    ]
+   },
+   "materials": "paper and a pencil; a device with a search engine, or paper only",
+   "setup": "you look for: {t} | the first try is plain words: {s}",
+   "ask": "draw a table with four columns: search, what came, what was wrong, next change | fill in the first line; online if you have a device, or from your imagination | change one thing only: add a word, or one sign | do it three times | go back one step: did the last sign throw out something good? | look under Tools for the choice of time and try it once | write the search that you would give to a friend, and one sentence on why",
+   "watch": [
+    {
+     "see": "changes three things at once",
+     "means": "then nobody knows which one helped",
+     "next": "one line, one change"
+    },
+    {
+     "see": "nothing is found",
+     "means": "one of the signs is too strict",
+     "next": "take the last one away"
+    },
+    {
+     "see": "the engine gives something in spite of the minus",
+     "means": "engines differ, and they change",
+     "next": "read the help page of this engine, or choose another word"
+    }
+   ],
+   "safety": "look for things, not for people; leave out your own name, school and address"
+  }
+ ],
+ "left_out": {
+  "which sign has which meaning, first steps": "effective-web-searching",
+  "words or sign?": "basic-web-searching",
+  "OR, the star, and searches by number": "not on the help page that was opened, so not taught",
+  "the small engine in which-pages-pass": "made up and strict; a real one ranks and guesses; all answers worked out by script",
+  "find the error": "the game where-is-the-slip"
+ },
+ "sources": [
+  "https://support.google.com/websearch/answer/2466433",
+  "https://support.google.com/websearch/answer/35890",
+  "https://support.google.com/websearch/answer/142143",
+  "https://blog.google/products/search/how-were-improving-search-results-when-you-use-quotes/",
+  "https://developers.google.com/search/docs/monitor-debug/search-operators/all-search-site",
+  "https://support.google.com/websearch/answer/2466433 (opened December 25, 2026: quotes, site:, minus, filetype:, before:, after:, no space after the sign)"
+ ],
+ "lines": {
+  "pass.i1": "a small search engine takes each sign and each word at its word. which pages does it show?",
+  "pass.i1.why": "The quotation marks want “snowy owl” side by side, in this order. That leaves A and D.",
+  "pass.i2": "a small search engine takes each sign and each word at its word. which pages does it show?",
+  "pass.i2.why": "The minus throws out every page with “wool”. And “snowy” must be there. That leaves A, B and C.",
+  "pass.i3": "a small search engine takes each sign and each word at its word. which pages does it show?",
+  "pass.i3.why": "Only pages on zoo.example count. And “owl” must be there. That leaves A.",
+  "pass.i4": "a small search engine takes each sign and each word at its word. which pages does it show?",
+  "pass.i4.why": "Only PDF files count. And “snowy” must be there. That leaves B and C.",
+  "pass.i5": "a small search engine takes each sign and each word at its word. which pages does it show?",
+  "pass.i5.why": "The minus throws out every page with “speed”. And “jaguar” must be there. That leaves B.",
+  "pass.i6": "a small search engine takes each sign and each word at its word. which pages does it show?",
+  "pass.i6.why": "The quotation marks want “top speed” side by side, in this order. That leaves A.",
+  "pass.i7": "a small search engine takes each sign and each word at its word. which pages does it show?",
+  "pass.i7.why": "Only PDF files count. And “speed” must be there. That leaves C and D.",
+  "pass.i8": "a small search engine takes each sign and each word at its word. which pages does it show?",
+  "pass.i8.why": "Only pages on zoo.example count. Only what is newer than 2020 counts. That leaves B.",
+  "pass.i9": "a small search engine takes each sign and each word at its word. which pages does it show?",
+  "pass.i9.why": "The minus throws out every page with “coconut”. And “pumpkin” and “soup” must be there. That leaves B.",
+  "pass.i10": "a small search engine takes each sign and each word at its word. which pages does it show?",
+  "pass.i10.why": "The quotation marks want “pumpkin soup” side by side, in this order. That leaves A and B.",
+  "pass.i11": "a small search engine takes each sign and each word at its word. which pages does it show?",
+  "pass.i11.why": "Only what is newer than 2022 counts. And “pumpkin” must be there. That leaves A and C.",
+  "pass.i12": "a small search engine takes each sign and each word at its word. which pages does it show?",
+  "pass.i12.why": "Only pages on recipes.example count. The minus throws out every page with “cream”. And “pumpkin” must be there. That leaves A.",
+  "pass.i13": "a small search engine takes each sign and each word at its word. which pages does it show?",
+  "pass.i13.why": "The quotation marks want “mill bridge” side by side, in this order. That leaves A and C.",
+  "pass.i14": "a small search engine takes each sign and each word at its word. which pages does it show?",
+  "pass.i14.why": "The minus throws out every page with “bridge”. And “mill” must be there. That leaves D.",
+  "pass.i15": "a small search engine takes each sign and each word at its word. which pages does it show?",
+  "pass.i15.why": "The quotation marks want “old mill” side by side, in this order. Only what is older than 2026 counts. That leaves A and D.",
+  "pass.i16": "a small search engine takes each sign and each word at its word. which pages does it show?",
+  "pass.i16.why": "Only pages on museum.example count. Only PDF files count. And “bridge” must be there. That leaves C.",
+  "pass.i17": "a small search engine takes each sign and each word at its word. which pages does it show?",
+  "pass.i17.why": "The quotation marks want “paper moon” side by side, in this order. That leaves A and D.",
+  "pass.i18": "a small search engine takes each sign and each word at its word. which pages does it show?",
+  "pass.i18.why": "The minus throws out every page with “song”. And “moon” must be there. That leaves B and D.",
+  "pass.i19": "a small search engine takes each sign and each word at its word. which pages does it show?",
+  "pass.i19.why": "Only pages on music.example count. The minus throws out every page with “moon”. That leaves C.",
+  "pass.i20": "a small search engine takes each sign and each word at its word. which pages does it show?",
+  "pass.i20.why": "Only what is older than 2020 counts. And “paper” must be there. That leaves D.",
+  "pass.i21": "a small search engine takes each sign and each word at its word. which pages does it show?",
+  "pass.i21.why": "The quotation marks want “bee dance” side by side, in this order. That leaves A and D.",
+  "pass.i22": "a small search engine takes each sign and each word at its word. which pages does it show?",
+  "pass.i22.why": "Pages on bees.example are thrown out. And “bee” must be there. That leaves B and D.",
+  "pass.i23": "a small search engine takes each sign and each word at its word. which pages does it show?",
+  "pass.i23.why": "Only what is newer than 2024 counts. And “bee” must be there. That leaves A and D.",
+  "pass.i24": "a small search engine takes each sign and each word at its word. which pages does it show?",
+  "pass.i24.why": "The minus throws out every page with “film”. And “dance” must be there. That leaves A and B.",
+  "pass.i25": "a small search engine takes each sign and each word at its word. which pages does it show?",
+  "pass.i25.why": "The minus throws out every page with “planet”. And “mercury” must be there. That leaves B and D.",
+  "pass.i26": "a small search engine takes each sign and each word at its word. which pages does it show?",
+  "pass.i26.why": "The minus throws out every page with “planet”. The minus throws out every page with “gods”. And “mercury” must be there. That leaves B.",
+  "pass.i27": "a small search engine takes each sign and each word at its word. which pages does it show?",
+  "pass.i27.why": "Only pages on sky.example count. And “planet” must be there. That leaves A and C.",
+  "pass.i28": "a small search engine takes each sign and each word at its word. which pages does it show?",
+  "pass.i28.why": "Only what is newer than 2022 counts. And “mercury” must be there. That leaves A and D.",
+  "pass.i29": "a small search engine takes each sign and each word at its word. which pages does it show?",
+  "pass.i29.why": "Pages on chess.example are thrown out. And “queen” must be there. That leaves B and D.",
+  "pass.i30": "a small search engine takes each sign and each word at its word. which pages does it show?",
+  "pass.i30.why": "Only PDF files count. And “beginners” must be there. That leaves A.",
+  "pass.i31": "a small search engine takes each sign and each word at its word. which pages does it show?",
+  "pass.i31.why": "The quotation marks want “queen gambit” side by side, in this order. That leaves A.",
+  "pass.i32": "a small search engine takes each sign and each word at its word. which pages does it show?",
+  "pass.i32.why": "Only what is older than 2022 counts. And “queen” must be there. That leaves B and D.",
+  "pass.i33": "a small search engine takes each sign and each word at its word. which pages does it show?",
+  "pass.i33.why": "The quotation marks want “night train” side by side, in this order. That leaves A and C.",
+  "pass.i34": "a small search engine takes each sign and each word at its word. which pages does it show?",
+  "pass.i34.why": "The minus throws out every page with “train”. And “night” must be there. That leaves D.",
+  "pass.i35": "a small search engine takes each sign and each word at its word. which pages does it show?",
+  "pass.i35.why": "Only pages on trains.example count. And “train” must be there. That leaves A and B.",
+  "pass.i36": "a small search engine takes each sign and each word at its word. which pages does it show?",
+  "pass.i36.why": "Only what is newer than 2024 counts. The minus throws out every page with “film”. And “night” and “train” must be there. That leaves A.",
+  "slip": "a wish, and under it the search. what do you say?",
+  "slip.ok": "words and signs fit the wish",
+  "slip.sp": "the sign must touch what follows",
+  "slip.wr": "the sign keeps or throws out the wrong thing",
+  "slip.st": "the signs are used rightly, but they shut out good pages",
+  "slip.r1": "The word, the sign and the address stand as they should.",
+  "slip.r2": "The quotation marks keep the six words together.",
+  "slip.r3": "The minus stands right before the word that must go.",
+  "slip.r4": "It asks for the kind of file, and pdf is one.",
+  "slip.r5": "After 2024 begins with 2025.",
+  "slip.r6": "Minus and site: work together.",
+  "slip.r7": "Two signs, each with its own job.",
+  "slip.r8": "The name stays whole, and “band” tells it apart.",
+  "slip.r9": "A space has slipped in after the colon.",
+  "slip.r10": "The minus must touch the word.",
+  "slip.r11": "After the colon there may be no gap.",
+  "slip.r12": "The year must follow the colon at once.",
+  "slip.r13": "With a gap the minus no longer belongs to “coconut”.",
+  "slip.r14": "Close the gap before the address.",
+  "slip.r15": "The colon and the year belong together.",
+  "slip.r16": "A single minus with gaps on both sides is no sign for the engine.",
+  "slip.r17": "filetype: is for kinds of files. For an address one takes site:.",
+  "slip.r18": "site: wants an address. The kind of file goes with filetype:.",
+  "slip.r19": "The marks ask for “car”. It should go, so it needs a minus.",
+  "slip.r20": "The minus throws out just the words you need.",
+  "slip.r21": "before: looks the wrong way.",
+  "slip.r22": "Without the minus you get only the toy shop.",
+  "slip.r23": "It finds only what came later.",
+  "slip.r24": "The one thing you want is thrown out.",
+  "slip.r25": "Hardly any page has just these nine words in a row.",
+  "slip.r26": "You wanted any good page and allow only one site.",
+  "slip.r27": "Nearly every soup page has one of these words, so nearly all go.",
+  "slip.r28": "Good pages from before, or in another form, are lost.",
+  "slip.r29": "Each marked word must be there. “Good” and “free” help nobody.",
+  "slip.r30": "A zoo’s site is no place for this question.",
+  "slip.r31": "That looks only at the pages about tickets.",
+  "slip.r32": "Pages on the animal often say that it is fast. They go as well."
+ }
+}

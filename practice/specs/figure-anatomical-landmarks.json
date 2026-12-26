@@ -1,0 +1,882 @@
+{
+ "topic": "figure-anatomical-landmarks",
+ "learner": "self",
+ "understand": {
+  "what": "a landmark is a spot where bone lies close under the skin: elbow tip, kneecap, ankle bumps, collarbone, tip of the shoulder, bump at the base of the neck, top edge of the hip bone, wrist bump, chin, heel",
+  "why": "soft parts change with the pose, with clothes and from person to person; bone keeps its form, so its spots are better anchors",
+  "move": "a landmark keeps its place on its bone, but the bone moves: a raised arm lifts the tip of the shoulder",
+  "pairs": "join two equal landmarks, left and right: the line shows the tilt; compare the lines of shoulders, hips and knees",
+  "dots": "a pose can be stored as a short list of dots; join them and the pose is back",
+  "touch": "landmarks may be bumps or, on a soft or strong body, dimples; you look for them on yourself, never on others"
+ },
+ "can": {
+  "anchor": {
+   "claim": "recognize",
+   "does": "tells bone under the skin from soft parts and clothes"
+  },
+  "tilt": {
+   "claim": "explain",
+   "does": "reads tilt, twist and faults from the heights of landmarks"
+  },
+  "dots": {
+   "claim": "produce",
+   "does": "rebuilds a pose from a list of dots"
+  },
+  "self": {
+   "claim": "transfer",
+   "does": "finds landmarks on the own arm or on a picture and uses them"
+  }
+ },
+ "errors": {
+  "takes-a-soft-part": {
+   "looks": "calls a soft part a landmark",
+   "suggests": "may choose what is easy to see",
+   "next": "ask: does it change when a muscle tightens?"
+  },
+  "takes-the-clothes": {
+   "looks": "measures from cloth or things",
+   "suggests": "clothes slide and hang",
+   "next": "ask what lies under it"
+  },
+  "thinks-landmarks-stand-still": {
+   "looks": "expects that nothing moves",
+   "suggests": "the bone keeps its form, not its place",
+   "next": "raise your own arm and feel the shoulder tip"
+  },
+  "mixes-the-direction": {
+   "looks": "reads the tilt or the turn the wrong way round",
+   "suggests": "may not have compared the two numbers",
+   "next": "write left and right beside the numbers first"
+  },
+  "miscounts-the-dots": {
+   "looks": "the number does not fit",
+   "suggests": "may have added where it should be subtracted",
+   "next": "say what is being compared"
+  },
+  "guesses-the-feeling": {
+   "looks": "tells a mood or a story and not the pose",
+   "suggests": "the dots do not show that",
+   "next": "say only what the numbers say"
+  },
+  "takes-bone-for-soft": {
+   "looks": "may be calling a hard spot soft because it moves with the limb",
+   "suggests": "You may be calling a hard spot soft because it moves with the limb",
+   "next": "Ask: does the spot itself stay hard while it moves?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "bone-soft-or-cloth",
+   "can": "anchor",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "anchor",
+    "groups": {
+     "b": "bone close under the skin",
+     "s": "a soft part that changes its form",
+     "c": "clothes or a thing, not the body"
+    },
+    "items": [
+     {
+      "t": "The point you lean on when you prop your head on a table.",
+      "g": "b",
+      "e": {
+       "s": "takes-bone-for-soft",
+       "c": "takes-the-clothes"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The hard disk at the front of a bent leg.",
+      "g": "b",
+      "e": {
+       "s": "takes-bone-for-soft",
+       "c": "takes-the-clothes"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The two knobs beside the foot, one inside, one outside.",
+      "g": "b",
+      "e": {
+       "s": "takes-bone-for-soft",
+       "c": "takes-the-clothes"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The bar from the pit of the neck to the shoulder.",
+      "g": "b",
+      "e": {
+       "s": "takes-bone-for-soft",
+       "c": "takes-the-clothes"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The hard end of the shoulder, where a strap would slip off.",
+      "g": "b",
+      "e": {
+       "s": "takes-bone-for-soft",
+       "c": "takes-the-clothes"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The small knob on the little-finger side of the wrist.",
+      "g": "b",
+      "e": {
+       "s": "takes-bone-for-soft",
+       "c": "takes-the-clothes"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The bump at the bottom of the neck, felt when the head bends forward.",
+      "g": "b",
+      "e": {
+       "s": "takes-bone-for-soft",
+       "c": "takes-the-clothes"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The ridge at the side where hands on hips come to rest.",
+      "g": "b",
+      "e": {
+       "s": "takes-bone-for-soft",
+       "c": "takes-the-clothes"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The front edge of the lower leg, which hurts when you bump it.",
+      "g": "b",
+      "e": {
+       "s": "takes-bone-for-soft",
+       "c": "takes-the-clothes"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The row of small knobs down the middle of a bent back.",
+      "g": "b",
+      "e": {
+       "s": "takes-bone-for-soft",
+       "c": "takes-the-clothes"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The knuckles of a fist.",
+      "g": "b",
+      "e": {
+       "s": "takes-bone-for-soft",
+       "c": "takes-the-clothes"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The rounding of the calf, highest when someone stands on tiptoe.",
+      "g": "s",
+      "e": {
+       "b": "takes-a-soft-part",
+       "c": "takes-the-clothes"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The front of the upper arm in a person who lifts a box.",
+      "g": "s",
+      "e": {
+       "b": "takes-a-soft-part",
+       "c": "takes-the-clothes"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The outline of the belly after a deep breath.",
+      "g": "s",
+      "e": {
+       "b": "takes-a-soft-part",
+       "c": "takes-the-clothes"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The puff of a cheek when someone blows up a mattress.",
+      "g": "s",
+      "e": {
+       "b": "takes-a-soft-part",
+       "c": "takes-the-clothes"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The fold at the waist when a person bends to one side.",
+      "g": "s",
+      "e": {
+       "b": "takes-a-soft-part",
+       "c": "takes-the-clothes"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The back of the thigh, pressed flat on a chair.",
+      "g": "s",
+      "e": {
+       "b": "takes-a-soft-part",
+       "c": "takes-the-clothes"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The pad below the thumb when the hand grips a rope.",
+      "g": "s",
+      "e": {
+       "b": "takes-a-soft-part",
+       "c": "takes-the-clothes"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The lower lip while somebody whistles.",
+      "g": "s",
+      "e": {
+       "b": "takes-a-soft-part",
+       "c": "takes-the-clothes"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The rounding between neck and shoulder in someone who shrugs.",
+      "g": "s",
+      "e": {
+       "b": "takes-a-soft-part",
+       "c": "takes-the-clothes"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The flesh of the forearm while a fist opens and closes.",
+      "g": "s",
+      "e": {
+       "b": "takes-a-soft-part",
+       "c": "takes-the-clothes"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The lower edge of a winter coat, just above the ankles.",
+      "g": "c",
+      "e": {
+       "b": "takes-the-clothes",
+       "s": "takes-the-clothes"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A belt buckle that has slid to one side.",
+      "g": "c",
+      "e": {
+       "b": "takes-the-clothes",
+       "s": "takes-the-clothes"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The knee patch on a pair of loose trousers.",
+      "g": "c",
+      "e": {
+       "b": "takes-the-clothes",
+       "s": "takes-the-clothes"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The place where the strap of a backpack lies.",
+      "g": "c",
+      "e": {
+       "b": "takes-the-clothes",
+       "s": "takes-the-clothes"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The highest point of a person who wears a pointed hood.",
+      "g": "c",
+      "e": {
+       "b": "takes-the-clothes",
+       "s": "takes-the-clothes"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The line across the shin where a sock ends.",
+      "g": "c",
+      "e": {
+       "b": "takes-the-clothes",
+       "s": "takes-the-clothes"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The end of a rolled-up sleeve, near the crook of the arm.",
+      "g": "c",
+      "e": {
+       "b": "takes-the-clothes",
+       "s": "takes-the-clothes"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The very bottom of a figure in thick boots.",
+      "g": "c",
+      "e": {
+       "b": "takes-the-clothes",
+       "s": "takes-the-clothes"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The knot of a scarf, right under the chin.",
+      "g": "c",
+      "e": {
+       "b": "takes-the-clothes",
+       "s": "takes-the-clothes"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "The firm handle of a cane, held beside the hip.",
+      "g": "c",
+      "e": {
+       "b": "takes-the-clothes",
+       "s": "takes-the-clothes"
+      },
+      "w": "w31"
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-the-dots",
+   "can": "tilt",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tilt",
+    "items": [
+     {
+      "id": "i1",
+      "show": "You lift one arm straight up.",
+      "a": "It goes up a little too.",
+      "no": {
+       "It stays, since bone cannot move.": "thinks-landmarks-stand-still",
+       "It goes down to the ribs.": "mixes-the-direction"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Somebody bends the knee.",
+      "a": "the length",
+      "no": {
+       "the direction": "thinks-landmarks-stand-still",
+       "the height above the floor": "thinks-landmarks-stand-still"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The pose is one you have never drawn: a twisted jump.",
+      "a": "dots for shoulders and hips",
+      "no": {
+       "the outline of the whole body": "takes-a-soft-part",
+       "the creases in the shirt": "takes-the-clothes"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "On one person the shoulder tip is a bump, on another it is a small dimple.",
+      "a": "Bone lies there in both.",
+      "no": {
+       "Only the bump is a landmark.": "takes-a-soft-part",
+       "One of them has no shoulder tip.": "thinks-landmarks-stand-still"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Shoulder tips level, hips level. Seen from above, the shoulder line points north-east, the hip line points east.",
+      "a": "It twists at the waist.",
+      "no": {
+       "It leans over.": "mixes-the-direction",
+       "It stands on one leg.": "guesses-the-feeling"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Your dots show: left hand above the head, right hand at the hip. A friend says, “The person is proud.”",
+      "a": "only where the hands are",
+      "no": {
+       "that the person is proud": "guesses-the-feeling",
+       "that the person is tall": "guesses-the-feeling"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A figure wears a long skirt. You see two bumps in the cloth, one higher.",
+      "a": "Knees may push out the cloth there.",
+      "no": {
+       "They show the length of the skirt.": "takes-the-clothes",
+       "They show strong muscles.": "takes-a-soft-part"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Two drawings of one pose: in A the elbow is a sharp corner, in B a soft bow like a hose.",
+      "a": "the hard tip of the elbow",
+      "no": {
+       "the weight of the hand": "takes-a-soft-part",
+       "the seam of the sleeve": "takes-the-clothes"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A runner, left foot forward. You have dots for both knees and both ankles.",
+      "a": "elbows, wrists, shoulders",
+      "no": {
+       "calves, thighs, heels": "takes-a-soft-part",
+       "sleeves, gloves, watch": "takes-the-clothes"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A line joins the two kneecaps, another the two ankle bumps. Both slope the same way.",
+      "a": "a person on a sloping path",
+      "no": {
+       "a person who feels sad": "guesses-the-feeling",
+       "a person in very wide trousers": "miscounts-the-dots"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You copy a statue. The shoulder dots are right, but the arm looks too long.",
+      "a": "the elbow",
+      "no": {
+       "the middle of the upper arm": "takes-a-soft-part",
+       "the edge of the sleeve": "takes-the-clothes"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A pupil says, “Landmarks never move, so I put them in the same place in each pose.”",
+      "a": "They move with their bones.",
+      "no": {
+       "They move only in children.": "thinks-landmarks-stand-still",
+       "They grow longer in a stretch.": "thinks-landmarks-stand-still"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A photo of a dancer in wide clothes. You cannot see the hip bones.",
+      "a": "guess from the waist and legs",
+      "no": {
+       "use the lower edge of the jacket": "takes-the-clothes",
+       "leave out the whole lower body": "miscounts-the-dots"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Dots of a figure: 13 in all. You rub out the dots for the two elbows.",
+      "a": "how the arms are bent",
+      "no": {
+       "how the body leans": "mixes-the-direction",
+       "where the feet stand": "mixes-the-direction"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A person with one arm is drawn from life.",
+      "a": "as many as there are elbows",
+      "no": {
+       "two, as in every body": "thinks-landmarks-stand-still",
+       "none, to be polite": "miscounts-the-dots"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A figure leans on a fence. The fence is erased from your sketch, the dots stay.",
+      "a": "how the body leans",
+      "no": {
+       "what it leaned on": "guesses-the-feeling",
+       "why it stood there": "guesses-the-feeling"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Two dots for one elbow stand in your sketch, a finger’s width apart.",
+      "a": "compare both arms with a strip",
+      "no": {
+       "take the dot in the middle": "miscounts-the-dots",
+       "take the dot that is darker": "takes-the-clothes"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "From the base of the neck to the hips your dots form a bow, not a straight line.",
+      "a": "a bent back",
+      "no": {
+       "a broken back": "miscounts-the-dots",
+       "a longer back": "mixes-the-direction"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Heights above the ground in a drawing. Tip of the left shoulder: 41 cm. Tip of the right shoulder: 38 cm.",
+      "a": "3 cm, on the left",
+      "no": {
+       "3 cm, on the right": "mixes-the-direction",
+       "79 cm, on the left": "miscounts-the-dots"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Top edge of the hip bone, left: 24 cm above the ground; right: 26 cm.",
+      "a": "2 cm, on the right",
+      "no": {
+       "2 cm, on the left": "mixes-the-direction",
+       "50 cm, on the right": "miscounts-the-dots"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Shoulders: left 40 cm, right 37 cm above the ground. Hips: left 24 cm, right 24 cm.",
+      "a": "only the shoulder line",
+      "no": {
+       "only the hip line": "mixes-the-direction",
+       "both of the lines": "miscounts-the-dots"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You note hips at 21 cm left and 23 cm right, shoulders at 36 cm left and 36 cm right.",
+      "a": "only the hip line",
+      "no": {
+       "only the shoulder line": "mixes-the-direction",
+       "both of the lines": "miscounts-the-dots"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Shoulders: left 39, right 42. Hips: left 25, right 23. All in centimeters above the ground.",
+      "a": "against each other",
+      "no": {
+       "to the same side": "mixes-the-direction",
+       "not at all, both are level": "miscounts-the-dots"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Left side: shoulder 44 cm, hip 27 cm. Right side: shoulder 41 cm, hip 25 cm. Measured from the ground.",
+      "a": "to the same side",
+      "no": {
+       "against each other": "mixes-the-direction",
+       "not at all, both are level": "miscounts-the-dots"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Shoulder tip to elbow tip: 12 cm on the left, 20 cm on the right. Neither arm points at us.",
+      "a": "One length is drawn wrongly.",
+      "no": {
+       "One of them points toward us.": "mixes-the-direction",
+       "That is fine, landmarks move.": "thinks-landmarks-stand-still"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Hip to knee measures 14 cm on one leg and 9 cm on the other. Both legs are seen from the side.",
+      "a": "One length is drawn wrongly.",
+      "no": {
+       "One of them points toward us.": "mixes-the-direction",
+       "That is fine, landmarks move.": "thinks-landmarks-stand-still"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Side view, measured from the left edge: ankle bump 10 cm, kneecap 10 cm, side of the hip 10 cm.",
+      "a": "It stands straight up.",
+      "no": {
+       "It leans to the right.": "mixes-the-direction",
+       "It lies flat.": "miscounts-the-dots"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Side view, measured from the left edge: ankle bump 10 cm, knee 13 cm, hip 16 cm, shoulder 19 cm.",
+      "a": "It leans to the right.",
+      "no": {
+       "It leans to the left.": "mixes-the-direction",
+       "It stands straight up.": "miscounts-the-dots"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Side view, heights above the ground: kneecap 12 cm, side of the hip 12 cm, shoulder 27 cm.",
+      "a": "It sits on a chair.",
+      "no": {
+       "It stands upright.": "miscounts-the-dots",
+       "It hangs from a bar.": "miscounts-the-dots"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Side view, heights above the ground: knee 3 cm, hip 3 cm, shoulder 3 cm, heel 2 cm.",
+      "a": "It lies down.",
+      "no": {
+       "It kneels.": "miscounts-the-dots",
+       "It sits on a chair.": "miscounts-the-dots"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Side view, heights above the ground: kneecap 2 cm, hip 13 cm, shoulder 27 cm.",
+      "a": "It kneels.",
+      "no": {
+       "It sits on a chair.": "miscounts-the-dots",
+       "It lies down.": "miscounts-the-dots"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-pose-in-a-list",
+   "can": "dots",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a figure that waves",
+      "d": "head center 10,26; base of the neck 10,22; shoulders 7,21 and 13,22; elbows 5,16 and 18,24; wrists 5,11 and 18,29; hips 8,14 and 12,14; knees 8,7 and 12,7; ankles 8,1 and 12,1",
+      "c": "one arm is up, both legs are straight"
+     },
+     {
+      "p": "a figure on a stool, seen from the side",
+      "d": "head center 9,22; base of the neck 9,18; shoulder 9,17; elbow 10,12; wrist 14,11; hip 8,8; knee 15,8; ankle 15,1",
+      "c": "hip and knee lie at one height"
+     },
+     {
+      "p": "a runner, seen from the side",
+      "d": "head center 14,26; base of the neck 13,22; shoulder 13,21; elbows 9,18 and 16,17; wrists 11,14 and 19,20; hip 10,13; knees 16,11 and 9,7; ankles 15,5 and 3,8",
+      "c": "the body leans to the right, one foot is far behind"
+     }
+    ]
+   },
+   "materials": "squared paper, or paper and ruler (one square or 5 mm for each step), pencil",
+   "setup": "the list hides {p}; first number: steps to the right, second number: steps up",
+   "ask": "set the dots: {d} | join them in the order of the body: neck to shoulders, shoulder to elbow to wrist, neck to hips, hip to knee to ankle | check alone: {c} | round it off: head, trunk, clothes | now write your own list of dots for another pose; hide the drawing, draw it again from the list, compare | a partner can try your list",
+   "watch": [
+    {
+     "see": "one bone is much longer than its twin",
+     "means": "a dot was read the wrong way: right first, then up",
+     "next": "set this dot once more"
+    },
+    {
+     "see": "the dots are right, but the figure looks like wire",
+     "means": "that is how it begins",
+     "next": "lay simple shapes round the lines"
+    },
+    {
+     "see": "your list does not give your pose back",
+     "means": "one dot is missing where a limb bends",
+     "next": "add elbow or knee"
+    },
+    {
+     "see": "the head sits beside the neck",
+     "means": "that can be right in a leaning pose",
+     "next": "compare with the base of the neck"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade"
+  },
+  {
+   "id": "your-own-arm-as-a-map",
+   "can": "self",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "bend and stretch",
+      "q": "which spots kept their distance from each other?"
+     },
+     {
+      "x": "turn the palm up, then down",
+      "q": "which bump went to another side?"
+     },
+     {
+      "x": "raise the arm and lower it",
+      "q": "what did the tip of the shoulder do?"
+     }
+    ]
+   },
+   "materials": "pencil, paper; your own arm, or a picture of a statue in clothes or armor instead",
+   "setup": "sit at a table; feel through your sleeve if you like",
+   "ask": "find with a finger: tip of the shoulder, tip of the elbow, knob at the wrist, knuckles | draw the arm as four dots and three lines | now {x} and feel again: {q} | draw the second pose with the same three lengths | check with a strip of paper: is each length the same in both drawings? | write one sentence: a landmark keeps ..., but it changes ...",
+   "watch": [
+    {
+     "see": "you cannot feel a bump",
+     "means": "on many arms soft parts lie over it",
+     "next": "move the joint slowly; the spot that stays hard is the bone"
+    },
+    {
+     "see": "the forearm got shorter in the second drawing",
+     "means": "it may point toward you",
+     "next": "if it does, it may look shorter; if not, use the strip"
+    },
+    {
+     "see": "you would rather not use your own body",
+     "means": "the picture works as well",
+     "next": "mark the dots on the picture"
+    },
+    {
+     "see": "the soft part above the elbow changed its form",
+     "means": "that is a muscle; it is no anchor",
+     "next": "go back to the hard spots"
+    }
+   ],
+   "safety": "your own arm only; nobody touches or measures another person | gentle fingers; stop if anything hurts | do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade"
+  }
+ ],
+ "left_out": {
+  "names of joints": "figure-anatomy-skeletal-structure",
+  "head counts": "figure-anatomy-and-proportions-for-drawing",
+  "touching others": "left out on purpose"
+ },
+ "sources": [
+  "https://www.proko.com/course-lesson/landmarks-of-the-human-body/notes (opened: bony landmarks change less between body types; dimples on some bodies; the shoulder points move independently of the rib cage)",
+  "https://canada.humankinetics.com/blogs/excerpt/bony-landmarks-seen-or-felt-near-the-body-surface (summary only)",
+  "https://en.wikipedia.org/wiki/Body_proportions (opened: about seven and a half heads on average, eight in classical figures; the middle of the body lies about where the thighs begin)",
+  "https://en.wikipedia.org/wiki/Acromion (opened: part of the shoulder blade, summit of the shoulder)",
+  "https://en.wikipedia.org/wiki/Cervical_vertebrae (opened: lowest neck bone, its long knob can be felt through the skin)"
+ ],
+ "lines": {
+  "anchor": "you look for a firm spot to measure from in a drawing. what is this spot?",
+  "anchor.b": "bone keeps its form, so it is a good anchor",
+  "anchor.s": "it changes with the pose or from person to person",
+  "anchor.c": "it can slide or hang anywhere",
+  "anchor.w1": "that is the tip of the elbow",
+  "anchor.w2": "that is the kneecap",
+  "anchor.w3": "the ankle bumps are ends of the two lower leg bones",
+  "anchor.w4": "the collarbone lies right under the skin",
+  "anchor.w5": "the tip of the shoulder is part of the shoulder blade",
+  "anchor.w6": "it is the end of a forearm bone",
+  "anchor.w7": "it is the lowest bone of the neck",
+  "anchor.w8": "it is the top edge of the hip bone",
+  "anchor.w9": "the shin has little padding",
+  "anchor.w10": "each knob belongs to a bone of the spine",
+  "anchor.w11": "they are the ends of the hand bones",
+  "anchor.w12": "the calf muscle bunches up and sinks again",
+  "anchor.w13": "the muscle thickens when it pulls",
+  "anchor.w14": "it moves with every breath",
+  "anchor.w15": "air fills it for a moment",
+  "anchor.w16": "it is gone when the person stands up",
+  "anchor.w17": "the seat changes its form",
+  "anchor.w18": "it bulges only while gripping",
+  "anchor.w19": "lips change with each sound",
+  "anchor.w20": "it is a muscle that shortens in a shrug",
+  "anchor.w21": "you can see it move under the skin",
+  "anchor.w22": "it hangs where the tailor cut it",
+  "anchor.w23": "the buckle moves, the hip bone does not",
+  "anchor.w24": "the patch may sit above or below the knee",
+  "anchor.w25": "it can lie anywhere on the shoulder",
+  "anchor.w26": "it stands off from the skull",
+  "anchor.w27": "one sock slides down, one stays up",
+  "anchor.w28": "it can be rolled higher or lower",
+  "anchor.w29": "the heel lies higher inside",
+  "anchor.w30": "it was tied where it looked good",
+  "anchor.w31": "it is firm, but it is no part of the leg",
+  "tilt.i1": "What happens to the tip of that shoulder?",
+  "tilt.i1.why": "The shoulder blade turns when the arm goes up, and its tip goes along.",
+  "tilt.i2": "What stays the same between kneecap and ankle bump?",
+  "tilt.i2.why": "Bones keep their length. Their direction and height change with the pose.",
+  "tilt.i3": "What do you set down first?",
+  "tilt.i3.why": "A few firm dots give tilt and twist. Outline and cloth follow them.",
+  "tilt.i4": "What is true?",
+  "tilt.i4.why": "Around the bone the soft parts can be thick or thin.",
+  "tilt.i5": "What does the body do?",
+  "tilt.i5.why": "The lines are level but turned against each other. That is a twist, not a lean.",
+  "tilt.i6": "What do the dots show?",
+  "tilt.i6.why": "The dots store places. A mood is a guess of the viewer.",
+  "tilt.i7": "How can the bumps help?",
+  "tilt.i7.why": "Cloth is no landmark, but it can point to one that lies under it.",
+  "tilt.i8": "What did B leave out?",
+  "tilt.i8.why": "Bone makes a corner where the arm folds.",
+  "tilt.i9": "What do you still need for the arms?",
+  "tilt.i9.why": "Three dots give one arm: where it begins, folds and ends.",
+  "tilt.i10": "What could that be?",
+  "tilt.i10.why": "If feet and knees are higher on one side, the ground may be higher there.",
+  "tilt.i11": "Which dot do you check next?",
+  "tilt.i11.why": "The elbow divides the arm. The middle of the upper arm has no firm spot.",
+  "tilt.i12": "What is the mistake?",
+  "tilt.i12.why": "A landmark keeps its place on the bone, not on the paper.",
+  "tilt.i13": "What is a fair way to find them?",
+  "tilt.i13.why": "You may guess from what you see. Mark it, so that you can correct it.",
+  "tilt.i14": "What can you no longer tell?",
+  "tilt.i14.why": "From shoulder to wrist many bends are possible. The elbow decides.",
+  "tilt.i15": "How many elbow dots do you set?",
+  "tilt.i15.why": "You mark what is there.",
+  "tilt.i16": "What do the dots still show?",
+  "tilt.i16.why": "Dots store the places of the body, not the reason.",
+  "tilt.i17": "How do you decide?",
+  "tilt.i17.why": "The right dot gives the upper arm the same length as its twin.",
+  "tilt.i18": "What do you draw?",
+  "tilt.i18.why": "The spine is a chain of small bones, so the line may curve.",
+  "tilt.i19": "By how much, and where, is the line higher?",
+  "tilt.i19.why": "Take the smaller height from the larger one. The larger number lies higher.",
+  "tilt.i20": "By how much, and where, is the line higher?",
+  "tilt.i20.why": "Take the smaller height from the larger one. The larger number lies higher.",
+  "tilt.i21": "Which line is tilted?",
+  "tilt.i21.why": "Equal heights mean a level line. Only one pair differs.",
+  "tilt.i22": "Which line is tilted?",
+  "tilt.i22.why": "Equal heights mean a level line. Only one pair differs.",
+  "tilt.i23": "How do the two lines tip?",
+  "tilt.i23.why": "Shoulders are higher on the right, hips on the left.",
+  "tilt.i24": "How do the two lines tip?",
+  "tilt.i24.why": "Shoulders and hips are both higher on the left.",
+  "tilt.i25": "What do the numbers tell you?",
+  "tilt.i25.why": "The same bone on both sides has about the same length. Only pointing toward us would shorten it, and that is ruled out.",
+  "tilt.i26": "What do the numbers tell you?",
+  "tilt.i26.why": "The same bone on both sides has about the same length. Only pointing toward us would shorten it, and that is ruled out.",
+  "tilt.i27": "What does the leg do in the picture?",
+  "tilt.i27.why": "Equal numbers lie above each other. Growing numbers move to the right.",
+  "tilt.i28": "What does the leg do in the picture?",
+  "tilt.i28.why": "Equal numbers lie above each other. Growing numbers move to the right.",
+  "tilt.i29": "What does the figure do?",
+  "tilt.i29.why": "Hip and knee at one height mean a thigh that lies level, as on a chair.",
+  "tilt.i30": "What does the figure do?",
+  "tilt.i30.why": "All spots at about one height mean a body that lies flat.",
+  "tilt.i31": "What does the figure do?",
+  "tilt.i31.why": "The knee is at the ground and the hip is a thigh’s length above it."
+ }
+}

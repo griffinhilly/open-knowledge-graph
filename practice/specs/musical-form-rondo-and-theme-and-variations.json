@@ -1,0 +1,1120 @@
+{
+ "topic": "musical-form-rondo-and-theme-and-variations",
+ "learner": "self",
+ "understand": {
+  "terms": "school terms: rondo, refrain (the returning part A), episode (the parts between), theme, variation, ornament",
+  "rondo": "rondo: part A keeps coming back, with different parts between: A B A C A",
+  "var": "theme and variations: one theme, then the same theme again and again in altered form: A, A1, A2, A3",
+  "test": "ask: is there new material between, or is it the same material changed?",
+  "change": "a variation may change melody, rhythm, harmony, major to minor, or the instruments; something of the theme stays",
+  "loose": "A may come back shortened or decorated; how much of a theme can still be heard differs from set to set",
+  "many": "varying a theme is at home in many musics: Mozart’s twelve variations on “Ah! vous dirai-je, Maman”, a tabla kayda in North India, jazz solos over a song"
+ },
+ "can": {
+  "map": {
+   "claim": "produce",
+   "does": "reads and builds letter plans"
+  },
+  "change": {
+   "claim": "explain",
+   "does": "says what a variation changed"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "tells a rondo from variations and from other plans"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "builds a rondo or variations from one tapped line"
+  }
+ },
+ "errors": {
+  "miscounts-the-parts": {
+   "looks": "is one part or a few bars off",
+   "suggests": "may have skipped a letter",
+   "next": "put a finger on each letter"
+  },
+  "forgets-that-A-returns": {
+   "looks": "counts A once",
+   "suggests": "may count kinds of parts instead of parts",
+   "next": "each return takes time too"
+  },
+  "takes-new-parts-for-variations": {
+   "looks": "mixes up changed and new",
+   "suggests": "the letters may be read as numbers",
+   "next": "A1 is a changed A; B is something else"
+  },
+  "thinks-any-return-is-a-rondo": {
+   "looks": "calls every plan with a returning A a rondo",
+   "suggests": "A B A has only one return",
+   "next": "a rondo has at least two different parts between the A’s"
+  },
+  "names-another-change": {
+   "looks": "names a feature that stayed the same",
+   "suggests": "two changes often come together",
+   "next": "check one by one: notes, lengths, chords, instrument"
+  },
+  "mixes-up-the-forms": {
+   "looks": "chooses the other form",
+   "suggests": "the question about new material has not been asked",
+   "next": "is the part between new, or the old one in new clothes?"
+  },
+  "goes-by-the-label": {
+   "looks": "lets speed, mood or fame decide",
+   "suggests": "form is the order of parts",
+   "next": "leave out the name and draw the letters"
+  }
+ },
+ "tasks": [
+  {
+   "id": "plans-in-letters",
+   "can": "map",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "plan",
+    "items": [
+     {
+      "id": "i1",
+      "a": "32",
+      "no": {
+       "36": "miscounts-the-parts",
+       "40": "miscounts-the-parts"
+      },
+      "show": "The plan of a piece: A B A C A. Each A has 8 bars, every other part 4."
+     },
+     {
+      "id": "i2",
+      "a": "61",
+      "no": {
+       "69": "miscounts-the-parts",
+       "62": "miscounts-the-parts"
+      },
+      "show": "A dance has the order A B A C A D A. Each A has 8 bars, every other part 12."
+     },
+     {
+      "id": "i3",
+      "a": "58",
+      "no": {
+       "22": "forgets-that-A-returns",
+       "64": "miscounts-the-parts"
+      },
+      "show": "A dance has the order A B A C A B A. Each A has 10 bars, every other part 6."
+     },
+     {
+      "id": "i4",
+      "a": "49",
+      "no": {
+       "48": "miscounts-the-parts",
+       "57": "miscounts-the-parts"
+      },
+      "show": "You color the parts of a piece on a strip of paper: A B A B A. Each A has 8 bars, every other part 16."
+     },
+     {
+      "id": "i5",
+      "a": "72",
+      "no": {
+       "32": "forgets-that-A-returns",
+       "56": "miscounts-the-parts"
+      },
+      "show": "You color the parts of a piece on a strip of paper: A B A C A B. Each A has 16 bars, every other part 8."
+     },
+     {
+      "id": "i6",
+      "a": "49",
+      "no": {
+       "48": "miscounts-the-parts",
+       "41": "miscounts-the-parts"
+      },
+      "show": "A band writes its set piece as A B A C B A. Each A has 12 bars, every other part 8."
+     },
+     {
+      "id": "i7",
+      "a": "48",
+      "no": {
+       "60": "miscounts-the-parts",
+       "56": "miscounts-the-parts"
+      },
+      "show": "A band writes its set piece as A B A C A. Each A has 8 bars, every other part 12."
+     },
+     {
+      "id": "i8",
+      "a": "49",
+      "no": {
+       "59": "miscounts-the-parts",
+       "50": "miscounts-the-parts"
+      },
+      "show": "The plan of a piece: A B A C A D A. Each A has 10 bars, every other part 6."
+     },
+     {
+      "id": "i9",
+      "a": "60",
+      "no": {
+       "20": "forgets-that-A-returns",
+       "64": "miscounts-the-parts"
+      },
+      "show": "The plan of a piece: A B A C A B A. Each A has 12 bars, every other part 4."
+     },
+     {
+      "id": "i10",
+      "a": "29",
+      "no": {
+       "28": "miscounts-the-parts",
+       "33": "miscounts-the-parts"
+      },
+      "show": "A dance has the order A B A B A. Each A has 10 bars, every other part 4."
+     },
+     {
+      "id": "i11",
+      "a": "36",
+      "no": {
+       "16": "forgets-that-A-returns",
+       "28": "miscounts-the-parts"
+      },
+      "show": "A dance has the order A B A C A B. Each A has 8 bars, every other part 4."
+     },
+     {
+      "id": "i12",
+      "a": "45",
+      "no": {
+       "44": "miscounts-the-parts",
+       "41": "miscounts-the-parts"
+      },
+      "show": "You color the parts of a piece on a strip of paper: A B A C B A. Each A has 16 bars, every other part 4."
+     },
+     {
+      "id": "i13",
+      "a": "A B A C A",
+      "no": {
+       "A B C D E": "takes-new-parts-for-variations",
+       "A A1 A2 A3": "takes-new-parts-for-variations"
+      },
+      "show": "Three plans hang on the wall."
+     },
+     {
+      "id": "i14",
+      "a": "A B A C A D A",
+      "no": {
+       "A B A": "thinks-any-return-is-a-rondo",
+       "A A B B": "takes-new-parts-for-variations"
+      },
+      "show": "Three pieces in an old book of dances, written as letters."
+     },
+     {
+      "id": "i15",
+      "a": "A B A C A B A",
+      "no": {
+       "A A1 A2 A3 A4": "takes-new-parts-for-variations",
+       "A B C A": "thinks-any-return-is-a-rondo"
+      },
+      "show": "A quiz for listeners: three plans."
+     },
+     {
+      "id": "i16",
+      "a": "A B A C A",
+      "no": {
+       "A B A": "thinks-any-return-is-a-rondo",
+       "A A1 B B1": "takes-new-parts-for-variations"
+      },
+      "show": "Three classmates made up pieces."
+     },
+     {
+      "id": "i17",
+      "a": "A A1 A2 A3",
+      "no": {
+       "A B A C A": "takes-new-parts-for-variations",
+       "A B C D": "takes-new-parts-for-variations"
+      },
+      "show": "Three plans on the board."
+     },
+     {
+      "id": "i18",
+      "a": "A A1 A2 A3 A4",
+      "no": {
+       "A B A B A": "takes-new-parts-for-variations",
+       "A B A": "takes-new-parts-for-variations"
+      },
+      "show": "Three pieces for guitar, written as letters."
+     },
+     {
+      "id": "i19",
+      "a": "A A1 A2",
+      "no": {
+       "A B C": "takes-new-parts-for-variations",
+       "A B A C A": "takes-new-parts-for-variations"
+      },
+      "show": "A programmer sorts tunes by plan."
+     },
+     {
+      "id": "i20",
+      "a": "A A1 A2 A3",
+      "no": {
+       "A A B B": "takes-new-parts-for-variations",
+       "A B A C A": "takes-new-parts-for-variations"
+      },
+      "show": "Three pages in a notebook."
+     },
+     {
+      "id": "i21",
+      "a": "A",
+      "no": {
+       "B": "mixes-up-the-forms",
+       "D": "takes-new-parts-for-variations"
+      },
+      "show": "A rondo is being played: A B A C ..."
+     },
+     {
+      "id": "i22",
+      "a": "A",
+      "no": {
+       "C": "takes-new-parts-for-variations",
+       "B": "mixes-up-the-forms"
+      },
+      "show": "Someone writes a rondo and has this so far: A B ..."
+     },
+     {
+      "id": "i23",
+      "a": "A B A C A",
+      "no": {
+       "A B A B A": "miscounts-the-parts",
+       "A B C D A": "takes-new-parts-for-variations"
+      },
+      "show": "Five parts. The 1st, 3rd and 5th are the same; the 2nd and 4th are different from it and from each other."
+     },
+     {
+      "id": "i24",
+      "a": "A A1 A2 A3",
+      "no": {
+       "A B C D": "takes-new-parts-for-variations",
+       "A B A C": "takes-new-parts-for-variations"
+      },
+      "show": "Four parts. Each is the first one again, a little changed."
+     },
+     {
+      "id": "i25",
+      "a": "A B A",
+      "no": {
+       "A B C": "forgets-that-A-returns",
+       "A A1 A2": "takes-new-parts-for-variations"
+      },
+      "show": "Three parts: a tune, a new tune, the first tune again."
+     },
+     {
+      "id": "i26",
+      "a": "96",
+      "no": {
+       "80": "miscounts-the-parts",
+       "21": "miscounts-the-parts"
+      },
+      "show": "A theme of 16 bars and 5 variations, each as long as the theme."
+     },
+     {
+      "id": "i27",
+      "a": "8",
+      "no": {
+       "9": "miscounts-the-parts",
+       "64": "miscounts-the-parts"
+      },
+      "show": "A theme of 8 bars; the whole piece has 72 bars, every part as long as the theme."
+     },
+     {
+      "id": "i28",
+      "a": "3 minutes",
+      "no": {
+       "2 1/2 minutes": "miscounts-the-parts",
+       "2 minutes": "miscounts-the-parts"
+      },
+      "show": "A theme lasts 30 seconds. The last variation is twice as slow; the 3 before it keep the speed. All are played once."
+     },
+     {
+      "id": "i29",
+      "a": "D",
+      "no": {
+       "C": "miscounts-the-parts",
+       "B": "miscounts-the-parts"
+      },
+      "show": "A radio host says: “Here comes the third return of the main part.” The piece is A B A C A D A."
+     },
+     {
+      "id": "i30",
+      "a": "C",
+      "no": {
+       "B": "miscounts-the-parts",
+       "A": "forgets-that-A-returns"
+      },
+      "show": "Plan of a piece: A B A C A. You come in late, and you hear A, then the end."
+     },
+     {
+      "id": "i31",
+      "a": "the return of A",
+      "no": {
+       "a part E": "takes-new-parts-for-variations",
+       "a slow part": "goes-by-the-label"
+      },
+      "show": "“My piece is a rondo,” says Ana. Her plan is A B C D."
+     },
+     {
+      "id": "i32",
+      "a": "new parts come in",
+      "no": {
+       "A is being changed": "takes-new-parts-for-variations",
+       "the piece gets faster": "goes-by-the-label"
+      },
+      "show": "“These are variations,” says Leon. His plan is A B A C A."
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-did-the-variation-change",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "var",
+    "groups": {
+     "m": "the melody: other or extra notes",
+     "r": "the rhythm or meter",
+     "h": "the harmony: chords, or major to minor",
+     "i": "the sound: instrument or way of playing"
+    },
+    "items": [
+     {
+      "t": "Theme: 1 1 5 5 6 6 5. Variation: 1 2 1 2 5 6 5 6 6 7 6 7 5.",
+      "g": "m",
+      "e": {
+       "r": "names-another-change",
+       "h": "names-another-change",
+       "i": "names-another-change"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Theme: 5 3 1. Variation: 5 4 3 2 1, in the same time.",
+      "g": "m",
+      "e": {
+       "r": "names-another-change",
+       "h": "names-another-change",
+       "i": "names-another-change"
+      }
+     },
+     {
+      "t": "Small turns are wound around each long note.",
+      "g": "m",
+      "e": {
+       "r": "names-another-change",
+       "h": "names-another-change",
+       "i": "names-another-change"
+      }
+     },
+     {
+      "t": "The singer keeps the first and last note of the line and invents the path between.",
+      "g": "m",
+      "e": {
+       "r": "names-another-change",
+       "h": "names-another-change",
+       "i": "names-another-change"
+      }
+     },
+     {
+      "t": "Theme: 3 2 1 2 3 3 3. Variation: 3 1 3, all the rest left out.",
+      "g": "m",
+      "e": {
+       "r": "names-another-change",
+       "h": "names-another-change",
+       "i": "names-another-change"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The violin fills each jump with the steps in between.",
+      "g": "m",
+      "e": {
+       "r": "names-another-change",
+       "h": "names-another-change",
+       "i": "names-another-change"
+      }
+     },
+     {
+      "t": "The theme’s tune is turned upside down: where it rose, it now falls.",
+      "g": "m",
+      "e": {
+       "r": "names-another-change",
+       "h": "names-another-change",
+       "i": "names-another-change"
+      }
+     },
+     {
+      "t": "Each note is followed by its upper neighbor and then heard again.",
+      "g": "m",
+      "e": {
+       "r": "names-another-change",
+       "h": "names-another-change",
+       "i": "names-another-change"
+      }
+     },
+     {
+      "t": "Theme: eight even notes. Variation: the same eight notes, long-short, long-short.",
+      "g": "r",
+      "e": {
+       "m": "names-another-change",
+       "h": "names-another-change",
+       "i": "names-another-change"
+      }
+     },
+     {
+      "t": "The tune that was in two is now a waltz in three.",
+      "g": "r",
+      "e": {
+       "m": "names-another-change",
+       "h": "names-another-change",
+       "i": "names-another-change"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Every note lasts twice as long as before; pitch and chords stay.",
+      "g": "r",
+      "e": {
+       "m": "names-another-change",
+       "h": "names-another-change",
+       "i": "names-another-change"
+      }
+     },
+     {
+      "t": "The same notes now come between the beats instead of on them.",
+      "g": "r",
+      "e": {
+       "m": "names-another-change",
+       "h": "names-another-change",
+       "i": "names-another-change"
+      }
+     },
+     {
+      "t": "Tabla: the strokes of the theme, in the same order, now at double speed.",
+      "g": "r",
+      "e": {
+       "m": "names-another-change",
+       "h": "names-another-change",
+       "i": "names-another-change"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Rests cut into the tune: note, silence, note, silence.",
+      "g": "r",
+      "e": {
+       "m": "names-another-change",
+       "h": "names-another-change",
+       "i": "names-another-change"
+      }
+     },
+     {
+      "t": "Four equal notes become three quick ones and a long one; none is replaced.",
+      "g": "r",
+      "e": {
+       "m": "names-another-change",
+       "h": "names-another-change",
+       "i": "names-another-change"
+      }
+     },
+     {
+      "t": "The singer keeps every note, but one of them now comes ahead of the beat.",
+      "g": "r",
+      "e": {
+       "m": "names-another-change",
+       "h": "names-another-change",
+       "i": "names-another-change"
+      }
+     },
+     {
+      "t": "The tune is untouched, but new chords move beneath it.",
+      "g": "h",
+      "e": {
+       "m": "names-another-change",
+       "r": "names-another-change",
+       "i": "names-another-change"
+      }
+     },
+     {
+      "t": "The third step is lowered: the piece that was in C major goes on in C minor.",
+      "g": "h",
+      "e": {
+       "m": "names-another-change",
+       "r": "names-another-change",
+       "i": "names-another-change"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Under the old melody the bass now holds one single note.",
+      "g": "h",
+      "e": {
+       "m": "names-another-change",
+       "r": "names-another-change",
+       "i": "names-another-change"
+      }
+     },
+     {
+      "t": "Where one chord lasted a bar, four different ones now pass by below the same tune.",
+      "g": "h",
+      "e": {
+       "m": "names-another-change",
+       "r": "names-another-change",
+       "i": "names-another-change"
+      }
+     },
+     {
+      "t": "The guitarist swaps each plain chord for a richer one; the singer notices and sings on as before.",
+      "g": "h",
+      "e": {
+       "m": "names-another-change",
+       "r": "names-another-change",
+       "i": "names-another-change"
+      }
+     },
+     {
+      "t": "It begins in minor and closes, with the same shape of tune, in major.",
+      "g": "h",
+      "e": {
+       "m": "names-another-change",
+       "r": "names-another-change",
+       "i": "names-another-change"
+      }
+     },
+     {
+      "t": "A jazz pianist keeps the melody and replaces the chords under it.",
+      "g": "h",
+      "e": {
+       "m": "names-another-change",
+       "r": "names-another-change",
+       "i": "names-another-change"
+      }
+     },
+     {
+      "t": "The choir’s lower voices take other notes; the top voice sings what it sang before.",
+      "g": "h",
+      "e": {
+       "m": "names-another-change",
+       "r": "names-another-change",
+       "i": "names-another-change"
+      }
+     },
+     {
+      "t": "The theme moves from the flute to the bassoon, note for note.",
+      "g": "i",
+      "e": {
+       "m": "names-another-change",
+       "r": "names-another-change",
+       "h": "names-another-change"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The players put down their bows and pluck the same line.",
+      "g": "i",
+      "e": {
+       "m": "names-another-change",
+       "r": "names-another-change",
+       "h": "names-another-change"
+      }
+     },
+     {
+      "t": "It was sung; now one person whistles it, equally fast.",
+      "g": "i",
+      "e": {
+       "m": "names-another-change",
+       "r": "names-another-change",
+       "h": "names-another-change"
+      }
+     },
+     {
+      "t": "A muted trumpet repeats what the open one has just played.",
+      "g": "i",
+      "e": {
+       "m": "names-another-change",
+       "r": "names-another-change",
+       "h": "names-another-change"
+      }
+     },
+     {
+      "t": "The harpsichord had it first; the electric guitar repeats it exactly.",
+      "g": "i",
+      "e": {
+       "m": "names-another-change",
+       "r": "names-another-change",
+       "h": "names-another-change"
+      }
+     },
+     {
+      "t": "The whole band plays what the soloist played, in unison.",
+      "g": "i",
+      "e": {
+       "m": "names-another-change",
+       "r": "names-another-change",
+       "h": "names-another-change"
+      }
+     },
+     {
+      "t": "The drummer goes from sticks to brushes and leaves the pattern as it is.",
+      "g": "i",
+      "e": {
+       "m": "names-another-change",
+       "r": "names-another-change",
+       "h": "names-another-change"
+      }
+     },
+     {
+      "t": "The same bars once more, this time hummed.",
+      "g": "i",
+      "e": {
+       "m": "names-another-change",
+       "r": "names-another-change",
+       "h": "names-another-change"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "rondo-or-variations",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "form",
+    "groups": {
+     "r": "a rondo",
+     "v": "a theme with variations",
+     "n": "neither of them"
+    },
+    "items": [
+     {
+      "t": "The dance tune comes four times; between, you meet a hunt, a storm and a song.",
+      "g": "r",
+      "e": {
+       "v": "mixes-up-the-forms",
+       "n": "mixes-up-the-forms"
+      }
+     },
+     {
+      "t": "Everybody plays the main part; one soloist after another plays something of their own in between.",
+      "g": "r",
+      "e": {
+       "v": "mixes-up-the-forms",
+       "n": "mixes-up-the-forms"
+      }
+     },
+     {
+      "t": "You raise your hand each time the first tune is back: five times in ten minutes, always after something else.",
+      "g": "r",
+      "e": {
+       "v": "mixes-up-the-forms",
+       "n": "mixes-up-the-forms"
+      }
+     },
+     {
+      "t": "A poem works like this: its first four lines stand again after every new verse.",
+      "g": "r",
+      "e": {
+       "v": "mixes-up-the-forms",
+       "n": "mixes-up-the-forms"
+      }
+     },
+     {
+      "t": "Red, blue, red, yellow, red: the colors stand for tunes.",
+      "g": "r",
+      "e": {
+       "v": "mixes-up-the-forms",
+       "n": "mixes-up-the-forms"
+      }
+     },
+     {
+      "t": "A finale: the cheerful opening leaves three times and is there again three times.",
+      "g": "r",
+      "e": {
+       "v": "mixes-up-the-forms",
+       "n": "mixes-up-the-forms"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Home, forest, home, sea, home.",
+      "g": "r",
+      "e": {
+       "v": "mixes-up-the-forms",
+       "n": "mixes-up-the-forms"
+      }
+     },
+     {
+      "t": "The refrain is a little shorter at its last return, but it is the refrain.",
+      "g": "r",
+      "e": {
+       "v": "mixes-up-the-forms",
+       "n": "mixes-up-the-forms"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "French keyboard pieces around 1700: a refrain, a couplet, the refrain, another couplet, the refrain.",
+      "g": "r",
+      "e": {
+       "v": "mixes-up-the-forms",
+       "n": "mixes-up-the-forms"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Clap pattern 1, stamp pattern, clap pattern 1, finger pattern, clap pattern 1.",
+      "g": "r",
+      "e": {
+       "v": "mixes-up-the-forms",
+       "n": "mixes-up-the-forms"
+      }
+     },
+     {
+      "t": "A song of 16 bars, then the same 16 bars nine times more, always in other clothes.",
+      "g": "v",
+      "e": {
+       "r": "mixes-up-the-forms",
+       "n": "mixes-up-the-forms"
+      }
+     },
+     {
+      "t": "Tabla solo: a short theme of strokes, then new orders of just these strokes.",
+      "g": "v",
+      "e": {
+       "r": "mixes-up-the-forms",
+       "n": "mixes-up-the-forms"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Mozart takes a French children’s tune and plays it twelve more times, never twice alike.",
+      "g": "v",
+      "e": {
+       "r": "mixes-up-the-forms",
+       "n": "mixes-up-the-forms"
+      }
+     },
+     {
+      "t": "First plain, then with running notes, then in minor, then very slowly: always the one melody.",
+      "g": "v",
+      "e": {
+       "r": "mixes-up-the-forms",
+       "n": "mixes-up-the-forms"
+      }
+     },
+     {
+      "t": "A mbira player starts from one cycle and changes a few notes with each time round.",
+      "g": "v",
+      "e": {
+       "r": "mixes-up-the-forms",
+       "n": "mixes-up-the-forms"
+      }
+     },
+     {
+      "t": "Jazz: the tune, then each player improvises over its chords, and the tune at the end.",
+      "g": "v",
+      "e": {
+       "r": "mixes-up-the-forms",
+       "n": "mixes-up-the-forms"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Red, light red, dark red, striped red: the colors stand for tunes.",
+      "g": "v",
+      "e": {
+       "r": "mixes-up-the-forms",
+       "n": "mixes-up-the-forms"
+      }
+     },
+     {
+      "t": "The bass repeats its eight notes forty times while the upper parts find something else each time.",
+      "g": "v",
+      "e": {
+       "r": "mixes-up-the-forms",
+       "n": "mixes-up-the-forms"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Thirty pieces, all built over the bass of the opening aria.",
+      "g": "v",
+      "e": {
+       "r": "mixes-up-the-forms",
+       "n": "mixes-up-the-forms"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The same story told by six people, one after the other.",
+      "g": "v",
+      "e": {
+       "r": "mixes-up-the-forms",
+       "n": "mixes-up-the-forms"
+      }
+     },
+     {
+      "t": "One tune, a second tune, the first tune once more, the end.",
+      "g": "n",
+      "e": {
+       "r": "goes-by-the-label",
+       "v": "goes-by-the-label"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A tale in five scenes, each with music of its own; nothing comes back.",
+      "g": "n",
+      "e": {
+       "r": "goes-by-the-label",
+       "v": "goes-by-the-label"
+      }
+     },
+     {
+      "t": "One verse melody, sung seven times exactly alike with new words.",
+      "g": "n",
+      "e": {
+       "r": "goes-by-the-label",
+       "v": "goes-by-the-label"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A slow, sad, very old piece: three tunes in a row, each heard once.",
+      "g": "n",
+      "e": {
+       "r": "goes-by-the-label",
+       "v": "goes-by-the-label"
+      }
+     },
+     {
+      "t": "Two halves, each played twice: A A B B.",
+      "g": "n",
+      "e": {
+       "r": "goes-by-the-label",
+       "v": "goes-by-the-label"
+      }
+     },
+     {
+      "t": "One single chord, held for six minutes.",
+      "g": "n",
+      "e": {
+       "r": "goes-by-the-label",
+       "v": "goes-by-the-label"
+      }
+     },
+     {
+      "t": "A march, then a waltz, then a lullaby, and good night.",
+      "g": "n",
+      "e": {
+       "r": "goes-by-the-label",
+       "v": "goes-by-the-label"
+      }
+     },
+     {
+      "t": "The piece is called “Rondo”, but the page shows only one long tune without any part that returns.",
+      "g": "n",
+      "e": {
+       "r": "goes-by-the-label",
+       "v": "goes-by-the-label"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A free prelude: it wanders from idea to idea and never looks back.",
+      "g": "n",
+      "e": {
+       "r": "goes-by-the-label",
+       "v": "goes-by-the-label"
+      }
+     },
+     {
+      "t": "A round: three groups sing the same tune, each starting a line later.",
+      "g": "n",
+      "e": {
+       "r": "goes-by-the-label",
+       "v": "goes-by-the-label"
+      },
+      "w": "w11"
+     }
+    ]
+   }
+  },
+  {
+   "id": "tap-a-form",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "tap tap knock, tap tap knock",
+      "f": "a rondo: A B A C A"
+     },
+     {
+      "p": "knock, tap, tap, knock, silence",
+      "f": "a theme with three variations"
+     },
+     {
+      "p": "tap tap tap, slide, knock",
+      "f": "a rondo: A B A C A"
+     },
+     {
+      "p": "slide, knock knock, slide, tap",
+      "f": "a theme with three variations"
+     }
+    ]
+   },
+   "materials": "a table, paper, colored pencils",
+   "setup": "your part A: {p}, twice over; build {f}",
+   "ask": "write part A as signs or a colored strip | rondo: invent B and C, each different in at least two ways (speed, sounds, loudness, length) | variations: change one thing each time: first the speed, then extra taps between, then another sound | tap the whole piece, with a short stop between parts | a partner lifts a hand when A comes back, or when they still hear the theme; or film it and do this yourself next day | without sound: watch the hands, or read the strip | say which change nearly made the theme disappear",
+   "watch": [
+    {
+     "see": "nobody notices when A comes back",
+     "means": "A may be too like B, or too long to remember",
+     "next": "make A shorter and B very different"
+    },
+    {
+     "see": "variation 3 has nothing left of the theme",
+     "means": "then it is a new part, and its letter should be B",
+     "next": "keep the order of the sounds or the rhythm"
+    },
+    {
+     "see": "A comes back with a small change",
+     "means": "that is allowed in a rondo",
+     "next": "mark it A1 and ask whether people still knew it"
+    },
+    {
+     "see": "you change three things at once",
+     "means": "listeners lose the thread",
+     "next": "change one, then the next"
+    }
+   ],
+   "safety": "light taps, nothing of glass; sing, do not shout; nothing loud close to an ear; music at a volume you can talk over; headphones low, or none"
+  }
+ ],
+ "left_out": {
+  "sonata rondo and other mixtures": "one line in the lesson",
+  "hearing a theme come back on the screen": "the engine plays single notes, no tunes"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Rondo",
+  "https://en.wikipedia.org/wiki/Variation_(music)",
+  "https://en.wikipedia.org/wiki/Twelve_Variations_on_%22Ah_vous_dirai-je,_Maman%22",
+  "https://en.wikipedia.org/wiki/Tabla"
+ ],
+ "lines": {
+  "plan.i1": "how many bars in all?",
+  "plan.i1.why": "3 × 8 + 2 × 4 = 32",
+  "plan.i2": "at which bar does the last A begin?",
+  "plan.i2.why": "60 bars come before it, so it starts at bar 61",
+  "plan.i3": "how many bars in all?",
+  "plan.i3.why": "4 × 10 + 3 × 6 = 58",
+  "plan.i4": "at which bar does the last A begin?",
+  "plan.i4.why": "48 bars come before it, so it starts at bar 49",
+  "plan.i5": "how many bars in all?",
+  "plan.i5.why": "3 × 16 + 3 × 8 = 72",
+  "plan.i6": "at which bar does the last A begin?",
+  "plan.i6.why": "48 bars come before it, so it starts at bar 49",
+  "plan.i7": "how many bars in all?",
+  "plan.i7.why": "3 × 8 + 2 × 12 = 48",
+  "plan.i8": "at which bar does the last A begin?",
+  "plan.i8.why": "48 bars come before it, so it starts at bar 49",
+  "plan.i9": "how many bars in all?",
+  "plan.i9.why": "Add up all the parts: 4 × 12 + 3 × 4 = 60.",
+  "plan.i10": "at which bar does the last A begin?",
+  "plan.i10.why": "28 bars come before it, so it starts at bar 29.",
+  "plan.i11": "how many bars in all?",
+  "plan.i11.why": "3 × 8 + 3 × 4 = 36",
+  "plan.i12": "at which bar does the last A begin?",
+  "plan.i12.why": "44 bars come before it, so it starts at bar 45.",
+  "plan.i13": "which plan is a rondo?",
+  "plan.i13.why": "A comes back at least twice, each time after a different part, or parts, of its own",
+  "plan.i14": "which plan is a rondo?",
+  "plan.i14.why": "A comes back at least twice, each time after a different part, or parts, of its own",
+  "plan.i15": "which plan is a rondo?",
+  "plan.i15.why": "A comes back at least twice, each time after a different part, or parts, of its own",
+  "plan.i16": "which plan is a rondo?",
+  "plan.i16.why": "A comes back at least twice, each time after a different part, or parts, of its own",
+  "plan.i17": "which plan shows a theme with variations?",
+  "plan.i17.why": "the letter stays the same and the number shows a change",
+  "plan.i18": "which plan shows a theme with variations?",
+  "plan.i18.why": "the letter stays the same and the number shows a change",
+  "plan.i19": "which plan shows a theme with variations?",
+  "plan.i19.why": "the letter stays the same and the number shows a change",
+  "plan.i20": "which plan shows a theme with variations?",
+  "plan.i20.why": "the letter stays the same and the number shows a change",
+  "plan.i21": "which part do you expect next?",
+  "plan.i21.why": "after every other part, A returns",
+  "plan.i22": "which part belongs here?",
+  "plan.i22.why": "without the return of A it would be just one new part after another",
+  "plan.i23": "which letters fit?",
+  "plan.i23.why": "same part, same letter; parts 2 and 4 differ, so B and C",
+  "plan.i24": "which letters fit?",
+  "plan.i24.why": "changed, but the same material: one letter with numbers",
+  "plan.i25": "which letters fit?",
+  "plan.i25.why": "the first tune gets its old letter back",
+  "plan.i26": "how many bars in all?",
+  "plan.i26.why": "theme and 5 variations are 6 parts: 6 × 16 = 96",
+  "plan.i27": "how many variations are there?",
+  "plan.i27.why": "72 ÷ 8 = 9 parts, and one of them is the theme",
+  "plan.i28": "how long is the piece?",
+  "plan.i28.why": "theme and 3 variations: 4 × 30 seconds; the slow one takes 60: 180 seconds",
+  "plan.i29": "which part has just ended?",
+  "plan.i29.why": "the first A is no return; the returns follow B, C and D",
+  "plan.i30": "which part did you miss just before?",
+  "plan.i30.why": "A that ends the piece follows C",
+  "plan.i31": "what is missing?",
+  "plan.i31.why": "in a rondo A comes back between the others",
+  "plan.i32": "what do B and C tell you?",
+  "plan.i32.why": "a new letter means new material; variations would be A1, A2",
+  "var": "theme first, then a variation: what is changed above all? (numbers are steps of the scale)",
+  "var.m": "notes have been added, left out or replaced",
+  "var.r": "the notes are the same, their lengths or beats are not",
+  "var.h": "the tune stays, and what is under it, or its mode, changes",
+  "var.i": "the same notes in the same time, with another sound",
+  "var.w1": "the theme’s notes are still there, with extra ones between",
+  "var.w2": "a variation can also thin the theme out",
+  "var.w3": "Mozart does this in the last of his twelve variations",
+  "var.w4": "the strokes are the same, the time has changed",
+  "var.w5": "Mozart’s eighth variation changes to minor in this way",
+  "var.w6": "the bassoon may play it lower, but the tune is the same",
+  "form": "which plan does this describe?",
+  "form.r": "one part returns, with other parts between",
+  "form.v": "one theme goes through the whole piece, each time altered",
+  "form.n": "no part returns at least twice, and no theme is varied again and again",
+  "form.w1": "many concertos of the time of Mozart end like this",
+  "form.w2": "a return may be shortened or decorated",
+  "form.w3": "the parts between are called couplets there",
+  "form.w4": "this is a kayda; the rule is that only strokes of the theme are used",
+  "form.w5": "here the chords stay and the melody is invented anew; many call this variation on a song",
+  "form.w6": "a ground bass: here the bass is the theme",
+  "form.w7": "this is how Bach’s Goldberg Variations are made",
+  "form.w8": "A B A: the first part returns only once",
+  "form.w9": "repeated, but not varied: a song in verses",
+  "form.w10": "the title does not make the form",
+  "form.w11": "the tune overlaps with itself; nothing is varied and nothing comes between"
+ }
+}

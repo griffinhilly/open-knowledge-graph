@@ -1,0 +1,192 @@
+{
+ "title": "How an essay is built",
+ "intro": "You are learning what the beginning, middle and end of an essay do, and how to test the order of your points.",
+ "errors": {
+  "intro-as-body": {
+   "means": "You took an opening for a point of the body. It may hold a fact.",
+   "next": "Ask whether it leads to the question or supports an answer."
+  },
+  "intro-as-end": {
+   "means": "You took an opening for an ending. Both speak of the whole.",
+   "next": "Ask whether the reader has seen any support yet."
+  },
+  "body-as-intro": {
+   "means": "You took a point for an opening. It could catch the reader.",
+   "next": "Ask whether it supports a claim given before."
+  },
+  "body-as-end": {
+   "means": "You took a point for an ending. It may sound sure.",
+   "next": "Ask whether it adds new support."
+  },
+  "end-as-intro": {
+   "means": "You took an ending for an opening. Both speak of the whole.",
+   "next": "Ask whether it looks back on something shown."
+  },
+  "end-as-body": {
+   "means": "You took an ending for a point. It holds a thought.",
+   "next": "Ask whether it brings new support or says what follows."
+  },
+  "sees-another-fault": {
+   "means": "You named a fault that the outline does not have. You may have read only one line.",
+   "next": "Compare the lines two by two."
+  },
+  "finds-a-fault-in-order": {
+   "means": "You found a fault in a sound outline, perhaps because you expect one.",
+   "next": "After each line, say “and this supports the claim, because …”"
+  },
+  "overlooks-the-fault": {
+   "means": "You called a faulty outline sound. Each line may be fine alone.",
+   "next": "Read the claim again before each line."
+  }
+ },
+ "tasks": {
+  "front-middle-or-end": {
+   "title": "Front, middle or end?",
+   "about": "This checks that you can tell in which part of an essay a sentence does its work."
+  },
+  "read-only-the-outline": {
+   "title": "Read only the outline",
+   "about": "This checks that you can find the fault in an outline, or see that there is none."
+  },
+  "one-pile-two-orders": {
+   "title": "One pile, two orders",
+   "materials": "slips of paper, pencil",
+   "setup": "An invented claim:\n{c}\nPoints:\n{p}",
+   "say": "Write each point on a slip. You have two readers: {r}. Choose one. Lay the slips in the best order for this reader. Which question will they ask first? Now switch to the other reader. What moves? Write a first and a last sentence for one order. Defend it in two sentences: “This comes before that, because …”",
+   "watch": [
+    {
+     "see": "If both orders are the same:",
+     "means": "You may have your own order in mind, not the reader’s.",
+     "next": "Write down the first worry of each reader."
+    },
+    {
+     "see": "If a slip fits nowhere:",
+     "means": "It may not serve the claim.",
+     "next": "Leave it out, or change the claim."
+    },
+    {
+     "see": "If your last sentence only repeats the claim:",
+     "means": "A look back is fine, but it can do more.",
+     "next": "Add what should happen next, or what stays open."
+    },
+    {
+     "see": "If you put the hardest objection last:",
+     "means": "The reader then leaves with it.",
+     "next": "Answer it in the middle, or answer it fully at the end."
+    }
+   ]
+  },
+  "reverse-outline": {
+   "title": "Outline it backward",
+   "materials": "the text, paper, pencil",
+   "setup": "Take {t}.",
+   "say": "Write one line for each paragraph: what does it say or do? Cover the text and read only your lines. Where do you stumble? Mark what is said twice, beside the point, out of order, or promised and never done. Name the plan of the order: time, problem and solution, part by part, known to new, or something else. Move or drop one line. What gets better, and what worse? If the text is yours, mend one place now.",
+   "watch": [
+    {
+     "see": "If your lines name subjects, such as “the river”:",
+     "means": "A subject is not yet a point.",
+     "next": "Write what the paragraph says about the river."
+    },
+    {
+     "see": "If a paragraph needs two lines:",
+     "means": "It may do two jobs.",
+     "next": "See whether it should be split."
+    },
+    {
+     "see": "If you find no fault:",
+     "means": "That is good.",
+     "next": "Name what holds the order together, then try two paragraphs swapped."
+    },
+    {
+     "see": "If there is no claim in the text:",
+     "means": "An encyclopedia informs: it has a subject, not a claim.",
+     "next": "Ask which question each paragraph answers."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "part": "These sentences come from essays on different subjects. In which part does this one most likely stand? Tap one. Then tap the check mark.",
+  "part.i": "It opens a question or names a claim that is still to be shown.",
+  "part.b": "It brings a reason, a case or a number for the claim.",
+  "part.c": "It takes the support as given and draws something from it.",
+  "part.i1": "It opens a question.",
+  "part.b1": "It gives one reason with its support.",
+  "part.c1": "It draws one thought from all three.",
+  "part.i2": "It names a claim and a plan.",
+  "part.b2": "It gives a case with a number.",
+  "part.c2": "It takes the support as given and goes one step on.",
+  "part.i3": "It prepares the reader for what comes.",
+  "part.b3": "It meets an objection with an answer.",
+  "part.c3": "It gives a result and a next step.",
+  "part.i4": "It says what will follow.",
+  "part.b4": "It gives the first of several cases.",
+  "part.c4": "It looks back and says what is left.",
+  "part.i5": "It names the claim before any support.",
+  "part.b5": "It ties support to the claim.",
+  "part.c5": "It draws a result from the reasons.",
+  "part.i6": "It gives the question and the plan.",
+  "part.b6": "It adds one more case.",
+  "part.c6": "The word “then” leads to the answer to the first question.",
+  "part.i7": "It says what will follow.",
+  "part.b7": "It gives support through a comparison.",
+  "part.c7": "It says how far the result reaches.",
+  "part.i8": "It introduces the subject and the claim.",
+  "part.b8": "It adds one more point.",
+  "part.c8": "It draws a thought from the whole.",
+  "part.i9": "It opens the question.",
+  "part.b9": "It gives one reason from a source.",
+  "part.c9": "It looks back on the points.",
+  "part.i10": "It gives the claim and a word that must be made clear at the start.",
+  "part.b10": "It meets an objection with an answer.",
+  "part.c10": "It looks back and gives a next step.",
+  "outline.i1": "Read the claim and the outline, one line for each paragraph. What is the main fault? Tap one. Then tap the check mark.",
+  "outline.i1.why": "Points 1 and 2 say the same in other words.",
+  "outline.i2": "Read the claim and the outline, one line for each paragraph. What is the main fault? Tap one. Then tap the check mark.",
+  "outline.i2.why": "A reader first wants to know what is wrong with the old pump.",
+  "outline.i3": "Read the claim and the outline, one line for each paragraph. What is the main fault? Tap one. Then tap the check mark.",
+  "outline.i3.why": "The fish may be true, but they are beside the point.",
+  "outline.i4": "Read the claim and the outline, one line for each paragraph. What is the main fault? Tap one. Then tap the check mark.",
+  "outline.i4.why": "The points say why it matters, that it can be done and what for.",
+  "outline.i5": "Read the claim and the outline, one line for each paragraph. What is the main fault? Tap one. Then tap the check mark.",
+  "outline.i5.why": "Nothing is said about starting later.",
+  "outline.i6": "Read the claim and the outline, one line for each paragraph. What is the main fault? Tap one. Then tap the check mark.",
+  "outline.i6.why": "A change over time is easiest to follow in its order.",
+  "outline.i7": "Read the claim and the outline, one line for each paragraph. What is the main fault? Tap one. Then tap the check mark.",
+  "outline.i7.why": "The points say what bees need, what is missing and what would help.",
+  "outline.i8": "Read the claim and the outline, one line for each paragraph. What is the main fault? Tap one. Then tap the check mark.",
+  "outline.i8.why": "The uncle’s collection gives no reason for the bus.",
+  "outline.i9": "Read the claim and the outline, one line for each paragraph. What is the main fault? Tap one. Then tap the check mark.",
+  "outline.i9.why": "Shade and cool under trees are one point.",
+  "outline.i10": "Read the claim and the outline, one line for each paragraph. What is the main fault? Tap one. Then tap the check mark.",
+  "outline.i10.why": "The reason for the move stands last.",
+  "outline.i11": "Read the claim and the outline, one line for each paragraph. What is the main fault? Tap one. Then tap the check mark.",
+  "outline.i11.why": "The owls are missing, so nothing is compared.",
+  "outline.i12": "Read the claim and the outline, one line for each paragraph. What is the main fault? Tap one. Then tap the check mark.",
+  "outline.i12.why": "The points go from before, to the change, to the effect.",
+  "outline.i13": "Read the claim and the outline, one line for each paragraph. What is the main fault? Tap one. Then tap the check mark.",
+  "outline.i13.why": "Iron says nothing about the center of the house.",
+  "outline.i14": "Read the claim and the outline, one line for each paragraph. What is the main fault? Tap one. Then tap the check mark.",
+  "outline.i14.why": "The first step stands second.",
+  "outline.i15": "Read the claim and the outline, one line for each paragraph. What is the main fault? Tap one. Then tap the check mark.",
+  "outline.i15.why": "Nothing is said about “warmer.”",
+  "outline.i16": "Read the claim and the outline, one line for each paragraph. What is the main fault? Tap one. Then tap the check mark.",
+  "outline.i16.why": "Points 1 and 2 are one point.",
+  "outline.i17": "Read the claim and the outline, one line for each paragraph. What is the main fault? Tap one. Then tap the check mark.",
+  "outline.i17.why": "The points say the danger, how it shows and what can be paid.",
+  "outline.i18": "Read the claim and the outline, one line for each paragraph. What is the main fault? Tap one. Then tap the check mark.",
+  "outline.i18.why": "The need stands last, after the details of the plan.",
+  "outline.i19": "Read the claim and the outline, one line for each paragraph. What is the main fault? Tap one. Then tap the check mark.",
+  "outline.i19.why": "The grass has nothing to do with skills.",
+  "outline.i20": "Read the claim and the outline, one line for each paragraph. What is the main fault? Tap one. Then tap the check mark.",
+  "outline.i20.why": "A change over the years reads best from early to late.",
+  "outline.i21": "Read the claim and the outline, one line for each paragraph. What is the main fault? Tap one. Then tap the check mark.",
+  "outline.i21.why": "The points give three separate reasons why people come.",
+  "outline.i22": "Read the claim and the outline, one line for each paragraph. What is the main fault? Tap one. Then tap the check mark.",
+  "outline.i22.why": "Nothing is said about selling.",
+  "outline.i23": "Read the claim and the outline, one line for each paragraph. What is the main fault? Tap one. Then tap the check mark.",
+  "outline.i23.why": "Points 1 and 3 are one point.",
+  "outline.i24": "Read the claim and the outline, one line for each paragraph. What is the main fault? Tap one. Then tap the check mark.",
+  "outline.i24.why": "The points go from before, to the event, to what changed."
+ }
+}

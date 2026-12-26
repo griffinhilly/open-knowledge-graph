@@ -1,0 +1,920 @@
+{
+ "topic": "paint-color-and-finish-selection",
+ "learner": "self",
+ "understand": {
+  "light": "a color on a wall is paint plus light: change the light, and the same paint looks different",
+  "around": "floor, furniture and the wall next to it change how a color looks, although the paint is the same",
+  "shine": "sheen is a second choice: more shine wipes easier and shows more bumps",
+  "test": "a fair test shows two coats on a large piece, on the wall it is meant for, morning, noon and evening",
+  "order": "room and use first, then sheen, then color, then one sample; the whole wall comes last",
+  "who": "you look, compare and plan with cardboard; a grown-up paints, after the age of the old paint is known"
+ },
+ "can": {
+  "why": {
+   "claim": "recognize",
+   "does": "names what changed the look of a color"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "judges a test, a sheen or a claim"
+  },
+  "mix": {
+   "claim": "produce",
+   "does": "shares an amount in a given ratio"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "tests one color under three conditions and decides"
+  }
+ },
+ "errors": {
+  "mixes-the-jobs": {
+   "looks": "gives one part or step the job of another",
+   "suggests": "may know the names but not yet what each one does",
+   "next": "say in one sentence what this thing does; then compare with the group names"
+  },
+  "sure-too-soon": {
+   "looks": "calls something proved that is only possible",
+   "suggests": "may take one sign for the whole story",
+   "next": "name one other cause that would leave the same sign"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or a bigger size",
+   "suggests": "may think that more always helps",
+   "next": "ask: where does the extra go?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "old-rule": {
+   "looks": "uses a rule that many people repeat",
+   "suggests": "may have heard it often and never tested it",
+   "next": "ask: what would have to be true for this rule to work here?"
+  },
+  "reads-past-the-case": {
+   "looks": "overlooks a word or a number in the case",
+   "suggests": "may have read fast",
+   "next": "read the case again and put a finger on each number, time and place"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer that does not fit the case",
+   "suggests": "may not have met this fact yet",
+   "next": "read the reason, then find the word in the case that points to it"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  },
+  "acts-too-early": {
+   "looks": "starts before one important thing is known",
+   "suggests": "may want to see progress",
+   "next": "ask: which single fact could change the plan? get that first"
+  },
+  "treats-the-trace": {
+   "looks": "cleans, covers or paints the sign and leaves the cause",
+   "suggests": "may think that what is out of sight is mended",
+   "next": "ask: what made this, and is it still there?"
+  },
+  "look-as-l": {
+   "looks": "chooses this group by mistake",
+   "suggests": "Light plays a part in every color that you see. But the light is not what differs here.",
+   "next": "Ask what is not the same in the two looks."
+  },
+  "look-as-n": {
+   "looks": "chooses this group by mistake",
+   "suggests": "Other colors are nearly always close by. But they are not what changed the look here.",
+   "next": "Cover the neighbors in your mind: would it still look different?"
+  },
+  "look-as-s": {
+   "looks": "chooses this group by mistake",
+   "suggests": "Paint that looks different may seem shinier or duller. But the finish is not what differs here.",
+   "next": "Ask whether you would see a mirrored light."
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-changed-it",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "chg",
+    "groups": {
+     "l": "the light that falls on it",
+     "n": "the colors around it",
+     "s": "the shine of the finish",
+     "c": "the coat or the ground below"
+    },
+    "items": [
+     {
+      "t": "The gray wall turns bluish on a cloudy noon.",
+      "g": "l",
+      "e": {
+       "n": "look-as-n",
+       "s": "look-as-s",
+       "c": "sure-too-soon"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "In the evening, under yellow bulbs, white looks like cream.",
+      "g": "l",
+      "e": {
+       "n": "look-as-n",
+       "s": "look-as-s",
+       "c": "sure-too-soon"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A store clerk's sample card looked pinker under the tubes there.",
+      "g": "l",
+      "e": {
+       "n": "look-as-n",
+       "s": "look-as-s",
+       "c": "sure-too-soon"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "At sunset the beige hall glows orange.",
+      "g": "l",
+      "e": {
+       "n": "look-as-n",
+       "s": "look-as-s",
+       "c": "sure-too-soon"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "New bulbs marked 5000 K make the green kitchen look cooler.",
+      "g": "l",
+      "e": {
+       "n": "look-as-n",
+       "s": "look-as-s",
+       "c": "sure-too-soon"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The wall by the window is pale, and its far end looks darker.",
+      "g": "l",
+      "e": {
+       "n": "look-as-n",
+       "s": "look-as-s",
+       "c": "sure-too-soon"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The room facing north seems grayer than its twin facing south.",
+      "g": "l",
+      "e": {
+       "n": "look-as-n",
+       "s": "look-as-s",
+       "c": "sure-too-soon"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "With the shutters closed, the red door is almost brown.",
+      "g": "l",
+      "e": {
+       "n": "look-as-n",
+       "s": "look-as-s",
+       "c": "sure-too-soon"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Beside a white door, the pale yellow looks strong.",
+      "g": "n",
+      "e": {
+       "l": "look-as-l",
+       "s": "look-as-s",
+       "c": "sure-too-soon"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The gray seems green since the red sofa arrived.",
+      "g": "n",
+      "e": {
+       "l": "look-as-l",
+       "s": "look-as-s",
+       "c": "sure-too-soon"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "On the big wall the blue looks bolder than on the tiny card.",
+      "g": "n",
+      "e": {
+       "l": "look-as-l",
+       "s": "look-as-s",
+       "c": "sure-too-soon"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A brown floor makes the beige walls look pale.",
+      "g": "n",
+      "e": {
+       "l": "look-as-l",
+       "s": "look-as-s",
+       "c": "sure-too-soon"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "In front of black shelves, the same gray appears light.",
+      "g": "n",
+      "e": {
+       "l": "look-as-l",
+       "s": "look-as-s",
+       "c": "sure-too-soon"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The cream wall looks dirty next to new white trim.",
+      "g": "n",
+      "e": {
+       "l": "look-as-l",
+       "s": "look-as-s",
+       "c": "sure-too-soon"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "One orange curtain, and the plain wall looks a bit blue.",
+      "g": "n",
+      "e": {
+       "l": "look-as-l",
+       "s": "look-as-s",
+       "c": "sure-too-soon"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A sample taped onto the old yellow wall seems purple.",
+      "g": "n",
+      "e": {
+       "l": "look-as-l",
+       "s": "look-as-s",
+       "c": "sure-too-soon"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "From the side the hall wall gleams, and the color washes out.",
+      "g": "s",
+      "e": {
+       "l": "look-as-l",
+       "n": "look-as-n",
+       "c": "sure-too-soon"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Trim and wall have one color number, and the trim looks deeper.",
+      "g": "s",
+      "e": {
+       "l": "look-as-l",
+       "n": "look-as-n",
+       "c": "sure-too-soon"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Small bumps show up on the door and not on the ceiling.",
+      "g": "s",
+      "e": {
+       "l": "look-as-l",
+       "n": "look-as-n",
+       "c": "sure-too-soon"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "On the glossy wall the lamp shows as a bright spot, on the flat ceiling it does not.",
+      "g": "s",
+      "e": {
+       "l": "look-as-l",
+       "n": "look-as-n",
+       "c": "sure-too-soon"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The dull sample card is one shade off from the glossy one.",
+      "g": "s",
+      "e": {
+       "l": "look-as-l",
+       "n": "look-as-n",
+       "c": "sure-too-soon"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The satin wall seems lighter when you walk past than when you face it.",
+      "g": "s",
+      "e": {
+       "l": "look-as-l",
+       "n": "look-as-n",
+       "c": "sure-too-soon"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Where a sleeve rubbed for years, the flat wall gleams a little.",
+      "g": "s",
+      "e": {
+       "l": "look-as-l",
+       "n": "look-as-n",
+       "c": "sure-too-soon"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Two cans of the same color, one flat, one eggshell: the patch shows.",
+      "g": "s",
+      "e": {
+       "l": "look-as-l",
+       "n": "look-as-n",
+       "c": "sure-too-soon"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "After one coat the old green shines through the cream.",
+      "g": "c",
+      "e": {
+       "l": "sure-too-soon",
+       "n": "sure-too-soon",
+       "s": "look-as-s"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The strip painted an hour ago does not match the dry one.",
+      "g": "c",
+      "e": {
+       "l": "sure-too-soon",
+       "n": "sure-too-soon",
+       "s": "look-as-s"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Bare filler has left dull, darker spots.",
+      "g": "c",
+      "e": {
+       "l": "sure-too-soon",
+       "n": "sure-too-soon",
+       "s": "look-as-s"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The sample on brown cardboard is darker than the one on white.",
+      "g": "c",
+      "e": {
+       "l": "sure-too-soon",
+       "n": "sure-too-soon",
+       "s": "look-as-s"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "One half was rolled twice, the other three times.",
+      "g": "c",
+      "e": {
+       "l": "sure-too-soon",
+       "n": "sure-too-soon",
+       "s": "look-as-s"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "An old water ring comes back as a yellow edge.",
+      "g": "c",
+      "e": {
+       "l": "sure-too-soon",
+       "n": "sure-too-soon",
+       "s": "look-as-s"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "The can was not stirred, and the last corner is too light.",
+      "g": "c",
+      "e": {
+       "l": "sure-too-soon",
+       "n": "sure-too-soon",
+       "s": "look-as-s"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Yellow over a black wall looks like mustard.",
+      "g": "c",
+      "e": {
+       "l": "sure-too-soon",
+       "n": "sure-too-soon",
+       "s": "look-as-s"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "choose-and-test",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pick",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A chip is as big as a stamp. The wall is 12 feet long.",
+      "a": "A large piece of cardboard with two coats",
+      "no": {
+       "A second chip from the same store": "more-is-better",
+       "A photo of the chip": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "You look at the sample once, at noon.",
+      "a": "Morning and evening, with the lamps on",
+      "no": {
+       "Never again: noon is best": "old-rule",
+       "Noon on the next day": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A sample is painted right on the old yellow wall.",
+      "a": "The yellow around the sample",
+      "no": {
+       "The size of the brush": "does-not-know-it-yet",
+       "The time of the year": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Three samples hang on three different walls.",
+      "a": "Each one gets its own light",
+      "no": {
+       "Three is too few": "more-is-better",
+       "Walls cannot be compared": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The label of the bulbs says 2700 K, the store has 4000 K.",
+      "a": "At home",
+      "no": {
+       "In the store, where the number is higher": "reads-past-the-case",
+       "It is the same": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "LRV tells how much light a paint sends back, from 0 for black to 100 for white. Paint A has 70, paint B 25.",
+      "a": "A",
+      "no": {
+       "B, since a low number means less loss": "reads-past-the-case",
+       "Both the same, if the lamp is strong": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Paint A has an LRV of 60. A wall gets 200 units of light.",
+      "a": "120",
+      "no": {
+       "60": "reads-past-the-case",
+       "140": "wrong-number"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“This paint is named Morning Sun, so it makes the room sunny.”",
+      "a": "Nothing you can rely on",
+      "no": {
+       "The hour at which it looks best": "goes-by-the-look",
+       "Its LRV, if you know how to read such names": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A hall where bicycles are parked. The walls are smooth and sound.",
+      "a": "Satin",
+      "no": {
+       "Flat, so that no bump shows on the wall": "reads-past-the-case",
+       "High gloss on walls and ceiling": "more-is-better"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A bumpy old plaster ceiling in a bedroom, nobody touches it.",
+      "a": "Flat",
+      "no": {
+       "Semi-gloss, since shine always looks newer and cleaner": "old-rule",
+       "Gloss": "more-is-better"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Bathroom walls, a fan, daily showers.",
+      "a": "Satin or semi-gloss",
+      "no": {
+       "Flat, because damp air needs a dull wall": "old-rule",
+       "Chalk": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A bathroom without a fan gets “mold-proof” gloss paint.",
+      "a": "No, the damp air stays",
+      "no": {
+       "Yes, for as long as the label is on the can": "old-rule",
+       "Yes, because gloss is waterproof and mold needs a wall": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The family loves a dark green. The living room gets little sun.",
+      "a": "Test it; dark can be right if they like it cozy",
+      "no": {
+       "It is forbidden in a dim room": "old-rule",
+       "Take it twice as dark": "more-is-better"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Color A looks great by day and gloomy in the evening. The room is used after supper.",
+      "a": "The evening",
+      "no": {
+       "The day, since daylight shows the true color of everything": "old-rule",
+       "The store's advice": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Two grays look equal on the table. On the wall one turns purple.",
+      "a": "The tint, which other light brings out",
+      "no": {
+       "A mistake in the shop": "sure-too-soon",
+       "The price": "goes-by-price"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "One wall in color A, sheen satin. The patch is done with color A, sheen flat.",
+      "a": "Yes, above all from the side",
+      "no": {
+       "No, the number is the same, and the number decides everything": "old-rule",
+       "Only by painters": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A bright red is wanted over white.",
+      "a": "Red covers better over it",
+      "no": {
+       "Gray makes red cheaper by the gallon": "goes-by-price",
+       "Gray makes the red dry faster": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The bedroom from 1960 will be painted. The old paint is chalky.",
+      "a": "A lead test",
+      "no": {
+       "Two samples of the new color, hung side by side": "acts-too-early",
+       "A coat of gloss to seal the chalk in": "treats-the-trace"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A quart costs 22 dollars, a sample jar 6. The wrong gallon costs 48.",
+      "a": "42 dollars",
+      "no": {
+       "54 dollars": "wrong-number",
+       "26 dollars": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“Eggshell and satin are the same everywhere.”",
+      "a": "No, each maker draws the line a little differently",
+      "no": {
+       "Yes, a law sets the shine of each finish by number": "old-rule",
+       "Yes, both are names for flat paint": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Your cousin picks trim in the wall color, only shinier.",
+      "a": "Set the trim off quietly",
+      "no": {
+       "Make the trim disappear": "reads-past-the-case",
+       "Change the wall's color": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A screen photo of a painted room shows the perfect blue.",
+      "a": "Camera and screen change colors",
+      "no": {
+       "Blue looks the same in every room": "old-rule",
+       "The photo was taken from too close": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The room has a red carpet that stays.",
+      "a": "Right above the carpet",
+      "no": {
+       "In the garage, where nothing disturbs the eye": "reads-past-the-case",
+       "On the carpet": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A renter wants a purple wall.",
+      "a": "The landlord's yes in writing",
+      "no": {
+       "A dark primer, so that one coat is enough": "acts-too-early",
+       "A small corner as a surprise": "acts-too-early"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“We need no sample, the neighbor has the same color, and it looks lovely there.”",
+      "a": "Light, floor and size of the room",
+      "no": {
+       "Nothing, the number is the same": "old-rule",
+       "The age of the paint in the can": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A child's room: the walls get fingerprints at 3 feet. Above that nobody touches them.",
+      "a": "A washable finish below, a duller one above",
+      "no": {
+       "Gloss up to the ceiling": "more-is-better",
+       "Flat paint on the whole wall": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A sample looks fine wet.",
+      "a": "When both coats are dry",
+      "no": {
+       "At once, before the color can fade in the air": "reads-past-the-case",
+       "After the whole wall is done": "acts-too-early"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "One ceiling lamp shines along the wall from above.",
+      "a": "Semi-gloss",
+      "no": {
+       "Flat, since it swallows the light of the lamp": "mixes-the-jobs",
+       "All of them the same": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The family argues: blue or green. Both samples hang for three days.",
+      "a": "Each one writes down what they saw, and when",
+      "no": {
+       "The loudest voice wins, so that the painter can start": "does-not-know-it-yet",
+       "Mix both cans": "more-is-better"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Old paint on the trim may hold lead. Nobody plans to sand.",
+      "a": "Yes, ask before anybody cleans, scrapes or preps it",
+      "no": {
+       "No, lead is only a matter of the color and not of the work": "old-rule",
+       "No, trim is too small": "goes-by-the-look"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "share-the-mix",
+   "can": "mix",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "share",
+     "solve"
+    ]
+   },
+   "note": "read as: parts of white and parts of color; the second form scales a mix up"
+  },
+  {
+   "id": "one-color-three-lights",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "does the color around it matter?",
+      "do": "one square lies on white paper, its twin on the strong color",
+      "key": "the two look different, although they come from one sheet. On white it often seems darker; on a strong color it leans the other way"
+     },
+     {
+      "q": "does the lamp matter?",
+      "do": "look at one square by the window, then under a lamp in the evening",
+      "key": "many lamps make it yellower. If you see no change, your lamp is close to daylight"
+     },
+     {
+      "q": "does the angle matter?",
+      "do": "one square stays dull; its twin lies under a sheet of clear plastic; look from the front, then low from the side",
+      "key": "from the front they are close, from the side the plastic gleams and hides the color. That is sheen"
+     },
+     {
+      "q": "does the size matter?",
+      "do": "look at a whole sheet of the color, then at a stamp-sized piece of the same sheet on white",
+      "key": "most people see the large one as stronger. If you do not, write that down; eyes differ"
+     }
+    ]
+   },
+   "materials": "two equal squares cut from one sheet of colored paper, white paper, one sheet in a strong color, a flashlight or a desk lamp that is already in place, pencil",
+   "setup": "the question of today: {q}",
+   "ask": "write what you expect | set it up: {do} | look from 6 feet away, then write one sentence: lighter, darker, warmer, cooler? | swap the two squares, to be sure that the paper is the same | compare: {key} | now the room: name one wall at home where this would matter, and say what you would test there",
+   "watch": [
+    {
+     "see": "If you see no difference",
+     "means": "Eyes, lamps and papers differ.",
+     "next": "Try a stronger color around it or a darker room."
+    },
+    {
+     "see": "If you are sure that the squares are two papers",
+     "means": "That is how strong the effect is.",
+     "next": "Lay them edge to edge on white."
+    },
+    {
+     "see": "If your sentence says only “nicer”",
+     "means": "Nice is a taste and no observation.",
+     "next": "Use lighter, darker, warmer or cooler."
+    },
+    {
+     "see": "If you have named a wall at home",
+     "means": "Now you can plan a real test.",
+     "next": "Ask a grown-up for a large piece of cardboard and a sample."
+    }
+   ],
+   "safety": "paper and light only; no paint, no wall | the lamp stays where it is; nothing lies on or against a bulb | no flashlight into eyes | clear plastic: a small sheet, never a bag, away from small children | Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up."
+  }
+ ],
+ "lines": {
+  "chg": "The paint in the can is the same. What makes it look different here?",
+  "chg.l": "another light sends other colors back to the eye",
+  "chg.n": "the eye compares a color with its neighbors",
+  "chg.s": "shine throws light back like a weak mirror",
+  "chg.c": "too thin, still wet, or something shows through",
+  "chg.w1": "daylight under clouds is bluish",
+  "chg.w2": "warm bulbs add yellow and orange",
+  "chg.w3": "the store and the home have different lamps",
+  "chg.w4": "low sun sends mostly warm colors",
+  "chg.w5": "a higher K number means bluer light",
+  "chg.w6": "less light reaches the far end",
+  "chg.w7": "a north room in the US gets no direct sun for most of the year",
+  "chg.w8": "little light leaves little color to see",
+  "chg.w9": "next to pure white, any tint stands out",
+  "chg.w10": "the eye adds the opposite of a strong color",
+  "chg.w11": "a large field with nothing beside it seems stronger",
+  "chg.w12": "next to dark, a middle tone looks lighter",
+  "chg.w13": "contrast with black lifts it",
+  "chg.w14": "cream and pure white side by side show each other's tint",
+  "chg.w15": "a strong orange pushes its neighbor toward blue",
+  "chg.w16": "the old color around the sample pulls the eye",
+  "chg.w17": "at a flat angle a satin wall mirrors the light",
+  "chg.w18": "a smooth, shiny film shows color deeper and mirrors more",
+  "chg.w19": "gloss draws a bright line along each bump",
+  "chg.w20": "the film mirrors the lamp",
+  "chg.w21": "one color, two finishes, two looks",
+  "chg.w22": "the mirror effect changes with the angle",
+  "chg.w23": "rubbing polishes a flat finish",
+  "chg.w24": "they send back light in different ways",
+  "chg.w25": "one coat did not cover",
+  "chg.w26": "most paint changes as it dries",
+  "chg.w27": "filler drinks paint; primer was missing",
+  "chg.w28": "the ground shows through a thin coat",
+  "chg.w29": "a pale paint gets fuller with each coat",
+  "chg.w30": "the stain bleeds through; the leak is found first, then a stain blocker",
+  "chg.w31": "the pigment had sunk to the bottom",
+  "chg.w32": "black shows through; a primer comes first",
+  "pick.i1": "What is a better test?",
+  "pick.i1.why": "a big field shows the color as strongly as the wall will",
+  "pick.i2": "When else do you look?",
+  "pick.i2.why": "the room is used at other hours, in other light",
+  "pick.i3": "What disturbs the eye?",
+  "pick.i3.why": "a white border around the sample stops the yellow from pulling",
+  "pick.i4": "Why is this no fair test?",
+  "pick.i4.why": "hang them side by side, then move them together",
+  "pick.i5": "Where will white look more yellow?",
+  "pick.i5.why": "the lower the K number, the warmer the light",
+  "pick.i6": "Which one makes a dim room lighter?",
+  "pick.i6.why": "A sends back almost three times as much light",
+  "pick.i7": "How many units come back?",
+  "pick.i7.why": "60 percent of 200 is 120",
+  "pick.i8": "What does the name tell you?",
+  "pick.i8.why": "names sell; the number and the sample tell",
+  "pick.i9": "Which sheen fits?",
+  "pick.i9.why": "a busy hall needs wiping, and satin stands it",
+  "pick.i10": "Which sheen hides most?",
+  "pick.i10.why": "a flat finish throws no bright lines along the bumps",
+  "pick.i11": "What do paint makers suggest?",
+  "pick.i11.why": "these finishes are easier to wipe; the fan still carries the damp out",
+  "pick.i12": "Will the paint alone keep mold away?",
+  "pick.i12.why": "damp has to leave; paint cannot carry it out",
+  "pick.i13": "What is an honest answer?",
+  "pick.i13.why": "taste is theirs, and the sample shows what they will get",
+  "pick.i14": "What counts more?",
+  "pick.i14.why": "a color is chosen for the hours in which people see it",
+  "pick.i15": "What did the table hide?",
+  "pick.i15.why": "two paints can match in one light and part in another",
+  "pick.i16": "Will the patch be seen?",
+  "pick.i16.why": "shine must match too",
+  "pick.i17": "Why does the maker suggest a gray primer?",
+  "pick.i17.why": "some reds are see-through, and a tinted ground helps them cover",
+  "pick.i18": "What comes before the color?",
+  "pick.i18.why": "chalky paint gives off dust; before 1978 it may hold lead",
+  "pick.i19": "How much would a wrong gallon cost beyond a jar?",
+  "pick.i19.why": "48 less 6 is 42 (prices are invented)",
+  "pick.i20": "Is that so?",
+  "pick.i20.why": "compare the makers' cards and stay with one maker in one room",
+  "pick.i21": "What will it do?",
+  "pick.i21.why": "one color, two finishes: the edge shows by its shine",
+  "pick.i22": "Why can it fool you?",
+  "pick.i22.why": "no two screens show the same blue",
+  "pick.i23": "Where do you test the wall color?",
+  "pick.i23.why": "carpet and wall will be seen together every day",
+  "pick.i24": "What comes first?",
+  "pick.i24.why": "many leases ask for the old color back",
+  "pick.i25": "What is different at your place?",
+  "pick.i25.why": "the number is the same, the look is not",
+  "pick.i26": "What is a clever plan?",
+  "pick.i26.why": "each part gets what its use asks for",
+  "pick.i27": "When do you judge it?",
+  "pick.i27.why": "paint often dries to another shade",
+  "pick.i28": "Which sheen makes trouble there?",
+  "pick.i28.why": "light that grazes a shiny wall shows each wave",
+  "pick.i29": "What is a good way to decide?",
+  "pick.i29.why": "notes from different hours turn taste into something to talk about",
+  "pick.i30": "Is a new color by itself still a topic for the test?",
+  "pick.i30.why": "work before the first coat nearly always rubs or scrapes the old paint"
+ },
+ "jobs": "counterexample: choose-and-test (rules with “always”); find the error: choose-and-test (tests that are not fair); new place: one-color-three-lights",
+ "left_out": {
+  "which product, primer and how many cans": "in paint-product-selection-by-application",
+  "brush and roller": "in paint-brush-and-roller-techniques"
+ },
+ "sources": [
+  "https://www.sherwin-williams.com/en-us/project-center/paint-sheen-guide.html (opened: flat for ceilings and uneven walls, satin for halls and children’s rooms, semi-gloss for kitchens, baths and trim)",
+  "https://www.kylieminteriors.ca/paint-colors-and-lrv-the-ultimate-guide-to-choosing-the-right-color/ (summary only: LRV from 0 to 100)",
+  "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home (opened)",
+  "from memory, please check: north light, kelvin numbers, gray primer under some reds, paint that changes as it dries",
+  "prices are invented"
+ ]
+}

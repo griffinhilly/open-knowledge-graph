@@ -1,0 +1,799 @@
+{
+ "topic": "transitions-and-cohesion",
+ "learner": "self",
+ "understand": {
+  "two": "two means tie sentences: link words that name a relation (nevertheless, therefore, for instance) and ties without link words (a word taken up again, a pronoun, this plus a noun)",
+  "first": "the relation comes first; a link word can only name it",
+  "cannot": "where two sentences have nothing to do with each other, no link word helps: change the order, add the missing step or cut",
+  "known": "it often reads easily when a sentence begins with something known and ends with something new",
+  "many": "a link word at every sentence tires; often the order is enough",
+  "differ": "some linking words name one relation in several strengths: but, however, nevertheless"
+ },
+ "can": {
+  "link": {
+   "claim": "explain",
+   "does": "judges a link word: it fits, another is needed, or none can help"
+  },
+  "go": {
+   "claim": "transfer",
+   "does": "chooses the next sentence by the link word or by what is known"
+  },
+  "puzzle": {
+   "claim": "explain",
+   "does": "puts a cut-up text in order and names the ties that led the way"
+  },
+  "strip": {
+   "claim": "transfer",
+   "does": "takes out link words and puts back only those that are needed"
+  }
+ },
+ "errors": {
+  "accepts-a-wrong-link": {
+   "looks": "accepts a link that says something else",
+   "suggests": "the word sounds good at that place",
+   "next": "say what the word means: and so? in spite of that? for example?"
+  },
+  "accepts-no-relation": {
+   "looks": "accepts a link between things that have no relation",
+   "suggests": "the link word makes it look like one",
+   "next": "cover the word: what has the second to do with the first?"
+  },
+  "doubts-a-good-link": {
+   "looks": "rejects a link that fits",
+   "suggests": "the word is less common",
+   "next": "say it in plain words and try again"
+  },
+  "sees-no-relation-where-one-is": {
+   "looks": "sees no relation",
+   "suggests": "the wrong word hides it",
+   "next": "cover the word: could another one stand there?"
+  },
+  "mends-what-cannot-be-mended": {
+   "looks": "thinks that another link word would do",
+   "suggests": "often it does",
+   "next": "try and, but, so, for example: does any make sense?"
+  },
+  "goes-against-the-link": {
+   "looks": "chooses an ending against the link word",
+   "suggests": "it fits the first sentence",
+   "next": "say the link word in plain words"
+  },
+  "loses-the-thread": {
+   "looks": "chooses an ending that has nothing to do with the first sentence",
+   "suggests": "it is a good sentence",
+   "next": "which thing do both sentences share?"
+  },
+  "begins-with-the-new": {
+   "looks": "chooses a sentence that begins with something new",
+   "suggests": "it says the same",
+   "next": "look only at the first three words: do we know them?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "does-the-link-hold",
+   "can": "link",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "link",
+    "groups": {
+     "k": "It fits",
+     "w": "Wrong link: another word would fit",
+     "n": "No link word can help"
+    },
+    "items": [
+     {
+      "t": "The path was under water. NEVERTHELESS, the mail came on time.",
+      "g": "k",
+      "w": "k1",
+      "e": {
+       "w": "doubts-a-good-link",
+       "n": "sees-no-relation-where-one-is"
+      }
+     },
+     {
+      "t": "The path was under water. FOR EXAMPLE, the mail came on time.",
+      "g": "w",
+      "w": "w1",
+      "e": {
+       "k": "accepts-a-wrong-link",
+       "n": "sees-no-relation-where-one-is"
+      }
+     },
+     {
+      "t": "Our cat is gray. THEREFORE, the library opens at nine.",
+      "g": "n",
+      "w": "n1",
+      "e": {
+       "k": "accepts-no-relation",
+       "w": "mends-what-cannot-be-mended"
+      }
+     },
+     {
+      "t": "Close the lid. OTHERWISE, the soup gets cold.",
+      "g": "k",
+      "w": "k2",
+      "e": {
+       "w": "doubts-a-good-link",
+       "n": "sees-no-relation-where-one-is"
+      }
+     },
+     {
+      "t": "It had not rained for months. HOWEVER, the well was dry.",
+      "g": "w",
+      "w": "w2",
+      "e": {
+       "k": "accepts-a-wrong-link",
+       "n": "sees-no-relation-where-one-is"
+      }
+     },
+     {
+      "t": "Violins are made of wood. NEVERTHELESS, my uncle was born in May.",
+      "g": "n",
+      "w": "n2",
+      "e": {
+       "k": "accepts-no-relation",
+       "w": "mends-what-cannot-be-mended"
+      }
+     },
+     {
+      "t": "Mira was cutting the bread. MEANWHILE, the cat was eating the fish.",
+      "g": "k",
+      "w": "k3",
+      "e": {
+       "w": "doubts-a-good-link",
+       "n": "sees-no-relation-where-one-is"
+      }
+     },
+     {
+      "t": "She loves cold weather. THEREFORE, she hates snow.",
+      "g": "w",
+      "w": "w3",
+      "e": {
+       "k": "accepts-a-wrong-link",
+       "n": "sees-no-relation-where-one-is"
+      }
+     },
+     {
+      "t": "The soup needs salt. FOR EXAMPLE, trains used to run on coal.",
+      "g": "n",
+      "w": "n3",
+      "e": {
+       "k": "accepts-no-relation",
+       "w": "mends-what-cannot-be-mended"
+      }
+     },
+     {
+      "t": "He did not call. INSTEAD, he sent a drawing.",
+      "g": "k",
+      "w": "k4",
+      "e": {
+       "w": "doubts-a-good-link",
+       "n": "sees-no-relation-where-one-is"
+      }
+     },
+     {
+      "t": "Some birds cannot fly. IN CONTRAST, the ostrich only runs.",
+      "g": "w",
+      "w": "w4",
+      "e": {
+       "k": "accepts-a-wrong-link",
+       "n": "sees-no-relation-where-one-is"
+      }
+     },
+     {
+      "t": "Ferns have no flowers. AS A RESULT, Ivan lost his left glove.",
+      "g": "n",
+      "w": "n4",
+      "e": {
+       "k": "accepts-no-relation",
+       "w": "mends-what-cannot-be-mended"
+      }
+     },
+     {
+      "t": "The roof leaks in three places. MOREOVER, the door does not close.",
+      "g": "k",
+      "w": "k5",
+      "e": {
+       "w": "doubts-a-good-link",
+       "n": "sees-no-relation-where-one-is"
+      }
+     },
+     {
+      "t": "He had forgotten his key. NEVERTHELESS, he had to climb through the window.",
+      "g": "w",
+      "w": "w5",
+      "e": {
+       "k": "accepts-a-wrong-link",
+       "n": "sees-no-relation-where-one-is"
+      }
+     },
+     {
+      "t": "The moon was full. IN OTHER WORDS, the recipe needs three eggs.",
+      "g": "n",
+      "w": "n5",
+      "e": {
+       "k": "accepts-no-relation",
+       "w": "mends-what-cannot-be-mended"
+      }
+     },
+     {
+      "t": "She has no car. THAT IS WHY she knows all the bus drivers.",
+      "g": "k",
+      "w": "k6",
+      "e": {
+       "w": "doubts-a-good-link",
+       "n": "sees-no-relation-where-one-is"
+      }
+     },
+     {
+      "t": "First beat the eggs. IN OTHER WORDS, add the milk.",
+      "g": "w",
+      "w": "w6",
+      "e": {
+       "k": "accepts-a-wrong-link",
+       "n": "sees-no-relation-where-one-is"
+      }
+     },
+     {
+      "t": "Chess is an old game. HOWEVER, our stairs creak.",
+      "g": "n",
+      "w": "n6",
+      "e": {
+       "k": "accepts-no-relation",
+       "w": "mends-what-cannot-be-mended"
+      }
+     },
+     {
+      "t": "Goats are good climbers. SIMILARLY, some cows find their way up steep hills.",
+      "g": "k",
+      "w": "k7",
+      "e": {
+       "w": "doubts-a-good-link",
+       "n": "sees-no-relation-where-one-is"
+      }
+     },
+     {
+      "t": "The twins look alike. LIKEWISE, one is loud and the other is silent.",
+      "g": "w",
+      "w": "w7",
+      "e": {
+       "k": "accepts-a-wrong-link",
+       "n": "sees-no-relation-where-one-is"
+      }
+     },
+     {
+      "t": "She speaks Danish. SIMILARLY, the lid does not fit the pot.",
+      "g": "n",
+      "w": "n7",
+      "e": {
+       "k": "accepts-no-relation",
+       "w": "mends-what-cannot-be-mended"
+      }
+     },
+     {
+      "t": "He is a man of few words. IN FACT, I have heard him speak only twice.",
+      "g": "k",
+      "w": "k8",
+      "e": {
+       "w": "doubts-a-good-link",
+       "n": "sees-no-relation-where-one-is"
+      }
+     },
+     {
+      "t": "The bridge was closed. MEANWHILE, we took the long way round because of it.",
+      "g": "w",
+      "w": "w8",
+      "e": {
+       "k": "accepts-a-wrong-link",
+       "n": "sees-no-relation-where-one-is"
+      }
+     },
+     {
+      "t": "Bees dance to show the way. MOREOVER, my shoes are too small.",
+      "g": "n",
+      "w": "n8",
+      "e": {
+       "k": "accepts-no-relation",
+       "w": "mends-what-cannot-be-mended"
+      }
+     },
+     {
+      "t": "Everybody thought the shop was closed. ACTUALLY, only the sign had fallen.",
+      "g": "k",
+      "w": "k9",
+      "e": {
+       "w": "doubts-a-good-link",
+       "n": "sees-no-relation-where-one-is"
+      }
+     },
+     {
+      "t": "The bakery was full of people. FOR INSTANCE, not a single roll was sold.",
+      "g": "w",
+      "w": "w9",
+      "e": {
+       "k": "accepts-a-wrong-link",
+       "n": "sees-no-relation-where-one-is"
+      }
+     },
+     {
+      "t": "The pencil broke. IN CONTRAST, Lima lies by the sea.",
+      "g": "n",
+      "w": "n9",
+      "e": {
+       "k": "accepts-no-relation",
+       "w": "mends-what-cannot-be-mended"
+      }
+     },
+     {
+      "t": "We packed the tent, the stove and the rope. FINALLY, we locked the door.",
+      "g": "k",
+      "w": "k10",
+      "e": {
+       "w": "doubts-a-good-link",
+       "n": "sees-no-relation-where-one-is"
+      }
+     },
+     {
+      "t": "The river rose overnight. INSTEAD, the lower road was flooded.",
+      "g": "w",
+      "w": "w10",
+      "e": {
+       "k": "accepts-a-wrong-link",
+       "n": "sees-no-relation-where-one-is"
+      }
+     },
+     {
+      "t": "Snails sleep in winter. THAT IS WHY the choir sang in Latin.",
+      "g": "n",
+      "w": "n10",
+      "e": {
+       "k": "accepts-no-relation",
+       "w": "mends-what-cannot-be-mended"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "go-on-from-here",
+   "can": "go",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "go",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The village has no doctor. Nevertheless, ___",
+      "a": "people there live to a great age.",
+      "no": {
+       "people have to drive an hour for help.": "goes-against-the-link",
+       "the word “village” is old.": "loses-the-thread"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Shut the gate behind you. Otherwise, ___",
+      "a": "the goats will be in the beans.",
+      "no": {
+       "the goats will stay inside.": "goes-against-the-link",
+       "gates can be green or brown.": "loses-the-thread"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Leyla did not take the stairs. Instead, ___",
+      "a": "she slid down the rail.",
+      "no": {
+       "she walked down step by step.": "goes-against-the-link",
+       "she had a sister in Izmir.": "loses-the-thread"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The hall was cold and dark. Moreover, ___",
+      "a": "it smelled of old fish.",
+      "no": {
+       "it was cozy and bright.": "goes-against-the-link",
+       "the mayor likes jazz.": "loses-the-thread"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The cooks were peeling onions. Meanwhile, ___",
+      "a": "the guests were already sitting down.",
+      "no": {
+       "the next day they rested.": "goes-against-the-link",
+       "onions grow in the ground.": "loses-the-thread"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "My aunt is careful with money. In fact, ___",
+      "a": "she still has her first coin.",
+      "no": {
+       "she spends it without thinking.": "goes-against-the-link",
+       "coins are round.": "loses-the-thread"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Everybody blamed the dog. Actually, ___",
+      "a": "it was Grandpa who ate the cake.",
+      "no": {
+       "it was the dog again.": "goes-against-the-link",
+       "the cake shop closes at six.": "loses-the-thread"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Lighthouses had to be seen from far away. That is why ___",
+      "a": "they were built tall.",
+      "no": {
+       "nobody could see them.": "goes-against-the-link",
+       "the sea is salty.": "loses-the-thread"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Bram never raises his voice. In contrast, ___",
+      "a": "his brother shouts across the yard.",
+      "no": {
+       "his brother whispers, too.": "goes-against-the-link",
+       "the yard has two trees.": "loses-the-thread"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Spiders use silk to catch food. Similarly, ___",
+      "a": "some fly larvae trap food with threads.",
+      "no": {
+       "cats catch mice without any threads.": "goes-against-the-link",
+       "silk shirts are expensive.": "loses-the-thread"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The rule is simple: first come, first served. In other words, ___",
+      "a": "whoever arrives early gets a seat.",
+      "no": {
+       "seats are kept for late guests.": "goes-against-the-link",
+       "the seats are blue.": "loses-the-thread"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Some words change their sense over time. For instance, ___",
+      "a": "“awful” once meant full of awe.",
+      "no": {
+       "the word “and” has kept its sense.": "goes-against-the-link",
+       "time flies when you read.": "loses-the-thread"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "We knocked, we rang, we shouted. Finally, ___",
+      "a": "a window opened.",
+      "no": {
+       "we knocked for the first time.": "goes-against-the-link",
+       "bells are made of metal.": "loses-the-thread"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The film is long and slow. Even so, ___",
+      "a": "I would see it again.",
+      "no": {
+       "I left before the end.": "goes-against-the-link",
+       "my seat was number nine.": "loses-the-thread"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "In the square stands an old well.",
+      "a": "The well has been dry since 1950.",
+      "no": {
+       "Since 1950 it has been dry, the well.": "begins-with-the-new",
+       "Pigeons like bread.": "loses-the-thread"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "My grandmother left me a box of letters.",
+      "a": "These letters tell of a shipwreck.",
+      "no": {
+       "A shipwreck is what these letters tell of.": "begins-with-the-new",
+       "Ships need a harbor.": "loses-the-thread"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The town gets its water from a lake in the hills.",
+      "a": "This lake freezes in January.",
+      "no": {
+       "January is the month when this lake freezes.": "begins-with-the-new",
+       "The town hall has a clock.": "loses-the-thread"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Paper was once made from old clothes.",
+      "a": "The clothes were torn, soaked and beaten.",
+      "no": {
+       "Tearing, soaking and beating came first for the clothes.": "begins-with-the-new",
+       "A shop sold hats.": "loses-the-thread"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Every evening a man in a red coat feeds the swans.",
+      "a": "He never says a word.",
+      "no": {
+       "Not a word does he ever say.": "begins-with-the-new",
+       "Red is a warm color.": "loses-the-thread"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The choir rehearses in an old brewery.",
+      "a": "The brewery still smells of malt.",
+      "no": {
+       "Malt is what the brewery still smells of.": "begins-with-the-new",
+       "Many choirs sing in Latin.": "loses-the-thread"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "In 1911 a fire destroyed the mill.",
+      "a": "The fire had started in a hay cart.",
+      "no": {
+       "A hay cart was where the fire had started.": "begins-with-the-new",
+       "Mills can have wheels or sails.": "loses-the-thread"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Tomatoes came to Europe from the Americas.",
+      "a": "There, people had grown them for centuries.",
+      "no": {
+       "For centuries people had grown them there.": "begins-with-the-new",
+       "Europe has many rivers.": "loses-the-thread"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "She folded the map and put it in her boot.",
+      "a": "That boot saved her life.",
+      "no": {
+       "Her life was saved by that boot.": "begins-with-the-new",
+       "Boots come in many sizes.": "loses-the-thread"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The council wants to cut down the lime tree.",
+      "a": "This plan has made many people angry.",
+      "no": {
+       "Many people have been made angry by this plan.": "begins-with-the-new",
+       "Limes are sour.": "loses-the-thread"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "cut-up-text",
+   "can": "puzzle",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "A “It was empty.” B “Under the stairs we found a trunk.” C “All but one thing: a ticket to Lisbon.” D “The trunk had a rusty lock, which took an hour.”",
+      "k": "B, D, A, C: “a trunk” before “the trunk”; “it”; “all but one thing” needs “empty”"
+     },
+     {
+      "t": "A “This habit saved the village.” B “Old Marta looked at the river each morning before breakfast.” C “One day in 1953 she saw that it had turned brown.” D “She rang the bell, and everybody ran uphill.”",
+      "k": "B, C, D, A or B, A, C, D: “this habit” can sum up or announce"
+     },
+     {
+      "t": "A “Instead, they talk with their feet.” B “Elephants cannot shout across thirty kilometers.” C “Others feel it through the ground.” D “A stamp or a low call makes the earth shake.”",
+      "k": "B, A, D, C: “instead” needs a “not”; “it” needs the shaking"
+     },
+     {
+      "t": "A “Then came the train.” B “For three hundred years the inn was full every night.” C “Today the owner keeps bees in the dining room.” D “Travelers now passed through without stopping.”",
+      "k": "B, A, D, C: “then,” “now,” “today” give the time"
+     }
+    ]
+   },
+   "materials": "four slips of paper, pencil",
+   "setup": "four sentences, cut apart: {t}",
+   "ask": "copy each on a slip and mix them | lay them in order; underline the word in each that points back | draw an arrow from it to the thing it points to | compare: {k} | is there a second order that works? what changes? | cut up five sentences of your own or from a book for a partner",
+   "watch": [
+    {
+     "see": "you go by feeling and cannot say why",
+     "means": "there is a small word that led you",
+     "next": "look for the, this, it, then, instead"
+    },
+    {
+     "see": "two orders work",
+     "means": "that happens",
+     "next": "say what each order stresses"
+    },
+    {
+     "see": "you find no link words",
+     "means": "most ties are other ones",
+     "next": "follow the nouns"
+    },
+    {
+     "see": "one slip fits nowhere",
+     "means": "perhaps the thing it points to is still in your hand",
+     "next": "what does “it” or “this” stand for?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "strip-the-links",
+   "can": "strip",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "“First of all, the pool is old. Furthermore, it leaks. Moreover, the water is cold. Therefore, few people come. However, the children love it. In addition, it is free.”"
+     },
+     {
+      "t": "“My uncle is a baker. Therefore, he gets up at three. Consequently, he is tired at noon. However, he never complains. In fact, he sings. For example, he sings in the car.”"
+     },
+     {
+      "t": "“The town built a new road. As a result, the inn lost its guests. Consequently, the owner sold it. Subsequently, a school moved in. Thus, it is loud again.”"
+     },
+     {
+      "t": "a paragraph of your own with many links"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a text with too many links: {t}",
+   "ask": "cross out every link word and read what is left | where is the relation clear without it? leave it out | where does the reader go the wrong way? put one back; is it the best one? | join two sentences where that helps, or change their order | count: how many links are left? say for each what it does | compare with the first version: what did the many links hide?",
+   "watch": [
+    {
+     "see": "you leave out all",
+     "means": "one turn may now be missing",
+     "next": "look for the place where the view changes: a “but” often has to stay"
+    },
+    {
+     "see": "you put another word in place of each",
+     "means": "the text is as heavy as before",
+     "next": "try none first"
+    },
+    {
+     "see": "two sentences have no relation",
+     "means": "the link word had hidden it",
+     "next": "add the missing step, or cut one"
+    },
+    {
+     "see": "a teacher asks for many links",
+     "means": "some tasks do, to make you practice",
+     "next": "use those that say what is true"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "gaps with as a result, however, for example": "paragraph-structure",
+  "order of paragraphs": "essay-organization",
+  "does the sentence belong at all": "topic-sentences-and-unity",
+  "which version flows better": "taste; only asked is which one begins with something known"
+ },
+ "sources": [
+  "https://writingcenter.unc.edu/tips-and-tools/transitions/",
+  "https://owl.purdue.edu/owl/general_writing/mechanics/sentence_clarity.html"
+ ],
+ "lines": {
+  "link": "Look at the link in capitals. What is true?",
+  "link.k": "the word names the relation that is there",
+  "link.w": "there is a relation, but the word names a different one",
+  "link.n": "the two sentences share nothing that a word could name",
+  "link.k1": "in spite of the water",
+  "link.w1": "fits: nevertheless",
+  "link.n1": "cat and library share nothing",
+  "link.k2": "if you do not",
+  "link.w2": "fits: so",
+  "link.n2": "no word can name a relation",
+  "link.k3": "at the same time",
+  "link.w3": "fits: but",
+  "link.n3": "soup and trains share nothing here",
+  "link.k4": "in place of a call",
+  "link.w4": "fits: for example",
+  "link.n4": "ferns and glove share nothing",
+  "link.k5": "one more thing of the same kind",
+  "link.w5": "fits: so",
+  "link.n5": "moon and eggs share nothing",
+  "link.k6": "the first is the cause",
+  "link.w6": "fits: then",
+  "link.n6": "nothing to set against each other",
+  "link.k7": "both climb",
+  "link.w7": "fits: but",
+  "link.n7": "no likeness",
+  "link.k8": "the second makes the first stronger",
+  "link.w8": "fits: so",
+  "link.n8": "the second adds nothing to the first",
+  "link.k9": "it corrects what was thought",
+  "link.w9": "fits: yet",
+  "link.n9": "no contrast without something shared",
+  "link.k10": "the last step",
+  "link.w10": "fits: therefore",
+  "link.n10": "the one is no cause of the other",
+  "go.i1": "Which sentence goes on in the way that the link word promises?",
+  "go.i1.why": "“nevertheless” promises something one would not expect",
+  "go.i2": "Which sentence goes on in the way that the link word promises?",
+  "go.i2.why": "“otherwise” means: if you do not",
+  "go.i3": "Which sentence goes on in the way that the link word promises?",
+  "go.i3.why": "“instead” promises what she did in place of it",
+  "go.i4": "Which sentence goes on in the way that the link word promises?",
+  "go.i4.why": "“moreover” adds one more thing of the same kind",
+  "go.i5": "Which sentence goes on in the way that the link word promises?",
+  "go.i5.why": "“meanwhile” means at the same time",
+  "go.i6": "Which sentence goes on in the way that the link word promises?",
+  "go.i6.why": "“in fact” makes the first statement stronger",
+  "go.i7": "Which sentence goes on in the way that the link word promises?",
+  "go.i7.why": "“actually” corrects what was thought",
+  "go.i8": "Which sentence goes on in the way that the link word promises?",
+  "go.i8.why": "the first sentence gives the cause",
+  "go.i9": "Which sentence goes on in the way that the link word promises?",
+  "go.i9.why": "a difference in the same matter",
+  "go.i10": "Which sentence goes on in the way that the link word promises?",
+  "go.i10.why": "a likeness in the same matter",
+  "go.i11": "Which sentence goes on in the way that the link word promises?",
+  "go.i11.why": "the same thing, said again more plainly",
+  "go.i12": "Which sentence goes on in the way that the link word promises?",
+  "go.i12.why": "one case of the first statement",
+  "go.i13": "Which sentence goes on in the way that the link word promises?",
+  "go.i13.why": "the last step after the others",
+  "go.i14": "Which sentence goes on in the way that the link word promises?",
+  "go.i14.why": "“even so” promises something one would not expect",
+  "go.i15": "Which next sentence begins with something that we know already?",
+  "go.i15.why": "“the well” takes up the end of the first sentence",
+  "go.i16": "Which next sentence begins with something that we know already?",
+  "go.i16.why": "“these letters” is known; the shipwreck is new",
+  "go.i17": "Which next sentence begins with the lake?",
+  "go.i17.why": "“this lake” takes up a thing from the first sentence",
+  "go.i18": "Which next sentence begins with something that we know already?",
+  "go.i18.why": "“the clothes” is known",
+  "go.i19": "Which next sentence begins with the person that we know already?",
+  "go.i19.why": "“he” takes up the man",
+  "go.i20": "Which next sentence begins with something that we know already?",
+  "go.i20.why": "“the brewery” is known; malt is new",
+  "go.i21": "Which next sentence begins with something that we know already?",
+  "go.i21.why": "“the fire” is known",
+  "go.i22": "Which next sentence begins by pointing back to a place?",
+  "go.i22.why": "“there” takes up the Americas",
+  "go.i23": "Which next sentence begins with the thing that was named last?",
+  "go.i23.why": "“that boot” takes up the last word",
+  "go.i24": "Which next sentence begins with words that sum up the first?",
+  "go.i24.why": "“this plan” sums up the whole first sentence"
+ }
+}

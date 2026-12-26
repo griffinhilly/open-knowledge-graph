@@ -26,56 +26,82 @@ status: validated
 # Depth and Spatial Layering in Design
 
 ## Core Idea
-Layering creates visual depth and hierarchy through overlapping, shadow, scale, color, and positioning. Foreground elements appear closer; background elements recede. Subtle depth cues help users understand which elements are interactive, which are informational, and which are contextual. Spatial layering is particularly important in 2D digital interfaces that cannot rely on physical depth.
+A flat page can look as if some things lie on top of others. The clearest sign is covering: what hides part of something is in front of it. A shadow makes a thing seem to float. On screens, layers have jobs: the ground, the content, and what needs you now. Use few layers, and give each one a meaning.
 
 ## How It's Best Learned
-Create a digital mockup with multiple layers of information (buttons, cards, modals, backgrounds). Use shadow, blur, color, and scale to communicate depth. Test whether users immediately understand which elements are interactive and how they relate.
+Work alone or with any partner. You need a sheet, slips, a card, a flashlight and a screen.
+
+1. Lay a sheet down, then slips on it, then one slip across them.
+2. Say what job each layer has.
+3. Light a card from the side and lift it. Watch the shadow move away.
+4. Draw two equal boxes. Make one float higher by its shadow alone.
+5. Look at a screen. What is ground, what is content, what is on top for a moment?
+6. Open three windows. Predict which one shows when you close the top one.
+
+If you are stuck, take two things only. Ask which one has the unbroken edge.
+
+## Common Misconceptions
+
+- “A blurry shadow means higher.” In one study people went mostly by how far the shadow had moved, hardly by blur.
+- “What is covered is gone.” It waits behind; close the thing on top.
+- “More layers make it clearer.” Each new layer has to be learned.
+- “Without shadows nobody finds the buttons.” Frames, place and words can show them too.
 
 ## Questions
 
 ```yaml
-- question: "A designer creates a digital interface where buttons, background panels, and modal dialogs all appear at the same visual depth — no shadows, no overlapping, no scale differences. What is the primary problem this creates for users?"
+- question: "Windows are opened in this order: notes, map, clock. Then the map is brought to the front. Which one shows when you close the map?"
   type: multiple-choice
   options:
-    - "The interface looks dated because flat design has fallen out of fashion"
-    - "Users cannot distinguish interactive elements from static content or understand which layer currently demands their attention"
-    - "The color palette will appear washed out without depth contrast to anchor it"
-    - "Page load times will increase because all elements are rendered at the same priority"
+    - "notes"
+    - "clock"
+    - "map"
+    - "none"
   answer: 1
-  explanation: "Depth cues serve a functional purpose: they tell users what they can interact with right now, what is temporary (like a modal), and what is background context. Without them, the hierarchy collapses — users cannot tell whether a button is clickable, whether a modal is blocking the background, or where their current focus should be. Flat design without intentional depth substitutes works by other means (color, typography), but removes depth cues entirely without replacement is a usability failure."
+  explanation: "From back to front the stack was notes, clock, map. Without the map the clock is on top."
 
-- question: "A designer adds eight distinct shadow depths to their interface to create rich visual hierarchy. What is the likely outcome?"
+- question: "A page has eleven kinds of shadows, and nobody knows what they mean. What would you try first?"
   type: multiple-choice
   options:
-    - "Users will perceive the interface as high-quality because complex shadow systems signal craftsmanship"
-    - "The interface will feel visually noisy as competing depth cues confuse hierarchy rather than clarify it"
-    - "More depth levels always improve comprehension of spatial structure"
-    - "The shadows will slow down UI animations noticeably"
-  answer: 1
-  explanation: "A well-designed depth system uses 3–5 distinct levels, each with a clear, single purpose. Eight competing elevation levels create visual noise — the user's eye cannot quickly parse which elements are at which level, and the meaning of each level becomes ambiguous. Depth should clarify hierarchy, not add complexity to it. The principle applies as much to restraint as to the presence of depth cues."
+    - "a twelfth kind"
+    - "softer edges for all eleven of them"
+    - "a brighter ground"
+    - "fewer layers, each with one job"
+  answer: 3
+  explanation: "A layer is a sign. Viewers can learn three signs quickly, eleven hardly."
 
-- question: "Depth and spatial layering in digital interfaces serve primarily an aesthetic function — making the design look polished and three-dimensional."
+- question: "When a question opens and the page behind it turns dim, the page has been deleted."
   type: true-false
   answer: false
-  explanation: "Depth cues serve a functional purpose: they communicate what is interactive right now, what layer has current priority, and what is background context. Modal dialogs dim the background to signal that the foreground element demands attention before the user can return to what is behind it. Elevated buttons signal interactivity. This functional role is primary — aesthetics are secondary. Design systems like Material Design formalize depth explicitly as a functional hierarchy tool, not a decorative choice."
+  explanation: "It waits behind the question. The dimming says: answer this first."
 
-- question: "Vivid, saturated colors tend to appear closer to the viewer, while muted, desaturated colors tend to recede — making color saturation a usable depth cue in design."
+- question: "What covers a part of another thing is seen as lying in front of it."
   type: true-false
   answer: true
-  explanation: "This principle comes from atmospheric perspective in painting and from how the visual system interprets color intensity as a proxy for distance. Designers exploit it: saturated foreground elements advance, muted backgrounds recede, reinforcing spatial hierarchy. The cue only works when saturation is applied differentially — using vivid colors uniformly eliminates the contrast that creates the perception of depth."
+  explanation: "This is the clearest sign of depth on a flat page. Color alone is much less reliable."
 
-- question: "Why does a drop shadow communicate depth in a 2D digital interface, and what visual properties of the shadow signal how high an element appears to float?"
+- question: "You want one of two equal cards to seem to float higher. What do you change in its shadow, and how could you check it?"
   type: short-answer
-  answer: "Drop shadows exploit the visual system's trained interpretation of physical shadows: when an object is elevated above a surface, it blocks light and casts a shadow. The further the object from the surface, the larger and more diffuse the shadow (because the distance between object and casting point increases). Designers replicate this: a large, soft shadow with high spread signals high elevation; a small, sharp, offset shadow signals a slight lift. By controlling shadow size, softness, and offset, designers communicate precise elevation levels even in a flat 2D medium."
-  explanation: "This is why consistent shadow systems matter in design — if shadows are applied inconsistently (a button with a large diffuse shadow next to a modal with a small sharp shadow), the depth metaphor breaks down and users lose the spatial cues they rely on to interpret the interface."
+  answer: "I move its shadow farther away from the card. Then I ask some people which card floats higher, without telling them what I changed."
+  explanation: "Lift a real card under a side light: its shadow moves away. In a study people judged height mostly by this distance."
 ```
 
 ## Explainer
 
-From your work on composition and visual organization, you know how to arrange elements on a two-dimensional surface to guide the viewer's eye. **Depth and spatial layering** extends this into a third implied dimension — not literal 3D, but the perception that some elements float above others, that a card sits on top of a background, that a modal dialog hovers in front of the page. This illusion of depth is one of the most powerful tools for communicating hierarchy and interactivity in digital design.
+Look at a pile of paper on a desk. You know at once which sheet lies on top, because its edge is whole.
 
-The human visual system is already tuned to interpret depth cues from the physical world, and designers exploit these instincts. **Drop shadows** suggest that an element is elevated above the surface beneath it — the larger and more diffuse the shadow, the higher the element appears to float. **Overlapping** elements signal that one is in front of another. **Scale changes** — larger elements feel closer, smaller ones feel farther — and **blur** mimics the depth of field in photography, pushing unfocused elements into the perceptual background. Even **color saturation** plays a role: vivid, saturated colors advance toward the viewer while muted, desaturated tones recede, a principle you may recognize from your study of positive and negative space.
+Screens copy this. Windows cover each other, and the one in front hides part of the one behind.
 
-In digital interfaces, spatial layering serves a specific functional purpose: it communicates **what the user can interact with right now**. Google's Material Design system formalized this idea by assigning elements to distinct elevation levels — a floating action button sits at a higher elevation than a card, which sits above the background surface. Each elevation level carries a specific shadow, and elements at higher elevations take visual priority. When a modal dialog appears, it does not just overlay the content — it dims the background, creating a visual "depth gap" that tells the user: this foreground element demands your attention before you can return to what is behind it.
+Here is an example. You open notes, then a map, then a clock. From back to front the stack is notes, map, clock. Now you bring notes to the front. The stack is map, clock, notes. Then you close notes. The clock is on top. Nothing else was closed. The map is covered, but it is still there.
 
-The key design decision in spatial layering is **how many depth levels to use and when**. Too few layers and everything feels flat, making it hard to distinguish interactive elements from static content. Too many layers and the interface becomes visually noisy — competing shadows and overlaps confuse rather than clarify. A well-designed depth system typically uses three to five distinct levels: a base surface, content cards or containers, elevated interactive elements (buttons, toolbars), and temporary overlays (tooltips, modals, menus). Each level should have a clear purpose, and the transitions between them — a card lifting on hover, a menu sliding in from the side — should reinforce the spatial metaphor rather than contradict it.
+Layers on a screen can have jobs. The ground, also called the background, asks for nothing. The content is what you read or work with. Something on top for a moment needs you now: a question, a menu or a hint.
+
+When a question opens, the page behind it may turn dim. That tells you the page has to wait.
+
+Shadows are another sign. Let light come from the side and lift a card. The higher the card, the farther its shadow lies from it. In a study of 2021, people used mostly this distance to judge height. The blur hardly mattered.
+
+How many layers should you use? As many as have a meaning of their own. No number is a law.
+
+Depth is only one sign among several. In one test with 71 people, pages with weak signs for links took more time on average. That did not happen on every page.
+
+Some people cannot see fine shadows. Others do not see the page at all, but hear it read aloud. So add words, and put the page in a sensible order.

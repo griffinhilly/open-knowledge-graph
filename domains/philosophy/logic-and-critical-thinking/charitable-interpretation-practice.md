@@ -19,56 +19,85 @@ status: validated
 # The Practice of Charitable Interpretation
 
 ## Core Idea
-Charitable interpretation means reading arguments in their strongest, most reasonable form before criticizing. Rather than exploiting ambiguities to weaken an argument, charitable interpreters resolve ambiguities favorably and credit reasonable assumptions. This leads to more honest criticism and better reasoning.
+Charity in reading is a choice among the readings that the words allow. Take the one that makes the most sense. Then answer that one. You may still say no. The opposite is a straw man, a silly copy that is easy to knock down. This is for arguments, so you need not read insults, threats or pressure kindly, and you may leave.
 
 ## How It's Best Learned
-When encountering an ambiguous argument, ask: 'What's the most plausible reading?' 'What reasonable assumption makes this work?' Only after charitable interpretation should you identify genuine flaws.
+1. Take a sentence that you do not agree with.
+2. Read it twice and circle the small words, such as “some”, “often” and “at least”.
+3. Write what it says in your own words.
+4. Test it: would the speaker nod?
+5. Mend slips and rough words silently.
+6. If you can, ask: “Do you mean ...?”
+7. Only now write your objection, against the best version.
+
+If you are stuck, ask what must be true for this sentence to make sense. You can do this alone or with any partner. Choose a harmless sentence, not an insult or a threat.
+
+## Common Misconceptions
+- “To be charitable is to agree.” You understand first, and then you may say no.
+- “It means making the argument better by adding to it.” Put in only what the words allow.
+- “It is a favor for the other person.” It helps you as well, because you find out whether your objection holds.
+- “I must find a kind meaning in everything.” You need not look for one in insults, threats or pressure.
+- “A mistake in the wording beats the argument.” Mend it, and see whether the point still stands.
 
 ## Questions
 
 ```yaml
-- question: "A classmate argues: 'We should restrict teen social media because France banned it.' You find the argument weak as stated. What does charitable interpretation require before you critique it?"
+- question: "“You can’t learn a language from an app.” Which reading is the fairest?"
   type: multiple-choice
   options:
-    - "Immediately point out that France's political context differs and its policy may not transfer"
-    - "Interpret the argument in its strongest form — likely that France provides empirical evidence of feasibility and positive effects, making it a relevant policy precedent"
-    - "Accept the argument as valid since a real country enacted the policy, establishing precedent"
-    - "Ask the classmate to restate the argument more precisely before you engage with it"
-  answer: 1
-  explanation: "Charitable interpretation means supplying the most reasonable premise that makes the argument defensible. Read literally, 'France did X therefore we should' is a weak appeal to precedent. Read charitably, the argument is invoking France as evidence that the policy is both feasible and had positive outcomes — an empirical claim worth engaging seriously. Only after giving it this strongest reading should you critique whether that evidence actually supports the conclusion. Option D is tempting but misses the point: charity is about reading, not asking for rewrites."
+    - "An app alone is not enough"
+    - "Apps are of no use at all"
+    - "All such apps should be banned"
+    - "One must live abroad for a year"
+  answer: 0
+  explanation: "Read strictly, the sentence is easy to beat. This reading makes sense and stands in the words."
 
-- question: "What is the key difference between charitable interpretation and the straw man fallacy?"
+- question: "Eva: “Zoo animals need more room.” Answer: “If all zoos close, nobody will see a lion.” What went wrong?"
   type: multiple-choice
   options:
-    - "Charitable interpretation leads you to accept arguments; the straw man is used to reject them"
-    - "Charitable interpretation engages with the strongest version of an argument; the straw man attacks a distorted, weaker version"
-    - "Charitable interpretation applies to academic arguments; the straw man appears only in informal debates"
-    - "Charitable interpretation is optional intellectual courtesy; the straw man is an unintentional logical error"
-  answer: 1
-  explanation: "The straw man constructs a weaker, distorted version of an opponent's argument and refutes that instead of the real one. Charitable interpretation does the opposite: it builds the strongest, most reasonable version before evaluating it. They are logical inverses. The practical test is: 'Would the arguer recognize this as their position?' If no — straw man. Charity requires the same question in the affirmative: interpret the argument in the way the arguer would recognize as fair."
+    - "The answer has no reason in it at all"
+    - "The answer is much too friendly to Eva"
+    - "The answer is about something Eva never said"
+    - "The answer corrects her spelling, not her view"
+  answer: 2
+  explanation: "Asking for more room is not asking to close zoos. The answer knocks down a straw man."
 
-- question: "Charitable interpretation means you should ultimately agree with an argument after reading it in its strongest form."
-  type: true-false
-  answer: false
-  explanation: "Charitable interpretation governs how you read an argument before evaluating it, not what conclusion you reach. You can charitably interpret an argument — give it its strongest form — and then find compelling reasons to reject it. In fact, the whole point is to disagree with the real argument, not a weakened version. Charity and agreement are independent: the most intellectually honest refutations are ones that engage with the argument at its best and still find it wanting."
-
-- question: "Charitably interpreting an argument requires resolving ambiguities in favor of the arguer, even when another reading might seem more literal."
+- question: "Whoever reads an argument fairly may still disagree with it."
   type: true-false
   answer: true
-  explanation: "When a word or phrase is ambiguous, charitable interpretation explicitly calls for choosing the reading that makes the argument more defensible, even if it is not the most immediately obvious literal reading. The goal is to engage with what the arguer most plausibly meant, not to exploit a gap between their words and their intent. This prevents 'technically you said X' refutations that win the word game but avoid the actual argument."
+  explanation: "The objection even gets better, since it meets the best version."
 
-- question: "Why is charitable interpretation essential for productive disagreement — not just a courtesy to the arguer?"
+- question: "Fair reading means that you must look for a kind meaning in insults and threats."
+  type: true-false
+  answer: false
+  explanation: "Fair reading is a tool for arguments. You need not answer insults or threats, and you may tell somebody you trust."
+
+- question: "Somebody says: “We never go anywhere!” Write the fairest reading, and say what a straw man would be."
   type: short-answer
-  answer: "When you critique a distorted version of an argument, you haven't challenged the real position — so even a decisive refutation leaves the underlying view unscathed. Charitable interpretation ensures your critique applies to the argument the arguer actually holds. If they can't respond to that strongest version, they've genuinely lost ground. If you only defeat straw men, you sharpen your skills against weak positions while remaining unable to challenge strong ones."
-  explanation: "There's a self-interested argument for charity: systematically attacking distorted positions trains you to defeat weak arguments but not strong ones. Charity is the discipline that keeps your reasoning sharp by forcing engagement with the best available version of every view. It also builds argumentative credibility — critics who steelman opposing views before disagreeing are taken more seriously, because their conclusions have survived the strongest counterarguments rather than only the weakened ones they constructed themselves."
+  answer: "Fair: “We go out less than I would like.” Straw man: “You say that we have not left the house once.”"
+  explanation: "“Never” is said in annoyance, so answer the wish behind it."
 ```
 
 ## Explainer
 
-From arguments, premises, and conclusions, you know how to identify the components of an argument — the premises that provide support and the conclusion they're supposed to establish. With that framework in place, a deeper question emerges: when you encounter an argument, especially one that seems weak or whose meaning is unclear, which version of it should you actually evaluate? The answer that good reasoning demands is: the strongest, most reasonable version you can construct from the words given. This is the practice of **charitable interpretation**.
+Arguments are often said in a hurry. **Charity** in reading means that you take the reading that makes the most sense, among those that the words allow.
 
-Charitable interpretation means resolving ambiguities in favor of the arguer. When a word has multiple meanings, choose the reading that makes the argument more defensible. When a premise is implicit, supply the most reasonable assumption that makes the inference work. When the arguer's point is unclear, interpret it in the way that best fits their apparent purpose. The goal is to engage with what an arguer actually means, not with a distorted version of their words. Only after you've given an argument its best reading should you identify its genuine weaknesses.
+Take this sentence: “Nobody needs handwriting any more, everybody types.”
 
-Why does this matter? Consider an argument: "We should reduce punishment for minor drug offenses because the U.S. incarcerates more people per capita than any other country." Read uncharitably, this could be dismissed: "Having fewer prisoners doesn't make us freer — some crimes deserve punishment!" Read charitably, the argument is invoking the incarceration statistic as evidence of disproportionate sentencing, implying a principle that punishments should be proportionate to offense severity. That's a real argument that deserves engagement — not dismissal based on what wasn't literally said.
+Reading 1: not one person on earth ever writes by hand. That is easy to beat, since one shopping list does it.
 
-The opposite of charitable interpretation is the **straw man fallacy**: constructing a weak, distorted version of an opponent's argument and refuting that instead of the real one. Political discourse is full of this — a moderate proposal gets caricatured as an extreme version the speaker never endorsed. Straw-manning is intellectually dishonest because it evades the actual challenge. The discipline of charitable interpretation is the antidote: before responding, ask "Would the arguer recognize this as their position?" If not, you're probably attacking a straw man. Charity is not about agreeing with arguments — it is about ensuring that when you disagree, you're disagreeing with what someone actually argued.
+Reading 2: most writing is done on keys, so school time could go to something else. That makes sense, and it stands in the words.
+
+Reading 3: the speaker wants to do away with books. That is added. Nothing in the sentence says it.
+
+Work in three steps. **Read** twice. **Say back** what was meant, and ask if you can: “Do you mean ...?” Then **answer**.
+
+So answer reading 2: “A pencil needs no power, and by hand I remember some things better.” Now both of you have something to think about.
+
+Watch the small words, such as “some”, “often” and “at least”. They set the limit of a claim.
+
+You can miss in two ways. A **straw man** makes the claim bigger or sillier. The other miss puts in things that were never said.
+
+Some things you may mend silently: a slip, a rough word, or “never” said for “seldom”.
+
+Charity has a limit. An insult, a threat or pressure holds no reason that you could check. You owe it no answer, and you may leave. It is not your fault. Keep the messages, report the account, block it, and tell an adult you trust today. If the first one does not help, tell another. If somebody threatens you, wants a picture or wants to meet, send nothing more, pay nothing and do not go. In the US you can also use report.cybertip.org or call 1-800-843-5678, day and night. Call 911 if there is danger now.

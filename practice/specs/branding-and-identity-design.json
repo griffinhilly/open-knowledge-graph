@@ -1,0 +1,781 @@
+{
+ "topic": "branding-and-identity-design",
+ "learner": "self",
+ "understand": {
+  "brand": "a brand is what people have come to expect from a shop, club or group, after all they have seen and lived through with it",
+  "identity": "the identity is what the group itself designs so that it is recognized: name, mark (logo), colors, type, kind of pictures, way of speaking",
+  "order": "first say what the group is for, for whom, and what makes it different; then draw",
+  "system": "the parts belong together by rules, so that a sign, a form and a van are known as one family; same rules, not identical pages",
+  "mark": "a mark must work small, in one color, on cloth, in words for a screen reader; type in a logo has no contrast rule in the web standard, but a hard-to-read one still shuts people out",
+  "promise": "looks can only promise; what people live through keeps the promise or breaks it",
+  "honest": "to look like somebody else, or to claim what is not true, misleads; being well known is no proof of being good"
+ },
+ "can": {
+  "layer": {
+   "claim": "recognize",
+   "does": "tells aim, look and experience apart"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "judges identity work by its aim and spots a misleading one"
+  },
+  "sheet": {
+   "claim": "produce",
+   "does": "plans a small identity from an aim"
+  },
+  "audit": {
+   "claim": "transfer",
+   "does": "checks one family of things for its rules"
+  }
+ },
+ "errors": {
+  "takes-the-mark-for-the-brand": {
+   "looks": "thinks the logo is all",
+   "suggests": "the logo is what one sees most",
+   "next": "what do people know about it when the logo is covered?"
+  },
+  "draws-before-the-aim": {
+   "looks": "starts with looks",
+   "suggests": "drawing is more fun",
+   "next": "for whom is it, and what is it for?"
+  },
+  "takes-known-for-good": {
+   "looks": "takes a familiar name as proof of quality",
+   "suggests": "what we know feels safe",
+   "next": "what do you know about the thing itself?"
+  },
+  "same-for-all": {
+   "looks": "wants every page identical, or lets each go its own way",
+   "suggests": "rules and sameness look alike",
+   "next": "which rule do they share?"
+  },
+  "mixes-the-layers": {
+   "looks": "mixes up aim, look and experience",
+   "suggests": "they are talked about in one breath",
+   "next": "could you draw it? did somebody live through it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "aim-look-or-experience",
+   "can": "layer",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "layer",
+    "groups": {
+     "a": "what it wants to be (the aim)",
+     "l": "how it shows itself (the look)",
+     "x": "what people live through (the experience)"
+    },
+    "items": [
+     {
+      "t": "We want people to dare to open a broken radio themselves.",
+      "g": "a",
+      "e": {
+       "l": "mixes-the-layers",
+       "x": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "It is meant for neighbors who hate to throw things away.",
+      "g": "a",
+      "e": {
+       "l": "mixes-the-layers",
+       "x": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "Other shops mend it for you; here you should learn how.",
+      "g": "a",
+      "e": {
+       "l": "mixes-the-layers",
+       "x": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "No one should feel stupid at these tables.",
+      "g": "a",
+      "e": {
+       "l": "mixes-the-layers",
+       "x": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "We are for people with little money and some time.",
+      "g": "a",
+      "e": {
+       "l": "mixes-the-layers",
+       "x": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "If one of them must give way, learning comes before speed.",
+      "g": "a",
+      "e": {
+       "l": "mixes-the-layers",
+       "x": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "We are there for anybody who is curious, not only for experts.",
+      "g": "a",
+      "e": {
+       "l": "mixes-the-layers",
+       "x": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "In five years, every part of town should have a table like ours.",
+      "g": "a",
+      "e": {
+       "l": "mixes-the-layers",
+       "x": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "We would rather be a workshop with coffee than a café with tools.",
+      "g": "a",
+      "e": {
+       "l": "mixes-the-layers",
+       "x": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "We exist because the town has no place to fix a lamp.",
+      "g": "a",
+      "e": {
+       "l": "mixes-the-layers",
+       "x": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "The mark is a screw whose slot is a smile.",
+      "g": "l",
+      "e": {
+       "a": "mixes-the-layers",
+       "x": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "Dark green and cream on all signs.",
+      "g": "l",
+      "e": {
+       "a": "mixes-the-layers",
+       "x": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "The letters are thick and a little uneven, as if cut by hand.",
+      "g": "l",
+      "e": {
+       "a": "mixes-the-layers",
+       "x": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "In our photos we show hands at work, never empty rooms.",
+      "g": "l",
+      "e": {
+       "a": "mixes-the-layers",
+       "x": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "The apron, the door and the web page share one stripe.",
+      "g": "l",
+      "e": {
+       "a": "mixes-the-layers",
+       "x": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "“Bring it. Fix it. Take it home.” stands on every bag.",
+      "g": "l",
+      "e": {
+       "a": "mixes-the-layers",
+       "x": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "We always write the name in two words, each with a capital.",
+      "g": "l",
+      "e": {
+       "a": "mixes-the-layers",
+       "x": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "On our stamp the mark is one color and as small as a pea.",
+      "g": "l",
+      "e": {
+       "a": "mixes-the-layers",
+       "x": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "Opening hours stand at the top left, on paper and on screen.",
+      "g": "l",
+      "e": {
+       "a": "mixes-the-layers",
+       "x": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "All arrows in the house are drawn as little screwdrivers.",
+      "g": "l",
+      "e": {
+       "a": "mixes-the-layers",
+       "x": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "We let Mr. Okoye wait for an hour, and nobody said hello.",
+      "g": "x",
+      "e": {
+       "a": "mixes-the-layers",
+       "l": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "They found the part I needed in a drawer from 1980.",
+      "g": "x",
+      "e": {
+       "a": "mixes-the-layers",
+       "l": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "My toaster works again, and I know why.",
+      "g": "x",
+      "e": {
+       "a": "mixes-the-layers",
+       "l": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "The helper let my daughter turn every screw.",
+      "g": "x",
+      "e": {
+       "a": "mixes-the-layers",
+       "l": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "On Saturday we opened late, though the sign said “open”.",
+      "g": "x",
+      "e": {
+       "a": "mixes-the-layers",
+       "l": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "Three people asked how my lamp was doing a month later.",
+      "g": "x",
+      "e": {
+       "a": "mixes-the-layers",
+       "l": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "We told her honestly that the kettle could not be saved.",
+      "g": "x",
+      "e": {
+       "a": "mixes-the-layers",
+       "l": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "Nobody could tell me what it would cost.",
+      "g": "x",
+      "e": {
+       "a": "mixes-the-layers",
+       "l": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "I came for a zipper and stayed for the talk.",
+      "g": "x",
+      "e": {
+       "a": "mixes-the-layers",
+       "l": "mixes-the-layers"
+      }
+     },
+     {
+      "t": "I had to fill in the same form twice.",
+      "g": "x",
+      "e": {
+       "a": "mixes-the-layers",
+       "l": "mixes-the-layers"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-it-fit-the-aim",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fit",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A made-up shop is known for slow service. It buys a new logo. A year later people still say: “Oh, the slow ones.”",
+      "a": "People judge by what they live through.",
+      "no": {
+       "The logo should have been larger and more colorful.": "takes-the-mark-for-the-brand",
+       "A year is not enough to see any logo.": "takes-the-mark-for-the-brand"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A new choir wants posters, a mark and shirts.",
+      "a": "what kind of choir it is, and for whom",
+      "no": {
+       "which two colors look best on a shirt": "draws-before-the-aim",
+       "what the marks of other choirs look like": "draws-before-the-aim"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Room on the pencil: 6 millimeters high, one color.",
+      "a": "a round shape with one straight cut through its middle",
+      "no": {
+       "a forest with nine kinds of tree and a deer": "takes-the-mark-for-the-brand",
+       "a sunset that goes from yellow to purple": "takes-the-mark-for-the-brand"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A swimming club. Rule: dark blue, round letters, short friendly sentences.\nNew letter: dark blue, round letters, “Failure to comply will result in removal.”",
+      "a": "the way in which the club speaks",
+      "no": {
+       "the choice of the color": "same-for-all",
+       "the shape of the letters": "same-for-all"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "All leaflets of a museum have the same margin, type and wide photo. The one on whales is blue, the one on volcanoes is red.",
+      "a": "Yes, the shared rules can still be seen.",
+      "no": {
+       "No, all of them should have the same color.": "same-for-all",
+       "No, a museum needs one leaflet for all its themes.": "same-for-all"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A new juice in a shop has the bottle, color and lettering of a well-known one, with two letters changed.",
+      "a": "Buyers may take it for the well-known juice.",
+      "no": {
+       "Bottles should all have a shape of their own.": "same-for-all",
+       "The juice may turn out to be better than the other.": "takes-known-for-good"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A cleaner in a green bottle has a leaf on it and the words “pure nature feeling”.",
+      "a": "nothing about what is really in the bottle",
+      "no": {
+       "that it is made from plants only": "takes-known-for-good",
+       "that it has been tested for safety": "takes-known-for-good"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Four friends choose a backpack.",
+      "a": "“In the rain test the seams held for two hours.”",
+      "no": {
+       "“Everybody in my class has heard of it.”": "takes-known-for-good",
+       "“I have known that name since I was six.”": "takes-known-for-good"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Make it modern!” is all that the client says.",
+      "a": "What should people think or do when they see it?",
+      "no": {
+       "Which modern logo do you want me to copy for you?": "draws-before-the-aim",
+       "May I use the typeface that I like the best?": "draws-before-the-aim"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Three aims for a youth theater.",
+      "a": "“Shy people should dare to come in.”",
+      "no": {
+       "“We want to be the best in every way.”": "draws-before-the-aim",
+       "“We want a really good logo with stars.”": "draws-before-the-aim"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "On a web page the mark of the club “Night Owls” stands alone, without a text for the picture.",
+      "a": "not the name of the club",
+      "no": {
+       "“Night Owls”, as sighted users read it": "takes-the-mark-for-the-brand",
+       "“an owl on a branch in the moonlight”": "takes-the-mark-for-the-brand"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Mark: the letters “Fern” in pale yellow on white.",
+      "a": "Many people cannot make it out.",
+      "no": {
+       "Yellow is an unlucky color in every country.": "draws-before-the-aim",
+       "A fern is a plant and not a real name.": "draws-before-the-aim"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A bakery has used its new mark for a year.",
+      "a": "cover the name and ask whose mark it is",
+      "no": {
+       "ask people whether they find it pretty": "takes-the-mark-for-the-brand",
+       "count how many signs have been printed": "takes-the-mark-for-the-brand"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Rule book of a bus company:\nmark, colors, type, photos.",
+      "a": "how the company speaks to its riders",
+      "no": {
+       "a list of all people who drew the mark": "mixes-the-layers",
+       "the marks of all other bus companies": "mixes-the-layers"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A park’s map, bench sign and ticket. Different sizes and materials. All have a green edge and the same bird at the top left.",
+      "a": "two rules that all three of them keep",
+      "no": {
+       "that all three have the same size": "same-for-all",
+       "that all three were made in one year": "same-for-all"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Four teams of one charity each design a mark of their own.",
+      "a": "Donors may think there are four charities.",
+      "no": {
+       "Donors will know the charity four times as well.": "same-for-all",
+       "The charity saves the money for a rule book.": "same-for-all"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A library now also lends tools and games. Its mark is a closed book.",
+      "a": "if people do not notice that it lends more than books",
+      "no": {
+       "if the old mark is over ten years old": "draws-before-the-aim",
+       "if the new head likes round shapes": "draws-before-the-aim"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Words on three packs.",
+      "a": "“Made from 70 percent old paper”",
+      "no": {
+       "“The paper with a heart for our world”": "takes-known-for-good",
+       "“Loved by people who care about trees”": "takes-known-for-good"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A company cuts down a forest and then prints birds on all its boxes, with the words “Friend of the forest”.",
+      "a": "greenwashing",
+      "no": {
+       "brand rules": "mixes-the-layers",
+       "rebranding": "mixes-the-layers"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Ben says: “Our mark is only a circle with a dot. It means nothing.”",
+      "a": "It will come to mean what you all do.",
+      "no": {
+       "Then add a sun, a hand and a tree to it.": "takes-the-mark-for-the-brand",
+       "Then it is a bad mark and has to go.": "takes-the-mark-for-the-brand"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Aim: a calm place for people who have lost someone.",
+      "a": "quiet colors, much space, plain words",
+      "no": {
+       "bright stripes, and jokes on the door": "draws-before-the-aim",
+       "the same look as the sports shop next door": "draws-before-the-aim"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“Our identity is for everybody and stands for everything good.”",
+      "a": "It rules nothing out.",
+      "no": {
+       "It is too short to be put on a poster.": "draws-before-the-aim",
+       "It says nothing about the colors.": "draws-before-the-aim"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A mark is to be used in 3 sizes, each in color and in one color.",
+      "a": "6",
+      "no": {
+       "3": "same-for-all",
+       "5": "same-for-all"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Two made-up soaps are the same inside. Group A sees a plain pack, group B a pack with a famous name. B rates the soap higher.",
+      "a": "The name changed the rating.",
+      "no": {
+       "The soap in the famous pack was better.": "takes-known-for-good",
+       "Group B knows more about soap than A.": "takes-known-for-good"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A made-up bank prints “We listen” on its walls. Customers wait 50 minutes on the phone.",
+      "a": "the customers, by what they meet when they need it",
+      "no": {
+       "the designers, by how they draw it": "takes-the-mark-for-the-brand",
+       "the bank, by what it prints on walls": "takes-the-mark-for-the-brand"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Rule: “We say what we mean, in short words.”",
+      "a": "“The pool is closed today because a pump broke last night.”",
+      "no": {
+       "“Owing to technical matters, access is suspended.”": "same-for-all",
+       "“Oopsie! Our pool is having a sleepy day today!”": "same-for-all"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A web page looks like a news page. In tiny gray letters it says “paid for by the maker of the pills”.",
+      "a": "It hides that it is an ad and not a report.",
+      "no": {
+       "It is printed in gray, which is a dull color.": "mixes-the-layers",
+       "It is about pills, and news never is.": "mixes-the-layers"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A town renames its pool and gives it a new mark. In the first summer visitors ask for “the old pool”.",
+      "a": "what people had learned to look for",
+      "no": {
+       "nothing, for new things are always noticed": "draws-before-the-aim",
+       "the water, which now has another color": "draws-before-the-aim"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You know the mark on a pair of shoes at once.",
+      "a": "whether they will last",
+      "no": {
+       "which company says that it made them": "takes-known-for-good",
+       "that they look like others you know": "takes-known-for-good"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You have ten sketches for a club mark and one sentence with the aim.",
+      "a": "cross out all those that do not serve the aim",
+      "no": {
+       "choose the one with the most detail": "draws-before-the-aim",
+       "put the best parts of all ten in one": "draws-before-the-aim"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-page-for-a-made-up-group",
+   "can": "sheet",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a boat that brings books to islands",
+      "a": "people without a library should feel remembered"
+     },
+     {
+      "x": "a choir for people who think they cannot sing",
+      "a": "nobody should be afraid of a wrong note"
+     },
+     {
+      "x": "a shop that lends tents",
+      "a": "camping should not depend on money"
+     },
+     {
+      "x": "a night bus with a helper on board",
+      "a": "people should get home and feel safe"
+     }
+    ]
+   },
+   "materials": "paper, one pencil, two crayons",
+   "setup": "group (made up): {x}\naim: {a}",
+   "ask": "write three words for how it should come across, and one word for what it should never be | write one sentence: for whom, and what is different here | sketch ten marks, thumb-sized, one minute each | take the one that fits the sentence best; draw it as large as a hand and as small as a pea, with one pencil | choose two colors and check that dark on light can be read | write two sentences as the group would say them: one for good news, one for “we are closed” | put it all on one page",
+   "watch": [
+    {
+     "see": "the ten marks all show the same thing",
+     "means": "the first idea holds you",
+     "next": "Draw one with no picture at all."
+    },
+    {
+     "see": "the pea-sized one is a blot",
+     "means": "there is too much in it",
+     "next": "Take away parts until it is known again."
+    },
+    {
+     "see": "the page is pretty, but the aim is not in it",
+     "means": "the eye went ahead of the plan",
+     "next": "Read the sentence aloud and point to where it shows."
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "look-for-the-family-rules",
+   "can": "audit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "signs and leaflets of a library or a museum"
+     },
+     {
+      "x": "letters, tickets and signs of a bus or train line"
+     },
+     {
+      "x": "books of one series"
+     },
+     {
+      "x": "packs of one kind of cereal or rice"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "a family of things: {x}",
+   "ask": "collect five things from it: look, take notes, make small sketches; buy nothing | make a table: color, type, mark, pictures, way of speaking | in each column write the rule that all five keep, or “no rule” | find the one that breaks a rule: is there a reason? | cover the marks: which of the five would you still know? | write one line on what the look promises, and one on what you do not know about the thing itself",
+   "watch": [
+    {
+     "see": "you write “nice” or “ugly” in the table",
+     "means": "taste comes quickly",
+     "next": "Write what could be measured: which color, how large, where."
+    },
+    {
+     "see": "no rule can be found",
+     "means": "perhaps there is none, or five things are too few",
+     "next": "Look at three more."
+    },
+    {
+     "see": "you know them all with the mark covered",
+     "means": "color and type do much of the work",
+     "next": "Which one would you know last?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "one job, one look, inside a product": "consistency-and-coherence",
+  "what the look says about character": "emotional-tone-and-visual-personality",
+  "drawing small signs": "icon-and-symbol-design"
+ },
+ "sources": [
+  "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+  "https://www.deceptive.design/types",
+  "plain reasoning"
+ ],
+ "lines": {
+  "layer": "A made-up repair café, “Second Spin”. What is this sentence about?",
+  "layer.a": "It says what the café is for, for whom, or how it differs. Nothing is drawn yet.",
+  "layer.l": "It is something that was designed so that people recognize the café.",
+  "layer.x": "It is what really happens to guests. It fills the name with meaning, for good or bad.",
+  "fit.i1": "Why did it change so little?",
+  "fit.i1.why": "A mark reminds people of what they already know about the shop.",
+  "fit.i2": "What comes first?",
+  "fit.i2.why": "Only then can anybody say which mark fits.",
+  "fit.i3": "Which mark works on a pencil?",
+  "fit.i3.why": "Fine parts and soft changes of color are lost at that size in one color.",
+  "fit.i4": "What is broken here?",
+  "fit.i4.why": "Words belong to the identity too. This one does not sound like the club.",
+  "fit.i5": "Does it still belong to the family?",
+  "fit.i5.why": "A family may look different as long as the shared rules can be seen.",
+  "fit.i6": "Why is that a problem?",
+  "fit.i6.why": "It uses trust that somebody else has earned, and it can mislead people.",
+  "fit.i7": "What does the green leaf prove?",
+  "fit.i7.why": "A leaf is a picture and “feeling” is no fact. Look for a list of contents or a seal that can be checked.",
+  "fit.i8": "Which reason is a fact about the thing?",
+  "fit.i8.why": "Being known tells how often you met the name, not how good the thing is.",
+  "fit.i9": "What would you ask the client?",
+  "fit.i9.why": "“Modern” means something else to everyone. The aim gives a measure.",
+  "fit.i10": "Which aim can guide a drawing?",
+  "fit.i10.why": "It names people and an effect. You can hold a sketch against it.",
+  "fit.i11": "What will a screen reader say?",
+  "fit.i11.why": "It needs a text behind the picture: “Night Owls”.",
+  "fit.i12": "What is the trouble with the mark?",
+  "fit.i12.why": "The web standard has no contrast rule for logos. That does not make this one readable.",
+  "fit.i13": "Which test shows whether people know it?",
+  "fit.i13.why": "To be recognized is its job. Pretty is another question.",
+  "fit.i14": "What is still missing in this rule book?",
+  "fit.i14.why": "Announcements, letters and signs use words all day.",
+  "fit.i15": "What makes them one family?",
+  "fit.i15.why": "A shared rule, seen again and again, lets you know the next one too.",
+  "fit.i16": "What will happen?",
+  "fit.i16.why": "Each new look starts again at zero.",
+  "fit.i17": "When is a new look worth it?",
+  "fit.i17.why": "A change costs people their habit, so it needs a reason that lies in the aim.",
+  "fit.i18": "Which claim can be checked?",
+  "fit.i18.why": "A number about the thing can be tested. A heart cannot.",
+  "fit.i19": "What is that called?",
+  "fit.i19.why": "Greenwashing means looking kinder to nature than one is.",
+  "fit.i20": "What would you tell him?",
+  "fit.i20.why": "A new mark is nearly empty. Use and good or bad days fill it.",
+  "fit.i21": "Which look fits this aim?",
+  "fit.i21.why": "Ask the people it is for. A loud look would talk over them.",
+  "fit.i22": "What goes wrong with the aim?",
+  "fit.i22.why": "If every sketch fits, the aim is no help in choosing.",
+  "fit.i23": "How many versions must be tried?",
+  "fit.i23.why": "3 sizes × 2 kinds of color = 6. The smallest one in one color is the hard test.",
+  "fit.i24": "What may you say about the numbers?",
+  "fit.i24.why": "The soap was the same, so the difference came from the pack.",
+  "fit.i25": "Who decides what the brand is, in the end?",
+  "fit.i25.why": "The bank can design a promise. It cannot design what people remember.",
+  "fit.i26": "Which one keeps to the rule?",
+  "fit.i26.why": "It is short and names the cause. The others hide it, one stiffly and one sweetly.",
+  "fit.i27": "Why is this unfair to the reader?",
+  "fit.i27.why": "A borrowed look lends it trust. Ads that dress up as news are a known trick.",
+  "fit.i28": "What did the change cost?",
+  "fit.i28.why": "Habit is part of what a name is worth. So explain a change, and show both names for a while.",
+  "fit.i29": "What can this mark not tell you?",
+  "fit.i29.why": "To know a mark is not to know the thing. Ask somebody who has worn them, or look for a test.",
+  "fit.i30": "What would you do first with these sketches?",
+  "fit.i30.why": "The sentence decides, not the amount of work in a drawing."
+ }
+}

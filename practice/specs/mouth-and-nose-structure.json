@@ -1,0 +1,909 @@
+{
+ "topic": "mouth-and-nose-structure",
+ "learner": "self",
+ "understand": {
+  "nose": "bridge: bone in the upper part, soft cartilage below; ball: the round tip; wings: the soft sides round the nostrils; a narrow post of skin divides the nostrils",
+  "mouth": "groove from nose to upper lip (philtrum); lip line, where the lips meet; border, where lip color meets skin; upper lip often with a dip in the middle (Cupid’s bow); lower lip often fuller; corners",
+  "gap": "guide: the lip line lies about a third of the way from the bottom of the nose to the chin; people differ",
+  "line": "the lip line comes first: it says how the mouth is held; the border is a change of tone, seldom a line",
+  "group": "nose and mouth are drawn together: the space between them belongs to the face as much as they do",
+  "vary": "wide, narrow, high, low, bent, full, thin, with a scar: no right form; in darker skin the lips may differ little in tone from the skin around them"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "names the part of nose or mouth from a description"
+  },
+  "gap": {
+   "claim": "explain",
+   "does": "places nose and mouth by measure and finds what is wrong"
+  },
+  "seam": {
+   "claim": "transfer",
+   "does": "changes one measure or one line and tells what it does"
+  },
+  "pair": {
+   "claim": "produce",
+   "does": "draws nose and mouth together from large to small"
+  }
+ },
+ "errors": {
+  "mixes-the-parts": {
+   "looks": "gives the wrong name",
+   "suggests": "many new words",
+   "next": "go down the middle: bridge, ball, groove, lip line, chin"
+  },
+  "draws-the-border-as-a-line": {
+   "looks": "puts an outline round lips or nostrils",
+   "suggests": "that is the sign for a mouth",
+   "next": "lighten the line and shade one side"
+  },
+  "measures-from-the-wrong-end": {
+   "looks": "the number fits another length",
+   "suggests": "may have counted from the chin or halved",
+   "next": "write bottom of the nose = 0 beside the sketch"
+  },
+  "one-form-for-all": {
+   "looks": "mends a mouth or nose that only differs",
+   "suggests": "may think of a model form",
+   "next": "the measured face wins"
+  },
+  "draws-one-part-alone": {
+   "looks": "finishes one part before the other has a place",
+   "suggests": "details are tempting",
+   "next": "set both places first"
+  }
+ },
+ "tasks": [
+  {
+   "id": "name-that-part",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "name",
+    "groups": {
+     "b": "the bridge of the nose",
+     "w": "the wings of the nose",
+     "g": "the groove above the lips",
+     "s": "the line where the lips meet",
+     "e": "the border between lip and skin"
+    },
+    "items": [
+     {
+      "t": "Glasses rest here.",
+      "g": "b",
+      "e": {
+       "w": "mixes-the-parts",
+       "g": "mixes-the-parts",
+       "s": "mixes-the-parts",
+       "e": "mixes-the-parts"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Its upper half is hard, for there is bone under the skin.",
+      "g": "b",
+      "e": {
+       "w": "mixes-the-parts",
+       "g": "mixes-the-parts",
+       "s": "mixes-the-parts",
+       "e": "mixes-the-parts"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "It begins between the brows and runs down to the ball.",
+      "g": "b",
+      "e": {
+       "w": "mixes-the-parts",
+       "g": "mixes-the-parts",
+       "s": "mixes-the-parts",
+       "e": "mixes-the-parts"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "In a side view it may be straight, hollow or humped.",
+      "g": "b",
+      "e": {
+       "w": "mixes-the-parts",
+       "g": "mixes-the-parts",
+       "s": "mixes-the-parts",
+       "e": "mixes-the-parts"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "You can bend the tip with a finger, but not this.",
+      "g": "b",
+      "e": {
+       "w": "mixes-the-parts",
+       "g": "mixes-the-parts",
+       "s": "mixes-the-parts",
+       "e": "mixes-the-parts"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Swimmers press goggles against it.",
+      "g": "b",
+      "e": {
+       "w": "mixes-the-parts",
+       "g": "mixes-the-parts",
+       "s": "mixes-the-parts",
+       "e": "mixes-the-parts"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "When somebody sniffs a flower, this part widens.",
+      "g": "w",
+      "e": {
+       "b": "mixes-the-parts",
+       "g": "mixes-the-parts",
+       "s": "mixes-the-parts",
+       "e": "mixes-the-parts"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "You find this part twice, left and right of the ball.",
+      "g": "w",
+      "e": {
+       "b": "mixes-the-parts",
+       "g": "mixes-the-parts",
+       "s": "mixes-the-parts",
+       "e": "mixes-the-parts"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "In a cold this part gets sore from the handkerchief.",
+      "g": "w",
+      "e": {
+       "b": "mixes-the-parts",
+       "g": "mixes-the-parts",
+       "s": "mixes-the-parts",
+       "e": "mixes-the-parts"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "On each side this part curls round one opening.",
+      "g": "w",
+      "e": {
+       "b": "mixes-the-parts",
+       "g": "mixes-the-parts",
+       "s": "mixes-the-parts",
+       "e": "mixes-the-parts"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Seen from the front, the nose is mostly widest here.",
+      "g": "w",
+      "e": {
+       "b": "mixes-the-parts",
+       "g": "mixes-the-parts",
+       "s": "mixes-the-parts",
+       "e": "mixes-the-parts"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "In a turned head the ball hides some of this on the far side.",
+      "g": "w",
+      "e": {
+       "b": "mixes-the-parts",
+       "g": "mixes-the-parts",
+       "s": "mixes-the-parts",
+       "e": "mixes-the-parts"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Two soft ridges run down beside it.",
+      "g": "g",
+      "e": {
+       "b": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "s": "mixes-the-parts",
+       "e": "mixes-the-parts"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A drop from the nose would run along it to the mouth.",
+      "g": "g",
+      "e": {
+       "b": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "s": "mixes-the-parts",
+       "e": "mixes-the-parts"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "A mustache often hides it, even one that leaves the lips free.",
+      "g": "g",
+      "e": {
+       "b": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "s": "mixes-the-parts",
+       "e": "mixes-the-parts"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "It ends at the dip in the middle of the upper lip.",
+      "g": "g",
+      "e": {
+       "b": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "s": "mixes-the-parts",
+       "e": "mixes-the-parts"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "It is a shallow hollow, so one of its sides is lit and one shaded in light from the side.",
+      "g": "g",
+      "e": {
+       "b": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "s": "mixes-the-parts",
+       "e": "mixes-the-parts"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "In some faces it is deep, in others nearly flat.",
+      "g": "g",
+      "e": {
+       "b": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "s": "mixes-the-parts",
+       "e": "mixes-the-parts"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "It opens when you say “ah”.",
+      "g": "s",
+      "e": {
+       "b": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "g": "mixes-the-parts",
+       "e": "mixes-the-parts"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "It is mostly the darkest line of a closed mouth.",
+      "g": "s",
+      "e": {
+       "b": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "g": "mixes-the-parts",
+       "e": "mixes-the-parts"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A straw is held just here, not above and not below.",
+      "g": "s",
+      "e": {
+       "b": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "g": "mixes-the-parts",
+       "e": "mixes-the-parts"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Draw this first, and you have the bend of the mouth.",
+      "g": "s",
+      "e": {
+       "b": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "g": "mixes-the-parts",
+       "e": "mixes-the-parts"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "It is one single line from corner to corner.",
+      "g": "s",
+      "e": {
+       "b": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "g": "mixes-the-parts",
+       "e": "mixes-the-parts"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Teeth show here in a grin, between upper and lower part.",
+      "g": "s",
+      "e": {
+       "b": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "g": "mixes-the-parts",
+       "e": "mixes-the-parts"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Lipstick is meant to stop here.",
+      "g": "e",
+      "e": {
+       "b": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "g": "mixes-the-parts",
+       "s": "mixes-the-parts"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "It is a change of color more than a line.",
+      "g": "e",
+      "e": {
+       "b": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "g": "mixes-the-parts",
+       "s": "mixes-the-parts"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "In dark skin it may hardly differ in tone from both sides.",
+      "g": "e",
+      "e": {
+       "b": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "g": "mixes-the-parts",
+       "s": "mixes-the-parts"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Comics draw it as a thick loop all round the mouth.",
+      "g": "e",
+      "e": {
+       "b": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "g": "mixes-the-parts",
+       "s": "mixes-the-parts"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "It runs round the whole mouth and forms a bow above.",
+      "g": "e",
+      "e": {
+       "b": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "g": "mixes-the-parts",
+       "s": "mixes-the-parts"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A small light ridge often follows it above the upper lip.",
+      "g": "e",
+      "e": {
+       "b": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "g": "mixes-the-parts",
+       "s": "mixes-the-parts"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "set-both-places",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "gap",
+    "items": [
+     {
+      "id": "i1",
+      "show": "You drew a fine nose with every shadow. Now the mouth does not fit above the chin.",
+      "a": "light marks for both at the start",
+      "no": {
+       "a smaller chin at the end": "draws-one-part-alone",
+       "a darker shadow under the nose": "draws-one-part-alone"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A pupil has drawn an even black line round both lips.",
+      "a": "tone, and a lighter line",
+      "no": {
+       "the same line, but in red": "draws-the-border-as-a-line",
+       "a second line outside it": "draws-the-border-as-a-line"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Two mouths have the same outline. In one the lip line goes up at the corners, in the other it runs level.",
+      "a": "the lip line",
+      "no": {
+       "the border of the lips": "mixes-the-parts",
+       "the groove above the lips": "mixes-the-parts"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The model’s lower lip is thinner than the upper one. A book says it is fuller.",
+      "a": "the thinner lower lip",
+      "no": {
+       "both equally full": "one-form-for-all",
+       "the fuller lower lip": "one-form-for-all"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Nostrils are drawn as two black circles in a front view with the head level.",
+      "a": "narrow dark slits",
+      "no": {
+       "two rings with white inside": "draws-the-border-as-a-line",
+       "nothing, they are never seen": "mixes-the-parts"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Three marks lie on a light center line: bottom of the nose, lip line, chin.",
+      "a": "It keeps them in one row.",
+      "no": {
+       "It shows the color of the lips.": "mixes-the-parts",
+       "It makes the nose longer.": "measures-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "You draw a person with a mustache. The groove cannot be seen.",
+      "a": "by measuring",
+      "no": {
+       "let the hair decide": "draws-one-part-alone",
+       "leave the mouth out": "draws-one-part-alone"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Your drawing: nose good, mouth good, but the face looks odd. The space between them is twice as long as in the model.",
+      "a": "the distance",
+      "no": {
+       "the lips once more": "draws-one-part-alone",
+       "the nostrils once more": "draws-one-part-alone"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A person with dark brown skin has lips of nearly the same tone.",
+      "a": "lip line and a soft shine",
+      "no": {
+       "a black line round the lips": "draws-the-border-as-a-line",
+       "lips much paler than you see": "one-form-for-all"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "An old man in a painting has thin lips and deep lines beside the mouth.",
+      "a": "draw them as they lie",
+      "no": {
+       "leave them out to be kind": "one-form-for-all",
+       "make them all equally dark": "draws-the-border-as-a-line"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A mouth is open in a shout.",
+      "a": "the line where the lips meet",
+      "no": {
+       "the groove above the lips": "mixes-the-parts",
+       "the bridge": "mixes-the-parts"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Your lip line is a ruler-straight stroke. In the model it dips in the middle and waves.",
+      "a": "light short strokes",
+      "no": {
+       "a better ruler": "draws-the-border-as-a-line",
+       "a template from a book": "one-form-for-all"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A friend begins with the lips’ outline and then has no room for the lip line.",
+      "a": "lip line, then the lips round it",
+      "no": {
+       "outline, then nose, then lip line": "draws-one-part-alone",
+       "lower lip, chin, lip line": "draws-one-part-alone"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Seen from the side, the upper lip of one statue stands farther out than the lower. In another it is the other way round.",
+      "a": "both",
+      "no": {
+       "the first only": "one-form-for-all",
+       "the second only": "one-form-for-all"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The upper part of the bridge feels hard, the tip soft.",
+      "a": "Bone ends, and cartilage goes on.",
+      "no": {
+       "The skin is thicker above.": "mixes-the-parts",
+       "The tip has a muscle in place of skin.": "mixes-the-parts"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You want to show teeth in a smile.",
+      "a": "soft tones, few lines",
+      "no": {
+       "a dark line between every two": "draws-the-border-as-a-line",
+       "pure white for each tooth": "draws-the-border-as-a-line"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You draw the nose first, wings 3 cm apart. The model’s mouth is a little wider than the wings.",
+      "a": "3 1/2 cm",
+      "no": {
+       "2 1/2 cm": "measures-from-the-wrong-end",
+       "6 cm": "measures-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A made-up face has a nose bent to the left.",
+      "a": "It bends with the nose.",
+      "no": {
+       "It must stay straight.": "one-form-for-all",
+       "It moves to the right wing.": "mixes-the-parts"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You erase the border of the upper lip on the lit side.",
+      "a": "The mouth looks more natural.",
+      "no": {
+       "The mouth is gone.": "draws-the-border-as-a-line",
+       "The mouth looks angry.": "mixes-the-parts"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A baby’s face: short bridge, small chin. You know the guide for adults.",
+      "a": "measure anew for the baby",
+      "no": {
+       "use it as it is": "one-form-for-all",
+       "use a half in its place": "measures-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You check nose and mouth in a mirror or with the sheet upside down.",
+      "a": "their places",
+      "no": {
+       "whether the lips have shine": "draws-one-part-alone",
+       "whether the lashes match": "draws-one-part-alone"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Bottom of the nose to chin: 9 cm in your drawing.",
+      "a": "3 cm",
+      "no": {
+       "4.5 cm": "measures-from-the-wrong-end",
+       "6 cm": "measures-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You left 6 cm between the nose and the tip of the chin.",
+      "a": "2 cm",
+      "no": {
+       "4 cm": "measures-from-the-wrong-end",
+       "1 cm": "measures-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A poster head. From the bottom of the nose to the chin it is 15 cm.",
+      "a": "5 cm",
+      "no": {
+       "7.5 cm": "measures-from-the-wrong-end",
+       "10 cm": "measures-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "On your sheet the nose ends at mark 0, the chin lies at mark 12 cm.",
+      "a": "4 cm",
+      "no": {
+       "6 cm": "measures-from-the-wrong-end",
+       "3 cm": "measures-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Measured on a statue: nose to lip line 2 cm, nose to chin 6 cm.",
+      "a": "It lies on the guide.",
+      "no": {
+       "It lies lower.": "measures-from-the-wrong-end",
+       "It lies higher.": "measures-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A carved mask: from the nose to the lip line 3 cm, from the nose to the chin 6 cm.",
+      "a": "It lies lower.",
+      "no": {
+       "It lies on the guide.": "measures-from-the-wrong-end",
+       "It lies higher.": "measures-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Clay head, bottom of the nose to lip line 2 cm, to the chin 10 cm.",
+      "a": "It lies higher.",
+      "no": {
+       "It lies on the guide.": "measures-from-the-wrong-end",
+       "It lies lower.": "measures-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Model: wings 4 cm apart, mouth 5 cm wide. In your drawing the wings are 8 cm apart.",
+      "a": "10 cm",
+      "no": {
+       "9 cm": "measures-from-the-wrong-end",
+       "5 cm": "measures-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Model: mouth 6 cm wide, bridge 4 cm long. Your drawn mouth is 3 cm wide.",
+      "a": "2 cm",
+      "no": {
+       "1 cm": "measures-from-the-wrong-end",
+       "4 cm": "measures-from-the-wrong-end"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-measure-at-a-time",
+   "can": "seam",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "the distance from nose to lip line: short, middle, long"
+     },
+     {
+      "c": "the width of the mouth: narrow, middle, wide"
+     },
+     {
+      "c": "the lip line: level, lower at both corners, higher at one corner"
+     }
+    ]
+   },
+   "materials": "pencil, ruler, thin paper to trace on or a window by day",
+   "setup": "draw a simple nose and mouth of a made-up person, front view; bottom of the nose to chin 9 cm",
+   "ask": "trace it three times | change only this: {c} | write the length in millimeters beside each, or for a line the height of both corners | cover the noses: do the mouths still look different? | cover the mouths: what stayed the same? | ask a partner, or yourself after a break: which change did you see first? | write one sentence: when I change only ..., the face ...",
+   "watch": [
+    {
+     "see": "you changed two things",
+     "means": "then you cannot tell which one did it",
+     "next": "trace again"
+    },
+    {
+     "see": "one sheet looks wrong to you",
+     "means": "it is far from the average",
+     "next": "keep it; measure how far"
+    },
+    {
+     "see": "somebody names a mood",
+     "means": "a line can suggest one, but not prove it",
+     "next": "ask which line made them say so"
+    },
+    {
+     "see": "the three look alike",
+     "means": "the change was smaller than a pencil line",
+     "next": "change it by half a centimeter"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade | made-up faces and people only; nobody’s real face or body is judged, copied, measured or photographed"
+  },
+  {
+   "id": "nose-and-mouth-as-one",
+   "can": "pair",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a man with a long nose with a hump, and full lips",
+      "s": "dark skin: the lips differ little from it"
+     },
+     {
+      "p": "an old woman with a bent nose and thin lips",
+      "s": "light skin with lines beside the mouth"
+     },
+     {
+      "p": "a girl with a broad, short nose and a wide mouth",
+      "s": "light brown skin, lips a little darker"
+     }
+    ]
+   },
+   "materials": "pencil, paper, ruler",
+   "setup": "a made-up person: {p}; {s}",
+   "ask": "1 center line; marks for the bottom of the nose, lip line and chin | 2 light width marks: wings, corners of the mouth | 3 the bridge and ball as simple shapes; the groove | 4 the lip line, with its own bend | 5 lips round it, with tones, no outline | 6 nostrils and corners: the darkest places, small | check: turn the sheet upside down; are nose and mouth under each other as you planned? | check: rub out one part of the lip border; does the mouth hold together?",
+   "watch": [
+    {
+     "see": "the nose is finished and the mouth has no room",
+     "means": "one part was drawn alone",
+     "next": "set all marks first"
+    },
+    {
+     "see": "the lips look like a sticker",
+     "means": "there is a line all round",
+     "next": "lighten it and shade the upper lip instead"
+    },
+    {
+     "see": "nose and mouth look like two people",
+     "means": "they were drawn in two sizes",
+     "next": "compare width of the wings with width of the mouth"
+    },
+    {
+     "see": "it does not look like the drawing in a book",
+     "means": "good; there are many forms",
+     "next": "go on"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade | made-up faces and people only; nobody’s real face or body is judged, copied, measured or photographed"
+  }
+ ],
+ "left_out": {
+  "planes, lamp and turned head": "portrait-mouth-and-nose-construction",
+  "moods": "portrait-eyes-and-expression",
+  "the inside of the nose and mouth": "not needed for drawing"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Human_nose (opened: bone above, cartilage from there to the tip; wings; post between the nostrils; the shape varies widely)",
+  "https://en.wikipedia.org/wiki/Lip (opened: vermilion border, Cupid’s bow, philtrum; color difference less marked in darker skin)",
+  "https://www.proko.com/course-lesson/how-to-draw-lips-anatomy-and-structure/notes (opened: three forms above, two below)",
+  "https://proko.com/course-lesson/how-to-draw-lips-step-by-step/notes (opened: the darkest accents lie at the corners and along the crease)",
+  "lip line a third of the way to the chin: common drawing guide and the old page; from memory, please check"
+ ],
+ "lines": {
+  "name": "which part does somebody describe here?",
+  "name.b": "it runs from between the eyes toward the tip",
+  "name.w": "they are the soft sides round the nostrils",
+  "name.g": "its name is philtrum",
+  "name.s": "it is the lip line, or seam",
+  "name.e": "lip color ends here",
+  "name.w1": "they sit on both sides of it",
+  "name.w2": "lower down it is cartilage, which bends",
+  "name.w3": "it is the long ridge",
+  "name.w4": "all three are common forms",
+  "name.w5": "bone does not give way",
+  "name.w6": "the frame lies across it",
+  "name.w7": "small muscles pull them",
+  "name.w8": "they are a pair",
+  "name.w9": "the cloth rubs their skin",
+  "name.w10": "they form the outer rim of the nostrils",
+  "name.w11": "the bridge is mostly narrower",
+  "name.w12": "the ball lies in front of it",
+  "name.w13": "between them lies a shallow channel",
+  "name.w14": "it leads from the nose to the upper lip",
+  "name.w15": "hair grows on both sides and over it",
+  "name.w16": "the dip is the lower end of the channel",
+  "name.w17": "a hollow has two slopes",
+  "name.w18": "both are normal",
+  "name.w19": "there the mouth parts",
+  "name.w20": "little light gets in there",
+  "name.w21": "the straw goes between the lips",
+  "name.w22": "it says more than the outline",
+  "name.w23": "The border makes two lines, one above and one below.",
+  "name.w24": "the lips draw apart",
+  "name.w25": "the color of the lips ends here",
+  "name.w26": "tone meets tone",
+  "name.w27": "then a small ridge or shine shows it",
+  "name.w28": "it is a sign, not what you see",
+  "name.w29": "the upper part is called Cupid’s bow",
+  "name.w30": "the skin stands up a little there",
+  "gap.i1": "What would have helped?",
+  "gap.i1.why": "Set both places first, then work on each.",
+  "gap.i2": "What makes the lips look softer?",
+  "gap.i2.why": "Lip and skin meet in a change of tone.",
+  "gap.i3": "What makes them look different?",
+  "gap.i3.why": "The lip line shows how the mouth is held.",
+  "gap.i4": "What do you draw?",
+  "gap.i4.why": "“Often” in a book does not mean “here”.",
+  "gap.i5": "What do they look like in most models?",
+  "gap.i5.why": "In a level head you look a little past them, so only a part of the openings shows.",
+  "gap.i6": "What does this line do for you?",
+  "gap.i6.why": "Groove, dip of the lip and chin lie about on one line. In a crooked nose or mouth you draw the difference.",
+  "gap.i7": "How do you place the mouth?",
+  "gap.i7.why": "The distance is still there, though the groove is hidden.",
+  "gap.i8": "What do you mend?",
+  "gap.i8.why": "The space between two parts is a length too.",
+  "gap.i9": "How do you show the mouth?",
+  "gap.i9.why": "Look for the marks that are really there.",
+  "gap.i10": "What do you do with the lines?",
+  "gap.i10.why": "They belong to this face, and they are neither good nor bad.",
+  "gap.i11": "Which part splits into two lines?",
+  "gap.i11.why": "Upper and lower lip move apart, and each keeps its own edge.",
+  "gap.i12": "Which tool do you use?",
+  "gap.i12.why": "Few lip lines are quite straight.",
+  "gap.i13": "Which order works better?",
+  "gap.i13.why": "The lip line is the middle of the mouth. Both lips grow from it.",
+  "gap.i14": "Which statue is right?",
+  "gap.i14.why": "Teeth, jaw and lips differ, and so do profiles.",
+  "gap.i15": "Why?",
+  "gap.i15.why": "Cartilage is the bendy stuff that is also in the ear.",
+  "gap.i16": "What keeps them from looking like a fence?",
+  "gap.i16.why": "Teeth lie in the shade of the lips and close together.",
+  "gap.i17": "How wide is the mouth, roughly?",
+  "gap.i17.why": "A little wider than 3 cm.",
+  "gap.i18": "Where does the center line go?",
+  "gap.i18.why": "Follow the ridge. Under the nose the line may go on in the middle of the mouth.",
+  "gap.i19": "What often happens?",
+  "gap.i19.why": "The eye fills in a border that is only hinted at.",
+  "gap.i20": "What do you do with the third?",
+  "gap.i20.why": "The guide is for drawn adults.",
+  "gap.i21": "What do you look for first?",
+  "gap.i21.why": "Places first, surface later.",
+  "gap.i22": "How far below the nose does the lip line lie, by the guide of one third?",
+  "gap.i22.why": "A third of 9 is 3, counted from the nose.",
+  "gap.i23": "How far below the nose does the lip line lie, by the guide of one third?",
+  "gap.i23.why": "A third of 6 is 2, counted from the nose.",
+  "gap.i24": "How far below the nose does the lip line lie, by the guide of one third?",
+  "gap.i24.why": "A third of 15 is 5, counted from the nose.",
+  "gap.i25": "How far below the nose does the lip line lie, by the guide of one third?",
+  "gap.i25.why": "A third of 12 is 4, counted from the nose.",
+  "gap.i26": "Compare the lip line with the guide of one third. What do you find?",
+  "gap.i26.why": "A third would be 2 cm. Draw what you measured.",
+  "gap.i27": "Compare the lip line with the guide of one third. What do you find?",
+  "gap.i27.why": "A third would be 2 cm. Draw what you measured.",
+  "gap.i28": "Compare the lip line with the guide of one third. What do you find?",
+  "gap.i28.why": "A third would be 3.3 cm. Draw what you measured.",
+  "gap.i29": "How wide is the drawn mouth?",
+  "gap.i29.why": "All lengths are doubled.",
+  "gap.i30": "How long is the drawn bridge?",
+  "gap.i30.why": "All lengths are halved."
+ }
+}

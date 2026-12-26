@@ -1,0 +1,201 @@
+{
+ "title": "Body landmarks for drawing",
+ "intro": "You are learning the spots where bone lies close under the skin. You use them as anchors, to read a pose and to draw it again.",
+ "errors": {
+  "takes-a-soft-part": {
+   "means": "You may be calling a soft part a landmark.",
+   "next": "Ask: does it change when a muscle tightens?"
+  },
+  "takes-the-clothes": {
+   "means": "You may be measuring from cloth or from a thing.",
+   "next": "Ask what lies under it."
+  },
+  "thinks-landmarks-stand-still": {
+   "means": "You may be expecting that no landmark moves.",
+   "next": "Raise your own arm and feel the shoulder tip."
+  },
+  "mixes-the-direction": {
+   "means": "You may be reading a tilt or a turn the wrong way round.",
+   "next": "Write left and right beside the numbers first."
+  },
+  "miscounts-the-dots": {
+   "means": "Your number may not fit, for example if you added where you should subtract.",
+   "next": "Say what is being compared."
+  },
+  "guesses-the-feeling": {
+   "means": "You may be telling a mood or a story instead of the pose.",
+   "next": "Say only what the dots and numbers show."
+  },
+  "takes-bone-for-soft": {
+   "means": "You may be calling a hard spot soft because it moves with the limb.",
+   "next": "Ask: does the spot itself stay hard while it moves?"
+  }
+ },
+ "tasks": {
+  "bone-soft-or-cloth": {
+   "title": "Bone, soft or cloth",
+   "about": "This checks that you can tell bone under the skin from soft parts and clothes."
+  },
+  "read-the-dots": {
+   "title": "Read the dots",
+   "about": "This checks that you can read tilt, twist and faults from the places of landmarks."
+  },
+  "a-pose-in-a-list": {
+   "title": "A pose in a list",
+   "materials": "Squared paper, or paper and a ruler (one square or 5 mm for each step), a pencil.",
+   "setup": "The list hides {p}. The first number counts steps to the right, the second counts steps up.",
+   "say": "1. Set the dots: {d}.\n2. Join them: neck to shoulders, shoulder to elbow to wrist, neck to hips, hip to knee to ankle.\n3. Check alone: {c}.\n4. Round it off with head, trunk and clothes.\n5. Write your own list of dots for another pose. Hide the drawing, draw it again from the list and compare. A partner can try your list.",
+   "watch": [
+    {
+     "see": "If one bone is much longer than its twin:",
+     "means": "A dot was read the wrong way. Count right first, then up.",
+     "next": "Set this dot once more."
+    },
+    {
+     "see": "If the dots are right but the figure looks like wire:",
+     "means": "That is how it begins.",
+     "next": "Lay simple shapes round the lines."
+    },
+    {
+     "see": "If your list does not give your pose back:",
+     "means": "A dot is missing where a limb bends.",
+     "next": "Add the elbow or the knee."
+    },
+    {
+     "see": "If the head sits beside the neck:",
+     "means": "That can be right in a leaning pose.",
+     "next": "Compare with the base of the neck."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade."
+  },
+  "your-own-arm-as-a-map": {
+   "title": "Your arm as a map",
+   "materials": "Pencil and paper; your own arm, or a picture of a statue in clothes or armor instead.",
+   "setup": "Sit at a table. Feel through your sleeve if you like.",
+   "say": "1. Find with a finger: tip of the shoulder, tip of the elbow, knob at the wrist, knuckles.\n2. Draw the arm as four dots and three lines.\n3. Now {x} and feel again. Answer: {q}\n4. Draw the second pose with the same three lengths.\n5. Check with a strip of paper: is each length the same in both drawings?\n6. Write one sentence: “A landmark keeps …, but it changes …”",
+   "watch": [
+    {
+     "see": "If you cannot feel a bump:",
+     "means": "On many arms soft parts lie over it.",
+     "next": "Move the joint slowly. The spot that stays hard is the bone."
+    },
+    {
+     "see": "If the forearm got shorter in the second drawing:",
+     "means": "It may point toward you, and then it can look shorter.",
+     "next": "If it does not point toward you, use the strip."
+    },
+    {
+     "see": "If you would rather not use your own body:",
+     "means": "The picture works as well.",
+     "next": "Mark the dots on the picture."
+    },
+    {
+     "see": "If the soft part above the elbow changed its form:",
+     "means": "That is a muscle, and it is no anchor.",
+     "next": "Go back to the hard spots."
+    }
+   ],
+   "safety": "Use your own arm only. Nobody touches or measures another person.\nUse gentle fingers, and stop if anything hurts.\nDo not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade."
+  }
+ },
+ "lines": {
+  "anchor": "You look for a firm spot to measure from in a drawing. What is this spot? Tap one. Then tap the check mark.",
+  "anchor.b": "Bone keeps its form, so it is a good anchor.",
+  "anchor.s": "It changes with the pose or from person to person.",
+  "anchor.c": "It can slide or hang anywhere.",
+  "anchor.w1": "That is the tip of the elbow.",
+  "anchor.w2": "That is the kneecap.",
+  "anchor.w3": "The ankle bumps are ends of the two lower leg bones.",
+  "anchor.w4": "The collarbone lies right under the skin.",
+  "anchor.w5": "The tip of the shoulder is part of the shoulder blade.",
+  "anchor.w6": "It is the end of a forearm bone.",
+  "anchor.w7": "It is the lowest bone of the neck.",
+  "anchor.w8": "It is the top edge of the hip bone.",
+  "anchor.w9": "The shin has little padding.",
+  "anchor.w10": "Each knob belongs to a bone of the spine.",
+  "anchor.w11": "They are the ends of the hand bones.",
+  "anchor.w12": "The calf muscle bunches up and sinks again.",
+  "anchor.w13": "The muscle thickens when it pulls.",
+  "anchor.w14": "It moves with every breath.",
+  "anchor.w15": "Air fills it for a moment.",
+  "anchor.w16": "It is gone when the person stands up.",
+  "anchor.w17": "The seat changes its form.",
+  "anchor.w18": "It bulges only while gripping.",
+  "anchor.w19": "Lips change with each sound.",
+  "anchor.w20": "It is a muscle that shortens in a shrug.",
+  "anchor.w21": "You can see it move under the skin.",
+  "anchor.w22": "It hangs where the tailor cut it.",
+  "anchor.w23": "The buckle moves, the hip bone does not.",
+  "anchor.w24": "The patch may sit above or below the knee.",
+  "anchor.w25": "It can lie anywhere on the shoulder.",
+  "anchor.w26": "It stands off from the skull.",
+  "anchor.w27": "One sock slides down, one stays up.",
+  "anchor.w28": "It can be rolled higher or lower.",
+  "anchor.w29": "The heel lies higher inside.",
+  "anchor.w30": "It was tied where it looked good.",
+  "anchor.w31": "It is firm, but it is no part of the leg.",
+  "tilt.i1": "What happens to the tip of that shoulder? Tap one. Then tap the check mark.",
+  "tilt.i1.why": "The shoulder blade turns when the arm goes up, and its tip goes along.",
+  "tilt.i2": "What stays the same between kneecap and ankle bump? Tap one. Then tap the check mark.",
+  "tilt.i2.why": "Bones keep their length. Their direction and height change with the pose.",
+  "tilt.i3": "What do you set down first? Tap one. Then tap the check mark.",
+  "tilt.i3.why": "A few firm dots give tilt and twist. Outline and cloth follow them.",
+  "tilt.i4": "What is true? Tap one. Then tap the check mark.",
+  "tilt.i4.why": "Around the bone the soft parts can be thick or thin.",
+  "tilt.i5": "What does the body do? Tap one. Then tap the check mark.",
+  "tilt.i5.why": "The lines are level but turned against each other. That is a twist, not a lean.",
+  "tilt.i6": "What do the dots show? Tap one. Then tap the check mark.",
+  "tilt.i6.why": "The dots store places. A mood is a guess of the viewer.",
+  "tilt.i7": "How can the bumps help? Tap one. Then tap the check mark.",
+  "tilt.i7.why": "Cloth is no landmark, but it can point to one that lies under it.",
+  "tilt.i8": "What did B leave out? Tap one. Then tap the check mark.",
+  "tilt.i8.why": "Bone makes a corner where the arm folds.",
+  "tilt.i9": "What do you still need for the arms? Tap one. Then tap the check mark.",
+  "tilt.i9.why": "Three dots give one arm: where it begins, folds and ends.",
+  "tilt.i10": "What could that be? Tap one. Then tap the check mark.",
+  "tilt.i10.why": "If feet and knees are higher on one side, the ground may be higher there.",
+  "tilt.i11": "Which dot do you check next? Tap one. Then tap the check mark.",
+  "tilt.i11.why": "The elbow divides the arm. The middle of the upper arm has no firm spot.",
+  "tilt.i12": "What is the mistake? Tap one. Then tap the check mark.",
+  "tilt.i12.why": "A landmark keeps its place on the bone, not on the paper.",
+  "tilt.i13": "What is a fair way to find them? Tap one. Then tap the check mark.",
+  "tilt.i13.why": "You may guess from what you see. Mark it, so that you can correct it.",
+  "tilt.i14": "What can you no longer tell? Tap one. Then tap the check mark.",
+  "tilt.i14.why": "From shoulder to wrist many bends are possible. The elbow decides.",
+  "tilt.i15": "How many elbow dots do you set? Tap one. Then tap the check mark.",
+  "tilt.i15.why": "You mark what is there.",
+  "tilt.i16": "What do the dots still show? Tap one. Then tap the check mark.",
+  "tilt.i16.why": "Dots store the places of the body, not the reason.",
+  "tilt.i17": "How do you decide? Tap one. Then tap the check mark.",
+  "tilt.i17.why": "The right dot gives the upper arm the same length as its twin.",
+  "tilt.i18": "What do you draw? Tap one. Then tap the check mark.",
+  "tilt.i18.why": "The spine is a chain of small bones, so the line may curve.",
+  "tilt.i19": "By how much, and where, is the line higher? Tap one. Then tap the check mark.",
+  "tilt.i19.why": "Take the smaller height from the larger one. The larger number lies higher.",
+  "tilt.i20": "By how much, and where, is the line higher? Tap one. Then tap the check mark.",
+  "tilt.i20.why": "Take the smaller height from the larger one. The larger number lies higher.",
+  "tilt.i21": "Which line is tilted? Tap one. Then tap the check mark.",
+  "tilt.i21.why": "Equal heights mean a level line. Only one pair differs.",
+  "tilt.i22": "Which line is tilted? Tap one. Then tap the check mark.",
+  "tilt.i22.why": "Equal heights mean a level line. Only one pair differs.",
+  "tilt.i23": "How do the two lines tip? Tap one. Then tap the check mark.",
+  "tilt.i23.why": "Shoulders are higher on the right, hips on the left.",
+  "tilt.i24": "How do the two lines tip? Tap one. Then tap the check mark.",
+  "tilt.i24.why": "Shoulders and hips are both higher on the left.",
+  "tilt.i25": "What do the numbers tell you? Tap one. Then tap the check mark.",
+  "tilt.i25.why": "The same bone on both sides has about the same length. Only pointing toward us would shorten it, and that is ruled out.",
+  "tilt.i26": "What do the numbers tell you? Tap one. Then tap the check mark.",
+  "tilt.i26.why": "The same bone on both sides has about the same length. Only pointing toward us would shorten it, and that is ruled out.",
+  "tilt.i27": "What does the leg do in the picture? Tap one. Then tap the check mark.",
+  "tilt.i27.why": "Equal numbers lie above each other. Growing numbers move to the right.",
+  "tilt.i28": "What does the leg do in the picture? Tap one. Then tap the check mark.",
+  "tilt.i28.why": "Equal numbers lie above each other. Growing numbers move to the right.",
+  "tilt.i29": "What does the figure do? Tap one. Then tap the check mark.",
+  "tilt.i29.why": "Hip and knee at one height mean a thigh that lies level, as on a chair.",
+  "tilt.i30": "What does the figure do? Tap one. Then tap the check mark.",
+  "tilt.i30.why": "All spots at about one height mean a body that lies flat.",
+  "tilt.i31": "What does the figure do? Tap one. Then tap the check mark.",
+  "tilt.i31.why": "The knee is at the ground and the hip is a thigh’s length above it."
+ }
+}

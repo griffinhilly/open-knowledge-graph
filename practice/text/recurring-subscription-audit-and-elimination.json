@@ -1,0 +1,261 @@
+{
+ "title": "Checking subscriptions",
+ "intro": "You are learning to find the plans that go on by themselves. You work out what each use costs, and then the person decides.",
+ "errors": {
+  "doesitgoon-as-g": {
+   "means": "You may think that everything paid for a time goes on.",
+   "next": "Does the text name an end, or a next payment?"
+  },
+  "doesitgoon-as-e": {
+   "means": "You may have missed the words that say it goes on.",
+   "next": "Is there a last day after which nothing is taken?"
+  },
+  "doesitgoon-as-o": {
+   "means": "You may have mixed up a purchase with a plan.",
+   "next": "Will anybody take money again?"
+  },
+  "price-of-a-month": {
+   "means": "You may have given the price of a month.",
+   "next": "Share it by the times it was used."
+  },
+  "times-not-shared": {
+   "means": "You may have multiplied instead of shared.",
+   "next": "More uses make one use cheaper."
+  },
+  "one-month-only": {
+   "means": "You may have counted one month only.",
+   "next": "It goes on until it is ended."
+  },
+  "one-off": {
+   "means": "You may be off by one month.",
+   "next": "Count the paid months on your fingers."
+  },
+  "compares-a-full-year": {
+   "means": "You may have counted the monthly plan for a full year.",
+   "next": "How long is it needed?"
+  },
+  "gives-one-plan": {
+   "means": "You may have given the price of one plan.",
+   "next": "Now work out the other one, and compare."
+  },
+  "shared-by-twelve": {
+   "means": "You may have shared by twelve.",
+   "next": "How often was it used?"
+  },
+  "turned-around": {
+   "means": "You may have shared the wrong way round.",
+   "next": "Share the dollars by the number of uses."
+  },
+  "free-month-paid": {
+   "means": "You may have counted the free months as paid.",
+   "next": "Take off the free months first."
+  },
+  "forgets-it-runs": {
+   "means": "You may have counted only the months it was used.",
+   "next": "Who ended it, and when?"
+  },
+  "app-is-plan": {
+   "means": "You may think that deleting or not using ends a plan.",
+   "next": "Who has told the company?"
+  },
+  "free-is-free": {
+   "means": "You may take a trial for a gift.",
+   "next": "What happens on the day after?"
+  },
+  "judge-the-use": {
+   "means": "You may be deciding for the person what is worth it.",
+   "next": "What does the person say it is worth?"
+  },
+  "spent-decides": {
+   "means": "You may be letting money already paid decide.",
+   "next": "Which money can still be saved?"
+  },
+  "small-is-nothing": {
+   "means": "You may take a small amount for none.",
+   "next": "How many times a year?"
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again. What follows from it?"
+  }
+ },
+ "tasks": {
+  "does-it-go-on": {
+   "title": "Does it go on?",
+   "about": "This checks that you can tell which payments go on until somebody ends them."
+  },
+  "what-does-it-really-cost": {
+   "title": "What does it really cost?",
+   "about": "This checks that you can work out the cost of one use or of many months."
+  },
+  "what-was-overlooked": {
+   "title": "What was overlooked?",
+   "about": "This checks that you can find what somebody missed about a plan."
+  },
+  "audit-for-somebody-invented": {
+   "title": "Audit for somebody invented",
+   "materials": "Paper and pencil.",
+   "setup": "The plans of an invented person:\n{p}",
+   "say": "1. Make a table: plan, price a month, times used, price of one use, next date.\n2. Fill it in, and mark what you would have to ask.\n3. For each plan, ask two questions that do not blame.\n4. The person says what matters most:\n{m}\n5. With that in mind, keep, change or end each one.\n6. Write how to end one: where, by when, which proof.\n7. Write when to look again.",
+   "watch": [
+    {
+     "see": "If you ended everything that is seldom used:",
+     "means": "A rule decided, not the person.",
+     "next": "Read again what matters most to them."
+    },
+    {
+     "see": "If a yearly plan is missing from your sum:",
+     "means": "It is not on the page of this month.",
+     "next": "Share its price by 12."
+    },
+    {
+     "see": "If you wrote “delete the app”:",
+     "means": "The plan would go on.",
+     "next": "Write where the contract is ended."
+    },
+    {
+     "see": "If your question has the word “waste” in it:",
+     "means": "It closes the ears.",
+     "next": "Ask when it was last used, and what for."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home. Nobody cancels or starts a real plan for this.",
+   "values": {
+    "films 12 (seen 2), gym 30 (went 0), photo storage 3, choir 96 a year (each week)": "Films 12 (seen 2), gym 30 (went 0), photo storage 3, choir 96 a year (each week).",
+    "singing, and getting well after an injury": "Singing, and getting well after an injury.",
+    "games 10 (each day), music 9 (each day), a second music plan 9 (never), news 6 (weekly)": "Games 10 (each day), music 9 (each day), a second music plan 9 (never), news 6 (weekly).",
+    "quiet evenings": "Quiet evenings.",
+    "meal boxes 60 (4 meals), language course 14 (began last week), a trial that ends on Friday, then 20": "Meal boxes 60 (4 meals), language course 14 (began last week), a trial that ends on Friday, then 20.",
+    "a trip to Portugal": "A trip to Portugal.",
+    "car club 72 a year (never needed), magazine 5 (unread), radio play club 4 (weekly)": "Car club 72 a year (never needed), magazine 5 (unread), radio play club 4 (weekly).",
+    "feeling safe on the road at night": "Feeling safe on the road at night."
+   }
+  }
+ },
+ "lines": {
+  "doesitgoon": "An invented person does nothing more. What happens to this payment? Tap one. Then tap the check mark.",
+  "doesitgoon.g": "It is taken again until somebody ends it.",
+  "doesitgoon.e": "It was agreed for a set time, and then it stops.",
+  "doesitgoon.o": "One payment, and the thing is there.",
+  "whatdoesitreal.i1": "What did one use cost? Tap one. Then tap the check mark.",
+  "whatdoesitreal.i1.why": "20 shared by 4 is 5.",
+  "whatdoesitreal.i2": "How much was paid in all? Tap one. Then tap the check mark.",
+  "whatdoesitreal.i2.why": "7 less 3 is 4.\n4 times 16 is 64.",
+  "whatdoesitreal.i3": "How far apart are the two in cost? Tap one. Then tap the check mark.",
+  "whatdoesitreal.i3.why": "3 times 12 is 36. 36 and 96 are 60 apart.",
+  "whatdoesitreal.i4": "What was the price of a visit? Tap one. Then tap the check mark.",
+  "whatdoesitreal.i4.why": "37.50 shared by 5 is 7.50.",
+  "whatdoesitreal.i5": "What did it cost? Tap one. Then tap the check mark.",
+  "whatdoesitreal.i5.why": "10 less 2 is 8.\n8 times 9 is 72.",
+  "whatdoesitreal.i6": "By how many dollars do the two differ? Tap one. Then tap the check mark.",
+  "whatdoesitreal.i6.why": "4 times 5 is 20. 20 and 45 are 25 apart.",
+  "whatdoesitreal.i7": "How much was that for one film? Tap one. Then tap the check mark.",
+  "whatdoesitreal.i7.why": "38.50 shared by 7 is 5.50.",
+  "whatdoesitreal.i8": "How much money went out? Tap one. Then tap the check mark.",
+  "whatdoesitreal.i8.why": "6 less 3 is 3.\n3 times 8 is 24.",
+  "whatdoesitreal.i9": "What is the difference? Tap one. Then tap the check mark.",
+  "whatdoesitreal.i9.why": "2 times 7 is 14. 14 and 63 are 49 apart.",
+  "whatdoesitreal.i10": "What did one use cost? Tap one. Then tap the check mark.",
+  "whatdoesitreal.i10.why": "72 shared by 9 is 8.",
+  "whatdoesitreal.i11": "How much was paid in all? Tap one. Then tap the check mark.",
+  "whatdoesitreal.i11.why": "7 less 2 is 5.\n5 times 11 is 55.",
+  "whatdoesitreal.i12": "How far apart are the two in cost? Tap one. Then tap the check mark.",
+  "whatdoesitreal.i12.why": "10 times 5 is 50.\nBoth plans cost 50, so they are 0 apart.",
+  "whatdoesitreal.i13": "What was the price of a visit? Tap one. Then tap the check mark.",
+  "whatdoesitreal.i13.why": "9 shared by 2 is 4.50.",
+  "whatdoesitreal.i14": "What did it cost? Tap one. Then tap the check mark.",
+  "whatdoesitreal.i14.why": "11 less 2 is 9.\n9 times 6 is 54.",
+  "whatdoesitreal.i15": "By how many dollars do the two differ? Tap one. Then tap the check mark.",
+  "whatdoesitreal.i15.why": "4 times 15 is 60. 60 and 150 are 90 apart.",
+  "whatdoesitreal.i16": "How much was that for one film? Tap one. Then tap the check mark.",
+  "whatdoesitreal.i16.why": "8 shared by 8 is 1.",
+  "whatdoesitreal.i17": "How much money went out? Tap one. Then tap the check mark.",
+  "whatdoesitreal.i17.why": "12 less 3 is 9.\n9 times 16 is 144.",
+  "whatdoesitreal.i18": "What is the difference? Tap one. Then tap the check mark.",
+  "whatdoesitreal.i18.why": "2 times 10 is 20. 20 and 90 are 70 apart.",
+  "whatdoesitreal.i19": "What did one use cost? Tap one. Then tap the check mark.",
+  "whatdoesitreal.i19.why": "40.50 shared by 9 is 4.50.",
+  "whatdoesitreal.i20": "How much was paid in all? Tap one. Then tap the check mark.",
+  "whatdoesitreal.i20.why": "10 less 2 is 8.\n8 times 11 is 88.",
+  "whatdoesitreal.i21": "How far apart are the two in cost? Tap one. Then tap the check mark.",
+  "whatdoesitreal.i21.why": "4 times 10 is 40. 40 and 100 are 60 apart.",
+  "whatdoesitreal.i22": "What was the price of a visit? Tap one. Then tap the check mark.",
+  "whatdoesitreal.i22.why": "48 shared by 6 is 8.",
+  "whatdoesitreal.i23": "What did it cost? Tap one. Then tap the check mark.",
+  "whatdoesitreal.i23.why": "10 less 2 is 8.\n8 times 5 is 40.",
+  "whatdoesitreal.i24": "By how many dollars do the two differ? Tap one. Then tap the check mark.",
+  "whatdoesitreal.i24.why": "3 times 9 is 27. 27 and 90 are 63 apart.",
+  "whatdoesitreal.i25": "How much was that for one film? Tap one. Then tap the check mark.",
+  "whatdoesitreal.i25.why": "12 shared by 2 is 6.",
+  "whatdoesitreal.i26": "How much money went out? Tap one. Then tap the check mark.",
+  "whatdoesitreal.i26.why": "9 less 3 is 6.\n6 times 6 is 36.",
+  "whatdoesitreal.i27": "What is the difference? Tap one. Then tap the check mark.",
+  "whatdoesitreal.i27.why": "8 times 13 is 104. 104 and 130 are 26 apart.",
+  "whatdoesitreal.i28": "What did one use cost? Tap one. Then tap the check mark.",
+  "whatdoesitreal.i28.why": "20 shared by 10 is 2.",
+  "whatdoesitreal.i29": "How much was paid in all? Tap one. Then tap the check mark.",
+  "whatdoesitreal.i29.why": "11 less 3 is 8.\n8 times 11 is 88.",
+  "whatdoesitreal.i30": "How far apart are the two in cost? Tap one. Then tap the check mark.",
+  "whatdoesitreal.i30.why": "3 times 10 is 30. 30 and 80 are 50 apart.",
+  "whatdoesitreal.i31": "What was the price of a visit? Tap one. Then tap the check mark.",
+  "whatdoesitreal.i31.why": "24 shared by 6 is 4.",
+  "whatdoesitreal.i32": "What did it cost? Tap one. Then tap the check mark.",
+  "whatdoesitreal.i32.why": "9 less 2 is 7.\n7 times 18 is 126.",
+  "whatdoesitreal.i33": "By how many dollars do the two differ? Tap one. Then tap the check mark.",
+  "whatdoesitreal.i33.why": "8 times 13 is 104. 104 and 117 are 13 apart.",
+  "whatdoesitreal.i34": "How much was that for one film? Tap one. Then tap the check mark.",
+  "whatdoesitreal.i34.why": "22.50 shared by 3 is 7.50.",
+  "whatdoesitreal.i35": "How much money went out? Tap one. Then tap the check mark.",
+  "whatdoesitreal.i35.why": "6 less 3 is 3.\n3 times 16 is 48.",
+  "whatdoesitreal.i36": "What is the difference? Tap one. Then tap the check mark.",
+  "whatdoesitreal.i36.why": "3 times 4 is 12. 12 and 32 are 20 apart.",
+  "whatwasoverloo.i1": "Why? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i1.why": "The app and the contract are two things.",
+  "whatwasoverloo.i2": "What should be written down first? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i2.why": "Without the day the trial becomes a plan.",
+  "whatwasoverloo.i3": "What is fair? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i3.why": "The price of a visit is a fact. Its worth is hers to say.",
+  "whatwasoverloo.i4": "What is the slip? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i4.why": "Only the coming months can still be saved.",
+  "whatwasoverloo.i5": "What is weak about this? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i5.why": "One person has two plans they love, another nine they forgot.",
+  "whatwasoverloo.i6": "What is a careful step? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i6.why": "The FTC says: do not use the contact in such a notice. Show it to a grown-up.",
+  "whatwasoverloo.i7": "What is it in a year? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i7.why": "4 times 3 is 12.\n12 times 12 is 144.",
+  "whatwasoverloo.i8": "What may have happened? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i8.why": "Without a confirmation it may go on.",
+  "whatwasoverloo.i9": "What would they save together each month? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i9.why": "10 plus 10 is 20.\n20 less 14 is 6.",
+  "whatwasoverloo.i10": "What does he compare? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i10.why": "8 times 3 is 24.",
+  "whatwasoverloo.i11": "What are her notes good for? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i11.why": "With proof the company or the card issuer can put it right.",
+  "whatwasoverloo.i12": "What is a fair first step? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i12.why": "It was paid for something that was not given.",
+  "whatwasoverloo.i13": "What does an audit ask for first? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i13.why": "Whoever has the list can still keep everything.",
+  "whatwasoverloo.i14": "What comes first? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i14.why": "The card is hers, and trials can turn into plans.",
+  "whatwasoverloo.i15": "What does the person pay for without ads? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i15.why": "11 less 5 is 6. Whether it is worth it is theirs to say.",
+  "whatwasoverloo.i16": "What does it do if nobody looks? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i16.why": "A tick set by the company is easy to miss. The FTC says: look for it.",
+  "whatwasoverloo.i17": "What does the FTC advise in such a case? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i17.why": "If it is not clear how to end it, walk away.",
+  "whatwasoverloo.i18": "What does this line tell? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i18.why": "The owner may have forgotten it, or keep it for a reason.",
+  "whatwasoverloo.i19": "What is true for this plan? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i19.why": "That is why one reads this line before ending it.",
+  "whatwasoverloo.i20": "Is it wasted? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i20.why": "Some things are paid for in case they are needed.",
+  "whatwasoverloo.i21": "What can he now do? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i21.why": "The best moment is before the renewal.",
+  "whatwasoverloo.i22": "What did the month do? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i22.why": "8 plus 8 is 16.\n16 less 14 is 2.",
+  "whatwasoverloo.i23": "What does this do? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i23.why": "Some companies make the way out long. A note on the calendar helps.",
+  "whatwasoverloo.i24": "Why? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i24.why": "One month does not show what comes once a year."
+ }
+}

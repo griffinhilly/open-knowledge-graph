@@ -1,0 +1,828 @@
+{
+ "topic": "type-pairing-and-hierarchy",
+ "learner": "self",
+ "understand": {
+  "job": "a second typeface earns its place by a job of its own, for example headings, and does that job everywhere",
+  "twin": "two typefaces that are nearly alike look like a mistake: a difference is felt, and no job can be read from it",
+  "one": "one family with regular, bold and italic is often enough; two are a common choice; more than two need a reason",
+  "fit": "what you can compare: kind of ends, height of the small x, thickness, width; what you cannot measure: whether two “go well together”",
+  "size": "at the same type size two typefaces can look unequal, because their small letters differ in height; to match them, set one a little larger",
+  "super": "some type families have a serif and a sans-serif branch drawn on the same skeleton",
+  "brief": "a brief makes the choice checkable: write down what the partner must have before you look at names"
+ },
+ "can": {
+  "brief": {
+   "claim": "produce",
+   "does": "chooses a partner by written conditions and judges reasons for a pair"
+  },
+  "job": {
+   "claim": "recognize",
+   "does": "sees from a description whether two typefaces share the work clearly"
+  },
+  "write": {
+   "claim": "transfer",
+   "does": "writes conditions for a partner, then looks for one"
+  },
+  "mix": {
+   "claim": "explain",
+   "does": "tests whether others can see the jobs of two kinds of letters"
+  }
+ },
+ "errors": {
+  "overlooks-the-job": {
+   "looks": "does not see which job each typeface has",
+   "suggests": "looks at the shapes and not at the use",
+   "next": "what does a change of type tell the reader here?"
+  },
+  "near-twins": {
+   "looks": "pairs two that are nearly alike",
+   "suggests": "wants harmony and takes sameness",
+   "next": "could a reader say which is which?"
+  },
+  "no-job": {
+   "looks": "adds a typeface that has no job of its own",
+   "suggests": "takes variety for skill",
+   "next": "what would be lost without it?"
+  },
+  "ignores-the-brief": {
+   "looks": "chooses against a condition that was written down",
+   "suggests": "keeps one condition and forgets the other",
+   "next": "tick each condition off"
+  },
+  "same-size-looks-equal": {
+   "looks": "takes equal type size for equal look",
+   "suggests": "trusts the number",
+   "next": "compare the height of the small x"
+  },
+  "kind-as-law": {
+   "looks": "believes that only one mix of kinds is allowed",
+   "suggests": "knows one common recipe",
+   "next": "can one family do it too?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "keep-the-brief",
+   "can": "brief",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "brief",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Text type: sans-serif, x-height 44.\nRule: the partner has the other kind of ends, and its x-height differs by 2 at most.\nBirch: serif, x-height 45\nAlder: serif, x-height 38\nCedar: sans-serif, x-height 43",
+      "a": "Birch",
+      "no": {
+       "Cedar": "near-twins",
+       "Alder": "ignores-the-brief"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Text type: serif, x-height 49.\nRule: the partner has the other kind of ends, and its x-height differs by 2 at most.\nRobin: sans-serif, x-height 55\nHeron: sans-serif, x-height 47\nFinch: serif, x-height 48",
+      "a": "Heron",
+      "no": {
+       "Finch": "near-twins",
+       "Robin": "ignores-the-brief"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Text type: sans-serif, x-height 53.\nRule: the partner has the other kind of ends, and its x-height differs by 2 at most.\nPearl: sans-serif, x-height 53\nAmber: serif, x-height 60\nTopaz: serif, x-height 55",
+      "a": "Topaz",
+      "no": {
+       "Pearl": "near-twins",
+       "Amber": "ignores-the-brief"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Text type: serif, x-height 44.\nRule: the partner has the other kind of ends, and its x-height differs by 2 at most.\nBasin: sans-serif, x-height 46\nDelta: serif, x-height 43\nFjord: sans-serif, x-height 50",
+      "a": "Basin",
+      "no": {
+       "Delta": "near-twins",
+       "Fjord": "ignores-the-brief"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Text type: sans-serif, x-height 50.\nRule: the partner has the other kind of ends, and its x-height differs by 2 at most.\nHazel: serif, x-height 58\nRowan: sans-serif, x-height 50\nMaple: serif, x-height 49",
+      "a": "Maple",
+      "no": {
+       "Rowan": "near-twins",
+       "Hazel": "ignores-the-brief"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Text type: serif, x-height 51.\nRule: the partner has the other kind of ends, and its x-height differs by 2 at most.\nOrbit: sans-serif, x-height 42\nLunar: sans-serif, x-height 50\nComet: serif, x-height 51",
+      "a": "Lunar",
+      "no": {
+       "Comet": "near-twins",
+       "Orbit": "ignores-the-brief"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Text type: sans-serif, x-height 46.\nRule: the partner has the other kind of ends, and its x-height differs by 2 at most.\nSage: serif, x-height 47\nDill: serif, x-height 55\nMint: sans-serif, x-height 46",
+      "a": "Sage",
+      "no": {
+       "Mint": "near-twins",
+       "Dill": "ignores-the-brief"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Text type: serif, x-height 47.\nRule: the partner has the other kind of ends, and its x-height differs by 2 at most.\nBirch: sans-serif, x-height 45\nCedar: sans-serif, x-height 39\nAlder: serif, x-height 48",
+      "a": "Birch",
+      "no": {
+       "Alder": "near-twins",
+       "Cedar": "ignores-the-brief"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Text type: sans-serif, x-height 48.\nRule: the partner has the other kind of ends, and its x-height differs by 2 at most.\nRobin: sans-serif, x-height 47\nFinch: serif, x-height 49\nHeron: serif, x-height 56",
+      "a": "Finch",
+      "no": {
+       "Robin": "near-twins",
+       "Heron": "ignores-the-brief"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Text type: serif, x-height 53.\nRule: the partner has the other kind of ends, and its x-height differs by 2 at most.\nPearl: serif, x-height 54\nTopaz: sans-serif, x-height 55\nAmber: sans-serif, x-height 45",
+      "a": "Topaz",
+      "no": {
+       "Pearl": "near-twins",
+       "Amber": "ignores-the-brief"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Text type: sans-serif, x-height 47.\nRule: the partner has the other kind of ends, and its x-height differs by 2 at most.\nDelta: serif, x-height 54\nFjord: serif, x-height 49\nBasin: sans-serif, x-height 47",
+      "a": "Fjord",
+      "no": {
+       "Basin": "near-twins",
+       "Delta": "ignores-the-brief"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Text type: serif, x-height 50.\nRule: the partner has the other kind of ends, and its x-height differs by 2 at most.\nMaple: sans-serif, x-height 51\nHazel: sans-serif, x-height 44\nRowan: serif, x-height 50",
+      "a": "Maple",
+      "no": {
+       "Rowan": "near-twins",
+       "Hazel": "ignores-the-brief"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Text type: sans-serif, x-height 47.\nRule: the partner has the other kind of ends, and its x-height differs by 2 at most.\nComet: serif, x-height 45\nOrbit: serif, x-height 54\nLunar: sans-serif, x-height 47",
+      "a": "Comet",
+      "no": {
+       "Lunar": "near-twins",
+       "Orbit": "ignores-the-brief"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Text type: serif, x-height 53.\nRule: the partner has the other kind of ends, and its x-height differs by 2 at most.\nSage: sans-serif, x-height 45\nMint: sans-serif, x-height 51\nDill: serif, x-height 52",
+      "a": "Mint",
+      "no": {
+       "Dill": "near-twins",
+       "Sage": "ignores-the-brief"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "In A the small x is 50 percent of the type size, in B 40 percent. A is set at 16 px, so its x is 8 px high.",
+      "a": "20 px",
+      "no": {
+       "16 px": "same-size-looks-equal",
+       "8 px": "same-size-looks-equal"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "In A the small x is 48 percent of the type size, in B 40 percent. A is set at 10 px, so its x is 4.8 px high.",
+      "a": "12 px",
+      "no": {
+       "10 px": "same-size-looks-equal",
+       "16 px": "same-size-looks-equal"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "In A the small x is 45 percent of the type size, in B 50 percent. A is set at 20 px, so its x is 9 px high.",
+      "a": "18 px",
+      "no": {
+       "20 px": "same-size-looks-equal",
+       "22 px": "same-size-looks-equal"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "In A the small x is 40 percent of the type size, in B 50 percent. A is set at 15 px, so its x is 6 px high.",
+      "a": "12 px",
+      "no": {
+       "6 px": "same-size-looks-equal",
+       "15 px": "same-size-looks-equal"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "In A the small x is 54 percent of the type size, in B 45 percent. A is set at 20 px, so its x is 10.8 px high.",
+      "a": "24 px",
+      "no": {
+       "20 px": "same-size-looks-equal",
+       "10.8 px": "same-size-looks-equal"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A page uses two sans-serif types with nearly equal letters, one for headings, one for text. Readers say: “Something is off.”",
+      "a": "The difference says nothing.",
+      "no": {
+       "Two sans-serifs may never meet.": "kind-as-law",
+       "Headings need a type with serifs.": "kind-as-law"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A school paper uses one family: bold for headings, regular for text, italic for captions.",
+      "a": "nothing that readers need",
+      "no": {
+       "a second typeface": "kind-as-law",
+       "a typeface for each level": "no-job"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Five levels, five typefaces.",
+      "a": "five looks",
+      "no": {
+       "one look for all": "no-job",
+       "only the title’s look": "no-job"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Headings are in type A, text in type B. On page 9 a heading is in type B.",
+      "a": "The job of A was broken.",
+      "no": {
+       "Page 9 needs a type C.": "no-job",
+       "A and B are too different.": "near-twins"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Two types come from one large family. One has serifs, one has not, and their skeletons are the same.",
+      "a": "the basic shapes of the letters",
+      "no": {
+       "the feet at the ends of strokes": "kind-as-law",
+       "the job on the page": "no-job"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Someone wants a third typeface “for quotations”. Italic of the text type is still free.",
+      "a": "the italic",
+      "no": {
+       "the third typeface": "no-job",
+       "both at once": "no-job"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“Serif for headings and sans-serif for text: that is the only right pair.”",
+      "a": "one clear page that does the reverse",
+      "no": {
+       "one page that has no headings": "no-job",
+       "one page on which this pair works": "kind-as-law"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Two types both have 14 px. On the page one looks clearly smaller.",
+      "a": "the height of the small x",
+      "no": {
+       "the length of the text": "same-size-looks-equal",
+       "the names of the types": "no-job"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A poster has a wild brush script for the title. The brief asks: “The date must be readable from ten steps.”",
+      "a": "title in script, date in a plain type",
+      "no": {
+       "date in script, title in a plain type": "ignores-the-brief",
+       "title and date in script, but larger": "ignores-the-brief"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Two pairs are left, and both keep every rule of the brief.",
+      "a": "you, by choice",
+      "no": {
+       "the pair with the older type": "kind-as-law",
+       "the pair with more typefaces": "no-job"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Your text has é, ñ and ß. The heading type has none of them.",
+      "a": "if a heading uses them",
+      "no": {
+       "never: they stand in the text": "ignores-the-brief",
+       "only if both types have serifs": "kind-as-law"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Mia tests a pair with the word “Hamburg” in both types, side by side.",
+      "a": "a heading above a text",
+      "no": {
+       "whether the letters differ": "near-twins",
+       "how high the small letters are": "same-size-looks-equal"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Type A for headings, type B for text. The headings are also twice as large and bold. You take type A away and set headings in B, large and bold. The page is as clear as before.",
+      "a": "The rank did not need type A.",
+      "no": {
+       "The rank was lost without type A.": "no-job",
+       "Type B is the better one for all.": "kind-as-law"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "has-it-a-job",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "job",
+    "groups": {
+     "j": "each has its own job",
+     "t": "one job is done by both",
+     "n": "they are nearly alike"
+    },
+    "items": [
+     {
+      "t": "All recipe titles are in A. Everything else is in B.",
+      "g": "j",
+      "e": {
+       "t": "overlooks-the-job",
+       "n": "overlooks-the-job"
+      }
+     },
+     {
+      "t": "B appears only in the tables, and every table is in B.",
+      "g": "j",
+      "e": {
+       "t": "overlooks-the-job",
+       "n": "overlooks-the-job"
+      }
+     },
+     {
+      "t": "What the actors say is in A, and what they do is in B.",
+      "g": "j",
+      "e": {
+       "t": "overlooks-the-job",
+       "n": "overlooks-the-job"
+      }
+     },
+     {
+      "t": "Seeing A, you know that a new chapter begins.",
+      "g": "j",
+      "e": {
+       "t": "overlooks-the-job",
+       "n": "overlooks-the-job"
+      }
+     },
+     {
+      "t": "Questions stand in A, answers in B, from page 1 to page 40.",
+      "g": "j",
+      "e": {
+       "t": "overlooks-the-job",
+       "n": "overlooks-the-job"
+      }
+     },
+     {
+      "t": "A is kept for warnings. No warning is in B.",
+      "g": "j",
+      "e": {
+       "t": "overlooks-the-job",
+       "n": "overlooks-the-job"
+      }
+     },
+     {
+      "t": "Computer code is in A, the text that explains it in B.",
+      "g": "j",
+      "e": {
+       "t": "overlooks-the-job",
+       "n": "overlooks-the-job"
+      }
+     },
+     {
+      "t": "The guide sets every street name in B and nothing else.",
+      "g": "j",
+      "e": {
+       "t": "overlooks-the-job",
+       "n": "overlooks-the-job"
+      }
+     },
+     {
+      "t": "Cover the words, and you can still point to all the headings by their type.",
+      "g": "j",
+      "e": {
+       "t": "overlooks-the-job",
+       "n": "overlooks-the-job"
+      }
+     },
+     {
+      "t": "Each letter from the reader is in A, each reply of the editor in B.",
+      "g": "j",
+      "e": {
+       "t": "overlooks-the-job",
+       "n": "overlooks-the-job"
+      }
+     },
+     {
+      "t": "The names of plants are in A, with thick slabs. The notes are in B, thin and plain.",
+      "g": "j",
+      "e": {
+       "t": "overlooks-the-job",
+       "n": "overlooks-the-job"
+      }
+     },
+     {
+      "t": "Chapter 1 has its headings in A, chapter 2 in B. Nobody can say why.",
+      "g": "t",
+      "e": {
+       "j": "no-job",
+       "n": "overlooks-the-job"
+      }
+     },
+     {
+      "t": "Some captions are in A, others in B.",
+      "g": "t",
+      "e": {
+       "j": "no-job",
+       "n": "overlooks-the-job"
+      }
+     },
+     {
+      "t": "Half of the warnings stand in thick A, half in thin B.",
+      "g": "t",
+      "e": {
+       "j": "no-job",
+       "n": "overlooks-the-job"
+      }
+     },
+     {
+      "t": "Monday’s menu is in A and Tuesday’s in B, since two people typed them.",
+      "g": "t",
+      "e": {
+       "j": "no-job",
+       "n": "overlooks-the-job"
+      }
+     },
+     {
+      "t": "The dates jump from A to B and back again.",
+      "g": "t",
+      "e": {
+       "j": "no-job",
+       "n": "overlooks-the-job"
+      }
+     },
+     {
+      "t": "On page 5 the recipe titles change from A to B. On page 9 they change back.",
+      "g": "t",
+      "e": {
+       "j": "no-job",
+       "n": "overlooks-the-job"
+      }
+     },
+     {
+      "t": "A question is in A if Lena wrote it and in B if Tom did. The reader is not told.",
+      "g": "t",
+      "e": {
+       "j": "no-job",
+       "n": "overlooks-the-job"
+      }
+     },
+     {
+      "t": "Three street names are in script, the other thirty in plain type.",
+      "g": "t",
+      "e": {
+       "j": "no-job",
+       "n": "overlooks-the-job"
+      }
+     },
+     {
+      "t": "The index uses slab letters for a to m and thin ones for n to z.",
+      "g": "t",
+      "e": {
+       "j": "no-job",
+       "n": "overlooks-the-job"
+      }
+     },
+     {
+      "t": "A line stands in B. It may be a heading or not, for some are and some are not.",
+      "g": "t",
+      "e": {
+       "j": "no-job",
+       "n": "overlooks-the-job"
+      }
+     },
+     {
+      "t": "Every photo credit was set by chance in one of the two.",
+      "g": "t",
+      "e": {
+       "j": "no-job",
+       "n": "overlooks-the-job"
+      }
+     },
+     {
+      "t": "Headings in A, text in B. Only with a lens do you find that the tail of the y differs.",
+      "g": "n",
+      "e": {
+       "j": "near-twins",
+       "t": "near-twins"
+      }
+     },
+     {
+      "t": "Both have plain ends and round o. Friends ask: “Did you change something here?”",
+      "g": "n",
+      "e": {
+       "j": "near-twins",
+       "t": "near-twins"
+      }
+     },
+     {
+      "t": "A and B differ in the letter g alone, and the page has few of them.",
+      "g": "n",
+      "e": {
+       "j": "near-twins",
+       "t": "near-twins"
+      }
+     },
+     {
+      "t": "You must look at the file to know which type a line has.",
+      "g": "n",
+      "e": {
+       "j": "near-twins",
+       "t": "near-twins"
+      }
+     },
+     {
+      "t": "Both have thin feet, equal height and equal width. One comes from another maker.",
+      "g": "n",
+      "e": {
+       "j": "near-twins",
+       "t": "near-twins"
+      }
+     },
+     {
+      "t": "Ten testers sort lines by type and are right five times, as if by chance.",
+      "g": "n",
+      "e": {
+       "j": "near-twins",
+       "t": "near-twins"
+      }
+     },
+     {
+      "t": "A was meant for notes and B for text. A reader asks why the notes look “a little wrong”.",
+      "g": "n",
+      "e": {
+       "j": "near-twins",
+       "t": "near-twins"
+      }
+     },
+     {
+      "t": "The designer sees two types. All the others see one, badly printed.",
+      "g": "n",
+      "e": {
+       "j": "near-twins",
+       "t": "near-twins"
+      }
+     },
+     {
+      "t": "Laid on top of each other, the letters of A and B match but for a hair.",
+      "g": "n",
+      "e": {
+       "j": "near-twins",
+       "t": "near-twins"
+      }
+     },
+     {
+      "t": "Titles in A, names in B: two plain types like brothers. The jobs are planned, but they stay unseen.",
+      "g": "n",
+      "e": {
+       "j": "near-twins",
+       "t": "near-twins"
+      }
+     },
+     {
+      "t": "Someone took a second type “that looks just like the first, only from another shop”.",
+      "g": "n",
+      "e": {
+       "j": "near-twins",
+       "t": "near-twins"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "write-the-brief-first",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a booklet with ten jokes: question, answer, name of the teller"
+     },
+     {
+      "p": "a guide to five birds: name, what it looks like, where to find it"
+     },
+     {
+      "p": "a family quiz: question, three answers, solution on the back"
+     }
+    ]
+   },
+   "materials": "paper, pencil, five or six printed things with different letters",
+   "setup": "your booklet: {p}",
+   "ask": "list the kinds of lines and rank them | could one family do it? write which looks you would use: large, bold, slanted | now allow one partner and write its job in one sentence | write three conditions that somebody else could check, for example: ends differ from the text type | look through your printed things: which type keeps all three? copy ten of its letters | letter one page with both | give your conditions to a partner, or read them again tomorrow: does the same type win?",
+   "watch": [
+    {
+     "see": "a condition says “nice” or “modern”",
+     "means": "nobody can check that",
+     "next": "turn it into something you see: thick, narrow, with feet"
+    },
+    {
+     "see": "no type keeps all three",
+     "means": "the conditions may be too many",
+     "next": "drop the one that readers would miss least"
+    },
+    {
+     "see": "the partner has no job of its own",
+     "means": "then one family is enough",
+     "next": "say so; that is a good result"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "strangers-or-twins",
+   "can": "mix",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "plain thin capitals",
+      "b": "plain capitals, a hair thicker",
+      "c": "joined handwriting"
+     },
+     {
+      "a": "round letters without feet",
+      "b": "round letters with tiny feet",
+      "c": "narrow block letters"
+     },
+     {
+      "a": "small slanted print",
+      "b": "small print, slanted a little less",
+      "c": "large upright capitals"
+     }
+    ]
+   },
+   "materials": "paper cut into 12 strips, pencil",
+   "setup": "kind 1: {a} | kind 2: {b} | kind 3: {c}",
+   "ask": "write four short lines in each kind, one on each strip | mix the strips of kind 1 and kind 2 | sort them by kind after ten minutes, or let somebody sort them who does not know how many of each there are; count the slips | do the same with kind 1 and kind 3 | which two could share a booklet as heading and text? | finish the sentence: a pair must differ so much that ...",
+   "watch": [
+    {
+     "see": "no slips with kinds 1 and 2",
+     "means": "you drew them more different than planned, or you remember the words",
+     "next": "let somebody else sort"
+    },
+    {
+     "see": "kind 3 cannot be read",
+     "means": "different is not the only aim",
+     "next": "write it larger or simpler and sort again"
+    },
+    {
+     "see": "somebody finds the twins prettier",
+     "means": "liking is a separate question",
+     "next": "write both answers down apart"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "kinds of typefaces": "typeface-classification-and-selection",
+  "signs for rank inside one typeface": "typography-as-hierarchy-element",
+  "which pair is beautiful": "taste, not scored"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Font_superfamily",
+  "https://en.wikipedia.org/wiki/Typeface",
+  "plain reasoning; heights computed by script"
+ ],
+ "lines": {
+  "brief.i1": "Which partner may be used?",
+  "brief.i1.why": "Birch has the other ends and differs by 1. Cedar has the same ends, and Alder differs by 6.",
+  "brief.i2": "Which one keeps the rule?",
+  "brief.i2.why": "Heron has the other ends and differs by 2. Finch has the same ends, and Robin differs by 6.",
+  "brief.i3": "Which one keeps the rule?",
+  "brief.i3.why": "Topaz has the other ends and differs by 2. Pearl has the same ends, and Amber differs by 7.",
+  "brief.i4": "Which partner may be used?",
+  "brief.i4.why": "Basin has the other ends and differs by 2. Delta has the same ends, and Fjord differs by 6.",
+  "brief.i5": "Which one keeps the rule?",
+  "brief.i5.why": "Maple has the other ends and differs by 1. Rowan has the same ends, and Hazel differs by 8.",
+  "brief.i6": "Which one keeps the rule?",
+  "brief.i6.why": "Lunar has the other ends and differs by 1. Comet has the same ends, and Orbit differs by 9.",
+  "brief.i7": "Which partner may be used?",
+  "brief.i7.why": "Sage has the other ends and differs by 1. Mint has the same ends, and Dill differs by 9.",
+  "brief.i8": "Which one keeps the rule?",
+  "brief.i8.why": "Birch has the other ends and differs by 2. Alder has the same ends, and Cedar differs by 8.",
+  "brief.i9": "Which one keeps the rule?",
+  "brief.i9.why": "Finch has the other ends and differs by 1. Robin has the same ends, and Heron differs by 8.",
+  "brief.i10": "Which partner may be used?",
+  "brief.i10.why": "Topaz has the other ends and differs by 2. Pearl has the same ends, and Amber differs by 8.",
+  "brief.i11": "Which one keeps the rule?",
+  "brief.i11.why": "Fjord has the other ends and differs by 2. Basin has the same ends, and Delta differs by 7.",
+  "brief.i12": "Which one keeps the rule?",
+  "brief.i12.why": "Maple has the other ends and differs by 1. Rowan has the same ends, and Hazel differs by 6.",
+  "brief.i13": "Which partner may be used?",
+  "brief.i13.why": "Comet has the other ends and differs by 2. Lunar has the same ends, and Orbit differs by 7.",
+  "brief.i14": "Which one keeps the rule?",
+  "brief.i14.why": "Mint has the other ends and differs by 2. Dill has the same ends, and Sage differs by 8.",
+  "brief.i15": "At which size do the small letters of B have the same height?",
+  "brief.i15.why": "40 percent of 20 is 8. At 16 px the x of B would be 6.4 px high.",
+  "brief.i16": "At which size do the small letters of B have the same height?",
+  "brief.i16.why": "40 percent of 12 is 4.8. At 10 px the x of B would be 4 px high.",
+  "brief.i17": "At which size do the small letters of B have the same height?",
+  "brief.i17.why": "50 percent of 18 is 9. At 20 px the x of B would be 10 px high.",
+  "brief.i18": "At which size do the small letters of B have the same height?",
+  "brief.i18.why": "50 percent of 12 is 6. At 15 px the x of B would be 7.5 px high.",
+  "brief.i19": "At which size do the small letters of B have the same height?",
+  "brief.i19.why": "45 percent of 24 is 10.8. At 20 px the x of B would be 9 px high.",
+  "brief.i20": "What is the likely cause?",
+  "brief.i20.why": "Two near twins look like a slip. Take one of them for both jobs, or a partner that clearly differs.",
+  "brief.i21": "What is missing?",
+  "brief.i21.why": "Three jobs, three looks, one family. Pairing is a choice and not a duty.",
+  "brief.i22": "What must the reader learn?",
+  "brief.i22.why": "Every new face is one more thing to learn. Size and thickness could carry most levels.",
+  "brief.i23": "What has gone wrong?",
+  "brief.i23.why": "A pair works by repetition. One heading in B makes readers wonder whether it is a heading.",
+  "brief.i24": "What do they share for certain?",
+  "brief.i24.why": "Such families are drawn from the same letter shapes. Who does which job is up to you.",
+  "brief.i25": "What would you try first?",
+  "brief.i25.why": "If a style you already have can do the job, the page stays simpler.",
+  "brief.i26": "What breaks this rule?",
+  "brief.i26.why": "Against “only” one counterexample is enough. A case that fits the rule cannot break it.",
+  "brief.i27": "What do you compare?",
+  "brief.i27.why": "The type size counts the whole body of the letter with its room. The small x can be tall or low in it.",
+  "brief.i28": "Which use of the script keeps the brief?",
+  "brief.i28.why": "Loops cost clarity from afar. The script has one short job, and the plain type carries the facts.",
+  "brief.i29": "Who decides now?",
+  "brief.i29.why": "A brief rules out what does not work. Between two that do, taste may speak.",
+  "brief.i30": "When does this matter?",
+  "brief.i30.why": "Look at the real headings. “Café” in a title needs the é.",
+  "brief.i31": "What does this test not show?",
+  "brief.i31.why": "Pairs meet on a page, large above small. Test them in their jobs.",
+  "brief.i32": "What does this trial show?",
+  "brief.i32.why": "Size and thickness carried the levels. A may stay for its look, but that is another reason.",
+  "job": "Two typefaces, A and B, stand in one booklet. What will a reader notice?",
+  "job.j": "Seeing the type, you know what kind of line it is.",
+  "job.t": "The same kind of line appears in A and in B, for no reason that a reader can see.",
+  "job.n": "Readers can hardly tell which of the two they see."
+ }
+}

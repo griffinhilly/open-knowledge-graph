@@ -1,0 +1,210 @@
+{
+ "title": "Files and folders",
+ "intro": "You are learning to build folders that give each file one place. You also follow a file when it is moved, copied or renamed.",
+ "errors": {
+  "skips-a-step": {
+   "means": "You may have followed the file and not its folder. One step was left out.",
+   "next": "Write the path anew after each step."
+  },
+  "mixes-copy-and-move": {
+   "means": "You may be taking copying for moving. That gives one file too many or too few.",
+   "next": "After a copy there are two files. After a move there is one."
+  },
+  "loses-a-level": {
+   "means": "You left out a folder on the way. You may have thought that only the file travels.",
+   "next": "Ask whether the inner folder still exists. If it does, it stands in the path."
+  },
+  "overlooks-the-overlap": {
+   "means": "You may have stopped at the first folder that fits.",
+   "next": "When one folder fits, try the others as well."
+  },
+  "overlooks-the-gap": {
+   "means": "You may feel that the file has to go somewhere.",
+   "next": "Say the folder name and the file together. Is it really one of those?"
+  },
+  "doubts-a-clean-level": {
+   "means": "You saw a fault where there is none. You may be looking for a trap.",
+   "next": "For each file, say why it goes only there."
+  }
+ },
+ "tasks": {
+  "one-place-two-or-none": {
+   "title": "One place, two or none",
+   "about": "This checks that you can test folders for overlaps and gaps."
+  },
+  "follow-the-file": {
+   "title": "Follow the file",
+   "about": "This checks that you can follow a file through several steps and name its path."
+  },
+  "split-the-full-folder": {
+   "title": "Split the full folder",
+   "materials": "paper and a pencil; slips of paper help",
+   "setup": "A folder has grown too full: {n}.\nIn it: {f}.",
+   "say": "Draw two trees for it. One divides {a}, the other {b}. Test both for gaps and overlaps: where does each file go?\nNow try two searches: {q}. For each tree, count the folders you have to open.\nWhich tree wins, and for whose searches?\nWrite the rule in one sentence, so that a stranger would file the next thing in the same place. Where will this rule break in a year?",
+   "watch": [
+    {
+     "see": "If one folder called “Other” holds half of the files:",
+     "means": "The rule does not fit what is there.",
+     "next": "Look into “Other” and find three things that belong together."
+    },
+    {
+     "see": "If both trees seem equally good:",
+     "means": "That happens. Then the searches decide.",
+     "next": "Ask which question you ask most often."
+    },
+    {
+     "see": "If your tree has five levels:",
+     "means": "Each level costs a step.",
+     "next": "Try to join two levels into one name, such as “2026-05-lake”."
+    },
+    {
+     "see": "If a file could go into two places:",
+     "means": "One level is asking two questions.",
+     "next": "Choose one question and put the other into the file name."
+    }
+   ]
+  },
+  "a-move-with-a-plan": {
+   "title": "A move with a plan",
+   "materials": "paper and a pencil",
+   "setup": "The case: {c}.\nThe difficulty: {x}.",
+   "say": "Write a plan in five steps. The first step makes sure that nothing can be lost.\nOne important point: {v}. Is it in your plan?\nMark the step that cannot be undone, and put a check in front of it.\nWrite two sentences that tell the others.\nRead the plan as somebody who was away last week. Would they find their file?",
+   "watch": [
+    {
+     "see": "If your plan begins with deleting:",
+     "means": "That is the one step that can hurt.",
+     "next": "Put it last, after a look."
+    },
+    {
+     "see": "If your plan forgets the others:",
+     "means": "For them the files have vanished.",
+     "next": "Send one line to the group before, and one after."
+    },
+    {
+     "see": "If you want to do it all at once:",
+     "means": "Long moves are often left half done.",
+     "next": "Move one folder a day, and never mix the old tree with the new."
+    }
+   ],
+   "safety": "Carry out the plan only with files that are yours or that you were asked to sort. Look before you delete."
+  }
+ },
+ "lines": {
+  "level": "How many of the folders can the file go into? Tap one. Then tap the check mark.",
+  "level.one": "The file fits one folder only.",
+  "level.two": "The file fits both folders.",
+  "level.no": "None of the folders fits.",
+  "level.r1": "Roads are not math, so the report can only go under history.",
+  "level.r2": "“From noon on” takes in noon itself. Every hour lies on one side only.",
+  "level.r3": "One folder takes dogs, the other takes the rest, so nothing falls between.",
+  "level.r4": "A task is done or it is not. Half ready is not done.",
+  "level.r5": "The letter has one date, and there is a folder for that year.",
+  "level.r6": "There are words or there are none.",
+  "level.r7": "The third folder takes what the first two would quarrel about.",
+  "level.r8": "The rule says where exactly 10 belongs.",
+  "level.r9": "I wrote it. That a card came before changes nothing.",
+  "level.r10": "“Other recipes” catches what is neither soup nor cake.",
+  "level.r11": "It comes from one of the two trips only.",
+  "level.r12": "It is a photo, and it is from a trip. The folders answer two different questions.",
+  "level.r13": "Every pet is an animal, so the one folder lies inside the other.",
+  "level.r14": "One folder asks what kind of thing it is, the other what it is about.",
+  "level.r15": "The number 10 stands in both.",
+  "level.r16": "It is from school and it matters.",
+  "level.r17": "In the north December 28 is in winter and in December.",
+  "level.r18": "One folder goes by the person, the other by the kind.",
+  "level.r19": "It is new today and about the garden. “New” also stops being true.",
+  "level.r20": "Swimming is a sport, so both names fit.",
+  "level.r21": "It is a picture and it is finished.",
+  "level.r22": "It was made for both, so two folders have the same right to it.",
+  "level.r23": "The sender is a friend, and the topic is the club.",
+  "level.r24": "A horse is neither. A folder for other animals is missing.",
+  "level.r25": "Two working days have no folder.",
+  "level.r26": "“Under” and “more than” both leave out the 10 itself.",
+  "level.r27": "One season has been forgotten.",
+  "level.r28": "It has neither tune nor verse.",
+  "level.r29": "It belongs to no subject. Life at school needs a folder of its own.",
+  "level.r30": "There is a hole between the years.",
+  "level.r31": "She is a third person, and nobody made a folder for her.",
+  "level.r32": "A third instrument has come, and the folders have not grown with it.",
+  "level.r33": "A sound is neither a PDF nor a picture.",
+  "level.r34": "Peru lies in South America.",
+  "trace.i1": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i1.why": "The file goes along when its folder gets a new name.",
+  "trace.i2": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i2.why": "The file goes along when its folder gets a new name.",
+  "trace.i3": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i3.why": "The file goes along when its folder gets a new name.",
+  "trace.i4": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i4.why": "A copy leaves the first one where it was; the new folder name counts for the first one only.",
+  "trace.i5": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i5.why": "A copy leaves the first one where it was; the new folder name counts for the first one only.",
+  "trace.i6": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i6.why": "A copy leaves the first one where it was; the new folder name counts for the first one only.",
+  "trace.i7": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i7.why": "Whatever lies in a folder travels with it, and the new name is part of the way.",
+  "trace.i8": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i8.why": "Whatever lies in a folder travels with it, and the new name is part of the way.",
+  "trace.i9": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i9.why": "Whatever lies in a folder travels with it, and the new name is part of the way.",
+  "trace.i10": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i10.why": "The copy stays when the first one is deleted.",
+  "trace.i11": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i11.why": "The copy stays when the first one is deleted.",
+  "trace.i12": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i12.why": "The copy stays when the first one is deleted.",
+  "trace.i13": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i13.why": "Back out of the trash means back in its old place; then it moves on.",
+  "trace.i14": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i14.why": "Back out of the trash means back in its old place; then it moves on.",
+  "trace.i15": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i15.why": "Back out of the trash means back in its old place; then it moves on.",
+  "trace.i16": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i16.why": "The new name comes first, so the copy has it too.",
+  "trace.i17": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i17.why": "The new name comes first, so the copy has it too.",
+  "trace.i18": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i18.why": "The new name comes first, so the copy has it too.",
+  "trace.i19": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i19.why": "The inner folder leaves the outer one and takes the file along; then the outside gets a new name.",
+  "trace.i20": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i20.why": "The inner folder leaves the outer one and takes the file along; then the outside gets a new name.",
+  "trace.i21": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i21.why": "The inner folder leaves the outer one and takes the file along; then the outside gets a new name.",
+  "trace.i22": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i22.why": "The file had gone one level up before its old folder was deleted.",
+  "trace.i23": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i23.why": "The file had gone one level up before its old folder was deleted.",
+  "trace.i24": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i24.why": "The file had gone one level up before its old folder was deleted.",
+  "trace.i25": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i25.why": "The folder was copied with the old file name; only the first file gets the new name.",
+  "trace.i26": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i26.why": "The folder was copied with the old file name; only the first file gets the new name.",
+  "trace.i27": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i27.why": "The folder was copied with the old file name; only the first file gets the new name.",
+  "trace.i28": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i28.why": "File into folder, folder into folder: the way gets one step longer, and the outermost name changes last.",
+  "trace.i29": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i29.why": "File into folder, folder into folder: the way gets one step longer, and the outermost name changes last.",
+  "trace.i30": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i30.why": "File into folder, folder into folder: the way gets one step longer, and the outermost name changes last.",
+  "trace.i31": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i31.why": "Only the copy lies in the folder that moves. The first one stays.",
+  "trace.i32": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i32.why": "Only the copy lies in the folder that moves. The first one stays.",
+  "trace.i33": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i33.why": "Only the copy lies in the folder that moves. The first one stays.",
+  "trace.i34": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i34.why": "The folder has its new name already when it moves.",
+  "trace.i35": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i35.why": "The folder has its new name already when it moves.",
+  "trace.i36": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i36.why": "The folder has its new name already when it moves.",
+  "trace.i37": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i37.why": "The file was moved, not copied. So it went into the trash together with its new folder.",
+  "trace.i38": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i38.why": "The file was moved, not copied. So it went into the trash together with its new folder.",
+  "trace.i39": "Where is the file now? The names show the way from the outer folder to the file. Tap one. Then tap the check mark.",
+  "trace.i39.why": "The file was moved, not copied. So it went into the trash together with its new folder."
+ }
+}

@@ -1,0 +1,831 @@
+{
+ "topic": "functional-explanations-anthropology",
+ "learner": "self",
+ "understand": {
+  "idea": "functionalism asks of a custom: what does it do for the people who keep it, and how does that keep it going?",
+  "who": "Bronisław Malinowski looked at the needs of people; A. R. Radcliffe-Brown at how customs hold a society together; the sociologist Robert K. Merton made the idea more careful",
+  "two": "manifest function: the effect people intend and name; latent function: an effect that is real but not meant or not noticed; dysfunction: an effect that does harm; one custom can have all three, for different people",
+  "kula": "example: the kula of the islands of Milne Bay, Papua New Guinea (Malinowski’s book of 1922): red shell necklaces travel clockwise and white armbands the other way round; it makes partners across the sea, and ordinary trade goes along with it",
+  "not": "a use does not tell how a custom began, nor that it is good, nor that nothing else could do the same job (functional alternatives)",
+  "circle": "circle to avoid: “it lasts because it is useful, and it must be useful because it lasts”; so name who gains, how, and what would happen without it",
+  "critics": "critics: it made societies look calmer than they are and overlooked conflict, change and power; defenders answer that conflicts and costs can be studied as effects too"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "tells purpose, unnoticed effect, harm and origin apart"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "tests a functional explanation and knows its limits"
+  },
+  "hunt": {
+   "claim": "produce",
+   "does": "finds effects of an everyday custom and a rival that could replace it"
+  },
+  "court": {
+   "claim": "transfer",
+   "does": "argues for and against one functional explanation"
+  }
+ },
+ "errors": {
+  "use-for-origin": {
+   "looks": "takes a use for the beginning of a custom",
+   "suggests": "“it is good for” sounds like “it came from”",
+   "next": "what was there first, and who tells us?"
+  },
+  "use-for-good": {
+   "looks": "thinks that what is useful is right",
+   "suggests": "useful is a friendly word",
+   "next": "useful for whom, and who pays?"
+  },
+  "goes-in-a-circle": {
+   "looks": "proves the use by the lasting and the lasting by the use",
+   "suggests": "both halves sound true",
+   "next": "what could show that it is of no use?"
+  },
+  "only-the-stated-purpose": {
+   "looks": "sees only what people say it is for",
+   "suggests": "that is the first answer one gets",
+   "next": "what else happens there each time?"
+  },
+  "cannot-be-replaced": {
+   "looks": "thinks that only this custom could do the job",
+   "suggests": "one sees no other at the moment",
+   "next": "what else could do the same?"
+  },
+  "mixes-up-four-questions": {
+   "looks": "puts a purpose, an effect, a harm or an origin under another heading",
+   "suggests": "all four can be told of one custom",
+   "next": "do people name it, does it just happen, who loses, or how did it start?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "purpose-effect-harm-origin",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "which",
+    "groups": {
+     "m": "the purpose people name",
+     "l": "an effect that nobody planned or named",
+     "d": "a harm or a cost",
+     "o": "how it began"
+    },
+    "items": [
+     {
+      "t": "“We light the fires to drive the winter out.”",
+      "g": "m",
+      "e": {
+       "l": "mixes-up-four-questions",
+       "d": "mixes-up-four-questions",
+       "o": "mixes-up-four-questions"
+      }
+     },
+     {
+      "t": "Asked why they meet, the singers say: to remember the founders.",
+      "g": "m",
+      "e": {
+       "l": "mixes-up-four-questions",
+       "d": "mixes-up-four-questions",
+       "o": "mixes-up-four-questions"
+      }
+     },
+     {
+      "t": "“The parade is there to honor the firefighters.”",
+      "g": "m",
+      "e": {
+       "l": "mixes-up-four-questions",
+       "d": "mixes-up-four-questions",
+       "o": "mixes-up-four-questions"
+      }
+     },
+     {
+      "t": "The dance is held for rain; so say the dancers.",
+      "g": "m",
+      "e": {
+       "l": "mixes-up-four-questions",
+       "d": "mixes-up-four-questions",
+       "o": "mixes-up-four-questions"
+      }
+     },
+     {
+      "t": "“We walk in silence to become patient.”",
+      "g": "m",
+      "e": {
+       "l": "mixes-up-four-questions",
+       "d": "mixes-up-four-questions",
+       "o": "mixes-up-four-questions"
+      }
+     },
+     {
+      "t": "The village cleans the graves to show respect for the dead, people explain.",
+      "g": "m",
+      "e": {
+       "l": "mixes-up-four-questions",
+       "d": "mixes-up-four-questions",
+       "o": "mixes-up-four-questions"
+      }
+     },
+     {
+      "t": "“School is where you learn to read and count.”",
+      "g": "m",
+      "e": {
+       "l": "mixes-up-four-questions",
+       "d": "mixes-up-four-questions",
+       "o": "mixes-up-four-questions"
+      }
+     },
+     {
+      "t": "They call the feast a thank-you for the harvest.",
+      "g": "m",
+      "e": {
+       "l": "mixes-up-four-questions",
+       "d": "mixes-up-four-questions",
+       "o": "mixes-up-four-questions"
+      }
+     },
+     {
+      "t": "No one mentions it, but at the fires the young meet their later partners.",
+      "g": "l",
+      "e": {
+       "m": "only-the-stated-purpose",
+       "d": "mixes-up-four-questions",
+       "o": "mixes-up-four-questions"
+      }
+     },
+     {
+      "t": "After choir practice, people find each other jobs.",
+      "g": "l",
+      "e": {
+       "m": "only-the-stated-purpose",
+       "d": "mixes-up-four-questions",
+       "o": "mixes-up-four-questions"
+      }
+     },
+     {
+      "t": "While the parade forms, old quarrels are quietly settled.",
+      "g": "l",
+      "e": {
+       "m": "only-the-stated-purpose",
+       "d": "mixes-up-four-questions",
+       "o": "mixes-up-four-questions"
+      }
+     },
+     {
+      "t": "On dance days, news passes between villages that seldom meet.",
+      "g": "l",
+      "e": {
+       "m": "only-the-stated-purpose",
+       "d": "mixes-up-four-questions",
+       "o": "mixes-up-four-questions"
+      }
+     },
+     {
+      "t": "Nobody meant it, but standing in line for water makes neighbors know each other.",
+      "g": "l",
+      "e": {
+       "m": "only-the-stated-purpose",
+       "d": "mixes-up-four-questions",
+       "o": "mixes-up-four-questions"
+      }
+     },
+     {
+      "t": "The cleaning also teaches children who their relatives were.",
+      "g": "l",
+      "e": {
+       "m": "only-the-stated-purpose",
+       "d": "mixes-up-four-questions",
+       "o": "mixes-up-four-questions"
+      }
+     },
+     {
+      "t": "At school, though it is on no timetable, one learns to wait one’s turn.",
+      "g": "l",
+      "e": {
+       "m": "only-the-stated-purpose",
+       "d": "mixes-up-four-questions",
+       "o": "mixes-up-four-questions"
+      }
+     },
+     {
+      "t": "The feast happens to mark the date when the sheep must come down.",
+      "g": "l",
+      "e": {
+       "m": "only-the-stated-purpose",
+       "d": "mixes-up-four-questions",
+       "o": "mixes-up-four-questions"
+      }
+     },
+     {
+      "t": "The fires fill the valley with smoke, and people with asthma stay indoors.",
+      "g": "d",
+      "e": {
+       "m": "mixes-up-four-questions",
+       "l": "mixes-up-four-questions",
+       "o": "mixes-up-four-questions"
+      }
+     },
+     {
+      "t": "Those who do not know the old songs feel shut out.",
+      "g": "d",
+      "e": {
+       "m": "mixes-up-four-questions",
+       "l": "mixes-up-four-questions",
+       "o": "mixes-up-four-questions"
+      }
+     },
+     {
+      "t": "The parade costs the town the money for two swings.",
+      "g": "d",
+      "e": {
+       "m": "mixes-up-four-questions",
+       "l": "mixes-up-four-questions",
+       "o": "mixes-up-four-questions"
+      }
+     },
+     {
+      "t": "Families go into debt to give as large a feast as the neighbors.",
+      "g": "d",
+      "e": {
+       "m": "mixes-up-four-questions",
+       "l": "mixes-up-four-questions",
+       "o": "mixes-up-four-questions"
+      }
+     },
+     {
+      "t": "Girls miss a week of lessons to cook for the guests.",
+      "g": "d",
+      "e": {
+       "m": "mixes-up-four-questions",
+       "l": "mixes-up-four-questions",
+       "o": "mixes-up-four-questions"
+      }
+     },
+     {
+      "t": "The line for water eats up two hours of a woman’s day.",
+      "g": "d",
+      "e": {
+       "m": "mixes-up-four-questions",
+       "l": "mixes-up-four-questions",
+       "o": "mixes-up-four-questions"
+      }
+     },
+     {
+      "t": "A new family is never asked to join, and it hurts.",
+      "g": "d",
+      "e": {
+       "m": "mixes-up-four-questions",
+       "l": "mixes-up-four-questions",
+       "o": "mixes-up-four-questions"
+      }
+     },
+     {
+      "t": "Each year someone is injured in the race down the hill.",
+      "g": "d",
+      "e": {
+       "m": "mixes-up-four-questions",
+       "l": "mixes-up-four-questions",
+       "o": "mixes-up-four-questions"
+      }
+     },
+     {
+      "t": "A miller’s guild lit the first fire in 1702.",
+      "g": "o",
+      "e": {
+       "m": "mixes-up-four-questions",
+       "l": "mixes-up-four-questions",
+       "d": "mixes-up-four-questions"
+      }
+     },
+     {
+      "t": "The choir was founded after the great flood.",
+      "g": "o",
+      "e": {
+       "m": "mixes-up-four-questions",
+       "l": "mixes-up-four-questions",
+       "d": "mixes-up-four-questions"
+      }
+     },
+     {
+      "t": "A returning soldier brought the tune from the coast.",
+      "g": "o",
+      "e": {
+       "m": "mixes-up-four-questions",
+       "l": "mixes-up-four-questions",
+       "d": "mixes-up-four-questions"
+      }
+     },
+     {
+      "t": "In the oldest record there is no dance, only a walk around the field.",
+      "g": "o",
+      "e": {
+       "m": "mixes-up-four-questions",
+       "l": "mixes-up-four-questions",
+       "d": "mixes-up-four-questions"
+      }
+     },
+     {
+      "t": "The rule goes back to a law of 1880.",
+      "g": "o",
+      "e": {
+       "m": "mixes-up-four-questions",
+       "l": "mixes-up-four-questions",
+       "d": "mixes-up-four-questions"
+      }
+     },
+     {
+      "t": "Before the bridge was built, there was no fair at all.",
+      "g": "o",
+      "e": {
+       "m": "mixes-up-four-questions",
+       "l": "mixes-up-four-questions",
+       "d": "mixes-up-four-questions"
+      }
+     },
+     {
+      "t": "Two villages took the race over from a third.",
+      "g": "o",
+      "e": {
+       "m": "mixes-up-four-questions",
+       "l": "mixes-up-four-questions",
+       "d": "mixes-up-four-questions"
+      }
+     },
+     {
+      "t": "The hat came first, the song some fifty years later.",
+      "g": "o",
+      "e": {
+       "m": "mixes-up-four-questions",
+       "l": "mixes-up-four-questions",
+       "d": "mixes-up-four-questions"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-the-explanation-hold",
+   "can": "claim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "hold",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“This custom has lasted because it is useful. And we know it is useful, since it has lasted.”",
+      "a": "Each half is proved by the other.",
+      "no": {
+       "The word “custom” is used only once.": "use-for-origin",
+       "It says nothing about who began it.": "use-for-origin"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“The feast lasts because it ties the families together.”",
+      "a": "show that families with the feast help each other more",
+      "no": {
+       "ask the oldest singer how many years the feast goes back": "use-for-origin",
+       "say it again in stronger words": "goes-in-a-circle"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“The yearly race brings money to the inns.”",
+      "a": "why the first race was run",
+      "no": {
+       "who has a gain from it today": "use-for-good",
+       "that it has an effect": "goes-in-a-circle"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“The rule keeps the peace. So the rule is just.”",
+      "a": "the second sentence",
+      "no": {
+       "the first sentence": "goes-in-a-circle",
+       "the word “peace”": "use-for-origin"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A rule says that only sons of landowners may speak at the meeting. “It keeps the meetings short.”",
+      "a": "for those who may speak",
+      "no": {
+       "for everybody in the village": "use-for-good",
+       "for no one at all": "goes-in-a-circle"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "In the islands of Milne Bay, people sail far to pass on shell necklaces and armbands. They keep each piece for a while and then pass it on.",
+      "a": "what it does for the people who take part",
+      "no": {
+       "whether shells there are worth more than money": "only-the-stated-purpose",
+       "who had cut the first armband": "use-for-origin"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "On a kula voyage people also barter food, pots and tools.",
+      "a": "ordinary goods get around too",
+      "no": {
+       "the shells become heavier each time": "goes-in-a-circle",
+       "the shells are what people eat": "only-the-stated-purpose"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A town library says that it is there to lend books.",
+      "a": "lonely people find company there",
+      "no": {
+       "people borrow books there": "only-the-stated-purpose",
+       "it owns 40,000 books in three languages": "use-for-origin"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The library learns that many people come for company. It puts up a large table “for company”.",
+      "a": "The hidden effect becomes a purpose.",
+      "no": {
+       "The library is no longer a library.": "cannot-be-replaced",
+       "The effect now does harm.": "use-for-good"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“Without the Sunday market, nobody here would ever meet.”",
+      "a": "a choir, a bench, a bus stop",
+      "no": {
+       "nothing at all: only a market can do it": "cannot-be-replaced",
+       "a law against staying at home": "use-for-good"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Claim: “The harvest feast stops quarrels.”",
+      "a": "Quarrels are as common after it as before.",
+      "no": {
+       "The feast has very good food each year.": "only-the-stated-purpose",
+       "The feast is a good deal older than the church.": "use-for-origin"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A study of 1930 says: “Every custom here serves the whole, like organs in a body.” That year, half the young people left the village.",
+      "a": "quarrel and change",
+      "no": {
+       "the right names of the organs": "goes-in-a-circle",
+       "a better drawing": "only-the-stated-purpose"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“A society is like a body. Each part works for the whole.”",
+      "a": "A part of a society can want something else.",
+      "no": {
+       "A body has many more parts than a society has.": "goes-in-a-circle",
+       "Societies do not need any food.": "use-for-good"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A rain dance. Often no rain follows. People dance again next year.",
+      "a": "It does other things for them as well.",
+      "no": {
+       "They have never counted how many years stayed dry.": "use-for-good",
+       "Dancing makes the clouds move.": "only-the-stated-purpose"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A visitor writes: “The real reason for the dance is unity. The dancers have no idea.”",
+      "a": "what the dance means to them",
+      "no": {
+       "whether they know the weather forecast": "use-for-good",
+       "why they do not simply stop dancing": "use-for-good"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You saw one wedding in one village.",
+      "a": "“Here the wedding seems to bring two families together.”",
+      "no": {
+       "“Weddings exist in order to bring families together.”": "use-for-origin",
+       "“Without weddings, no two families would ever be friends.”": "cannot-be-replaced"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A rule: the youngest daughter stays with the parents and cares for them when they are old.",
+      "a": "the parents gain; the daughter may give something up",
+      "no": {
+       "everyone gains the same from such a rule": "use-for-good",
+       "nobody gains, or else the rule would be written down": "only-the-stated-purpose"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Why do people here shake hands?",
+      "a": "“It shows an open hand, and each side has to answer.”",
+      "no": {
+       "“It has a social function.”": "goes-in-a-circle",
+       "“It is one of the customs that belong to their culture.”": "goes-in-a-circle"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A town ended its costly winter ball. A year later the fire brigade had no new members: people had always signed up at the ball.",
+      "a": "an effect that no one had on the list",
+      "no": {
+       "that balls put out fires": "goes-in-a-circle",
+       "that the ball began for the fire brigade": "use-for-origin"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A town ended its costly winter ball. A year later the fire brigade had no new members.",
+      "a": "that the ball must come back",
+      "no": {
+       "that something was lost with the ball": "use-for-good",
+       "that people had met at the ball": "only-the-stated-purpose"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Merton gave a name to effects that disturb or damage, such as debts after a feast.",
+      "a": "dysfunction",
+      "no": {
+       "latent function": "only-the-stated-purpose",
+       "manifest function": "only-the-stated-purpose"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“People need solidarity. Therefore they invented the feast.”",
+      "a": "A need does not make a thing appear.",
+      "no": {
+       "Nobody needs solidarity in a village.": "use-for-good",
+       "Feasts are older than people are.": "use-for-origin"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A: “The custom began as a tax.” B: “Today it keeps cousins in touch.”",
+      "a": "both: one is about then, one about now",
+      "no": {
+       "only A, for the beginning decides": "use-for-origin",
+       "only B, for the past is over": "use-for-origin"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A final exam in school. Stated purpose: to show what has been learned.",
+      "a": "ask what else it does, and for whom",
+      "no": {
+       "ask who gave the very first exam": "use-for-origin",
+       "ask whether the paper was white": "goes-in-a-circle"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Study: “The rules of the mine keep the town in order.” Critics: “The same rules kept the wages low.”",
+      "a": "the question of who has the power",
+      "no": {
+       "a count of all rules in the town": "goes-in-a-circle",
+       "proof that there was no order": "use-for-good"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A traveler finds a greeting that takes five minutes and calls it a waste.",
+      "a": "a first question: what does it do for them?",
+      "no": {
+       "a last word: it is useful, so say no more": "use-for-good",
+       "a proof that five minutes is best": "cannot-be-replaced"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Claim: “Shared meals make teams work better.”",
+      "a": "two like teams, one with meals and one without",
+      "no": {
+       "one good team that has always eaten together": "goes-in-a-circle",
+       "the oldest team and the newest one": "use-for-origin"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Emil: “We have noses so that glasses can sit on them.”",
+      "a": "a use with the reason why it is there",
+      "no": {
+       "a nose with an ear, which holds glasses too": "only-the-stated-purpose",
+       "a joke with a proof from biology": "goes-in-a-circle"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A bake sale for a new school roof.",
+      "a": "money for the roof",
+      "no": {
+       "parents get to know each other": "only-the-stated-purpose",
+       "the kitchen smells for days": "only-the-stated-purpose"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“The custom survives because society needs it.”",
+      "a": "Say who keeps it going, and what they get.",
+      "no": {
+       "Say “very much needs” to make it clear.": "goes-in-a-circle",
+       "Say “culture” in place of “society”.": "goes-in-a-circle"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-else-does-it-do",
+   "can": "hunt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "standing in line"
+     },
+     {
+      "x": "singing on a birthday"
+     },
+     {
+      "x": "a school’s last day before the holidays"
+     },
+     {
+      "x": "saying “How are you?” without waiting for an answer"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "custom: {x}",
+   "ask": "write the purpose that people name | find four effects that are not named; one of them should be a cost to somebody | for each effect: who has it, and how could you see it? | think it away: it stops tomorrow; who misses what after a month? | find something quite different that could do the main job as well | write one sentence that you could check, and how it might turn out to be false",
+   "watch": [
+    {
+     "see": "all four effects are good",
+     "means": "costs are easy to overlook",
+     "next": "Who stays away, waits, pays or cleans up?"
+    },
+    {
+     "see": "the effect cannot be seen",
+     "means": "then it is only a guess so far",
+     "next": "What would be different if you were wrong?"
+    },
+    {
+     "see": "nothing could replace it",
+     "means": "that is a strong claim",
+     "next": "What do people do where this custom is not known?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-custom-in-court",
+   "can": "court",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "Team shirts exist because they make a group strong."
+     },
+     {
+      "c": "Grades are needed, or no one would learn."
+     },
+     {
+      "c": "The village feast lasts because it keeps the peace."
+     },
+     {
+      "c": "Queues at the ferry teach people to be fair."
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "claim: “{c}”",
+   "ask": "three roles: one speaks for the claim, one against it, one judges; alone you play all three | for: name who gains, and how that keeps the custom going | against: name a cost, a rival that could do the same, or the circle | the judge asks each side: what could show that you are wrong? | verdict in two sentences: what holds, what is not shown | change the claim so that both sides could sign it",
+   "watch": [
+    {
+     "see": "the side “for” only says “it is useful”",
+     "means": "that is half of the circle",
+     "next": "Useful for whom, and how do you see it?"
+    },
+    {
+     "see": "the side “against” only says “it is silly”",
+     "means": "that is a taste",
+     "next": "Name one person who loses by it."
+    },
+    {
+     "see": "the verdict is “both are right”",
+     "means": "sometimes true",
+     "next": "Right about what? Split the claim."
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "all jobs of one practice": "holistic-analysis-cultural-systems",
+  "how a change spreads": "culture-holistic-systems-approach",
+  "then and now": "synchronic-diachronic-perspectives"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Structural_functionalism",
+  "https://en.wikipedia.org/wiki/Kula_ring"
+ ],
+ "lines": {
+  "which": "What does this sentence tell about a custom?",
+  "which.m": "It is what the people themselves say the custom is for.",
+  "which.l": "It really happens, but it is not what the custom is said to be for.",
+  "which.d": "Someone loses by it, or something is spoiled.",
+  "which.o": "It is about the past: who started it, when, or what it came from.",
+  "hold.i1": "Where is the circle?",
+  "hold.i1.why": "To get out of the circle, show the use in another way: who gains, and how?",
+  "hold.i2": "What would help out of the circle?",
+  "hold.i2.why": "Now the tie can be seen apart from the lasting. It might turn out not to be there.",
+  "hold.i3": "What does this not tell you?",
+  "hold.i3.why": "A use now is no report on the beginning.",
+  "hold.i4": "Which step is one too many?",
+  "hold.i4.why": "A rule can keep the peace and still be unfair to some. Useful and right are two questions.",
+  "hold.i5": "Useful for whom?",
+  "hold.i5.why": "Whoever may not speak pays for the short meeting. Critics asked functionalists exactly this.",
+  "hold.i6": "What did Malinowski look for in the kula?",
+  "hold.i6.why": "He found partners across the sea, fame, and trade that sailed along with the shells.",
+  "hold.i7": "What is an effect beside the gift itself?",
+  "hold.i7.why": "The barter has its own name, gimwali. The solemn exchange opens the door for it.",
+  "hold.i8": "Which one is a latent function?",
+  "hold.i8.why": "Lending is the stated purpose. The company is real, though no one founded the library for it.",
+  "hold.i9": "What changes if the effect is noticed?",
+  "hold.i9.why": "Manifest and latent depend on what people know and intend. That can change.",
+  "hold.i10": "What could do the same job?",
+  "hold.i10.why": "Merton called this a functional alternative. Several things may do one job.",
+  "hold.i11": "Which finding would speak against it?",
+  "hold.i11.why": "A claim that can fail says something. Count before and after, or compare with a village without the feast.",
+  "hold.i12": "What is missing in this picture?",
+  "hold.i12.why": "People can leave, protest and invent. Organs do not do that.",
+  "hold.i13": "Where does the comparison with a body fail?",
+  "hold.i13.why": "Your liver has no opinion. A village has many, and they clash.",
+  "hold.i14": "Why does it go on although it “does not work”?",
+  "hold.i14.why": "They meet, remember, hope and show who they are. Besides, for many it is a prayer and not a tool.",
+  "hold.i15": "What would you ask the dancers, not only the clouds?",
+  "hold.i15.why": "An unnoticed effect does not make their own reason wrong. Both belong in the picture.",
+  "hold.i16": "What is the most careful sentence?",
+  "hold.i16.why": "One wedding shows one case. “In order to” claims a plan that nobody has shown.",
+  "hold.i17": "Who has the gain, and who the cost?",
+  "hold.i17.why": "She may gain the house as well. So look at each person before you say “for the family”.",
+  "hold.i18": "Which sentence explains, and does not only name?",
+  "hold.i18.why": "It names a way in which the gesture does something. “Has a function” is only a label.",
+  "hold.i19": "What did the change show?",
+  "hold.i19.why": "You often see a latent function only when it is gone.",
+  "hold.i20": "And what does the same story not show?",
+  "hold.i20.why": "A sign-up day or a visit to the schools might do it as well.",
+  "hold.i21": "What is the harm called?",
+  "hold.i21.why": "Latent means unnoticed or not intended, for good or ill. Dysfunction means that it does damage.",
+  "hold.i22": "What is wrong with this order?",
+  "hold.i22.why": "I need a boat, and no boat comes. Someone must begin, for reasons of their own, and others must join.",
+  "hold.i23": "Which two sentences can both be true?",
+  "hold.i23.why": "How it began and what it does now are two questions with two answers.",
+  "hold.i24": "How would a functionalist look at an exam?",
+  "hold.i24.why": "It also sorts people for jobs, gives a common memory, and frightens some. Those are effects, wanted or not.",
+  "hold.i25": "What did the critics add to the study of a mine town?",
+  "hold.i25.why": "Order can be real and still serve some much more than others.",
+  "hold.i26": "What is a fair use of functionalism?",
+  "hold.i26.why": "It opens the eye. It does not close the case.",
+  "hold.i27": "Which comparison tests the claim best?",
+  "hold.i27.why": "Only the meals should differ. Otherwise something else may be the cause.",
+  "hold.i28": "What has he mixed up?",
+  "hold.i28.why": "The old joke is good for thinking: that a thing serves for something does not mean that it came about for it.",
+  "hold.i29": "Which effect is manifest?",
+  "hold.i29.why": "It is what the sale was announced for. The rest comes along.",
+  "hold.i30": "How would you mend this sentence?",
+  "hold.i30.why": "A society does not act. People do."
+ }
+}

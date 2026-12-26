@@ -1,0 +1,225 @@
+{
+ "title": "Looking after floors",
+ "intro": "You are learning what wears a floor out and what protects it. You look, write and keep a log, and grown-ups do repairs.",
+ "errors": {
+  "sure-too-soon": {
+   "means": "This calls something proved that is only possible. One sign may look like the whole story.",
+   "next": "Name one other cause that would leave the same sign."
+  },
+  "waits-too-long": {
+   "means": "This puts off something that gets worse by itself. You may be looking at today only.",
+   "next": "Ask what water, weight or weather will do to this in a year."
+  },
+  "goes-by-the-look": {
+   "means": "This goes by how it looks. What matters may not be visible.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "too-careful": {
+   "means": "This stops or hands on something safe and simple. Not every sign in a house is an emergency.",
+   "next": "Write down what was seen and what would really go wrong."
+  },
+  "more-is-better": {
+   "means": "This takes more force, more product or a bigger size. More does not always help.",
+   "next": "Ask where the extra goes."
+  },
+  "treats-the-trace": {
+   "means": "This cleans or covers the sign and leaves the cause. What is out of sight is not mended.",
+   "next": "Ask what made this, and whether it is still there."
+  },
+  "acts-too-early": {
+   "means": "This starts before one important thing is known. You may want to see progress.",
+   "next": "Ask which single fact could change the plan, and get that first."
+  },
+  "does-not-know-it-yet": {
+   "means": "This answer does not fit the case. This fact may be new to you.",
+   "next": "Read the reason, then find the word in the case that points to it."
+  },
+  "old-rule": {
+   "means": "This follows a rule that many people repeat. You may have heard it often and never tested it.",
+   "next": "Ask what would have to be true for this rule to work here."
+  },
+  "wrong-number": {
+   "means": "This number does not fit. You may have used the wrong size, unit or step.",
+   "next": "Write each number with its unit, then do the sum again."
+  },
+  "reads-past-the-case": {
+   "means": "A word or a number in the case was passed over. You may have read fast.",
+   "next": "Read the case again and put a finger on each number, time and place."
+  },
+  "goes-by-price": {
+   "means": "Here the price decided alone. You may be seeing only the number at the bottom.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "mixes-the-jobs": {
+   "means": "This gives one part or step the job of another. You may know the names but not each job.",
+   "next": "Say in one sentence what this thing does. Then compare with the group names."
+  },
+  "stays-in-danger": {
+   "means": "This step leaves somebody in danger. It may not be clear yet who could get hurt.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "does-too-much": {
+   "means": "This job belongs to a grown-up or a licensed professional. You may want to help or to save money.",
+   "next": "Ask what is the worst thing that could happen, and who is trained for it."
+  },
+  "starts-at-the-end": {
+   "means": "You tapped the steps from last to first. You may have started from the result.",
+   "next": "Ask which step needs nothing before it."
+  },
+  "swaps-two-steps": {
+   "means": "Two steps changed places. You may not see yet what the later step needs.",
+   "next": "Ask whether this step could be done if the other one were missing."
+  }
+ },
+ "tasks": {
+  "what-is-at-work": {
+   "title": "What is at work?",
+   "about": "This checks that you can tell wear, water and season apart."
+  },
+  "read-the-floor": {
+   "title": "Read the floor",
+   "about": "This checks that you can say what a sign on a floor means."
+  },
+  "care-and-rescue": {
+   "title": "Care and rescue",
+   "about": "This checks that you can put the steps of care in order."
+  },
+  "floor-log": {
+   "title": "Keep a floor log",
+   "materials": "Paper and a pencil; a phone for photos if you may use one.",
+   "setup": "A made-up floor log.\nFloor: {floor}.\nNotes: {notes}.",
+   "say": "Underline what was seen, and circle what was guessed.\nSay what is at work: wear, water or season.\nWhich note decided it?\nWrite the next step, with who does it and by when.\nThen compare:\n{key}\nThen start your own log: one place near water, one near a door. Write place, date, size and what you saw.",
+   "watch": [
+    {
+     "see": "If you called a gap damage:",
+     "means": "It may be the season.",
+     "next": "Look for a second date that shows it closed again."
+    },
+    {
+     "see": "If you wrote “repair it” first:",
+     "means": "The cause may still be at work.",
+     "next": "Put the source on the first line."
+    },
+    {
+     "see": "If your own log has no size:",
+     "means": "Next time nobody can compare.",
+     "next": "Lay a coin beside the mark."
+    },
+    {
+     "see": "If a floor at home is soft or springy:",
+     "means": "The wood below may be weak.",
+     "next": "Step off, keep others away and tell a grown-up today."
+    }
+   ],
+   "safety": "You look and write; no plank, tile or carpet is lifted, no old tile is touched or swept. Old wall filler, bumpy ceilings, old floor tiles and their glue, and pipe wrap may hold asbestos. Nobody can tell by looking, and a lead test does not show it. Do not sand, scrape, drill, break or sweep it; a trained professional takes the sample. Water at an outlet, a cord or the breaker panel: Nobody steps in. Shout, leave the room and fetch a grown-up. The power company cuts the power.",
+   "values": {
+    "it grows, so water is still coming. The mop is a guess. A grown-up looks under the sink this week": "It grows, so water is still coming. The mop is a guess. A grown-up looks under the sink this week.",
+    "season. The gaps return to the same size. Nothing to repair; note it again next winter": "Season. The gaps return to the same size. Nothing to repair; note it again next winter.",
+    "water. Nobody showers there until a professional has looked; the ceiling spot shows that it runs through": "Water. Nobody showers there until a professional has looked; the ceiling spot shows that it runs through.",
+    "wear. Quality is a guess. Mats outside and inside, sweeping, pads under the shoe rack": "Wear. Quality is a guess. Mats outside and inside, sweeping, pads under the shoe rack."
+   }
+  }
+ },
+ "lines": {
+  "work": "What is at work on this floor? Tap one. Then tap the check mark.",
+  "work.w": "The top layer is rubbed or pressed.",
+  "work.a": "Moisture gets in and swells or loosens something.",
+  "work.s": "Wood and air change through the year, and some things are simply so.",
+  "work.w1": "Shoes have worn the shine away where people walk.",
+  "work.w2": "The wheels have rubbed the same arc for months.",
+  "work.w3": "Weight on small feet presses a floor in.",
+  "work.w4": "Claws and grit scratch along the usual way.",
+  "work.w5": "The thin picture layer is worn through.",
+  "work.w6": "Steps crush and soil the pile.",
+  "work.w7": "Bare feet of furniture cut the top layer.",
+  "work.w8": "Sand works like sandpaper, even on some tile.",
+  "work.w9": "This is the spot that every foot hits.",
+  "work.w10": "The legs rub at each meal.",
+  "work.w11": "The pressed core has taken up water at the seams.",
+  "work.w12": "Water has come through the joint and loosened it.",
+  "work.w13": "The underside is damper than the top.",
+  "work.w14": "Water under the sheet has let the glue go.",
+  "work.w15": "A leak at the base has stained it.",
+  "work.w16": "Rain finds a way in at that corner.",
+  "work.w17": "The boards below may have been wet for long.",
+  "work.w18": "Water rises through the concrete and leaves salt.",
+  "work.w19": "It grows, so something still feeds it.",
+  "work.w20": "Water runs down there and is soaked up.",
+  "work.w21": "Dry winter air shrinks wood a little.",
+  "work.w22": "Dry wood rubs on its nails.",
+  "work.w23": "The sun changes the color of many woods; it is no danger to the floor.",
+  "work.w24": "Loose fibers come out at first, then it stops.",
+  "work.w25": "It is laid loose, with room to grow and shrink.",
+  "work.w26": "Damp air has swelled them a little, as every summer.",
+  "work.w27": "Tile takes heat from your foot faster; nothing is wet.",
+  "work.w28": "Warm wood gives off scent.",
+  "work.w29": "Trees differ, and so do boards.",
+  "work.w30": "Floors need that room at the wall.",
+  "floor.i1": "What is missing? Tap one. Then tap the check mark.",
+  "floor.i1.why": "The core stays swollen, and the leak goes on.",
+  "floor.i2": "What comes before a new plank? Tap one. Then tap the check mark.",
+  "floor.i2.why": "The boards dry right through; a new plank over damp ones swells again.",
+  "floor.i3": "Where is the weak place? Tap one. Then tap the check mark.",
+  "floor.i3.why": "Water needs only the gap; tiles hardly take up water, open joints do.",
+  "floor.i4": "What does the word not promise? Tap one. Then tap the check mark.",
+  "floor.i4.why": "Water creeps between planks and along the wall.",
+  "floor.i5": "Which side is wetter? Tap one. Then tap the check mark.",
+  "floor.i5.why": "The wetter side swells more and pushes the edges up.",
+  "floor.i6": "What may happen when the floor dries? Tap one. Then tap the check mark.",
+  "floor.i6.why": "The source comes first, then drying, then a floor worker measures.",
+  "floor.i7": "What do pads for all chairs cost? Tap one. Then tap the check mark.",
+  "floor.i7.why": "One set for each chair (price invented).",
+  "floor.i8": "What reaches the floor now? Tap one. Then tap the check mark.",
+  "floor.i8.why": "Mats catch most of the dirt in the first steps.",
+  "floor.i9": "What may show? Tap one. Then tap the check mark.",
+  "floor.i9.why": "The covered part and the sunny part have aged in different ways.",
+  "floor.i10": "What does the row show? Tap one. Then tap the check mark.",
+  "floor.i10.why": "2, 4, 7: more in the second step than in the first.",
+  "floor.i11": "What is the likely cause? Tap one. Then tap the check mark.",
+  "floor.i11.why": "Heated winter air is dry; the gap returns to the same size and closes again.",
+  "floor.i12": "Why can the first be renewed more often? Tap one. Then tap the check mark.",
+  "floor.i12.why": "Each sanding takes off a little of the top layer.",
+  "floor.i13": "What decides, if not the year? Tap one. Then tap the check mark.",
+  "floor.i13.why": "A floor that is still sealed needs care or a new coat, not sanding.",
+  "floor.i14": "What are the choices? Tap one. Then tap the check mark.",
+  "floor.i14.why": "Under the picture there is no wood to bring out.",
+  "floor.i15": "What does the family do? Tap one. Then tap the check mark.",
+  "floor.i15.why": "Old tiles and glue may hold asbestos; sweeping sends fibers into the air.",
+  "floor.i16": "Until when should it be dry? Tap one. Then tap the check mark.",
+  "floor.i16.why": "Mold can start within 24 to 48 hours.",
+  "floor.i17": "What does the steam do here? Tap one. Then tap the check mark.",
+  "floor.i17.why": "Heat and damp together swell the core; the maker's sheet decides.",
+  "floor.i18": "What does it prove? Tap one. Then tap the check mark.",
+  "floor.i18.why": "A hollow sound is a clue to look for a cause.",
+  "floor.i19": "What would have stopped it? Tap one. Then tap the check mark.",
+  "floor.i19.why": "A waterproof saucer on a stand; a clay pot sweats through its base.",
+  "floor.i20": "What is missing for the log? Tap one. Then tap the check mark.",
+  "floor.i20.why": "Size and time make two photos comparable.",
+  "floor.i21": "What does a grown-up look for next time? Tap one. Then tap the check mark.",
+  "floor.i21.why": "Some rubber stains vinyl for good.",
+  "floor.i22": "What goes out today? Tap one. Then tap the check mark.",
+  "floor.i22.why": "The owner has to know at once; soft may mean rot, so nobody steps there.",
+  "floor.i23": "What can explain it? Tap one. Then tap the check mark.",
+  "floor.i23.why": "Life spans are averages; care and use move them.",
+  "floor.i24": "Where does it fail? Tap one. Then tap the check mark.",
+  "floor.i24.why": "Wax can turn them cloudy and stop a later coat from sticking.",
+  "floor.i25": "What does the higher number buy? Tap one. Then tap the check mark.",
+  "floor.i25.why": "It is the clear layer above the picture that wears.",
+  "floor.i26": "How much lies between the two? Tap one. Then tap the check mark.",
+  "floor.i26.why": "2,600 less 800 (prices invented); a coat works only while the finish still covers the wood.",
+  "floor.i27": "Why does nobody notice? Tap one. Then tap the check mark.",
+  "floor.i27.why": "Small leaks hide; a look at seams nearby finds them early.",
+  "floor.i28": "Who is right for this floor? Tap one. Then tap the check mark.",
+  "floor.i28.why": "The sheet was written for this very surface.",
+  "floor.i29": "Which places first? Tap one. Then tap the check mark.",
+  "floor.i29.why": "Trouble starts where water and joints meet.",
+  "floor.i30": "What lies where nobody sees it? Tap one. Then tap the check mark.",
+  "floor.i30.why": "With each step grit cuts the fibers from below.",
+  "order1": "A pipe under the sink has leaked onto laminate, far from any outlet, cord or machine. Put the steps in order. Tap them in order. Then tap the check mark.",
+  "order1.why": "Stop the water, then dry, then look, and only then lay new planks.",
+  "order2": "You keep a floor log. Put the steps in order. Tap them in order. Then tap the check mark.",
+  "order2.why": "One place, one date, one size; then compare.",
+  "order3": "Boards are curving because the basement is damp. Put the steps in order. Tap them in order. Then tap the check mark.",
+  "order3.why": "Source, drying, waiting, and only then the surface."
+ }
+}

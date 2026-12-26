@@ -1,0 +1,1157 @@
+{
+ "topic": "understanding-financial-statements-personal-finance",
+ "learner": "self",
+ "understand": {
+  "two": "two sheets: the income statement tells what came in and went out in a period; the balance sheet tells what is owned and owed on one day",
+  "third": "a cash flow statement lists when money really moved; households seldom write it apart (see the cash flow page)",
+  "link": "the two are linked: what is left over in the period is added to the net worth of the first day, if prices and values stay as they are",
+  "ask": "first ask: about a period, or about one day?",
+  "loan": "the payment of a month belongs to the period, the rest of the loan to the day"
+ },
+ "can": {
+  "sheet": {
+   "claim": "recognize",
+   "does": "tells which sheet holds a number or answers a question"
+  },
+  "link": {
+   "claim": "produce",
+   "does": "works from one sheet to the other"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "finds what is wrongly read out of a sheet"
+  },
+  "build": {
+   "claim": "transfer",
+   "does": "builds both sheets for an invented life"
+  }
+ },
+ "errors": {
+  "whichsheetansw-as-i": {
+   "looks": "puts something else under \"income statement: a whole period\"",
+   "suggests": "may have thought of anything with money in it",
+   "next": "does it happen over time, or is it there on one day?"
+  },
+  "whichsheetansw-as-b": {
+   "looks": "puts something else under \"balance sheet: one single day\"",
+   "suggests": "may have taken a flow for a thing that is there",
+   "next": "could you count it on one evening?"
+  },
+  "whichsheetansw-as-n": {
+   "looks": "puts something else under \"neither of the two\"",
+   "suggests": "may have missed that this is a sum of money on one of the sheets",
+   "next": "which line holds it?"
+  },
+  "forgets-what-goes-out": {
+   "looks": "adds the income and leaves the expenses out",
+   "suggests": "may have stopped halfway",
+   "next": "take the expenses off first"
+  },
+  "adds-what-goes-out": {
+   "looks": "adds the expenses to the net worth",
+   "suggests": "may have lost the direction",
+   "next": "what goes out makes less, not more"
+  },
+  "gives-the-difference": {
+   "looks": "gives by how much the two days differ",
+   "suggests": "may have stopped one step early",
+   "next": "this is what was left over; what was spent?"
+  },
+  "takes-all-for-spent": {
+   "looks": "takes the whole income for spent",
+   "suggests": "may have missed that net worth rose",
+   "next": "part of it is still there"
+  },
+  "one-thing-only": {
+   "looks": "counts one of the things owned and leaves the other out",
+   "suggests": "may have lost a line",
+   "next": "add up all that is owned first"
+  },
+  "takes-both-off": {
+   "looks": "takes off the debt and the next payment too",
+   "suggests": "both numbers belong to the loan",
+   "next": "the payment is a part of the debt, not something on top"
+  },
+  "gives-the-period-only": {
+   "looks": "gives what is left over in the period",
+   "suggests": "may have answered for the period and not for the day",
+   "next": "add it to what was there on the first day"
+  },
+  "forgets-the-start": {
+   "looks": "compares only the end with the period",
+   "suggests": "may have missed the first day",
+   "next": "what was there before the period began?"
+  },
+  "adds-the-debt": {
+   "looks": "adds the debt to what is owned",
+   "suggests": "may treat every number on the sheet alike",
+   "next": "what is owed comes off"
+  },
+  "forgets-a-debt": {
+   "looks": "leaves one debt out",
+   "suggests": "may have lost a line",
+   "next": "tick each line as you use it"
+  },
+  "takes-off-the-rest": {
+   "looks": "takes off what is left over",
+   "suggests": "may have lost the direction",
+   "next": "what is left over is added"
+  },
+  "adds-the-rise": {
+   "looks": "adds the rise to the income",
+   "suggests": "may have lost the direction",
+   "next": "what is left over was not spent"
+  },
+  "payment-for-debt": {
+   "looks": "takes the payment of a month for the whole debt",
+   "suggests": "may mix up the period and the day",
+   "next": "the sheet of one day asks what is still owed"
+  },
+  "income-is-wealth": {
+   "looks": "takes a high income for a high net worth",
+   "suggests": "both are large numbers of money",
+   "next": "what was left over, and what is owed?"
+  },
+  "mixes-up-the-sheets": {
+   "looks": "takes one sheet for the other",
+   "suggests": "may not have asked for period or day",
+   "next": "does the number belong to a stretch of time or to one day?"
+  },
+  "reads-too-much": {
+   "looks": "draws more from the sheet than it says",
+   "suggests": "a sheet shows sums, not reasons",
+   "next": "which line says so?"
+  },
+  "does-not-fit-the-scene": {
+   "looks": "picks something that sounds possible",
+   "suggests": "may have gone by what sounds right",
+   "next": "read the scene again: what follows from it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-sheet-answers",
+   "can": "sheet",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whichsheetansw",
+    "groups": {
+     "i": "income statement: a whole period",
+     "b": "balance sheet: one single day",
+     "n": "neither of the two"
+    },
+    "items": [
+     {
+      "t": "Pay for all of May",
+      "g": "i",
+      "e": {
+       "b": "whichsheetansw-as-b",
+       "n": "whichsheetansw-as-n"
+      }
+     },
+     {
+      "t": "What the family paid for food this year",
+      "g": "i",
+      "e": {
+       "b": "whichsheetansw-as-b",
+       "n": "whichsheetansw-as-n"
+      }
+     },
+     {
+      "t": "Interest the savings brought in twelve months",
+      "g": "i",
+      "e": {
+       "b": "whichsheetansw-as-b",
+       "n": "whichsheetansw-as-n"
+      }
+     },
+     {
+      "t": "The car payment of one month",
+      "g": "i",
+      "e": {
+       "b": "whichsheetansw-as-b",
+       "n": "whichsheetansw-as-n"
+      }
+     },
+     {
+      "t": "Rent for a quarter of a year",
+      "g": "i",
+      "e": {
+       "b": "whichsheetansw-as-b",
+       "n": "whichsheetansw-as-n"
+      }
+     },
+     {
+      "t": "What selling old toys brought in June",
+      "g": "i",
+      "e": {
+       "b": "whichsheetansw-as-b",
+       "n": "whichsheetansw-as-n"
+      }
+     },
+     {
+      "t": "Is more spent than comes in?",
+      "g": "i",
+      "e": {
+       "b": "whichsheetansw-as-b",
+       "n": "whichsheetansw-as-n"
+      }
+     },
+     {
+      "t": "How much went on heating last winter?",
+      "g": "i",
+      "e": {
+       "b": "whichsheetansw-as-b",
+       "n": "whichsheetansw-as-n"
+      }
+     },
+     {
+      "t": "What the bus cost from March to May",
+      "g": "i",
+      "e": {
+       "b": "whichsheetansw-as-b",
+       "n": "whichsheetansw-as-n"
+      }
+     },
+     {
+      "t": "Which costs grew since last year?",
+      "g": "i",
+      "e": {
+       "b": "whichsheetansw-as-b",
+       "n": "whichsheetansw-as-n"
+      }
+     },
+     {
+      "t": "What is still owed on the car tonight",
+      "g": "b",
+      "e": {
+       "i": "whichsheetansw-as-i",
+       "n": "whichsheetansw-as-n"
+      }
+     },
+     {
+      "t": "Coins in the jar on December 31",
+      "g": "b",
+      "e": {
+       "i": "whichsheetansw-as-i",
+       "n": "whichsheetansw-as-n"
+      }
+     },
+     {
+      "t": "What the bicycle could be sold for today",
+      "g": "b",
+      "e": {
+       "i": "whichsheetansw-as-i",
+       "n": "whichsheetansw-as-n"
+      }
+     },
+     {
+      "t": "The rest of a student loan on Friday",
+      "g": "b",
+      "e": {
+       "i": "whichsheetansw-as-i",
+       "n": "whichsheetansw-as-n"
+      }
+     },
+     {
+      "t": "Is more owned than owed right now?",
+      "g": "b",
+      "e": {
+       "i": "whichsheetansw-as-i",
+       "n": "whichsheetansw-as-n"
+      }
+     },
+     {
+      "t": "The balance of the savings account this morning",
+      "g": "b",
+      "e": {
+       "i": "whichsheetansw-as-i",
+       "n": "whichsheetansw-as-n"
+      }
+     },
+     {
+      "t": "A bill that is due and not yet paid, on that day",
+      "g": "b",
+      "e": {
+       "i": "whichsheetansw-as-i",
+       "n": "whichsheetansw-as-n"
+      }
+     },
+     {
+      "t": "The value of the piano on June 30",
+      "g": "b",
+      "e": {
+       "i": "whichsheetansw-as-i",
+       "n": "whichsheetansw-as-n"
+      }
+     },
+     {
+      "t": "What a cousin still has to pay back, as of today",
+      "g": "b",
+      "e": {
+       "i": "whichsheetansw-as-i",
+       "n": "whichsheetansw-as-n"
+      }
+     },
+     {
+      "t": "How much would be left if all debts were paid today?",
+      "g": "b",
+      "e": {
+       "i": "whichsheetansw-as-i",
+       "n": "whichsheetansw-as-n"
+      }
+     },
+     {
+      "t": "Why the family likes the ocean",
+      "g": "n",
+      "e": {
+       "i": "whichsheetansw-as-i",
+       "b": "whichsheetansw-as-b"
+      }
+     },
+     {
+      "t": "The color of the car",
+      "g": "n",
+      "e": {
+       "i": "whichsheetansw-as-i",
+       "b": "whichsheetansw-as-b"
+      }
+     },
+     {
+      "t": "A hope for a better job",
+      "g": "n",
+      "e": {
+       "i": "whichsheetansw-as-i",
+       "b": "whichsheetansw-as-b"
+      }
+     },
+     {
+      "t": "How kind a neighbor is",
+      "g": "n",
+      "e": {
+       "i": "whichsheetansw-as-i",
+       "b": "whichsheetansw-as-b"
+      }
+     },
+     {
+      "t": "How many hours somebody practiced the piano",
+      "g": "n",
+      "e": {
+       "i": "whichsheetansw-as-i",
+       "b": "whichsheetansw-as-b"
+      }
+     },
+     {
+      "t": "The brand of the refrigerator",
+      "g": "n",
+      "e": {
+       "i": "whichsheetansw-as-i",
+       "b": "whichsheetansw-as-b"
+      }
+     },
+     {
+      "t": "A plan to learn Spanish",
+      "g": "n",
+      "e": {
+       "i": "whichsheetansw-as-i",
+       "b": "whichsheetansw-as-b"
+      }
+     },
+     {
+      "t": "Who cooks on Sundays",
+      "g": "n",
+      "e": {
+       "i": "whichsheetansw-as-i",
+       "b": "whichsheetansw-as-b"
+      }
+     },
+     {
+      "t": "The number of rooms",
+      "g": "n",
+      "e": {
+       "i": "whichsheetansw-as-i",
+       "b": "whichsheetansw-as-b"
+      }
+     },
+     {
+      "t": "How tired somebody is after work",
+      "g": "n",
+      "e": {
+       "i": "whichsheetansw-as-i",
+       "b": "whichsheetansw-as-b"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "from-one-sheet-to-the-other",
+   "can": "link",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fromonesheetto",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Rosa: net worth on January 1 is $3,400. In the year $2,100 came in and $1,900 went out. All values stay the same.",
+      "a": "$3,600",
+      "no": {
+       "$5,500": "forgets-what-goes-out",
+       "$7,400": "adds-what-goes-out"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Net worth of Wen: $1,500 on the first day, $1,600 on the last. Income between them: $3,500. No value changed.",
+      "a": "$3,400",
+      "no": {
+       "$100": "gives-the-difference",
+       "$3,500": "takes-all-for-spent"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Hana on June 30: account $2,700, bicycle $300, loan still owed $1,800. The loan takes $275 each month.",
+      "a": "$1,200",
+      "no": {
+       "$900": "one-thing-only",
+       "$925": "takes-both-off"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Balance sheet, first day: $1,300. Income statement of the month: in $2,200, out $1,400.",
+      "a": "$2,100",
+      "no": {
+       "$3,500": "forgets-what-goes-out",
+       "$800": "gives-the-period-only"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Leo lost the list of expenses. Known: income $1,600; net worth before $1,000, after $1,200.",
+      "a": "$1,400",
+      "no": {
+       "$200": "gives-the-difference",
+       "$400": "forgets-the-start"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "One evening: savings $3,700, a guitar worth $300, a debt of $1,300, paid back with $175 a month.",
+      "a": "$2,700",
+      "no": {
+       "$5,300": "adds-the-debt",
+       "$4,000": "forgets-a-debt"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Farah starts the summer with a net worth of $4,000, earns $3,500 and spends $3,300.",
+      "a": "$4,200",
+      "no": {
+       "$200": "gives-the-period-only",
+       "$3,800": "takes-off-the-rest"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Two balance sheets say $4,300 and then $4,900. Pay in between was $2,100, and nothing else came in.",
+      "a": "$1,500",
+      "no": {
+       "$2,700": "adds-the-rise",
+       "$2,800": "forgets-the-start"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "On Sunday Ivo owns $3,600 in cash and a scooter worth $700, and owes $700. Next payment: $225.",
+      "a": "$3,600",
+      "no": {
+       "$4,300": "forgets-a-debt",
+       "$2,900": "one-thing-only"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Rosa: net worth on January 1 is $5,800. In the year $2,700 came in and $2,100 went out. All values stay the same.",
+      "a": "$6,400",
+      "no": {
+       "$600": "gives-the-period-only",
+       "$10,600": "adds-what-goes-out"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Net worth of Uma: $800 on the first day, $1,500 on the last. Income between them: $1,700. No value changed.",
+      "a": "$1,000",
+      "no": {
+       "$700": "gives-the-difference",
+       "$200": "forgets-the-start"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Nia on June 30: account $2,600, bicycle $400, loan still owed $1,200. The loan takes $150 each month.",
+      "a": "$1,800",
+      "no": {
+       "$3,000": "forgets-a-debt",
+       "$2,850": "payment-for-debt"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Balance sheet, first day: $3,800. Income statement of the month: in $3,400, out $3,100.",
+      "a": "$4,100",
+      "no": {
+       "$300": "gives-the-period-only",
+       "$3,500": "takes-off-the-rest"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Diego lost the list of expenses. Known: income $3,800; net worth before $3,400, after $3,600.",
+      "a": "$3,600",
+      "no": {
+       "$4,000": "adds-the-rise",
+       "$3,800": "takes-all-for-spent"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "One evening: savings $2,900, a guitar worth $800, a debt of $1,100, paid back with $225 a month.",
+      "a": "$2,600",
+      "no": {
+       "$3,475": "payment-for-debt",
+       "$2,375": "takes-both-off"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Tia starts the summer with a net worth of $2,200, earns $2,000 and spends $1,300.",
+      "a": "$2,900",
+      "no": {
+       "$4,200": "forgets-what-goes-out",
+       "$5,500": "adds-what-goes-out"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Two balance sheets say $4,400 and then $4,700. Pay in between was $1,800, and nothing else came in.",
+      "a": "$1,500",
+      "no": {
+       "$300": "gives-the-difference",
+       "$2,100": "adds-the-rise"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "On Sunday Ana owns $2,600 in cash and a scooter worth $600, and owes $1,300. Next payment: $125.",
+      "a": "$1,900",
+      "no": {
+       "$1,300": "one-thing-only",
+       "$1,775": "takes-both-off"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Wen: net worth on January 1 is $4,500. In the year $2,700 came in and $1,900 went out. All values stay the same.",
+      "a": "$5,300",
+      "no": {
+       "$800": "gives-the-period-only",
+       "$3,700": "takes-off-the-rest"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Net worth of Mina: $2,200 on the first day, $2,300 on the last. Income between them: $3,300. No value changed.",
+      "a": "$3,200",
+      "no": {
+       "$3,400": "adds-the-rise",
+       "$3,300": "takes-all-for-spent"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Rosa on June 30: account $1,400, bicycle $800, loan still owed $1,000. The loan takes $100 each month.",
+      "a": "$1,200",
+      "no": {
+       "$3,200": "adds-the-debt",
+       "$1,100": "takes-both-off"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Balance sheet, first day: $5,000. Income statement of the month: in $3,600, out $3,200.",
+      "a": "$5,400",
+      "no": {
+       "$8,600": "forgets-what-goes-out",
+       "$11,800": "adds-what-goes-out"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Rosa lost the list of expenses. Known: income $3,800; net worth before $4,100, after $4,700.",
+      "a": "$3,200",
+      "no": {
+       "$4,400": "adds-the-rise",
+       "$900": "forgets-the-start"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "One evening: savings $3,100, a guitar worth $500, a debt of $1,500, paid back with $100 a month.",
+      "a": "$2,100",
+      "no": {
+       "$1,600": "one-thing-only",
+       "$2,000": "takes-both-off"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Kira starts the summer with a net worth of $5,500, earns $2,400 and spends $1,800.",
+      "a": "$6,100",
+      "no": {
+       "$600": "gives-the-period-only",
+       "$9,700": "adds-what-goes-out"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Two balance sheets say $3,600 and then $3,900. Pay in between was $3,500, and nothing else came in.",
+      "a": "$3,200",
+      "no": {
+       "$300": "gives-the-difference",
+       "$400": "forgets-the-start"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "On Sunday Priya owns $1,000 in cash and a scooter worth $700, and owes $500. Next payment: $175.",
+      "a": "$1,200",
+      "no": {
+       "$1,700": "forgets-a-debt",
+       "$1,525": "payment-for-debt"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Leo: net worth on January 1 is $600. In the year $3,700 came in and $3,500 went out. All values stay the same.",
+      "a": "$800",
+      "no": {
+       "$4,300": "forgets-what-goes-out",
+       "$7,800": "adds-what-goes-out"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Net worth of Wen: $3,100 on the first day, $3,600 on the last. Income between them: $2,300. No value changed.",
+      "a": "$1,800",
+      "no": {
+       "$2,800": "adds-the-rise",
+       "$1,300": "forgets-the-start"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Uma on June 30: account $2,000, bicycle $600, loan still owed $700. The loan takes $175 each month.",
+      "a": "$1,900",
+      "no": {
+       "$1,300": "one-thing-only",
+       "$1,725": "takes-both-off"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Balance sheet, first day: $600. Income statement of the month: in $2,300, out $2,100.",
+      "a": "$800",
+      "no": {
+       "$200": "gives-the-period-only",
+       "$5,000": "adds-what-goes-out"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Sam lost the list of expenses. Known: income $3,400; net worth before $4,500, after $4,700.",
+      "a": "$3,200",
+      "no": {
+       "$200": "gives-the-difference",
+       "$1,300": "forgets-the-start"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "One evening: savings $1,400, a guitar worth $600, a debt of $1,300, paid back with $175 a month.",
+      "a": "$700",
+      "no": {
+       "$3,300": "adds-the-debt",
+       "$2,000": "forgets-a-debt"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Tia starts the summer with a net worth of $2,100, earns $3,500 and spends $2,700.",
+      "a": "$2,900",
+      "no": {
+       "$800": "gives-the-period-only",
+       "$1,300": "takes-off-the-rest"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Two balance sheets say $1,900 and then $2,300. Pay in between was $2,800, and nothing else came in.",
+      "a": "$2,400",
+      "no": {
+       "$3,200": "adds-the-rise",
+       "$2,800": "takes-all-for-spent"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "On Sunday Jamal owns $1,800 in cash and a scooter worth $800, and owes $1,800. Next payment: $275.",
+      "a": "$800",
+      "no": {
+       "$2,600": "forgets-a-debt",
+       "$525": "takes-both-off"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-sheet-not-say",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatdoestheshe",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“My pay doubled, so I am twice as rich.”",
+      "a": "what was spent and what is owed",
+      "no": {
+       "how much his pay rose": "income-is-wealth",
+       "that he has any income": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Balance sheet of March 31: savings 900, loan 400.",
+      "a": "why the loan was taken",
+      "no": {
+       "that 400 is owed": "does-not-fit-the-scene",
+       "that 500 is left": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "On the sheet for one day Tia writes “rent 700.” The rent is paid.",
+      "a": "A paid rent belongs to the month.",
+      "no": {
+       "Rent has to be written as a thing she owns.": "mixes-up-the-sheets",
+       "Rent may never be written down.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Income 2,000, expenses 1,900. “Then our net worth is 100.”",
+      "a": "what was left over with all that is owned",
+      "no": {
+       "the 1,900 with the 2,000": "does-not-fit-the-scene",
+       "nothing, 100 is the net worth": "mixes-up-the-sheets"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Two sheets: net worth 5,000 in January, 4,200 in June.",
+      "a": "It fell by 800.",
+      "no": {
+       "Somebody wasted 800.": "reads-too-much",
+       "Income fell by 800.": "mixes-up-the-sheets"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A person earns much and has a net worth below zero.",
+      "a": "Yes, if more is owed than owned.",
+      "no": {
+       "No, much pay means much wealth.": "income-is-wealth",
+       "No, it can never be below zero.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Leo wants to know which month cost the most.",
+      "a": "twelve income statements",
+      "no": {
+       "twelve sheets of what is owned": "mixes-up-the-sheets",
+       "one high pay stub": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Uma wants to know if she could pay back all of her debt today.",
+      "a": "at the balance sheet of today",
+      "no": {
+       "at the income of last year": "income-is-wealth",
+       "at the list of what she spent in May": "mixes-up-the-sheets"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The car loan is 6,000, the payment 150 a month.",
+      "a": "6,000",
+      "no": {
+       "150": "mixes-up-the-sheets",
+       "nothing, since it is paid each month": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The same loan: 6,000 owed, 150 paid in May.",
+      "a": "150",
+      "no": {
+       "6,000": "mixes-up-the-sheets",
+       "6,150": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A store sold goods for 3,000 and paid 2,600 for them and the rent.",
+      "a": "400 left over",
+      "no": {
+       "3,000 of wealth": "does-not-fit-the-scene",
+       "5,600 of costs": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“The balance sheet is from May, so it shows what May cost.”",
+      "a": "It shows one day in May.",
+      "no": {
+       "May has no costs of its own.": "reads-too-much",
+       "It shows the pay of May.": "mixes-up-the-sheets"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Kira borrows 1,000 and keeps it in her account.",
+      "a": "nothing at all",
+      "no": {
+       "It rises by 1,000.": "income-is-wealth",
+       "It falls by 1,000.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Savings of 300 become a used bicycle worth 300.",
+      "a": "One thing takes the place of another.",
+      "no": {
+       "Net worth falls by 300.": "does-not-fit-the-scene",
+       "The bicycle counts as income.": "mixes-up-the-sheets"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A sheet says “car: 9,000.” That was the price four years ago.",
+      "a": "what it would bring today",
+      "no": {
+       "what was paid for it": "does-not-fit-the-scene",
+       "what gas costs in a year": "mixes-up-the-sheets"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A school club writes: in 480, out 455.",
+      "a": "how much the club owns",
+      "no": {
+       "if more came in than went out": "does-not-fit-the-scene",
+       "what was left of the 480": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Net worth grew by 500, though 700 more went out than came in.",
+      "a": "Something owned gained in value.",
+      "no": {
+       "The pay was higher.": "does-not-fit-the-scene",
+       "This can never happen.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Ben has two years on paper: in each year 1,000 was left over.",
+      "a": "where he started",
+      "no": {
+       "how old he is": "does-not-fit-the-scene",
+       "what his pay will be": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Aunt Rosa gives Sam 200 on December 31.",
+      "a": "on both sheets",
+      "no": {
+       "on no sheet, since it was a gift": "does-not-fit-the-scene",
+       "only on the sheet for the day": "mixes-up-the-sheets"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“Zero left over, so we own nothing.”",
+      "a": "They own what they owned before.",
+      "no": {
+       "They own only their pay.": "does-not-fit-the-scene",
+       "They owe as much as they earn.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Income statement: 12 lines for food, one line “other: 640.”",
+      "a": "What is in other?",
+      "no": {
+       "Who eats so much?": "reads-too-much",
+       "What is owed for food tonight?": "mixes-up-the-sheets"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Two friends each have a net worth of 2,000.",
+      "a": "nothing",
+      "no": {
+       "It is the same.": "income-is-wealth",
+       "It is 2,000 a year.": "mixes-up-the-sheets"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A sheet lists savings 800, bicycle 200, and forgets a loan of 300. It says 1,000.",
+      "a": "300 too high",
+      "no": {
+       "300 too low": "does-not-fit-the-scene",
+       "nothing, loans are for the bank to list": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Wen looks at one sheet only, a very good day.",
+      "a": "the same sheet from other days",
+      "no": {
+       "a sheet with larger letters": "does-not-fit-the-scene",
+       "the pay of a friend": "does-not-fit-the-scene"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-sheets-for-one-life",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper and pencil",
+   "setup": "an invented life: {p}",
+   "ask": "write “one month” over one half of the page and “one day” over the other | put each number in the half where it belongs | work out what is left over in the month | work out what is owned less owed on the day | now this happens: {e} | change the lines that it touches, and only these | write one sentence that begins: the first sheet cannot tell me ...",
+   "watch": [
+    {
+     "see": "the loan stands in both halves with its full sum",
+     "means": "the payment and the debt are two things",
+     "next": "put the payment under the month and the rest under the day"
+    },
+    {
+     "see": "a paid bill stands under owed",
+     "means": "once paid it is not owed",
+     "next": "move it to the month"
+    },
+    {
+     "see": "the event changed one half only",
+     "means": "many events touch both",
+     "next": "ask twice: what moved this month? what is there tonight?"
+    },
+    {
+     "see": "your last sentence says why something was spent",
+     "means": "the sheet cannot tell reasons",
+     "next": "ask what a stranger could read from the numbers alone"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "Mira, 30: pay 2,100, rent 800, food 350, loan payment 100; account 1,500, bicycle 300, loan still owed 1,900",
+      "e": "she sells the bicycle for 300"
+     },
+     {
+      "p": "Joon, 45: pay 2,600, rent 950, food 500, bus 90; account 700, piano 1,200, no loan",
+      "e": "he borrows 500 and buys a used stove worth 500"
+     },
+     {
+      "p": "Two sisters with one home: pay 3,400, rent 1,200, food 700, loan payment 200; account 2,400, car 4,000, loan still owed 3,000",
+      "e": "the car loses 500 in value"
+     },
+     {
+      "p": "A school band: shows 600, hall 250, strings 80; cash box 400, drum set 900, owed to a parent 150",
+      "e": "the band pays the parent back"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "adding up what is owned and owed, changing values": "net-worth-tracking",
+  "dates of payment within a month": "cash-flow-analysis-and-management",
+  "how sturdy a household is": "financial-foundation-assessment"
+ },
+ "sources": [
+  "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/",
+  "https://www.irs.gov/taxtopics/tc751"
+ ],
+ "lines": {
+  "whichsheetansw": "an invented household keeps two sheets; where does this belong?",
+  "whichsheetansw.i": "it tells what came in or went out in a stretch of time",
+  "whichsheetansw.b": "it tells what is owned or owed on that day",
+  "whichsheetansw.n": "it is no sum that came in, went out, is owned or is owed",
+  "fromonesheetto.i1": "What is the net worth at the end of the year?",
+  "fromonesheetto.i1.why": "2,100 less 1,900 is 200; 3,400 plus 200 is 3,600",
+  "fromonesheetto.i2": "How much was spent?",
+  "fromonesheetto.i2.why": "1,600 less 1,500 is 100: so much was left over; 3,500 less 100 is 3,400",
+  "fromonesheetto.i3": "What is the net worth on that day?",
+  "fromonesheetto.i3.why": "2,700 plus 300 is 3,000; 3,000 less 1,800 is 1,200; the payment of 275 belongs to the month",
+  "fromonesheetto.i4": "Which net worth stands on the next balance sheet?",
+  "fromonesheetto.i4.why": "2,200 less 1,400 is 800; 1,300 plus 800 is 2,100",
+  "fromonesheetto.i5": "What must the expenses have been?",
+  "fromonesheetto.i5.why": "1,200 less 1,000 is 200: so much was left over; 1,600 less 200 is 1,400",
+  "fromonesheetto.i6": "What does the balance sheet show as net worth?",
+  "fromonesheetto.i6.why": "3,700 plus 300 is 4,000; 4,000 less 1,300 is 2,700; the payment of 175 belongs to the month",
+  "fromonesheetto.i7": "What does the sheet say when the summer is over?",
+  "fromonesheetto.i7.why": "3,500 less 3,300 is 200; 4,000 plus 200 is 4,200",
+  "fromonesheetto.i8": "How much went out?",
+  "fromonesheetto.i8.why": "4,900 less 4,300 is 600: so much was left over; 2,100 less 600 is 1,500",
+  "fromonesheetto.i9": "What is owned less owed on Sunday?",
+  "fromonesheetto.i9.why": "3,600 plus 700 is 4,300; 4,300 less 700 is 3,600; the payment of 225 belongs to the month",
+  "fromonesheetto.i10": "What is the net worth at the end of the year?",
+  "fromonesheetto.i10.why": "2,700 less 2,100 is 600; 5,800 plus 600 is 6,400",
+  "fromonesheetto.i11": "How much was spent?",
+  "fromonesheetto.i11.why": "1,500 less 800 is 700: so much was left over; 1,700 less 700 is 1,000",
+  "fromonesheetto.i12": "What is the net worth on that day?",
+  "fromonesheetto.i12.why": "2,600 plus 400 is 3,000; 3,000 less 1,200 is 1,800; the payment of 150 belongs to the month",
+  "fromonesheetto.i13": "Which net worth stands on the next balance sheet?",
+  "fromonesheetto.i13.why": "3,400 less 3,100 is 300; 3,800 plus 300 is 4,100",
+  "fromonesheetto.i14": "What must the expenses have been?",
+  "fromonesheetto.i14.why": "3,600 less 3,400 is 200: so much was left over; 3,800 less 200 is 3,600",
+  "fromonesheetto.i15": "What does the balance sheet show as net worth?",
+  "fromonesheetto.i15.why": "2,900 plus 800 is 3,700; 3,700 less 1,100 is 2,600; the payment of 225 belongs to the month",
+  "fromonesheetto.i16": "What does the sheet say when the summer is over?",
+  "fromonesheetto.i16.why": "2,000 less 1,300 is 700; 2,200 plus 700 is 2,900",
+  "fromonesheetto.i17": "How much went out?",
+  "fromonesheetto.i17.why": "4,700 less 4,400 is 300: so much was left over; 1,800 less 300 is 1,500",
+  "fromonesheetto.i18": "What is owned less owed on Sunday?",
+  "fromonesheetto.i18.why": "2,600 plus 600 is 3,200; 3,200 less 1,300 is 1,900; the payment of 125 belongs to the month",
+  "fromonesheetto.i19": "What is the net worth at the end of the year?",
+  "fromonesheetto.i19.why": "2,700 less 1,900 is 800; 4,500 plus 800 is 5,300",
+  "fromonesheetto.i20": "How much was spent?",
+  "fromonesheetto.i20.why": "2,300 less 2,200 is 100: so much was left over; 3,300 less 100 is 3,200",
+  "fromonesheetto.i21": "What is the net worth on that day?",
+  "fromonesheetto.i21.why": "1,400 plus 800 is 2,200; 2,200 less 1,000 is 1,200; the payment of 100 belongs to the month",
+  "fromonesheetto.i22": "Which net worth stands on the next balance sheet?",
+  "fromonesheetto.i22.why": "3,600 less 3,200 is 400; 5,000 plus 400 is 5,400",
+  "fromonesheetto.i23": "What must the expenses have been?",
+  "fromonesheetto.i23.why": "4,700 less 4,100 is 600: so much was left over; 3,800 less 600 is 3,200",
+  "fromonesheetto.i24": "What does the balance sheet show as net worth?",
+  "fromonesheetto.i24.why": "3,100 plus 500 is 3,600; 3,600 less 1,500 is 2,100; the payment of 100 belongs to the month",
+  "fromonesheetto.i25": "What does the sheet say when the summer is over?",
+  "fromonesheetto.i25.why": "2,400 less 1,800 is 600; 5,500 plus 600 is 6,100",
+  "fromonesheetto.i26": "How much went out?",
+  "fromonesheetto.i26.why": "3,900 less 3,600 is 300: so much was left over; 3,500 less 300 is 3,200",
+  "fromonesheetto.i27": "What is owned less owed on Sunday?",
+  "fromonesheetto.i27.why": "1,000 plus 700 is 1,700; 1,700 less 500 is 1,200; the payment of 175 belongs to the month",
+  "fromonesheetto.i28": "What is the net worth at the end of the year?",
+  "fromonesheetto.i28.why": "3,700 less 3,500 is 200; 600 plus 200 is 800",
+  "fromonesheetto.i29": "How much was spent?",
+  "fromonesheetto.i29.why": "3,600 less 3,100 is 500: so much was left over; 2,300 less 500 is 1,800",
+  "fromonesheetto.i30": "What is the net worth on that day?",
+  "fromonesheetto.i30.why": "2,000 plus 600 is 2,600; 2,600 less 700 is 1,900; the payment of 175 belongs to the month",
+  "fromonesheetto.i31": "Which net worth stands on the next balance sheet?",
+  "fromonesheetto.i31.why": "2,300 less 2,100 is 200; 600 plus 200 is 800",
+  "fromonesheetto.i32": "What must the expenses have been?",
+  "fromonesheetto.i32.why": "4,700 less 4,500 is 200: so much was left over; 3,400 less 200 is 3,200",
+  "fromonesheetto.i33": "What does the balance sheet show as net worth?",
+  "fromonesheetto.i33.why": "1,400 plus 600 is 2,000; 2,000 less 1,300 is 700; the payment of 175 belongs to the month",
+  "fromonesheetto.i34": "What does the sheet say when the summer is over?",
+  "fromonesheetto.i34.why": "3,500 less 2,700 is 800; 2,100 plus 800 is 2,900",
+  "fromonesheetto.i35": "How much went out?",
+  "fromonesheetto.i35.why": "2,300 less 1,900 is 400: so much was left over; 2,800 less 400 is 2,400",
+  "fromonesheetto.i36": "What is owned less owed on Sunday?",
+  "fromonesheetto.i36.why": "1,800 plus 800 is 2,600; 2,600 less 1,800 is 800; the payment of 275 belongs to the month",
+  "whatdoestheshe.i1": "What does he not know from this?",
+  "whatdoestheshe.i1.why": "pay is a line for the period; wealth is owned less owed",
+  "whatdoestheshe.i2": "What can you not see?",
+  "whatdoestheshe.i2.why": "the sheet has sums and no reasons",
+  "whatdoestheshe.i3": "What is wrong?",
+  "whatdoestheshe.i3.why": "on that day nothing of it is owned or owed any more",
+  "whatdoestheshe.i4": "What was mixed up?",
+  "whatdoestheshe.i4.why": "100 is only what the month added",
+  "whatdoestheshe.i5": "What is certain?",
+  "whatdoestheshe.i5.why": "an illness, a repair or a lower value can all be behind it",
+  "whatdoestheshe.i6": "Can that be?",
+  "whatdoestheshe.i6.why": "student loans after school are a usual reason",
+  "whatdoestheshe.i7": "Which sheet helps?",
+  "whatdoestheshe.i7.why": "costs stand on the sheet for the period",
+  "whatdoestheshe.i8": "Where does she look?",
+  "whatdoestheshe.i8.why": "what is owned and owed on one day answers it",
+  "whatdoestheshe.i9": "What stands on the balance sheet?",
+  "whatdoestheshe.i9.why": "what is still owed that day",
+  "whatdoestheshe.i10": "What stands among the money that went out in May?",
+  "whatdoestheshe.i10.why": "only what was paid in the period",
+  "whatdoestheshe.i11": "What does its income statement show for the period?",
+  "whatdoestheshe.i11.why": "3,000 less 2,600 is 400",
+  "whatdoestheshe.i12": "What is the slip?",
+  "whatdoestheshe.i12.why": "it is a photo, not a film",
+  "whatdoestheshe.i13": "What does this do to her net worth that day?",
+  "whatdoestheshe.i13.why": "1,000 more is owned and 1,000 more is owed",
+  "whatdoestheshe.i14": "What happens on the balance sheet?",
+  "whatdoestheshe.i14.why": "money is less, the bicycle is there, the sum is the same",
+  "whatdoestheshe.i15": "What should stand there?",
+  "whatdoestheshe.i15.why": "the sheet speaks of one day, so it needs the value of that day",
+  "whatdoestheshe.i16": "What can you not tell?",
+  "whatdoestheshe.i16.why": "that needs a balance sheet",
+  "whatdoestheshe.i17": "What could be behind it?",
+  "whatdoestheshe.i17.why": "a value can rise without any money coming in",
+  "whatdoestheshe.i18": "What must he know for his net worth?",
+  "whatdoestheshe.i18.why": "the start plus what was left over gives the end",
+  "whatdoestheshe.i19": "Where does it show?",
+  "whatdoestheshe.i19.why": "it came in during the year, and it is there that evening",
+  "whatdoestheshe.i20": "What is right?",
+  "whatdoestheshe.i20.why": "zero left over changes nothing; it does not empty the house",
+  "whatdoestheshe.i21": "What is the question to ask?",
+  "whatdoestheshe.i21.why": "a line that hides much tells little",
+  "whatdoestheshe.i22": "What do you know of their pay?",
+  "whatdoestheshe.i22.why": "wealth on a day does not tell what comes in",
+  "whatdoestheshe.i23": "How much is it off?",
+  "whatdoestheshe.i23.why": "1,000 less 300 is 700",
+  "whatdoestheshe.i24": "What would tell more?",
+  "whatdoestheshe.i24.why": "several days show a direction"
+ }
+}

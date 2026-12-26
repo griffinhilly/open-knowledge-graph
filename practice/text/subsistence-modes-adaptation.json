@@ -1,0 +1,149 @@
+{
+ "title": "Ways of getting food",
+ "intro": "You are learning how people get their food in different ways. You see what each way makes easy or hard.",
+ "errors": {
+  "puts-them-on-a-ladder": {
+   "means": "You may be taking one way for an earlier step of another.",
+   "next": "Ask: who lives this way today, and what else do they do?"
+  },
+  "mixes-up-two-modes": {
+   "means": "You may be mixing up two ways.",
+   "next": "Ask: is it wild or kept? Does the plot move or stay?"
+  },
+  "place-decides-all": {
+   "means": "You may be thinking that the place fixes the way of living.",
+   "next": "Ask: do neighbors in the same land live otherwise?"
+  },
+  "one-way-only": {
+   "means": "You may be thinking that each people has just one way.",
+   "next": "Ask: what do they buy, plant, sell or study?"
+  },
+  "always-for-mostly": {
+   "means": "You may be making a rule without exception out of a tendency.",
+   "next": "Ask: which people does not fit?"
+  }
+ },
+ "tasks": {
+  "how-do-they-get-this-food": {
+   "title": "How do they get this food?",
+   "about": "This checks that you can tell four ways of getting food apart by what people do."
+  },
+  "easy-hard-or-ladder": {
+   "title": "Easy, hard or ladder",
+   "about": "This checks that you can tell what a way of living makes easy or hard, and correct the ladder."
+  },
+  "a-year-and-a-bad-season": {
+   "title": "A year and a bad season",
+   "materials": "pencil and paper",
+   "setup": "An invented place: {p}\nThe bad season: {b}",
+   "say": "Draw a circle for the year and cut it into twelve months. Choose two or three ways of getting food that fit the place. In each month write what people do and eat. Mark the month when food is tight. What do they store, trade or share? Now the bad season comes. Which month breaks, and who helps whom? Change one thing in the year so that they get through. Write what became easier and what became harder.",
+   "watch": [
+    {
+     "see": "If everyone eats one thing all year.",
+     "means": "One bad month could then be enough.",
+     "next": "Add a second way, or a trade."
+    },
+    {
+     "see": "If your people “invent farming” and all is well.",
+     "means": "That is the ladder again.",
+     "next": "Write what farming would cost them here."
+    },
+    {
+     "see": "If the store never gets empty.",
+     "means": "Stores rot and are eaten by mice.",
+     "next": "Work out how long it really lasts."
+    }
+   ]
+  },
+  "bring-them-into-today": {
+   "title": "Bring them into today",
+   "materials": "pencil and paper",
+   "setup": "Sentence from an old book or film (made up):\n“{s}”",
+   "say": "Underline each word that puts people into the past or below others. Say what the writer may have seen, as a plain sentence in the present. Add one thing the old sentence leaves out: trade, school, a law, a neighbor or a choice. Write a question you would ask the people themselves. Then read your new text. Could somebody from there read it aloud to their family?",
+   "watch": [
+    {
+     "see": "If your new sentence praises them as pure.",
+     "means": "That is a pedestal, and still not a person.",
+     "next": "Think of a quarrel, plan or bill they might have."
+    },
+    {
+     "see": "If you do not know what is true there.",
+     "means": "You are right: you know one sentence only.",
+     "next": "Write “perhaps”, and your question."
+    },
+    {
+     "see": "If “still” has slipped back in.",
+     "means": "It is a small word.",
+     "next": "Read the sentence without it and check that nothing is missing."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "mode": "Which way of getting food does this show? Tap one. Then tap the check mark.",
+  "mode.f": "The food grows or lives wild; people find it, and nobody has planted or raised it.",
+  "mode.h": "People live mainly from animals that they own and lead to grass and water.",
+  "mode.g": "A small plot is worked by hand for some years and then left so that the soil can rest.",
+  "mode.a": "The same field is worked year after year, with plow, water or manure.",
+  "ladder.i1": "What is wrong with this drawing? Tap one. Then tap the check mark.",
+  "ladder.i1.why": "People live in all these ways today. None is on its way to another.",
+  "ladder.i2": "What follows for this family? Tap one. Then tap the check mark.",
+  "ladder.i2.why": "Most groups mix. Buying maize does not end the life with herds.",
+  "ladder.i3": "What does this count show? Tap one. Then tap the check mark.",
+  "ladder.i3.why": "They are all Hadza. The count tells nothing about what comes next.",
+  "ladder.i4": "Which claim does this break? Tap one. Then tap the check mark.",
+  "ladder.i4.why": "A rich and steady supply let them stay in one place.",
+  "ladder.i5": "Why do people who move camp often own few heavy things? Tap one. Then tap the check mark.",
+  "ladder.i5.why": "That is a matter of load, not of skill. Light things may be made with great care.",
+  "ladder.i6": "What is sharing good for here? Tap one. Then tap the check mark.",
+  "ladder.i6.why": "Today I share with you, tomorrow you with me. That is safer than each alone.",
+  "ladder.i7": "Which half of the picture is missing? Tap one. Then tap the check mark.",
+  "ladder.i7.why": "Each way has costs. Fields fed more people, but not each person lived better.",
+  "ladder.i8": "Why do these gardeners move their plots? Tap one. Then tap the check mark.",
+  "ladder.i8.why": "Rest gives the soil back what plants need. The gardeners plan with it.",
+  "ladder.i9": "What might a planner do wrong? Tap one. Then tap the check mark.",
+  "ladder.i9.why": "The land is in use, only not this year. In this way peoples have lost land.",
+  "ladder.i10": "How many plots does a family need? Tap one. Then tap the check mark.",
+  "ladder.i10.why": "A plot comes back after 3 + 12 = 15 years, and 15 ÷ 3 = 5.",
+  "ladder.i11": "What explains the difference? Tap one. Then tap the check mark.",
+  "ladder.i11.why": "A place sets limits. It does not choose for people.",
+  "ladder.i12": "What did the critics add? Tap one. Then tap the check mark.",
+  "ladder.i12.why": "What counts as work changes the number. So ask what was counted.",
+  "ladder.i13": "Which question makes the comparison fair? Tap one. Then tap the check mark.",
+  "ladder.i13.why": "Hours in the field can be compared only if the same tasks are counted on both sides.",
+  "ladder.i14": "Which word would you strike? Tap one. Then tap the check mark.",
+  "ladder.i14.why": "“Still” hints that they ought to have moved on. “The Hadza hunt with bows” says all that is known.",
+  "ladder.i15": "What threatens this way of living? Tap one. Then tap the check mark.",
+  "ladder.i15.why": "Their way feeds them. Poisoned water and disease brought by others put it at risk.",
+  "ladder.i16": "What can be stored best? Tap one. Then tap the check mark.",
+  "ladder.i16.why": "Grain keeps for a long time. A herd is a living store, but it needs grass, and berries spoil in days.",
+  "ladder.i17": "Why may grain bring tax collectors? Tap one. Then tap the check mark.",
+  "ladder.i17.why": "Roots in the ground and wild honey are far harder to count.",
+  "ladder.i18": "What is a herd besides meat? Tap one. Then tap the check mark.",
+  "ladder.i18.why": "An animal gives milk for years, can be sold in need and can seal a tie between families.",
+  "ladder.i19": "What does this trade tell you? Tap one. Then tap the check mark.",
+  "ladder.i19.why": "Neighbors with different ways have often lived from exchange.",
+  "ladder.i20": "What is hidden in this number? Tap one. Then tap the check mark.",
+  "ladder.i20.why": "Work has moved from the field to factories, mines and trucks.",
+  "ladder.i21": "What makes this risky? Tap one. Then tap the check mark.",
+  "ladder.i21.why": "A mix of plants gives less of each, but it seldom fails all at once.",
+  "ladder.i22": "How would you put this fairly? Tap one. Then tap the check mark.",
+  "ladder.i22.why": "Say what people do, not what they lack in the eyes of others.",
+  "ladder.i23": "How much of the Stone Age does this film really show? Tap one. Then tap the check mark.",
+  "ladder.i23.why": "He lives in our own time, with neighbors, laws and trade. His people have a history as long as yours.",
+  "ladder.i24": "Which of these is a cause you can check? Tap one. Then tap the check mark.",
+  "ladder.i24.why": "Rain can be looked up. The others only pretend to explain.",
+  "ladder.i25": "What does the mix do for them? Tap one. Then tap the check mark.",
+  "ladder.i25.why": "Several legs make a stool stand. Many families in the world live like that.",
+  "ladder.i26": "Why did more people not simply mean better food? Tap one. Then tap the check mark.",
+  "ladder.i26.why": "A field can feed many with one grain, but one grain does not hold all a body needs.",
+  "ladder.i27": "Which sentence is about a tendency? Tap one. Then tap the check mark.",
+  "ladder.i27.why": "“Tend to” leaves room for exceptions. One case breaks the other two.",
+  "ladder.i28": "What would you ask before you help? Tap one. Then tap the check mark.",
+  "ladder.i28.why": "They know their land, their herds and their needs. A gift can also do harm.",
+  "ladder.i29": "What do these families show? Tap one. Then tap the check mark.",
+  "ladder.i29.why": "Who belongs is not settled by a job. People can herd in one season and drive in another.",
+  "ladder.i30": "What is the smallest true claim? Tap one. Then tap the check mark.",
+  "ladder.i30.why": "Twelve families in one valley: that is what we know. Next, ask them why."
+ }
+}

@@ -1,0 +1,261 @@
+{
+ "title": "Setting a money goal",
+ "intro": "You are learning to turn a wish into a goal with an amount and a date. Then you work out what each month takes.",
+ "errors": {
+  "goalorwhatismi-as-c": {
+   "means": "You may have filled in something that is not there.",
+   "next": "Find the dollars, then find the date."
+  },
+  "goalorwhatismi-as-a": {
+   "means": "You may have looked for something else first.",
+   "next": "Is there a number of dollars?"
+  },
+  "goalorwhatismi-as-d": {
+   "means": "You may have looked for something else first.",
+   "next": "Is there an end in time?"
+  },
+  "forgets-the-start": {
+   "means": "You may have left out what is already there.",
+   "next": "Take off first what is saved."
+  },
+  "adds-the-start": {
+   "means": "You may have added what is there to the target.",
+   "next": "What is there makes the rest smaller."
+  },
+  "shares-by-the-costs": {
+   "means": "You may have shared the goal by what goes out.",
+   "next": "Only what is left over goes to the goal."
+  },
+  "one-month-off": {
+   "means": "You may have counted one month too many or too few.",
+   "next": "The last month counts too."
+  },
+  "gives-what-is-left": {
+   "means": "You may have given what is left over each month.",
+   "next": "How much is needed, and how much is there?"
+  },
+  "small-slip": {
+   "means": "You may have slipped a little in sharing or taking away.",
+   "next": "Check by multiplying the monthly amount by the months."
+  },
+  "gives-what-is-needed": {
+   "means": "You may have given the amount needed each month.",
+   "next": "Compare it with what is left over."
+  },
+  "takes-the-start-off-twice": {
+   "means": "You may have taken off what is there twice.",
+   "next": "Take it off once only."
+  },
+  "adds-the-gap-wrongly": {
+   "means": "You may have added what is left over instead of taking it off.",
+   "next": "Take what is there each month away from what is needed."
+  },
+  "adds-the-weeks": {
+   "means": "You may have given what is missing for the whole time.",
+   "next": "Share it by the months."
+  },
+  "never-change": {
+   "means": "You may think that a goal is fixed for good.",
+   "next": "What has changed since, the date or the money?"
+  },
+  "blames-the-will": {
+   "means": "You may put it down to a weak will.",
+   "next": "Do the numbers work at all?"
+  },
+  "date-is-no-matter": {
+   "means": "You may have left the date out.",
+   "next": "By when, and how many months is that?"
+  },
+  "sum-does-not-fit": {
+   "means": "You may not have compared the goal with what is left over.",
+   "next": "What is left over each month?"
+  },
+  "amount-is-no-matter": {
+   "means": "You may have left the amount out.",
+   "next": "How much is it?"
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again. What follows from it?"
+  }
+ },
+ "tasks": {
+  "goal-or-what-is-missing": {
+   "title": "Goal, or something missing?",
+   "about": "This checks that you can see whether a goal has an amount and a date."
+  },
+  "what-does-each-month-take": {
+   "title": "What does each month take?",
+   "about": "This checks that you can work out a monthly amount, a time or a gap."
+  },
+  "does-the-plan-hold": {
+   "title": "Does the plan hold?",
+   "about": "This checks that you can tell whether a plan fits and what to change."
+  },
+  "from-wish-to-line": {
+   "title": "From a wish to a line",
+   "materials": "Paper and pencil.",
+   "setup": "An invented person:\n{p}",
+   "say": "1. Write the wish as one line: what for, how much, by when.\n2. Work out what each month takes.\n3. Compare it with what is left over.\n4. If it does not fit, write two ways to fix it: a new date, amount or budget line.\n5. Choose one and say why.\n6. Then this happens:\n{e}\n7. Write the line again.",
+   "watch": [
+    {
+     "see": "If your line has no date:",
+     "means": "Then no month can be planned.",
+     "next": "Choose one. It may be changed later."
+    },
+    {
+     "see": "If the monthly sum is larger than what is left over:",
+     "means": "That happens often on the first try.",
+     "next": "Move the date and work it out again."
+    },
+    {
+     "see": "If you cut food or medicine to make it fit:",
+     "means": "A goal must not cost what is needed.",
+     "next": "Change the date or the amount instead."
+    },
+    {
+     "see": "If after the event you wrote “failed”:",
+     "means": "A new line is not a failure.",
+     "next": "Share what is missing by the months that are left."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home.",
+   "values": {
+    "Tia wants a used guitar for 160 dollars; 25 are left over each month; 10 are in the jar": "Tia wants a used guitar for 160 dollars.\n25 are left over each month.\n10 are in the jar.",
+    "in month two her brother needs 20 for shoes, and she lends it": "In month two her brother needs 20 for shoes, and she lends it.",
+    "Rafi wants to pay back 270 dollars; 30 are left over each month; nothing is there": "Rafi wants to pay back 270 dollars.\n30 are left over each month.\nNothing is there.",
+    "from month four on only 20 are left over": "From month four on only 20 are left over.",
+    "Two friends want a tent for 240 dollars before July, six months from now; each has 15 left over a month": "Two friends want a tent for 240 dollars before July, six months from now.\nEach has 15 left over a month.",
+    "the tent is on sale for 200 in month five": "The tent is on sale for 200 in month five.",
+    "Lin wants 600 dollars for a course in ten months; 45 are left over each month; 100 are there": "Lin wants 600 dollars for a course in ten months.\n45 are left over each month.\n100 are there.",
+    "the course is moved, and starts three months earlier": "The course is moved, and starts three months earlier."
+   }
+  }
+ },
+ "lines": {
+  "goalorwhatismi": "Invented people write down goals for their money. What is this one like? Tap one. Then tap the check mark.",
+  "goalorwhatismi.c": "It says what for, how much, and by when.",
+  "goalorwhatismi.a": "Nobody can work out a sum for each month.",
+  "goalorwhatismi.d": "Nobody can tell for how many months to share it.",
+  "whatdoeseachmo.i1": "How much has to be put aside each month? Tap one. Then tap the check mark.",
+  "whatdoeseachmo.i1.why": "600 less 50 is 550.\n550 shared by 10 is 55.",
+  "whatdoeseachmo.i2": "After how many months is it reached? Tap one. Then tap the check mark.",
+  "whatdoeseachmo.i2.why": "300 less 240 is 60.\n840 shared by 60 is 14.",
+  "whatdoeseachmo.i3": "How much is missing each month? Tap one. Then tap the check mark.",
+  "whatdoeseachmo.i3.why": "550 shared by 10 is 55.\n55 less 20 is 35.",
+  "whatdoeseachmo.i4": "What does each month have to bring? Tap one. Then tap the check mark.",
+  "whatdoeseachmo.i4.why": "350 less 110 is 240.\n240 shared by 4 is 60.",
+  "whatdoeseachmo.i5": "How long does it take? Tap one. Then tap the check mark.",
+  "whatdoeseachmo.i5.why": "410 less 260 is 150.\n1,500 shared by 150 is 10.",
+  "whatdoeseachmo.i6": "By how much is that too little, each month? Tap one. Then tap the check mark.",
+  "whatdoeseachmo.i6.why": "990 shared by 11 is 90.\n90 less 70 is 20.",
+  "whatdoeseachmo.i7": "Which amount is it? Tap one. Then tap the check mark.",
+  "whatdoeseachmo.i7.why": "260 less 80 is 180.\n180 shared by 4 is 45.",
+  "whatdoeseachmo.i8": "How long until the telescope can be paid? Tap one. Then tap the check mark.",
+  "whatdoeseachmo.i8.why": "230 less 80 is 150.\n1,200 shared by 150 is 8.",
+  "whatdoeseachmo.i9": "How much more would have to be left over each month? Tap one. Then tap the check mark.",
+  "whatdoeseachmo.i9.why": "675 shared by 9 is 75.\n75 less 50 is 25.",
+  "whatdoeseachmo.i10": "How much has to be put aside each month? Tap one. Then tap the check mark.",
+  "whatdoeseachmo.i10.why": "70 less 10 is 60.\n60 shared by 4 is 15.",
+  "whatdoeseachmo.i11": "After how many months is it reached? Tap one. Then tap the check mark.",
+  "whatdoeseachmo.i11.why": "270 less 210 is 60.\n900 shared by 60 is 15.",
+  "whatdoeseachmo.i12": "How much is missing each month? Tap one. Then tap the check mark.",
+  "whatdoeseachmo.i12.why": "1,250 shared by 10 is 125.\n125 less 100 is 25.",
+  "whatdoeseachmo.i13": "What does each month have to bring? Tap one. Then tap the check mark.",
+  "whatdoeseachmo.i13.why": "340 less 40 is 300.\n300 shared by 4 is 75.",
+  "whatdoeseachmo.i14": "How long does it take? Tap one. Then tap the check mark.",
+  "whatdoeseachmo.i14.why": "220 less 100 is 120.\n1,320 shared by 120 is 11.",
+  "whatdoeseachmo.i15": "By how much is that too little, each month? Tap one. Then tap the check mark.",
+  "whatdoeseachmo.i15.why": "460 shared by 4 is 115.\n115 less 100 is 15.",
+  "whatdoeseachmo.i16": "Which amount is it? Tap one. Then tap the check mark.",
+  "whatdoeseachmo.i16.why": "455 less 70 is 385.\n385 shared by 7 is 55.",
+  "whatdoeseachmo.i17": "How long until the telescope can be paid? Tap one. Then tap the check mark.",
+  "whatdoeseachmo.i17.why": "180 less 160 is 20.\n60 shared by 20 is 3.",
+  "whatdoeseachmo.i18": "How much more would have to be left over each month? Tap one. Then tap the check mark.",
+  "whatdoeseachmo.i18.why": "450 shared by 9 is 50.\n50 less 20 is 30.",
+  "whatdoeseachmo.i19": "How much has to be put aside each month? Tap one. Then tap the check mark.",
+  "whatdoeseachmo.i19.why": "240 less 90 is 150.\n150 shared by 5 is 30.",
+  "whatdoeseachmo.i20": "After how many months is it reached? Tap one. Then tap the check mark.",
+  "whatdoeseachmo.i20.why": "210 less 90 is 120.\n1,800 shared by 120 is 15.",
+  "whatdoeseachmo.i21": "How much is missing each month? Tap one. Then tap the check mark.",
+  "whatdoeseachmo.i21.why": "630 shared by 6 is 105.\n105 less 90 is 15.",
+  "whatdoeseachmo.i22": "What does each month have to bring? Tap one. Then tap the check mark.",
+  "whatdoeseachmo.i22.why": "345 less 70 is 275.\n275 shared by 5 is 55.",
+  "whatdoeseachmo.i23": "How long does it take? Tap one. Then tap the check mark.",
+  "whatdoeseachmo.i23.why": "90 less 50 is 40.\n240 shared by 40 is 6.",
+  "whatdoeseachmo.i24": "By how much is that too little, each month? Tap one. Then tap the check mark.",
+  "whatdoeseachmo.i24.why": "495 shared by 9 is 55.\n55 less 20 is 35.",
+  "whatdoeseachmo.i25": "Which amount is it? Tap one. Then tap the check mark.",
+  "whatdoeseachmo.i25.why": "130 less 30 is 100.\n100 shared by 5 is 20.",
+  "whatdoeseachmo.i26": "How long until the telescope can be paid? Tap one. Then tap the check mark.",
+  "whatdoeseachmo.i26.why": "300 less 230 is 70.\n700 shared by 70 is 10.",
+  "whatdoeseachmo.i27": "How much more would have to be left over each month? Tap one. Then tap the check mark.",
+  "whatdoeseachmo.i27.why": "420 shared by 7 is 60.\n60 less 30 is 30.",
+  "whatdoeseachmo.i28": "How much has to be put aside each month? Tap one. Then tap the check mark.",
+  "whatdoeseachmo.i28.why": "680 less 80 is 600.\n600 shared by 8 is 75.",
+  "whatdoeseachmo.i29": "After how many months is it reached? Tap one. Then tap the check mark.",
+  "whatdoeseachmo.i29.why": "160 less 100 is 60.\n180 shared by 60 is 3.",
+  "whatdoeseachmo.i30": "How much is missing each month? Tap one. Then tap the check mark.",
+  "whatdoeseachmo.i30.why": "720 shared by 12 is 60.\n60 less 20 is 40.",
+  "whatdoeseachmo.i31": "What does each month have to bring? Tap one. Then tap the check mark.",
+  "whatdoeseachmo.i31.why": "730 less 30 is 700.\n700 shared by 10 is 70.",
+  "whatdoeseachmo.i32": "How long does it take? Tap one. Then tap the check mark.",
+  "whatdoeseachmo.i32.why": "310 less 190 is 120.\n1,440 shared by 120 is 12.",
+  "whatdoeseachmo.i33": "By how much is that too little, each month? Tap one. Then tap the check mark.",
+  "whatdoeseachmo.i33.why": "300 shared by 3 is 100.\n100 less 80 is 20.",
+  "whatdoeseachmo.i34": "Which amount is it? Tap one. Then tap the check mark.",
+  "whatdoeseachmo.i34.why": "300 less 20 is 280.\n280 shared by 4 is 70.",
+  "whatdoeseachmo.i35": "How long until the telescope can be paid? Tap one. Then tap the check mark.",
+  "whatdoeseachmo.i35.why": "250 less 110 is 140.\n840 shared by 140 is 6.",
+  "whatdoeseachmo.i36": "How much more would have to be left over each month? Tap one. Then tap the check mark.",
+  "whatdoeseachmo.i36.why": "450 shared by 6 is 75.\n75 less 40 is 35.",
+  "doestheplanhol.i1": "What can she change? Tap one. Then tap the check mark.",
+  "doestheplanhol.i1.why": "With 180 a month it takes longer, or less has to be enough.",
+  "doestheplanhol.i2": "What makes a goal of it? Tap one. Then tap the check mark.",
+  "doestheplanhol.i2.why": "Without them no month can be planned.",
+  "doestheplanhol.i3": "What is a sound step? Tap one. Then tap the check mark.",
+  "doestheplanhol.i3.why": "The rest is shared by the months that are left, or the date moves.",
+  "doestheplanhol.i4": "What is the trouble? Tap one. Then tap the check mark.",
+  "doestheplanhol.i4.why": "40 plus 50 is 90, and 70 are there.",
+  "doestheplanhol.i5": "What does he see when he does the sum? Tap one. Then tap the check mark.",
+  "doestheplanhol.i5.why": "Two or three months bring 120 to 180.",
+  "doestheplanhol.i6": "What did the goal do for her? Tap one. Then tap the check mark.",
+  "doestheplanhol.i6.why": "A changed goal is still a goal.",
+  "doestheplanhol.i7": "How could you tell in June? Tap one. Then tap the check mark.",
+  "doestheplanhol.i7.why": "Something has to be counted.",
+  "doestheplanhol.i8": "What could he try? Tap one. Then tap the check mark.",
+  "doestheplanhol.i8.why": "What is moved first is not spent by chance.",
+  "doestheplanhol.i9": "What is wrong? Tap one. Then tap the check mark.",
+  "doestheplanhol.i9.why": "A plan starts from what is left over.",
+  "doestheplanhol.i10": "What does one month take? Tap one. Then tap the check mark.",
+  "doestheplanhol.i10.why": "480 shared by 12 is 40.",
+  "doestheplanhol.i11": "What does the date of the goal decide? Tap one. Then tap the check mark.",
+  "doestheplanhol.i11.why": "Waiting can lower the amount.",
+  "doestheplanhol.i12": "What about the goal? Tap one. Then tap the check mark.",
+  "doestheplanhol.i12.why": "The reason for it is gone.",
+  "doestheplanhol.i13": "How does it stand? Tap one. Then tap the check mark.",
+  "doestheplanhol.i13.why": "Half of 1,000 is 500.\n500 less 450 is 50.",
+  "doestheplanhol.i14": "What do the two lines need? Tap one. Then tap the check mark.",
+  "doestheplanhol.i14.why": "Each lacks something else.",
+  "doestheplanhol.i15": "What must one sale bring? Tap one. Then tap the check mark.",
+  "doestheplanhol.i15.why": "360 shared by 9 is 40.",
+  "doestheplanhol.i16": "What helps to put them in order? Tap one. Then tap the check mark.",
+  "doestheplanhol.i16.why": "The bill has a date set by somebody else.",
+  "doestheplanhol.i17": "What is the risk? Tap one. Then tap the check mark.",
+  "doestheplanhol.i17.why": "A little room keeps a plan alive.",
+  "doestheplanhol.i18": "What makes it easier to keep going? Tap one. Then tap the check mark.",
+  "doestheplanhol.i18.why": "Each mark shows that something moves.",
+  "doestheplanhol.i19": "What is the honest new line? Tap one. Then tap the check mark.",
+  "doestheplanhol.i19.why": "What is left over has changed, so the plan has to change too.",
+  "doestheplanhol.i20": "What does the sum say? Tap one. Then tap the check mark.",
+  "doestheplanhol.i20.why": "Half and 60% are more than the whole.",
+  "doestheplanhol.i21": "What did she forget? Tap one. Then tap the check mark.",
+  "doestheplanhol.i21.why": "340 less 100 is 240.\n240 shared by 8 is 30.",
+  "doestheplanhol.i22": "What does the equal number hide? Tap one. Then tap the check mark.",
+  "doestheplanhol.i22.why": "What is easy depends on what is left over.",
+  "doestheplanhol.i23": "What can only Farah do? Tap one. Then tap the check mark.",
+  "doestheplanhol.i23.why": "Only she knows for how many months to share it.",
+  "doestheplanhol.i24": "What does this tell? Tap one. Then tap the check mark.",
+  "doestheplanhol.i24.why": "70 less 55 is 15."
+ }
+}

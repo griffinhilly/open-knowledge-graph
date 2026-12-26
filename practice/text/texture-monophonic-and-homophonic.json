@@ -1,0 +1,186 @@
+{
+ "title": "Musical texture",
+ "intro": "You are learning texture: how many different lines sound at once, and whether one of them leads.",
+ "errors": {
+  "counts-people-not-lines": {
+   "means": "Many players can seem to mean many lines.",
+   "next": "Ask whether they have the same notes or different ones."
+  },
+  "mixes-up-support-and-equal-lines": {
+   "means": "You may not have looked for a leader yet.",
+   "next": "Ask: if all but one part stopped, would that part still be the tune?"
+  },
+  "misses-the-varied-tune": {
+   "means": "One tune played in different ways can sound like different lines.",
+   "next": "Write both parts one above the other. Do they meet on the main notes?"
+  },
+  "misses-one-section": {
+   "means": "You may have read too fast.",
+   "next": "Go line by line and mark each with m for one line or h for supported melody."
+  },
+  "counts-the-other-texture": {
+   "means": "The two words look alike, so you may have swapped them.",
+   "next": "Mono means one, so monophonic is one line."
+  },
+  "counts-everything": {
+   "means": "You may have added up the whole piece.",
+   "next": "Cross out the parts that do not fit the question."
+  },
+  "judges-by-something-else": {
+   "means": "Loudness, speed, sound color and taste are easy to notice, so they can seem to decide.",
+   "next": "Leave out every word about them and read again."
+  },
+  "doubts-a-sound-reason": {
+   "means": "You may expect a harder argument.",
+   "next": "Check whether it says how many lines there are and who leads."
+  }
+ },
+ "lines": {
+  "tex": "Which texture is it? Tap one. Then tap the check mark.",
+  "tex.m": "There is only one line of notes, however many people share it.",
+  "tex.h": "One part leads and the others support it.",
+  "tex.v": "All play the same tune at the same time, each in their own way.",
+  "tex.p": "Each line could stand alone, and none is only support.",
+  "tex.w1": "Two hundred people on one tune are still one line.",
+  "tex.w2": "An octave apart counts as the same line.",
+  "tex.w3": "Eight notes lower is an octave: the same line, doubled.",
+  "tex.w4": "Most troubadour songs were one line of melody.",
+  "tex.w5": "The band has stopped, so one line is left.",
+  "tex.w6": "Without the chords, nothing supports the tune.",
+  "tex.w7": "Eighty players, but nobody has other notes.",
+  "tex.w8": "One person makes two layers, the tune and the chords.",
+  "tex.w9": "Broken chords are still support.",
+  "tex.w10": "The rhythm is shared and one part leads, as often in a hymn in four parts.",
+  "tex.w11": "The crowd is one line, and the ukulele adds the support.",
+  "tex.w12": "Oud and violin share the tune and differ in the detail, as often in Arabic music.",
+  "tex.w13": "The versions run at different densities and meet on the main notes.",
+  "tex.w14": "The flute has no tune of its own: it varies the singer’s.",
+  "tex.w15": "This is how Gaelic psalms are sung in the Outer Hebrides.",
+  "tex.w16": "After the entries, no voice only accompanies.",
+  "tex.w17": "Not every Georgian song is like this; this passage is.",
+  "tex.w18": "The source calls it polyphonic singing: several lines, each with its own path.",
+  "tex.w19": "In a fugue the voices are partners.",
+  "bars.i1": "How many bars are one-line (monophonic)? Tap one. Then tap the check mark.",
+  "bars.i1.why": "The bars that fit add up: 16 + 8 = 24.",
+  "bars.i2": "How many bars are melody-with-support (homophonic)? Tap one. Then tap the check mark.",
+  "bars.i2.why": "Only one part of the plan fits, and it has 6 bars.",
+  "bars.i3": "How many bars are one-line (monophonic)? Tap one. Then tap the check mark.",
+  "bars.i3.why": "The bars that fit add up: 4 + 10 = 14.",
+  "bars.i4": "How many bars are melody-with-support (homophonic)? Tap one. Then tap the check mark.",
+  "bars.i4.why": "The bars that fit add up: 12 + 16 = 28.",
+  "bars.i5": "How many bars are one-line (monophonic)? Tap one. Then tap the check mark.",
+  "bars.i5.why": "The bars that fit add up: 4 + 10 + 16 = 30.",
+  "bars.i6": "How many bars are melody-with-support (homophonic)? Tap one. Then tap the check mark.",
+  "bars.i6.why": "Only one part of the plan fits, and it has 6 bars.",
+  "bars.i7": "How many bars are one-line (monophonic)? Tap one. Then tap the check mark.",
+  "bars.i7.why": "The bars that fit add up: 16 + 16 = 32.",
+  "bars.i8": "How many bars are melody-with-support (homophonic)? Tap one. Then tap the check mark.",
+  "bars.i8.why": "The bars that fit add up: 6 + 6 = 12.",
+  "bars.i9": "How many bars are one-line (monophonic)? Tap one. Then tap the check mark.",
+  "bars.i9.why": "Only one part of the plan fits, and it has 16 bars.",
+  "bars.i10": "How many bars are melody-with-support (homophonic)? Tap one. Then tap the check mark.",
+  "bars.i10.why": "Only one part of the plan fits, and it has 10 bars.",
+  "bars.i11": "How many bars are one-line (monophonic)? Tap one. Then tap the check mark.",
+  "bars.i11.why": "Only one part of the plan fits, and it has 8 bars.",
+  "bars.i12": "How many bars are melody-with-support (homophonic)? Tap one. Then tap the check mark.",
+  "bars.i12.why": "The bars that fit add up: 12 + 10 = 22.",
+  "bars.i13": "How many bars are one-line (monophonic)? Tap one. Then tap the check mark.",
+  "bars.i13.why": "The bars that fit add up: 6 + 12 = 18.",
+  "bars.i14": "How many bars are melody-with-support (homophonic)? Tap one. Then tap the check mark.",
+  "bars.i14.why": "Only one part of the plan fits, and it has 4 bars.",
+  "bars.i15": "How many bars are one-line (monophonic)? Tap one. Then tap the check mark.",
+  "bars.i15.why": "Only one part of the plan fits, and it has 4 bars.",
+  "bars.i16": "How many bars are melody-with-support (homophonic)? Tap one. Then tap the check mark.",
+  "bars.i16.why": "Only one part of the plan fits, and it has 12 bars.",
+  "bars.i17": "How many bars are one-line (monophonic)? Tap one. Then tap the check mark.",
+  "bars.i17.why": "Only one part of the plan fits, and it has 8 bars.",
+  "bars.i18": "How many bars are melody-with-support (homophonic)? Tap one. Then tap the check mark.",
+  "bars.i18.why": "The bars that fit add up: 4 + 8 = 12.",
+  "bars.i19": "How many bars are one-line (monophonic)? Tap one. Then tap the check mark.",
+  "bars.i19.why": "The bars that fit add up: 4 + 8 = 12.",
+  "bars.i20": "How many bars are melody-with-support (homophonic)? Tap one. Then tap the check mark.",
+  "bars.i20.why": "The bars that fit add up: 12 + 10 = 22.",
+  "bars.i21": "How many bars are one-line (monophonic)? Tap one. Then tap the check mark.",
+  "bars.i21.why": "The bars that fit add up: 8 + 12 = 20.",
+  "bars.i22": "How many bars are melody-with-support (homophonic)? Tap one. Then tap the check mark.",
+  "bars.i22.why": "Only one part of the plan fits, and it has 10 bars.",
+  "bars.i23": "How many bars are one-line (monophonic)? Tap one. Then tap the check mark.",
+  "bars.i23.why": "Only one part of the plan fits, and it has 16 bars.",
+  "bars.i24": "How many bars are melody-with-support (homophonic)? Tap one. Then tap the check mark.",
+  "bars.i24.why": "Only one part of the plan fits, and it has 4 bars.",
+  "bars.i25": "How many bars are one-line (monophonic)? Tap one. Then tap the check mark.",
+  "bars.i25.why": "Only one part of the plan fits, and it has 4 bars.",
+  "bars.i26": "How many bars are melody-with-support (homophonic)? Tap one. Then tap the check mark.",
+  "bars.i26.why": "Only one part of the plan fits, and it has 16 bars.",
+  "bars.i27": "How many bars are one-line (monophonic)? Tap one. Then tap the check mark.",
+  "bars.i27.why": "Only one part of the plan fits, and it has 16 bars.",
+  "bars.i28": "How many bars are melody-with-support (homophonic)? Tap one. Then tap the check mark.",
+  "bars.i28.why": "The bars that fit add up: 8 + 16 + 12 = 36.",
+  "bars.i29": "How many bars are one-line (monophonic)? Tap one. Then tap the check mark.",
+  "bars.i29.why": "The bars that fit add up: 8 + 8 = 16.",
+  "bars.i30": "How many bars are melody-with-support (homophonic)? Tap one. Then tap the check mark.",
+  "bars.i30.why": "Only one part of the plan fits, and it has 8 bars.",
+  "bars.i31": "How many bars are one-line (monophonic)? Tap one. Then tap the check mark.",
+  "bars.i31.why": "Only one part of the plan fits, and it has 16 bars.",
+  "bars.i32": "How many bars are melody-with-support (homophonic)? Tap one. Then tap the check mark.",
+  "bars.i32.why": "The bars that fit add up: 4 + 6 = 10.",
+  "why": "Somebody calls music monophonic or homophonic and gives a reason. What is the matter with it, if anything? Tap one. Then tap the check mark.",
+  "why.r": "It asks how many lines there are and who leads.",
+  "why.p": "The number of people does not decide, but the number of different lines does.",
+  "why.o": "Texture is only about the lines, not about loudness, speed, color, age or taste.",
+  "why.w1": "Doubling at the octave adds no new line.",
+  "why.w2": "This is a good test for homophony.",
+  "why.w3": "Two hands, one line.",
+  "why.w4": "One pianist can play a tune and its support.",
+  "why.w5": "In unison means the same notes.",
+  "why.w6": "An orchestra in unison has one line.",
+  "why.w7": "Here “mono” means one line.",
+  "why.w8": "Old music comes in every texture.",
+  "why.w9": "Speed says nothing about support.",
+  "why.w10": "Textures are not tied to continents, so listen to the passage.",
+  "why.w11": "No texture is better than another."
+ },
+ "tasks": {
+  "name-the-texture": {
+   "title": "Name the texture",
+   "about": "This checks that you can name the texture of a described passage."
+  },
+  "count-the-bars": {
+   "title": "Count the bars",
+   "about": "This checks that you can read a plan and count the bars with one texture."
+  },
+  "is-that-a-reason": {
+   "title": "Is that a reason?",
+   "about": "This checks that you can tell a sound reason from one that counts people or judges by something else."
+  },
+  "one-tune-three-textures": {
+   "title": "One tune, three textures",
+   "materials": "paper, pencil; your voice, any instrument or a free keyboard app; or only paper",
+   "setup": "The first notes of {n}:\n{t}",
+   "say": "One line: write the letters in a row. Several players all take this row.\nSupport: under it, write the chord letters: {c}. C is C E G, F is F A C, G is G B D.\nVaried: copy the row twice. Add small extra notes in the second.\nPerform what you can: hum over a keyboard, record a part, or ask a partner.\nWithout sound, lay the sheets side by side.\nFor each, write how many lines there are and who leads.",
+   "watch": [
+    {
+     "see": "If your second row has notes that fit no main note:",
+     "means": "It may have become a second tune.",
+     "next": "Let both rows meet on the first and last note at least."
+    },
+    {
+     "see": "If you call the chord version polyphonic:",
+     "means": "The chords only support and would make no tune alone.",
+     "next": "Cover the tune and read the chords as a melody."
+    },
+    {
+     "see": "If you work alone and cannot play two parts:",
+     "means": "That is no obstacle.",
+     "next": "Record one, or show both on paper in two colors."
+    },
+    {
+     "see": "If you like one version best:",
+     "means": "That is taste, and all three are used all over the world.",
+     "next": "Say which lines make the difference for you."
+    }
+   ],
+   "safety": "Keep the volume so low that you can talk over it; headphones low, or none; sing, do not shout. Nothing loud close to an ear."
+  }
+ }
+}

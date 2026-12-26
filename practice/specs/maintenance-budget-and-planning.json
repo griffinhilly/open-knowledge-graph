@@ -1,0 +1,929 @@
+{
+ "topic": "maintenance-budget-and-planning",
+ "learner": "self",
+ "understand": {
+  "pots": "home money goes into pots: upkeep each year, a reserve for big parts, a pot for surprises; wishes are not upkeep",
+  "reserve": "a reserve per month is the price divided by the months that are left",
+  "range": "life spans and prices are ranges; a rule of thumb such as one percent is a first guess, not a law",
+  "first": "when money is short: danger first, then water, then what gets dearer by waiting, wishes last",
+  "rent": "renters do not pay for a new roof; their part is to report, and a small pot of their own helps too",
+  "who": "you calculate with invented or allowed numbers; what a family earns and owes is private"
+ },
+ "can": {
+  "pot": {
+   "claim": "recognize",
+   "does": "puts a cost into the right pot"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "finds what a plan has left out"
+  },
+  "rise": {
+   "claim": "produce",
+   "does": "adds a price rise to a cost"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "makes a reserve plan from ages and prices"
+  }
+ },
+ "errors": {
+  "waits-too-long": {
+   "looks": "puts off something that gets worse by itself",
+   "suggests": "may look at today and not at next month",
+   "next": "ask: what does water, weight or weather do to this in a year?"
+  },
+  "reads-past-the-case": {
+   "looks": "overlooks a word or a number in the case",
+   "suggests": "may have read fast",
+   "next": "read the case again and put a finger on each number, time and place"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer that does not fit the case",
+   "suggests": "may not have met this fact yet",
+   "next": "read the reason, then find the word in the case that points to it"
+  },
+  "old-rule": {
+   "looks": "uses a rule that many people repeat",
+   "suggests": "may have heard it often and never tested it",
+   "next": "ask: what would have to be true for this rule to work here?"
+  },
+  "sure-too-soon": {
+   "looks": "calls something proved that is only possible",
+   "suggests": "may take one sign for the whole story",
+   "next": "name one other cause that would leave the same sign"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "acts-too-early": {
+   "looks": "starts before one important thing is known",
+   "suggests": "may want to see progress",
+   "next": "ask: which single fact could change the plan? get that first"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that belongs to a grown-up or a licensed professional",
+   "suggests": "may want to help or to save money, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained for it?"
+  },
+  "pot-as-y": {
+   "looks": "chooses this group by mistake",
+   "suggests": "It sounds like normal care of a home. But it does not come back each year.",
+   "next": "Ask whether you would pay for it again next year."
+  },
+  "pot-as-r": {
+   "looks": "chooses this group by mistake",
+   "suggests": "It costs money, so saving up for it seems right. But the reserve is for big parts that wear out slowly.",
+   "next": "Ask whether a big part gets old here, year by year."
+  },
+  "pot-as-s": {
+   "looks": "chooses this group by mistake",
+   "suggests": "A bill can always feel like bad luck. But this one is known before, or nobody has to pay it.",
+   "next": "Ask whether somebody could have planned this."
+  },
+  "pot-as-w": {
+   "looks": "chooses this group by mistake",
+   "suggests": "It may seem that nobody has to pay for this. But the home needs it.",
+   "next": "Ask what happens to the home if nobody pays."
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-pot",
+   "can": "pot",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "pot",
+    "groups": {
+     "y": "upkeep, comes every year",
+     "r": "reserve for big parts",
+     "s": "surprise pot",
+     "w": "a wish, not upkeep"
+    },
+    "items": [
+     {
+      "t": "The heating firm checks the furnace each October.",
+      "g": "y",
+      "e": {
+       "r": "pot-as-r",
+       "s": "pot-as-s",
+       "w": "pot-as-w"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A pack of furnace filters for twelve months.",
+      "g": "y",
+      "e": {
+       "r": "pot-as-r",
+       "s": "pot-as-s",
+       "w": "pot-as-w"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A crew takes the leaves out of the gutters in fall.",
+      "g": "y",
+      "e": {
+       "r": "pot-as-r",
+       "s": "pot-as-s",
+       "w": "pot-as-w"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The chimney is looked at and swept before winter.",
+      "g": "y",
+      "e": {
+       "r": "pot-as-r",
+       "s": "pot-as-s",
+       "w": "pot-as-w"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "New batteries for the smoke alarms that need them.",
+      "g": "y",
+      "e": {
+       "r": "pot-as-r",
+       "s": "pot-as-s",
+       "w": "pot-as-w"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The septic firm's yearly look at the tank.",
+      "g": "y",
+      "e": {
+       "r": "pot-as-r",
+       "s": "pot-as-s",
+       "w": "pot-as-w"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A tube of sealant for joints that open in the cold months.",
+      "g": "y",
+      "e": {
+       "r": "pot-as-r",
+       "s": "pot-as-s",
+       "w": "pot-as-w"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The plumber's yearly look at the water heater.",
+      "g": "y",
+      "e": {
+       "r": "pot-as-r",
+       "s": "pot-as-s",
+       "w": "pot-as-w"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The shingles are from 2009, and their kind often lasts about 20 winters.",
+      "g": "r",
+      "e": {
+       "y": "pot-as-y",
+       "s": "waits-too-long",
+       "w": "pot-as-w"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The water heater is in its ninth year.",
+      "g": "r",
+      "e": {
+       "y": "pot-as-y",
+       "s": "waits-too-long",
+       "w": "pot-as-w"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The furnace may last until 2032.",
+      "g": "r",
+      "e": {
+       "y": "pot-as-y",
+       "s": "waits-too-long",
+       "w": "pot-as-w"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The outside paint will be due in about four years.",
+      "g": "r",
+      "e": {
+       "y": "pot-as-y",
+       "s": "waits-too-long",
+       "w": "pot-as-w"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The house has gutters from 1995, and the seams give way.",
+      "g": "r",
+      "e": {
+       "y": "pot-as-y",
+       "s": "waits-too-long",
+       "w": "pot-as-w"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The deck boards will have to be changed one day, around 2032.",
+      "g": "r",
+      "e": {
+       "y": "pot-as-y",
+       "s": "waits-too-long",
+       "w": "pot-as-w"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The dishwasher is eight, and nine is an average age.",
+      "g": "r",
+      "e": {
+       "y": "pot-as-y",
+       "s": "waits-too-long",
+       "w": "pot-as-w"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The driveway will need a new layer in ten years or so.",
+      "g": "r",
+      "e": {
+       "y": "pot-as-y",
+       "s": "waits-too-long",
+       "w": "pot-as-w"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A hailstone breaks the skylight in June.",
+      "g": "s",
+      "e": {
+       "y": "pot-as-y",
+       "r": "pot-as-r",
+       "w": "pot-as-w"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A pipe bursts on New Year's Eve.",
+      "g": "s",
+      "e": {
+       "y": "pot-as-y",
+       "r": "pot-as-r",
+       "w": "pot-as-w"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The key breaks off in the front door at midnight.",
+      "g": "s",
+      "e": {
+       "y": "pot-as-y",
+       "r": "pot-as-r",
+       "w": "pot-as-w"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A squirrel has bitten through the cable of the garden lamp.",
+      "g": "s",
+      "e": {
+       "y": "pot-as-y",
+       "r": "pot-as-r",
+       "w": "pot-as-w"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A branch crashes on the fence in a storm.",
+      "g": "s",
+      "e": {
+       "y": "pot-as-y",
+       "r": "pot-as-r",
+       "w": "pot-as-w"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The fridge, only two years old, dies on a Sunday.",
+      "g": "s",
+      "e": {
+       "y": "pot-as-y",
+       "r": "pot-as-r",
+       "w": "pot-as-w"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A ball flies through the kitchen window.",
+      "g": "s",
+      "e": {
+       "y": "pot-as-y",
+       "r": "pot-as-r",
+       "w": "pot-as-w"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The basement floods after a rain like none before.",
+      "g": "s",
+      "e": {
+       "y": "pot-as-y",
+       "r": "pot-as-r",
+       "w": "pot-as-w"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The kitchen is fine, but blue cabinets would be lovely.",
+      "g": "w",
+      "e": {
+       "y": "pot-as-y",
+       "r": "pot-as-r",
+       "s": "pot-as-s"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A second bathroom, so that nobody waits in the morning.",
+      "g": "w",
+      "e": {
+       "y": "pot-as-y",
+       "r": "pot-as-r",
+       "s": "pot-as-s"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A smart doorbell in place of the one that rings.",
+      "g": "w",
+      "e": {
+       "y": "pot-as-y",
+       "r": "pot-as-r",
+       "s": "pot-as-s"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A hot tub on the patio.",
+      "g": "w",
+      "e": {
+       "y": "pot-as-y",
+       "r": "pot-as-r",
+       "s": "pot-as-s"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The floor is good. Dark wood is in fashion.",
+      "g": "w",
+      "e": {
+       "y": "pot-as-y",
+       "r": "pot-as-r",
+       "s": "pot-as-s"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A bigger window, for the view.",
+      "g": "w",
+      "e": {
+       "y": "pot-as-y",
+       "r": "pot-as-r",
+       "s": "pot-as-s"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Lights that change color with the music.",
+      "g": "w",
+      "e": {
+       "y": "pot-as-y",
+       "r": "pot-as-r",
+       "s": "pot-as-s"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "A pond with fish by the gate.",
+      "g": "w",
+      "e": {
+       "y": "pot-as-y",
+       "r": "pot-as-r",
+       "s": "pot-as-s"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "is-the-plan-sound",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "bud",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A water heater will cost 1,800 dollars. About 3 years are left.",
+      "a": "50 dollars",
+      "no": {
+       "600 dollars": "reads-past-the-case",
+       "18 dollars": "wrong-number"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The same heater, but only 1 year is left.",
+      "a": "150 dollars",
+      "no": {
+       "50 dollars, just as in the first plan": "reads-past-the-case",
+       "1,800 dollars": "wrong-number"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A roof: 12,000 dollars, 10 years left, 3,000 already saved.",
+      "a": "75 dollars",
+      "no": {
+       "100 dollars": "reads-past-the-case",
+       "125 dollars": "wrong-number"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“One percent of the price of the house each year.” The house costs 300,000.",
+      "a": "3,000 dollars a year",
+      "no": {
+       "300 dollars a year": "wrong-number",
+       "30,000 dollars a year": "wrong-number"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Two houses at the same price: one from 2020, one from 1920.",
+      "a": "Age and condition",
+      "no": {
+       "Nothing, for price is what counts in money matters": "goes-by-price",
+       "The color and style": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Two equal houses. One stands in a costly city, one in a village.",
+      "a": "Much of the price is the land",
+      "no": {
+       "Villages need no repairs": "old-rule",
+       "City homes are always newer": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Plan: upkeep 900, reserve 1,500, surprises 600 dollars a year.",
+      "a": "250 dollars",
+      "no": {
+       "3,000 dollars": "reads-past-the-case",
+       "125 dollars": "wrong-number"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Last year nothing broke. The family takes the surprise pot for a trip.",
+      "a": "Money for the next surprise",
+      "no": {
+       "A new list of jobs": "does-not-know-it-yet",
+       "Nothing at all": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Money is enough for one thing. Dripping roof, squeaky door, faded fence.",
+      "a": "The roof",
+      "no": {
+       "The door, as you hear it each day": "goes-by-the-look",
+       "The fence, since all the neighbors can see it": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Money is short, and the carbon monoxide alarm is 12 years old. So is the TV.",
+      "a": "The alarm",
+      "no": {
+       "The TV, because all the family uses it": "goes-by-the-look",
+       "Neither before both can be paid": "waits-too-long"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A cheap offer without the word “removal”. A dearer offer with it.",
+      "a": "Ask what removal costs in the cheap one",
+      "no": {
+       "Take the cheap one, as its number is smaller": "goes-by-price",
+       "Take the dear one, for dear means good": "goes-by-price"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A list says: a furnace lasts 15 to 25 years. Yours is 14.",
+      "a": "Start saving, and have it checked each year",
+      "no": {
+       "Wait until it is 25": "waits-too-long",
+       "Throw it out next year": "acts-too-early"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Costs have gone up 5 percent since the offer for 2,000 dollars.",
+      "a": "2,100 dollars",
+      "no": {
+       "2,005 dollars": "wrong-number",
+       "2,500 dollars": "wrong-number"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A family can put aside 20 dollars a month and no more.",
+      "a": "Yes, with danger and water at the top of the list",
+      "no": {
+       "No, it is far too little": "old-rule",
+       "No, plans are for the rich": "old-rule"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A repair is needed at once, and the pot is empty.",
+      "a": "Ask about help: city programs, payment in parts",
+      "no": {
+       "A loan with “no questions asked”": "acts-too-early",
+       "Do the dangerous part alone": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A renter's list says: “New furnace, 4,000.”",
+      "a": "The owner pays for that",
+      "no": {
+       "The price: a furnace for renters is cheaper": "does-not-know-it-yet",
+       "Nothing at all, since everyone needs heat in the winter": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A renter wants a small pot too.",
+      "a": "Light bulbs, a draft roll, a new filter if the lease says so",
+      "no": {
+       "The roof over the whole building": "does-too-much",
+       "New pipes": "does-too-much"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“We save by skipping the yearly check for 120 dollars.”",
+      "a": "A dangerous fault that is found late",
+      "no": {
+       "Nothing, for it runs": "sure-too-soon",
+       "A little comfort on cold days": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The reserve for the roof lies in the same account as food money.",
+      "a": "It is eaten up before the roof needs it",
+      "no": {
+       "The bank mixes up both": "does-not-know-it-yet",
+       "It grows faster there": "old-rule"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Three big parts end in the same year: roof, furnace, heater.",
+      "a": "Start with one a little earlier, spread the rest",
+      "no": {
+       "Hope that two of them will be merciful and wait": "waits-too-long",
+       "Save for the cheapest one only": "goes-by-price"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A bill was 340 dollars, the plan said 200.",
+      "a": "The real number",
+      "no": {
+       "200 again, because a plan has to be kept": "reads-past-the-case",
+       "0, for it has been paid now": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A wish and a need: a new patio for 2,500, a mended gutter for 250. The foundation gets wet.",
+      "a": "Perhaps far more than 250",
+      "no": {
+       "Exactly 250 dollars, whenever it is done": "sure-too-soon",
+       "2,250 dollars, the difference": "wrong-number"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“An old house eats money, a new one does not.”",
+      "a": "A reserve from the first year",
+      "no": {
+       "Only the yearly furnace check": "old-rule",
+       "Nothing until the first storm": "old-rule"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Paint for 60 dollars now, or new boards for 900 in four years.",
+      "a": "Time for the boards",
+      "no": {
+       "A nicer color only": "goes-by-the-look",
+       "840 dollars, saved for good": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A man at the door: “Today only: new roof, half price, cash.”",
+      "a": "Not today; three offers first",
+      "no": {
+       "Yes, since half is a saving that never comes back": "goes-by-price",
+       "Yes, but only half in cash": "acts-too-early"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A plan lists parts and prices, but no ages.",
+      "a": "The amount for each month",
+      "no": {
+       "Which part is the dearest one on the list": "reads-past-the-case",
+       "The sum of all prices": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The roof was done in 2010, and the list says 20 years.",
+      "a": "4",
+      "no": {
+       "16": "wrong-number",
+       "20": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You are asked to help with the family's plan.",
+      "a": "Collect ages from labels and make the table",
+      "no": {
+       "Decide which bill is not going to be paid": "does-too-much",
+       "Tell friends what the house costs": "does-too-much"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A friend says: “My parents have no house pot. We are bad planners.”",
+      "a": "“Many have none. You could start with one small line.”",
+      "no": {
+       "“Yes, everyone else has one percent saved.”": "old-rule",
+       "“Then your house will fall down.”": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The pot for surprises holds 600 dollars. A burst pipe costs 450.",
+      "a": "Fill it up again bit by bit",
+      "no": {
+       "Close it, as the surprise has happened": "sure-too-soon",
+       "Put the last 150 into the patio, so that it looks nice": "goes-by-the-look"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "prices-go-up",
+   "can": "rise",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "percent",
+   "items": 8,
+   "params": {
+    "forms": [
+     "up"
+    ]
+   },
+   "note": "read as: a price today and the rise in percent; what will it cost? All prices are invented"
+  },
+  {
+   "id": "reserve-plan",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "home": "a small house",
+      "parts": "water heater, 6 years old, often lasts 10, 1,920 dollars; roof, 15 years old, often lasts 20, 9,000 dollars",
+      "key": "heater 480 a year, 40 a month; roof 1,800 a year, 150 a month; together 190",
+      "money": "100 dollars"
+     },
+     {
+      "home": "a mobile home",
+      "parts": "furnace, 12 years old, often lasts 15, 3,600 dollars; skirting panels, 8 years old, often last 13, 900 dollars",
+      "key": "furnace 1,200 a year, 100 a month; panels 180 a year, 15 a month; together 115",
+      "money": "60 dollars"
+     },
+     {
+      "home": "a row house",
+      "parts": "gutters, 20 years old, often last 30, 2,400 dollars; dishwasher, 7 years old, often lasts 9, 720 dollars",
+      "key": "gutters 240 a year, 20 a month; dishwasher 360 a year, 30 a month; together 50",
+      "money": "30 dollars"
+     },
+     {
+      "home": "a rented apartment, only the things that the renters own",
+      "parts": "washing machine, 9 years old, often lasts 11, 600 dollars; window air conditioner, 6 years old, often lasts 10, 384 dollars",
+      "key": "washer 300 a year, 25 a month; air conditioner 96 a year, 8 a month; together 33. Roof and heating are not on this list",
+      "money": "20 dollars"
+     }
+    ]
+   },
+   "materials": "paper, a ruler, a calculator",
+   "setup": "invented numbers, not those of a family | the home: {home}",
+   "ask": "make a table: part, age, how long it often lasts, years left, price | fill it in: {parts} | price divided by years left, divided by 12: that is each month | add up all months | compare: {key} | now only {money} a month can be saved: what do you do first, what later, and what do you ask for? | write two sentences to defend your order",
+   "watch": [
+    {
+     "see": "If you divided by the life span",
+     "means": "The years that have passed are gone.",
+     "next": "Take life span minus age first."
+    },
+    {
+     "see": "If all is paid equally when money is short",
+     "means": "Fair to the parts, but not to the people.",
+     "next": "Ask: which one puts someone in danger or lets water in?"
+    },
+    {
+     "see": "If your answer is “buy it all now”",
+     "means": "The money is not there.",
+     "next": "Write an order and one question about help or payment in parts."
+    },
+    {
+     "see": "If you wrote a number of your own family",
+     "means": "That is private.",
+     "next": "Cross it out and take an invented one."
+    }
+   ],
+   "safety": "numbers on paper, no real accounts | ages of parts only from labels that can be read from the floor, with a grown-up beside a furnace or water heater | Carbon monoxide alarm: Everyone goes out to fresh air at once, also when nobody feels ill. Then call 911 from outside. Go back only when the responders say so."
+  }
+ ],
+ "lines": {
+  "pot": "Which pot pays for this?",
+  "pot.y": "small, known, and back again next year",
+  "pot.r": "it wears out after many years, and the time can be guessed",
+  "pot.s": "nobody could put a date on it",
+  "pot.w": "the old one still does its job",
+  "pot.w1": "it returns each fall",
+  "pot.w2": "used up and bought again",
+  "pot.w3": "the leaves come back",
+  "pot.w4": "a yearly date",
+  "pot.w5": "small and regular",
+  "pot.w6": "a date that comes again",
+  "pot.w7": "a few dollars every year",
+  "pot.w8": "known price, known month",
+  "pot.w9": "a new roof is in sight",
+  "pot.w10": "the lists say 6 to 12",
+  "pot.w11": "time to save month by month",
+  "pot.w12": "a big job with a rough date",
+  "pot.w13": "they are near the end of their range",
+  "pot.w14": "large and foreseeable",
+  "pot.w15": "soon, and not a surprise",
+  "pot.w16": "slow wear with a rough date",
+  "pot.w17": "no one knows the day of a hailstorm",
+  "pot.w18": "sudden",
+  "pot.w19": "a locksmith has to come",
+  "pot.w20": "who plans for that?",
+  "pot.w21": "the wind keeps no calendar",
+  "pot.w22": "far too early for its age",
+  "pot.w23": "an accident",
+  "pot.w24": "rare and costly",
+  "pot.w25": "taste",
+  "pot.w26": "more comfort, nothing broken",
+  "pot.w27": "the old one works",
+  "pot.w28": "something new to look after",
+  "pot.w29": "fashion",
+  "pot.w30": "the old one shuts and is tight",
+  "pot.w31": "fun, and no repair",
+  "pot.w32": "it even brings new upkeep",
+  "bud.i1": "How much is saved each month?",
+  "bud.i1.why": "1,800 ÷ 36 months (invented price)",
+  "bud.i2": "How much each month now?",
+  "bud.i2.why": "1,800 ÷ 12: who starts late pays more each month",
+  "bud.i3": "How much each month?",
+  "bud.i3.why": "9,000 are missing, over 120 months",
+  "bud.i4": "What does the rule give?",
+  "bud.i4.why": "one hundredth of 300,000",
+  "bud.i5": "What does the one percent rule overlook?",
+  "bud.i5.why": "the old one will probably need more; the rule is a first guess",
+  "bud.i6": "Why may the rule go wrong here?",
+  "bud.i6.why": "a roof costs about the same work, however dear the ground is",
+  "bud.i7": "How much is that each month?",
+  "bud.i7.why": "3,000 ÷ 12",
+  "bud.i8": "What does the plan lack from now on?",
+  "bud.i8.why": "a quiet year fills the pot; it does not end the risk",
+  "bud.i9": "What comes first?",
+  "bud.i9.why": "water makes the bill grow; the other two can wait",
+  "bud.i10": "What is bought first?",
+  "bud.i10.why": "the alarm protects lives; many last 5 to 10 years, see the label",
+  "bud.i11": "What would you do before comparing?",
+  "bud.i11.why": "only like and like can be compared",
+  "bud.i12": "Which plan is sound?",
+  "bud.i12.why": "a range warns early; the yearly check tells more",
+  "bud.i13": "What may it cost now?",
+  "bud.i13.why": "5 percent of 2,000 is 100",
+  "bud.i14": "Is a plan worth it?",
+  "bud.i14.why": "240 dollars a year pay for alarms, a hose, sealant, a small repair",
+  "bud.i15": "Which way out is often fair?",
+  "bud.i15.why": "many places help with roof, heat and safety; terms are read before signing",
+  "bud.i16": "What is wrong with the line?",
+  "bud.i16.why": "the renter writes to the landlord; heating is mostly the owner's duty",
+  "bud.i17": "What may it be for?",
+  "bud.i17.why": "the lease tells who pays for what",
+  "bud.i18": "What is risked for that?",
+  "bud.i18.why": "burner and exhaust can become dangerous unseen",
+  "bud.i19": "What can happen?",
+  "bud.i19.why": "a separate pot, or at least a separate line, protects it",
+  "bud.i20": "What can a planner do?",
+  "bud.i20.why": "spreading keeps the yearly sum bearable",
+  "bud.i21": "What goes into next year's plan?",
+  "bud.i21.why": "notes of real bills make the next plan better",
+  "bud.i22": "What does waiting with the gutter cost?",
+  "bud.i22.why": "water beside the wall goes on working; nobody knows the exact sum",
+  "bud.i23": "What does a new house need all the same?",
+  "bud.i23.why": "heater and dishwasher may be due after about ten years",
+  "bud.i24": "What does the paint buy?",
+  "bud.i24.why": "upkeep makes parts last longer; the numbers are invented",
+  "bud.i25": "What does the budget say?",
+  "bud.i25.why": "pressure and cash are warning signs, says the FTC",
+  "bud.i26": "What can nobody work out?",
+  "bud.i26.why": "the years that are left come from age and life span",
+  "bud.i27": "About how many years are left in 2026?",
+  "bud.i27.why": "2010 + 20 = 2030; and that is a rough guess",
+  "bud.i28": "What can you do well?",
+  "bud.i28.why": "labels that can be read from the floor; numbers about money stay in the family",
+  "bud.i29": "What is a kind and true answer?",
+  "bud.i29.why": "wages and rents differ, and shame repairs nothing",
+  "bud.i30": "What is the next step after paying?",
+  "bud.i30.why": "150 are left, and the next surprise has no date"
+ },
+ "jobs": "counterexample: is-the-plan-sound (one percent, dear means good); find the error: is-the-plan-sound; new place: reserve-plan",
+ "left_out": {
+  "when each job is done": "in home-maintenance-planning-budgeting-and-scheduling",
+  "reading an offer": "in diy-versus-professional-repair-decisions"
+ },
+ "sources": [
+  "https://www.nachi.org/life-expectancy.htm (opened: ranges for furnace 15 to 25, water heater 6 to 12, dishwasher 9 and others; guidelines)",
+  "https://consumer.ftc.gov/articles/how-avoid-home-improvement-scam (opened)",
+  "one percent of the price a year: a rule of thumb, seen in search summaries only",
+  "practice/SAFETY-FACTS.md: carbon monoxide alarms",
+  "from memory, please check: local programs that help with urgent repairs; what landlords must pay",
+  "all prices and incomes are invented"
+ ]
+}

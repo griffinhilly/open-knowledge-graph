@@ -1,0 +1,194 @@
+{
+ "title": "Kerning and letter spacing",
+ "intro": "You are learning to judge the white between letters. You also learn when to change one gap and when to change all of them.",
+ "errors": {
+  "compares-one-row": {
+   "means": "The widest or narrowest place draws the eye.",
+   "next": "Add up the white squares of every row."
+  },
+  "equal-means-looks-equal": {
+   "means": "It is natural to trust the ruler.",
+   "next": "Count the white between the letters, not only the narrowest place."
+  },
+  "counts-letters-not-gaps": {
+   "means": "It is easy to forget that the last letter has no neighbor after it.",
+   "next": "Draw the word and mark each gap."
+  },
+  "loses-the-factor": {
+   "means": "A number such as 0.05 can look like a length.",
+   "next": "Ask what it must be multiplied by."
+  },
+  "one-tool-for-both": {
+   "means": "The two tools are easy to mix up.",
+   "next": "Ask whether one gap is wrong or all of them."
+  },
+  "too-large-a-claim": {
+   "means": "One test can sound like a rule for everyone.",
+   "next": "Ask who read, and what was measured."
+  }
+ },
+ "tasks": {
+  "count-the-white": {
+   "title": "Count the white",
+   "about": "This checks that you can compare the white between two pairs of letters."
+  },
+  "one-gap-or-all": {
+   "title": "One gap or all?",
+   "about": "This checks that you can work out spacing, choose a tool and judge claims."
+  },
+  "slide-the-letters": {
+   "title": "Slide the letters",
+   "materials": "paper, thick pencil, scissors, ruler, a table",
+   "setup": "Your word: {w}.",
+   "say": "Draw each letter about 5 centimeters high and cut it out close to its lines. Lay the word with the same smallest distance everywhere, using a ruler. Look from across the room. Which gap looks widest?\nPut the ruler away and slide. Check three letters at a time: is the white on both sides of the middle one alike? Half close your eyes and look again. Then measure. Which distance is now the smallest, and why?",
+   "watch": [
+    {
+     "see": "If all distances are still equal:",
+     "means": "The ruler won.",
+     "next": "Look only at the white shapes, as if they were the letters."
+    },
+    {
+     "see": "If A and V touch or overlap:",
+     "means": "An A may stand under the arm of a V without touching it.",
+     "next": "Pull them apart by the width of a pencil line."
+    },
+    {
+     "see": "If somebody else would move one letter:",
+     "means": "Eyes differ a little.",
+     "next": "Try both and keep what more people choose."
+    }
+   ],
+   "safety": "Scissors: cut at a table, away from your fingers."
+  },
+  "letters-that-breathe": {
+   "title": "Letters that breathe",
+   "materials": "three strips of paper, pencil, ruler, tape",
+   "setup": "Your sign: {w}.",
+   "say": "Write it on three strips, letters 1 centimeter high: nearly touching, normal, and with a gap as wide as an I. Keep size and thickness the same. Write your bet: which can be read from farthest away?\nHang them at eye level. Start far away and walk toward them until you can read each one. Count the steps that are left. Mix the order and ask someone else, or try another day. Write what you found and for whom it holds.",
+   "watch": [
+    {
+     "see": "If you know the words by heart:",
+     "means": "Then you remember instead of reading.",
+     "next": "Use new words of the same length for each strip."
+    },
+    {
+     "see": "If all three read from the same distance:",
+     "means": "The letters may be too thick or too thin to show a difference.",
+     "next": "Try letters half as high."
+    },
+    {
+     "see": "If one test turns into a rule:",
+     "means": "Two people and one sign are little.",
+     "next": "Write “for us, with this sign”."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "white": "Where is more white between the two letters? Tap one. Then tap the check mark.",
+  "white.a": "Pair 1 has more white squares in all.",
+  "white.b": "Pair 2 has more white squares in all.",
+  "white.e": "The white squares add up to the same number.",
+  "white.w1": "Pair 1 has 1 + 1 + 2 + 2 + 2 = 8 white squares, pair 2 has 1 + 1 + 1 + 1 + 1 = 5. The narrowest place is 1 in both.",
+  "white.w2": "Pair 1 has 1 + 2 + 3 + 3 + 3 = 12 white squares, pair 2 has 1 + 1 + 2 + 2 + 2 = 8. The narrowest place is 1 in both.",
+  "white.w3": "Pair 1 has 1 + 2 + 3 + 3 + 3 = 12 white squares, pair 2 has 1 + 1 + 1 + 3 + 3 = 9. The narrowest place is 1 in both.",
+  "white.w4": "Pair 1 has 1 + 2 + 3 + 3 + 3 = 12 white squares, pair 2 has 1 + 1 + 2 + 2 + 3 = 9. The narrowest place is 1 in both.",
+  "white.w5": "Pair 1 has 1 + 2 + 3 + 3 + 3 = 12 white squares, pair 2 has 1 + 1 + 1 + 1 + 1 = 5. The narrowest place is 1 in both.",
+  "white.w6": "Pair 1 has 1 + 1 + 1 + 3 + 3 = 9 white squares, pair 2 has 1 + 1 + 1 + 1 + 1 = 5. The narrowest place is 1 in both.",
+  "white.w7": "Pair 1 has 3 + 3 + 2 + 2 + 1 = 11 white squares, pair 2 has 1 + 2 + 2 + 2 + 2 = 9. The narrowest place is 1 in both.",
+  "white.w8": "Pair 1 has 3 + 3 + 2 + 2 + 1 = 11 white squares, pair 2 has 1 + 1 + 2 + 2 + 2 = 8. The narrowest place is 1 in both.",
+  "white.w9": "Pair 1 has 3 + 3 + 2 + 2 + 1 = 11 white squares, pair 2 has 1 + 1 + 1 + 1 + 1 = 5. The narrowest place is 1 in both.",
+  "white.w10": "Pair 1 has 3 + 3 + 3 + 1 + 1 = 11 white squares, pair 2 has 1 + 1 + 1 + 1 + 1 = 5. The narrowest place is 1 in both.",
+  "white.w11": "Pair 1 has 3 + 3 + 3 + 1 + 1 = 11 white squares, pair 2 has 1 + 1 + 1 + 3 + 3 = 9. The narrowest place is 1 in both.",
+  "white.w12": "Pair 1 has 1 + 2 + 2 + 2 + 2 = 9 white squares, pair 2 has 1 + 1 + 1 + 1 + 1 = 5. The narrowest place is 1 in both.",
+  "white.w13": "Pair 1 has 1 + 2 + 2 + 2 + 2 = 9 white squares, pair 2 has 1 + 1 + 1 + 1 + 1 = 5. The narrowest place is 1 in both.",
+  "white.w14": "Pair 1 has 1 + 1 + 2 + 2 + 2 = 8 white squares, pair 2 has 1 + 3 + 2 + 3 + 1 = 10. The narrowest place is 1 in both.",
+  "white.w15": "Pair 1 has 1 + 1 + 2 + 2 + 2 = 8 white squares, pair 2 has 3 + 3 + 2 + 2 + 1 = 11. The narrowest place is 1 in both.",
+  "white.w16": "Pair 1 has 1 + 1 + 2 + 2 + 2 = 8 white squares, pair 2 has 1 + 3 + 2 + 3 + 3 = 12. The narrowest place is 1 in both.",
+  "white.w17": "Pair 1 has 1 + 1 + 1 + 3 + 3 = 9 white squares, pair 2 has 1 + 3 + 2 + 3 + 3 = 12. The narrowest place is 1 in both.",
+  "white.w18": "Pair 1 has 1 + 1 + 1 + 3 + 3 = 9 white squares, pair 2 has 3 + 3 + 3 + 3 + 1 = 13. The narrowest place is 1 in both.",
+  "white.w19": "Pair 1 has 1 + 1 + 1 + 1 + 1 = 5 white squares, pair 2 has 1 + 1 + 2 + 2 + 3 = 9. The narrowest place is 1 in both.",
+  "white.w20": "Pair 1 has 1 + 1 + 1 + 1 + 1 = 5 white squares, pair 2 has 1 + 1 + 2 + 2 + 2 = 8. The narrowest place is 1 in both.",
+  "white.w21": "Pair 1 has 3 + 3 + 2 + 2 + 1 = 11 white squares, pair 2 has 3 + 3 + 3 + 3 + 1 = 13. The narrowest place is 1 in both.",
+  "white.w22": "Pair 1 has 1 + 1 + 1 + 1 + 1 = 5 white squares, pair 2 has 3 + 3 + 3 + 1 + 1 = 11. The narrowest place is 1 in both.",
+  "white.w23": "Pair 1 has 1 + 1 + 1 + 1 + 1 = 5 white squares, pair 2 has 1 + 1 + 2 + 2 + 3 = 9. The narrowest place is 1 in both.",
+  "white.w24": "Pair 1 has 1 + 1 + 1 + 1 + 1 = 5 white squares, pair 2 has 3 + 3 + 2 + 2 + 1 = 11. The narrowest place is 1 in both.",
+  "white.w25": "Pair 1 has 1 + 1 + 1 + 1 + 1 = 5 white squares, pair 2 has 1 + 3 + 2 + 3 + 3 = 12. The narrowest place is 1 in both.",
+  "white.w26": "Pair 1 has 3 + 3 + 3 + 1 + 1 = 11 white squares, pair 2 has 5 + 5 + 3 + 3 + 1 = 17. The narrowest place is 1 in both.",
+  "white.w27": "Pair 1 has 1 + 1 + 1 + 3 + 3 = 9 white squares, pair 2 has 1 + 2 + 2 + 2 + 2 = 9. The narrowest place is 1 in both.",
+  "white.w28": "Pair 1 has 1 + 1 + 1 + 1 + 1 = 5 white squares, pair 2 has 1 + 1 + 1 + 1 + 1 = 5. The narrowest place is 1 in both.",
+  "white.w29": "Pair 1 has 1 + 1 + 1 + 1 + 1 = 5 white squares, pair 2 has 1 + 1 + 1 + 1 + 1 = 5. The narrowest place is 1 in both.",
+  "white.w30": "Pair 1 has 3 + 3 + 3 + 1 + 1 = 11 white squares, pair 2 has 3 + 3 + 2 + 2 + 1 = 11. The narrowest place is 1 in both.",
+  "white.w31": "Pair 1 has 1 + 1 + 1 + 1 + 1 = 5 white squares, pair 2 has 1 + 1 + 1 + 1 + 1 = 5. The narrowest place is 1 in both.",
+  "white.w32": "Pair 1 has 1 + 1 + 1 + 1 + 1 = 5 white squares, pair 2 has 1 + 1 + 1 + 1 + 1 = 5. The narrowest place is 1 in both.",
+  "white.w33": "Pair 1 has 1 + 1 + 1 + 1 + 1 = 5 white squares, pair 2 has 1 + 1 + 1 + 1 + 1 = 5. The narrowest place is 1 in both.",
+  "white.w34": "Pair 1 has 1 + 1 + 1 + 1 + 1 = 5 white squares, pair 2 has 1 + 1 + 1 + 1 + 1 = 5. The narrowest place is 1 in both.",
+  "white.w35": "Pair 1 has 1 + 2 + 2 + 2 + 2 = 9 white squares, pair 2 has 1 + 1 + 2 + 2 + 3 = 9. The narrowest place is 1 in both.",
+  "white.w36": "Pair 1 has 1 + 2 + 2 + 2 + 2 = 9 white squares, pair 2 has 1 + 2 + 2 + 2 + 2 = 9. The narrowest place is 1 in both.",
+  "white.w37": "Pair 1 has 3 + 5 + 4 + 3 + 1 = 16 white squares, pair 2 has 1 + 3 + 3 + 4 + 5 = 16. The narrowest place is 1 in both.",
+  "white.w38": "Pair 1 has 3 + 5 + 4 + 3 + 1 = 16 white squares, pair 2 has 1 + 4 + 3 + 4 + 4 = 16. The narrowest place is 1 in both.",
+  "white.w39": "Pair 1 has 1 + 2 + 2 + 4 + 4 = 13 white squares, pair 2 has 3 + 3 + 3 + 3 + 1 = 13. The narrowest place is 1 in both.",
+  "tool.i1": "How much wider does the word get, from its first to its last letter? Tap one. Then tap the check mark.",
+  "tool.i1.why": "6 letters have 5 gaps: 5 × 3 = 15.",
+  "tool.i2": "How much wider does the word get, from its first to its last letter? Tap one. Then tap the check mark.",
+  "tool.i2.why": "7 letters have 6 gaps: 6 × 2 = 12.",
+  "tool.i3": "How much wider does the word get, from its first to its last letter? Tap one. Then tap the check mark.",
+  "tool.i3.why": "6 letters have 5 gaps: 5 × 4 = 20.",
+  "tool.i4": "How much wider does the word get, from its first to its last letter? Tap one. Then tap the check mark.",
+  "tool.i4.why": "4 letters have 3 gaps: 3 × 5 = 15.",
+  "tool.i5": "How much wider does the word get, from its first to its last letter? Tap one. Then tap the check mark.",
+  "tool.i5.why": "8 letters have 7 gaps: 7 × 2 = 14.",
+  "tool.i6": "How much wider does the word get, from its first to its last letter? Tap one. Then tap the check mark.",
+  "tool.i6.why": "6 letters have 5 gaps: 5 × 1.5 = 7.5.",
+  "tool.i7": "By how much does each gap grow? Tap one. Then tap the check mark.",
+  "tool.i7.why": "40 × 0.05 = 2. If the type grows, the gap grows with it.",
+  "tool.i8": "By how much does each gap grow? Tap one. Then tap the check mark.",
+  "tool.i8.why": "20 × 0.1 = 2. If the type grows, the gap grows with it.",
+  "tool.i9": "By how much does each gap grow? Tap one. Then tap the check mark.",
+  "tool.i9.why": "50 × 0.12 = 6. If the type grows, the gap grows with it.",
+  "tool.i10": "By how much does each gap grow? Tap one. Then tap the check mark.",
+  "tool.i10.why": "30 × 0.2 = 6. If the type grows, the gap grows with it.",
+  "tool.i11": "Which pair should move closer to even out the word? Tap one. Then tap the check mark.",
+  "tool.i11.why": "Between T and A there are 15 squares, more than the 9 and 11 beside them.",
+  "tool.i12": "Which pair should move closer to even out the word? Tap one. Then tap the check mark.",
+  "tool.i12.why": "Between L and I there are 13 squares, and 5 between the others.",
+  "tool.i13": "Which pair should move closer to even out the word? Tap one. Then tap the check mark.",
+  "tool.i13.why": "Between L and L there are 13 squares, and 5 between the others.",
+  "tool.i14": "Which pair should move closer to even out the word? Tap one. Then tap the check mark.",
+  "tool.i14.why": "Between L and T there are 17 squares, and 5 between the others.",
+  "tool.i15": "Which pair should move closer to even out the word? Tap one. Then tap the check mark.",
+  "tool.i15.why": "Between A and V there are 15 squares, more than the 11 and 9 beside them.",
+  "tool.i16": "Which tool fits? Tap one. Then tap the check mark.",
+  "tool.i16.why": "One gap is wrong, so change one gap. Tracking would move all the others too.",
+  "tool.i17": "Which tool fits? Tap one. Then tap the check mark.",
+  "tool.i17.why": "All gaps are too tight, so all grow by the same amount.",
+  "tool.i18": "What was overlooked? Tap one. Then tap the check mark.",
+  "tool.i18.why": "Between A and V the slanted sides leave a lot of white, though the narrowest place is 3 px.",
+  "tool.i19": "What are you checking? Tap one. Then tap the check mark.",
+  "tool.i19.why": "Then you move on by one letter and compare again. So each gap is seen beside a neighbor.",
+  "tool.i20": "Which conclusion is careful? Tap one. Then tap the check mark.",
+  "tool.i20.why": "The test speaks for its readers and texts. Reading became easier; the dyslexia did not go away.",
+  "tool.i21": "How does this fit with a test in which it helped children with dyslexia? Tap one. Then tap the check mark.",
+  "tool.i21.why": "Different readers were tested. A page that lets each reader set the spacing serves both.",
+  "tool.i22": "What must not happen? Tap one. Then tap the check mark.",
+  "tool.i22.why": "The web standard asks that nothing gets lost. More lines are normal.",
+  "tool.i23": "What helps? Tap one. Then tap the check mark.",
+  "tool.i23.why": "Kerning can also push letters apart. Here the pair must open.",
+  "tool.i24": "What is the danger in B? Tap one. Then tap the check mark.",
+  "tool.i24.why": "So “corner” may look like “comer”. Tight is not always better.",
+  "tool.i25": "Who uses this table? Tap one. Then tap the check mark.",
+  "tool.i25.why": "Most programs kern by such a table. That is why small text usually needs no hand work.",
+  "tool.i26": "Where will people notice it sooner? Tap one. Then tap the check mark.",
+  "tool.i26.why": "On the poster the hole may be as wide as a hand. So hand kerning goes mostly into large words.",
+  "tool.i27": "The gaps are now nearly as wide as the gaps between words. What gets lost? Tap one. Then tap the check mark.",
+  "tool.i27.why": "If letter gaps grow, the gaps between words must grow too, or words fall apart.",
+  "tool.i28": "What is the sensible next step? Tap one. Then tap the check mark.",
+  "tool.i28.why": "What you could not see at 20 px can be a wide hole on the wall.",
+  "tool.i29": "What could the machine not do? Tap one. Then tap the check mark.",
+  "tool.i29.why": "Each letter got the same width, so no pair could move closer.",
+  "tool.i30": "What would you tell him? Tap one. Then tap the check mark.",
+  "tool.i30.why": "Hand work pays in large words. In small text the program follows the table of the font.",
+  "tool.i31": "What gets harder? Tap one. Then tap the check mark.",
+  "tool.i31.why": "When letter gaps come near to word gaps, the words run together. So the web standard names a value for both."
+ }
+}

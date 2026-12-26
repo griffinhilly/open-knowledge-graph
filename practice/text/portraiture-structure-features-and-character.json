@@ -1,0 +1,210 @@
+{
+ "title": "Portraits: likeness and character",
+ "intro": "You are learning what makes a drawing like its model, and what a viewer only guesses. You practice on made-up people.",
+ "errors": {
+  "trusts-the-guide": {
+   "means": "You may be putting the average back.",
+   "next": "Let the model win over the guide."
+  },
+  "forgets-to-scale": {
+   "means": "You may be carrying a length over and forgetting the new size.",
+   "next": "Make a small table: model, drawing, times how much?"
+  },
+  "takes-a-guess-for-a-fact": {
+   "means": "You may be treating a guess about the person as something seen.",
+   "next": "Ask: could I point at it or measure it?"
+  },
+  "judges-looks": {
+   "means": "You may be taking a judgment for a description.",
+   "next": "Ask: would everybody who measures agree?"
+  },
+  "adds-detail-instead": {
+   "means": "You may be mending with lashes, pores or shading before the big relations fit.",
+   "next": "Compare three lengths first."
+  },
+  "takes-a-fact-for-a-guess": {
+   "means": "You may be calling a sentence a guess although you can check it in the picture.",
+   "next": "Ask: could I point at it or measure it?"
+  },
+  "takes-taste-for-a-guess": {
+   "means": "You may be taking a sentence of taste for a guess about the person.",
+   "next": "Ask: does it say what the person is like, or what the writer likes?"
+  },
+  "hears-a-judgment": {
+   "means": "You may be hearing praise or blame although the sentence gives no opinion on looks.",
+   "next": "Look for a word such as too, lovely or perfect."
+  },
+  "forgets-to-ask": {
+   "means": "You may be forgetting the person who is drawn.",
+   "next": "Ask: did this person say yes to exactly this?"
+  },
+  "says-too-much": {
+   "means": "You may be saying more than was found.",
+   "next": "Keep only what the scene really says."
+  }
+ },
+ "tasks": {
+  "seen-guessed-or-judged": {
+   "title": "Seen, guessed or judged",
+   "about": "This checks that you can tell what is seen from what is guessed or judged."
+  },
+  "what-makes-it-like": {
+   "title": "What makes it like",
+   "about": "This checks that you can find what makes a drawing unlike its model."
+  },
+  "a-face-from-five-numbers": {
+   "title": "A face from six numbers",
+   "materials": "Pencil, ruler, paper, thin paper to trace on or a window by day.",
+   "setup": "Your made-up person has these measures: {n}.",
+   "say": "1. Draw with light lines so that all six measures fit. Choose hair, brows and ears as you like.\n2. Cover the numbers, measure your drawing and write them down again. Do they fit?\n3. What stands out here: {d}.\n4. Trace it and push just this one difference a little farther.\n5. Trace it again with the average: eyes in the middle, one eye width between them.\n6. Lay the three side by side and give each a name.\n7. Alone, look again tomorrow. Which one do you remember best?",
+   "watch": [
+    {
+     "see": "If all three look alike:",
+     "means": "The change was too small.",
+     "next": "Change this one length by one fifth."
+    },
+    {
+     "see": "If two lengths changed at once:",
+     "means": "Then you cannot tell which one did it.",
+     "next": "Trace again and change one."
+    },
+    {
+     "see": "When somebody says one of them looks wrong:",
+     "means": "It differs from the average, no more.",
+     "next": "Show the numbers."
+    },
+    {
+     "see": "If it reminds you of a real person:",
+     "means": "That happens with six measures.",
+     "next": "Change one of them."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade.\nUse made-up faces and people only. Nobody’s real face or body is judged, copied, measured or photographed."
+  },
+  "one-person-two-stories": {
+   "title": "One person, two stories",
+   "materials": "Pencil, paper, thin paper to trace on.",
+   "setup": "Draw one made-up person, head and shoulders, with simple lines.",
+   "say": "1. Trace the person, so that the face is the same in both pictures.\n2. Picture 1: {a}. Picture 2: {b}.\n3. Change nothing else but {c}.\n4. Under each, write three things that can be seen.\n5. Ask a partner, or yourself after a break: what could be going on here? Write down the words.\n6. Underline what was seen and circle what was guessed.\n7. Finish: “A viewer may think …, but the picture does not prove …”",
+   "watch": [
+    {
+     "see": "If the two stories are the same:",
+     "means": "This change was too small, or the viewer goes by the face.",
+     "next": "Make the change larger."
+    },
+    {
+     "see": "If the words tell what the person is like:",
+     "means": "That was guessed.",
+     "next": "Ask: where do you see it?"
+    },
+    {
+     "see": "If the face changed while tracing:",
+     "means": "Then you compare two changes.",
+     "next": "Trace again."
+    },
+    {
+     "see": "If there is only a description and no story:",
+     "means": "That is allowed.",
+     "next": "Keep it as an answer."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade.\nUse made-up faces and people only. Nobody’s real face or body is judged, copied, measured or photographed."
+  }
+ },
+ "lines": {
+  "kind": "Somebody writes about a painted portrait. What kind of sentence is this? Tap one. Then tap the check mark.",
+  "kind.s": "Anyone can point at it or measure it.",
+  "kind.g": "The picture cannot prove it.",
+  "kind.j": "People may differ, and no ruler decides.",
+  "kind.w1": "You can lay a ruler on it.",
+  "kind.w2": "Two lengths were compared.",
+  "kind.w3": "Both directions can be seen.",
+  "kind.w4": "The bright side and the shadows show it.",
+  "kind.w5": "This can be measured.",
+  "kind.w6": "You can point at book and hands.",
+  "kind.w7": "This is a measured share.",
+  "kind.w8": "Two tones were compared.",
+  "kind.w9": "You can point at it.",
+  "kind.w10": "You can count the ears that show.",
+  "kind.w11": "A face does not tell how someone brings up children.",
+  "kind.w12": "The picture does not show what came before.",
+  "kind.w13": "Cleverness has no shape.",
+  "kind.w14": "The painter could put one person into any room.",
+  "kind.w15": "There are many reasons for looking away.",
+  "kind.w16": "Clothes can be borrowed or invented.",
+  "kind.w17": "Nothing in the picture can show it.",
+  "kind.w18": "One moment does not tell a life.",
+  "kind.w19": "Thoughts cannot be painted, only hinted at.",
+  "kind.w20": "The form of a jaw does not go with courage.",
+  "kind.w21": "Too long for what? There is no right length.",
+  "kind.w22": "What is lovely differs from person to person.",
+  "kind.w23": "This is a wish, not a finding.",
+  "kind.w24": "Others may like just these ears.",
+  "kind.w25": "No measure says what perfect is.",
+  "kind.w26": "The next visitor may choose another one.",
+  "kind.w27": "Interesting for whom? It is a matter of taste.",
+  "kind.w28": "Taste and fashion decide this.",
+  "kind.w29": "Better for which aim? It is an opinion.",
+  "kind.w30": "No ruler measures pretty.",
+  "like.i1": "What do you do next? Tap one. Then tap the check mark.",
+  "like.i1.why": "A guide gives an average. A likeness lies in the differences.",
+  "like.i2": "What do you draw? Tap one. Then tap the check mark.",
+  "like.i2.why": "What you measured wins over the guide.",
+  "like.i3": "What gets lost? Tap one. Then tap the check mark.",
+  "like.i3.why": "Small differences between left and right help us to know a face.",
+  "like.i4": "Which one will people know the puppet by, most likely? Tap one. Then tap the check mark.",
+  "like.i4.why": "Big relations carry a likeness. Hair can be added at the end.",
+  "like.i5": "What is it doing? Tap one. Then tap the check mark.",
+  "like.i5.why": "Caricature starts from what differs. A chin tells nothing about character.",
+  "like.i6": "What follows? Tap one. Then tap the check mark.",
+  "like.i6.why": "Faster is not the same as more often right. Say what was found, no more.",
+  "like.i7": "What do you draw? Tap one. Then tap the check mark.",
+  "like.i7.why": "A funny likeness can hurt. Made-up people cannot be hurt.",
+  "like.i8": "What helps most? Tap one. Then tap the check mark.",
+  "like.i8.why": "Things and places can hint at a life. The form of a face cannot.",
+  "like.i9": "Why do viewers describe two people? Tap one. Then tap the check mark.",
+  "like.i9.why": "Light, pose and place steer a viewer. The person stays the same.",
+  "like.i10": "How do you write it so that it holds? Tap one. Then tap the check mark.",
+  "like.i10.why": "The pose can be seen. The reason for it cannot.",
+  "like.i11": "What are you testing? Tap one. Then tap the check mark.",
+  "like.i11.why": "The person is made up. You learn something about viewers.",
+  "like.i12": "What do you do? Tap one. Then tap the check mark.",
+  "like.i12.why": "The pencil must keep its distance from your eye.",
+  "like.i13": "What do you compare first? Tap one. Then tap the check mark.",
+  "like.i13.why": "From large to small: if the head is wrong, all places in it move.",
+  "like.i14": "What do you do? Tap one. Then tap the check mark.",
+  "like.i14.why": "A crooked mouth is right if the model has one. Only the amount must fit.",
+  "like.i15": "What makes it a likeness of this statue? Tap one. Then tap the check mark.",
+  "like.i15.why": "You draw this statue, not an average one.",
+  "like.i16": "What comes first? Tap one. Then tap the check mark.",
+  "like.i16.why": "Yes to a drawing is not yet yes to a show.",
+  "like.i17": "Which answer is fair? Tap one. Then tap the check mark.",
+  "like.i17.why": "Some portraits aim at likeness, some at a mood, a role or a story.",
+  "like.i18": "How do you mend it? Tap one. Then tap the check mark.",
+  "like.i18.why": "If the other lengths fit, only one place has to move.",
+  "like.i19": "What do you do? Tap one. Then tap the check mark.",
+  "like.i19.why": "A portrait shows this person.",
+  "like.i20": "Is it a likeness? Tap one. Then tap the check mark.",
+  "like.i20.why": "Relations count, not the size of the sheet.",
+  "like.i21": "How high must it be? Tap one. Then tap the check mark.",
+  "like.i21.why": "The drawing is half as wide, so it is half as high.",
+  "like.i22": "How long is the drawn nose? Tap one. Then tap the check mark.",
+  "like.i22.why": "The nose is half as long as the face is wide, in the model and in the drawing.",
+  "like.i23": "How wide is the drawn mouth? Tap one. Then tap the check mark.",
+  "like.i23.why": "Three times as large means every length times three.",
+  "like.i24": "How wide is the gap? Tap one. Then tap the check mark.",
+  "like.i24.why": "All lengths are halved, the gap too.",
+  "like.i25": "How high is the drawn forehead? Tap one. Then tap the check mark.",
+  "like.i25.why": "The forehead is a third of the head.",
+  "like.i26": "How long is nose to brows? Tap one. Then tap the check mark.",
+  "like.i26.why": "The sketch has half of each length.",
+  "like.i27": "Does the face you drew have the form of the model? Tap one. Then tap the check mark.",
+  "like.i27.why": "For this width the height should be 9 cm.",
+  "like.i28": "Does the face you drew have the form of the model? Tap one. Then tap the check mark.",
+  "like.i28.why": "For this width the height should be 9 cm.",
+  "like.i29": "Does the face you drew have the form of the model? Tap one. Then tap the check mark.",
+  "like.i29.why": "For this width the height should be 10 cm.",
+  "like.i30": "Does the face you drew have the form of the model? Tap one. Then tap the check mark.",
+  "like.i30.why": "For this width the height should be 6 cm."
+ }
+}

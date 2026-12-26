@@ -1,0 +1,167 @@
+{
+ "title": "Finding the way",
+ "intro": "You are learning what a person needs to know on the way to a place. Good signs answer it where the person has to choose.",
+ "errors": {
+  "mixes-the-questions": {
+   "means": "The four questions are easy to mix up.",
+   "next": "Ask what it is about: this place, the choices, the way or the end."
+  },
+  "loses-the-chain": {
+   "means": "It is easy to read each sign alone.",
+   "next": "Take one goal and look for it on every sign."
+  },
+  "more-is-better": {
+   "means": "You may worry about leaving something out.",
+   "next": "Ask what must be decided right at this spot."
+  },
+  "one-channel": {
+   "means": "People tend to think of readers like themselves.",
+   "next": "Ask who cannot read or see this."
+  },
+  "turns-wrong": {
+   "means": "A number can seem to fit at first sight.",
+   "next": "Read the ranges again, sign by sign."
+  },
+  "takes-it-for-here": {
+   "means": "Every sign hangs where you are, so it can seem to say where you are.",
+   "next": "Ask whether it names the place where you stand now."
+  },
+  "takes-it-for-a-choice": {
+   "means": "A place with a name can look like somewhere you could go.",
+   "next": "Ask whether it offers several things to choose from."
+  },
+  "takes-it-for-the-way": {
+   "means": "Every sign helps you on your way, so it can seem to show the way.",
+   "next": "Ask whether it sends you in a direction."
+  },
+  "takes-it-for-the-goal": {
+   "means": "A clear name can feel like the end of the search.",
+   "next": "Ask whether this is the goal that somebody was looking for."
+  }
+ },
+ "tasks": {
+  "which-question-is-answered": {
+   "title": "Which question?",
+   "about": "This checks that you can tell which question of a traveler a sign answers."
+  },
+  "follow-the-chain": {
+   "title": "Follow the chain",
+   "about": "This checks that you can follow a goal from sign to sign and judge claims about signs."
+  },
+  "lead-somebody-through": {
+   "title": "Lead somebody through",
+   "materials": "paper, pencil, small slips",
+   "setup": "Draw a building with at least eight rooms and four forks.\nIts two goals: {g}.",
+   "say": "Draw the plan on a whole sheet and mark every fork with a dot. For each dot, write a slip with at most three names and arrows. Put a name on each goal. Cut a small hole in another sheet and lay it over the plan.\nLooking only through the hole, move it from the entrance to a goal, or let a partner do it. Say every doubt aloud and mark the place. Mend only there.",
+   "watch": [
+    {
+     "see": "If a slip has six names:",
+     "means": "That is too much for one glance.",
+     "next": "Join some under one word, or name them later."
+    },
+    {
+     "see": "If the way out has no sign:",
+     "means": "Visitors go home too.",
+     "next": "Add it at each fork."
+    },
+    {
+     "see": "If you know the plan by heart:",
+     "means": "The test is too easy then.",
+     "next": "Let somebody else go, or turn the plan upside down."
+    }
+   ]
+  },
+  "four-questions-on-a-page": {
+   "title": "Four questions for a book",
+   "materials": "the book, paper, pencil",
+   "setup": "Choose {x}.",
+   "say": "Open it anywhere. What tells you where you are? Where does it list what there is? Which marks lead you to the goal: page numbers, colors or tabs? Once there, what confirms it?\nWrite one line for each question, with a grade: clear, weak or missing. Draw a better version of the weakest. Explain to a partner, or aloud, which question it answers now.",
+   "watch": [
+    {
+     "see": "If you name page numbers for all four:",
+     "means": "Page numbers mainly say where you are, and with an index they also show the way.",
+     "next": "Give each question a thing of its own, or write “missing”."
+    },
+    {
+     "see": "If you grade everything as clear:",
+     "means": "You may know the book well.",
+     "next": "Try a goal you have never looked up."
+    },
+    {
+     "see": "If your better version adds a lot of text:",
+     "means": "Signs live from being short.",
+     "next": "Cut it to five words."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "four": "Which question does this answer for a visitor? Tap one. Then tap the check mark.",
+  "four.w": "It tells the place where you stand now, also if it is not your goal.",
+  "four.c": "It names what there is to choose from, without a direction.",
+  "four.d": "It leads you from here toward a goal.",
+  "four.a": "It confirms that this is the goal you were looking for.",
+  "chain.i1": "Where is the chain broken for the first time? Tap one. Then tap the check mark.",
+  "chain.i1.why": "Lockers is on all four signs, so you never have to guess.",
+  "chain.i2": "Where is the chain broken for the first time? Tap one. Then tap the check mark.",
+  "chain.i2.why": "Station is on sign 1, but not on sign 2. There you do not know what to do.",
+  "chain.i3": "Where is the chain broken for the first time? Tap one. Then tap the check mark.",
+  "chain.i3.why": "Garden is on sign 2, but not on sign 3. There you do not know what to do.",
+  "chain.i4": "Where is the chain broken for the first time? Tap one. Then tap the check mark.",
+  "chain.i4.why": "Theater is on sign 3, but not on sign 4. There you do not know what to do.",
+  "chain.i5": "Where is the chain broken for the first time? Tap one. Then tap the check mark.",
+  "chain.i5.why": "Pool is on all four signs, so you never have to guess.",
+  "chain.i6": "Where is the chain broken for the first time? Tap one. Then tap the check mark.",
+  "chain.i6.why": "Museum is on sign 1, but not on sign 2. There you do not know what to do.",
+  "chain.i7": "Where is the chain broken for the first time? Tap one. Then tap the check mark.",
+  "chain.i7.why": "Lockers is on sign 2, but not on sign 3. There you do not know what to do.",
+  "chain.i8": "Where is the chain broken for the first time? Tap one. Then tap the check mark.",
+  "chain.i8.why": "Lockers is on sign 3, but not on sign 4. There you do not know what to do.",
+  "chain.i9": "Where is the chain broken for the first time? Tap one. Then tap the check mark.",
+  "chain.i9.why": "Gym is on all four signs, so you never have to guess.",
+  "chain.i10": "Where is the chain broken for the first time? Tap one. Then tap the check mark.",
+  "chain.i10.why": "Theater is on sign 1, but not on sign 2. There you do not know what to do.",
+  "chain.i11": "Where is the chain broken for the first time? Tap one. Then tap the check mark.",
+  "chain.i11.why": "Theater is on sign 2, but not on sign 3. There you do not know what to do.",
+  "chain.i12": "Where is the chain broken for the first time? Tap one. Then tap the check mark.",
+  "chain.i12.why": "Pool is on sign 3, but not on sign 4. There you do not know what to do.",
+  "chain.i13": "You look for room 34. Which way? Tap one. Then tap the check mark.",
+  "chain.i13.why": "34 lies between 1 and 60, so left. On sign 2 it lies between 21 and 60.",
+  "chain.i14": "You look for room 72. Which way? Tap one. Then tap the check mark.",
+  "chain.i14.why": "72 lies between 41 and 90, so right. On sign 2 it lies between 61 and 90.",
+  "chain.i15": "You look for room 12. Which way? Tap one. Then tap the check mark.",
+  "chain.i15.why": "12 lies between 1 and 50, so left. On sign 2 it lies between 1 and 25.",
+  "chain.i16": "You look for room 28. Which way? Tap one. Then tap the check mark.",
+  "chain.i16.why": "28 lies between 1 and 30, so left. On sign 2 it lies between 11 and 30.",
+  "chain.i17": "You look for room 88. Which way? Tap one. Then tap the check mark.",
+  "chain.i17.why": "88 lies between 46 and 95, so right. On sign 2 it lies between 61 and 95.",
+  "chain.i18": "You look for room 61. Which way? Tap one. Then tap the check mark.",
+  "chain.i18.why": "61 lies between 56 and 99, so right. On sign 2 it lies between 56 and 70.",
+  "chain.i19": "What goes wrong for a visitor? Tap one. Then tap the check mark.",
+  "chain.i19.why": "Someone who follows “Radiology” does not know that X-ray is meant. One name for one place, from the first sign to the door.",
+  "chain.i20": "What would help more at this spot? Tap one. Then tap the check mark.",
+  "chain.i20.why": "Here you only choose left or right. The full list is useful at the entrance.",
+  "chain.i21": "For whom does this fail? Tap one. Then tap the check mark.",
+  "chain.i21.why": "Some people cannot tell red from green. Numbers or patterns on the lines would help everyone.",
+  "chain.i22": "Whom does the symbol help most? Tap one. Then tap the check mark.",
+  "chain.i22.why": "A picture needs no language. For people who cannot see it, a word that can be felt or heard is needed.",
+  "chain.i23": "Which question stays open? Tap one. Then tap the check mark.",
+  "chain.i23.why": "The way was shown to the end, but nothing confirms the goal. A sign on the door is missing.",
+  "chain.i24": "What do walkers begin to doubt? Tap one. Then tap the check mark.",
+  "chain.i24.why": "A mark now and then tells them to go on. Hikers know this from paint marks on trees.",
+  "chain.i25": "What guides the visitors here? Tap one. Then tap the check mark.",
+  "chain.i25.why": "Places can guide without words. Signs still help, since not everybody can see the stair or hear the water.",
+  "chain.i26": "What is this way of showing things called? Tap one. Then tap the check mark.",
+  "chain.i26.why": "You see first what you need for the first choice. The rest comes when you ask for it.",
+  "chain.i27": "You cannot read the word. How can you still know it? Tap one. Then tap the check mark.",
+  "chain.i27.why": "Three signs say the same thing. If one fails, the others remain.",
+  "chain.i28": "You come back from shopping. What is hard? Tap one. Then tap the check mark.",
+  "chain.i28.why": "Nothing answers “Where am I?”. A large letter, a color and a picture on each deck would.",
+  "chain.i29": "What is missing? Tap one. Then tap the check mark.",
+  "chain.i29.why": "Every place where you must choose needs an answer. The corner is such a place.",
+  "chain.i30": "What helps without longer signs? Tap one. Then tap the check mark.",
+  "chain.i30.why": "Numbers and clear symbols work across languages. Color alone would leave others out.",
+  "chain.i31": "What do you learn from the doubts? Tap one. Then tap the check mark.",
+  "chain.i31.why": "A doubt marks a place where a question stayed open."
+ }
+}

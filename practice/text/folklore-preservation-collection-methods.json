@@ -93,7 +93,7 @@
   }
  },
  "lines": {
-  "fault": "What is wrong with this collector’s work, if anything?",
+  "fault": "What is wrong with this collector’s work, if anything? Tap one. Then tap the check mark.",
   "fault.a": "The teller did not agree to this.",
   "fault.n": "Later nobody can say who, where, when or on what occasion.",
   "fault.t": "The reader is made to think that this is what was said.",
@@ -134,7 +134,7 @@
   "fault.w34": "The people in it see it first.",
   "fault.w35": "The gap is shown.",
   "fault.w36": "The family and the teller know and agree.",
-  "least": "What is the simplest record that keeps this?",
+  "least": "What is the simplest record that keeps this? Tap one. Then tap the check mark.",
   "least.w": "Words on paper are enough for it.",
   "least.s": "You must hear it, but need not see it.",
   "least.f": "You must see how it is done.",

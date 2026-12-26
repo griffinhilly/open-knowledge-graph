@@ -22,60 +22,92 @@ status: validated
 # Pronoun Ambiguity Resolution
 
 ## Core Idea
-Pronoun ambiguity arises when a pronoun could plausibly refer to more than one antecedent, forcing the reader to guess the writer's intent. In "When Tom met James, he smiled," either person could be "he." Resolving ambiguity requires revising the sentence — typically by replacing the pronoun with a noun, restructuring the sentence to bring the intended antecedent closer, or rewriting to eliminate competing referents. Clear pronoun reference is a hallmark of precise, professional writing.
+A pronoun such as “she,” “it” or “they” stands for somebody or something. It is ambiguous when two of those named fit: “Clara told Ines that she had won.” Test it by putting in each name. If both make sense, the reader has to guess. Then name the person, use the exact words or turn the sentence.
 
 ## How It's Best Learned
-Collect ambiguous sentences and rewrite each one two ways — once assigning the pronoun to each possible antecedent — to see how meaning changes. Then practice the repair strategies: noun substitution, sentence restructuring, and clause reordering.
+1. Ring each pronoun on a page of yours.
+2. Write above it every name that fits its number and person.
+3. Cross out names that make no sense.
+4. If one is left, keep the pronoun.
+5. If two are left, choose a repair.
+6. Use the name again, the exact words, another order, or another noun such as “the mix.” With exact words you get: “You have won,” Clara told Ines.
+
+If you are stuck, read the page a day later, or let somebody read it who was not there. That person should say whom they see, not whether it is clear.
 
 ## Common Misconceptions
-- Believing that context always makes the intended antecedent obvious; readers process text linearly and rely on grammatical cues, not mind-reading.
-- Over-correcting by eliminating all pronouns, which produces stilted, repetitive prose; the goal is clarity, not pronoun avoidance.
+- “The reader always takes the nearest noun.” Many readers lean to the subject or the first one named. You cannot count on either.
+- “It is clear, because I know who it is.” You are the only reader who knows.
+- “So I avoid pronouns.” Where one thing fits, a pronoun reads better than a name in each line.
+- On the idea that only “they” causes trouble: any pronoun does when two fit.
+- “‘On the radio they said’ tells who spoke.” It names nobody. That is fine in talk. In a report, say who.
 
 ## Questions
 
 ```yaml
-- question: "Consider: 'After Maria called Sofia, she went home.' A reader unfamiliar with the people assigns 'she' to Sofia. Why does this happen, even though the writer meant Maria?"
+- question: "“After Clara called Ines, she went home.” What does the sentence tell for certain?"
   type: multiple-choice
   options:
-    - "Sofia is a more common name than Maria, so readers default to it"
-    - "Readers process sentences linearly and assign pronouns to the most recently introduced or syntactically prominent antecedent — in this case, Sofia, who was the subject of the preceding clause"
-    - "The pronoun 'she' always refers to the subject of the main clause, which is Sofia"
-    - "Context from the rest of the paragraph would have made the meaning clear"
-  answer: 1
-  explanation: "Readers don't have access to the writer's intentions — they assign pronouns on the fly using grammatical cues. The most prominent antecedent in the preceding clause tends to attract the pronoun. Here, Sofia was just introduced as the object of 'called,' making her the most recently active referent. The writer's intended meaning (Maria) is not encoded in the grammar. This is why pronoun ambiguity fails silently: both parties may believe communication succeeded when it did not."
+    - "Clara was the one who went home."
+    - "Ines was the one who went home."
+    - "One of the two went home."
+    - "Both of the girls went home."
+  answer: 2
+  explanation: "Both names fit “she.” Many readers lean to Clara, the subject, but nothing in the words settles it."
 
-- question: "A writer has the sentence: 'Maria and Sofia argued, and then she left.' The writer wants to clarify that Maria left, using minimal revision. Which repair strategy is most straightforward?"
+- question: "The writer means that Ines won. Which repair says so?"
   type: multiple-choice
   options:
-    - "Replace 'she' with 'Maria' — noun substitution directly removes the ambiguity"
-    - "Add a footnote explaining that 'she' refers to Maria"
-    - "Add the phrase 'it was Maria who' before 'she left'"
-    - "Delete the sentence and describe the scene from a different angle"
+    - "Clara told Ines: “You have won.”"
+    - "Clara told Ines that she, too, had won."
+    - "She told Ines that Clara had won."
+    - "Clara told her that she had won."
   answer: 0
-  explanation: "Noun substitution — replacing the ambiguous pronoun with the intended noun — is the simplest repair strategy. 'Maria and Sofia argued, and then Maria left' is unambiguous with minimal change. Sentence restructuring and clause reordering are alternatives when noun substitution produces awkward repetition, but here the repetition of 'Maria' is not excessive. The goal is minimum intervention to achieve clarity."
+  explanation: "The exact words point to the one spoken to. “That Clara had won” names the other person, “she had won” leaves it open, and “she, too” adds something."
 
-- question: "Pronoun ambiguity can result in genuine miscommunication even when neither the writer nor the reader realizes it has occurred."
-  type: true-false
-  answer: true
-  explanation: "This is the 'silent failure' quality of pronoun ambiguity. The writer knows their intended meaning and assumes the reader recovered it. The reader makes an assignment based on grammatical cues and assumes they understood correctly. Neither party has a signal that the communication failed. This makes pronoun ambiguity particularly serious in professional and academic writing, where precision matters and misunderstandings may not surface until they cause real problems."
-
-- question: "The best way to fix pronoun ambiguity in a passage is to eliminate all pronouns and always use the full noun phrase instead."
+- question: "In “The tray fell on the cups, and it bent,” the pronoun is ambiguous."
   type: true-false
   answer: false
-  explanation: "This is the over-correction misconception identified in the topic. Eliminating all pronouns produces stilted, repetitive prose: 'Maria called Sofia, and Maria told Sofia that Maria needed Sofia to help Maria.' The goal is clarity, not pronoun avoidance. Pronouns serve an important function when reference is unambiguous — they allow prose to flow naturally without repetition. The correct approach is targeted intervention: replace or restructure only where ambiguity genuinely exists."
+  explanation: "“It” is one thing, and the cups would be “they.” So only the tray fits."
 
-- question: "Why is pronoun ambiguity particularly dangerous in professional writing, even when the intended meaning seems obvious to the writer?"
+- question: "A writer often fails to see an ambiguous pronoun because the writer knows who is meant."
+  type: true-false
+  answer: true
+  explanation: "So read as a stranger, or ask somebody who was not there."
+
+- question: "Give two repairs for “Take the lid off the jar and wash it” and say what each means."
   type: short-answer
-  answer: "Writers know their intended meaning and unconsciously read that meaning back into the text during review — what seems obvious to them may not be encoded in the grammar. Readers have only the text, and they assign pronouns using grammatical cues (recency, syntactic prominence) rather than the writer's intention. The result is silent miscommunication: both parties believe they understood each other, but the reader received a different meaning. In professional contexts — contracts, technical documentation, medical instructions — this silent failure can have real consequences."
-  explanation: "The broader lesson is that clarity is a reader-side property, not a writer-side feeling. Writers who believe their meaning is obvious are experiencing the curse of knowledge: they cannot un-know what they meant. Testing for ambiguity requires reading as if you don't know what the pronoun refers to — the same position a real reader occupies."
+  answer: "Take off the lid of the jar and wash the lid. Take the lid off, then wash the jar."
+  explanation: "The noun comes back, so now there is one thing to wash."
 ```
 
 ## Explainer
 
-You already know that every pronoun requires an **antecedent** — the noun it refers to — and that identifying this relationship correctly is the foundation of pronoun reference. Ambiguity arises when that relationship breaks down: not because the antecedent is missing, but because there are two plausible candidates and the grammar doesn't tell the reader which one the writer intended. Consider "After Maria called Sofia, she went home." Who went home? The grammar is grammatically well-formed — *she* is singular and feminine, and so are both antecedents — but it is semantically underdetermined. The reader is forced to guess.
+A pronoun such as “he,” “it” or “they” stands for somebody or something. It works well when your reader knows at once whom you mean.
 
-The reason this matters more than it might seem is that readers process sentences linearly, making pronoun assignments on the fly. By the time a reader reaches "she," they have already begun forming a mental model of the sentence, and they assign the pronoun to whichever antecedent is most prominent in their current model — typically the subject of the preceding clause (Sofia, who was just introduced as a grammatical subject). If the writer meant Maria, the communication has silently failed without either party knowing it. Professional and academic writing cannot afford this gap between intention and reception.
+Try this sentence: “The cook sent the waiter away because he was tired.”
 
-The three main **repair strategies** give you tools to close that gap. The simplest is **noun substitution**: replace the ambiguous pronoun with the intended noun. "After Maria called Sofia, Maria went home" — unambiguous, if a bit mechanical. The second strategy is **sentence restructuring**: rearrange so that the intended antecedent is the most recent or most prominent noun when the pronoun appears. "Maria went home after calling Sofia" eliminates the pronoun entirely by subordinating one clause. The third is **clause reordering**: put the pronoun's referent in a position where proximity or syntactic role removes all doubt. "Sofia stayed at the office; Maria went home after calling her" makes the reference clear by context.
+1. Find the pronoun. It is “he.”
+2. Ask who fits: the cook or the waiter.
+3. Put in each one. A tired cook may want to be alone. A tired waiter may need rest. Both make sense.
+4. Decide what you mean. You mean the waiter.
+5. Choose a repair: “The cook sent the tired waiter home.”
 
-The goal is clarity, not pronoun elimination. Overusing nouns where pronouns would serve produces awkward, stilted prose: "Maria called Sofia, and Maria told Sofia that Maria needed Sofia to help Maria." Skilled writing calibrates pronoun density — using nouns when reference is ambiguous, pronouns when the referent is unambiguous and clear. Once you can diagnose ambiguity reliably (by asking: could any other noun in this passage be what this pronoun refers to?), you can apply the minimum intervention needed to achieve clarity.
+Read the new sentence once more. Only one person can be sent home, and the word “tired” points to that person. Your reader does not have to guess.
+
+Try the steps on a second one: “Clara told Ines that she had won.” The pronoun is “she,” and both girls fit. If Ines won, write: “You have won,” Clara told Ines. The exact words settle it.
+
+Sometimes form decides for you. In “Mrs. Haddad gave her sons the map because they knew the way,” only the sons are plural. Sometimes sense decides: soup runs, but bread does not.
+
+Studies of adult readers show a habit. They tend to take the most prominent one, often the subject or the one named first. That is not a rule you can lean on.
+
+You have four repairs:
+- Say the name again: “Kojo and Femi raced, and Femi fell.”
+- Use the exact words: “You have won,” Clara told Ines.
+- Change the order: “Before leaving, Mr. Osei called the plumber.”
+- Find a new noun: “stir the mix.”
+
+“They” for one person is good English. If a group is near, name the person.
+
+Keep pronouns where one fits. “Clara lost Clara’s key when Clara ran” is clear, but hard to bear.
+
+Before you hand in a page, read it as a stranger. You know whom you mean, so you may not see the problem.

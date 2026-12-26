@@ -27,43 +27,92 @@ status: validated
 # Tax Filing Basics
 
 ## Core Idea
-The U.S. federal income tax uses a progressive marginal bracket system: higher tax rates apply only to income above each bracket threshold, not to all income. Taxable income equals gross income minus above-the-line deductions minus either the standard deduction or itemized deductions. The difference between a tax deduction (reduces taxable income by the deduction times your marginal rate) and a tax credit (reduces tax owed dollar-for-dollar) is critical. Most employees receive a W-2 and file a Form 1040 annually, reconciling withholding against actual tax liability.
+Once a year a tax return adds up what you earned, works out the tax and compares it with what was paid already. A higher rate falls only on the part of the income above a line, not on all of it. A deduction makes the taxed income smaller. A credit makes the tax itself smaller. If too much was paid, the rest comes back. That is a refund.
 
 ## How It's Best Learned
-Work through a simplified tax scenario by hand: start with gross income, subtract deductions, apply marginal brackets, subtract credits, compare to withholding. This builds intuition that most people never get from using tax software alone.
+1. Make up a country with two rates: 10% on the first 10,000 dollars, 20% on the rest.
+2. Invent a person with an income.
+3. Draw two buckets and pour the income in, first bucket first.
+4. Work out the tax of each bucket and add.
+5. Take a credit off the tax.
+6. Compare with what was paid during the year.
+7. Raise the income by 1,000 and see what is left of it.
+
+If you are stuck, ask: “Does this line touch the income, or the tax?”
 
 ## Common Misconceptions
-- Earning more can put you in a higher tax bracket and reduce take-home pay; marginal brackets mean only the income above the threshold is taxed at the higher rate.
-- A tax refund is a financial gain; it is an interest-free loan to the government — better to adjust withholding and keep the money throughout the year.
+- “A raise can leave me with less because of the bracket.” Only the new dollars above the line pay the higher rate. Some help for low pay can shrink, but that is another rule.
+- “A refund is a gift.” It is your own money, except for some credits.
+- “Deduction and credit are the same.” One makes the income smaller, the other the tax.
+- “More time to file means more time to pay.” It does not.
+- “No form means no tax.” Income counts also without a paper.
 
 ## Questions
 
 ```yaml
-- question: "Suppose the 22% tax bracket covers income from $44,726 to $95,375. You earn $50,000 in taxable income. How much of your income is taxed at the 22% rate?"
+- question: "A made-up country takes 10% of the first 10,000 dollars and 20% of all above. The taxed income is 14,000. How much is the tax?"
   type: multiple-choice
-  options: ["$50,000 — all your income, since you are in the 22% bracket", "$11,000 — the amount above $39,000", "$5,274 — the amount above $44,726", "$50,000 × 22% = $11,000"]
-  answer: 2
-  explanation: "Marginal tax brackets apply only to the income within each bracket's range. Only the income above $44,726 — which is $50,000 − $44,726 = $5,274 — is taxed at 22%. Income below that threshold is taxed at lower rates (10% and 12% for the first two brackets). This is the core mechanic of a progressive tax system."
+  options:
+    - "2,800 dollars"
+    - "1,800 dollars"
+    - "800 dollars"
+    - "1,400 dollars"
+  answer: 1
+  explanation: "10% of 10,000 is 1,000. 20% of 4,000 is 800. 1,000 plus 800 is 1,800. 2,800 takes 20% of everything, 800 forgets the first part."
 
-- question: "Getting a raise that pushes you into a higher tax bracket will result in lower overall take-home pay than before the raise."
+- question: "A raise that reaches a higher bracket makes all of the pay be taxed at the higher rate."
   type: true-false
   answer: false
-  explanation: "This is a very common misconception. Marginal tax brackets mean only the income above the threshold is taxed at the higher rate. Your take-home pay always increases with a raise — you simply pay a higher rate on the increment above the bracket boundary, not on all your income. Moving into a higher bracket never makes you worse off financially."
+  explanation: "Only the part above the line is. What lies below keeps its rate."
 
-- question: "What is the difference between a $1,000 tax deduction and a $1,000 tax credit, and which one reduces your tax bill by more?"
+- question: "The rate is 12%. What does a deduction of 1,000 dollars save, and what does a credit of 1,000 dollars save?"
   type: short-answer
-  answer: "A tax deduction reduces your taxable income by $1,000, which reduces your tax bill by $1,000 multiplied by your marginal tax rate (e.g., $220 if you are in the 22% bracket). A tax credit reduces your tax bill directly by $1,000, dollar for dollar. The credit is worth more."
-  explanation: "Deductions work indirectly: they shrink the income you are taxed on, so the benefit depends on your tax rate. A $1,000 deduction saves a 22% taxpayer $220 but saves a 12% taxpayer only $120. Credits bypass this calculation entirely — they reduce the tax you owe, not the income you are taxed on, and are therefore worth their full face value to everyone."
+  answer: "The deduction saves 120 dollars, the credit 1,000 dollars."
+  explanation: "12% of 1,000 is 120. A credit comes straight off the tax."
 ```
 
 ## Explainer
 
-The U.S. federal income tax looks complicated, but its logic rests on a few ideas that, once clear, make the whole system navigable. The most important of these is **marginal taxation**.
+Mila opens a letter in January. It is form W-2. It shows how much she earned last year and how much tax was taken off. Now she files a tax return, a form that goes to the tax office. It asks one thing: was what she paid too much, too little or just right?
 
-A marginal tax bracket system taxes different portions of your income at different rates. Imagine the brackets as a set of stacked buckets: the first $11,600 of taxable income fills the 10% bucket (you pay 10% on that amount). The next chunk fills a 12% bucket. And so on, up through higher brackets. The key insight is that *only the income in each bucket is taxed at that bucket's rate* — not your total income. So when people say "I'm in the 22% bracket," they mean their last dollar of income is taxed at 22%. Most of their income is taxed at lower rates. This is why crossing into a higher bracket never makes you take home less — you cannot be penalized for earning more.
+We make up a country with easy numbers. Everybody takes off 10,000 dollars first. The next 10,000 are taxed at 10%, and all above at 20%.
 
-To calculate how much you actually owe, you start with **gross income** (everything you earned), then subtract **deductions** to arrive at **taxable income**. You can claim the standard deduction (a flat amount set by Congress, adjusted each year) or itemize deductions like mortgage interest and charitable contributions. Most people claim the standard deduction because it exceeds their itemized deductions. Once you have taxable income, you apply the marginal brackets to calculate your preliminary tax liability.
+Mila earned 26,000.
 
-Then comes the crucial distinction between **deductions** and **credits**. A deduction reduces your taxable income — so a $1,000 deduction is worth only $220 to a taxpayer in the 22% bracket, because it reduces the income being taxed, not the tax itself. A **credit** directly reduces the tax you owe, dollar for dollar — a $1,000 credit saves $1,000 for everyone, regardless of tax bracket. Credits are generally more valuable than deductions of the same size.
+26,000 less 10,000 is 16,000.
 
-Throughout the year, your employer withholds taxes from each paycheck based on the W-4 you filed. When you file your annual return (typically on Form 1040 by April 15), you reconcile those withholdings against your actual tax liability. If you withheld too much, you get a refund. If too little, you owe the difference. A large refund sounds like a win, but it means you gave the government an interest-free loan for up to a year — money you could have kept in your account earning interest. Adjusting your W-4 to align withholding with actual liability is the financially optimal approach.
+That is her taxed income. The form calls it taxable income.
+
+Think of buckets. The first holds 10,000.
+
+10% of 10,000 is 1,000.
+
+What is left goes into the second bucket.
+
+16,000 less 10,000 is 6,000.
+20% of 6,000 is 1,200.
+1,000 plus 1,200 is 2,200.
+
+That is the tax.
+
+People say, “Mila is in the 20% bracket.” A bracket is a slice of income with its own rate. It does not mean 20% of everything. Only the second bucket pays 20%.
+
+Mila has a credit of 300 for a course. A credit comes off the tax.
+
+2,200 less 300 is 1,900.
+
+A deduction of 300 would have come off the income instead. It would have saved 60, since 20% of 300 is 60.
+
+During the year, 2,050 were taken off her pay.
+
+2,050 less 1,900 is 150.
+
+These 150 come back to her. That is a refund, and it is her own money.
+
+In the United States it works the same way, with more buckets. In 2026 a single person takes off 16,100 as the standard deduction, and the first two rates are 10% and 12%. The amounts change every year.
+
+The day is usually April 15. A person can ask for more time to file, but the payment is still due in April.
+
+Many people can get free help from trained volunteers. The IRS, the US tax office, calls it VITA.
+
+Some credits can pay out more than the tax itself.

@@ -1,0 +1,196 @@
+{
+ "title": "Leading and line spacing",
+ "intro": "You are learning how the distance between lines is measured, and how it changes the height of a text. You also learn when a rule of thumb needs a second look.",
+ "errors": {
+  "takes-the-gap": {
+   "means": "The word “spacing” can sound like the gap alone.",
+   "next": "Put your finger on one baseline and then on the next."
+  },
+  "forgets-the-line-count": {
+   "means": "Two things decide the height, and it is easy to look at one only.",
+   "next": "Work out lines times leading, before and after."
+  },
+  "wrong-sum": {
+   "means": "Type size and leading are easy to mix up.",
+   "next": "Ask which number belongs to the letters and which to the distance between baselines."
+  },
+  "one-number-for-all": {
+   "means": "A rule of thumb can sound like a law.",
+   "next": "Ask how long the line is and how large the type."
+  },
+  "guesses-from-the-word": {
+   "means": "The word is spelled like “to lead”, so it invites a guess.",
+   "next": "Think of what printers once put between the rows."
+  }
+ },
+ "tasks": {
+  "baseline-to-baseline": {
+   "title": "Baseline to baseline",
+   "about": "This checks that you can work with leading and judge claims about it."
+  },
+  "taller-or-shorter": {
+   "title": "Taller or shorter?",
+   "about": "This checks that you can tell how a change affects the height of a text."
+  },
+  "fill-the-page": {
+   "title": "Fill the page",
+   "materials": "two sheets of paper, ruler, pencil, a book to copy from",
+   "setup": "Leading on sheet one: {a}.\nOn sheet two: {b}.",
+   "say": "Draw a field 12 centimeters high on each sheet. First work out how many baselines fit into each, and write the numbers down. Rule the baselines. Copy the same text from a book into both fields, with letters of the same size.\nOn which line does each one end? Explain in one sentence why the second needs more paper although no word was added.",
+   "watch": [
+    {
+     "see": "If you get one line more or fewer than planned:",
+     "means": "Your first baseline lies below the top edge.",
+     "next": "Say where you started to count."
+    },
+    {
+     "see": "If the letters grew on the second sheet:",
+     "means": "Wide rows tempt the hand.",
+     "next": "Draw a light line for the height of the small x."
+    },
+    {
+     "see": "If you measured the white strip:",
+     "means": "That is the gap, not the leading.",
+     "next": "Lay the ruler from baseline to baseline."
+    }
+   ]
+  },
+  "big-title-small-text": {
+   "title": "Big title, small text",
+   "materials": "paper, pencil, ruler, scissors",
+   "setup": "Your title: {t}.",
+   "say": "Letter it in two lines, tall letters about 2 centimeters high, and cut the lines apart. Set the baselines two letter heights apart. Move them closer step by step until they read as one title and nothing touches. Measure from baseline to baseline.\nDo the same with two lines of ordinary handwriting. Divide each distance by the letter height. Are the two numbers equal? Let someone else lay the strips too, or try again tomorrow.",
+   "watch": [
+    {
+     "see": "If the tail of a g or p touches a tall letter:",
+     "means": "The words decide too, not only the numbers.",
+     "next": "Move the lower line a little sideways, or give more room."
+    },
+    {
+     "see": "If both numbers are the same:",
+     "means": "That happens, and the rule of thumb is no law.",
+     "next": "Try a longer title."
+    },
+    {
+     "see": "If two people stop at different places:",
+     "means": "Part of it is taste.",
+     "next": "Write down the range instead of one number."
+    }
+   ],
+   "safety": "Scissors: cut at a table, away from your fingers."
+  }
+ },
+ "lines": {
+  "work.i1": "How much of the leading is extra room? Tap one. Then tap the check mark.",
+  "work.i1.why": "Leading runs from baseline to baseline. Take off the type size: 24 − 16 = 8.",
+  "work.i2": "How much of the leading is extra room? Tap one. Then tap the check mark.",
+  "work.i2.why": "Leading runs from baseline to baseline. Take off the type size: 18 − 12 = 6.",
+  "work.i3": "How much of the leading is extra room? Tap one. Then tap the check mark.",
+  "work.i3.why": "Leading runs from baseline to baseline. Take off the type size: 26 − 20 = 6.",
+  "work.i4": "How much of the leading is extra room? Tap one. Then tap the check mark.",
+  "work.i4.why": "Leading runs from baseline to baseline. Take off the type size: 13 − 10 = 3.",
+  "work.i5": "How much of the leading is extra room? Tap one. Then tap the check mark.",
+  "work.i5.why": "Leading runs from baseline to baseline. Take off the type size: 27 − 18 = 9.",
+  "work.i6": "How far is it from baseline to baseline? Tap one. Then tap the check mark.",
+  "work.i6.why": "150 percent of 20 is 30. The extra room alone would be 10.",
+  "work.i7": "How far is it from baseline to baseline? Tap one. Then tap the check mark.",
+  "work.i7.why": "125 percent of 16 is 20. The extra room alone would be 4.",
+  "work.i8": "How far is it from baseline to baseline? Tap one. Then tap the check mark.",
+  "work.i8.why": "110 percent of 40 is 44. The extra room alone would be 4.",
+  "work.i9": "How far is it from baseline to baseline? Tap one. Then tap the check mark.",
+  "work.i9.why": "150 percent of 12 is 18. The extra room alone would be 6.",
+  "work.i10": "How far is it from baseline to baseline? Tap one. Then tap the check mark.",
+  "work.i10.why": "120 percent of 30 is 36. The extra room alone would be 6.",
+  "work.i11": "How far is it from baseline to baseline? Tap one. Then tap the check mark.",
+  "work.i11.why": "125 percent of 24 is 30. The extra room alone would be 6.",
+  "work.i12": "What is the leading in percent of the type size? Tap one. Then tap the check mark.",
+  "work.i12.why": "24 ÷ 16 = 1.5, and that is 150 percent.",
+  "work.i13": "What is the leading in percent of the type size? Tap one. Then tap the check mark.",
+  "work.i13.why": "24 ÷ 20 = 1.2, and that is 120 percent.",
+  "work.i14": "What is the leading in percent of the type size? Tap one. Then tap the check mark.",
+  "work.i14.why": "14 ÷ 10 = 1.4, and that is 140 percent.",
+  "work.i15": "What is the leading in percent of the type size? Tap one. Then tap the check mark.",
+  "work.i15.why": "44 ÷ 40 = 1.1, and that is 110 percent.",
+  "work.i16": "About how many lines fit? Tap one. Then tap the check mark.",
+  "work.i16.why": "Each line takes up 24 px, not 16 and not 8. 240 ÷ 24 = 10.",
+  "work.i17": "About how many lines fit? Tap one. Then tap the check mark.",
+  "work.i17.why": "Each line takes up 20 px, not 14 and not 6. 360 ÷ 20 = 18.",
+  "work.i18": "About how many lines fit? Tap one. Then tap the check mark.",
+  "work.i18.why": "Each line takes up 25 px, not 18 and not 7. 300 ÷ 25 = 12.",
+  "work.i19": "About how many lines fit? Tap one. Then tap the check mark.",
+  "work.i19.why": "Each line takes up 30 px, not 20 and not 10. 420 ÷ 30 = 14.",
+  "work.i20": "About how many lines fit? Tap one. Then tap the check mark.",
+  "work.i20.why": "Each line takes up 15 px, not 10 and not 5. 180 ÷ 15 = 12.",
+  "work.i21": "What will you see? Tap one. Then tap the check mark.",
+  "work.i21.why": "The baselines are only 8 px apart, but the letters need 16. Whoever set this took leading for the gap.",
+  "work.i22": "Where does the browser put the extra 8 px? Tap one. Then tap the check mark.",
+  "work.i22.why": "Web pages split the extra room into two halves.",
+  "work.i23": "What happens to a title of two lines? Tap one. Then tap the check mark.",
+  "work.i23.why": "Baselines 16.5 px apart are too close for letters of 30 px. A bare number such as 1.1 would grow with the title.",
+  "work.i24": "What is the line height of the title? Tap one. Then tap the check mark.",
+  "work.i24.why": "A bare number multiplies the size of each part: 40 × 1.5 = 60.",
+  "work.i25": "What do designers usually try? Tap one. Then tap the check mark.",
+  "work.i25.why": "The extra room is 30 px here. Large type often gets 100 to 120 percent.",
+  "work.i26": "What are two sensible repairs? Tap one. Then tap the check mark.",
+  "work.i26.why": "The eye has a long way back to the next line. Room or a shorter way can help.",
+  "work.i27": "Why can that work? Tap one. Then tap the check mark.",
+  "work.i27.why": "With about 30 characters a line, the next line is easy to find. Narrow columns have more lines, not fewer.",
+  "work.i28": "What is the trouble with this sentence? Tap one. Then tap the check mark.",
+  "work.i28.why": "It is a rule of thumb. Line length, typeface and readers all matter, and the strict web level starts at 150.",
+  "work.i29": "What may you say after this? Tap one. Then tap the check mark.",
+  "work.i29.why": "A small study speaks for its readers. It neither proves nor breaks a rule for everyone.",
+  "work.i30": "Where does it come from? Tap one. Then tap the check mark.",
+  "work.i30.why": "Printers with metal type put thin strips of the metal lead between the rows.",
+  "work.i31": "Which one looks more crowded? Tap one. Then tap the check mark.",
+  "work.i31.why": "Tall small letters fill more of the strip. Types like A often get more leading.",
+  "work.i32": "Did she measure the leading? Tap one. Then tap the check mark.",
+  "work.i32.why": "Leading goes from baseline to baseline. She measured the white strip between tall letters and the line above.",
+  "work.i33": "How many sheets does the text need now? Tap one. Then tap the check mark.",
+  "work.i33.why": "30 lines × 20 = 600 px for one sheet. 30 × 30 = 900, and 900 ÷ 600 = 1.5.",
+  "work.i34": "What does its leading do inside the caption? Tap one. Then tap the check mark.",
+  "work.i34.why": "Leading works between lines. With one line there is no next baseline in the caption.",
+  "tall": "The type size stays the same. What happens to the height of the text? Tap one. Then tap the check mark.",
+  "tall.u": "Lines times leading is more than before.",
+  "tall.d": "Lines times leading is less than before.",
+  "tall.e": "Lines times leading is the same as before.",
+  "tall.w1": "Before: 18 lines × 30 = 540 px. After: 24 lines × 24 = 576 px.",
+  "tall.w2": "Before: 15 lines × 24 = 360 px. After: 20 lines × 20 = 400 px.",
+  "tall.w3": "Before: 40 lines × 16 = 640 px. After: 24 lines × 30 = 720 px.",
+  "tall.w4": "Before: 12 lines × 20 = 240 px. After: 10 lines × 27 = 270 px.",
+  "tall.w5": "Before: 15 lines × 27 = 405 px. After: 40 lines × 20 = 800 px.",
+  "tall.w6": "Before: 10 lines × 24 = 240 px. After: 20 lines × 18 = 360 px.",
+  "tall.w7": "Before: 20 lines × 30 = 600 px. After: 40 lines × 27 = 1080 px.",
+  "tall.w8": "Before: 16 lines × 20 = 320 px. After: 16 lines × 30 = 480 px.",
+  "tall.w9": "Before: 10 lines × 16 = 160 px. After: 18 lines × 16 = 288 px.",
+  "tall.w10": "Before: 9 lines × 18 = 162 px. After: 10 lines × 18 = 180 px.",
+  "tall.w11": "Before: 6 lines × 18 = 108 px. After: 8 lines × 18 = 144 px.",
+  "tall.w12": "Before: 15 lines × 20 = 300 px. After: 24 lines × 20 = 480 px.",
+  "tall.w13": "Before: 9 lines × 18 = 162 px. After: 12 lines × 18 = 216 px.",
+  "tall.w14": "Before: 16 lines × 24 = 384 px. After: 18 lines × 16 = 288 px.",
+  "tall.w15": "Before: 30 lines × 24 = 720 px. After: 15 lines × 27 = 405 px.",
+  "tall.w16": "Before: 9 lines × 30 = 270 px. After: 12 lines × 20 = 240 px.",
+  "tall.w17": "Before: 12 lines × 27 = 324 px. After: 15 lines × 20 = 300 px.",
+  "tall.w18": "Before: 40 lines × 18 = 720 px. After: 15 lines × 27 = 405 px.",
+  "tall.w19": "Before: 9 lines × 30 = 270 px. After: 16 lines × 16 = 256 px.",
+  "tall.w20": "Before: 30 lines × 16 = 480 px. After: 18 lines × 24 = 432 px.",
+  "tall.w21": "Before: 20 lines × 20 = 400 px. After: 15 lines × 20 = 300 px.",
+  "tall.w22": "Before: 16 lines × 20 = 320 px. After: 16 lines × 16 = 256 px.",
+  "tall.w23": "Before: 24 lines × 30 = 720 px. After: 24 lines × 24 = 576 px.",
+  "tall.w24": "Before: 24 lines × 24 = 576 px. After: 24 lines × 16 = 384 px.",
+  "tall.w25": "Before: 12 lines × 20 = 240 px. After: 12 lines × 18 = 216 px.",
+  "tall.w26": "Before: 10 lines × 24 = 240 px. After: 10 lines × 16 = 160 px.",
+  "tall.w27": "Before: 12 lines × 30 = 360 px. After: 15 lines × 24 = 360 px.",
+  "tall.w28": "Before: 30 lines × 16 = 480 px. After: 20 lines × 24 = 480 px.",
+  "tall.w29": "Before: 40 lines × 18 = 720 px. After: 30 lines × 24 = 720 px.",
+  "tall.w30": "Before: 20 lines × 18 = 360 px. After: 15 lines × 24 = 360 px.",
+  "tall.w31": "Before: 15 lines × 20 = 300 px. After: 10 lines × 30 = 300 px.",
+  "tall.w32": "Before: 20 lines × 27 = 540 px. After: 30 lines × 18 = 540 px.",
+  "tall.w33": "Before: 12 lines × 20 = 240 px. After: 8 lines × 30 = 240 px.",
+  "tall.w34": "Before: 40 lines × 18 = 720 px. After: 24 lines × 30 = 720 px.",
+  "tall.w35": "Before: 15 lines × 24 = 360 px. After: 18 lines × 20 = 360 px.",
+  "tall.w36": "Before: 18 lines × 30 = 540 px. After: 30 lines × 18 = 540 px.",
+  "tall.w37": "Before: 20 lines × 18 = 360 px. After: 15 lines × 24 = 360 px.",
+  "tall.w38": "Before: 8 lines × 18 = 144 px. After: 6 lines × 24 = 144 px.",
+  "tall.w39": "Before: 24 lines × 18 = 432 px. After: 18 lines × 24 = 432 px."
+ }
+}

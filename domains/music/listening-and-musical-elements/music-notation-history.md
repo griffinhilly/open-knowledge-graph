@@ -21,52 +21,76 @@ status: draft
 # The History of Music Notation
 
 ## Core Idea
-Music notation evolved over centuries from simple memory aids to the detailed system used today. Ancient Greeks used letter-based notation, medieval monks developed neumes (shapes above text to show melodic direction), and by the 1600s the modern five-line staff was standard. Not all cultures use Western notation; tablature, number notation, and oral tradition are equally valid systems for preserving and transmitting music.
+People have written music down in many ways, for more than 3,000 years. Each system writes what its players need: height, length, or where to put the fingers. Neumes, the staff, tablature, number notation and braille music are examples. Much music is taught by ear, with long and exact training. No system has replaced all others.
 
 ## How It's Best Learned
-Examine examples of notation from different historical periods and cultures. Try reading simple neumes and discuss how much information they convey compared to modern notation. Explore tablature for guitar or ukulele and compare it to standard notation of the same music.
+You can work alone or with any partner.
+
+1. Write the numbers 1 1 5 5 6 6 5. The number 1 is the home note, and a line after a number makes it longer.
+2. Write the same tune as signs like neumes: only up, down or same.
+3. Write it as a tab for one string: 0 0 7 7 9 9 7. Each number is a fret.
+4. Ask of each: does it tell height, length or finger place?
+5. Wait a day, then play or trace the tune from one of the three.
+
+If you do not use hearing, compare the drawings, or feel the tune as heights on a ladder. If you are stuck, write down what you had to guess. That is what the system leaves out.
+
+Keep the volume so low that you can talk over it; headphones low, or none; sing, do not shout.
 
 ## Common Misconceptions
-- Thinking music notation was invented all at once; it evolved gradually over more than a thousand years.
-- Believing Western staff notation is the only way to write music down; many systems exist worldwide.
-- Assuming oral tradition is inferior to written notation; many complex musical traditions have thrived for centuries without notation.
+- “Someone invented notation once.” It began several times, in several places.
+- A tempting thought: “the old signs were bad staff notation.” Neumes reminded singers who knew the tune, and that was their job.
+- “Tabs are for beginners.” Tablature is centuries old. It tells what a staff leaves out: where to put the fingers.
+- Not so: “no writing, no order.” Music taught by ear can be long, exact and strict.
+- “The staff tells everything.” Touch, small delays and tone color are mostly left open.
 
 ## Questions
 
 ```yaml
-- question: "Why did music notation develop historically?"
+- question: "A singer of the 10th century knows a chant by heart. What do neumes above the words give?"
   type: multiple-choice
-  options: ["To make music harder to learn", "To preserve and communicate musical ideas so they could be performed by others without the composer present", "Because it looked beautiful", "To replace the need for ear training"]
+  options: ["The exact speed", "The shape of the tune", "The names of the chords", "The place of the fingers"]
   answer: 1
-  explanation: "Notation emerged as a solution to the problem of how to teach and preserve music. Without notation, knowledge had to be passed orally from performer to performer."
+  explanation: "Early neumes show where the voice rises and falls. They remind someone who has learned the tune by ear."
 
 - question: "Modern staff notation has remained completely unchanged since its invention."
   type: true-false
   answer: false
   explanation: "While the basic system is very old, notation has evolved significantly to include new symbols, techniques, and ways of representing sound."
 
-- question: "Before the development of modern staff notation, how were musicians most likely to learn pieces?"
+- question: "A guitar tab shows the number 3 on one of its lines. What does it tell?"
   type: multiple-choice
-  options: ["From written scores identical to modern notation", "From memory and by ear, learning directly from a teacher", "From recordings and video", "There was no way to learn music"]
-  answer: 1
-  explanation: "Before notation, music was transmitted orally. A student would learn by listening and imitating a teacher over time."
+  options: ["Hold the note for three beats", "Play the third note of the scale", "Press at the third fret", "Use three fingers"]
+  answer: 2
+  explanation: "Each line of the tab is a string, each number a fret. How long the note lasts must be shown in another way."
 
 - question: "All music in the world uses the same notational system as Western classical music."
   type: true-false
   answer: false
   explanation: "Many musical traditions use different notational systems or rely on oral transmission rather than written notation."
 
-- question: "How might the development of music notation have changed the way composers could think about and create music?"
+- question: "Choose one system of notation. What does it tell the player, and what does it leave out?"
   type: short-answer
-  answer: "Example: With notation, composers could write more complex pieces because they didn't have to memorize everything or teach it all to performers verbally. They could write for many instruments with different parts (orchestration). Notation allowed longer, more ambitious compositions. It also let composers share ideas across distances and time, and allowed study and analysis of compositions."
-  explanation: "A good answer recognizes that notation enabled complexity, scale, and sharing, and freed composers from the constraints of oral transmission."
+  answer: "Example: guitar tab tells which string and fret to use. It often leaves out how long a note lasts, so you need to know the song. Neumes, numbers, staff or braille music are right choices too."
+  explanation: "A good answer names one thing the system tells and one thing it leaves open."
 
 ```
 
 ## Explainer
 
-**Music notation** is a system for writing down music so that someone else can read it and perform it. The development of notation in Western music history was a solution to a practical problem: how do you teach and preserve music without relying on memory and direct oral transmission? Before notation existed, the only way to learn music was by ear, listening to a teacher and imitating them over a long period.
+**Notation** is a set of signs that lets someone play what they do not hear at that moment.
 
-The modern **staff notation** system developed gradually over centuries. Early systems used different symbols and were less precise. The modern system uses a five-line staff, notes placed on lines and spaces to show pitch, symbols for duration, and various other marks to show dynamics, articulation, and expression. This system allowed composers to write complex pieces with multiple independent parts (for different instruments), because they could be very specific about what each musician should play.
+People have done this for a very long time. Around 1400 BCE, people in Ugarit, in today’s Syria, pressed a hymn with music signs into clay. The Seikilos stone, from the 1st or 2nd century, has a whole short song with Greek letters above the words.
 
-Notation fundamentally changed what was possible in music. Before notation, pieces had to be relatively simple and memorizable. With notation, composers could write long symphonies, operas, and chamber works with intricate details. They could write music for multiple instruments with complex rhythmic relationships that would be impossible to transmit orally. Notation also created a historical record—we can still study Bach and Beethoven and Brahms because their music is written down. However, notation is still just a tool, not the totality of music. Performers must still use judgment, ear, and artistry to bring notation to life. And many musical traditions in the world rely on oral transmission or use notational systems very different from Western staff notation.
+From about the 9th century, **neumes** above the words of chants in Europe showed the shape of the tune. In the 11th century, Guido of Arezzo taught with lines a third apart. The staff grew from there, at first often with four lines. In 1501, Petrucci in Venice printed the first book of music in several voices with movable type.
+
+Elsewhere there are other systems. In China, a scroll from about the 7th century writes out a guqin piece in words. The guqin is a zither. Its tablature came later, and there is gongche notation too. In South India, note signs were cut into the rock of Kudumiyanmalai in the 7th or 8th century. Korea has jeongganbo, where each box is a unit of time. Number notation is used in China and on Java, and sargam in India. Braille music, from the 19th century, is read with the fingertips and uses the six dots of braille.
+
+In the Nashville number system, a number stands for a whole chord. Graphic notation uses shapes and drawings and leaves much to the player.
+
+**A worked example: three systems.** In number notation with 1 = C, the figure 3 is E. A dot above it means one octave higher. A plain figure lasts one beat, and a 0 is a beat of silence. Each dash after it adds a beat. A line under it halves it, and a dot at its side adds half. In a tab for the thin E string, a 0 is the open string, E. A 3 is G, three half steps higher. On a staff, you must read the clef first, the sign that says which line is which note.
+
+Each system writes what its players need. Neumes reminded singers who already knew the tune. Tablature tells where to put the fingers, which a staff leaves out. A staff leaves touch, small delays and tone color mostly open.
+
+Ask of each sign: does it show height, length, or what your hands do?
+
+Many traditions are taught by ear, with strict training. Writing is a help, not a rank. Today all these systems are in use side by side.

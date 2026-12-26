@@ -1,0 +1,858 @@
+{
+ "topic": "still-life-lighting-and-shadow-placement",
+ "learner": "self",
+ "understand": {
+  "one": "one main lamp gives every thing one light side, one dark side and one shadow, all fitting together",
+  "length": "a low lamp makes long shadows, a high lamp short ones; at the same height, a lamp farther to the side makes them longer",
+  "side": "shadows fall away from the lamp; moving the lamp round the table turns them",
+  "soft": "a wide lamp near the things gives soft edges; the same lamp farther away, or a small one, gives sharper edges",
+  "fill": "a white card on the dark side makes the dark lighter, a dark cloth keeps it dark",
+  "aim": "choose the light for an aim: calm, drama, one thing in the center of attention, two things joined by a shadow; a cast shadow is a shape in the picture"
+ },
+ "can": {
+  "length": {
+   "claim": "recognize",
+   "does": "tells what a change of the lamp does to the length of a shadow"
+  },
+  "plan": {
+   "claim": "explain",
+   "does": "predicts side, length and edge, and finds what spoils a setup"
+  },
+  "aim": {
+   "claim": "transfer",
+   "does": "chooses a light for an aim and gives reasons"
+  },
+  "hit": {
+   "claim": "produce",
+   "does": "places a lamp so that a shadow does a job"
+  }
+ },
+ "errors": {
+  "mixes-up-height": {
+   "looks": "expects long shadows from a high lamp",
+   "suggests": "tall and long may sound alike",
+   "next": "think of noon and evening"
+  },
+  "mixes-up-distance": {
+   "looks": "thinks that a closer lamp gives sharper edges",
+   "suggests": "near sounds strong",
+   "next": "the closer the lamp, the wider it is seen from the table"
+  },
+  "thinks-brightness-changes-shape": {
+   "looks": "expects brighter light or other colors to change length or side",
+   "suggests": "everything looks different",
+   "next": "the shape comes from the places of lamp, thing and table"
+  },
+  "adds-more-lamps": {
+   "looks": "mends with a second lamp",
+   "suggests": "more light seems better",
+   "next": "count the shadows: they multiply"
+  },
+  "forgets-the-aim": {
+   "looks": "chooses light by habit",
+   "suggests": "one setup is often taught as right",
+   "next": "say first what the picture should tell"
+  },
+  "overlooks-a-move": {
+   "looks": "may be overlooking that the light now comes in at another slant, or that the thing has another height",
+   "suggests": "You may be overlooking that the light now comes in at another slant, or that the thing has another height",
+   "next": "Ask: did the lamp or the cup move, or did the height of the thing change?"
+  },
+  "expects-a-change-each-time": {
+   "looks": "may be expecting another length because something looks different",
+   "suggests": "You may be expecting another length because something looks different",
+   "next": "Ask: are lamp, cup and table still in the same places to each other?"
+  },
+  "covers-a-lamp": {
+   "looks": "may be thinking that a thin cloth or a short time makes it safe",
+   "suggests": "You may be thinking that a thin cloth or a short time makes it safe",
+   "next": "Leave every lamp bare. Choose a wide window for soft light"
+  }
+ },
+ "tasks": [
+  {
+   "id": "longer-shorter-or-same",
+   "can": "length",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "length",
+    "groups": {
+     "l": "it gets longer",
+     "s": "it gets shorter",
+     "n": "its length stays"
+    },
+    "items": [
+     {
+      "t": "The lamp is lowered until it is only a little higher than the rim.",
+      "g": "l",
+      "e": {
+       "s": "mixes-up-height",
+       "n": "overlooks-a-move"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The lamp keeps its height and slides away to the side.",
+      "g": "l",
+      "e": {
+       "s": "mixes-up-height",
+       "n": "overlooks-a-move"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The cup is swapped for a vase twice as tall.",
+      "g": "l",
+      "e": {
+       "s": "mixes-up-height",
+       "n": "overlooks-a-move"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "You take away the two books on which the lamp stood.",
+      "g": "l",
+      "e": {
+       "s": "mixes-up-height",
+       "n": "overlooks-a-move"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A second cup is stacked on the first one.",
+      "g": "l",
+      "e": {
+       "s": "mixes-up-height",
+       "n": "overlooks-a-move"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "You slide the cup away from the lamp. The lamp stays.",
+      "g": "l",
+      "e": {
+       "s": "mixes-up-height",
+       "n": "overlooks-a-move"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The bendy neck of the lamp is bent down, so the bulb sinks by a hand.",
+      "g": "l",
+      "e": {
+       "s": "mixes-up-height",
+       "n": "overlooks-a-move"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A long spoon is stood upright in the cup and sticks out at the top.",
+      "g": "l",
+      "e": {
+       "s": "mixes-up-height",
+       "n": "overlooks-a-move"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Late sun takes the place of noon sun.",
+      "g": "l",
+      "e": {
+       "s": "mixes-up-height",
+       "n": "overlooks-a-move"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "You turn a low box from its flat side onto its end, so it stands tall.",
+      "g": "l",
+      "e": {
+       "s": "mixes-up-height",
+       "n": "overlooks-a-move"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The lamp is raised by the length of your arm.",
+      "g": "s",
+      "e": {
+       "l": "mixes-up-height",
+       "n": "overlooks-a-move"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The lamp keeps its height and slides closer to the cup.",
+      "g": "s",
+      "e": {
+       "l": "mixes-up-height",
+       "n": "overlooks-a-move"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The cup is swapped for a flat dish.",
+      "g": "s",
+      "e": {
+       "l": "mixes-up-height",
+       "n": "overlooks-a-move"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "You put a thick block under the lamp.",
+      "g": "s",
+      "e": {
+       "l": "mixes-up-height",
+       "n": "overlooks-a-move"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "You slide the cup toward the lamp. The lamp stays.",
+      "g": "s",
+      "e": {
+       "l": "mixes-up-height",
+       "n": "overlooks-a-move"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "You take the tall spoon out of the cup.",
+      "g": "s",
+      "e": {
+       "l": "mixes-up-height",
+       "n": "overlooks-a-move"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The lamp is hung from the ceiling, almost above the cup.",
+      "g": "s",
+      "e": {
+       "l": "mixes-up-height",
+       "n": "overlooks-a-move"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A clay post on the table is pressed down to half its height.",
+      "g": "s",
+      "e": {
+       "l": "mixes-up-height",
+       "n": "overlooks-a-move"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "You lay a tall box down on its side.",
+      "g": "s",
+      "e": {
+       "l": "mixes-up-height",
+       "n": "overlooks-a-move"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Noon sun takes the place of early morning sun.",
+      "g": "s",
+      "e": {
+       "l": "mixes-up-height",
+       "n": "overlooks-a-move"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The red cup is swapped for a blue one of the same form and size.",
+      "g": "n",
+      "e": {
+       "l": "expects-a-change-each-time",
+       "s": "expects-a-change-each-time"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The lamp is switched to a brighter step.",
+      "g": "n",
+      "e": {
+       "l": "expects-a-change-each-time",
+       "s": "expects-a-change-each-time"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "You carry the lamp round the table in a circle, always at one height and one distance.",
+      "g": "n",
+      "e": {
+       "l": "expects-a-change-each-time",
+       "s": "expects-a-change-each-time"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A white card is set up on the dark side, out of the way.",
+      "g": "n",
+      "e": {
+       "l": "expects-a-change-each-time",
+       "s": "expects-a-change-each-time"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "You put an apple on the far side of the lamp, away from cup and shadow.",
+      "g": "n",
+      "e": {
+       "l": "expects-a-change-each-time",
+       "s": "expects-a-change-each-time"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The wall behind the table is hung with a dark cloth.",
+      "g": "n",
+      "e": {
+       "l": "expects-a-change-each-time",
+       "s": "expects-a-change-each-time"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "You sit down on a lower chair to draw.",
+      "g": "n",
+      "e": {
+       "l": "expects-a-change-each-time",
+       "s": "expects-a-change-each-time"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Table, cup and lamp are pushed together, all by one step, to the left.",
+      "g": "n",
+      "e": {
+       "l": "expects-a-change-each-time",
+       "s": "expects-a-change-each-time"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "You fill the cup with water up to the rim.",
+      "g": "n",
+      "e": {
+       "l": "expects-a-change-each-time",
+       "s": "expects-a-change-each-time"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A lamp with yellow light stands where the white one stood.",
+      "g": "n",
+      "e": {
+       "l": "expects-a-change-each-time",
+       "s": "expects-a-change-each-time"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "plan-the-light",
+   "can": "plan",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "plan",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A pear between two equal lamps, left and right. Your drawing looks flat and muddled.",
+      "a": "switch one lamp off",
+      "no": {
+       "add a third lamp in front": "adds-more-lamps",
+       "take brighter bulbs": "thinks-brightness-changes-shape"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "You want long shadows that lead into the picture.",
+      "a": "low, at the side",
+      "no": {
+       "high, over the things": "mixes-up-height",
+       "right beside your head": "forgets-the-aim"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Same lamp, same height. You move it from arm’s length to three arm’s lengths away.",
+      "a": "They get sharper.",
+      "no": {
+       "They get softer.": "mixes-up-distance",
+       "They keep the same edge.": "mixes-up-distance"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "You want softer edges. The lamp has a wide white shade.",
+      "a": "close to the things",
+      "no": {
+       "far across the room": "mixes-up-distance",
+       "It makes no difference.": "mixes-up-distance"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A page says, “Closer light, harder shadows.”",
+      "a": "hold a pencil over paper",
+      "no": {
+       "count the lamps in a photo": "adds-more-lamps",
+       "compare a red and a blue cup": "thinks-brightness-changes-shape"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The jar’s shadow falls right over the small plum, and you can hardly see the plum.",
+      "a": "move the lamp a little round the table",
+      "no": {
+       "take a brighter lamp": "thinks-brightness-changes-shape",
+       "draw the plum with a thick outline": "forgets-the-aim"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Two apples stand far apart and look as if they do not belong together.",
+      "a": "a long shadow",
+      "no": {
+       "a lamp for each apple": "adds-more-lamps",
+       "brighter light on both": "thinks-brightness-changes-shape"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The dark side of a white jug looks black. You would like to see its handle there.",
+      "a": "a white card on the dark side",
+      "no": {
+       "a black cloth on the dark side": "forgets-the-aim",
+       "a brighter main lamp only": "thinks-brightness-changes-shape"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "You want strong drama, with deep dark. A white wall stands right beside the dark side.",
+      "a": "hang a dark cloth before the wall",
+      "no": {
+       "set up a white card as well": "forgets-the-aim",
+       "add a lamp on the dark side": "adds-more-lamps"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Aim: a quiet picture with gentle shades.",
+      "a": "a wide window with a gray sky",
+      "no": {
+       "a small flashlight from far away": "mixes-up-distance",
+       "low evening sun": "mixes-up-height"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Aim: you want to show every bump of an orange.",
+      "a": "flat, along the skin",
+      "no": {
+       "straight from the front": "forgets-the-aim",
+       "from all sides at once": "adds-more-lamps"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The lamp stands to the left. In your drawing one shadow falls to the right, one to the left.",
+      "a": "One shadow follows no lamp.",
+      "no": {
+       "The lamp was too bright.": "thinks-brightness-changes-shape",
+       "One thing was too tall.": "mixes-up-height"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "You draw for three days by a window. Each time the shadows lie elsewhere.",
+      "a": "a lamp",
+      "no": {
+       "a thicker pencil": "forgets-the-aim",
+       "a second window": "adds-more-lamps"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The lamp is lower than the top of a tall vase.",
+      "a": "It never ends there.",
+      "no": {
+       "It gets very short.": "mixes-up-height",
+       "It goes to the lamp side.": "mixes-up-height"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You draw a cast shadow that touches both bottle and plate. A friend calls it “only a leftover of the lamp”.",
+      "a": "It is a shape that I placed.",
+      "no": {
+       "It should be rubbed out.": "forgets-the-aim",
+       "It should be as light as the table.": "forgets-the-aim"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Which note helps you set up the same light again tomorrow?",
+      "a": "“lamp left, 40 high, 50 away”",
+      "no": {
+       "“lamp very bright, nice”": "thinks-brightness-changes-shape",
+       "“light as usual”": "forgets-the-aim"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You have a flashlight and a small cup. You want its shadow to end exactly at a pencil mark. It is too short.",
+      "a": "lower the flashlight",
+      "no": {
+       "raise the flashlight": "mixes-up-height",
+       "make it brighter": "thinks-brightness-changes-shape"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Someone wants to lay a cloth over a hot bulb to soften the light.",
+      "a": "No, it can catch fire.",
+      "no": {
+       "Yes, if the cloth is thin.": "covers-a-lamp",
+       "Yes, but only for a short time.": "covers-a-lamp"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You swap a lamp at the front for the same lamp at the side.",
+      "a": "a dark side",
+      "no": {
+       "a second shadow": "adds-more-lamps",
+       "a brighter color": "thinks-brightness-changes-shape"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The still life looks good, but all eyes go to a bright spoon at the edge.",
+      "a": "leave the spoon in a shadow",
+      "no": {
+       "make the whole table brighter": "thinks-brightness-changes-shape",
+       "shine on the spoon from two sides": "adds-more-lamps"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "In the teacher’s photo the shadows are twice as long as the things. In yours they are half as long.",
+      "a": "Your lamp stood higher.",
+      "no": {
+       "Your lamp stood lower.": "mixes-up-height",
+       "Your lamp was yellow.": "thinks-brightness-changes-shape"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A white egg on a white cloth, light from beside your head. You hardly see the egg.",
+      "a": "light from the side",
+      "no": {
+       "more light from the front": "thinks-brightness-changes-shape",
+       "a second egg": "forgets-the-aim"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Three sketches of one jug: light left, light right, light behind it.",
+      "a": "by what the picture should tell",
+      "no": {
+       "by the rule that left is best": "forgets-the-aim",
+       "by the brightest one": "thinks-brightness-changes-shape"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You need the shadow of a branch on the wall, not on the table.",
+      "a": "lower the lamp, wall behind the branch",
+      "no": {
+       "hang the lamp above the branch": "mixes-up-height",
+       "make the wall darker": "thinks-brightness-changes-shape"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The shadow of your own hand falls on the paper while you draw. You write with the right hand.",
+      "a": "on your left",
+      "no": {
+       "on your right": "mixes-up-height",
+       "behind your back": "forgets-the-aim"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Cup 10 cm high, lamp 30 cm high, 40 cm to the side of the cup.",
+      "a": "20 cm",
+      "no": {
+       "40 cm": "mixes-up-height",
+       "30 cm": "mixes-up-height"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The lamp hangs at 50 cm, 40 cm off to the side. The jar is 10 cm tall.",
+      "a": "10 cm",
+      "no": {
+       "8 cm": "mixes-up-height",
+       "5 cm": "mixes-up-height"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A lamp 60 cm to the side, 30 cm above the table. An apple stand 10 cm high.",
+      "a": "30 cm",
+      "no": {
+       "20 cm": "mixes-up-height",
+       "10 cm": "mixes-up-height"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Vase 20 cm, lamp at 50 cm height, sideways distance 30 cm.",
+      "a": "20 cm",
+      "no": {
+       "10 cm": "mixes-up-height",
+       "15 cm": "mixes-up-height"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Lamp 50 cm away to the side and 40 cm high, bottle-shaped block 15 cm high.",
+      "a": "30 cm",
+      "no": {
+       "45 cm": "mixes-up-height",
+       "40 cm": "mixes-up-height"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "hit-the-mark",
+   "can": "hit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "one cup height away from the foot of the cup",
+      "c": "the lamp is quite high"
+     },
+     {
+      "m": "two cup heights away from the foot of the cup",
+      "c": "the lamp is lower"
+     },
+     {
+      "m": "at the foot of a small box that stands behind the cup",
+      "c": "the shadow joins the two things"
+     }
+    ]
+   },
+   "materials": "a cup that cannot break, a small box, paper on the table, a flashlight, books to raise it, pencil, ruler",
+   "setup": "draw a cross on the paper: {m}; the flashlight lies higher than the cup and points a little down at it",
+   "ask": "bet first: high or low? near or far? write it down | place the flashlight on the books so that the tip of the shadow touches the cross | measure lamp height and sideways distance; check: {c} | now hit the same cross with the lamp at another distance; what did you have to do with the height? | look at the edge of the shadow: in which setup is it sharper? | write a note with which somebody could set up the light again",
+   "watch": [
+    {
+     "see": "the shadow is too short",
+     "means": "the light comes in too steeply",
+     "next": "lower the light or move it away"
+    },
+    {
+     "see": "the shadow lies beside the cross",
+     "means": "the side is wrong",
+     "next": "the cup must stand between lamp and cross"
+    },
+    {
+     "see": "the tip is blurred",
+     "means": "that is normal far from the cup",
+     "next": "take the middle of the soft edge"
+    },
+    {
+     "see": "the light slides off the books",
+     "means": "the pile is shaky",
+     "next": "use fewer, larger books"
+    }
+   ],
+   "safety": "a flashlight or a cool LED lamp, never into eyes; no candle, no bulb that gets hot; no cloth or paper laid over a lamp; clear the floor before you darken the room; put the cord where nobody trips | pile of books low and steady | do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade"
+  },
+  {
+   "id": "three-lights-one-aim",
+   "can": "aim",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "it should feel calm"
+     },
+     {
+      "a": "one thing should count more than the others"
+     },
+     {
+      "a": "two things should belong together"
+     }
+    ]
+   },
+   "materials": "three things that cannot break and a cloth, a flashlight or a window, a white card, a dark cloth, pencil, paper",
+   "setup": "aim: {a}; draw three frames, each 6 cm wide",
+   "ask": "choose three lights that differ in one thing only: height, side, or card and cloth | draw for each a sketch with three tones, three minutes; draw the shadows as shapes | name for each: where does the longest shadow lead? | choose one for the aim and give two reasons that can be seen in the sketch | say what the second best does better | write the note for the setup: side, height, distance, card or cloth",
+   "watch": [
+    {
+     "see": "all three sketches look alike",
+     "means": "the light changed too little",
+     "next": "go from high to low, or from front to side"
+    },
+    {
+     "see": "the reasons say only that it is nicer",
+     "means": "that cannot be checked",
+     "next": "name a shadow, an edge or a tone"
+    },
+    {
+     "see": "two things were changed at once",
+     "means": "then you do not know which one helped",
+     "next": "set one back"
+    },
+    {
+     "see": "the shadow leads out of the picture",
+     "means": "the lamp is on the wrong side for that",
+     "next": "move it round the table"
+    }
+   ],
+   "safety": "a flashlight or a cool LED lamp, never into eyes; no candle, no bulb that gets hot; no cloth or paper laid over a lamp; clear the floor before you darken the room; put the cord where nobody trips | nothing of glass, no knife and no fire in the setup | do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade"
+  }
+ ],
+ "left_out": {
+  "kinds of shadow and their edges": "cast-shadows-and-form-shadows",
+  "arranging the things": "still-life-composition",
+  "light from walls and cloths": "reflected-light-in-shadow"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Hard_and_soft_light (opened: a source that looks larger from the thing gives softer light)",
+  "https://en.wikipedia.org/wiki/Umbra,_penumbra_and_antumbra (opened)",
+  "shadow length by script: distance to the side times height of the thing, divided by (height of the lamp minus height of the thing)"
+ ],
+ "lines": {
+  "length": "a cup stands on a wide, flat table, and one lamp stands higher than the cup, off to one side. one thing is changed. what does the shadow on the table do?",
+  "length.l": "the light now comes in flatter, or the thing is taller",
+  "length.s": "the light now comes in steeper, or the thing is lower",
+  "length.n": "the angle of the light and the height of the thing are as before",
+  "length.w1": "flat light makes long shadows",
+  "length.w2": "from far off, the light comes in flatter",
+  "length.w3": "a taller thing blocks light that would land farther out",
+  "length.w4": "the lamp is lower now",
+  "length.w5": "the pile is taller",
+  "length.w6": "the light reaches the cup at a flatter slant",
+  "length.w7": "lower lamp, flatter light",
+  "length.w8": "the spoon blocks light above the rim",
+  "length.w9": "the Sun is lower, so the light comes in flatter",
+  "length.w10": "the box is higher now",
+  "length.w11": "the light comes in steeper",
+  "length.w12": "now it shines down more steeply",
+  "length.w13": "a low thing blocks little",
+  "length.w14": "the lamp is higher now",
+  "length.w15": "the cup stands more nearly under the lamp",
+  "length.w16": "only the rim blocks the light now",
+  "length.w17": "light from above makes short shadows",
+  "length.w18": "a lower thing blocks less",
+  "length.w19": "the box is lower now",
+  "length.w20": "the Sun is higher, so the light comes in steeper",
+  "length.w21": "color does not block more or less light",
+  "length.w22": "the place of the lamp has not changed",
+  "length.w23": "the shadow turns, but keeps its length",
+  "length.w24": "the dark gets lighter, no more",
+  "length.w25": "the apple has a shadow of its own",
+  "length.w26": "the cloth is not between lamp and table",
+  "length.w27": "you moved, not lamp or cup",
+  "length.w28": "nothing changed among the three",
+  "length.w29": "the outline that blocks the light is the same",
+  "length.w30": "the color changes, not the places",
+  "plan.i1": "What do you try?",
+  "plan.i1.why": "One lamp gives one light side, one dark side and one shadow.",
+  "plan.i2": "Where do you put the lamp?",
+  "plan.i2.why": "Flat light from the side makes long shadows. From behind you, they would hide behind the things.",
+  "plan.i3": "What happens to the edges of the shadows?",
+  "plan.i3.why": "From far away the lamp looks smaller to the table, and small lamps make sharp edges.",
+  "plan.i4": "Where does it stand?",
+  "plan.i4.why": "Close up, the shade is a wide source of light.",
+  "plan.i5": "How can you test it?",
+  "plan.i5.why": "Move only the lamp, near and then far, and watch the edge of the shadow. You will see that the page is wrong.",
+  "plan.i6": "What do you change first?",
+  "plan.i6.why": "The shadow turns with the lamp and lets the plum go.",
+  "plan.i7": "What could join them?",
+  "plan.i7.why": "If the shadow of one reaches the other, it bridges the gap.",
+  "plan.i8": "What helps without a second lamp?",
+  "plan.i8.why": "The card throws light back into the dark.",
+  "plan.i9": "What could you do?",
+  "plan.i9.why": "The wall lights up the dark side. A dark cloth stops that.",
+  "plan.i10": "Which light fits best?",
+  "plan.i10.why": "A wide light gives soft edges and smaller steps of tone.",
+  "plan.i11": "Which light helps most?",
+  "plan.i11.why": "Light that grazes the skin gives every bump a light side and a dark side.",
+  "plan.i12": "What went wrong?",
+  "plan.i12.why": "One lamp throws all shadows away from itself.",
+  "plan.i13": "What helps?",
+  "plan.i13.why": "The Sun moves, a lamp stays where it is.",
+  "plan.i14": "What happens to the vase’s shadow on the table?",
+  "plan.i14.why": "Light that comes from below the top never brings the top’s shadow down to the table.",
+  "plan.i15": "What is a fair answer?",
+  "plan.i15.why": "A shadow takes up room and has weight in the picture.",
+  "plan.i16": "Choose one.",
+  "plan.i16.why": "Side, height and distance fix length, direction and edge.",
+  "plan.i17": "What do you do?",
+  "plan.i17.why": "Lower light comes in flatter and makes the shadow longer.",
+  "plan.i18": "What do you say?",
+  "plan.i18.why": "Nothing goes on a lamp. For soft light use a wide window or light thrown back from a wall.",
+  "plan.i19": "What do the round things gain?",
+  "plan.i19.why": "From the front, the dark sides are hidden behind the things.",
+  "plan.i20": "What can the light do?",
+  "plan.i20.why": "What lies in shadow gets less attention.",
+  "plan.i21": "What is different, most likely?",
+  "plan.i21.why": "High light makes short shadows.",
+  "plan.i22": "What gives it an edge?",
+  "plan.i22.why": "A dark side and a shadow set white off from white.",
+  "plan.i23": "How do you choose?",
+  "plan.i23.why": "No side is right for all pictures. Name the aim, then choose.",
+  "plan.i24": "What do you do?",
+  "plan.i24.why": "Flat light carries the shadow back to the wall.",
+  "plan.i25": "Where is a lamp for the paper better?",
+  "plan.i25.why": "Then your hand’s shadow falls away from the place where you draw.",
+  "plan.i26": "Shadow = sideways distance × height of the thing ÷ (lamp height − height of the thing). How long is it?",
+  "plan.i26.why": "40 × 10 ÷ (30 − 10) = 20.",
+  "plan.i27": "Shadow = sideways distance × height of the thing ÷ (lamp height − height of the thing). How long is it?",
+  "plan.i27.why": "40 × 10 ÷ (50 − 10) = 10.",
+  "plan.i28": "Shadow = sideways distance × height of the thing ÷ (lamp height − height of the thing). How long is it?",
+  "plan.i28.why": "60 × 10 ÷ (30 − 10) = 30.",
+  "plan.i29": "Shadow = sideways distance × height of the thing ÷ (lamp height − height of the thing). How long is it?",
+  "plan.i29.why": "30 × 20 ÷ (50 − 20) = 20.",
+  "plan.i30": "Shadow = sideways distance × height of the thing ÷ (lamp height − height of the thing). How long is it?",
+  "plan.i30.why": "50 × 15 ÷ (40 − 15) = 30."
+ }
+}

@@ -1,0 +1,151 @@
+{
+ "title": "Marriage and families",
+ "intro": "You are learning how groups arrange marriage and family life in many ways. Every partner must be grown up and must agree.",
+ "errors": {
+  "own-form-is-the-norm": {
+   "means": "You may be taking one form of family as normal and others as strays.",
+   "next": "Ask: who is at home there, and who does the caring?"
+  },
+  "gift-is-a-price": {
+   "means": "You may be taking bride wealth or dowry for a sale.",
+   "next": "Ask: who may leave, and what happens to the goods then?"
+  },
+  "mixes-up-the-terms": {
+   "means": "You may be mixing up the terms.",
+   "next": "Ask: is it about whom, where, how many or what is given?"
+  },
+  "one-cause": {
+   "means": "You may be giving one cause for all cases.",
+   "next": "Ask: is there a neighbor in the same setting who does otherwise?"
+  },
+  "rule-is-the-practice": {
+   "means": "You may be taking the rule for what all people do.",
+   "next": "Ask: how many in fact do so?"
+  }
+ },
+ "tasks": {
+  "what-does-the-rule-govern": {
+   "title": "What does the rule govern?",
+   "about": "This checks that you can tell what a marriage rule or custom is about."
+  },
+  "explain-or-check-it": {
+   "title": "Explain it or check it",
+   "about": "This checks that you can explain a family form in its setting and check claims about it."
+  },
+  "who-lives-where": {
+   "title": "Who lives where",
+   "materials": "pencil and paper",
+   "setup": "Invented people: {p}\nThe place: {q}",
+   "say": "Give each person a name, an age and one thing they need each day. Draw the house or houses, with a bed for each. Draw arrows: who cooks for whom, who looks after whom, who brings in money or food. Is anybody without an arrow? Change something. Write a rule for where a new couple would live, and one reason. Next year one person moves away. What breaks, and who steps in? Give the household a name its people would like.",
+   "watch": [
+    {
+     "see": "If one person cares for all.",
+     "means": "That happens, and it wears people out.",
+     "next": "Move two arrows to someone else."
+    },
+    {
+     "see": "If somebody only receives.",
+     "means": "Look again: someone may tell stories, keep watch or teach.",
+     "next": "Write what that person gives."
+    },
+    {
+     "see": "If you want to change the people.",
+     "means": "You may add one more.",
+     "next": "Say what this one would bring."
+    }
+   ],
+   "safety": "Use the invented people only. You need not write or say anything about your own family."
+  },
+  "who-is-left-out": {
+   "title": "Who is left out?",
+   "materials": "pencil and paper",
+   "setup": "Text (made up):\n“{t}”",
+   "say": "Name three households that would not find themselves in this text. Underline the words that shut them out. What does the writer really need to know or say? Write the text anew so that it fits all three. Read it through the eyes of each of the three. Is it still short and clear? If not, cut.",
+   "watch": [
+    {
+     "see": "If your new text has a long list of all forms.",
+     "means": "A list always forgets someone.",
+     "next": "Find one phrase that covers them, such as “the people you live with”."
+    },
+    {
+     "see": "If nobody seems left out.",
+     "means": "Some households may be easy to miss.",
+     "next": "Think of one parent, grandparents, two mothers and a foster home."
+    },
+    {
+     "see": "If you do not know why the text asks.",
+     "means": "That is the first thing to find out.",
+     "next": "Ask whether the question could simply go."
+    }
+   ],
+   "safety": "Use invented households. You need not speak about your own."
+  }
+ },
+ "lines": {
+  "rule": "All partners are grown up and agree. What does this rule or custom govern? Tap one. Then tap the check mark.",
+  "rule.o": "The partner must come from another group than one’s own.",
+  "rule.i": "The partner is expected to come from one’s own group.",
+  "rule.g": "Goods or work go from one side to the other.",
+  "rule.w": "It is about the home: with his family, with hers, or a new one.",
+  "why.i1": "What does the gift of cattle do here? Tap one. Then tap the check mark.",
+  "why.i1.why": "She can leave, and she keeps her own kin. Both families now have a reason to help the two get on.",
+  "why.i2": "And what do critics of the same custom say? Tap one. Then tap the check mark.",
+  "why.i2.why": "A custom can tie families and still weigh on some people. Both belong in the picture.",
+  "why.i3": "What may explain this form? Tap one. Then tap the check mark.",
+  "why.i3.why": "That is the reason most often given. Not all valleys with small fields do so, and there it has become rarer.",
+  "why.i4": "Which claim breaks on that fact? Tap one. Then tap the check mark.",
+  "why.i4.why": "“Always” cannot stand when a neighbor does otherwise.",
+  "why.i5": "What does the list show about rule and life? Tap one. Then tap the check mark.",
+  "why.i5.why": "Where it is allowed, most marriages may still have two partners. And a small society counts as much as a large one here.",
+  "why.i6": "How many societies in the list are left if you add the four numbers? Tap one. Then tap the check mark.",
+  "why.i6.why": "588 + 453 = 1,041; plus 186 is 1,227; plus 4 is 1,231.",
+  "why.i7": "Which rule fits both sentences? Tap one. Then tap the check mark.",
+  "why.i7.why": "A person belongs to groups of several sizes. The rule can be exogamy for one and endogamy for the other.",
+  "why.i8": "What can marrying outside do for a village? Tap one. Then tap the check mark.",
+  "why.i8.why": "That is an effect one can see. It is not proof that the rule was made for this.",
+  "why.i9": "And what can marrying inside do? Tap one. Then tap the check mark.",
+  "why.i9.why": "It keeps what one has and shuts others out. Ask who gains and who stays outside.",
+  "why.i10": "Who raises the children in this house? Tap one. Then tap the check mark.",
+  "why.i10.why": "Fathers may visit, bring gifts and take part. The daily care lies in the mother’s house.",
+  "why.i11": "What should the film have asked? Tap one. Then tap the check mark.",
+  "why.i11.why": "Many Mosuo object to such films. Fathers are known and matter; the uncle does much of what a father does elsewhere.",
+  "why.i12": "What is a family here? Tap one. Then tap the check mark.",
+  "why.i12.why": "Many researchers look at who lives, eats and cares together. The form knows only one kind.",
+  "why.i13": "How would you mend the form? Tap one. Then tap the check mark.",
+  "why.i13.why": "It asks for what the school needs to know and leaves out nobody.",
+  "why.i14": "What is wrong with the word “broken”? Tap one. Then tap the check mark.",
+  "why.i14.why": "She has a home. “She lives with her father” says what is known.",
+  "why.i15": "Which term fits? Tap one. Then tap the check mark.",
+  "why.i15.why": "Local means place; matri means mother. The place is with her mother’s family.",
+  "why.i16": "Which term fits? Tap one. Then tap the check mark.",
+  "why.i16.why": "Neo means new. Where work is far from the parents and homes can be rented, this is common.",
+  "why.i17": "What could lead to a change of home? Tap one. Then tap the check mark.",
+  "why.i17.why": "Work, rent and wishes shift the habit. Some still live on the farm, so “more” and not “all”.",
+  "why.i18": "What does the number of partners not tell you? Tap one. Then tap the check mark.",
+  "why.i18.why": "A form says how many. It does not say how they live.",
+  "why.i19": "What must be there in every marriage, whatever its form? Tap one. Then tap the check mark.",
+  "why.i19.why": "That is what human rights say. A marriage by force or of someone under 18 breaks them, in any culture.",
+  "why.i20": "What is the difference between these two? Tap one. Then tap the check mark.",
+  "why.i20.why": "Families help to find partners in many places. What counts is that a no is accepted.",
+  "why.i21": "What did the old definition leave out? Tap one. Then tap the check mark.",
+  "why.i21.why": "Anthropologists have given up looking for one sentence that covers all cases.",
+  "why.i22": "What is the more careful definition? Tap one. Then tap the check mark.",
+  "why.i22.why": "It names what many cases share and leaves the rest open.",
+  "why.i23": "What is dowry? Tap one. Then tap the check mark.",
+  "why.i23.why": "The second is bride wealth, the third bride service.",
+  "why.i24": "Why have some countries made laws against dowry demands? Tap one. Then tap the check mark.",
+  "why.i24.why": "A gift that is demanded is no longer free. The law and the practice are two things here too.",
+  "why.i25": "What does this case break? Tap one. Then tap the check mark.",
+  "why.i25.why": "Care, money and kinship stretch across a border here.",
+  "why.i26": "What has the visitor mixed up? Tap one. Then tap the check mark.",
+  "why.i26.why": "22 of 40 is a bit more than half. The custom is real, and so are the other 18.",
+  "why.i27": "Which question fits an interview best? Tap one. Then tap the check mark.",
+  "why.i27.why": "It is open. The other two judge before the answer is there.",
+  "why.i28": "Why do both sides give here? Tap one. Then tap the check mark.",
+  "why.i28.why": "If all were paid at once, there would be no more reason to meet.",
+  "why.i29": "What changed, and what stayed? Tap one. Then tap the check mark.",
+  "why.i29.why": "The custom lives in our time and moves with it. New goods can also make it dearer for some.",
+  "why.i30": "Which sentence is fair to all in the class? Tap one. Then tap the check mark.",
+  "why.i30.why": "Nobody has to show their own home, and every form can turn up."
+ }
+}

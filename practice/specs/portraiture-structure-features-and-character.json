@@ -1,0 +1,875 @@
+{
+ "topic": "portraiture-structure-features-and-character",
+ "learner": "self",
+ "understand": {
+  "likeness": "a likeness comes from the differences: measure what is wider, longer or higher than in the guide, and keep it",
+  "compare": "compare one length with another in the same face, first in the model, then in the drawing; the size of the drawing does not matter, the relation does",
+  "push": "caricature makes the differences larger; it can hurt, so only made-up people here",
+  "read": "pose, light, clothes, things and place let a viewer think something about the person; that is a choice of the artist, not proof of character",
+  "say": "seen or measured; guessed; judged by taste: three kinds of sentences about a portrait",
+  "respect": "no face is better or worse; ask before you draw anybody, and ask again before you show it"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells what is seen from what is guessed or judged"
+  },
+  "ratio": {
+   "claim": "explain",
+   "does": "finds what makes a drawing unlike its model by comparing lengths"
+  },
+  "five": {
+   "claim": "produce",
+   "does": "builds a made-up face from six measures"
+  },
+  "say": {
+   "claim": "transfer",
+   "does": "lets pose, light and things tell something"
+  }
+ },
+ "errors": {
+  "trusts-the-guide": {
+   "looks": "puts the average back",
+   "suggests": "may think that the guide shows the right face",
+   "next": "the model wins over the guide"
+  },
+  "forgets-to-scale": {
+   "looks": "carries a length over and forgets the new size",
+   "suggests": "compares lengths, not relations",
+   "next": "make a small table: model, drawing, times how much?"
+  },
+  "takes-a-guess-for-a-fact": {
+   "looks": "treats a guess about the person as something seen",
+   "suggests": "faces invite guesses",
+   "next": "ask: could I point at it or measure it?"
+  },
+  "judges-looks": {
+   "looks": "takes a judgment for a description",
+   "suggests": "words like nice sound like facts",
+   "next": "ask: would everybody who measures agree?"
+  },
+  "adds-detail-instead": {
+   "looks": "mends with lashes, pores or shading",
+   "suggests": "big relations were not checked",
+   "next": "compare three lengths first"
+  },
+  "takes-a-fact-for-a-guess": {
+   "looks": "may be calling a sentence a guess although you can check it in the picture",
+   "suggests": "You may be calling a sentence a guess although you can check it in the picture",
+   "next": "Ask: could I point at it or measure it?"
+  },
+  "takes-taste-for-a-guess": {
+   "looks": "may be taking a sentence of taste for a guess about the person",
+   "suggests": "You may be taking a sentence of taste for a guess about the person",
+   "next": "Ask: does it say what the person is like, or what the writer likes?"
+  },
+  "hears-a-judgment": {
+   "looks": "may be hearing praise or blame although the sentence gives no opinion on looks",
+   "suggests": "You may be hearing praise or blame although the sentence gives no opinion on looks",
+   "next": "Look for a word such as too, lovely or perfect"
+  },
+  "forgets-to-ask": {
+   "looks": "may be forgetting the person who is drawn",
+   "suggests": "You may be forgetting the person who is drawn",
+   "next": "Ask: did this person say yes to exactly this?"
+  },
+  "says-too-much": {
+   "looks": "may be saying more than was found",
+   "suggests": "You may be saying more than was found",
+   "next": "Keep only what the scene really says"
+  }
+ },
+ "tasks": [
+  {
+   "id": "seen-guessed-or-judged",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "s": "seen or measured in the picture",
+     "g": "a guess about the person",
+     "j": "a judgment of looks or taste"
+    },
+    "items": [
+     {
+      "t": "The left brow sits higher than the right one.",
+      "g": "s",
+      "e": {
+       "g": "takes-a-fact-for-a-guess",
+       "j": "hears-a-judgment"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The gap between the eyes is wider than one eye.",
+      "g": "s",
+      "e": {
+       "g": "takes-a-fact-for-a-guess",
+       "j": "hears-a-judgment"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Her chin points down, and her eyes look up.",
+      "g": "s",
+      "e": {
+       "g": "takes-a-fact-for-a-guess",
+       "j": "hears-a-judgment"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The light falls from the upper left.",
+      "g": "s",
+      "e": {
+       "g": "takes-a-fact-for-a-guess",
+       "j": "hears-a-judgment"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "One corner of the mouth is lower.",
+      "g": "s",
+      "e": {
+       "g": "takes-a-fact-for-a-guess",
+       "j": "hears-a-judgment"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "He was painted with his hands on a closed book.",
+      "g": "s",
+      "e": {
+       "g": "takes-a-fact-for-a-guess",
+       "j": "hears-a-judgment"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The forehead takes up a third of the head.",
+      "g": "s",
+      "e": {
+       "g": "takes-a-fact-for-a-guess",
+       "j": "hears-a-judgment"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The background is darker than the coat.",
+      "g": "s",
+      "e": {
+       "g": "takes-a-fact-for-a-guess",
+       "j": "hears-a-judgment"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "She wears a ring on her thumb.",
+      "g": "s",
+      "e": {
+       "g": "takes-a-fact-for-a-guess",
+       "j": "hears-a-judgment"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The face was turned until one ear could not be seen.",
+      "g": "s",
+      "e": {
+       "g": "takes-a-fact-for-a-guess",
+       "j": "hears-a-judgment"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "He was a stern father.",
+      "g": "g",
+      "e": {
+       "s": "takes-a-guess-for-a-fact",
+       "j": "hears-a-judgment"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "She has just had good news.",
+      "g": "g",
+      "e": {
+       "s": "takes-a-guess-for-a-fact",
+       "j": "hears-a-judgment"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "You can tell that this man was clever.",
+      "g": "g",
+      "e": {
+       "s": "takes-a-guess-for-a-fact",
+       "j": "hears-a-judgment"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "She was lonely in that house.",
+      "g": "g",
+      "e": {
+       "s": "takes-a-guess-for-a-fact",
+       "j": "hears-a-judgment"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "He looks away because he is lying.",
+      "g": "g",
+      "e": {
+       "s": "takes-a-guess-for-a-fact",
+       "j": "hears-a-judgment"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "This woman must have been rich.",
+      "g": "g",
+      "e": {
+       "s": "takes-a-guess-for-a-fact",
+       "j": "hears-a-judgment"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The boy did not like the painter.",
+      "g": "g",
+      "e": {
+       "s": "takes-a-guess-for-a-fact",
+       "j": "hears-a-judgment"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "He never laughed in his life.",
+      "g": "g",
+      "e": {
+       "s": "takes-a-guess-for-a-fact",
+       "j": "hears-a-judgment"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "She is thinking of the sea.",
+      "g": "g",
+      "e": {
+       "s": "takes-a-guess-for-a-fact",
+       "j": "hears-a-judgment"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "With such a jaw he was surely brave.",
+      "g": "g",
+      "e": {
+       "s": "takes-a-guess-for-a-fact",
+       "j": "hears-a-judgment"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The nose is too long.",
+      "g": "j",
+      "e": {
+       "s": "judges-looks",
+       "g": "takes-taste-for-a-guess"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A lovely face.",
+      "g": "j",
+      "e": {
+       "s": "judges-looks",
+       "g": "takes-taste-for-a-guess"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The painter should have hidden the scar.",
+      "g": "j",
+      "e": {
+       "s": "judges-looks",
+       "g": "takes-taste-for-a-guess"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Those ears spoil the picture.",
+      "g": "j",
+      "e": {
+       "s": "judges-looks",
+       "g": "takes-taste-for-a-guess"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The mouth is perfect.",
+      "g": "j",
+      "e": {
+       "s": "judges-looks",
+       "g": "takes-taste-for-a-guess"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "It is the finest portrait in the hall.",
+      "g": "j",
+      "e": {
+       "s": "judges-looks",
+       "g": "takes-taste-for-a-guess"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Her old face is more interesting than her young one.",
+      "g": "j",
+      "e": {
+       "s": "judges-looks",
+       "g": "takes-taste-for-a-guess"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The hat does not suit him.",
+      "g": "j",
+      "e": {
+       "s": "judges-looks",
+       "g": "takes-taste-for-a-guess"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Green would have been a better color for the wall.",
+      "g": "j",
+      "e": {
+       "s": "judges-looks",
+       "g": "takes-taste-for-a-guess"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "His smile is not pretty enough for such a large picture.",
+      "g": "j",
+      "e": {
+       "s": "judges-looks",
+       "g": "takes-taste-for-a-guess"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-makes-it-like",
+   "can": "ratio",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "like",
+    "items": [
+     {
+      "id": "i1",
+      "show": "You used the guide for every length. The drawing looks like a face, but not like the statue.",
+      "a": "measure where the statue differs from the guide",
+      "no": {
+       "shade the cheeks and lashes more finely": "adds-detail-instead",
+       "make both halves of the face match": "trusts-the-guide"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The model’s eyes stand 1 1/4 eye widths apart. The guide says 1.",
+      "a": "1 1/4",
+      "no": {
+       "1": "trusts-the-guide",
+       "1 1/8, halfway between": "trusts-the-guide"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A made-up face has one brow higher than the other. You draw both at one height.",
+      "a": "something that belongs to this face",
+      "no": {
+       "the light on the forehead": "adds-detail-instead",
+       "nothing, brows should match": "trusts-the-guide"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Two drawings of one puppet: A has every hair, but the eyes stand too close. B is ten lines with the right distances.",
+      "a": "B",
+      "no": {
+       "A": "adds-detail-instead",
+       "neither, since faces need color": "adds-detail-instead"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A caricature makes a large chin larger still.",
+      "a": "It pushes a difference farther.",
+      "no": {
+       "It puts the average back.": "trusts-the-guide",
+       "It shows a bad character.": "takes-a-guess-for-a-fact"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Suppose a study found this: people named exaggerated line drawings of known persons faster, but not more often correctly.",
+      "a": "Exaggeration can help speed.",
+      "no": {
+       "Exact drawings are useless.": "says-too-much",
+       "Exaggerated ones are always right.": "says-too-much"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A classmate wants a funny drawing of a boy who did not ask for one.",
+      "a": "a made-up person",
+      "no": {
+       "the boy, but only a little like him": "forgets-to-ask",
+       "the boy, and show it to few people": "forgets-to-ask"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "You want a viewer to think: this person loves the sea. No writing.",
+      "a": "a shell in the hand",
+      "no": {
+       "a perfect likeness": "adds-detail-instead",
+       "larger eyes": "takes-a-guess-for-a-fact"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "One portrait is lit from below, one from a window at the side. The face is the same.",
+      "a": "The light changes what they expect.",
+      "no": {
+       "The bones have changed.": "takes-a-guess-for-a-fact",
+       "One of the two must be ugly.": "judges-looks"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A label says, “The lowered head shows her shame.”",
+      "a": "“Her head is lowered.”",
+      "no": {
+       "“Her head shows shame.”": "takes-a-guess-for-a-fact",
+       "“Her head should be up.”": "judges-looks"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Head up, or head down: you change only this in two drawings of one made-up person.",
+      "a": "how viewers read a pose",
+      "no": {
+       "what the person is really like": "takes-a-guess-for-a-fact",
+       "which face is nicer": "judges-looks"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You measured the model once with a straight arm and once with a bent one. The lengths do not go together.",
+      "a": "measure again, arm straight",
+      "no": {
+       "take the middle of both": "forgets-to-scale",
+       "use the guide instead": "trusts-the-guide"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Checklist: 1 lashes, 2 width and height of the head, 3 places of eyes and nose, 4 hair shape.",
+      "a": "2",
+      "no": {
+       "1": "adds-detail-instead",
+       "3": "forgets-to-scale"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "You flip your portrait in a mirror. The mouth looks crooked. In the model it is crooked too.",
+      "a": "leave it crooked",
+      "no": {
+       "make it straight": "trusts-the-guide",
+       "hide it in shadow": "judges-looks"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A drawing of a statue with a chipped nose.",
+      "a": "the chip",
+      "no": {
+       "a nose from the guide": "trusts-the-guide",
+       "a smoother nose": "judges-looks"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You drew your aunt, who said yes. Now the school wants to hang the drawing up.",
+      "a": "asking her again",
+      "no": {
+       "asking the teacher whether it is good enough": "forgets-to-ask",
+       "writing her name in large letters under it": "forgets-to-ask"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“This portrait is good because it looks like a photo.”",
+      "a": "Likeness is one aim among several.",
+      "no": {
+       "Photos cannot show people.": "says-too-much",
+       "A good portrait must not look like the person.": "says-too-much"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Three lengths fit. One is wrong: the mouth lies too close to the nose.",
+      "a": "move only the mouth",
+      "no": {
+       "begin the whole head again": "forgets-to-scale",
+       "darken the lips": "adds-detail-instead"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The model wears a hearing aid and glasses.",
+      "a": "draw both, as they belong to this person",
+      "no": {
+       "leave both out, for they hide the face": "judges-looks",
+       "leave out one of them": "trusts-the-guide"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Your drawing is 1 1/2 times as large as the model. All relations fit.",
+      "a": "Yes, size alone changes nothing.",
+      "no": {
+       "No, it must be equally large.": "forgets-to-scale",
+       "Only if the eyes stay small.": "forgets-to-scale"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Model: a made-up mask, 16 cm wide and 24 cm high. Your drawing is 8 cm wide.",
+      "a": "12 cm",
+      "no": {
+       "16 cm": "forgets-to-scale",
+       "10 cm": "trusts-the-guide"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A statue’s face is 12 cm wide, its nose 6 cm long. In your drawing the face is 8 cm wide.",
+      "a": "4 cm",
+      "no": {
+       "6 cm": "forgets-to-scale",
+       "5 cm": "trusts-the-guide"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "On a carved head the mouth is 5 cm wide. You draw the head three times as large.",
+      "a": "15 cm",
+      "no": {
+       "18 cm": "forgets-to-scale",
+       "20 cm": "trusts-the-guide"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Model: eyes 4 cm wide, gap between them 5 cm. In your drawing one eye is 2 cm wide.",
+      "a": "2.5 cm",
+      "no": {
+       "3 cm": "forgets-to-scale",
+       "2 cm": "trusts-the-guide"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A puppet’s forehead is 9 cm high, its whole head 27 cm. You draw the head 12 cm high.",
+      "a": "4 cm",
+      "no": {
+       "3 cm": "forgets-to-scale",
+       "6 cm": "trusts-the-guide"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A bust: chin to nose 6 cm, nose to brows 8 cm. In your sketch chin to nose is 3 cm.",
+      "a": "4 cm",
+      "no": {
+       "5 cm": "forgets-to-scale",
+       "3 cm": "trusts-the-guide"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Model: width 10, height 15. Drawing: width 6, height 9.",
+      "a": "It fits.",
+      "no": {
+       "too short": "forgets-to-scale",
+       "too long": "forgets-to-scale"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The mask is 8 cm wide and 12 cm high. You drew it 6 cm wide and 8 cm high.",
+      "a": "too short",
+      "no": {
+       "It fits.": "forgets-to-scale",
+       "too long": "forgets-to-scale"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A stone head measures 20 by 25 cm, width first. Your sketch measures 8 by 12 cm.",
+      "a": "too long",
+      "no": {
+       "It fits.": "forgets-to-scale",
+       "too short": "forgets-to-scale"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Width and height of a clay face: 14 and 21 cm. Width and height on your sheet: 4 and 6 cm.",
+      "a": "It fits.",
+      "no": {
+       "too short": "forgets-to-scale",
+       "too long": "forgets-to-scale"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-face-from-five-numbers",
+   "can": "five",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "head 16 cm high, 11 cm wide; eyes 7 cm above the chin; gap between the eyes 3 cm; nose from eye level down 3.5 cm; mouth 1.5 cm below the nose",
+      "d": "eyes lower than the middle, wide gap"
+     },
+     {
+      "n": "head 16 cm high, 13 cm wide; eyes 8.5 cm above the chin; gap between the eyes 2 cm; nose from eye level down 4 cm; mouth 1.5 cm below the nose",
+      "d": "broad head, eyes close together"
+     },
+     {
+      "n": "head 18 cm high, 11 cm wide; eyes 9 cm above the chin; gap between the eyes 2.5 cm; nose from eye level down 6 cm; mouth 1 cm below the nose",
+      "d": "long nose, mouth close to it"
+     }
+    ]
+   },
+   "materials": "pencil, ruler, paper, thin paper to trace on or a window by day",
+   "setup": "this made-up person has these measures: {n}",
+   "ask": "draw it with light lines; all six measures must fit; hair, brows and ears as you like | cover the numbers, measure your drawing and write the numbers down again: do they fit? | what stands out here: {d} | trace it and push just this one difference a little farther | trace it once more and put the average back: eyes in the middle, one eye width between them | lay the three side by side and give each a name | alone: look again tomorrow; which one do you remember best?",
+   "watch": [
+    {
+     "see": "all three look alike",
+     "means": "the change was too small",
+     "next": "change this one length by one fifth"
+    },
+    {
+     "see": "two lengths changed at once",
+     "means": "then you cannot tell which one did it",
+     "next": "trace again and change one"
+    },
+    {
+     "see": "somebody says one of them looks wrong",
+     "means": "it differs from the average, no more",
+     "next": "show the numbers"
+    },
+    {
+     "see": "it reminds you of a real person",
+     "means": "that happens with six measures",
+     "next": "change one of them"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade | made-up faces and people only; nobody’s real face or body is judged, copied, measured or photographed"
+  },
+  {
+   "id": "one-person-two-stories",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "light from a window at the side",
+      "b": "light from behind, the face in shade",
+      "c": "the light"
+     },
+     {
+      "a": "head turned to the door",
+      "b": "head bent over the hands",
+      "c": "the pose"
+     },
+     {
+      "a": "tools on the wall behind",
+      "b": "an empty wall behind",
+      "c": "the place"
+     }
+    ]
+   },
+   "materials": "pencil, paper, thin paper to trace on",
+   "setup": "draw one made-up person, head and shoulders, with simple lines",
+   "ask": "trace the person, so that the face is the same in both pictures | picture 1: {a} | picture 2: {b} | change nothing else but {c} | write under each what can be seen, three things | ask a partner, or yourself after a break: what could be going on here? write down the words | underline what was seen, circle what was guessed | finish the sentence: a viewer may think ..., but the picture does not prove ...",
+   "watch": [
+    {
+     "see": "the two stories are the same",
+     "means": "this change was too small, or the viewer goes by the face",
+     "next": "make the change larger"
+    },
+    {
+     "see": "the words tell what the person is like",
+     "means": "that was guessed",
+     "next": "ask: where do you see it?"
+    },
+    {
+     "see": "the face changed while tracing",
+     "means": "then you compare two changes",
+     "next": "trace again"
+    },
+    {
+     "see": "there is only a description and no story",
+     "means": "that is allowed",
+     "next": "keep it as an answer"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade | made-up faces and people only; nobody’s real face or body is judged, copied, measured or photographed"
+  }
+ ],
+ "left_out": {
+  "eyes and mood": "portrait-eyes-and-expression",
+  "the guide itself": "basic-facial-proportions-and-measuring",
+  "what a real person is like": "cannot be told from a face; the page says so",
+  "smiles that are real or not": "corrected on the page; see portrait-eyes-and-expression"
+ },
+ "sources": [
+  "what-makes-it-like i6: an invented finding, introduced with “Suppose”; no study is claimed",
+  "https://www.cmu.edu/news/stories/archives/2021/january/smiling-eyes.html (opened by teen29)",
+  "plain reasoning; ratios by script"
+ ],
+ "lines": {
+  "kind": "somebody writes about a painted portrait. what kind of sentence is this?",
+  "kind.s": "anyone can point at it or measure it",
+  "kind.g": "the picture cannot prove it",
+  "kind.j": "people may differ, and no ruler decides",
+  "kind.w1": "you can lay a ruler on it",
+  "kind.w2": "two lengths were compared",
+  "kind.w3": "both directions can be seen",
+  "kind.w4": "the bright side and the shadows show it",
+  "kind.w5": "this can be measured",
+  "kind.w6": "you can point at book and hands",
+  "kind.w7": "this is a measured share",
+  "kind.w8": "two tones were compared",
+  "kind.w9": "you can point at it",
+  "kind.w10": "you can count the ears that show",
+  "kind.w11": "a face does not tell how someone brings up children",
+  "kind.w12": "the picture does not show what came before",
+  "kind.w13": "cleverness has no shape",
+  "kind.w14": "the painter could put one person into any room",
+  "kind.w15": "there are many reasons for looking away",
+  "kind.w16": "clothes can be borrowed or invented",
+  "kind.w17": "nothing in the picture can show it",
+  "kind.w18": "one moment does not tell a life",
+  "kind.w19": "thoughts cannot be painted, only hinted at",
+  "kind.w20": "the form of a jaw does not go with courage",
+  "kind.w21": "too long for what? there is no right length",
+  "kind.w22": "what is lovely differs from person to person",
+  "kind.w23": "this is a wish, not a finding",
+  "kind.w24": "others may like just these ears",
+  "kind.w25": "no measure says what perfect is",
+  "kind.w26": "the next visitor may choose another one",
+  "kind.w27": "interesting for whom? it is a matter of taste",
+  "kind.w28": "taste and fashion decide this",
+  "kind.w29": "better for which aim? it is an opinion",
+  "kind.w30": "no ruler measures pretty",
+  "like.i1": "What do you do next?",
+  "like.i1.why": "A guide gives an average. A likeness lies in the differences.",
+  "like.i2": "What do you draw?",
+  "like.i2.why": "What you measured wins over the guide.",
+  "like.i3": "What gets lost?",
+  "like.i3.why": "Small differences between left and right help us to know a face.",
+  "like.i4": "Which one will people know the puppet by, most likely?",
+  "like.i4.why": "Big relations carry a likeness. Hair can be added at the end.",
+  "like.i5": "What is it doing?",
+  "like.i5.why": "Caricature starts from what differs. A chin tells nothing about character.",
+  "like.i6": "What follows?",
+  "like.i6.why": "Faster is not the same as more often right. Say what was found, no more.",
+  "like.i7": "What do you draw?",
+  "like.i7.why": "A funny likeness can hurt. Made-up people cannot be hurt.",
+  "like.i8": "What helps most?",
+  "like.i8.why": "Things and places can hint at a life. The form of a face cannot.",
+  "like.i9": "Why do viewers describe two people?",
+  "like.i9.why": "Light, pose and place steer a viewer. The person stays the same.",
+  "like.i10": "How do you write it so that it holds?",
+  "like.i10.why": "The pose can be seen. The reason for it cannot.",
+  "like.i11": "What are you testing?",
+  "like.i11.why": "The person is made up. You learn something about viewers.",
+  "like.i12": "What do you do?",
+  "like.i12.why": "The pencil must keep its distance from your eye.",
+  "like.i13": "What do you compare first?",
+  "like.i13.why": "From large to small: if the head is wrong, all places in it move.",
+  "like.i14": "What do you do?",
+  "like.i14.why": "A crooked mouth is right if the model has one. Only the amount must fit.",
+  "like.i15": "What makes it a likeness of this statue?",
+  "like.i15.why": "You draw this statue, not an average one.",
+  "like.i16": "What comes first?",
+  "like.i16.why": "Yes to a drawing is not yet yes to a show.",
+  "like.i17": "Which answer is fair?",
+  "like.i17.why": "Some portraits aim at likeness, some at a mood, a role or a story.",
+  "like.i18": "How do you mend it?",
+  "like.i18.why": "If the other lengths fit, only one place has to move.",
+  "like.i19": "What do you do?",
+  "like.i19.why": "A portrait shows this person.",
+  "like.i20": "Is it a likeness?",
+  "like.i20.why": "Relations count, not the size of the sheet.",
+  "like.i21": "How high must it be?",
+  "like.i21.why": "The drawing is half as wide, so it is half as high.",
+  "like.i22": "How long is the drawn nose?",
+  "like.i22.why": "The nose is half as long as the face is wide, in the model and in the drawing.",
+  "like.i23": "How wide is the drawn mouth?",
+  "like.i23.why": "Three times as large means every length times three.",
+  "like.i24": "How wide is the gap?",
+  "like.i24.why": "All lengths are halved, the gap too.",
+  "like.i25": "How high is the drawn forehead?",
+  "like.i25.why": "The forehead is a third of the head.",
+  "like.i26": "How long is nose to brows?",
+  "like.i26.why": "The sketch has half of each length.",
+  "like.i27": "Does the face you drew have the form of the model?",
+  "like.i27.why": "For this width the height should be 9 cm.",
+  "like.i28": "Does the face you drew have the form of the model?",
+  "like.i28.why": "For this width the height should be 9 cm.",
+  "like.i29": "Does the face you drew have the form of the model?",
+  "like.i29.why": "For this width the height should be 10 cm.",
+  "like.i30": "Does the face you drew have the form of the model?",
+  "like.i30.why": "For this width the height should be 6 cm."
+ }
+}

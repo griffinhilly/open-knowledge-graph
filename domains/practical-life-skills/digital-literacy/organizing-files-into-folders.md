@@ -20,61 +20,88 @@ status: validated
 # Organizing Files & Creating Folders
 
 ## Core Idea
-Folders are containers that organize files into groups by topic, like drawers in a filing cabinet. Creating a folder structure with clear names makes files easier to find and keeps your computer organized.
+You put files into folders, and you can put folders into folders. Together they make a tree. The way from the outer folder to a file is called its path. A good set of folders gives each file one place, and only one. When you move a folder, everything in it moves too.
 
 ## How It's Best Learned
-Create a folder for documents with subfolders for different types (school, projects, personal). Move files into these folders. Notice how much easier it is to locate items.
+1. Write the names of twelve files of yours on slips of paper, one name on each.
+2. Lay the slips in groups and give each group a name.
+3. Test for a gap: is there a slip without a place?
+4. Test for an overlap: does a slip fit two groups? Then your groups answer two different questions. Choose one question.
+5. Make the same folders on the computer and move the files into them. Use only your own files, and look before you delete anything.
+6. Let a day pass, then look for three files. Note where you went first.
+
+If you are stuck, say the question that your folders answer. Do they sort by subject, by year, or by person? You can do all of this alone or with any partner.
 
 ## Common Misconceptions
-- Folders take up more storage space than loose files. (Folders are just organizational; they don't add overhead.)
-- You can only have one level of folders. (Folders can contain folders for deeper organization.)
-- Deleting a folder makes it permanently gone. (Most computers have Recycle Bin/Trash where deleted items can be recovered.)
+- “Many folders fill up the disk.” A folder itself takes hardly any room. The files do.
+- “When I move a file, I have it twice.” Moving leaves one file. Copying makes two.
+- “If I rename a folder, the files in it are lost.” They stay in it. Only the path has a new name.
+- “Deleted means gone.” Mostly a deleted file waits in the trash for a while. From a USB stick or a shared drive it is often gone at once.
+- “More folders are always better.” Each level is one more place to look.
 
 ## Questions
 
 ```yaml
-- question: "A student has 200 files on her desktop. She creates 10 subfolders and moves all the files into them. What happens to her total storage usage?"
+- question: "You make ten folders and move 200 files into them. How much more room do the files take?"
   type: multiple-choice
   options:
-    - "It doubles because each file now exists in two places — the folder and the original location"
-    - "It increases slightly because each folder itself takes up disk space"
-    - "It stays essentially the same because folders are organizational labels, not data containers"
-    - "It decreases because organized files are compressed by the operating system"
-  answer: 2
-  explanation: "Folders are just labels the computer uses to group files — they don't copy, duplicate, or store data themselves. Creating 10 folders or 100 folders adds negligible storage overhead. Moving files into folders doesn't create new copies; it changes their location. This is one of the most common misconceptions beginners have: they treat folders as if they add weight, when they add only structure."
-
-- question: "A student accidentally drags an entire 'Projects' folder to the Trash (Mac) but hasn't emptied the Trash yet. Which statement is correct?"
-  type: multiple-choice
-  options:
-    - "All files inside are permanently deleted because deleting the parent folder is irreversible"
-    - "The files can be recovered because the Trash holds deleted items until it is emptied"
-    - "The files are safe in a backup, but the folder structure is gone permanently"
-    - "The files still exist in their original locations because folders and files are deleted separately"
+    - "Twice as much, for the old and new place"
+    - "Practically no more than before"
+    - "Ten times as much, once for each folder"
+    - "Less, since order makes files smaller"
   answer: 1
-  explanation: "Deleting a folder moves its contents to the Recycle Bin (Windows) or Trash (Mac), not permanently away — until you empty that bin. This is a safety net that exists precisely because accidental deletions are common. The misconception that 'deleting a folder means permanent loss' leads to unnecessary panic; the correct response is to check the Trash before assuming anything is gone."
+  explanation: "Moving changes the place of a file, not the file itself. A folder is tiny. Copying would be different, because then there would be two of each file."
 
-- question: "Moving a file from one folder to another does not change the contents of the file — only its location."
+- question: "You drag the folder Projects from your laptop into the trash by mistake. What do you do first?"
+  type: multiple-choice
+  options:
+    - "Look into the trash and put it back"
+    - "Write all of the files once again"
+    - "Empty the trash and restart the laptop"
+    - "Make a new folder with the same name"
+  answer: 0
+  explanation: "On most computers the folder waits in the trash with everything in it. Emptying the trash would be the real loss."
+
+- question: "You move the folder Band into the folder Music. The songs in Band go along."
   type: true-false
   answer: true
-  explanation: "Moving is a relocation operation, not a copy-and-delete of the data inside. The file's content is unchanged; only the path (the address the computer uses to find it) changes. This means organizing your files by moving them around is always safe from a data-integrity perspective — you are just updating the file's address, not touching what's inside it."
+  explanation: "What lies in a folder travels with it. Only the path gets longer: Music/Band/song.mp3."
 
-- question: "Creating many nested subfolders within a folder significantly increases the total storage space used on a computer."
+- question: "The folders are Trips and Photos. This is a good level, since every file has exactly one place."
   type: true-false
   answer: false
-  explanation: "Folders themselves contain almost no data — they are metadata structures that tell the operating system how to group files. Creating 50 nested subfolders adds trivial overhead, not proportional to the number of files inside them. The misconception likely comes from thinking of folders as physical containers; digitally, they are more like labels or addresses."
+  explanation: "A photo from a trip fits both. The two names answer two different questions: what a file is about, and what kind of file it is."
 
-- question: "Why is the act of choosing where to save a file described as an 'organizational decision,' not just a technical step?"
+- question: "Your folders are Cats, Dogs and Important. Name one overlap and one gap, and mend the level."
   type: short-answer
-  answer: "When you save a file, you are deciding which category it belongs to and which other files it should be grouped with. That decision shapes whether you — or someone else — can find it later. Saving a document named 'notes.docx' to the desktop without thinking about where it belongs is the same as dropping a piece of paper on the floor instead of filing it. The organizational system only works if saving is treated as deliberately as naming — both are choices about where this file lives in your structure."
-  explanation: "This gets at the deeper purpose of folder organization: it's not about performing a technical action but about making information findable over time. Students who understand this will develop naming and location habits that serve them; students who treat saving as a technicality will accumulate clutter regardless of how good their folder structure is in principle."
+  answer: "Overlap: the vaccination card of your cat belongs to Cats and to Important. Gap: notes on horses have no place. Better: Cats, Dogs, Other animals, and the word “important” goes into the file name."
+  explanation: "One level should answer one question, and a last folder can catch the rest."
 ```
 
 ## Explainer
 
-You already know how to create, save, and open files — now imagine you have dozens of them scattered all over your desktop with no particular order. Finding the document you saved last week means scanning through everything. This is the problem that **folders** (also called **directories**) solve: they let you group related files together so you can navigate to the right place quickly instead of hunting through a pile.
+Imagine dozens of files lying in one place. To find one, you read them all. **Folders**, also called **directories**, let you go straight to the right spot. A folder can hold files and other folders, so together they branch like a tree.
 
-The classic analogy is a physical filing cabinet. Each **drawer** holds a category (say, "School Work"), and inside each drawer are **hanging folders** for subcategories ("Math", "English", "Science"). Inside each hanging folder are the actual documents — individual assignments or notes. Computer folders work the same way: a folder named "School" can contain another folder named "Math", which contains a file named "algebra-homework.docx". This is called a **nested structure**, and it scales as large as you need it to.
+Say you have eight files from a trip. They are a ticket, a map, three photos, a packing list, a bill and a diary.
 
-The key skill is deciding how to name and arrange your folders before you start filling them. Aim for names that are specific enough to mean something a month from now but broad enough to hold several related files. "Stuff" is too vague; "Recipes-Italian" or "Taxes-2025" are useful. When you create a file and save it, the act of choosing where to save it is itself an organizational decision — not just a technicality.
+Your first try has three folders: “Photos”, “Trip” and “Important”. Now place a photo of the ticket. It is a photo, it is from the trip, and it is important. It fits all three. What went wrong? One level asks three different questions. What kind of file is it? What is it about? How much does it matter?
 
-One thing that surprises beginners: folders themselves take up almost no storage space. A folder is just a label that the computer uses to group files; it doesn't copy or duplicate any data. You can also move files between folders freely — moving a file doesn't change the file's contents, only its location. And if you accidentally delete a folder, the files inside it go to the Recycle Bin (Windows) or Trash (Mac), not permanently away — at least until you empty that bin.
+Your second try sorts by one question only: when do you use the file?
+
+- “Before”: the map and the packing list
+- “On the way”: the ticket, the diary and the three photos
+- “Money”: the bill
+
+Test each file. Every one has exactly one place.
+
+Put the three folders into a folder called “Trip”. The way to the map is now “Trip/Before/map.pdf”. This is its **path**. Read it from the outside to the inside.
+
+If you **move** the map to another folder, there is still one map. If you **copy** it, there are two, and a change to one does not change the other.
+
+Now rename the folder “Before” to “Planning”. The map is at “Trip/Planning/map.pdf”. Nothing is lost.
+
+What about a recording of a song from the trip? None of your folders fits, so you have a gap. Add a folder called “Other”, and look into it now and then.
+
+Delete last, and only after a look. A deleted file often waits in the trash, but not always.
+
+A folder tree is made for people. The computer can find a file anywhere. You are the one who has to know where to look.

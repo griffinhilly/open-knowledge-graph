@@ -1,0 +1,1144 @@
+{
+ "topic": "cash-flow-analysis-and-management",
+ "learner": "self",
+ "understand": {
+  "when": "cash flow: when money comes and goes, not only how much",
+  "gap": "a month can come out even and still run dry on a day in between",
+  "lowest": "follow the balance from date to date and look for the lowest day",
+  "rare": "bills that come once or twice a year are known ahead; share them by the months",
+  "mend": "ways to mend a gap: ask to move a due date, pay in parts, keep a small sum in the account, put aside for rare bills",
+  "cost": "a gap can cost: late fees, overdraft fees"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells monthly bills, rare known bills and surprises apart"
+  },
+  "flow": {
+   "claim": "produce",
+   "does": "follows a balance by date and shares rare bills"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "finds the reason for a gap and what mends it"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "lays an invented month out by date and mends the gap"
+  }
+ },
+ "errors": {
+  "howoftendoesit-as-m": {
+   "looks": "puts something else under \"every month\"",
+   "suggests": "may have thought of bills that are usual, not of how often they come",
+   "next": "does it come in April and in May?"
+  },
+  "howoftendoesit-as-y": {
+   "looks": "puts something else under \"rare, but known ahead\"",
+   "suggests": "may have taken a surprise or a monthly bill for one that comes once or twice a year at a known time",
+   "next": "do they know today about when it comes, and is it only now and then?"
+  },
+  "howoftendoesit-as-s": {
+   "looks": "puts something else under \"a surprise\"",
+   "suggests": "may think that rare and unknown are the same",
+   "next": "could it have been written into a calendar?"
+  },
+  "leaves-out-the-first": {
+   "looks": "stops before the last bill in front of the pay",
+   "suggests": "may have missed a line",
+   "next": "which bills come before the pay?"
+  },
+  "adds-instead": {
+   "looks": "adds a bill to the balance",
+   "suggests": "may have lost the direction",
+   "next": "a bill makes less"
+  },
+  "forgets-one-bill": {
+   "looks": "counts one of the bills only",
+   "suggests": "may have stopped early",
+   "next": "both have to be put aside"
+  },
+  "whole-bill-at-once": {
+   "looks": "takes the bill in full",
+   "suggests": "may have read past the word year",
+   "next": "share it by the months"
+  },
+  "gives-what-is-there": {
+   "looks": "gives what is in the account",
+   "suggests": "may have answered another question",
+   "next": "bills less this amount"
+  },
+  "takes-a-later-bill": {
+   "looks": "takes off a bill that comes after the pay",
+   "suggests": "may have skipped the pay",
+   "next": "stop on the day before the pay"
+  },
+  "by-the-wrong-months": {
+   "looks": "shares by 12, though it comes twice a year",
+   "suggests": "twelve feels like the usual number",
+   "next": "for how many months is one bill?"
+  },
+  "gives-the-bills": {
+   "looks": "gives the sum of the bills",
+   "suggests": "may have stopped one step early",
+   "next": "how much of it is there already?"
+  },
+  "looks-at-the-end": {
+   "looks": "gives the balance of the last day",
+   "suggests": "the end of the month is what people look at",
+   "next": "stop after every line and write the balance"
+  },
+  "totals-are-enough": {
+   "looks": "looks at the totals only",
+   "suggests": "the plan looks even",
+   "next": "what is in the account on that day?"
+  },
+  "blames-the-person": {
+   "looks": "takes a gap for a fault",
+   "suggests": "money trouble is often told like that",
+   "next": "which dates does the person not choose?"
+  },
+  "cannot-be-known": {
+   "looks": "treats a known bill as a surprise",
+   "suggests": "it does not come every month",
+   "next": "did it come last year?"
+  },
+  "borrow-and-forget": {
+   "looks": "closes the gap at a price",
+   "suggests": "it is the fastest way",
+   "next": "what does it cost, and will the gap come back?"
+  },
+  "does-not-fit-the-scene": {
+   "looks": "picks something that sounds possible",
+   "suggests": "may have gone by what sounds right",
+   "next": "read the scene again: what follows from it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-often-does-it-come",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "howoftendoesit",
+    "groups": {
+     "m": "every month",
+     "y": "rare, but known ahead",
+     "s": "a surprise"
+    },
+    "items": [
+     {
+      "t": "Rent on the 1st",
+      "g": "m",
+      "e": {
+       "y": "howoftendoesit-as-y",
+       "s": "howoftendoesit-as-s"
+      }
+     },
+     {
+      "t": "Phone plan, billed on the 12th",
+      "g": "m",
+      "e": {
+       "y": "howoftendoesit-as-y",
+       "s": "howoftendoesit-as-s"
+      }
+     },
+     {
+      "t": "Bus pass, bought anew each month",
+      "g": "m",
+      "e": {
+       "y": "howoftendoesit-as-y",
+       "s": "howoftendoesit-as-s"
+      }
+     },
+     {
+      "t": "Loan payment on the 20th",
+      "g": "m",
+      "e": {
+       "y": "howoftendoesit-as-y",
+       "s": "howoftendoesit-as-s"
+      }
+     },
+     {
+      "t": "Water and power, billed monthly",
+      "g": "m",
+      "e": {
+       "y": "howoftendoesit-as-y",
+       "s": "howoftendoesit-as-s"
+      }
+     },
+     {
+      "t": "Internet at home, on the 3rd",
+      "g": "m",
+      "e": {
+       "y": "howoftendoesit-as-y",
+       "s": "howoftendoesit-as-s"
+      }
+     },
+     {
+      "t": "Child care, paid each month",
+      "g": "m",
+      "e": {
+       "y": "howoftendoesit-as-y",
+       "s": "howoftendoesit-as-s"
+      }
+     },
+     {
+      "t": "A monthly refill of the same medicine",
+      "g": "m",
+      "e": {
+       "y": "howoftendoesit-as-y",
+       "s": "howoftendoesit-as-s"
+      }
+     },
+     {
+      "t": "Storage room, 30 dollars on the 5th",
+      "g": "m",
+      "e": {
+       "y": "howoftendoesit-as-y",
+       "s": "howoftendoesit-as-s"
+      }
+     },
+     {
+      "t": "Groceries for the four weeks",
+      "g": "m",
+      "e": {
+       "y": "howoftendoesit-as-y",
+       "s": "howoftendoesit-as-s"
+      }
+     },
+     {
+      "t": "Car insurance, paid in March and September",
+      "g": "y",
+      "e": {
+       "m": "howoftendoesit-as-m",
+       "s": "howoftendoesit-as-s"
+      }
+     },
+     {
+      "t": "School supplies in August",
+      "g": "y",
+      "e": {
+       "m": "howoftendoesit-as-m",
+       "s": "howoftendoesit-as-s"
+      }
+     },
+     {
+      "t": "Heating oil before winter",
+      "g": "y",
+      "e": {
+       "m": "howoftendoesit-as-m",
+       "s": "howoftendoesit-as-s"
+      }
+     },
+     {
+      "t": "The yearly fee of a sports club",
+      "g": "y",
+      "e": {
+       "m": "howoftendoesit-as-m",
+       "s": "howoftendoesit-as-s"
+      }
+     },
+     {
+      "t": "A passport that runs out next May",
+      "g": "y",
+      "e": {
+       "m": "howoftendoesit-as-m",
+       "s": "howoftendoesit-as-s"
+      }
+     },
+     {
+      "t": "Property tax in November",
+      "g": "y",
+      "e": {
+       "m": "howoftendoesit-as-m",
+       "s": "howoftendoesit-as-s"
+      }
+     },
+     {
+      "t": "Birthday gifts for three cousins",
+      "g": "y",
+      "e": {
+       "m": "howoftendoesit-as-m",
+       "s": "howoftendoesit-as-s"
+      }
+     },
+     {
+      "t": "Winter boots for growing feet",
+      "g": "y",
+      "e": {
+       "m": "howoftendoesit-as-m",
+       "s": "howoftendoesit-as-s"
+      }
+     },
+     {
+      "t": "The yearly check of the furnace",
+      "g": "y",
+      "e": {
+       "m": "howoftendoesit-as-m",
+       "s": "howoftendoesit-as-s"
+      }
+     },
+     {
+      "t": "Snow tires, put on each December",
+      "g": "y",
+      "e": {
+       "m": "howoftendoesit-as-m",
+       "s": "howoftendoesit-as-s"
+      }
+     },
+     {
+      "t": "A tree falls on the shed",
+      "g": "s",
+      "e": {
+       "m": "howoftendoesit-as-m",
+       "y": "howoftendoesit-as-y"
+      }
+     },
+     {
+      "t": "The refrigerator stops overnight",
+      "g": "s",
+      "e": {
+       "m": "howoftendoesit-as-m",
+       "y": "howoftendoesit-as-y"
+      }
+     },
+     {
+      "t": "A tooth breaks on a cherry stone",
+      "g": "s",
+      "e": {
+       "m": "howoftendoesit-as-m",
+       "y": "howoftendoesit-as-y"
+      }
+     },
+     {
+      "t": "A stolen bicycle",
+      "g": "s",
+      "e": {
+       "m": "howoftendoesit-as-m",
+       "y": "howoftendoesit-as-y"
+      }
+     },
+     {
+      "t": "A pipe bursts in the kitchen",
+      "g": "s",
+      "e": {
+       "m": "howoftendoesit-as-m",
+       "y": "howoftendoesit-as-y"
+      }
+     },
+     {
+      "t": "The dog eats a sock and needs the vet",
+      "g": "s",
+      "e": {
+       "m": "howoftendoesit-as-m",
+       "y": "howoftendoesit-as-y"
+      }
+     },
+     {
+      "t": "A phone falls into the lake",
+      "g": "s",
+      "e": {
+       "m": "howoftendoesit-as-m",
+       "y": "howoftendoesit-as-y"
+      }
+     },
+     {
+      "t": "A sudden trip to a sick uncle",
+      "g": "s",
+      "e": {
+       "m": "howoftendoesit-as-m",
+       "y": "howoftendoesit-as-y"
+      }
+     },
+     {
+      "t": "Hail breaks a car window",
+      "g": "s",
+      "e": {
+       "m": "howoftendoesit-as-m",
+       "y": "howoftendoesit-as-y"
+      }
+     },
+     {
+      "t": "A fine for a parking sign nobody saw",
+      "g": "s",
+      "e": {
+       "m": "howoftendoesit-as-m",
+       "y": "howoftendoesit-as-y"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "follow-the-balance",
+   "can": "flow",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "followthebalan",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Mateo, March 1: $400 in the account. March 2: rent share $150. March 9: food $80. March 15: pay $800. March 20: phone $175.",
+      "a": "$170",
+      "no": {
+       "$250": "leaves-out-the-first",
+       "$330": "adds-instead"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A yearly bill of $192, and one of $78 every six months.",
+      "a": "$29",
+      "no": {
+       "$13": "forgets-one-bill",
+       "$94": "whole-bill-at-once"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Before pay day come rent $600 and power $100. In the account: $260. Pay: $900.",
+      "a": "$440",
+      "no": {
+       "$340": "forgets-one-bill",
+       "$260": "gives-what-is-there"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Start $400. Then in this order: out $100, out $60, in $700, out $100.",
+      "a": "$240",
+      "no": {
+       "$300": "leaves-out-the-first",
+       "$140": "takes-a-later-bill"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Jamal pays $168 once a year for a club and $60 twice a year for insurance.",
+      "a": "$24",
+      "no": {
+       "$19": "by-the-wrong-months",
+       "$10": "forgets-one-bill"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Bills of $350 and $40 are due on the 3rd. Priya has $70. $1,500 arrive on the 15th.",
+      "a": "$320",
+      "no": {
+       "$390": "gives-the-bills",
+       "$460": "adds-instead"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Account of Yara: $700 on Monday. Tuesday a bill of $300, Thursday one of $140, Friday pay of $600, Sunday a bill of $25.",
+      "a": "$260",
+      "no": {
+       "$835": "looks-at-the-end",
+       "$400": "leaves-out-the-first"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Known ahead: $204 each December, $78 each January and July.",
+      "a": "$30",
+      "no": {
+       "$17": "forgets-one-bill",
+       "$13": "forgets-one-bill"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Sam owes $600 on Monday and $100 on Tuesday, has $310, and gets $1,800 on Friday.",
+      "a": "$390",
+      "no": {
+       "$290": "forgets-one-bill",
+       "$1,010": "adds-instead"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Ben, March 1: $1,100 in the account. March 2: rent share $350. March 9: food $100. March 15: pay $800. March 20: phone $175.",
+      "a": "$650",
+      "no": {
+       "$1,275": "looks-at-the-end",
+       "$475": "takes-a-later-bill"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A yearly bill of $168, and one of $72 every six months.",
+      "a": "$26",
+      "no": {
+       "$14": "forgets-one-bill",
+       "$20": "by-the-wrong-months"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Before pay day come rent $450 and power $20. In the account: $20. Pay: $1,400.",
+      "a": "$450",
+      "no": {
+       "$470": "gives-the-bills",
+       "$490": "adds-instead"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Start $500. Then in this order: out $150, out $80, in $600, out $50.",
+      "a": "$270",
+      "no": {
+       "$820": "looks-at-the-end",
+       "$350": "leaves-out-the-first"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Nia pays $72 once a year for a club and $60 twice a year for insurance.",
+      "a": "$16",
+      "no": {
+       "$6": "forgets-one-bill",
+       "$11": "by-the-wrong-months"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Bills of $600 and $140 are due on the 3rd. Emre has $320. $1,300 arrive on the 15th.",
+      "a": "$420",
+      "no": {
+       "$280": "forgets-one-bill",
+       "$1,060": "adds-instead"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Account of Mina: $1,100 on Monday. Tuesday a bill of $300, Thursday one of $60, Friday pay of $1,200, Sunday a bill of $150.",
+      "a": "$740",
+      "no": {
+       "$1,790": "looks-at-the-end",
+       "$860": "adds-instead"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Known ahead: $144 each December, $24 each January and July.",
+      "a": "$16",
+      "no": {
+       "$4": "forgets-one-bill",
+       "$36": "whole-bill-at-once"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Rosa owes $550 on Monday and $20 on Tuesday, has $30, and gets $1,300 on Friday.",
+      "a": "$540",
+      "no": {
+       "$520": "forgets-one-bill",
+       "$30": "gives-what-is-there"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Mina, March 1: $1,000 in the account. March 2: rent share $450. March 9: food $120. March 15: pay $1,300. March 20: phone $100.",
+      "a": "$430",
+      "no": {
+       "$1,630": "looks-at-the-end",
+       "$550": "leaves-out-the-first"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A yearly bill of $216, and one of $108 every six months.",
+      "a": "$36",
+      "no": {
+       "$18": "forgets-one-bill",
+       "$27": "by-the-wrong-months"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Before pay day come rent $650 and power $60. In the account: $40. Pay: $900.",
+      "a": "$670",
+      "no": {
+       "$750": "adds-instead",
+       "$40": "gives-what-is-there"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Start $400. Then in this order: out $100, out $60, in $1,400, out $100.",
+      "a": "$240",
+      "no": {
+       "$1,540": "looks-at-the-end",
+       "$360": "adds-instead"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Leo pays $228 once a year for a club and $54 twice a year for insurance.",
+      "a": "$28",
+      "no": {
+       "$19": "forgets-one-bill",
+       "$73": "whole-bill-at-once"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Bills of $650 and $20 are due on the 3rd. Nia has $30. $1,400 arrive on the 15th.",
+      "a": "$640",
+      "no": {
+       "$620": "forgets-one-bill",
+       "$30": "gives-what-is-there"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Account of Jamal: $400 on Monday. Tuesday a bill of $100, Thursday one of $60, Friday pay of $600, Sunday a bill of $125.",
+      "a": "$240",
+      "no": {
+       "$360": "adds-instead",
+       "$115": "takes-a-later-bill"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Known ahead: $36 each December, $96 each January and July.",
+      "a": "$19",
+      "no": {
+       "$11": "by-the-wrong-months",
+       "$16": "forgets-one-bill"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Hana owes $450 on Monday and $20 on Tuesday, has $210, and gets $900 on Friday.",
+      "a": "$260",
+      "no": {
+       "$470": "gives-the-bills",
+       "$680": "adds-instead"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Kira, March 1: $1,100 in the account. March 2: rent share $400. March 9: food $80. March 15: pay $1,200. March 20: phone $175.",
+      "a": "$620",
+      "no": {
+       "$1,645": "looks-at-the-end",
+       "$780": "adds-instead"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A yearly bill of $192, and one of $48 every six months.",
+      "a": "$24",
+      "no": {
+       "$16": "forgets-one-bill",
+       "$64": "whole-bill-at-once"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Before pay day come rent $450 and power $20. In the account: $180. Pay: $1,500.",
+      "a": "$290",
+      "no": {
+       "$270": "forgets-one-bill",
+       "$180": "gives-what-is-there"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Start $600. Then in this order: out $200, out $40, in $1,000, out $100.",
+      "a": "$360",
+      "no": {
+       "$400": "leaves-out-the-first",
+       "$260": "takes-a-later-bill"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Ivo pays $192 once a year for a club and $72 twice a year for insurance.",
+      "a": "$28",
+      "no": {
+       "$16": "forgets-one-bill",
+       "$12": "forgets-one-bill"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Bills of $600 and $140 are due on the 3rd. Ana has $330. $900 arrive on the 15th.",
+      "a": "$410",
+      "no": {
+       "$740": "gives-the-bills",
+       "$1,070": "adds-instead"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Account of Oren: $700 on Monday. Tuesday a bill of $250, Thursday one of $80, Friday pay of $1,400, Sunday a bill of $100.",
+      "a": "$370",
+      "no": {
+       "$1,670": "looks-at-the-end",
+       "$450": "leaves-out-the-first"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Known ahead: $48 each December, $84 each January and July.",
+      "a": "$18",
+      "no": {
+       "$4": "forgets-one-bill",
+       "$11": "by-the-wrong-months"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Oren owes $400 on Monday and $60 on Tuesday, has $170, and gets $800 on Friday.",
+      "a": "$290",
+      "no": {
+       "$230": "forgets-one-bill",
+       "$630": "adds-instead"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-did-it-run-dry",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whydiditrundry",
+    "items": [
+     {
+      "id": "i1",
+      "show": "In 2,000, out 2,000. Rent is due on the 1st, the pay comes on the 15th. The account is at 0.",
+      "a": "The rent is due before the pay.",
+      "no": {
+       "The whole month costs too much.": "totals-are-enough",
+       "The person is not careful.": "blames-the-person"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“We planned well, and then came the car insurance.” It comes each March.",
+      "a": "a share of it in every month",
+      "no": {
+       "better luck in March": "cannot-be-known",
+       "a stricter and better person": "blames-the-person"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Goran asks the power company to bill him on the 18th and not on the 4th. His pay comes on the 16th.",
+      "a": "the order of pay and bill",
+      "no": {
+       "the amount he owes in a year": "totals-are-enough",
+       "nothing that matters": "totals-are-enough"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A gap of 100 is closed with a loan that costs 15 for two weeks. Next month the same gap is there.",
+      "a": "It makes next month tighter.",
+      "no": {
+       "It solves the gap for good.": "borrow-and-forget",
+       "It lowers the bills.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Mira gets paid every two weeks. Two months a year hold three pay days.",
+      "a": "filling the gap for known rare bills",
+      "no": {
+       "planning every month with three pay days": "totals-are-enough",
+       "acting as if it were a gift from nowhere": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Balance by day: 300, 120, 15, 900, 640.",
+      "a": "the day with 15",
+      "no": {
+       "the day with 900": "totals-are-enough",
+       "the last day": "totals-are-enough"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A gardener earns well from April to October and nothing in winter.",
+      "a": "carry money from summer to winter",
+      "no": {
+       "count each month of the year the same": "totals-are-enough",
+       "hope for a warm winter": "cannot-be-known"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“Heating costs 90 a month.” In fact: 0 in summer, 180 in winter.",
+      "a": "in winter",
+      "no": {
+       "in summer": "totals-are-enough",
+       "never, since 90 is right on average": "totals-are-enough"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Ana keeps 60 dollars in the account that she never plans to spend.",
+      "a": "small slips in dates",
+      "no": {
+       "showing that she is rich": "does-not-fit-the-scene",
+       "paying a little less rent": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A bill is due on the 10th. Payment takes two working days. The money goes off on the 10th.",
+      "a": "It arrives late.",
+      "no": {
+       "It arrives early.": "does-not-fit-the-scene",
+       "The bill disappears.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Friday evening Jo pays in a check and buys shoes with it that night. The payment fails.",
+      "a": "The check was not credited yet.",
+      "no": {
+       "Checks can never pay for shoes.": "does-not-fit-the-scene",
+       "Jo is bad at sums.": "blames-the-person"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Totals of the year: in 24,000, out 23,000. In June the account was empty.",
+      "a": "June had a large bill before the pay.",
+      "no": {
+       "One of the two totals must be wrong.": "totals-are-enough",
+       "June has no pay for anybody.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A shop sells for 5,000 in May. The customers pay in July. The rent is due in June.",
+      "a": "money to last until July",
+      "no": {
+       "more sales in May": "totals-are-enough",
+       "an owner who tries a little harder": "blames-the-person"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A list for next month holds rent, food and phone. The dog's yearly shots are due on the 9th.",
+      "a": "A rare bill was forgotten.",
+      "no": {
+       "Dogs can never be planned.": "cannot-be-known",
+       "The list is too long.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Tom moves 25 a month into an envelope for the 300-dollar bill in December.",
+      "a": "The bill is paid from the envelope.",
+      "no": {
+       "He pays 325.": "does-not-fit-the-scene",
+       "The bill comes as a bad surprise.": "cannot-be-known"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Two bills of 200 come on the 5th. Pay of 500 comes on the 7th. 250 are there.",
+      "a": "Can one bill be paid on the 8th?",
+      "no": {
+       "Can the pay of the 7th be made larger?": "does-not-fit-the-scene",
+       "Who is to blame for the 5th?": "blames-the-person"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“My balance shows 400, so I can spend 400.” The rent of 380 leaves tomorrow.",
+      "a": "20",
+      "no": {
+       "400": "totals-are-enough",
+       "780": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The month ends 50 below zero, in every month of the year.",
+      "a": "No, more goes out than comes in.",
+      "no": {
+       "Yes, better dates will fix any plan.": "does-not-fit-the-scene",
+       "Yes, if nobody looks at it.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A nurse is paid on the last day of the month, and her rent is due on that day too. One month the pay is a day late.",
+      "a": "a rent date a few days after the pay",
+      "no": {
+       "a higher total for the whole year": "totals-are-enough",
+       "a sterner landlord": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Uma writes each date with its sum and works out the balance after every line.",
+      "a": "the lowest day",
+      "no": {
+       "her yearly pay": "totals-are-enough",
+       "which bill is unfair": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Last year four surprises came: a tire, a tooth, a fine, a lost key. They cost 480 together.",
+      "a": "an amount for surprises",
+      "no": {
+       "the day of each surprise": "cannot-be-known",
+       "nothing of it at all": "cannot-be-known"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A loan for a gap costs 15 dollars for each 100. Lee needs 200 for ten days.",
+      "a": "30",
+      "no": {
+       "15": "borrow-and-forget",
+       "0, it is only ten days": "borrow-and-forget"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Food is bought on the day of the pay: 280 at once. In week three the account and the shelf are empty.",
+      "a": "spreading food money over the weeks",
+      "no": {
+       "cutting the food money for good": "totals-are-enough",
+       "a talk about laziness": "blames-the-person"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A family's needs are higher than its pay. It asks the gas company for smaller, even payments.",
+      "a": "It smooths the bill over the year.",
+      "no": {
+       "It makes the gas free.": "does-not-fit-the-scene",
+       "It shows that the family has failed.": "blames-the-person"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-calendar-that-holds",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper and pencil, a page with 31 boxes",
+   "setup": "an invented month: {p}",
+   "ask": "write each sum into the box of its day, with plus or minus | go from day to day and write the balance into each box that changes | circle the lowest day | find two ways to lift it: move a date, pay in parts, keep a small sum back | redraw the month with one of them | this rare bill is known: {y} | write its share into each month",
+   "watch": [
+    {
+     "see": "you worked out only the last day",
+     "means": "the gap hides in the middle",
+     "next": "write the balance after every line"
+    },
+    {
+     "see": "your lowest day is still below zero",
+     "means": "then one step is not enough",
+     "next": "move a second date or split a bill"
+    },
+    {
+     "see": "you put the rare bill in full into one month",
+     "means": "that makes the next gap",
+     "next": "share it by the months until it is due"
+    },
+    {
+     "see": "you closed the gap with a loan",
+     "means": "it may cost a fee, and the gap comes back",
+     "next": "try the dates first"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "start 200; rent 650 on the 1st; pay 900 on the 5th and on the 19th; food 80 on the 6th, 13th, 20th and 27th; phone 40 on the 10th",
+      "y": "120 dollars in six months"
+     },
+     {
+      "p": "start 500; power 90 on the 3rd; car loan 210 on the 8th; rent 700 on the 12th; pay 1,500 on the 15th; food 300 on the 16th",
+      "y": "240 dollars in a year"
+     },
+     {
+      "p": "start 100; pay 400 each Friday, the 5th, 12th, 19th and 26th; rent 600 on the 10th; food 70 on each Saturday; bus 50 on the 2nd",
+      "y": "96 dollars in eight months"
+     },
+     {
+      "p": "start 900; rent 800 on the 1st; insurance 180 on the 4th; pay 2,000 on the 14th; food 100 on the 7th, 15th and 23rd",
+      "y": "600 dollars in a year"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "the plan of the whole month": "personal-budget-fundamentals",
+  "the lowest possible month": "expense-baseline-and-discretionary-analysis",
+  "the two sheets of a household": "understanding-financial-statements-personal-finance",
+  "overdraft rules": "banking-fundamentals"
+ },
+ "sources": [
+  "https://www.consumerfinance.gov/ask-cfpb/what-is-an-overdraft-en-1035/",
+  "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/"
+ ],
+ "lines": {
+  "howoftendoesit": "an invented household looks ahead for a year; what kind of cost is this?",
+  "howoftendoesit.m": "it comes each month, so it belongs in each month",
+  "howoftendoesit.y": "the date or the season is known, so it can be shared by the months",
+  "howoftendoesit.s": "nobody can know when it comes or if it comes",
+  "followthebalan.i1": "What is the lowest balance of the month?",
+  "followthebalan.i1.why": "400 less 150 is 250; 250 less 80 is 170; the pay comes only after that",
+  "followthebalan.i2": "How much should be put aside each month for both?",
+  "followthebalan.i2.why": "192 shared by 12 is 16; 78 shared by 6 is 13; 16 plus 13 is 29",
+  "followthebalan.i3": "How much is missing before the pay comes?",
+  "followthebalan.i3.why": "600 plus 100 is 700; 700 less 260 is 440; the pay of 900 is not there yet",
+  "followthebalan.i4": "How low does the balance go?",
+  "followthebalan.i4.why": "400 less 100 is 300; 300 less 60 is 240; the pay comes only after that",
+  "followthebalan.i5": "What is the share of one month?",
+  "followthebalan.i5.why": "168 shared by 12 is 14; 60 shared by 6 is 10; 14 plus 10 is 24",
+  "followthebalan.i6": "How large is the gap on the 3rd?",
+  "followthebalan.i6.why": "350 plus 40 is 390; 390 less 70 is 320; the pay of 1,500 is not there yet",
+  "followthebalan.i7": "What is there on Friday morning, before the pay?",
+  "followthebalan.i7.why": "700 less 300 is 400; 400 less 140 is 260; the pay comes only after that",
+  "followthebalan.i8": "Which monthly amount covers them?",
+  "followthebalan.i8.why": "204 shared by 12 is 17; 78 shared by 6 is 13; 17 plus 13 is 30",
+  "followthebalan.i9": "How much is short by Tuesday evening?",
+  "followthebalan.i9.why": "600 plus 100 is 700; 700 less 310 is 390; the pay of 1,800 is not there yet",
+  "followthebalan.i10": "What is the lowest balance of the month?",
+  "followthebalan.i10.why": "1,100 less 350 is 750; 750 less 100 is 650; the pay comes only after that",
+  "followthebalan.i11": "How much should be put aside each month for both?",
+  "followthebalan.i11.why": "168 shared by 12 is 14; 72 shared by 6 is 12; 14 plus 12 is 26",
+  "followthebalan.i12": "How much is missing before the pay comes?",
+  "followthebalan.i12.why": "450 plus 20 is 470; 470 less 20 is 450; the pay of 1,400 is not there yet",
+  "followthebalan.i13": "How low does the balance go?",
+  "followthebalan.i13.why": "500 less 150 is 350; 350 less 80 is 270; the pay comes only after that",
+  "followthebalan.i14": "What is the share of one month?",
+  "followthebalan.i14.why": "72 shared by 12 is 6; 60 shared by 6 is 10; 6 plus 10 is 16",
+  "followthebalan.i15": "How large is the gap on the 3rd?",
+  "followthebalan.i15.why": "600 plus 140 is 740; 740 less 320 is 420; the pay of 1,300 is not there yet",
+  "followthebalan.i16": "What is there on Friday morning, before the pay?",
+  "followthebalan.i16.why": "1,100 less 300 is 800; 800 less 60 is 740; the pay comes only after that",
+  "followthebalan.i17": "Which monthly amount covers them?",
+  "followthebalan.i17.why": "144 shared by 12 is 12; 24 shared by 6 is 4; 12 plus 4 is 16",
+  "followthebalan.i18": "How much is short by Tuesday evening?",
+  "followthebalan.i18.why": "550 plus 20 is 570; 570 less 30 is 540; the pay of 1,300 is not there yet",
+  "followthebalan.i19": "What is the lowest balance of the month?",
+  "followthebalan.i19.why": "1,000 less 450 is 550; 550 less 120 is 430; the pay comes only after that",
+  "followthebalan.i20": "How much should be put aside each month for both?",
+  "followthebalan.i20.why": "216 shared by 12 is 18; 108 shared by 6 is 18; 18 plus 18 is 36",
+  "followthebalan.i21": "How much is missing before the pay comes?",
+  "followthebalan.i21.why": "650 plus 60 is 710; 710 less 40 is 670; the pay of 900 is not there yet",
+  "followthebalan.i22": "How low does the balance go?",
+  "followthebalan.i22.why": "400 less 100 is 300; 300 less 60 is 240; the pay comes only after that",
+  "followthebalan.i23": "What is the share of one month?",
+  "followthebalan.i23.why": "228 shared by 12 is 19; 54 shared by 6 is 9; 19 plus 9 is 28",
+  "followthebalan.i24": "How large is the gap on the 3rd?",
+  "followthebalan.i24.why": "650 plus 20 is 670; 670 less 30 is 640; the pay of 1,400 is not there yet",
+  "followthebalan.i25": "What is there on Friday morning, before the pay?",
+  "followthebalan.i25.why": "400 less 100 is 300; 300 less 60 is 240; the pay comes only after that",
+  "followthebalan.i26": "Which monthly amount covers them?",
+  "followthebalan.i26.why": "36 shared by 12 is 3; 96 shared by 6 is 16; 3 plus 16 is 19",
+  "followthebalan.i27": "How much is short by Tuesday evening?",
+  "followthebalan.i27.why": "450 plus 20 is 470; 470 less 210 is 260; the pay of 900 is not there yet",
+  "followthebalan.i28": "What is the lowest balance of the month?",
+  "followthebalan.i28.why": "1,100 less 400 is 700; 700 less 80 is 620; the pay comes only after that",
+  "followthebalan.i29": "How much should be put aside each month for both?",
+  "followthebalan.i29.why": "192 shared by 12 is 16; 48 shared by 6 is 8; 16 plus 8 is 24",
+  "followthebalan.i30": "How much is missing before the pay comes?",
+  "followthebalan.i30.why": "450 plus 20 is 470; 470 less 180 is 290; the pay of 1,500 is not there yet",
+  "followthebalan.i31": "How low does the balance go?",
+  "followthebalan.i31.why": "600 less 200 is 400; 400 less 40 is 360; the pay comes only after that",
+  "followthebalan.i32": "What is the share of one month?",
+  "followthebalan.i32.why": "192 shared by 12 is 16; 72 shared by 6 is 12; 16 plus 12 is 28",
+  "followthebalan.i33": "How large is the gap on the 3rd?",
+  "followthebalan.i33.why": "600 plus 140 is 740; 740 less 330 is 410; the pay of 900 is not there yet",
+  "followthebalan.i34": "What is there on Friday morning, before the pay?",
+  "followthebalan.i34.why": "700 less 250 is 450; 450 less 80 is 370; the pay comes only after that",
+  "followthebalan.i35": "Which monthly amount covers them?",
+  "followthebalan.i35.why": "48 shared by 12 is 4; 84 shared by 6 is 14; 4 plus 14 is 18",
+  "followthebalan.i36": "How much is short by Tuesday evening?",
+  "followthebalan.i36.why": "400 plus 60 is 460; 460 less 170 is 290; the pay of 800 is not there yet",
+  "whydiditrundry.i1": "Why is there trouble?",
+  "whydiditrundry.i1.why": "the totals are even, the dates are not",
+  "whydiditrundry.i2": "What was missing?",
+  "whydiditrundry.i2.why": "a bill that came last March was known ahead",
+  "whydiditrundry.i3": "What does this change?",
+  "whydiditrundry.i3.why": "the same bill hurts less two days after the pay",
+  "whydiditrundry.i4": "What does it do?",
+  "whydiditrundry.i4.why": "the fee has to be paid too",
+  "whydiditrundry.i5": "What is a sound use of the third?",
+  "whydiditrundry.i5.why": "it comes twice a year and can be planned",
+  "whydiditrundry.i6": "Which day needs a look?",
+  "whydiditrundry.i6.why": "one small surprise on that day would have broken it",
+  "whydiditrundry.i7": "What does the plan have to do?",
+  "whydiditrundry.i7.why": "the year may be even while the months are not",
+  "whydiditrundry.i8": "When does this plan break?",
+  "whydiditrundry.i8.why": "the average hides the expensive months, unless the summer share is kept",
+  "whydiditrundry.i9": "What is it for?",
+  "whydiditrundry.i9.why": "a bill that comes a day early does not break anything",
+  "whydiditrundry.i10": "What can happen?",
+  "whydiditrundry.i10.why": "the day it leaves is not the day it arrives",
+  "whydiditrundry.i11": "Why?",
+  "whydiditrundry.i11.why": "money on its way is not yet there",
+  "whydiditrundry.i12": "How can both be true?",
+  "whydiditrundry.i12.why": "a year that is fine can hold a bad week",
+  "whydiditrundry.i13": "What does the shop need?",
+  "whydiditrundry.i13.why": "sold is not yet paid",
+  "whydiditrundry.i14": "What is the slip?",
+  "whydiditrundry.i14.why": "the date is known, so it belongs on the list",
+  "whydiditrundry.i15": "What happens in December?",
+  "whydiditrundry.i15.why": "25 times 12 is 300",
+  "whydiditrundry.i16": "What is one good question to ask?",
+  "whydiditrundry.i16.why": "many companies move a due date when asked in time",
+  "whydiditrundry.i17": "What is really free?",
+  "whydiditrundry.i17.why": "400 less 380 is 20",
+  "whydiditrundry.i18": "Will better dates fix it?",
+  "whydiditrundry.i18.why": "a gap in the totals needs less cost, more income or help",
+  "whydiditrundry.i19": "What would have helped most?",
+  "whydiditrundry.i19.why": "then one day of delay would not matter",
+  "whydiditrundry.i20": "What can she see that a total does not show?",
+  "whydiditrundry.i20.why": "the total has no dates",
+  "whydiditrundry.i21": "What can be planned for this year?",
+  "whydiditrundry.i21.why": "which one comes is unknown; that some come is likely",
+  "whydiditrundry.i22": "What does the gap cost?",
+  "whydiditrundry.i22.why": "15 times 2 is 30",
+  "whydiditrundry.i23": "What could be tried?",
+  "whydiditrundry.i23.why": "the amount may be right and the timing not",
+  "whydiditrundry.i24": "What does that do?",
+  "whydiditrundry.i24.why": "even payments help with dates; the gap in the total needs help of its own"
+ }
+}

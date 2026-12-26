@@ -1,0 +1,1185 @@
+{
+ "topic": "composing-simple-melodies",
+ "learner": "self",
+ "understand": {
+  "terms": "school terms: motif (a short idea), sequence (the motif moved to other steps), inversion (upside down), retrograde (backwards), phrase",
+  "idea": "a tune can grow out of three or four notes: repeat them, move them, turn them round, change their rhythm",
+  "plan": "limits help: few notes, a small range, a place to start and to end",
+  "draft": "composing is trying, keeping, changing; nobody has to wait for an idea",
+  "which": "when a tune does not do what you want, ask first what kind of change you need: notes, rhythm, order, or way of playing",
+  "home": "ending on the home note sounds closed to many who know this style; ending elsewhere is allowed and sounds open to them",
+  "world": "setting out from a fixed set of notes and short formulas is common far beyond Europe, for example in raga and maqam",
+  "own": "borrowing an old tune out of copyright is fine if you say so; do not hand in someone else’s new tune as yours"
+ },
+ "can": {
+  "motif": {
+   "claim": "recognize",
+   "does": "sees what was done to a motif"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "checks drafts against a plan"
+  },
+  "kind": {
+   "claim": "explain",
+   "does": "says what kind of change was made to a draft"
+  },
+  "write": {
+   "claim": "transfer",
+   "does": "grows a tune from a motif and keeps a log"
+  }
+ },
+ "errors": {
+  "mixes-up-moved-and-turned": {
+   "looks": "takes moving for turning over",
+   "suggests": "both change all the notes",
+   "next": "write the steps between the notes: +1, +1, −2; same signs or opposite?"
+  },
+  "mixes-up-backwards-and-upside-down": {
+   "looks": "takes backwards for upside down",
+   "suggests": "both sound turned around",
+   "next": "read the new motif from its end: is it the old one?"
+  },
+  "misses-that-notes-changed": {
+   "looks": "calls a changed motif a repeat",
+   "suggests": "may have looked at the first notes only",
+   "next": "compare note by note"
+  },
+  "overlooks-one-limit": {
+   "looks": "chooses a draft that breaks one rule of the plan",
+   "suggests": "may have stopped after the first rule",
+   "next": "tick each rule for each draft"
+  },
+  "mixes-up-kinds-of-change": {
+   "looks": "names another kind of change",
+   "suggests": "two kinds come together often",
+   "next": "ask: same notes? same lengths? same order of parts?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-happened-to-the-motif",
+   "can": "motif",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mot",
+    "items": [
+     {
+      "id": "i1",
+      "a": "moved to other steps",
+      "no": {
+       "repeated as it is": "misses-that-notes-changed",
+       "turned upside down": "mixes-up-moved-and-turned"
+      },
+      "show": "Motif: 5 5 4 2. Then comes: 7 7 6 4."
+     },
+     {
+      "id": "i2",
+      "a": "turned upside down",
+      "no": {
+       "moved to other steps": "mixes-up-moved-and-turned",
+       "played backwards": "mixes-up-backwards-and-upside-down"
+      },
+      "show": "Bar 1 has 4 3 3 5, bar 2 has 4 5 5 3. (Numbers are steps of the scale.)"
+     },
+     {
+      "id": "i3",
+      "a": "played backwards",
+      "no": {
+       "moved to other steps": "mixes-up-moved-and-turned",
+       "repeated as it is": "misses-that-notes-changed"
+      },
+      "show": "A flute plays 2 2 3 4, and a horn answers 4 3 2 2."
+     },
+     {
+      "id": "i4",
+      "a": "repeated as it is",
+      "no": {
+       "moved to other steps": "misses-that-notes-changed",
+       "turned upside down": "misses-that-notes-changed"
+      },
+      "show": "Page 1 of the draft: 4 5 6 6. Page 4: 4 5 6 6."
+     },
+     {
+      "id": "i5",
+      "a": "moved to other steps",
+      "no": {
+       "played backwards": "mixes-up-moved-and-turned",
+       "repeated as it is": "misses-that-notes-changed"
+      },
+      "show": "The game’s start tune is 5 4 3. When you lose, it goes 7 6 5."
+     },
+     {
+      "id": "i6",
+      "a": "turned upside down",
+      "no": {
+       "moved to other steps": "mixes-up-moved-and-turned",
+       "repeated as it is": "misses-that-notes-changed"
+      },
+      "show": "Your friend writes: “I took 5 6 5 4 and made 5 4 5 6.”"
+     },
+     {
+      "id": "i7",
+      "a": "played backwards",
+      "no": {
+       "repeated as it is": "misses-that-notes-changed",
+       "moved to other steps": "mixes-up-moved-and-turned"
+      },
+      "show": "Lights on a ladder, by rung: 3 6 5 6 2. The second time: 2 6 5 6 3."
+     },
+     {
+      "id": "i8",
+      "a": "moved to other steps",
+      "no": {
+       "played backwards": "mixes-up-moved-and-turned",
+       "repeated as it is": "misses-that-notes-changed"
+      },
+      "show": "A bird box sings 6 4 2. The next box sings 8 6 4."
+     },
+     {
+      "id": "i9",
+      "a": "turned upside down",
+      "no": {
+       "moved to other steps": "mixes-up-moved-and-turned",
+       "repeated as it is": "misses-that-notes-changed"
+      },
+      "show": "Motif: 6 4 5 5. Then comes: 6 8 7 7."
+     },
+     {
+      "id": "i10",
+      "a": "played backwards",
+      "no": {
+       "turned upside down": "mixes-up-backwards-and-upside-down",
+       "repeated as it is": "misses-that-notes-changed"
+      },
+      "show": "Bar 1 has 6 4 5, bar 2 has 5 4 6. (Numbers are steps of the scale.)"
+     },
+     {
+      "id": "i11",
+      "a": "repeated as it is",
+      "no": {
+       "moved to other steps": "misses-that-notes-changed",
+       "played backwards": "misses-that-notes-changed"
+      },
+      "show": "A flute plays 6 3 2 5 5, and a horn answers 6 3 2 5 5."
+     },
+     {
+      "id": "i12",
+      "a": "moved to other steps",
+      "no": {
+       "turned upside down": "mixes-up-moved-and-turned",
+       "played backwards": "mixes-up-moved-and-turned"
+      },
+      "show": "Page 1 of the draft: 5 3 6 2 2. Page 4: 7 5 8 4 4."
+     },
+     {
+      "id": "i13",
+      "a": "turned upside down",
+      "no": {
+       "repeated as it is": "misses-that-notes-changed",
+       "moved to other steps": "mixes-up-moved-and-turned"
+      },
+      "show": "The game’s start tune is 4 4 5 6. When you lose, it goes 4 4 3 2."
+     },
+     {
+      "id": "i14",
+      "a": "played backwards",
+      "no": {
+       "turned upside down": "mixes-up-backwards-and-upside-down",
+       "moved to other steps": "mixes-up-moved-and-turned"
+      },
+      "show": "Your friend writes: “I took 6 2 5 6 2 and made 2 6 5 2 6.”"
+     },
+     {
+      "id": "i15",
+      "a": "moved to other steps",
+      "no": {
+       "turned upside down": "mixes-up-moved-and-turned",
+       "played backwards": "mixes-up-moved-and-turned"
+      },
+      "show": "Lights on a ladder, by rung: 6 4 4 5. The second time: 5 3 3 4."
+     },
+     {
+      "id": "i16",
+      "a": "turned upside down",
+      "no": {
+       "moved to other steps": "mixes-up-moved-and-turned",
+       "repeated as it is": "misses-that-notes-changed"
+      },
+      "show": "A bird box sings 6 6 4 5. The next box sings 6 6 8 7."
+     },
+     {
+      "id": "i17",
+      "a": "played backwards",
+      "no": {
+       "moved to other steps": "mixes-up-moved-and-turned",
+       "turned upside down": "mixes-up-backwards-and-upside-down"
+      },
+      "show": "Motif: 5 2 6. Then comes: 6 2 5."
+     },
+     {
+      "id": "i18",
+      "a": "repeated as it is",
+      "no": {
+       "played backwards": "misses-that-notes-changed",
+       "turned upside down": "misses-that-notes-changed"
+      },
+      "show": "Bar 1 has 5 6 4 4, bar 2 has 5 6 4 4. (Numbers are steps of the scale.)"
+     },
+     {
+      "id": "i19",
+      "a": "moved to other steps",
+      "no": {
+       "played backwards": "mixes-up-moved-and-turned",
+       "turned upside down": "mixes-up-moved-and-turned"
+      },
+      "show": "A flute plays 3 5 6 4, and a horn answers 4 6 7 5."
+     },
+     {
+      "id": "i20",
+      "a": "turned upside down",
+      "no": {
+       "repeated as it is": "misses-that-notes-changed",
+       "played backwards": "mixes-up-backwards-and-upside-down"
+      },
+      "show": "Page 1 of the draft: 4 3 6 4 3. Page 4: 4 5 2 4 5."
+     },
+     {
+      "id": "i21",
+      "a": "played backwards",
+      "no": {
+       "repeated as it is": "misses-that-notes-changed",
+       "turned upside down": "mixes-up-backwards-and-upside-down"
+      },
+      "show": "The game’s start tune is 6 2 4 2. When you lose, it goes 2 4 2 6."
+     },
+     {
+      "id": "i22",
+      "a": "moved to other steps",
+      "no": {
+       "repeated as it is": "misses-that-notes-changed",
+       "turned upside down": "mixes-up-moved-and-turned"
+      },
+      "show": "Your friend writes: “I took 4 3 4 2 4 and made 3 2 3 1 3.”"
+     },
+     {
+      "id": "i23",
+      "a": "turned upside down",
+      "no": {
+       "repeated as it is": "misses-that-notes-changed",
+       "played backwards": "mixes-up-backwards-and-upside-down"
+      },
+      "show": "Lights on a ladder, by rung: 4 2 3 5. The second time: 4 6 5 3."
+     },
+     {
+      "id": "i24",
+      "a": "played backwards",
+      "no": {
+       "repeated as it is": "misses-that-notes-changed",
+       "turned upside down": "mixes-up-backwards-and-upside-down"
+      },
+      "show": "A bird box sings 5 6 6 5 3. The next box sings 3 5 6 6 5."
+     },
+     {
+      "id": "i25",
+      "a": "repeated as it is",
+      "no": {
+       "moved to other steps": "misses-that-notes-changed",
+       "turned upside down": "misses-that-notes-changed"
+      },
+      "show": "Motif: 2 3 2 6. Then comes: 2 3 2 6."
+     },
+     {
+      "id": "i26",
+      "a": "moved to other steps",
+      "no": {
+       "turned upside down": "mixes-up-moved-and-turned",
+       "repeated as it is": "misses-that-notes-changed"
+      },
+      "show": "Bar 1 has 4 5 2 4, bar 2 has 5 6 3 5. (Numbers are steps of the scale.)"
+     },
+     {
+      "id": "i27",
+      "a": "turned upside down",
+      "no": {
+       "repeated as it is": "misses-that-notes-changed",
+       "played backwards": "mixes-up-backwards-and-upside-down"
+      },
+      "show": "A flute plays 4 3 4 5, and a horn answers 4 5 4 3."
+     },
+     {
+      "id": "i28",
+      "a": "played backwards",
+      "no": {
+       "turned upside down": "mixes-up-backwards-and-upside-down",
+       "repeated as it is": "misses-that-notes-changed"
+      },
+      "show": "Page 1 of the draft: 4 5 6 6 4. Page 4: 4 6 6 5 4."
+     },
+     {
+      "id": "i29",
+      "a": "moved to other steps",
+      "no": {
+       "repeated as it is": "misses-that-notes-changed",
+       "turned upside down": "mixes-up-moved-and-turned"
+      },
+      "show": "The game’s start tune is 3 5 6 3. When you lose, it goes 2 4 5 2."
+     },
+     {
+      "id": "i30",
+      "a": "turned upside down",
+      "no": {
+       "moved to other steps": "mixes-up-moved-and-turned",
+       "played backwards": "mixes-up-backwards-and-upside-down"
+      },
+      "show": "Your friend writes: “I took 5 6 2 and made 5 4 8.”"
+     },
+     {
+      "id": "i31",
+      "a": "played backwards",
+      "no": {
+       "moved to other steps": "mixes-up-moved-and-turned",
+       "turned upside down": "mixes-up-backwards-and-upside-down"
+      },
+      "show": "Lights on a ladder, by rung: 2 3 5 3. The second time: 3 5 3 2."
+     },
+     {
+      "id": "i32",
+      "a": "repeated as it is",
+      "no": {
+       "turned upside down": "misses-that-notes-changed",
+       "moved to other steps": "misses-that-notes-changed"
+      },
+      "show": "A bird box sings 4 6 3 3. The next box sings 4 6 3 3."
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-it-keep-the-plan",
+   "can": "plan",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "plan",
+    "items": [
+     {
+      "id": "i1",
+      "a": "3 3 2 3 5 6 5",
+      "no": {
+       "4 3 4 4 7 7 4": "overlooks-one-limit",
+       "1 2 1 1 1 2 1": "overlooks-one-limit"
+      },
+      "show": "The plan: the tune does not end on 1 and uses only 1 2 3 5 6. (Steps of the scale; a leap skips a step.)"
+     },
+     {
+      "id": "i2",
+      "a": "1 2 3 1 2 3 6",
+      "no": {
+       "2 1 3 2 5 3 3": "overlooks-one-limit",
+       "2 4 3 2 4 3 4": "overlooks-one-limit"
+      },
+      "show": "For a phone alarm you want a tune that uses exactly four different notes and repeats its first three notes right away. (A leap skips a step.)"
+     },
+     {
+      "id": "i3",
+      "a": "5 6 5 4 3 2 1",
+      "no": {
+       "3 5 5 7 5 4 1": "overlooks-one-limit",
+       "5 5 4 5 6 7 8": "overlooks-one-limit"
+      },
+      "show": "A teacher sets limits: the tune has no leap at all and ends on 1. (Steps of the scale; a leap skips a step.)"
+     },
+     {
+      "id": "i4",
+      "a": "1 1 2 1 2 3 6",
+      "no": {
+       "5 5 6 6 5 2 4": "overlooks-one-limit",
+       "2 3 5 6 6 5 4": "overlooks-one-limit"
+      },
+      "show": "Xylophone with bars 1 to 8. The tune has exactly one leap and uses exactly four different notes. (A leap jumps over a bar.)"
+     },
+     {
+      "id": "i5",
+      "a": "1 1 1 3 2 2 1",
+      "no": {
+       "2 1 2 1 3 6 6": "overlooks-one-limit",
+       "1 4 4 5 6 3 1": "overlooks-one-limit"
+      },
+      "show": "A choir for beginners needs a line that starts and ends on 1 and uses only 1 2 3 5 6. (A leap skips a step.)"
+     },
+     {
+      "id": "i6",
+      "a": "1 3 3 2 1 2 1",
+      "no": {
+       "5 7 6 6 6 6 7": "overlooks-one-limit",
+       "1 2 3 4 6 3 1": "overlooks-one-limit"
+      },
+      "show": "You made a rule for today: the tune starts and ends on 1 and has exactly one leap. (A leap skips a step.)"
+     },
+     {
+      "id": "i7",
+      "a": "1 1 2 1 1 2 5",
+      "no": {
+       "4 2 1 2 3 2 2": "overlooks-one-limit",
+       "2 1 4 2 1 4 3": "overlooks-one-limit"
+      },
+      "show": "Hand signs at eight heights. The line repeats its first three notes right away and has its highest note only once. (A leap skips a height.)"
+     },
+     {
+      "id": "i8",
+      "a": "2 1 2 1 2 3 4",
+      "no": {
+       "2 3 4 5 3 1 2": "overlooks-one-limit",
+       "5 4 5 6 5 6 7": "overlooks-one-limit"
+      },
+      "show": "A ringtone contest asks for a tune that has no leap at all and never goes above 5. (A leap skips a step.)"
+     },
+     {
+      "id": "i9",
+      "a": "4 5 5 5 8 6 5",
+      "no": {
+       "4 3 2 2 1 3 3": "overlooks-one-limit",
+       "4 3 2 2 3 6 8": "overlooks-one-limit"
+      },
+      "show": "The plan: the tune uses exactly four different notes and ends higher than it starts. (Steps of the scale; a leap skips a step.)"
+     },
+     {
+      "id": "i10",
+      "a": "2 1 2 3 1 2 1",
+      "no": {
+       "2 1 2 2 4 4 5": "overlooks-one-limit",
+       "5 3 2 1 1 4 1": "overlooks-one-limit"
+      },
+      "show": "For a phone alarm you want a tune that has exactly one leap and ends on 1. (A leap skips a step.)"
+     },
+     {
+      "id": "i11",
+      "a": "3 2 1 2 1 4 5",
+      "no": {
+       "2 4 5 7 8 8 8": "overlooks-one-limit",
+       "4 7 4 1 3 2 2": "overlooks-one-limit"
+      },
+      "show": "A teacher sets limits: the tune has its highest note only once and ends higher than it starts. (Steps of the scale; a leap skips a step.)"
+     },
+     {
+      "id": "i12",
+      "a": "1 2 3 5 5 3 1",
+      "no": {
+       "5 2 4 5 6 4 1": "overlooks-one-limit",
+       "5 2 3 5 3 6 3": "overlooks-one-limit"
+      },
+      "show": "Xylophone with bars 1 to 8. The tune ends on 1 and uses exactly four different notes. (A leap jumps over a bar.)"
+     },
+     {
+      "id": "i13",
+      "a": "1 2 1 1 2 1 1",
+      "no": {
+       "2 1 2 1 2 1 3": "overlooks-one-limit",
+       "1 2 4 1 2 4 5": "overlooks-one-limit"
+      },
+      "show": "A choir for beginners needs a line that uses only 1 2 3 5 6 and repeats its first three notes right away. (A leap skips a step.)"
+     },
+     {
+      "id": "i14",
+      "a": "1 3 4 3 3 2 4",
+      "no": {
+       "3 2 3 4 6 5 8": "overlooks-one-limit",
+       "4 5 4 3 3 1 1": "overlooks-one-limit"
+      },
+      "show": "You made a rule for today: the tune ends higher than it starts and never goes above 5. (A leap skips a step.)"
+     },
+     {
+      "id": "i15",
+      "a": "3 2 3 5 4 3 4",
+      "no": {
+       "4 1 3 2 1 2 3": "overlooks-one-limit",
+       "5 6 7 6 6 4 4": "overlooks-one-limit"
+      },
+      "show": "Hand signs at eight heights. The line has exactly one leap and never goes above 5. (A leap skips a height.)"
+     },
+     {
+      "id": "i16",
+      "a": "2 1 2 1 1 1 2",
+      "no": {
+       "5 5 5 6 3 1 3": "overlooks-one-limit",
+       "2 1 2 3 3 3 4": "overlooks-one-limit"
+      },
+      "show": "A ringtone contest asks for a tune that uses only 1 2 3 5 6 and has no leap at all. (A leap skips a step.)"
+     },
+     {
+      "id": "i17",
+      "a": "1 2 1 1 2 1 3",
+      "no": {
+       "5 5 6 5 4 7 8": "overlooks-one-limit",
+       "1 1 2 2 1 1 2": "overlooks-one-limit"
+      },
+      "show": "The plan: the tune uses only 1 2 3 5 6, ends higher than it starts and has its highest note only once. (Steps of the scale; a leap skips a step.)"
+     },
+     {
+      "id": "i18",
+      "a": "3 2 2 2 1 2 4",
+      "no": {
+       "2 1 3 4 5 4 1": "overlooks-one-limit",
+       "3 4 5 4 4 5 6": "overlooks-one-limit"
+      },
+      "show": "For a phone alarm you want a tune that ends higher than it starts, never goes above 5 and has its highest note only once. (A leap skips a step.)"
+     },
+     {
+      "id": "i19",
+      "a": "1 1 2 3 2 3 2",
+      "no": {
+       "1 2 4 3 5 3 4": "overlooks-one-limit",
+       "2 1 2 3 2 1 2": "overlooks-one-limit"
+      },
+      "show": "A teacher sets limits: the tune ends higher than it starts, never goes above 5 and has no leap at all. (Steps of the scale; a leap skips a step.)"
+     },
+     {
+      "id": "i20",
+      "a": "3 2 2 1 2 1 1",
+      "no": {
+       "2 1 1 2 1 3 4": "overlooks-one-limit",
+       "1 2 3 1 3 3 2": "overlooks-one-limit"
+      },
+      "show": "Xylophone with bars 1 to 8. The tune has its highest note only once, uses only 1 2 3 5 6 and never goes above 5. (A leap jumps over a bar.)"
+     },
+     {
+      "id": "i21",
+      "a": "2 4 5 4 3 2 3",
+      "no": {
+       "4 3 4 2 1 2 3": "overlooks-one-limit",
+       "3 2 5 4 5 2 5": "overlooks-one-limit"
+      },
+      "show": "A choir for beginners needs a line that has exactly one leap, never goes above 5 and ends higher than it starts. (A leap skips a step.)"
+     },
+     {
+      "id": "i22",
+      "a": "3 2 5 5 2 5 6",
+      "no": {
+       "2 3 5 5 8 6 7": "overlooks-one-limit",
+       "4 2 2 3 4 7 4": "overlooks-one-limit"
+      },
+      "show": "You made a rule for today: the tune ends higher than it starts, has its highest note only once and uses exactly four different notes. (A leap skips a step.)"
+     },
+     {
+      "id": "i23",
+      "a": "2 2 3 2 2 3 4",
+      "no": {
+       "1 3 2 2 4 5 4": "overlooks-one-limit",
+       "1 1 2 1 1 2 2": "overlooks-one-limit"
+      },
+      "show": "Hand signs at eight heights. The line ends higher than it starts, has its highest note only once and repeats its first three notes right away. (A leap skips a height.)"
+     },
+     {
+      "id": "i24",
+      "a": "2 1 1 2 1 1 1",
+      "no": {
+       "2 3 4 3 2 1 1": "overlooks-one-limit",
+       "3 1 3 3 1 3 1": "overlooks-one-limit"
+      },
+      "show": "A ringtone contest asks for a tune that has no leap at all, ends on 1 and repeats its first three notes right away. (A leap skips a step.)"
+     },
+     {
+      "id": "i25",
+      "a": "2 1 2 2 1 2 1",
+      "no": {
+       "2 3 1 3 2 3 1": "overlooks-one-limit",
+       "1 2 1 1 2 1 2": "overlooks-one-limit"
+      },
+      "show": "The plan: the tune repeats its first three notes right away, uses only 1 2 3 5 6 and ends on 1. (Steps of the scale; a leap skips a step.)"
+     },
+     {
+      "id": "i26",
+      "a": "1 1 3 5 3 2 1",
+      "no": {
+       "1 1 3 2 2 2 1": "overlooks-one-limit",
+       "3 2 5 2 2 1 2": "overlooks-one-limit"
+      },
+      "show": "For a phone alarm you want a tune that uses exactly four different notes, starts and ends on 1 and uses only 1 2 3 5 6. (A leap skips a step.)"
+     },
+     {
+      "id": "i27",
+      "a": "4 3 2 4 3 2 1",
+      "no": {
+       "1 2 3 4 2 2 1": "overlooks-one-limit",
+       "1 2 1 1 2 1 1": "overlooks-one-limit"
+      },
+      "show": "A teacher sets limits: the tune has exactly one leap, repeats its first three notes right away and ends on 1. (Steps of the scale; a leap skips a step.)"
+     },
+     {
+      "id": "i28",
+      "a": "1 2 3 1 2 3 3",
+      "no": {
+       "3 3 3 1 2 3 4": "overlooks-one-limit",
+       "5 4 6 5 4 6 7": "overlooks-one-limit"
+      },
+      "show": "Xylophone with bars 1 to 8. The tune does not end on 1, never goes above 5 and repeats its first three notes right away. (A leap jumps over a bar.)"
+     },
+     {
+      "id": "i29",
+      "a": "5 6 5 6 7 7 8",
+      "no": {
+       "1 4 5 3 4 3 4": "overlooks-one-limit",
+       "5 4 4 5 6 5 6": "overlooks-one-limit"
+      },
+      "show": "A choir for beginners needs a line that ends higher than it starts, has no leap at all and uses exactly four different notes. (A leap skips a step.)"
+     },
+     {
+      "id": "i30",
+      "a": "1 1 2 1 1 2 4",
+      "no": {
+       "4 2 5 6 8 5 6": "overlooks-one-limit",
+       "2 1 1 2 1 1 2": "overlooks-one-limit"
+      },
+      "show": "You made a rule for today: the tune does not end on 1, repeats its first three notes right away and ends higher than it starts. (A leap skips a step.)"
+     },
+     {
+      "id": "i31",
+      "a": "1 3 2 1 3 2 5",
+      "no": {
+       "2 5 2 3 6 5 2": "overlooks-one-limit",
+       "1 1 2 1 1 2 2": "overlooks-one-limit"
+      },
+      "show": "Hand signs at eight heights. The line repeats its first three notes right away, uses exactly four different notes and uses only 1 2 3 5 6. (A leap skips a height.)"
+     },
+     {
+      "id": "i32",
+      "a": "3 5 2 2 2 1 1",
+      "no": {
+       "5 5 3 3 6 5 2": "overlooks-one-limit",
+       "1 2 1 2 3 4 1": "overlooks-one-limit"
+      },
+      "show": "A ringtone contest asks for a tune that ends on 1, uses only 1 2 3 5 6 and uses exactly four different notes. (A leap skips a step.)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-kind-of-change",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "n": "the notes (pitch)",
+     "r": "the rhythm",
+     "o": "the order of the parts",
+     "w": "the way of playing"
+    },
+    "items": [
+     {
+      "t": "The last note was 2, now it is 1.",
+      "g": "n",
+      "e": {
+       "r": "mixes-up-kinds-of-change",
+       "o": "mixes-up-kinds-of-change",
+       "w": "mixes-up-kinds-of-change"
+      }
+     },
+     {
+      "t": "You found the middle dull and let it climb to 6 in place of 4.",
+      "g": "n",
+      "e": {
+       "r": "mixes-up-kinds-of-change",
+       "o": "mixes-up-kinds-of-change",
+       "w": "mixes-up-kinds-of-change"
+      }
+     },
+     {
+      "t": "A big jump at the start is now filled by two smaller moves.",
+      "g": "n",
+      "e": {
+       "r": "mixes-up-kinds-of-change",
+       "o": "mixes-up-kinds-of-change",
+       "w": "mixes-up-kinds-of-change"
+      }
+     },
+     {
+      "t": "Five notes were too few; you allow yourself the 7 as well.",
+      "g": "n",
+      "e": {
+       "r": "mixes-up-kinds-of-change",
+       "o": "mixes-up-kinds-of-change",
+       "w": "mixes-up-kinds-of-change"
+      }
+     },
+     {
+      "t": "The second bar copied the first. Now it is the first bar, one step higher.",
+      "g": "n",
+      "e": {
+       "r": "mixes-up-kinds-of-change",
+       "o": "mixes-up-kinds-of-change",
+       "w": "mixes-up-kinds-of-change"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "You turn the motif over: where it rose, it falls.",
+      "g": "n",
+      "e": {
+       "r": "mixes-up-kinds-of-change",
+       "o": "mixes-up-kinds-of-change",
+       "w": "mixes-up-kinds-of-change"
+      }
+     },
+     {
+      "t": "The peak came twice. The first time you now stop one step below it.",
+      "g": "n",
+      "e": {
+       "r": "mixes-up-kinds-of-change",
+       "o": "mixes-up-kinds-of-change",
+       "w": "mixes-up-kinds-of-change"
+      }
+     },
+     {
+      "t": "For a singer with a low voice you move all of it down by four steps.",
+      "g": "n",
+      "e": {
+       "r": "mixes-up-kinds-of-change",
+       "o": "mixes-up-kinds-of-change",
+       "w": "mixes-up-kinds-of-change"
+      }
+     },
+     {
+      "t": "Four equal notes become long, short, short, long.",
+      "g": "r",
+      "e": {
+       "n": "mixes-up-kinds-of-change",
+       "o": "mixes-up-kinds-of-change",
+       "w": "mixes-up-kinds-of-change"
+      }
+     },
+     {
+      "t": "You put a rest where the first beat was, and the tune comes in after it.",
+      "g": "r",
+      "e": {
+       "n": "mixes-up-kinds-of-change",
+       "o": "mixes-up-kinds-of-change",
+       "w": "mixes-up-kinds-of-change"
+      }
+     },
+     {
+      "t": "The final note now lasts four beats, no longer one.",
+      "g": "r",
+      "e": {
+       "n": "mixes-up-kinds-of-change",
+       "o": "mixes-up-kinds-of-change",
+       "w": "mixes-up-kinds-of-change"
+      }
+     },
+     {
+      "t": "It felt like a march. In groups of three it has turned into a waltz.",
+      "g": "r",
+      "e": {
+       "n": "mixes-up-kinds-of-change",
+       "o": "mixes-up-kinds-of-change",
+       "w": "mixes-up-kinds-of-change"
+      }
+     },
+     {
+      "t": "You halve all the lengths, so that two bars fit into one.",
+      "g": "r",
+      "e": {
+       "n": "mixes-up-kinds-of-change",
+       "o": "mixes-up-kinds-of-change",
+       "w": "mixes-up-kinds-of-change"
+      }
+     },
+     {
+      "t": "One note comes a little early, before the beat.",
+      "g": "r",
+      "e": {
+       "n": "mixes-up-kinds-of-change",
+       "o": "mixes-up-kinds-of-change",
+       "w": "mixes-up-kinds-of-change"
+      }
+     },
+     {
+      "t": "Two short notes are tied together into one long one.",
+      "g": "r",
+      "e": {
+       "n": "mixes-up-kinds-of-change",
+       "o": "mixes-up-kinds-of-change",
+       "w": "mixes-up-kinds-of-change"
+      }
+     },
+     {
+      "t": "You give the refrain a clap-clap-pause pattern; its 5 3 1 is untouched.",
+      "g": "r",
+      "e": {
+       "n": "mixes-up-kinds-of-change",
+       "o": "mixes-up-kinds-of-change",
+       "w": "mixes-up-kinds-of-change"
+      }
+     },
+     {
+      "t": "The refrain now comes first and the verse after it.",
+      "g": "o",
+      "e": {
+       "n": "mixes-up-kinds-of-change",
+       "r": "mixes-up-kinds-of-change",
+       "w": "mixes-up-kinds-of-change"
+      }
+     },
+     {
+      "t": "Bars 5 to 8 were the best, so you open with them.",
+      "g": "o",
+      "e": {
+       "n": "mixes-up-kinds-of-change",
+       "r": "mixes-up-kinds-of-change",
+       "w": "mixes-up-kinds-of-change"
+      }
+     },
+     {
+      "t": "You play part A once more at the end.",
+      "g": "o",
+      "e": {
+       "n": "mixes-up-kinds-of-change",
+       "r": "mixes-up-kinds-of-change",
+       "w": "mixes-up-kinds-of-change"
+      }
+     },
+     {
+      "t": "The bridge is taken out, and the two verses move together.",
+      "g": "o",
+      "e": {
+       "n": "mixes-up-kinds-of-change",
+       "r": "mixes-up-kinds-of-change",
+       "w": "mixes-up-kinds-of-change"
+      }
+     },
+     {
+      "t": "A B becomes A A B.",
+      "g": "o",
+      "e": {
+       "n": "mixes-up-kinds-of-change",
+       "r": "mixes-up-kinds-of-change",
+       "w": "mixes-up-kinds-of-change"
+      }
+     },
+     {
+      "t": "You swap line 2 and line 3.",
+      "g": "o",
+      "e": {
+       "n": "mixes-up-kinds-of-change",
+       "r": "mixes-up-kinds-of-change",
+       "w": "mixes-up-kinds-of-change"
+      }
+     },
+     {
+      "t": "What was the ending is now a little introduction, and it still closes the piece.",
+      "g": "o",
+      "e": {
+       "n": "mixes-up-kinds-of-change",
+       "r": "mixes-up-kinds-of-change",
+       "w": "mixes-up-kinds-of-change"
+      }
+     },
+     {
+      "t": "Between the two halves you set the opening motif again, unchanged.",
+      "g": "o",
+      "e": {
+       "n": "mixes-up-kinds-of-change",
+       "r": "mixes-up-kinds-of-change",
+       "w": "mixes-up-kinds-of-change"
+      }
+     },
+     {
+      "t": "The tune goes to a trumpet in place of a flute.",
+      "g": "w",
+      "e": {
+       "n": "mixes-up-kinds-of-change",
+       "r": "mixes-up-kinds-of-change",
+       "o": "mixes-up-kinds-of-change"
+      }
+     },
+     {
+      "t": "All as before, but staccato.",
+      "g": "w",
+      "e": {
+       "n": "mixes-up-kinds-of-change",
+       "r": "mixes-up-kinds-of-change",
+       "o": "mixes-up-kinds-of-change"
+      }
+     },
+     {
+      "t": "You ask for a crescendo over the last line.",
+      "g": "w",
+      "e": {
+       "n": "mixes-up-kinds-of-change",
+       "r": "mixes-up-kinds-of-change",
+       "o": "mixes-up-kinds-of-change"
+      }
+     },
+     {
+      "t": "The same page, hummed instead of sung.",
+      "g": "w",
+      "e": {
+       "n": "mixes-up-kinds-of-change",
+       "r": "mixes-up-kinds-of-change",
+       "o": "mixes-up-kinds-of-change"
+      }
+     },
+     {
+      "t": "You write “gently” above the first bar and change nothing else.",
+      "g": "w",
+      "e": {
+       "n": "mixes-up-kinds-of-change",
+       "r": "mixes-up-kinds-of-change",
+       "o": "mixes-up-kinds-of-change"
+      }
+     },
+     {
+      "t": "The second time through, everybody plays it as softly as they can.",
+      "g": "w",
+      "e": {
+       "n": "mixes-up-kinds-of-change",
+       "r": "mixes-up-kinds-of-change",
+       "o": "mixes-up-kinds-of-change"
+      }
+     },
+     {
+      "t": "A guitarist plucks nearer to the bridge, so that it sounds brighter.",
+      "g": "w",
+      "e": {
+       "n": "mixes-up-kinds-of-change",
+       "r": "mixes-up-kinds-of-change",
+       "o": "mixes-up-kinds-of-change"
+      }
+     },
+     {
+      "t": "You ask the singer to join the notes in one breath.",
+      "g": "w",
+      "e": {
+       "n": "mixes-up-kinds-of-change",
+       "r": "mixes-up-kinds-of-change",
+       "o": "mixes-up-kinds-of-change"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "grow-a-tune",
+   "can": "write",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "1 2 3 1",
+      "u": "an opening for a podcast about bicycles",
+      "a": "move it to other steps"
+     },
+     {
+      "m": "5 3 1",
+      "u": "a signal that dinner is ready",
+      "a": "turn it upside down"
+     },
+     {
+      "m": "1 1 5",
+      "u": "a tune for a character who never gives up",
+      "a": "play it backwards"
+     },
+     {
+      "m": "3 2 3 5",
+      "u": "the last seconds of a film in the rain",
+      "a": "make its notes longer"
+     }
+    ]
+   },
+   "materials": "paper, pencil; any instrument, a free keyboard app or your voice; or only paper",
+   "setup": "your motif, in steps of the scale: {m}\nYour purpose: {u}",
+   "ask": "write the motif, then repeat it once | next: {a} | add an ending; decide whether it should sound closed (many tunes rest on 1) or open | that is draft 1; give it a rhythm with dashes for long notes | keep a log: what did you change, was it notes, rhythm, order or way of playing, and why? | make three drafts; keep all three | play them to someone, or look at the curves you get by drawing the numbers as heights | name one spot where the motif can still be found",
+   "watch": [
+    {
+     "see": "you wait for a better idea",
+     "means": "the motif is enough to start",
+     "next": "do one thing to it, any thing, and look at the result"
+    },
+    {
+     "see": "the motif is gone after two bars",
+     "means": "then a listener has little to hold on to",
+     "next": "bring back its rhythm, even with other notes"
+    },
+    {
+     "see": "it sounds like a song you know",
+     "means": "small motifs belong to everybody; a whole known tune does not",
+     "next": "change the rhythm and the second half"
+    },
+    {
+     "see": "you change all at once",
+     "means": "then you cannot tell what helped",
+     "next": "one change for each draft"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over; headphones low, or none"
+  }
+ ],
+ "left_out": {
+  "which tune is better": "taste",
+  "question and answer phrases, peak, steps and leaps": "melody composition basics covers them",
+  "hearing the tune on the screen": "the engine plays single notes, no tunes"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Motif_(music)",
+  "https://en.wikipedia.org/wiki/Arabic_maqam"
+ ],
+ "lines": {
+  "mot.i1": "what was done to the motif?",
+  "mot.i1.why": "the moves are the same (same, down 1, down 2), only the start is another",
+  "mot.i2": "what was done to the motif?",
+  "mot.i2.why": "each move is turned over: down 1, same, up 2 became up 1, same, down 2",
+  "mot.i3": "what was done to the motif?",
+  "mot.i3.why": "read 4 3 2 2 from the end: 2 2 3 4",
+  "mot.i4": "what was done to the motif?",
+  "mot.i4.why": "every note is the same",
+  "mot.i5": "what was done to the motif?",
+  "mot.i5.why": "the moves are the same (down 1, down 1), only the start is another",
+  "mot.i6": "what was done to the motif?",
+  "mot.i6.why": "each move is turned over: up 1, down 1, down 1 became down 1, up 1, up 1",
+  "mot.i7": "what was done to the motif?",
+  "mot.i7.why": "read 2 6 5 6 3 from the end: 3 6 5 6 2",
+  "mot.i8": "what was done to the motif?",
+  "mot.i8.why": "the moves are the same (down 2, down 2), only the start is another",
+  "mot.i9": "what was done to the motif?",
+  "mot.i9.why": "each move is turned over: down 2, up 1, same became up 2, down 1, same",
+  "mot.i10": "what was done to the motif?",
+  "mot.i10.why": "read 5 4 6 from the end: 6 4 5",
+  "mot.i11": "what was done to the motif?",
+  "mot.i11.why": "every note is the same",
+  "mot.i12": "what was done to the motif?",
+  "mot.i12.why": "the moves are the same (down 2, up 3, down 4, same), only the start is another",
+  "mot.i13": "what was done to the motif?",
+  "mot.i13.why": "each move is turned over: same, up 1, up 1 became same, down 1, down 1",
+  "mot.i14": "what was done to the motif?",
+  "mot.i14.why": "read 2 6 5 2 6 from the end: 6 2 5 6 2",
+  "mot.i15": "what was done to the motif?",
+  "mot.i15.why": "the moves are the same (down 2, same, up 1), only the start is another",
+  "mot.i16": "what was done to the motif?",
+  "mot.i16.why": "each move is turned over: same, down 2, up 1 became same, up 2, down 1",
+  "mot.i17": "what was done to the motif?",
+  "mot.i17.why": "read 6 2 5 from the end: 5 2 6",
+  "mot.i18": "what was done to the motif?",
+  "mot.i18.why": "every note is the same",
+  "mot.i19": "what was done to the motif?",
+  "mot.i19.why": "the moves are the same (up 2, up 1, down 2), only the start is another",
+  "mot.i20": "what was done to the motif?",
+  "mot.i20.why": "each move is turned over: down 1, up 3, down 2, down 1 became up 1, down 3, up 2, up 1",
+  "mot.i21": "what was done to the motif?",
+  "mot.i21.why": "read 2 4 2 6 from the end: 6 2 4 2",
+  "mot.i22": "what was done to the motif?",
+  "mot.i22.why": "the moves are the same (down 1, up 1, down 2, up 2), only the start is another",
+  "mot.i23": "what was done to the motif?",
+  "mot.i23.why": "each move is turned over: down 2, up 1, up 2 became up 2, down 1, down 2",
+  "mot.i24": "what was done to the motif?",
+  "mot.i24.why": "read 3 5 6 6 5 from the end: 5 6 6 5 3",
+  "mot.i25": "what was done to the motif?",
+  "mot.i25.why": "every note is the same",
+  "mot.i26": "what was done to the motif?",
+  "mot.i26.why": "the moves are the same (up 1, down 3, up 2), only the start is another",
+  "mot.i27": "what was done to the motif?",
+  "mot.i27.why": "each move is turned over: down 1, up 1, up 1 became up 1, down 1, down 1",
+  "mot.i28": "what was done to the motif?",
+  "mot.i28.why": "read 4 6 6 5 4 from the end: 4 5 6 6 4",
+  "mot.i29": "what was done to the motif?",
+  "mot.i29.why": "the moves are the same (up 2, up 1, down 3), only the start is another",
+  "mot.i30": "what was done to the motif?",
+  "mot.i30.why": "each move is turned over: up 1, down 4 became down 1, up 4",
+  "mot.i31": "what was done to the motif?",
+  "mot.i31.why": "read 3 5 3 2 from the end: 2 3 5 3",
+  "mot.i32": "what was done to the motif?",
+  "mot.i32.why": "every note is the same",
+  "plan.i1": "which draft keeps to it?",
+  "plan.i1.why": "4 3 4 4 7 7 4 fails: the plan says it uses only 1 2 3 5 6; 1 2 1 1 1 2 1 fails: the plan says it does not end on 1",
+  "plan.i2": "which draft keeps to it?",
+  "plan.i2.why": "2 1 3 2 5 3 3 fails: the plan says it repeats its first three notes right away; 2 4 3 2 4 3 4 fails: the plan says it uses exactly four different notes",
+  "plan.i3": "which draft keeps to it?",
+  "plan.i3.why": "3 5 5 7 5 4 1 fails: the plan says it has no leap at all; 5 5 4 5 6 7 8 fails: the plan says it ends on 1",
+  "plan.i4": "which draft keeps to it?",
+  "plan.i4.why": "5 5 6 6 5 2 4 fails: the plan says it has exactly one leap; 2 3 5 6 6 5 4 fails: the plan says it uses exactly four different notes",
+  "plan.i5": "which draft keeps to it?",
+  "plan.i5.why": "2 1 2 1 3 6 6 fails: the plan says it starts and ends on 1; 1 4 4 5 6 3 1 fails: the plan says it uses only 1 2 3 5 6",
+  "plan.i6": "which draft keeps to it?",
+  "plan.i6.why": "5 7 6 6 6 6 7 fails: the plan says it starts and ends on 1; 1 2 3 4 6 3 1 fails: the plan says it has exactly one leap",
+  "plan.i7": "which draft keeps to it?",
+  "plan.i7.why": "4 2 1 2 3 2 2 fails: the plan says it repeats its first three notes right away; 2 1 4 2 1 4 3 fails: the plan says it has its highest note only once",
+  "plan.i8": "which draft keeps to it?",
+  "plan.i8.why": "2 3 4 5 3 1 2 fails: the plan says it has no leap at all; 5 4 5 6 5 6 7 fails: the plan says it never goes above 5",
+  "plan.i9": "which draft keeps to it?",
+  "plan.i9.why": "4 3 2 2 1 3 3 fails: the plan says it ends higher than it starts; 4 3 2 2 3 6 8 fails: the plan says it uses exactly four different notes",
+  "plan.i10": "which draft keeps to it?",
+  "plan.i10.why": "2 1 2 2 4 4 5 fails: the plan says it ends on 1; 5 3 2 1 1 4 1 fails: the plan says it has exactly one leap",
+  "plan.i11": "which draft keeps to it?",
+  "plan.i11.why": "2 4 5 7 8 8 8 fails: the plan says it has its highest note only once; 4 7 4 1 3 2 2 fails: the plan says it ends higher than it starts",
+  "plan.i12": "which draft keeps to it?",
+  "plan.i12.why": "5 2 4 5 6 4 1 fails: the plan says it uses exactly four different notes; 5 2 3 5 3 6 3 fails: the plan says it ends on 1",
+  "plan.i13": "which draft keeps to it?",
+  "plan.i13.why": "2 1 2 1 2 1 3 fails: the plan says it repeats its first three notes right away; 1 2 4 1 2 4 5 fails: the plan says it uses only 1 2 3 5 6",
+  "plan.i14": "which draft keeps to it?",
+  "plan.i14.why": "3 2 3 4 6 5 8 fails: the plan says it never goes above 5; 4 5 4 3 3 1 1 fails: the plan says it ends higher than it starts",
+  "plan.i15": "which draft keeps to it?",
+  "plan.i15.why": "4 1 3 2 1 2 3 fails: the plan says it has exactly one leap; 5 6 7 6 6 4 4 fails: the plan says it never goes above 5",
+  "plan.i16": "which draft keeps to it?",
+  "plan.i16.why": "5 5 5 6 3 1 3 fails: the plan says it has no leap at all; 2 1 2 3 3 3 4 fails: the plan says it uses only 1 2 3 5 6",
+  "plan.i17": "which draft keeps to it?",
+  "plan.i17.why": "5 5 6 5 4 7 8 fails: the plan says it uses only 1 2 3 5 6; 1 1 2 2 1 1 2 fails: the plan says it has its highest note only once",
+  "plan.i18": "which draft keeps to it?",
+  "plan.i18.why": "2 1 3 4 5 4 1 fails: the plan says it ends higher than it starts; 3 4 5 4 4 5 6 fails: the plan says it never goes above 5",
+  "plan.i19": "which draft keeps to it?",
+  "plan.i19.why": "1 2 4 3 5 3 4 fails: the plan says it has no leap at all; 2 1 2 3 2 1 2 fails: the plan says it ends higher than it starts",
+  "plan.i20": "which draft keeps to it?",
+  "plan.i20.why": "2 1 1 2 1 3 4 fails: the plan says it uses only 1 2 3 5 6; 1 2 3 1 3 3 2 fails: the plan says it has its highest note only once",
+  "plan.i21": "which draft keeps to it?",
+  "plan.i21.why": "4 3 4 2 1 2 3 fails: the plan says it ends higher than it starts; 3 2 5 4 5 2 5 fails: the plan says it has exactly one leap",
+  "plan.i22": "which draft keeps to it?",
+  "plan.i22.why": "2 3 5 5 8 6 7 fails: the plan says it uses exactly four different notes; 4 2 2 3 4 7 4 fails: the plan says it ends higher than it starts",
+  "plan.i23": "which draft keeps to it?",
+  "plan.i23.why": "1 3 2 2 4 5 4 fails: the plan says it repeats its first three notes right away; 1 1 2 1 1 2 2 fails: the plan says it has its highest note only once",
+  "plan.i24": "which draft keeps to it?",
+  "plan.i24.why": "2 3 4 3 2 1 1 fails: the plan says it repeats its first three notes right away; 3 1 3 3 1 3 1 fails: the plan says it has no leap at all",
+  "plan.i25": "which draft keeps to it?",
+  "plan.i25.why": "2 3 1 3 2 3 1 fails: the plan says it repeats its first three notes right away; 1 2 1 1 2 1 2 fails: the plan says it ends on 1",
+  "plan.i26": "which draft keeps to it?",
+  "plan.i26.why": "1 1 3 2 2 2 1 fails: the plan says it uses exactly four different notes; 3 2 5 2 2 1 2 fails: the plan says it starts and ends on 1",
+  "plan.i27": "which draft keeps to it?",
+  "plan.i27.why": "1 2 3 4 2 2 1 fails: the plan says it repeats its first three notes right away; 1 2 1 1 2 1 1 fails: the plan says it has exactly one leap",
+  "plan.i28": "which draft keeps to it?",
+  "plan.i28.why": "3 3 3 1 2 3 4 fails: the plan says it repeats its first three notes right away; 5 4 6 5 4 6 7 fails: the plan says it never goes above 5",
+  "plan.i29": "which draft keeps to it?",
+  "plan.i29.why": "1 4 5 3 4 3 4 fails: the plan says it has no leap at all; 5 4 4 5 6 5 6 fails: the plan says it uses exactly four different notes",
+  "plan.i30": "which draft keeps to it?",
+  "plan.i30.why": "4 2 5 6 8 5 6 fails: the plan says it repeats its first three notes right away; 2 1 1 2 1 1 2 fails: the plan says it ends higher than it starts",
+  "plan.i31": "which draft keeps to it?",
+  "plan.i31.why": "2 5 2 3 6 5 2 fails: the plan says it repeats its first three notes right away; 1 1 2 1 1 2 2 fails: the plan says it uses exactly four different notes",
+  "plan.i32": "which draft keeps to it?",
+  "plan.i32.why": "5 5 3 3 6 5 2 fails: the plan says it ends on 1; 1 2 1 2 3 4 1 fails: the plan says it uses only 1 2 3 5 6",
+  "kind": "you change a draft: what kind of change is it?",
+  "kind.n": "some note is now higher, lower, or another one",
+  "kind.r": "the same notes, but shorter, longer or shifted in time",
+  "kind.o": "the parts stay as they were and are lined up in another way",
+  "kind.w": "notes, lengths and order stay; only the performance is different",
+  "kind.w1": "moving the motif gives new pitches"
+ }
+}

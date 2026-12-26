@@ -1,0 +1,1213 @@
+{
+ "topic": "consumption-patterns-and-financial-identity",
+ "learner": "self",
+ "understand": {
+  "more": "things do a job, and they also tell something: who I am, to whom I belong",
+  "reasons": "reasons: use, what others think, habit, a feeling of the moment; often several at once",
+  "name": "part of a price can be for the name; to pay it is allowed, to know it helps",
+  "used": "one gets used to new things; the joy often gets smaller, the cost stays",
+  "ads": "ads tie a thing to a picture of a person",
+  "own": "the question is not “right or wrong” but “did it give what you hoped?”",
+  "worth": "nobody is worth more or less by what they own; some have no choice"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells what mainly moves somebody to buy"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "works out what is paid for the name, what is left of a raise, and the price of one use"
+  },
+  "see": {
+   "claim": "explain",
+   "does": "finds what a purchase says, and what it does not say"
+  },
+  "ask": {
+   "claim": "transfer",
+   "does": "talks about a purchase without judging it"
+  }
+ },
+ "errors": {
+  "whatisthemainr-as-u": {
+   "looks": "puts something else under \"the use\"",
+   "suggests": "may have looked only at what the thing does",
+   "next": "what else moved them to buy it?"
+  },
+  "whatisthemainr-as-o": {
+   "looks": "puts something else under \"what others think\"",
+   "suggests": "may see a wish to be seen where there is none",
+   "next": "is anybody else meant to see it?"
+  },
+  "whatisthemainr-as-h": {
+   "looks": "puts something else under \"habit\"",
+   "suggests": "may take a real choice for a habit",
+   "next": "was there a choice today?"
+  },
+  "whatisthemainr-as-f": {
+   "looks": "puts something else under \"a feeling of the moment\"",
+   "suggests": "may see a passing feeling where another reason is stronger",
+   "next": "does the sentence name a feeling just before buying?"
+  },
+  "gives-the-named-price": {
+   "looks": "gives the price with the name",
+   "suggests": "may have stopped early",
+   "next": "take the plain one off"
+  },
+  "adds-both-prices": {
+   "looks": "adds the two",
+   "suggests": "may have lost the direction",
+   "next": "how much more is it?"
+  },
+  "all-of-the-raise": {
+   "looks": "takes the whole raise",
+   "suggests": "may have missed that spending rose, too",
+   "next": "what is left of it?"
+  },
+  "gives-one-side": {
+   "looks": "gives one of the two amounts",
+   "suggests": "may have stopped early",
+   "next": "compare the two"
+  },
+  "one-off-by-one": {
+   "looks": "is off by one",
+   "suggests": "may have slipped in the times table",
+   "next": "check: times this price"
+  },
+  "gives-the-plain-price": {
+   "looks": "gives the plain price",
+   "suggests": "may have answered another question",
+   "next": "what is on top of it?"
+  },
+  "loses-a-ten": {
+   "looks": "is off by a ten",
+   "suggests": "a ten gets lost easily in taking away",
+   "next": "count up from the smaller number"
+  },
+  "times-too-much": {
+   "looks": "multiplies in place of sharing",
+   "suggests": "may have lost the question",
+   "next": "more uses make one use cheaper"
+  },
+  "adds-the-changes": {
+   "looks": "adds the two changes",
+   "suggests": "may have lost the direction",
+   "next": "one brings, one takes"
+  },
+  "half-the-times": {
+   "looks": "shares by half of the times",
+   "suggests": "may have misread the number",
+   "next": "count the times again"
+  },
+  "price-of-all": {
+   "looks": "gives the price of all of it",
+   "suggests": "may have stopped early",
+   "next": "share it by the times"
+  },
+  "price-is-quality": {
+   "looks": "takes a high price for quality",
+   "suggests": "often it is so",
+   "next": "what exactly is better about it?"
+  },
+  "judges": {
+   "looks": "judges the person",
+   "suggests": "it is quick and feels sure",
+   "next": "what did the person hope for?"
+  },
+  "one-reason-only": {
+   "looks": "sees one reason only",
+   "suggests": "the first one is loud",
+   "next": "what else could be behind it?"
+  },
+  "thing-makes-the-person": {
+   "looks": "thinks that a thing makes somebody better",
+   "suggests": "ads say it all day",
+   "next": "what is the person without it?"
+  },
+  "joy-lasts": {
+   "looks": "thinks the first joy stays",
+   "suggests": "today it is strong",
+   "next": "how was it with the last new thing?"
+  },
+  "does-not-fit-the-scene": {
+   "looks": "picks something that sounds possible",
+   "suggests": "may have gone by what sounds right",
+   "next": "read the scene again: what follows from it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-the-main-reason",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "whatisthemainr",
+    "groups": {
+     "u": "the use",
+     "o": "what others think",
+     "h": "habit",
+     "f": "a feeling of the moment"
+    },
+    "items": [
+     {
+      "t": "My old boots let water in.",
+      "g": "u",
+      "e": {
+       "o": "whatisthemainr-as-o",
+       "h": "whatisthemainr-as-h",
+       "f": "whatisthemainr-as-f"
+      }
+     },
+     {
+      "t": "I need a lamp to read at night.",
+      "g": "u",
+      "e": {
+       "o": "whatisthemainr-as-o",
+       "h": "whatisthemainr-as-h",
+       "f": "whatisthemainr-as-f"
+      }
+     },
+     {
+      "t": "This pan does not burn the rice.",
+      "g": "u",
+      "e": {
+       "o": "whatisthemainr-as-o",
+       "h": "whatisthemainr-as-h",
+       "f": "whatisthemainr-as-f"
+      }
+     },
+     {
+      "t": "The bag holds all my books.",
+      "g": "u",
+      "e": {
+       "o": "whatisthemainr-as-o",
+       "h": "whatisthemainr-as-h",
+       "f": "whatisthemainr-as-f"
+      }
+     },
+     {
+      "t": "With this saw I am done in an hour.",
+      "g": "u",
+      "e": {
+       "o": "whatisthemainr-as-o",
+       "h": "whatisthemainr-as-h",
+       "f": "whatisthemainr-as-f"
+      }
+     },
+     {
+      "t": "The coat is warm, and I bike in winter.",
+      "g": "u",
+      "e": {
+       "o": "whatisthemainr-as-o",
+       "h": "whatisthemainr-as-h",
+       "f": "whatisthemainr-as-f"
+      }
+     },
+     {
+      "t": "The tent has to stand up to wind.",
+      "g": "u",
+      "e": {
+       "o": "whatisthemainr-as-o",
+       "h": "whatisthemainr-as-h",
+       "f": "whatisthemainr-as-f"
+      }
+     },
+     {
+      "t": "I want glasses to see the board.",
+      "g": "u",
+      "e": {
+       "o": "whatisthemainr-as-o",
+       "h": "whatisthemainr-as-h",
+       "f": "whatisthemainr-as-f"
+      }
+     },
+     {
+      "t": "All of my friends have this jacket.",
+      "g": "o",
+      "e": {
+       "u": "whatisthemainr-as-u",
+       "h": "whatisthemainr-as-h",
+       "f": "whatisthemainr-as-f"
+      }
+     },
+     {
+      "t": "I hope that they will notice the logo.",
+      "g": "o",
+      "e": {
+       "u": "whatisthemainr-as-u",
+       "h": "whatisthemainr-as-h",
+       "f": "whatisthemainr-as-f"
+      }
+     },
+     {
+      "t": "I want a phone that I need not hide from the others in class.",
+      "g": "o",
+      "e": {
+       "u": "whatisthemainr-as-u",
+       "h": "whatisthemainr-as-h",
+       "f": "whatisthemainr-as-f"
+      }
+     },
+     {
+      "t": "I wear the scarf so that people see which team is mine.",
+      "g": "o",
+      "e": {
+       "u": "whatisthemainr-as-u",
+       "h": "whatisthemainr-as-h",
+       "f": "whatisthemainr-as-f"
+      }
+     },
+     {
+      "t": "He bought the car so the neighbors would see it.",
+      "g": "o",
+      "e": {
+       "u": "whatisthemainr-as-u",
+       "h": "whatisthemainr-as-h",
+       "f": "whatisthemainr-as-f"
+      }
+     },
+     {
+      "t": "If I come without a gift like hers, they will talk.",
+      "g": "o",
+      "e": {
+       "u": "whatisthemainr-as-u",
+       "h": "whatisthemainr-as-h",
+       "f": "whatisthemainr-as-f"
+      }
+     },
+     {
+      "t": "I want to look like the singer in the video.",
+      "g": "o",
+      "e": {
+       "u": "whatisthemainr-as-u",
+       "h": "whatisthemainr-as-h",
+       "f": "whatisthemainr-as-f"
+      }
+     },
+     {
+      "t": "I want the new kids to think that I am cool.",
+      "g": "o",
+      "e": {
+       "u": "whatisthemainr-as-u",
+       "h": "whatisthemainr-as-h",
+       "f": "whatisthemainr-as-f"
+      }
+     },
+     {
+      "t": "I always get a muffin at this station.",
+      "g": "h",
+      "e": {
+       "u": "whatisthemainr-as-u",
+       "o": "whatisthemainr-as-o",
+       "f": "whatisthemainr-as-f"
+      }
+     },
+     {
+      "t": "We have had this magazine for years; no one asks why.",
+      "g": "h",
+      "e": {
+       "u": "whatisthemainr-as-u",
+       "o": "whatisthemainr-as-o",
+       "f": "whatisthemainr-as-f"
+      }
+     },
+     {
+      "t": "My hand takes the same soap each time.",
+      "g": "h",
+      "e": {
+       "u": "whatisthemainr-as-u",
+       "o": "whatisthemainr-as-o",
+       "f": "whatisthemainr-as-f"
+      }
+     },
+     {
+      "t": "On Fridays it is pizza, since forever.",
+      "g": "h",
+      "e": {
+       "u": "whatisthemainr-as-u",
+       "o": "whatisthemainr-as-o",
+       "f": "whatisthemainr-as-f"
+      }
+     },
+     {
+      "t": "I buy this drink without looking.",
+      "g": "h",
+      "e": {
+       "u": "whatisthemainr-as-u",
+       "o": "whatisthemainr-as-o",
+       "f": "whatisthemainr-as-f"
+      }
+     },
+     {
+      "t": "The app orders the same box each month.",
+      "g": "h",
+      "e": {
+       "u": "whatisthemainr-as-u",
+       "o": "whatisthemainr-as-o",
+       "f": "whatisthemainr-as-f"
+      }
+     },
+     {
+      "t": "We go to the same store because we always did.",
+      "g": "h",
+      "e": {
+       "u": "whatisthemainr-as-u",
+       "o": "whatisthemainr-as-o",
+       "f": "whatisthemainr-as-f"
+      }
+     },
+     {
+      "t": "I pay for the channel, and hardly notice it.",
+      "g": "h",
+      "e": {
+       "u": "whatisthemainr-as-u",
+       "o": "whatisthemainr-as-o",
+       "f": "whatisthemainr-as-f"
+      }
+     },
+     {
+      "t": "I had a fight with Dad, and then I ordered a game.",
+      "g": "f",
+      "e": {
+       "u": "whatisthemainr-as-u",
+       "o": "whatisthemainr-as-o",
+       "h": "whatisthemainr-as-h"
+      }
+     },
+     {
+      "t": "It was raining, and I was bored, so I went shopping.",
+      "g": "f",
+      "e": {
+       "u": "whatisthemainr-as-u",
+       "o": "whatisthemainr-as-o",
+       "h": "whatisthemainr-as-h"
+      }
+     },
+     {
+      "t": "I was so happy that I bought hats for everybody.",
+      "g": "f",
+      "e": {
+       "u": "whatisthemainr-as-u",
+       "o": "whatisthemainr-as-o",
+       "h": "whatisthemainr-as-h"
+      }
+     },
+     {
+      "t": "“Only 5 minutes left!” My heart was beating, and I clicked.",
+      "g": "f",
+      "e": {
+       "u": "whatisthemainr-as-u",
+       "o": "whatisthemainr-as-o",
+       "h": "whatisthemainr-as-h"
+      }
+     },
+     {
+      "t": "After the bad grade I needed something nice.",
+      "g": "f",
+      "e": {
+       "u": "whatisthemainr-as-u",
+       "o": "whatisthemainr-as-o",
+       "h": "whatisthemainr-as-h"
+      }
+     },
+     {
+      "t": "I could not sleep, and suddenly there were three packages on the way.",
+      "g": "f",
+      "e": {
+       "u": "whatisthemainr-as-u",
+       "o": "whatisthemainr-as-o",
+       "h": "whatisthemainr-as-h"
+      }
+     },
+     {
+      "t": "I felt lonely, and the store was so bright.",
+      "g": "f",
+      "e": {
+       "u": "whatisthemainr-as-u",
+       "o": "whatisthemainr-as-o",
+       "h": "whatisthemainr-as-h"
+      }
+     },
+     {
+      "t": "I was angry and wanted to have something, anything.",
+      "g": "f",
+      "e": {
+       "u": "whatisthemainr-as-u",
+       "o": "whatisthemainr-as-o",
+       "h": "whatisthemainr-as-h"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-part-is-for-what",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatpartisforw",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Two shirts from the same cloth. Plain: $14. With a famous name: $61.",
+      "a": "$47",
+      "no": {
+       "$61": "gives-the-named-price",
+       "$75": "adds-both-prices"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Diego earns $180 a month more than last year and spends $70 a month more.",
+      "a": "$110",
+      "no": {
+       "$180": "all-of-the-raise",
+       "$70": "gives-one-side"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Party shoes for $52. Jamal wore them 4 times.",
+      "a": "$13",
+      "no": {
+       "$4": "gives-one-side",
+       "$12": "one-off-by-one"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Leo pays $76 for the cap with the sign. The same cap without it is $21.",
+      "a": "$55",
+      "no": {
+       "$21": "gives-the-plain-price",
+       "$65": "loses-a-ten"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Pay: plus $560 a month. New habits: plus $40 a month.",
+      "a": "$520",
+      "no": {
+       "$40": "gives-one-side",
+       "$510": "loses-a-ten"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A guitar for $96, played on 8 evenings so far.",
+      "a": "$12",
+      "no": {
+       "$768": "times-too-much",
+       "$13": "one-off-by-one"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Same shoes, two boxes: $50 with the star of the team on it, $23 without.",
+      "a": "$27",
+      "no": {
+       "$23": "gives-the-plain-price",
+       "$17": "loses-a-ten"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "After the raise $380 more come in; a nicer apartment takes $120 of it.",
+      "a": "$260",
+      "no": {
+       "$380": "all-of-the-raise",
+       "$500": "adds-the-changes"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Emre bought a coat for $125 and wore it on 25 days.",
+      "a": "$5",
+      "no": {
+       "$25": "gives-one-side",
+       "$4": "one-off-by-one"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Two shirts from the same cloth. Plain: $43. With a famous name: $112.",
+      "a": "$69",
+      "no": {
+       "$59": "loses-a-ten",
+       "$79": "loses-a-ten"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Goran earns $200 a month more than last year and spends $90 a month more.",
+      "a": "$110",
+      "no": {
+       "$90": "gives-one-side",
+       "$100": "loses-a-ten"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Party shoes for $360. Mateo wore them 40 times.",
+      "a": "$9",
+      "no": {
+       "$14,400": "times-too-much",
+       "$18": "half-the-times"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Wen pays $76 for the cap with the sign. The same cap without it is $5.",
+      "a": "$71",
+      "no": {
+       "$5": "gives-the-plain-price",
+       "$61": "loses-a-ten"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Pay: plus $100 a month. New habits: plus $80 a month.",
+      "a": "$20",
+      "no": {
+       "$80": "gives-one-side",
+       "$180": "adds-the-changes"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A guitar for $80, played on 8 evenings so far.",
+      "a": "$10",
+      "no": {
+       "$9": "one-off-by-one",
+       "$11": "one-off-by-one"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Same shoes, two boxes: $89 with the star of the team on it, $22 without.",
+      "a": "$67",
+      "no": {
+       "$111": "adds-both-prices",
+       "$77": "loses-a-ten"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "After the raise $150 more come in; a nicer apartment takes $20 of it.",
+      "a": "$130",
+      "no": {
+       "$170": "adds-the-changes",
+       "$120": "loses-a-ten"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Yara bought a coat for $168 and wore it on 12 days.",
+      "a": "$14",
+      "no": {
+       "$12": "gives-one-side",
+       "$13": "one-off-by-one"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Two shirts from the same cloth. Plain: $5. With a famous name: $22.",
+      "a": "$17",
+      "no": {
+       "$5": "gives-the-plain-price",
+       "$7": "loses-a-ten"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Goran earns $520 a month more than last year and spends $30 a month more.",
+      "a": "$490",
+      "no": {
+       "$520": "all-of-the-raise",
+       "$550": "adds-the-changes"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Party shoes for $72. Sam wore them 12 times.",
+      "a": "$6",
+      "no": {
+       "$72": "price-of-all",
+       "$5": "one-off-by-one"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Jamal pays $60 for the cap with the sign. The same cap without it is $17.",
+      "a": "$43",
+      "no": {
+       "$60": "gives-the-named-price",
+       "$77": "adds-both-prices"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Pay: plus $320 a month. New habits: plus $220 a month.",
+      "a": "$100",
+      "no": {
+       "$540": "adds-the-changes",
+       "$90": "loses-a-ten"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A guitar for $50, played on 5 evenings so far.",
+      "a": "$10",
+      "no": {
+       "$5": "gives-one-side",
+       "$9": "one-off-by-one"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Same shoes, two boxes: $61 with the star of the team on it, $20 without.",
+      "a": "$41",
+      "no": {
+       "$61": "gives-the-named-price",
+       "$20": "gives-the-plain-price"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "After the raise $100 more come in; a nicer apartment takes $40 of it.",
+      "a": "$60",
+      "no": {
+       "$40": "gives-one-side",
+       "$50": "loses-a-ten"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Hana bought a coat for $24 and wore it on 12 days.",
+      "a": "$2",
+      "no": {
+       "$12": "gives-one-side",
+       "$288": "times-too-much"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Two shirts from the same cloth. Plain: $33. With a famous name: $86.",
+      "a": "$53",
+      "no": {
+       "$119": "adds-both-prices",
+       "$63": "loses-a-ten"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Priya earns $350 a month more than last year and spends $20 a month more.",
+      "a": "$330",
+      "no": {
+       "$20": "gives-one-side",
+       "$370": "adds-the-changes"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Party shoes for $56. Tia wore them 4 times.",
+      "a": "$14",
+      "no": {
+       "$4": "gives-one-side",
+       "$13": "one-off-by-one"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Emre pays $65 for the cap with the sign. The same cap without it is $50.",
+      "a": "$15",
+      "no": {
+       "$5": "loses-a-ten",
+       "$25": "loses-a-ten"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Pay: plus $190 a month. New habits: plus $20 a month.",
+      "a": "$170",
+      "no": {
+       "$20": "gives-one-side",
+       "$160": "loses-a-ten"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "A guitar for $112, played on 8 evenings so far.",
+      "a": "$14",
+      "no": {
+       "$112": "price-of-all",
+       "$15": "one-off-by-one"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Same shoes, two boxes: $114 with the star of the team on it, $40 without.",
+      "a": "$74",
+      "no": {
+       "$40": "gives-the-plain-price",
+       "$64": "loses-a-ten"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "After the raise $170 more come in; a nicer apartment takes $80 of it.",
+      "a": "$90",
+      "no": {
+       "$170": "all-of-the-raise",
+       "$250": "adds-the-changes"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Goran bought a coat for $160 and wore it on 40 days.",
+      "a": "$4",
+      "no": {
+       "$3": "one-off-by-one",
+       "$5": "one-off-by-one"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-else-could-it-be",
+   "can": "see",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatelsecouldi",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“Whoever buys a 90-dollar cap is stupid.” Finn saved for it for months and wears it each day.",
+      "a": "what the cap means to Finn",
+      "no": {
+       "the price of other caps": "price-is-quality",
+       "nothing, 90 dollars are too much": "judges"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Ivy got new headphones. In week one she was thrilled. In week eight she hardly notices them.",
+      "a": "She got used to them.",
+      "no": {
+       "They have become worse.": "does-not-fit-the-scene",
+       "She is ungrateful.": "judges"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Two jars of the same jam from the same factory. One costs double.",
+      "a": "the name and the look",
+      "no": {
+       "better fruit, for sure": "price-is-quality",
+       "a mistake at the register": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A video star says, “I love this soap!” and gets money for it.",
+      "a": "that it is an ad",
+      "no": {
+       "that stars know soap best": "does-not-fit-the-scene",
+       "that the soap must be good": "price-is-quality"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Milo says he buys the expensive pen because of the quality. It writes like the cheap one.",
+      "a": "He likes how it looks in his hand.",
+      "no": {
+       "He cannot count.": "judges",
+       "There is none, for he has told us the reason.": "one-reason-only"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“In these shoes I will run like her.”",
+      "a": "that the shoe makes the runner",
+      "no": {
+       "that the shoe will stay dry in rain": "does-not-fit-the-scene",
+       "that the shoe costs less": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The Adams family earns 600 more a month. A year later nothing is left at the end of the month, as before.",
+      "a": "Many small costs grew along.",
+      "no": {
+       "They cannot handle money at all.": "judges",
+       "The raise was never paid.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Lou wears a worn-out coat. A boy says: “He does not care how he looks.”",
+      "a": "the reason for the old coat",
+      "no": {
+       "the size of the coat": "does-not-fit-the-scene",
+       "nothing, one can see it all": "judges"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "For her birthday Nell gets what “everyone” wants. She smiles and puts it away.",
+      "a": "telling somebody what she would like",
+      "no": {
+       "a more expensive version of the same thing": "price-is-quality",
+       "wanting what the others want": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Zeke spends a lot on fishing and nearly nothing on clothes. His friend does the opposite.",
+      "a": "Both can be right.",
+      "no": {
+       "Zeke, fishing is useful.": "judges",
+       "his friend, clothes are needed": "judges"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“Only today! 3 left!” Pia clicks. Next week it says the same.",
+      "a": "the fear of missing it",
+      "no": {
+       "the use of the thing": "one-reason-only",
+       "her poor character": "judges"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Omar buys lunch each day because the group eats out. He would rather have the 30 dollars a week.",
+      "a": "being with the others",
+      "no": {
+       "the best lunch in town": "does-not-fit-the-scene",
+       "the way to the store": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A girl says: “With this bag I am somebody.”",
+      "a": "She is somebody without it.",
+      "no": {
+       "She needs a larger one.": "thing-makes-the-person",
+       "Bags like this are for silly people.": "judges"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Ray says travel matters most to him. He spends 20 on it and 200 on eating out.",
+      "a": "“Is that how you want it?”",
+      "no": {
+       "“Why do you lie?”": "judges",
+       "“Which restaurant is the best?”": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Two phones: 200 and 900. “The 900 one must be 4 times as good.”",
+      "a": "Price and use do not grow alike.",
+      "no": {
+       "It is 9 times as good.": "price-is-quality",
+       "The cheap one cannot really work.": "price-is-quality"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Grandma keeps a cup with a crack. She could buy ten new ones.",
+      "a": "a memory",
+      "no": {
+       "a saving of ten cups": "does-not-fit-the-scene",
+       "nothing, it is broken": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Ty bought a drum when he was sad. Now he plays it each day.",
+      "a": "No, it turned out well for him.",
+      "no": {
+       "Yes, sad people must not buy.": "judges",
+       "Yes, drums are too loud.": "judges"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“We do not buy brands, we are better than that.”",
+      "a": "Not buying is used to show off, too.",
+      "no": {
+       "Brands are always better.": "price-is-quality",
+       "They have no money.": "judges"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The school says: all wear the same shirt. The kids now compare shoes.",
+      "a": "that people look for ways to stand out or belong",
+      "no": {
+       "that the shirts were the reason for all quarrels": "one-reason-only",
+       "that kids are shallow": "judges"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A store plays slow music and smells of cookies.",
+      "a": "so that people stay longer",
+      "no": {
+       "so that the workers do not get hungry": "does-not-fit-the-scene",
+       "because good stores smell": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Sue wants the same boots as her cousin. She tries them on: too tight. She buys them.",
+      "a": "the wish to be like her",
+      "no": {
+       "the use of the boots in winter": "one-reason-only",
+       "the good price": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Al got a 5-dollar drink every day for a year. He stops for a week and misses it only on Friday.",
+      "a": "which one he likes",
+      "no": {
+       "that he was foolish for a year": "judges",
+       "that he must never drink it again": "judges"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "After the raise Ed leases a large car. In spring the raise is cut. The car stays.",
+      "a": "Going back feels like a loss.",
+      "no": {
+       "Cars get larger in spring.": "does-not-fit-the-scene",
+       "Nothing, he is used to it by now.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“If I had the new console, I would be happy for good.”",
+      "a": "The joy was real, and it got smaller.",
+      "no": {
+       "It is still as strong as on day one.": "joy-lasts",
+       "Wishes are bad.": "does-not-fit-the-scene"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "ask-without-judging",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper and pencil, a partner or a second chair",
+   "setup": "an invented person: {p}",
+   "ask": "write three reasons that could be behind it, one of them a kind one | write three questions that begin with what, how or when, not with why | play the talk; answer as the person | write what the person hoped for and what they got | now the person finds out: {e} | let the person decide: the same again, something else, or not at all | write your own first thought about the person, and what changed",
+   "watch": [
+    {
+     "see": "your question begins with “why did you”",
+     "means": "it sounds like blame",
+     "next": "try “what did you like about it?”"
+    },
+    {
+     "see": "all of your reasons are bad ones",
+     "means": "the first look was strict",
+     "next": "find one that you know from yourself"
+    },
+    {
+     "see": "the person changed their mind only because you wanted it",
+     "means": "then it is your choice",
+     "next": "let them say it in their own words"
+    },
+    {
+     "see": "someone begins to tell of real money troubles",
+     "means": "that is private",
+     "next": "go back to the invented person, and talk later in peace"
+    }
+   ],
+   "safety": "invented people only | nobody tells what they or their family own or cannot buy | no remarks about anybody’s clothes, phone or lunch",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "Gil, 14, spends all of his lawn money on a jacket with a name",
+      "e": "the same jacket without the name costs half"
+     },
+     {
+      "p": "Ada, 30, has bought a coffee on the way to work for six years",
+      "e": "it adds up to about 1,000 dollars a year"
+     },
+     {
+      "p": "Ben, 19, orders something each time he cannot sleep",
+      "e": "two packages are still closed"
+     },
+     {
+      "p": "Mrs. Cruz gives each guest a large gift, though money is tight",
+      "e": "the guests would rather have her recipe"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "thinking errors in general": "behavioral finance",
+  "cutting plans": "expense-baseline-and-discretionary-analysis",
+  "whether a person buys too much": "never judged"
+ },
+ "sources": [
+  "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers"
+ ],
+ "lines": {
+  "whatisthemainr": "an invented person says why they buy; what moves them most?",
+  "whatisthemainr.u": "it has a job to do",
+  "whatisthemainr.o": "it is meant to be seen, or to belong",
+  "whatisthemainr.h": "nobody decided it today",
+  "whatisthemainr.f": "a feeling of that moment led to the buying",
+  "whatpartisforw.i1": "How much is paid for the name?",
+  "whatpartisforw.i1.why": "61 less 14 is 47",
+  "whatpartisforw.i2": "How much of the raise is still there each month?",
+  "whatpartisforw.i2.why": "180 less 70 is 110",
+  "whatpartisforw.i3": "What did one time cost?",
+  "whatpartisforw.i3.why": "52 shared by 4 is 13",
+  "whatpartisforw.i4": "What does the sign cost?",
+  "whatpartisforw.i4.why": "76 less 21 is 55",
+  "whatpartisforw.i5": "How much of the extra pay is left over?",
+  "whatpartisforw.i5.why": "560 less 40 is 520",
+  "whatpartisforw.i6": "What was the price of one evening?",
+  "whatpartisforw.i6.why": "96 shared by 8 is 12",
+  "whatpartisforw.i7": "What is the price of the star?",
+  "whatpartisforw.i7.why": "50 less 23 is 27",
+  "whatpartisforw.i8": "How much more does Mina have in hand?",
+  "whatpartisforw.i8.why": "380 less 120 is 260",
+  "whatpartisforw.i9": "How much is that for a day?",
+  "whatpartisforw.i9.why": "125 shared by 25 is 5",
+  "whatpartisforw.i10": "How much is paid for the name?",
+  "whatpartisforw.i10.why": "112 less 43 is 69",
+  "whatpartisforw.i11": "How much of the raise is still there each month?",
+  "whatpartisforw.i11.why": "200 less 90 is 110",
+  "whatpartisforw.i12": "What did one time cost?",
+  "whatpartisforw.i12.why": "360 shared by 40 is 9",
+  "whatpartisforw.i13": "What does the sign cost?",
+  "whatpartisforw.i13.why": "76 less 5 is 71",
+  "whatpartisforw.i14": "How much of the extra pay is left over?",
+  "whatpartisforw.i14.why": "100 less 80 is 20",
+  "whatpartisforw.i15": "What was the price of one evening?",
+  "whatpartisforw.i15.why": "80 shared by 8 is 10",
+  "whatpartisforw.i16": "What is the price of the star?",
+  "whatpartisforw.i16.why": "89 less 22 is 67",
+  "whatpartisforw.i17": "How much more does Kira have in hand?",
+  "whatpartisforw.i17.why": "150 less 20 is 130",
+  "whatpartisforw.i18": "How much is that for a day?",
+  "whatpartisforw.i18.why": "168 shared by 12 is 14",
+  "whatpartisforw.i19": "How much is paid for the name?",
+  "whatpartisforw.i19.why": "22 less 5 is 17",
+  "whatpartisforw.i20": "How much of the raise is still there each month?",
+  "whatpartisforw.i20.why": "520 less 30 is 490",
+  "whatpartisforw.i21": "What did one time cost?",
+  "whatpartisforw.i21.why": "72 shared by 12 is 6",
+  "whatpartisforw.i22": "What does the sign cost?",
+  "whatpartisforw.i22.why": "60 less 17 is 43",
+  "whatpartisforw.i23": "How much of the extra pay is left over?",
+  "whatpartisforw.i23.why": "320 less 220 is 100",
+  "whatpartisforw.i24": "What was the price of one evening?",
+  "whatpartisforw.i24.why": "50 shared by 5 is 10",
+  "whatpartisforw.i25": "What is the price of the star?",
+  "whatpartisforw.i25.why": "61 less 20 is 41",
+  "whatpartisforw.i26": "How much more does Goran have in hand?",
+  "whatpartisforw.i26.why": "100 less 40 is 60",
+  "whatpartisforw.i27": "How much is that for a day?",
+  "whatpartisforw.i27.why": "24 shared by 12 is 2",
+  "whatpartisforw.i28": "How much is paid for the name?",
+  "whatpartisforw.i28.why": "86 less 33 is 53",
+  "whatpartisforw.i29": "How much of the raise is still there each month?",
+  "whatpartisforw.i29.why": "350 less 20 is 330",
+  "whatpartisforw.i30": "What did one time cost?",
+  "whatpartisforw.i30.why": "56 shared by 4 is 14",
+  "whatpartisforw.i31": "What does the sign cost?",
+  "whatpartisforw.i31.why": "65 less 50 is 15",
+  "whatpartisforw.i32": "How much of the extra pay is left over?",
+  "whatpartisforw.i32.why": "190 less 20 is 170",
+  "whatpartisforw.i33": "What was the price of one evening?",
+  "whatpartisforw.i33.why": "112 shared by 8 is 14",
+  "whatpartisforw.i34": "What is the price of the star?",
+  "whatpartisforw.i34.why": "114 less 40 is 74",
+  "whatpartisforw.i35": "How much more does Oren have in hand?",
+  "whatpartisforw.i35.why": "170 less 80 is 90",
+  "whatpartisforw.i36": "How much is that for a day?",
+  "whatpartisforw.i36.why": "160 shared by 40 is 4",
+  "whatelsecouldi.i1": "What does the sentence leave out?",
+  "whatelsecouldi.i1.why": "a price does not tell what it is worth to him",
+  "whatelsecouldi.i2": "What happened?",
+  "whatelsecouldi.i2.why": "that is common; it says nothing bad about her",
+  "whatelsecouldi.i3": "What may the higher price be for?",
+  "whatelsecouldi.i3.why": "a price can be for more than what is inside",
+  "whatelsecouldi.i4": "What should one know?",
+  "whatelsecouldi.i4.why": "in the US it has to be said when somebody is paid for it",
+  "whatelsecouldi.i5": "What could be a second reason?",
+  "whatelsecouldi.i5.why": "often there are several reasons, and one knows only some",
+  "whatelsecouldi.i6": "What does the ad promise without saying it?",
+  "whatelsecouldi.i6.why": "she has trained for years",
+  "whatelsecouldi.i7": "What is a likely reason?",
+  "whatelsecouldi.i7.why": "what was special becomes usual, bit by bit",
+  "whatelsecouldi.i8": "What does the boy not know?",
+  "whatelsecouldi.i8.why": "it may be the money, a memory, or he likes it",
+  "whatelsecouldi.i9": "What could help next year?",
+  "whatelsecouldi.i9.why": "what is right for many need not be right for her",
+  "whatelsecouldi.i10": "Who does it right?",
+  "whatelsecouldi.i10.why": "they like different things",
+  "whatelsecouldi.i11": "What moved her?",
+  "whatelsecouldi.i11.why": "such lines are made for exactly that",
+  "whatelsecouldi.i12": "What is he really paying for?",
+  "whatelsecouldi.i12.why": "so the question is how to be with them for less",
+  "whatelsecouldi.i13": "What would you want her to know?",
+  "whatelsecouldi.i13.why": "a thing can give joy; it does not make a person's worth",
+  "whatelsecouldi.i14": "What is a fair question?",
+  "whatelsecouldi.i14.why": "perhaps he likes the evenings with friends; he decides",
+  "whatelsecouldi.i15": "What is the slip?",
+  "whatelsecouldi.i15.why": "for calls and photos both may do",
+  "whatelsecouldi.i16": "What does the cup give her?",
+  "whatelsecouldi.i16.why": "worth is more than use and price",
+  "whatelsecouldi.i17": "Was it a mistake?",
+  "whatelsecouldi.i17.why": "the reason at the start is not the whole story",
+  "whatelsecouldi.i18": "What is odd about this line?",
+  "whatelsecouldi.i18.why": "one can tell who one is by what one leaves out",
+  "whatelsecouldi.i19": "What does this show?",
+  "whatelsecouldi.i19.why": "the wish does not go away with one thing",
+  "whatelsecouldi.i20": "What is it for?",
+  "whatelsecouldi.i20.why": "the place works on feelings",
+  "whatelsecouldi.i21": "What won?",
+  "whatelsecouldi.i21.why": "her feet had another view",
+  "whatelsecouldi.i22": "What did the week show him?",
+  "whatelsecouldi.i22.why": "the others were habit",
+  "whatelsecouldi.i23": "What is hard now?",
+  "whatelsecouldi.i23.why": "it is easier to add than to give up",
+  "whatelsecouldi.i24": "What can one learn from the last wish that came true?",
+  "whatelsecouldi.i24.why": "one can look forward to it and know this"
+ }
+}

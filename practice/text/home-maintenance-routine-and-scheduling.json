@@ -1,0 +1,206 @@
+{
+ "title": "A home routine",
+ "intro": "You are learning to plan small looks around a home. A good line says when, who and what to look for.",
+ "errors": {
+  "reads-past-the-case": {
+   "means": "A word or a number in the case was passed over. You may have read fast.",
+   "next": "Read the case again and put a finger on each number, time and place."
+  },
+  "too-careful": {
+   "means": "This stops or hands on something safe and simple. Not every sign in a house is an emergency.",
+   "next": "Write down what was seen and what would really go wrong."
+  },
+  "sure-too-soon": {
+   "means": "This calls something proved that is only possible. One sign may look like the whole story.",
+   "next": "Name one other cause that would leave the same sign."
+  },
+  "goes-by-price": {
+   "means": "Here the price decided alone. You may be seeing only the number at the bottom.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "does-not-know-it-yet": {
+   "means": "This answer does not fit the case. This fact may be new to you.",
+   "next": "Read the reason, then find the word in the case that points to it."
+  },
+  "more-is-better": {
+   "means": "This takes more force, more product or a bigger size. More does not always help.",
+   "next": "Ask where the extra goes."
+  },
+  "wrong-number": {
+   "means": "This number does not fit. You may have used the wrong size, unit or step.",
+   "next": "Write each number with its unit, then do the sum again."
+  },
+  "old-rule": {
+   "means": "This follows a rule that many people repeat. You may have heard it often and never tested it.",
+   "next": "Ask what would have to be true for this rule to work here."
+  },
+  "mixes-the-jobs": {
+   "means": "This gives one part or step the job of another. You may know the names but not each job.",
+   "next": "Say in one sentence what this thing does. Then compare with the group names."
+  },
+  "waits-too-long": {
+   "means": "This puts off something that gets worse by itself. You may be looking at today only.",
+   "next": "Ask what water, weight or weather will do to this in a year."
+  },
+  "stays-in-danger": {
+   "means": "This step leaves somebody in danger. It may not be clear yet who could get hurt.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "does-too-much": {
+   "means": "This job belongs to a grown-up or a licensed professional. You may want to help or to save money.",
+   "next": "Ask what is the worst thing that could happen, and who is trained for it."
+  },
+  "goes-by-the-look": {
+   "means": "This goes by how it looks. What matters may not be visible.",
+   "next": "Ask what nobody can see here, and what would show it."
+  }
+ },
+ "tasks": {
+  "what-is-missing": {
+   "title": "What is missing?",
+   "about": "This checks that you can find the missing part of a line in a routine."
+  },
+  "read-the-routine": {
+   "title": "Read the routine",
+   "about": "This checks that you can judge a routine and its log."
+  },
+  "when-do-they-meet": {
+   "title": "When do they meet?",
+   "about": "This checks that you can find when two rhythms fall together."
+  },
+  "ten-minute-round": {
+   "title": "A ten-minute round",
+   "materials": "Paper and a pencil, a clock.",
+   "setup": "The home: {home}.\nWho lives there: {who}.",
+   "say": "Choose six lines for a monthly round of ten minutes.\nEach line says: when, who, what to look for.\nOrder them so that nobody walks the same way twice.\nTie the round to something that happens anyway.\nWrite on top what is never a list item: gas, smoke, sparks, water near power, a hanging ceiling.\nThen compare:\n{key}\nTest it: read one line to a partner, or to yourself tomorrow; is it clear without a question?",
+   "watch": [
+    {
+     "see": "If a line has no name:",
+     "means": "Then it belongs to nobody.",
+     "next": "Write a name and a second one."
+    },
+    {
+     "see": "If a line says “check the kitchen”:",
+     "means": "The next person will not know what counts.",
+     "next": "Name one sign: drop, smell, crack, light."
+    },
+    {
+     "see": "If your own name stands beside a ladder, a furnace or a panel:",
+     "means": "That is work for a grown-up or a firm.",
+     "next": "Take the reminder and the note."
+    },
+    {
+     "see": "If the round takes longer than ten minutes on paper:",
+     "means": "It will not last.",
+     "next": "Move two lines to the yearly list."
+    }
+   ],
+   "safety": "You look and write. You press a test button only if a grown-up agrees. It must be within reach from the floor: no chair, no ladder. Gas, a smell of rotten eggs or a hiss: Everyone goes out at once. Touch no switch, light no flame, use no phone inside. Call 911 or the gas company from well away outside. Go back only when they say so. Water at an outlet, a cord or the breaker panel: Nobody steps in. Shout, leave the room and fetch a grown-up. The power company cuts the power. If a ceiling sags, bulges or drips: do not touch it, keep everybody out from under it, stay away from lights and switches near the water, and call a grown-up, who calls a professional.",
+   "values": {
+    "alarms, under two sinks, around the washing machine, window that is the second way out, smell in closets, notes for the landlord. No roof, no gutter": "Alarms, under two sinks, around the washing machine. The window that is the second way out, smell in closets, notes for the landlord. No roof, no gutter.",
+    "smoke and carbon monoxide alarms, sinks, washing machine, basement for damp and smell, a look at roof and gutters from the lawn. Yearly: furnace check by a firm, faucet before frost": "Smoke and carbon monoxide alarms, sinks, washing machine. Basement for damp and smell, and a look at roof and gutters from the lawn. Yearly: furnace check by a firm, faucet before frost.",
+    "alarms, sinks, floor near doors for soft places, from outside: loose panels, screens. Propane parts only by the gas firm": "Alarms, sinks, floor near doors for soft places, from outside: loose panels, screens. Propane parts only by the gas firm.",
+    "alarms, sinks, basement, doors, dog door for drafts, peeling paint noted from a distance. Yearly: well water test, chimney and furnace by firms": "Alarms, sinks, basement, doors, dog door for drafts, peeling paint noted from a distance. Yearly: well water test, chimney and furnace by firms."
+   }
+  }
+ },
+ "lines": {
+  "line": "A good line says when, who, and what to look for or do. What is missing here? Tap one. Then tap the check mark.",
+  "line.w": "Without a time it is only a wish.",
+  "line.d": "Everybody thinks that somebody else will.",
+  "line.s": "The person stands there and does not know what counts.",
+  "line.n": "Time, person and task are all there.",
+  "line.w1": "Once? each month? the line does not say.",
+  "line.w2": "Alarms are tested monthly; the line names no day.",
+  "line.w3": "No day, no rhythm.",
+  "line.w4": "A second photo needs a date to compare with.",
+  "line.w5": "Before the cold? in spring? it is left open.",
+  "line.w6": "Before the first frost, but the line forgets that.",
+  "line.w7": "The time of year is missing.",
+  "line.w8": "Nobody knows if it was last year or five years ago.",
+  "line.w9": "The day is clear, and the person is not.",
+  "line.w10": "Good time, good task, no name.",
+  "line.w11": "Somebody must make the call.",
+  "line.w12": "A clear rhythm without a person.",
+  "line.w13": "Who walks?",
+  "line.w14": "The day alone does not press it.",
+  "line.w15": "A good reminder, and nobody is reminded.",
+  "line.w16": "A fine date with no name beside it.",
+  "line.w17": "Look for what? damp, smell, light?",
+  "line.w18": "A check, a filter, a call?",
+  "line.w19": "And then?",
+  "line.w20": "Clean, test or repair?",
+  "line.w21": "Everything is too much to look for.",
+  "line.w22": "The task has no verb and no thing.",
+  "line.w23": "Time and person are there, the task is not.",
+  "line.w24": "Cleaning, repair or a price?",
+  "line.w25": "Day, person and task.",
+  "line.w26": "Rhythm, person and sign.",
+  "line.w27": "Two dates, a person, a place and a sign.",
+  "line.w28": "The weather sets the date.",
+  "line.w29": "Who calls and who works, both are named.",
+  "line.w30": "A number goes into the log.",
+  "line.w31": "The ways out are tested.",
+  "line.w32": "Rhythm, person, task and a safe state.",
+  "rou.i1": "What does the log show best? Tap one. Then tap the check mark.",
+  "rou.i1.why": "A gap has a date; now somebody can ask what changed in March.",
+  "rou.i2": "Why does that help? Tap one. Then tap the check mark.",
+  "rou.i2.why": "A new habit rides along with an old one.",
+  "rou.i3": "What will probably happen? Tap one. Then tap the check mark.",
+  "rou.i3.why": "A small round that is really done beats a long one that is not.",
+  "rou.i4": "When do both fall into one month again? Tap one. Then tap the check mark.",
+  "rou.i4.why": "12 is the first number that both 3 and 4 divide.",
+  "rou.i5": "What is the usual rhythm for a furnace check? Tap one. Then tap the check mark.",
+  "rou.i5.why": "Burner and exhaust can fail within a season, and exhaust gas has no smell.",
+  "rou.i6": "What goes on the list? Tap one. Then tap the check mark.",
+  "rou.i6.why": "After 10 years the alarm itself is replaced, also when it still beeps.",
+  "rou.i7": "What do you do on Tuesday? Tap one. Then tap the check mark.",
+  "rou.i7.why": "Touch no switch, use no phone inside; call 911 or the gas company from outside.",
+  "rou.i8": "What becomes of the round? Tap one. Then tap the check mark.",
+  "rou.i8.why": "Nobody steps into water near power.",
+  "rou.i9": "Which line is surely missing? Tap one. Then tap the check mark.",
+  "rou.i9.why": "The climate writes part of the list.",
+  "rou.i10": "Which line fits a renter too? Tap one. Then tap the check mark.",
+  "rou.i10.why": "Who lives there sees things first.",
+  "rou.i11": "How much time is that in a year? Tap one. Then tap the check mark.",
+  "rou.i11.why": "12 × 10 minutes are 2 hours, plus 2.",
+  "rou.i12": "What may happen when that person is ill? Tap one. Then tap the check mark.",
+  "rou.i12.why": "Share the lines, and let each line have a second name.",
+  "rou.i13": "Were the first three looks a waste? Tap one. Then tap the check mark.",
+  "rou.i13.why": "The leak is younger than the last dry look.",
+  "rou.i14": "What is the risk? Tap one. Then tap the check mark.",
+  "rou.i14.why": "A round finds things where nobody expects them.",
+  "rou.i15": "Which word has to go first? Tap one. Then tap the check mark.",
+  "rou.i15.why": "Low gutters: a grown-up with a sound ladder and a second grown-up; high ones: a trained firm.",
+  "rou.i16": "What is wrong with the rhythm? Tap one. Then tap the check mark.",
+  "rou.i16.why": "Lint burns easily, and it collects with each load.",
+  "rou.i17": "What should set the date? Tap one. Then tap the check mark.",
+  "rou.i17.why": "A weather job belongs before the weather.",
+  "rou.i18": "What does a check mark really say? Tap one. Then tap the check mark.",
+  "rou.i18.why": "Write what was seen, not only a mark.",
+  "rou.i19": "Which list is probably used more? Tap one. Then tap the check mark.",
+  "rou.i19.why": "People do what they walk past.",
+  "rou.i20": "What does the filter line cost a year? Tap one. Then tap the check mark.",
+  "rou.i20.why": "4 × 9 (invented price).",
+  "rou.i21": "What has nobody done? Tap one. Then tap the check mark.",
+  "rou.i21.why": "Walk through once and strike what is not there.",
+  "rou.i22": "Which answer is fair? Tap one. Then tap the check mark.",
+  "rou.i22.why": "Nothing found is a result too.",
+  "rou.i23": "Why is the grown-up in this line? Tap one. Then tap the check mark.",
+  "rou.i23.why": "Hot water, gas or strong current are close together there.",
+  "rou.i24": "What is the smallest good change? Tap one. Then tap the check mark.",
+  "rou.i24.why": "A round that fits its time is kept.",
+  "rou.i25": "When is it time to call? Tap one. Then tap the check mark.",
+  "rou.i25.why": "A door and a crack that grow at the same time point to one movement.",
+  "rou.i26": "What would you change? Tap one. Then tap the check mark.",
+  "rou.i26.why": "A reminder has to come when there is time to act.",
+  "rou.i27": "What can a routine really do? Tap one. Then tap the check mark.",
+  "rou.i27.why": "Some things break in spite of good care.",
+  "rou.i28": "What does the list need? Tap one. Then tap the check mark.",
+  "rou.i28.why": "New people and machines bring new lines, for example a carbon monoxide alarm.",
+  "rou.i29": "Which line is born here? Tap one. Then tap the check mark.",
+  "rou.i29.why": "In a flood each minute counts; a grown-up tries it once a year.",
+  "rou.i30": "What belongs on a list for the helper? Tap one. Then tap the check mark.",
+  "rou.i30.why": "A helper cannot guess; the phone number of a grown-up or landlord stands on top."
+ }
+}

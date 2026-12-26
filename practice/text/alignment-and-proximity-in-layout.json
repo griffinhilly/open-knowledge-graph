@@ -1,0 +1,198 @@
+{
+ "title": "Alignment and proximity",
+ "intro": "You are learning to line things up and to set them close or apart. Shared lines bring order, and gaps show what belongs together.",
+ "errors": {
+  "checks-one-edge": {
+   "means": "It is easy to look at one edge and stop there.",
+   "next": "Write down the left edge, the right edge and the middle of each thing."
+  },
+  "nearly-is-aligned": {
+   "means": "Numbers that lie close may feel equal when you round in your head.",
+   "next": "Check whether the numbers are exactly equal."
+  },
+  "forgets-the-middle": {
+   "means": "The middle is not written anywhere, so it has to be worked out.",
+   "next": "Add both edges and halve the sum."
+  },
+  "area-is-not-box": {
+   "means": "For squares and circles both middles are the same, so you may expect it everywhere.",
+   "next": "Ask on which side there is more of the shape."
+  },
+  "one-way-for-all": {
+   "means": "One way of aligning may have worked well for you once.",
+   "next": "Ask what readers do with it: read, compare or glance."
+  },
+  "line-without-group": {
+   "means": "Order can look like meaning, even when the gaps say something else.",
+   "next": "Find the smallest gap and see what it joins."
+  }
+ },
+ "tasks": {
+  "which-line-do-they-share": {
+   "title": "Which line is shared?",
+   "about": "This checks that you can find the shared line from the numbers."
+  },
+  "edge-middle-or-area": {
+   "title": "Edge, middle or area?",
+   "about": "This checks that you can judge lines, gaps and centers in single cases."
+  },
+  "triangle-in-a-circle": {
+   "title": "A triangle in a circle",
+   "materials": "thick paper, ruler, pencil, scissors, a cup or bowl to trace",
+   "setup": "Your triangle is {w} from its flat side to its point. Cut it out with two equal long sides.",
+   "say": "Trace a clearly larger circle and cut it out. Fold it twice to find its middle. Put the halfway point of the triangle’s length, at {b}, on the mark. Then slide it until it looks centered and mark the flat side. Measure how far you moved it.\nThe center of area lies {a} from the flat side. To bring it to the mark, you move {m}. Compare the three places. A partner who does not know the numbers can say which looks best.",
+   "watch": [
+    {
+     "see": "If you moved it away from the point:",
+     "means": "Then even more of the triangle lies on one side.",
+     "next": "Check which side of the circle is full and which is empty."
+    },
+    {
+     "see": "If your place lies between the two calculated ones:",
+     "means": "Eyes do not follow either sum exactly.",
+     "next": "Write your place down as a result."
+    },
+    {
+     "see": "If it looked right at once:",
+     "means": "The circle may be much too large to show the difference.",
+     "next": "Try a circle that nearly touches the corners."
+    }
+   ],
+   "safety": "Scissors: cut at a table, away from your fingers."
+  },
+  "three-lines-only": {
+   "title": "Three lines only",
+   "materials": "paper, slips, ruler, pencil",
+   "setup": "Six lines of a card or notice:\n{c}",
+   "say": "Write each on a slip and drop them on a sheet. Glue nothing. Rule at most three upright lines. Move every slip until an edge or its middle meets one of them.\nThen set the gaps: 3 millimeters inside a group and at least 9 between groups. Write down each slip’s left edge as a number. How many different numbers do you get? Last, break one line clearly, on purpose, and say why.",
+   "watch": [
+    {
+     "see": "If two numbers differ by 1 or 2:",
+     "means": "That is a near miss.",
+     "next": "Meet the line, or move at least a finger’s width away."
+    },
+    {
+     "see": "If all the gaps are equal:",
+     "means": "The lines are right, but no group shows.",
+     "next": "Make one gap larger."
+    },
+    {
+     "see": "If everything ended in the middle:",
+     "means": "Centering is one choice, and six centered lines leave two ragged sides.",
+     "next": "Try the same slips on a left edge and compare."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "line": "The numbers are millimeters from the left edge of the page. Which line do all three share? Tap one. Then tap the check mark.",
+  "line.l": "All begin at the same place.",
+  "line.r": "All end at the same place.",
+  "line.c": "Halfway between the edges is the same for all.",
+  "line.n": "Neither the edges nor the middles agree.",
+  "line.w1": "All three begin at 40. They end at 60, 80, 70.",
+  "line.w2": "The middles are all at 65: add both edges and halve.",
+  "line.w3": "All three begin at 25. They end at 75, 65, 85.",
+  "line.w4": "All three begin at 20. They end at 50, 60, 100.",
+  "line.w5": "Left edges: 40, 40, 43. Right edges: 110, 60, 73. Middles: 75, 50, 58. No row is equal.",
+  "line.w6": "The middles are all at 50: add both edges and halve.",
+  "line.w7": "Left edges: 35, 67, 25. Right edges: 115, 117, 115. Middles: 75, 92, 70. No row is equal.",
+  "line.w8": "All three end at 115. They begin at 55, 95, 35.",
+  "line.w9": "The middles are all at 60: add both edges and halve.",
+  "line.w10": "All three begin at 35. They end at 65, 125, 95.",
+  "line.w11": "All three end at 120. They begin at 70, 100, 60.",
+  "line.w12": "The middles are all at 80: add both edges and halve.",
+  "line.w13": "All three begin at 20. They end at 110, 40, 60.",
+  "line.w14": "All three begin at 25. They end at 55, 65, 105.",
+  "line.w15": "Left edges: 50, 62, 45. Right edges: 90, 82, 95. Middles: 70, 72, 70. No row is equal.",
+  "line.w16": "All three begin at 15. They end at 75, 95, 55.",
+  "line.w17": "All three end at 120. They begin at 50, 70, 90.",
+  "line.w18": "All three begin at 30. They end at 80, 70, 120.",
+  "line.w19": "Left edges: 65, 95, 33. Right edges: 125, 125, 123. Middles: 95, 110, 78. No row is equal.",
+  "line.w20": "The middles are all at 70: add both edges and halve.",
+  "line.w21": "Left edges: 19, 55, 25. Right edges: 99, 95, 95. Middles: 59, 75, 60. No row is equal.",
+  "line.w22": "The middles are all at 85: add both edges and halve.",
+  "line.w23": "All three begin at 15. They end at 85, 95, 75.",
+  "line.w24": "Left edges: 40, 55, 39. Right edges: 100, 85, 109. Middles: 70, 70, 74. No row is equal.",
+  "line.w25": "The middles are all at 80: add both edges and halve.",
+  "line.w26": "The middles are all at 55: add both edges and halve.",
+  "line.w27": "All three end at 115. They begin at 65, 95, 85.",
+  "line.w28": "All three end at 120. They begin at 60, 90, 80.",
+  "line.w29": "All three end at 130. They begin at 70, 80, 90.",
+  "line.w30": "All three end at 95. They begin at 5, 15, 35.",
+  "line.w31": "All three end at 125. They begin at 35, 75, 95.",
+  "line.w32": "The middles are all at 70: add both edges and halve.",
+  "line.w33": "The middles are all at 60: add both edges and halve.",
+  "line.w34": "Left edges: 15, 15, 13. Right edges: 45, 35, 103. Middles: 30, 25, 58. No row is equal.",
+  "line.w35": "All three end at 105. They begin at 45, 55, 75.",
+  "line.w36": "All three end at 120. They begin at 100, 90, 60.",
+  "line.w37": "Left edges: 33, 45, 50. Right edges: 93, 75, 70. Middles: 63, 60, 60. No row is equal.",
+  "line.w38": "All three begin at 20. They end at 110, 60, 50.",
+  "line.w39": "Left edges: 35, 35, 33. Right edges: 95, 115, 103. Middles: 65, 75, 68. No row is equal.",
+  "line.w40": "Left edges: 44, 70, 80. Right edges: 104, 100, 100. Middles: 74, 85, 90. No row is equal.",
+  "area.i1": "How far from the flat side is its center of area? Tap one. Then tap the check mark.",
+  "area.i1.why": "It lies a third of the way: 60 ÷ 3 = 20. The middle of its box would be at 30.",
+  "area.i2": "How far from the flat side is its center of area? Tap one. Then tap the check mark.",
+  "area.i2.why": "It lies a third of the way: 90 ÷ 3 = 30. The middle of its box would be at 45.",
+  "area.i3": "How far from the flat side is its center of area? Tap one. Then tap the check mark.",
+  "area.i3.why": "It lies a third of the way: 36 ÷ 3 = 12. The middle of its box would be at 18.",
+  "area.i4": "How far from the flat side is its center of area? Tap one. Then tap the check mark.",
+  "area.i4.why": "It lies a third of the way: 48 ÷ 3 = 16. The middle of its box would be at 24.",
+  "area.i5": "How far from the flat side is its center of area? Tap one. Then tap the check mark.",
+  "area.i5.why": "It lies a third of the way: 72 ÷ 3 = 24. The middle of its box would be at 36.",
+  "area.i6": "How far must it move toward its point, so that the center of area is in the middle? Tap one. Then tap the check mark.",
+  "area.i6.why": "The two points are 30 − 20 = 10 px apart, a sixth of the width.",
+  "area.i7": "How far must it move toward its point, so that the center of area is in the middle? Tap one. Then tap the check mark.",
+  "area.i7.why": "The two points are 45 − 30 = 15 px apart, a sixth of the width.",
+  "area.i8": "How far must it move toward its point, so that the center of area is in the middle? Tap one. Then tap the check mark.",
+  "area.i8.why": "The two points are 18 − 12 = 6 px apart, a sixth of the width.",
+  "area.i9": "How far must it move toward its point, so that the center of area is in the middle? Tap one. Then tap the check mark.",
+  "area.i9.why": "The two points are 24 − 16 = 8 px apart, a sixth of the width.",
+  "area.i10": "How far must it move toward its point, so that the center of area is in the middle? Tap one. Then tap the check mark.",
+  "area.i10.why": "The two points are 36 − 24 = 12 px apart, a sixth of the width.",
+  "area.i11": "How far must it move toward its point, so that the center of area is in the middle? Tap one. Then tap the check mark.",
+  "area.i11.why": "The two points are 12 − 8 = 4 px apart, a sixth of the width.",
+  "area.i12": "What do the numbers say? Tap one. Then tap the check mark.",
+  "area.i12.why": "A circle is equal in all directions. The trouble with triangles does not touch it.",
+  "area.i13": "Why do designers do this? Tap one. Then tap the check mark.",
+  "area.i13.why": "Only a small part of the round O reaches the line. Drawn exactly as tall, many see it as smaller.",
+  "area.i14": "Which line helps to compare them? Tap one. Then tap the check mark.",
+  "area.i14.why": "Then ones stand under ones and tens under tens.",
+  "area.i15": "Where does centering hurt, and why? Tap one. Then tap the check mark.",
+  "area.i15.why": "The eye has to look for the start of each line. In four lines that costs little, in 60 a lot.",
+  "area.i16": "What will a careful viewer think of the 22? Tap one. Then tap the check mark.",
+  "area.i16.why": "Two millimeters are too much for equal and too little for a purpose. Set it at 20, or clearly in, at 30.",
+  "area.i17": "Which edge of a paragraph is usually straight there? Tap one. Then tap the check mark.",
+  "area.i17.why": "Lines begin on the right, and the eye goes back there. “Always left” is a habit of some scripts.",
+  "area.i18": "What is still wrong? Tap one. Then tap the check mark.",
+  "area.i18.why": "The line is right, the gap is not. Readers join it to the nearer box.",
+  "area.i19": "What is a good first step? Tap one. Then tap the check mark.",
+  "area.i19.why": "Few lines that many things share make the order visible.",
+  "area.i20": "Where should the caption begin so that it joins the photo? Tap one. Then tap the check mark.",
+  "area.i20.why": "It then shares the edge of its photo. Being near to it does the rest.",
+  "area.i21": "What may you say? Tap one. Then tap the check mark.",
+  "area.i21.why": "One tester and one card give a hint. Ask more people, and change who sees which card first.",
+  "area.i22": "What do the two texts share? Tap one. Then tap the check mark.",
+  "area.i22.why": "Their words begin at different places, but halfway between the edges is equal.",
+  "area.i23": "All share the left edge. What would you change? Tap one. Then tap the check mark.",
+  "area.i23.why": "The line holds the card together. A larger gap then shows the two groups.",
+  "area.i24": "Lea wants equal middles at 50. Where does the 40 mm picture begin? Tap one. Then tap the check mark.",
+  "area.i24.why": "Half of 40 is 20, and 50 − 20 = 30. It ends at 70.",
+  "area.i25": "It is centered by its edges. Where is more of its area? Tap one. Then tap the check mark.",
+  "area.i25.why": "The wide tip holds more area than the stem. Some designers would move it down a little and look again.",
+  "area.i26": "What is this called in typing programs? Tap one. Then tap the check mark.",
+  "area.i26.why": "The name tells which edge is straight. Justified text is straight on both sides.",
+  "area.i27": "How could you check more than your own eye? Tap one. Then tap the check mark.",
+  "area.i27.why": "The question is how it looks to people. A fair comparison hides which one you moved.",
+  "area.i28": "Which change helps the eye from word to number? Tap one. Then tap the check mark.",
+  "area.i28.why": "Rows are lost when the way is long. Nearness or a line of dots leads across.",
+  "area.i29": "What does the step to 35 tell readers, if it is used all through? Tap one. Then tap the check mark.",
+  "area.i29.why": "A clear step, always used for the same thing, shows parts of a whole.",
+  "area.i30": "Where is the middle of the title? Tap one. Then tap the check mark.",
+  "area.i30.why": "Both together reach from 10 to 100. Halfway is (10 + 100) ÷ 2 = 55.",
+  "area.i31": "Which edge would you share so that minutes stand under minutes? Tap one. Then tap the check mark.",
+  "area.i31.why": "9:05 is shorter by one digit. With equal right edges the difference is at the front.",
+  "area.i32": "For equal middles, where must “today” begin? Tap one. Then tap the check mark.",
+  "area.i32.why": "The middle of OPEN is 20 + 30 = 50. Half of 30 is 15, and 50 − 15 = 35."
+ }
+}

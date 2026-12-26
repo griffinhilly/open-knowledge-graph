@@ -1,0 +1,795 @@
+{
+ "topic": "visual-semiotics-in-design",
+ "learner": "self",
+ "understand": {
+  "sign": "a sign is anything that stands for something else to somebody; semiotics is the study of signs",
+  "three": "Charles Sanders Peirce named three ways a sign can work: icon, by likeness (a portrait); index, by a real link such as cause or place (smoke and fire, a pointing finger); symbol, by habit or agreement (words, traffic lights)",
+  "mix": "one sign can work in more than one way; ask which way does the main job here",
+  "word": "watch out: in daily speech every small picture on a screen is an icon; in semiotics only a likeness is",
+  "layers": "denotation: what is shown; connotation: what else people link with it",
+  "context": "place, time and group decide which meaning people take: skull and crossbones means poison on a bottle, pirates on a flag",
+  "made": "the biohazard sign (1966) was chosen to be memorable but without meaning, so that people could be taught what it means"
+ },
+ "can": {
+  "way": {
+   "claim": "recognize",
+   "does": "tells likeness, real link and agreement apart"
+  },
+  "read": {
+   "claim": "explain",
+   "does": "explains how place and group change a meaning"
+  },
+  "swap": {
+   "claim": "transfer",
+   "does": "says one message in three kinds of sign"
+  },
+  "hunt": {
+   "claim": "produce",
+   "does": "describes first, then says what is linked with it"
+  }
+ },
+ "errors": {
+  "takes-agreement-for-nature": {
+   "looks": "thinks a learned sign explains itself",
+   "suggests": "you learned it long ago",
+   "next": "what would somebody guess who never saw it?"
+  },
+  "takes-link-for-likeness": {
+   "looks": "mixes up a trace with a picture",
+   "suggests": "a trace can also look like its cause",
+   "next": "was it made by the thing, or does it only resemble it?"
+  },
+  "skips-the-place": {
+   "looks": "forgets where the sign stands",
+   "suggests": "signs seem to carry their meaning with them",
+   "next": "where is it, and who is looking?"
+  },
+  "adds-to-what-is-shown": {
+   "looks": "tells a meaning when asked what is shown",
+   "suggests": "the mind jumps to the meaning",
+   "next": "what would a camera record?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "likeness-link-or-agreement",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "way",
+    "groups": {
+     "i": "by likeness (icon)",
+     "x": "by a real link (index)",
+     "s": "by agreement (symbol)"
+    },
+    "items": [
+     {
+      "t": "A portrait of a queen on a coin stands for her.",
+      "g": "i",
+      "e": {
+       "x": "takes-link-for-likeness",
+       "s": "takes-agreement-for-nature"
+      }
+     },
+     {
+      "t": "The drawing of scissors on a dotted line.",
+      "g": "i",
+      "e": {
+       "x": "takes-link-for-likeness",
+       "s": "takes-agreement-for-nature"
+      }
+     },
+     {
+      "t": "A map of a lake has the outline of the lake.",
+      "g": "i",
+      "e": {
+       "x": "takes-link-for-likeness",
+       "s": "takes-agreement-for-nature"
+      }
+     },
+     {
+      "t": "A tiny envelope drawn on the button for letters.",
+      "g": "i",
+      "e": {
+       "x": "takes-link-for-likeness",
+       "s": "takes-agreement-for-nature"
+      }
+     },
+     {
+      "t": "The flute plays like a cuckoo; everybody thinks of the bird.",
+      "g": "i",
+      "e": {
+       "x": "takes-link-for-likeness",
+       "s": "takes-agreement-for-nature"
+      }
+     },
+     {
+      "t": "On the door of the aquarium is the shape of a fish.",
+      "g": "i",
+      "e": {
+       "x": "takes-link-for-likeness",
+       "s": "takes-agreement-for-nature"
+      }
+     },
+     {
+      "t": "A toy phone has the form of an old telephone.",
+      "g": "i",
+      "e": {
+       "x": "takes-link-for-likeness",
+       "s": "takes-agreement-for-nature"
+      }
+     },
+     {
+      "t": "The plan of a flat shows the kitchen beside the hall, as it is.",
+      "g": "i",
+      "e": {
+       "x": "takes-link-for-likeness",
+       "s": "takes-agreement-for-nature"
+      }
+     },
+     {
+      "t": "A sculpture of a runner in front of the stadium.",
+      "g": "i",
+      "e": {
+       "x": "takes-link-for-likeness",
+       "s": "takes-agreement-for-nature"
+      }
+     },
+     {
+      "t": "A drawing of the dish in the menu.",
+      "g": "i",
+      "e": {
+       "x": "takes-link-for-likeness",
+       "s": "takes-agreement-for-nature"
+      }
+     },
+     {
+      "t": "An actor walks with bent knees and a stick, to show an old man.",
+      "g": "i",
+      "e": {
+       "x": "takes-link-for-likeness",
+       "s": "takes-agreement-for-nature"
+      }
+     },
+     {
+      "t": "Smoke over the roof: something burns.",
+      "g": "x",
+      "e": {
+       "i": "takes-link-for-likeness",
+       "s": "takes-link-for-likeness"
+      }
+     },
+     {
+      "t": "Fresh tracks in the mud: a deer has passed.",
+      "g": "x",
+      "e": {
+       "i": "takes-link-for-likeness",
+       "s": "takes-link-for-likeness"
+      }
+     },
+     {
+      "t": "The weather vane shows north, for the wind has turned it.",
+      "g": "x",
+      "e": {
+       "i": "takes-link-for-likeness",
+       "s": "takes-link-for-likeness"
+      }
+     },
+     {
+      "t": "Wet umbrellas in the hall: it is raining outside.",
+      "g": "x",
+      "e": {
+       "i": "takes-link-for-likeness",
+       "s": "takes-link-for-likeness"
+      }
+     },
+     {
+      "t": "A finger pointed at the third chair.",
+      "g": "x",
+      "e": {
+       "i": "takes-link-for-likeness",
+       "s": "takes-link-for-likeness"
+      }
+     },
+     {
+      "t": "A dark ring on the table: a cup has stood here.",
+      "g": "x",
+      "e": {
+       "i": "takes-link-for-likeness",
+       "s": "takes-link-for-likeness"
+      }
+     },
+     {
+      "t": "The needle of the scale stands at 2 kilograms.",
+      "g": "x",
+      "e": {
+       "i": "takes-link-for-likeness",
+       "s": "takes-link-for-likeness"
+      }
+     },
+     {
+      "t": "Laughter behind the door: someone is in there.",
+      "g": "x",
+      "e": {
+       "i": "takes-link-for-likeness",
+       "s": "takes-link-for-likeness"
+      }
+     },
+     {
+      "t": "The shadow of the post has moved to the bench: it is afternoon.",
+      "g": "x",
+      "e": {
+       "i": "takes-link-for-likeness",
+       "s": "takes-link-for-likeness"
+      }
+     },
+     {
+      "t": "A worn step in the middle of an old stair.",
+      "g": "x",
+      "e": {
+       "i": "takes-link-for-likeness",
+       "s": "takes-link-for-likeness"
+      }
+     },
+     {
+      "t": "A red nose and a sneeze: Paul has a cold.",
+      "g": "x",
+      "e": {
+       "i": "takes-link-for-likeness",
+       "s": "takes-link-for-likeness"
+      }
+     },
+     {
+      "t": "The word “tree”.",
+      "g": "s",
+      "e": {
+       "i": "takes-agreement-for-nature",
+       "x": "takes-agreement-for-nature"
+      }
+     },
+     {
+      "t": "A red light means stop.",
+      "g": "s",
+      "e": {
+       "i": "takes-agreement-for-nature",
+       "x": "takes-agreement-for-nature"
+      }
+     },
+     {
+      "t": "The sign % for “out of a hundred”.",
+      "g": "s",
+      "e": {
+       "i": "takes-agreement-for-nature",
+       "x": "takes-agreement-for-nature"
+      }
+     },
+     {
+      "t": "Three stripes on a sleeve for a rank.",
+      "g": "s",
+      "e": {
+       "i": "takes-agreement-for-nature",
+       "x": "takes-agreement-for-nature"
+      }
+     },
+     {
+      "t": "One ring of the bell means that class starts.",
+      "g": "s",
+      "e": {
+       "i": "takes-agreement-for-nature",
+       "x": "takes-agreement-for-nature"
+      }
+     },
+     {
+      "t": "The letter H on a sign for a hospital.",
+      "g": "s",
+      "e": {
+       "i": "takes-agreement-for-nature",
+       "x": "takes-agreement-for-nature"
+      }
+     },
+     {
+      "t": "A white flag: we give up.",
+      "g": "s",
+      "e": {
+       "i": "takes-agreement-for-nature",
+       "x": "takes-agreement-for-nature"
+      }
+     },
+     {
+      "t": "The note on the second line is a G.",
+      "g": "s",
+      "e": {
+       "i": "takes-agreement-for-nature",
+       "x": "takes-agreement-for-nature"
+      }
+     },
+     {
+      "t": "In this game a blue card lets you draw twice.",
+      "g": "s",
+      "e": {
+       "i": "takes-agreement-for-nature",
+       "x": "takes-agreement-for-nature"
+      }
+     },
+     {
+      "t": "The sign + for adding.",
+      "g": "s",
+      "e": {
+       "i": "takes-agreement-for-nature",
+       "x": "takes-agreement-for-nature"
+      }
+     },
+     {
+      "t": "A thumb held up for “good”, in many places.",
+      "g": "s",
+      "e": {
+       "i": "takes-agreement-for-nature",
+       "x": "takes-agreement-for-nature"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-it-say-here",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "read",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A poster: an old key lies on a map.",
+      "a": "a key and a piece of paper with a map",
+      "no": {
+       "a journey that opens a new world for you": "adds-to-what-is-shown",
+       "a secret from the past waiting to be found": "adds-to-what-is-shown"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A poster: an old key lies on a map.",
+      "a": "secrets and adventure",
+      "no": {
+       "iron and folded paper": "skips-the-place",
+       "a key and a map": "skips-the-place"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The skull and crossbones is used for poison. It is also known from pirate flags.",
+      "a": "Small children may think of pirates and play.",
+      "no": {
+       "Skulls are too hard to print on a small label.": "takes-link-for-likeness",
+       "Pirates did not allow others to use the sign.": "skips-the-place"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "In 1966 a sign was sought for germs that make people ill. The makers wanted something “memorable but meaningless”.",
+      "a": "so that one meaning could be taught",
+      "no": {
+       "so that nobody would ask what it was": "takes-agreement-for-nature",
+       "so that it would look like a germ": "takes-link-for-likeness"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The biohazard sign hangs on a door, without words.",
+      "a": "people who were never taught it",
+      "no": {
+       "people who have never seen a germ": "takes-link-for-likeness",
+       "people who do not like orange signs": "skips-the-place"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The same red cross-out: over a cigarette on a wall, and over a wrong sum in a test.",
+      "a": "what the mark stands on",
+      "no": {
+       "the shape of the mark": "takes-agreement-for-nature",
+       "the color of the mark": "takes-agreement-for-nature"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A detective finds a footprint. It has the shape of a boot.",
+      "a": "above all a real link: a boot made it",
+      "no": {
+       "only a likeness: it looks like a boot": "takes-link-for-likeness",
+       "an agreement among detectives": "takes-agreement-for-nature"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A museum paints yellow footprints on the floor, from the entrance to the dinosaurs.",
+      "a": "an agreement: follow these",
+      "no": {
+       "a trace of a real visitor": "takes-link-for-likeness",
+       "a trace of a dinosaur": "takes-link-for-likeness"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A student writes: “The letter A on the key is an icon, for it is a small picture on a screen.”",
+      "a": "icon",
+      "no": {
+       "letter": "takes-agreement-for-nature",
+       "screen": "takes-agreement-for-nature"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A traveler wants to thank people in a new country with a hand sign known from home.",
+      "a": "what the sign means there",
+      "no": {
+       "how to make the sign larger": "takes-agreement-for-nature",
+       "which hand is the stronger one": "skips-the-place"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "An arrow on a wall in a station points to the left. Below it stands “Exit”.",
+      "a": "It points, and we have learned to read arrows.",
+      "no": {
+       "It looks like an exit, and exits lie to the left.": "takes-link-for-likeness",
+       "It is on a wall, and walls have a direction.": "skips-the-place"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A law office chooses letters with little feet (serifs) “because they look respectable”.",
+      "a": "a habit of linking them with old books",
+      "no": {
+       "a law about letters for law offices": "takes-agreement-for-nature",
+       "a likeness between letters and lawyers": "takes-link-for-likeness"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“White means mourning in some places. So this white shirt says that he is sad.”",
+      "a": "It leaves out where and why he wears it.",
+      "no": {
+       "It should have said black instead of white.": "takes-agreement-for-nature",
+       "A shirt can never be a sign of anything.": "skips-the-place"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Smoke and fire.",
+      "a": "a wet floor and a leaking pipe",
+      "no": {
+       "a drawn flame and a fire": "takes-link-for-likeness",
+       "the word “fire” and a fire": "takes-agreement-for-nature"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A portrait and the person.",
+      "a": "a bird call on a whistle and the bird",
+      "no": {
+       "a feather on the ground and the bird": "takes-link-for-likeness",
+       "the name “robin” and the bird": "takes-agreement-for-nature"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The green light and “go”.",
+      "a": "a school bell and the break",
+      "no": {
+       "a steaming cup and hot tea": "takes-link-for-likeness",
+       "a drawn cup and a real one": "takes-link-for-likeness"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A folder on a screen looks like one made of cardboard. The users have never held a cardboard folder.",
+      "a": "whether they know what it does",
+      "no": {
+       "whether it looks like cardboard": "takes-link-for-likeness",
+       "whether it has the right brown": "adds-to-what-is-shown"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A phone sign shows a handset with a cord. Many young people have only used flat phones.",
+      "a": "its likeness to what they use",
+      "no": {
+       "its place on the button for calls": "skips-the-place",
+       "its meaning, for nobody knows it": "takes-agreement-for-nature"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A photo in an ad: a man, a bench, one shoe missing.",
+      "a": "“He sits with his left foot bare.”",
+      "no": {
+       "“He has lost everything and is alone.”": "adds-to-what-is-shown",
+       "“He wants us to buy a pair of shoes.”": "adds-to-what-is-shown"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A car stands alone on a mountain at sunrise. No road can be seen.",
+      "a": "the car and freedom",
+      "no": {
+       "the car and its price": "adds-to-what-is-shown",
+       "the car and bad roads": "skips-the-place"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A car stands alone on a mountain at sunrise. No road can be seen.",
+      "a": "What does the picture not show?",
+      "no": {
+       "Which mountain is the highest one?": "adds-to-what-is-shown",
+       "Is the sunrise pretty enough?": "adds-to-what-is-shown"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "In one game a heart means “life”. On another screen a heart means “I like it”.",
+      "a": "anyone who moves from one to the other",
+      "no": {
+       "only those who have never seen a heart": "takes-agreement-for-nature",
+       "nobody, for a heart always means love": "takes-agreement-for-nature"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A triangle with a snowflake stands on a path in a country with little snow.",
+      "a": "add words, such as “Ice on the path”",
+      "no": {
+       "make the flake larger and more detailed": "takes-link-for-likeness",
+       "use the flake of another country": "takes-agreement-for-nature"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A door has a painted figure. Below it are raised letters and dots.",
+      "a": "the letters and dots",
+      "no": {
+       "the outline of the figure": "takes-link-for-likeness",
+       "the color of the door": "skips-the-place"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Study of signs, chapter 1.",
+      "a": "“A likeness is understood by everybody at once.”",
+      "no": {
+       "“A likeness can help people who do not share a language.”": "takes-agreement-for-nature",
+       "“One sign may work in two ways at once.”": "takes-link-for-likeness"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Some words sound a little like what they name.",
+      "a": "an agreement with a touch of likeness",
+      "no": {
+       "a real link: water has made the word": "takes-link-for-likeness",
+       "a pure likeness, the same in each language": "takes-agreement-for-nature"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "On one trail blue dots mean “easy path”. On the next trail they mean “to the water”.",
+      "a": "from the key of each trail",
+      "no": {
+       "from the color of water": "takes-link-for-likeness",
+       "from the shape of a dot": "takes-agreement-for-nature"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A museum label: “Mask, about 1900, use unknown.” A visitor writes: “This mask frightened enemies.”",
+      "a": "gave a guess as if it were known",
+      "no": {
+       "described only what can be seen": "adds-to-what-is-shown",
+       "forgot to say what it is made of": "skips-the-place"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A page for many countries uses an owl for “advice”. In some places owls stand for bad luck.",
+      "a": "a word: “Advice”",
+      "no": {
+       "an owl with a friendly smile": "takes-agreement-for-nature",
+       "two owls, one on each side": "takes-agreement-for-nature"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A team of five has drawn a sign for “quiet room”.",
+      "a": "show it to people who will use the room",
+      "no": {
+       "vote on it within the team of five": "skips-the-place",
+       "look it up in a list of all signs": "takes-agreement-for-nature"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-signs-for-one-message",
+   "can": "swap",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "Somebody is asleep in this room."
+     },
+     {
+      "x": "The soup is hot."
+     },
+     {
+      "x": "A cat lives here."
+     },
+     {
+      "x": "This path gets muddy after rain."
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "message: {x}",
+   "ask": "say it by likeness: a drawing with no letters | say it by a real link: a trace, a thing or a pointer that would be there | say it by agreement: invent a mark that nobody could guess, and write its key | add words to one of them for people who do not see it or cannot guess it | show the first two without the key to a partner, or look at them again tomorrow: what do they say now? | write which of the three you would hang up, where, and for whom",
+   "watch": [
+    {
+     "see": "the real link is a drawing again",
+     "means": "a drawn trace is a likeness",
+     "next": "What would really lie, smell or sound there?"
+    },
+    {
+     "see": "the partner reads something else",
+     "means": "that is news about the sign, not a fault of the partner",
+     "next": "What led them there?"
+    },
+    {
+     "see": "the invented mark can be guessed",
+     "means": "then likeness has crept in",
+     "next": "Try a plain shape with a color."
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "camera-first-story-second",
+   "can": "hunt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "the cover of a book you have not read"
+     },
+     {
+      "x": "a poster at a bus stop"
+     },
+     {
+      "x": "a food pack in your kitchen"
+     },
+     {
+      "x": "a postage stamp or a banknote"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "picture to look at: {x}",
+   "ask": "draw a line down the middle of a page | left: ten things that a camera would record, with no guess | right: what you link with them, one line each | draw an arrow from each link to the thing it comes from | mark which links another person might not share: someone older, from elsewhere, or new to the thing | write one sentence: what does the picture want me to link, and what does it leave out?",
+   "watch": [
+    {
+     "see": "“happy family” stands on the left",
+     "means": "happy and family are both a guess",
+     "next": "What do you see: how many people, which faces?"
+    },
+    {
+     "see": "the right side is empty",
+     "means": "you may be used to the picture",
+     "next": "What would change if the color or the place were another?"
+    },
+    {
+     "see": "a link has no arrow",
+     "means": "it may come from you alone",
+     "next": "That is fine; mark it as your own."
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "drawing small signs for a set": "icon-and-symbol-design",
+  "where color meanings come from": "color-psychology-and-association",
+  "who it is for": "visual-communication-strategy"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/peirce-semiotics/",
+  "https://en.wikipedia.org/wiki/Hazard_symbol"
+ ],
+ "lines": {
+  "way": "How does this sign mainly work?",
+  "way.i": "It looks or sounds like what it stands for.",
+  "way.x": "It is caused by the thing or points right at it.",
+  "way.s": "People have agreed on it or learned it; nothing in the shape tells you.",
+  "read.i1": "What is shown, with nothing added?",
+  "read.i1.why": "That is the denotation. The journey and the secret are what people may link with it.",
+  "read.i2": "What may people link with it?",
+  "read.i2.why": "These are connotations: linked by stories, not lying on the table.",
+  "read.i3": "Why did some schools and clinics choose another sign for poison?",
+  "read.i3.why": "In the United States a green frowning face, Mr. Yuk, was made for that reason.",
+  "read.i4": "Why did they want a sign without a meaning?",
+  "read.i4.why": "An empty sign brings no wrong meaning with it. But it has to be learned.",
+  "read.i5": "Who will not understand it?",
+  "read.i5.why": "It works by agreement. A word beside it helps everybody else.",
+  "read.i6": "What has changed?",
+  "read.i6.why": "Same form, another place: “not allowed” there, “not right” here.",
+  "read.i7": "What kind of sign is the footprint in the snow?",
+  "read.i7.why": "It resembles the sole too, but it counts as evidence because the boot was there.",
+  "read.i8": "What kind of sign is it now?",
+  "read.i8.why": "Nobody walked there with paint. They look like feet, and we have learned to follow such marks.",
+  "read.i9": "Which word means something else in daily speech?",
+  "read.i9.why": "In daily speech an icon is any small picture. In semiotics it is a sign by likeness, and a letter is not one.",
+  "read.i10": "What would you check first?",
+  "read.i10.why": "Hand signs are often learned, and the same one can be an insult elsewhere.",
+  "read.i11": "Why does the arrow work?",
+  "read.i11.why": "Pointing is a real link. That the tip and not the tail shows the way is learned.",
+  "read.i12": "What does the designer rely on?",
+  "read.i12.why": "It is a connotation. It may hold for some readers and not for others, so ask them.",
+  "read.i13": "What is the fault in the reasoning?",
+  "read.i13.why": "A color speaks within a custom. On the tennis court it says something else.",
+  "read.i14": "Which pair works in the same way?",
+  "read.i14.why": "Both are caused by the thing. The drawing resembles it, the word is agreed on.",
+  "read.i15": "Which pair works in the same way?",
+  "read.i15.why": "Likeness can also be heard. The feather is a trace, the name an agreement.",
+  "read.i16": "Which pair works in the same way?",
+  "read.i16.why": "Somebody set both as a rule. Steam comes from the heat, and the drawing resembles the cup.",
+  "read.i17": "What has to be tested?",
+  "read.i17.why": "A likeness helps only those who know the original.",
+  "read.i18": "What did the sign lose over the years?",
+  "read.i18.why": "It still works, but now by habit more than by likeness.",
+  "read.i19": "Which note describes and does not explain?",
+  "read.i19.why": "Describe first. Then you see which part of the story is your own.",
+  "read.i20": "What does the ad want you to link?",
+  "read.i20.why": "Nothing in the photo says it. The picture leaves the link to you, so notice it.",
+  "read.i21": "What is a fair question about that ad?",
+  "read.i21.why": "Traffic, fuel and price are left out. A connotation is not a fact about the car.",
+  "read.i22": "Who has to learn the sign afresh?",
+  "read.i22.why": "Both meanings are agreed on. The place tells which one holds.",
+  "read.i23": "What would make this sign clearer to more people?",
+  "read.i23.why": "The likeness is no help if people do not know that a flake warns of ice.",
+  "read.i24": "What can someone who cannot see it still use?",
+  "read.i24.why": "A sign for the eye alone leaves some people out.",
+  "read.i25": "Which sentence is too strong?",
+  "read.i25.why": "You must know the thing that is shown, and how drawings are read.",
+  "read.i26": "Which kind of sign is the word “splash”?",
+  "read.i26.why": "Other languages have other words for the sound, so habit does most of the work.",
+  "read.i27": "Where does the meaning come from?",
+  "read.i27.why": "Each trail has made its own agreement, so read the key.",
+  "read.i28": "What did the visitor do wrong?",
+  "read.i28.why": "What it looks like to you does not tell what it meant to its makers. Ask people from there, or leave it open.",
+  "read.i29": "Which change keeps the meaning best?",
+  "read.i29.why": "A smile does not change what the bird stands for. A word can be translated.",
+  "read.i30": "What is the best way to find out what a sign says?",
+  "read.i30.why": "A sign means what its readers take from it, in that place."
+ }
+}

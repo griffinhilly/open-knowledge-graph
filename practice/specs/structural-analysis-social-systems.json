@@ -1,0 +1,777 @@
+{
+ "topic": "structural-analysis-social-systems",
+ "learner": "self",
+ "understand": {
+  "idea": "structural analysis looks for relations: not what a thing is by itself, but what it is set against, and whether the same pattern of pairs comes back elsewhere",
+  "who": "Claude Lévi-Strauss (1908 to 2009) made it known; he took the idea from the study of language (Ferdinand de Saussure, Roman Jakobson); books: The Elementary Structures of Kinship (1949), The Raw and the Cooked (1964)",
+  "pair": "binary opposition: a pair that is defined by contrast, such as raw and cooked, inside and outside",
+  "row": "the interesting thing is a row of pairs that line up: raw is to cooked as forest is to village",
+  "between": "a go-between (mediator) belongs to both sides or to neither, such as a doorstep; Lévi-Strauss read the coyote and the raven in Native American stories in this way",
+  "limit": "a pattern orders meanings; it does not force people to act; pairs differ from group to group",
+  "critics": "critics: the pairs may be in the eye of the researcher; he did little long fieldwork (Edmund Leach); simpler explanations were passed over (Stanley Diamond); history and power are left out"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells a claim about pattern from claims about use and past"
+  },
+  "row": {
+   "claim": "explain",
+   "does": "finds pairs, rows and go-betweens in a text and tests them"
+  },
+  "map": {
+   "claim": "produce",
+   "does": "maps the pairs of an everyday place"
+  },
+  "doubt": {
+   "claim": "transfer",
+   "does": "checks whether a second reader finds the same pattern"
+  }
+ },
+ "errors": {
+  "thing-by-itself": {
+   "looks": "asks what a thing is and not what it is set against",
+   "suggests": "a thing is easier to see than a relation",
+   "next": "what would it be without its partner?"
+  },
+  "pattern-for-command": {
+   "looks": "thinks that the pattern makes people act",
+   "suggests": "a clear pattern looks like a law",
+   "next": "who breaks it, and what happens then?"
+  },
+  "any-two-things": {
+   "looks": "takes any two things for an opposite pair",
+   "suggests": "lists of two look like pairs",
+   "next": "does each one get its meaning from the other here?"
+  },
+  "same-pairs-for-all": {
+   "looks": "thinks that all peoples have the same pairs",
+   "suggests": "one’s own pairs feel natural",
+   "next": "who draws the line elsewhere?"
+  },
+  "my-eye-for-theirs": {
+   "looks": "takes a pattern of the reader for a pattern of the people",
+   "suggests": "a good pattern is fun",
+   "next": "would they recognize it?"
+  },
+  "mixes-up-three-questions": {
+   "looks": "puts a pattern, a use or a past under another heading",
+   "suggests": "all three can be said of the same thing",
+   "next": "does it compare, name an effect or tell when it began?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "pattern-use-or-past",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "p": "about a pattern of contrasts",
+     "u": "about what something does for people",
+     "o": "about how it came to be"
+    },
+    "items": [
+     {
+      "t": "Bread goes with guests, porridge with family, as shoes go with outside and bare feet with inside.",
+      "g": "p",
+      "e": {
+       "u": "mixes-up-three-questions",
+       "o": "mixes-up-three-questions"
+      }
+     },
+     {
+      "t": "Red cloth is to white cloth as the feast is to the workday.",
+      "g": "p",
+      "e": {
+       "u": "mixes-up-three-questions",
+       "o": "mixes-up-three-questions"
+      }
+     },
+     {
+      "t": "What is boiled counts as home, what is roasted as the road.",
+      "g": "p",
+      "e": {
+       "u": "mixes-up-three-questions",
+       "o": "mixes-up-three-questions"
+      }
+     },
+     {
+      "t": "The left door is to the right door as the dead are to the living.",
+      "g": "p",
+      "e": {
+       "u": "mixes-up-three-questions",
+       "o": "mixes-up-three-questions"
+      }
+     },
+     {
+      "t": "The song of the men goes down where the song of the women goes up.",
+      "g": "p",
+      "e": {
+       "u": "mixes-up-three-questions",
+       "o": "mixes-up-three-questions"
+      }
+     },
+     {
+      "t": "River and hill stand against each other in the names, the food and the dances.",
+      "g": "p",
+      "e": {
+       "u": "mixes-up-three-questions",
+       "o": "mixes-up-three-questions"
+      }
+     },
+     {
+      "t": "The threshold is neither house nor street, so no one sits there.",
+      "g": "p",
+      "e": {
+       "u": "mixes-up-three-questions",
+       "o": "mixes-up-three-questions"
+      }
+     },
+     {
+      "t": "Fish without scales are placed between water and land.",
+      "g": "p",
+      "e": {
+       "u": "mixes-up-three-questions",
+       "o": "mixes-up-three-questions"
+      }
+     },
+     {
+      "t": "Loud belongs to noon, whisper to night; and so do drum and flute.",
+      "g": "p",
+      "e": {
+       "u": "mixes-up-three-questions",
+       "o": "mixes-up-three-questions"
+      }
+     },
+     {
+      "t": "In the story, the elder brother has fire and no water, the younger has water and no fire.",
+      "g": "p",
+      "e": {
+       "u": "mixes-up-three-questions",
+       "o": "mixes-up-three-questions"
+      }
+     },
+     {
+      "t": "The feast brings the scattered cousins together.",
+      "g": "u",
+      "e": {
+       "p": "mixes-up-three-questions",
+       "o": "mixes-up-three-questions"
+      }
+     },
+     {
+      "t": "Taking off shoes keeps the mats clean.",
+      "g": "u",
+      "e": {
+       "p": "mixes-up-three-questions",
+       "o": "mixes-up-three-questions"
+      }
+     },
+     {
+      "t": "The long greeting gives both sides time to cool down.",
+      "g": "u",
+      "e": {
+       "p": "mixes-up-three-questions",
+       "o": "mixes-up-three-questions"
+      }
+     },
+     {
+      "t": "Red cloth can be seen from afar, so nobody gets lost at the market.",
+      "g": "u",
+      "e": {
+       "p": "mixes-up-three-questions",
+       "o": "mixes-up-three-questions"
+      }
+     },
+     {
+      "t": "The song helps the rowers to pull at the same moment.",
+      "g": "u",
+      "e": {
+       "p": "mixes-up-three-questions",
+       "o": "mixes-up-three-questions"
+      }
+     },
+     {
+      "t": "Roasted food keeps for three days on a journey.",
+      "g": "u",
+      "e": {
+       "p": "mixes-up-three-questions",
+       "o": "mixes-up-three-questions"
+      }
+     },
+     {
+      "t": "Thanks to the two doors, large crowds get out quickly.",
+      "g": "u",
+      "e": {
+       "p": "mixes-up-three-questions",
+       "o": "mixes-up-three-questions"
+      }
+     },
+     {
+      "t": "The story warns children away from the river.",
+      "g": "u",
+      "e": {
+       "p": "mixes-up-three-questions",
+       "o": "mixes-up-three-questions"
+      }
+     },
+     {
+      "t": "Sharing the porridge gives everyone one warm meal a day.",
+      "g": "u",
+      "e": {
+       "p": "mixes-up-three-questions",
+       "o": "mixes-up-three-questions"
+      }
+     },
+     {
+      "t": "The drum calls people in from the fields.",
+      "g": "u",
+      "e": {
+       "p": "mixes-up-three-questions",
+       "o": "mixes-up-three-questions"
+      }
+     },
+     {
+      "t": "White cloth was brought by traders some 200 years ago.",
+      "g": "o",
+      "e": {
+       "p": "mixes-up-three-questions",
+       "u": "mixes-up-three-questions"
+      }
+     },
+     {
+      "t": "The second door was added after the fire of 1910.",
+      "g": "o",
+      "e": {
+       "p": "mixes-up-three-questions",
+       "u": "mixes-up-three-questions"
+      }
+     },
+     {
+      "t": "Grandmother’s generation did not yet eat bread.",
+      "g": "o",
+      "e": {
+       "p": "mixes-up-three-questions",
+       "u": "mixes-up-three-questions"
+      }
+     },
+     {
+      "t": "The story was first written down by a teacher.",
+      "g": "o",
+      "e": {
+       "p": "mixes-up-three-questions",
+       "u": "mixes-up-three-questions"
+      }
+     },
+     {
+      "t": "The feast was moved to fall when the school opened.",
+      "g": "o",
+      "e": {
+       "p": "mixes-up-three-questions",
+       "u": "mixes-up-three-questions"
+      }
+     },
+     {
+      "t": "The flute came with a family from the coast.",
+      "g": "o",
+      "e": {
+       "p": "mixes-up-three-questions",
+       "u": "mixes-up-three-questions"
+      }
+     },
+     {
+      "t": "Bare feet became a rule under the third headman.",
+      "g": "o",
+      "e": {
+       "p": "mixes-up-three-questions",
+       "u": "mixes-up-three-questions"
+      }
+     },
+     {
+      "t": "Once there was one song, which was split in two.",
+      "g": "o",
+      "e": {
+       "p": "mixes-up-three-questions",
+       "u": "mixes-up-three-questions"
+      }
+     },
+     {
+      "t": "The hill got its name from a battle.",
+      "g": "o",
+      "e": {
+       "p": "mixes-up-three-questions",
+       "u": "mixes-up-three-questions"
+      }
+     },
+     {
+      "t": "Porridge used to be made of millet, now it is corn.",
+      "g": "o",
+      "e": {
+       "p": "mixes-up-three-questions",
+       "u": "mixes-up-three-questions"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-the-pairs",
+   "can": "row",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "row",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Guests sit in the front room, family in the back.\nGuests get bread, family gets porridge.\nGuests are greeted aloud, family with a nod.",
+      "a": "guest and family",
+      "no": {
+       "front and bread": "any-two-things",
+       "room and food": "any-two-things"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Raw is to cooked as forest is to ...",
+      "a": "village",
+      "no": {
+       "tree": "any-two-things",
+       "deer": "any-two-things"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "In an invented village: day is to night as drum is to flute. Yellow is to blue as day is to night. So drum is to flute as yellow is to ...",
+      "a": "blue",
+      "no": {
+       "night": "any-two-things",
+       "drum": "any-two-things"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A story: the living stay in the valley, the dead on the mountain. A crow eats what the dead leave and tells the living what it saw.",
+      "a": "the crow",
+      "no": {
+       "the valley": "thing-by-itself",
+       "the mountain": "thing-by-itself"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "In an invented village no one may sit, eat or shake hands on the doorstep.",
+      "a": "It is neither in nor out.",
+      "no": {
+       "It is made of the hardest stone.": "thing-by-itself",
+       "It is the oldest part of the house.": "thing-by-itself"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Lévi-Strauss wrote a book with the title “The Raw and the Cooked”.",
+      "a": "what it is against “cooked”",
+      "no": {
+       "a list of the vitamins in it": "thing-by-itself",
+       "a warning not to eat it": "pattern-for-command"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A game: whoever is “home” is safe, whoever is “out” can be caught. There are twelve players and one tree.",
+      "a": "home and out",
+      "no": {
+       "player and tree": "any-two-things",
+       "twelve and one": "any-two-things"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "In English, “pin” and “bin” differ by one sound. The difference makes the meaning.",
+      "a": "that contrasts carry meaning",
+      "no": {
+       "that all words are short": "thing-by-itself",
+       "that stories should be read aloud": "any-two-things"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“In this village inside and outside order the houses, the stories and the marriages. So everyone there must obey this rule.”",
+      "a": "A pattern of meaning is not an order.",
+      "no": {
+       "A village cannot have three things at once.": "any-two-things",
+       "Stories have nothing to do with houses.": "thing-by-itself"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Some peoples speak of animals and rivers as persons and relatives.",
+      "a": "They draw the line elsewhere, or not at all.",
+      "no": {
+       "They have not yet noticed the difference.": "same-pairs-for-all",
+       "Rivers are part of nature everywhere.": "same-pairs-for-all"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You find a neat row of six pairs in a story from far away.",
+      "a": "People from there find it strange or forced.",
+      "no": {
+       "It takes you a full afternoon to draw it.": "any-two-things",
+       "The row has six pairs and not seven.": "any-two-things"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You think that left and right stand for the dead and the living.",
+      "a": "It turns up in three places that you had not looked at before.",
+      "no": {
+       "It sounds deep when you read it out to your friends.": "my-eye-for-theirs",
+       "One line in one song fits it if you change a word.": "my-eye-for-theirs"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Lévi-Strauss made short visits and knew little of the local languages; so wrote the anthropologist Edmund Leach.",
+      "a": "he had heard little from the people themselves",
+      "no": {
+       "he had used too many long words in his book": "thing-by-itself",
+       "he had stayed too long in a single place": "pattern-for-command"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“Lord is to servant as head is to hand.” The analysis stops there.",
+      "a": "who made this order, and who suffers by it",
+      "no": {
+       "a third pair, for there must be three": "any-two-things",
+       "what a head weighs beside a hand": "thing-by-itself"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A trickster fox appears in many tales. Reading A: he stands between life and death. Reading B: a clever thief makes a good story.",
+      "a": "B; and A needs more than one fitting tale",
+      "no": {
+       "A; for it is the deeper one of the two": "my-eye-for-theirs",
+       "neither; for foxes do not talk": "thing-by-itself"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Old rule: women bake, men roast. This year the bakery is run by two brothers, and people like their bread.",
+      "a": "the pair is no longer tied to men and women",
+      "no": {
+       "baking and roasting have become the same thing": "any-two-things",
+       "nothing, for a pattern cannot change at all": "pattern-for-command"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You study the seats in a school bus.",
+      "a": "What does the back row mean, as against the front row?",
+      "no": {
+       "How many seats were there in the bus ten years ago?": "thing-by-itself",
+       "Do soft seats help against tired legs?": "thing-by-itself"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Front: near the driver, quiet, younger ones. Back: far from the driver, loud, older ones.",
+      "a": "front : back = quiet : loud = younger : older",
+      "no": {
+       "front : quiet = back : driver = older : younger": "any-two-things",
+       "driver : bus = loud : seat = older : row": "any-two-things"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Front: quiet, younger. Back: loud, older. In the middle sits Tamika, 14, who helps the small ones and jokes with the big ones.",
+      "a": "Tamika, who links both halves",
+      "no": {
+       "the driver, who sits at the very front": "thing-by-itself",
+       "the loudest one in the last row": "thing-by-itself"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "salt : pepper, table : chair, cat : dog, Monday : rain",
+      "a": "They only stand side by side.",
+      "no": {
+       "There should be more than four.": "any-two-things",
+       "They are all from one house.": "thing-by-itself"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "In one family tale the cat stands for the night, the indoors and the grandmother, the dog for the day, the yard and the grandfather.",
+      "a": "here, for a whole row hangs on it",
+      "no": {
+       "always, for they are enemies by nature": "same-pairs-for-all",
+       "never, for both of them are pets": "thing-by-itself"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Version 1: a girl brings fire down from the sky. Version 2, told across the river: a boy carries water up to the sky.",
+      "a": "each turns the other upside down",
+      "no": {
+       "one of them has been told wrongly": "my-eye-for-theirs",
+       "they have nothing at all in common": "thing-by-itself"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Raw : cooked = nature : culture",
+      "a": "someone who carries things across",
+      "no": {
+       "someone who stands for nature": "any-two-things",
+       "someone who has no place in it": "thing-by-itself"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Rule in an invented village: cooked food for people, raw for spirits. Once a year people eat raw fish.",
+      "a": "It marks the day as unlike all others.",
+      "no": {
+       "It proves that there never was a rule.": "pattern-for-command",
+       "It shows that the cook was ill.": "thing-by-itself"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A story of 40 lines, two brothers, a flood and a bird.",
+      "a": "list what is set against what",
+      "no": {
+       "decide what the lesson for us is": "my-eye-for-theirs",
+       "find out who drew the bird": "thing-by-itself"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Three readers have studied the same wedding.",
+      "a": "“They could not have married in any other way.”",
+      "no": {
+       "“Left and right are used for the two families.”": "pattern-for-command",
+       "“The bridge stands between the two sides.”": "any-two-things"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "After the 1960s many writers said: the pairs are not fixed, and one half is often ranked above the other.",
+      "a": "that meaning comes from differences",
+      "no": {
+       "that each pair is the same for all peoples": "same-pairs-for-all",
+       "that history can be left out": "pattern-for-command"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "In an old book: “reason : feeling = man : woman = day : night”.",
+      "a": "the first half in each pair, and that is worth a question",
+      "no": {
+       "no half, for pairs are always equal in rank": "same-pairs-for-all",
+       "the last half, for night comes after day": "any-two-things"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You know that in this village left goes with the dead.",
+      "a": "what Ama will do at the next funeral",
+      "no": {
+       "which side is set against the left": "thing-by-itself",
+       "where the living are likely to stand": "any-two-things"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Two readers look for pairs in the same story.",
+      "a": "each works alone, then they compare",
+      "no": {
+       "they agree on the pairs before they read": "my-eye-for-theirs",
+       "the older one lists them for both": "my-eye-for-theirs"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "map-of-a-bus-or-a-kitchen",
+   "can": "map",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a school bus or a classroom, invented or from a book"
+     },
+     {
+      "x": "a kitchen in a story you know"
+     },
+     {
+      "x": "a swimming pool"
+     },
+     {
+      "x": "a theater: stage, wings, seats"
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "place: {x}",
+   "ask": "draw the place from above | write where things, people and sounds belong, by habit | find one contrast that comes back: front and back, wet and dry, loud and quiet | write a row of at least three pairs that line up | mark a spot or a person between the two sides | write one thing that breaks the pattern | write in one sentence: it orders ..., but it does not force anybody to ...",
+   "watch": [
+    {
+     "see": "the pairs do not line up",
+     "means": "then they are separate pairs, and that is a result",
+     "next": "Try another contrast as the first one."
+    },
+    {
+     "see": "everything fits perfectly",
+     "means": "perhaps you left out what did not",
+     "next": "What did you not write down?"
+    },
+    {
+     "see": "you wrote why people do it",
+     "means": "that is a use, another question",
+     "next": "What is it set against?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-readers-one-story",
+   "can": "doubt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Two sisters share a hill. One lives on top and has wind but no water. One lives at the foot and has water but no wind. A heron visits both. One day it carries a drop up and a feather down. Since then there is mist on the hill each morning."
+     },
+     {
+      "s": "A baker wakes when the hunter goes to bed. The baker’s house is warm and smells of bread, the hunter’s is cold and smells of leaves. A cat sleeps in one by day and in the other by night. When the cat is gone, the two men meet for the first time."
+     },
+     {
+      "s": "The old king speaks and never listens. His gardener listens and never speaks. A child asks both the same question. The king falls silent, the gardener laughs aloud, and the gate that was always shut stands open."
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "a tale to work with:\n{s}",
+   "ask": "read it twice | list what is set against what: people, places, things, sounds | write the longest row of pairs that line up | who or what goes between the sides? | let a partner do the same without seeing your list; alone, do it again in three days without looking | compare: which pairs are in both lists? | write what a simple reading would say (“it is a good joke”), and what your row can explain beyond that",
+   "watch": [
+    {
+     "see": "your row has words that are not in the tale",
+     "means": "you have added your own",
+     "next": "Underline each word in the text."
+    },
+    {
+     "see": "the two lists differ a lot",
+     "means": "then the pattern is not as clear as it seemed",
+     "next": "Keep only what both have."
+    },
+    {
+     "see": "the go-between is missing",
+     "means": "not each tale has one",
+     "next": "Who moves between the places?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what a custom does": "functional-explanations-anthropology",
+  "how it works at one time": "synchronic-diachronic-perspectives",
+  "signs by likeness, link and agreement": "visual-semiotics-in-design"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Claude_L%C3%A9vi-Strauss"
+ ],
+ "lines": {
+  "kind": "About an invented village. What kind of statement is this?",
+  "kind.p": "It sets things against each other and compares the contrasts.",
+  "kind.u": "It names an effect: what somebody gets from it.",
+  "kind.o": "It tells of the past: when, by whom, from where.",
+  "row.i1": "Which pair comes back in all three lines?",
+  "row.i1.why": "Place, food and greeting all follow the same contrast.",
+  "row.i2": "What completes the row?",
+  "row.i2.why": "Raw and forest: as nature left it. Cooked and village: changed by people. Tree and deer belong to the forest.",
+  "row.i3": "What completes the row?",
+  "row.i3.why": "Day, drum and yellow stand on one side; night, flute and blue on the other.",
+  "row.i4": "Who is the go-between?",
+  "row.i4.why": "It belongs to neither side and passes between them.",
+  "row.i5": "Why does the doorstep get a special rule?",
+  "row.i5.why": "What does not fit into the pair often gets special care. That is one reading; ask the people as well.",
+  "row.i6": "What does “raw” mean in this way of thinking?",
+  "row.i6.why": "In a pair, each word gets its meaning from the other.",
+  "row.i7": "Which one is a pair of opposites here?",
+  "row.i7.why": "Home means what it means only because there is an out.",
+  "row.i8": "What did Lévi-Strauss borrow from the study of language?",
+  "row.i8.why": "P means nothing by itself. That it is not B makes the word.",
+  "row.i9": "What does this writer get wrong?",
+  "row.i9.why": "People may break it, joke about it, or change it. The pattern tells how things are understood.",
+  "row.i10": "What speaks against “all peoples set nature against culture”?",
+  "row.i10.why": "A pair that seems natural to one group need not be there for another.",
+  "row.i11": "What is a sign that the pattern is only yours?",
+  "row.i11.why": "It might still be a useful idea, but then say that it is yours.",
+  "row.i12": "What makes the pattern more believable?",
+  "row.i12.why": "A pattern that predicts new cases is worth more than one that was cut to fit.",
+  "row.i13": "What did Edmund Leach object to?",
+  "row.i13.why": "Without long stays and the language it is hard to know which contrasts matter to people.",
+  "row.i14": "What is left out here?",
+  "row.i14.why": "A neat pair can hide power. Critics asked for the history behind it.",
+  "row.i15": "What would a simpler reading be?",
+  "row.i15.why": "Critics said this about the coyote and the raven. A deep reading must show what the simple one cannot explain.",
+  "row.i16": "What has changed in the pattern?",
+  "row.i16.why": "The contrast between baking and roasting is still there. Its partner in the row has gone.",
+  "row.i17": "Which question is a structural one?",
+  "row.i17.why": "It asks for a contrast. The other two ask for the past and for a use.",
+  "row.i18": "What is the row in this bus?",
+  "row.i18.why": "Each pair has its first half in the front and its second half in the back.",
+  "row.i19": "Who does not fit into the row?",
+  "row.i19.why": "She is a go-between. But she is also a person who may sit elsewhere tomorrow.",
+  "row.i20": "What is wrong with this list of pairs?",
+  "row.i20.why": "A pair counts here if each side is defined by not being the other, in this group.",
+  "row.i21": "When would “cat : dog” become a real pair?",
+  "row.i21.why": "What matters is the place in the pattern, not the animals themselves.",
+  "row.i22": "How do the two versions belong together?",
+  "row.i22.why": "Girl and boy, fire and water, down and up: every pair is flipped. Lévi-Strauss looked for such changes.",
+  "row.i23": "What is a cook, in the row raw and cooked?",
+  "row.i23.why": "Cooking turns the one into the other. So the kitchen is a place between the two.",
+  "row.i24": "What does the exception do?",
+  "row.i24.why": "To turn the rule around for one day can say: today the border is open. Ask people whether they see it so.",
+  "row.i25": "What would you do first with this story?",
+  "row.i25.why": "First the contrasts, line by line. The meaning comes when several of them line up.",
+  "row.i26": "Which claim goes too far?",
+  "row.i26.why": "The first turns a pattern into a law. The others say what can be seen in the wedding.",
+  "row.i27": "What did the later critics keep?",
+  "row.i27.why": "They kept the first idea and doubted that the pattern stands still.",
+  "row.i28": "Which half is ranked above here?",
+  "row.i28.why": "Such rows have been used to put women below men. A pattern in a book is not a fact about people.",
+  "row.i29": "What can a pattern not tell you?",
+  "row.i29.why": "People have reasons, moods and quarrels of their own.",
+  "row.i30": "Which test is the fairest?",
+  "row.i30.why": "What both find without talking is less likely to be one person’s fancy."
+ }
+}

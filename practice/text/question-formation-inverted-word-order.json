@@ -1,0 +1,181 @@
+{
+ "title": "How to turn a statement into a question",
+ "intro": "You are learning which word moves to the front when you ask a yes-or-no question, and how to build a tag.",
+ "errors": {
+  "forgets-do": {
+   "means": "You moved the main verb, or a helper that is not there. In many languages the main verb moves.",
+   "next": "Look for a helper or a form of “be.” If there is none, “do” comes in."
+  },
+  "brings-do-too-often": {
+   "means": "You brought in “do” though a word could move. It can feel like the sign of a question.",
+   "next": "Check whether a word of the statement can go to the front itself."
+  },
+  "takes-be-for-a-helper": {
+   "means": "You missed that “be” is the only verb. The form is the same.",
+   "next": "Look for another verb after it."
+  },
+  "takes-a-helper-for-be": {
+   "means": "You took a helper for the main verb. “Is,” “was” and “were” do both jobs.",
+   "next": "Look for a second verb."
+  },
+  "takes-another-helper": {
+   "means": "You borrowed the wrong helper, perhaps the one heard most.",
+   "next": "Turn the statement into a question and see which word goes first."
+  },
+  "takes-another-pronoun": {
+   "means": "You borrowed the right helper with the wrong pronoun. You may be looking at the nearest noun.",
+   "next": "Ask who or what the subject is."
+  }
+ },
+ "tasks": {
+  "what-goes-to-the-front": {
+   "title": "What goes to the front?",
+   "about": "This checks that you can find the word that opens a yes-or-no question."
+  },
+  "add-the-tag": {
+   "title": "Add the tag",
+   "about": "This checks that you can add the small question that belongs to a statement."
+  },
+  "the-answer-came-first": {
+   "title": "The answer came first",
+   "materials": "paper, pencil",
+   "setup": "Three answers:\n{a}",
+   "say": "Write a question for each one that wants a yes or a no. Compare. Other questions fit too:\n{x}\nRing the first word of your questions. Is it a helper, a form of “be” or “do”? Which word of the answer told you the helper? Then write three answers for a partner, or for yourself tomorrow. Use “did,” “has” and “are.”",
+   "watch": [
+    {
+     "see": "If your question fits, but has another helper:",
+     "means": "A short answer borrows the helper, as in “Yes, she did.”",
+     "next": "Let question and answer share it."
+    },
+    {
+     "see": "If you write “Did she called?”:",
+     "means": "The past then shows twice.",
+     "next": "Write “call,” since “did” shows the past already."
+    },
+    {
+     "see": "If two questions fit one answer:",
+     "means": "That happens, of course.",
+     "next": "Write both, and pick the one you would ask a stranger."
+    },
+    {
+     "see": "If you began with “why”:",
+     "means": "Then a yes does not answer it.",
+     "next": "Begin with the helper."
+    }
+   ]
+  },
+  "inside-and-outside": {
+   "title": "Inside and outside",
+   "materials": "paper, pencil",
+   "setup": "A short question:\n{q}\nYou ask: {p}.",
+   "say": "Put it inside a longer one that begins “Could you tell me,” “Do you know” or “May I ask.” Compare:\n{a}\nWhat moved back? Where did “do” or “did” go? Is the question now in the frame or inside? Which part has the turned order? Some speakers say “Do you know where is the exit?” They turn both, and everybody understands. Write three polite questions for a place where you feel shy.",
+   "safety": "Practice on paper or with a partner. There is no need to speak to strangers.",
+   "watch": [
+    {
+     "see": "If you write “where is the exit” inside:",
+     "means": "The turned order stayed, as in many other kinds of English.",
+     "next": "For school writing, put the subject first: “where the exit is.”"
+    },
+    {
+     "see": "If “did” is still there, as in “if my parcel did come”:",
+     "means": "The word “did” is needed only to turn.",
+     "next": "Take it out and write “came.”"
+    },
+    {
+     "see": "If you put two question marks:",
+     "means": "One sentence takes one mark.",
+     "next": "Let the frame ask."
+    },
+    {
+     "see": "If you find the long form better every time:",
+     "means": "It is softer, not better.",
+     "next": "Ask whether you would use it if a pot boiled over."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "front": "Turn it into a yes-or-no question in school English. What goes to the front? Tap one. Then tap the check mark.",
+  "front.h": "The first helper steps before the subject, and the main verb stays.",
+  "front.b": "A form of “be” moves by itself, although it is the main verb.",
+  "front.d": "There is no helper and no “be,” so a form of “do” comes in.",
+  "front.h1": "It becomes “Are the swans building a nest?”",
+  "front.b1": "It becomes “Is the river deep here?”",
+  "front.d1": "It becomes “Did the swans build a nest?”",
+  "front.h2": "It becomes “Has your uncle been to Mongolia?”",
+  "front.b2": "It becomes “Were those boots on sale?”",
+  "front.d2": "It becomes “Does your uncle have a boat?” Here “has” is the main verb.",
+  "front.h3": "It becomes “Will the choir sing outside?”",
+  "front.b3": "It becomes “Is Mr. Alvarez the new conductor?”",
+  "front.d3": "It becomes “Does the choir sing outside?”",
+  "front.h4": "It becomes “Should we have turned left?” Only the first of two helpers moves.",
+  "front.b4": "It becomes “Are you tired of this song?” Here “tired” is a description.",
+  "front.d4": "It becomes “Does she do her homework on the bus?” The main verb “does” becomes “do.”",
+  "front.h5": "It becomes “Was the cake eaten by noon?” Here “was” helps “eaten.”",
+  "front.b5": "It becomes “Were the twins in the kitchen?”",
+  "front.d5": "It becomes “Did they have soup at noon?” Here “had” is the main verb.",
+  "front.h6": "It becomes “Can Tomás hold his breath for a minute?”",
+  "front.b6": "It becomes “Was it a good idea?”",
+  "front.d6": "It becomes “Did Tomás hold his breath?”",
+  "front.h7": "It becomes “Have they had soup already?” Here “had” is the main verb.",
+  "front.b7": "It becomes “Are her shoes wet?”",
+  "front.d7": "It becomes “Do you need a new lamp?”",
+  "front.h8": "It becomes “Is she having a bad day?”",
+  "front.b8": "It becomes “Is the museum near the station?”",
+  "front.d8": "It becomes “Does the bell ring at eight?”",
+  "front.h9": "It becomes “Must the tickets be printed?”",
+  "front.b9": "It becomes “Is there a fox in the yard?”",
+  "front.d9": "It becomes “Did he do a good job?” Here “did” is the main verb.",
+  "front.h10": "It becomes “Has it done some harm?” Here “done” is the main verb.",
+  "front.b10": "It becomes “Was my answer wrong?”",
+  "front.d10": "It becomes “Do those boots cost too much?”",
+  "tag.i1": "Which tag do most school books put here? Tap one. Then tap the check mark.",
+  "tag.i1.why": "The statement has “is,” and the soup is “it.”",
+  "tag.i2": "Which tag do most school books put here? Tap one. Then tap the check mark.",
+  "tag.i2.why": "“Live” has no helper, so “do” comes in. Two aunts are “they.”",
+  "tag.i3": "Which tag do most school books put here? Tap one. Then tap the check mark.",
+  "tag.i3.why": "The statement is a no, so the tag is a yes, with the same helper.",
+  "tag.i4": "Which tag do most school books put here? Tap one. Then tap the check mark.",
+  "tag.i4.why": "“Won” is past with no helper, so “did” comes in.",
+  "tag.i5": "Which tag do most school books put here? Tap one. Then tap the check mark.",
+  "tag.i5.why": "“Were” is the only verb and moves itself.",
+  "tag.i6": "Which tag do most school books put here? Tap one. Then tap the check mark.",
+  "tag.i6.why": "“Have” is the helper of “met.”",
+  "tag.i7": "Which tag do most school books put here? Tap one. Then tap the check mark.",
+  "tag.i7.why": "“Never” makes the statement a no, and “comes” has no helper.",
+  "tag.i8": "Which tag do most school books put here? Tap one. Then tap the check mark.",
+  "tag.i8.why": "“Won’t” means “will not.”",
+  "tag.i9": "Which tag do most school books put here? Tap one. Then tap the check mark.",
+  "tag.i9.why": "After “there is,” the tag keeps “there.”",
+  "tag.i10": "Which tag do most school books put here? Tap one. Then tap the check mark.",
+  "tag.i10.why": "The first helper is “should.”",
+  "tag.i11": "Which tag do most school books put here? Tap one. Then tap the check mark.",
+  "tag.i11.why": "“Nothing” makes the statement a no, and “it” takes it up.",
+  "tag.i12": "Which tag do most school books put here? Tap one. Then tap the check mark.",
+  "tag.i12.why": "“Plays” has no helper, and the harp is not the subject.",
+  "tag.i13": "Which tag do most school books put here? Tap one. Then tap the check mark.",
+  "tag.i13.why": "The statement is a no with “do.”",
+  "tag.i14": "Which tag do most school books put here? Tap one. Then tap the check mark.",
+  "tag.i14.why": "The first helper is “have.”",
+  "tag.i15": "Which tag do most school books put here? Tap one. Then tap the check mark.",
+  "tag.i15.why": "The helper is “would.”",
+  "tag.i16": "Which tag do most school books put here? Tap one. Then tap the check mark.",
+  "tag.i16.why": "“Hardly” counts as a no.",
+  "tag.i17": "Which tag do most school books put here? Tap one. Then tap the check mark.",
+  "tag.i17.why": "Here “has” is the main verb. Americans use “does,” and some British speakers say “hasn’t he?”",
+  "tag.i18": "Which tag do most school books put here? Tap one. Then tap the check mark.",
+  "tag.i18.why": "The hat is the subject.",
+  "tag.i19": "Which tag do most school books put here? Tap one. Then tap the check mark.",
+  "tag.i19.why": "“Went” has no helper, and “the lights” are “they.”",
+  "tag.i20": "Which tag do most school books put here? Tap one. Then tap the check mark.",
+  "tag.i20.why": "Only the first helper is borrowed.",
+  "tag.i21": "Which tag do most school books put here? Tap one. Then tap the check mark.",
+  "tag.i21.why": "“Starts” has no helper. Some kinds of English use “isn’t it?” for every statement, but school books do not.",
+  "tag.i22": "Which tag do most school books put here? Tap one. Then tap the check mark.",
+  "tag.i22.why": "The gloves are the subject.",
+  "tag.i23": "Which tag do most school books put here? Tap one. Then tap the check mark.",
+  "tag.i23.why": "“Was” is the helper of “waiting.”",
+  "tag.i24": "Which tag do most school books put here? Tap one. Then tap the check mark.",
+  "tag.i24.why": "Two people are spoken about, so the tag has “they.”"
+ }
+}

@@ -1,0 +1,214 @@
+{
+ "title": "Planning money for a home",
+ "intro": "You are learning to put money aside for home parts before they wear out. You work with invented numbers.",
+ "errors": {
+  "waits-too-long": {
+   "means": "This puts off something that gets worse by itself. You may be looking at today only.",
+   "next": "Ask what water, weight or weather will do to this in a year."
+  },
+  "reads-past-the-case": {
+   "means": "A word or a number in the case was passed over. You may have read fast.",
+   "next": "Read the case again and put a finger on each number, time and place."
+  },
+  "wrong-number": {
+   "means": "This number does not fit. You may have used the wrong size, unit or step.",
+   "next": "Write each number with its unit, then do the sum again."
+  },
+  "goes-by-price": {
+   "means": "Here the price decided alone. You may be seeing only the number at the bottom.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "does-not-know-it-yet": {
+   "means": "This answer does not fit the case. This fact may be new to you.",
+   "next": "Read the reason, then find the word in the case that points to it."
+  },
+  "old-rule": {
+   "means": "This follows a rule that many people repeat. You may have heard it often and never tested it.",
+   "next": "Ask what would have to be true for this rule to work here."
+  },
+  "sure-too-soon": {
+   "means": "This calls something proved that is only possible. One sign may look like the whole story.",
+   "next": "Name one other cause that would leave the same sign."
+  },
+  "goes-by-the-look": {
+   "means": "This goes by how it looks. What matters may not be visible.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "acts-too-early": {
+   "means": "This starts before one important thing is known. You may want to see progress.",
+   "next": "Ask which single fact could change the plan, and get that first."
+  },
+  "stays-in-danger": {
+   "means": "This step leaves somebody in danger. It may not be clear yet who could get hurt.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "does-too-much": {
+   "means": "This job belongs to a grown-up or a licensed professional. You may want to help or to save money.",
+   "next": "Ask what is the worst thing that could happen, and who is trained for it."
+  },
+  "pot-as-y": {
+   "means": "It sounds like normal care of a home. But it does not come back each year.",
+   "next": "Ask whether you would pay for it again next year."
+  },
+  "pot-as-r": {
+   "means": "It costs money, so saving up for it seems right. But the reserve is for big parts that wear out slowly.",
+   "next": "Ask whether a big part gets old here, year by year."
+  },
+  "pot-as-s": {
+   "means": "A bill can always feel like bad luck. But this one is known before, or nobody has to pay it.",
+   "next": "Ask whether somebody could have planned this."
+  },
+  "pot-as-w": {
+   "means": "It may seem that nobody has to pay for this. But the home needs it.",
+   "next": "Ask what happens to the home if nobody pays."
+  }
+ },
+ "tasks": {
+  "which-pot": {
+   "title": "Which pot?",
+   "about": "This checks that you can tell upkeep, reserve, surprise and wish apart."
+  },
+  "is-the-plan-sound": {
+   "title": "Is the plan sound?",
+   "about": "This checks that you can work out and judge a plan."
+  },
+  "prices-go-up": {
+   "title": "Prices go up",
+   "about": "This checks that you can add a percent to a price."
+  },
+  "reserve-plan": {
+   "title": "A reserve plan",
+   "materials": "Paper, a ruler, a calculator.",
+   "setup": "Invented numbers, not those of a family.\nThe home: {home}.",
+   "say": "Make a table: part, age, how long it often lasts, years left, price.\nFill it in: {parts}.\nDivide each price by the years left, then by 12. That is the sum for each month.\nAdd up all months.\nThen compare:\n{key}\nNow only {money} a month can be saved. What do you do first, what later, and what do you ask for?\nWrite two sentences to defend your order.",
+   "watch": [
+    {
+     "see": "If you divided by the life span:",
+     "means": "The years that have passed are gone.",
+     "next": "Take life span minus age first."
+    },
+    {
+     "see": "If all is paid equally when money is short:",
+     "means": "Fair to the parts, but not to the people.",
+     "next": "Ask: which one puts someone in danger or lets water in?"
+    },
+    {
+     "see": "If your answer is “buy it all now”:",
+     "means": "The money is not there.",
+     "next": "Write an order and one question about help or payment in parts."
+    },
+    {
+     "see": "If you wrote a number of your own family:",
+     "means": "That is private.",
+     "next": "Cross it out and take an invented one."
+    }
+   ],
+   "safety": "Numbers on paper, and no real accounts. Read ages of parts only from labels that you can see from the floor. A grown-up is beside you at a furnace or water heater. Carbon monoxide alarm: Everyone goes out to fresh air at once, also when nobody feels ill. Then call 911 from outside. Go back only when the responders say so.",
+   "values": {
+    "heater 480 a year, 40 a month; roof 1,800 a year, 150 a month; together 190": "Heater 480 a year, 40 a month; roof 1,800 a year, 150 a month; together 190.",
+    "furnace 1,200 a year, 100 a month; panels 180 a year, 15 a month; together 115": "Furnace 1,200 a year, 100 a month; panels 180 a year, 15 a month; together 115.",
+    "gutters 240 a year, 20 a month; dishwasher 360 a year, 30 a month; together 50": "Gutters 240 a year, 20 a month; dishwasher 360 a year, 30 a month; together 50.",
+    "washer 300 a year, 25 a month; air conditioner 96 a year, 8 a month; together 33. Roof and heating are not on this list": "Washer 300 a year, 25 a month; air conditioner 96 a year, 8 a month; together 33. Roof and heating are not on this list."
+   }
+  }
+ },
+ "lines": {
+  "pot": "Which pot pays for this? Tap one. Then tap the check mark.",
+  "pot.y": "Small, known, and back again next year.",
+  "pot.r": "It wears out after many years, and the time can be guessed.",
+  "pot.s": "Nobody could put a date on it.",
+  "pot.w": "The old one still does its job.",
+  "pot.w1": "It returns each fall.",
+  "pot.w2": "Used up and bought again.",
+  "pot.w3": "The leaves come back.",
+  "pot.w4": "A yearly date.",
+  "pot.w5": "Small and regular.",
+  "pot.w6": "A date that comes again.",
+  "pot.w7": "A few dollars every year.",
+  "pot.w8": "Known price, known month.",
+  "pot.w9": "A new roof is in sight.",
+  "pot.w10": "The lists say 6 to 12.",
+  "pot.w11": "Time to save month by month.",
+  "pot.w12": "A big job with a rough date.",
+  "pot.w13": "They are near the end of their range.",
+  "pot.w14": "Large and foreseeable.",
+  "pot.w15": "Soon, and not a surprise.",
+  "pot.w16": "Slow wear with a rough date.",
+  "pot.w17": "No one knows the day of a hailstorm.",
+  "pot.w18": "Sudden.",
+  "pot.w19": "A locksmith has to come.",
+  "pot.w20": "Who plans for that?",
+  "pot.w21": "The wind keeps no calendar.",
+  "pot.w22": "Far too early for its age.",
+  "pot.w23": "An accident.",
+  "pot.w24": "Rare and costly.",
+  "pot.w25": "Taste.",
+  "pot.w26": "More comfort, nothing broken.",
+  "pot.w27": "The old one works.",
+  "pot.w28": "Something new to look after.",
+  "pot.w29": "Fashion.",
+  "pot.w30": "The old one shuts and is tight.",
+  "pot.w31": "Fun, and no repair.",
+  "pot.w32": "It even brings new upkeep.",
+  "bud.i1": "How much is saved each month? Tap one. Then tap the check mark.",
+  "bud.i1.why": "1,800 ÷ 36 months (invented price).",
+  "bud.i2": "How much each month now? Tap one. Then tap the check mark.",
+  "bud.i2.why": "1,800 ÷ 12: who starts late pays more each month.",
+  "bud.i3": "How much each month? Tap one. Then tap the check mark.",
+  "bud.i3.why": "9,000 are missing, over 120 months.",
+  "bud.i4": "What does the rule give? Tap one. Then tap the check mark.",
+  "bud.i4.why": "One hundredth of 300,000.",
+  "bud.i5": "What does the one percent rule overlook? Tap one. Then tap the check mark.",
+  "bud.i5.why": "The old one will probably need more; the rule is a first guess.",
+  "bud.i6": "Why may the rule go wrong here? Tap one. Then tap the check mark.",
+  "bud.i6.why": "A roof costs about the same work, however dear the ground is.",
+  "bud.i7": "How much is that each month? Tap one. Then tap the check mark.",
+  "bud.i7.why": "3,000 ÷ 12.",
+  "bud.i8": "What does the plan lack from now on? Tap one. Then tap the check mark.",
+  "bud.i8.why": "A quiet year fills the pot; it does not end the risk.",
+  "bud.i9": "What comes first? Tap one. Then tap the check mark.",
+  "bud.i9.why": "Water makes the bill grow; the other two can wait.",
+  "bud.i10": "What is bought first? Tap one. Then tap the check mark.",
+  "bud.i10.why": "The alarm protects lives; many last 5 to 10 years, see the label.",
+  "bud.i11": "What would you do before comparing? Tap one. Then tap the check mark.",
+  "bud.i11.why": "Only like and like can be compared.",
+  "bud.i12": "Which plan is sound? Tap one. Then tap the check mark.",
+  "bud.i12.why": "A range warns early; the yearly check tells more.",
+  "bud.i13": "What may it cost now? Tap one. Then tap the check mark.",
+  "bud.i13.why": "5 percent of 2,000 is 100.",
+  "bud.i14": "Is a plan worth it? Tap one. Then tap the check mark.",
+  "bud.i14.why": "240 dollars a year pay for alarms, a hose, sealant, a small repair.",
+  "bud.i15": "Which way out is often fair? Tap one. Then tap the check mark.",
+  "bud.i15.why": "Many places help with roof, heat and safety; terms are read before signing.",
+  "bud.i16": "What is wrong with the line? Tap one. Then tap the check mark.",
+  "bud.i16.why": "The renter writes to the landlord; heating is mostly the owner's duty.",
+  "bud.i17": "What may it be for? Tap one. Then tap the check mark.",
+  "bud.i17.why": "The lease tells who pays for what.",
+  "bud.i18": "What is risked for that? Tap one. Then tap the check mark.",
+  "bud.i18.why": "Burner and exhaust can become dangerous unseen.",
+  "bud.i19": "What can happen? Tap one. Then tap the check mark.",
+  "bud.i19.why": "A separate pot, or at least a separate line, protects it.",
+  "bud.i20": "What can a planner do? Tap one. Then tap the check mark.",
+  "bud.i20.why": "Spreading keeps the yearly sum bearable.",
+  "bud.i21": "What goes into next year's plan? Tap one. Then tap the check mark.",
+  "bud.i21.why": "Notes of real bills make the next plan better.",
+  "bud.i22": "What does waiting with the gutter cost? Tap one. Then tap the check mark.",
+  "bud.i22.why": "Water beside the wall goes on working; nobody knows the exact sum.",
+  "bud.i23": "What does a new house need all the same? Tap one. Then tap the check mark.",
+  "bud.i23.why": "Heater and dishwasher may be due after about ten years.",
+  "bud.i24": "What does the paint buy? Tap one. Then tap the check mark.",
+  "bud.i24.why": "Upkeep makes parts last longer; the numbers are invented.",
+  "bud.i25": "What does the budget say? Tap one. Then tap the check mark.",
+  "bud.i25.why": "Pressure and cash are warning signs, says the FTC.",
+  "bud.i26": "What can nobody work out? Tap one. Then tap the check mark.",
+  "bud.i26.why": "The years that are left come from age and life span.",
+  "bud.i27": "About how many years are left in 2026? Tap one. Then tap the check mark.",
+  "bud.i27.why": "2010 + 20 = 2030; and that is a rough guess.",
+  "bud.i28": "What can you do well? Tap one. Then tap the check mark.",
+  "bud.i28.why": "Labels that can be read from the floor; numbers about money stay in the family.",
+  "bud.i29": "What is a kind and true answer? Tap one. Then tap the check mark.",
+  "bud.i29.why": "Wages and rents differ, and shame repairs nothing.",
+  "bud.i30": "What is the next step after paying? Tap one. Then tap the check mark.",
+  "bud.i30.why": "150 are left, and the next surprise has no date."
+ }
+}

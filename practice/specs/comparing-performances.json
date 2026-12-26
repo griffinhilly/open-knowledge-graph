@@ -1,0 +1,1138 @@
+{
+ "topic": "comparing-performances",
+ "learner": "self",
+ "understand": {
+  "terms": "school terms: interpretation, tempo, dynamics, articulation, tone color, phrasing",
+  "same": "two performers can follow the same score and still differ in speed, loudness, joining of notes, tone color and timing",
+  "notes": "how far the notes themselves are fixed depends on the music: in much jazz, in raga and in older European music the player adds or changes notes by the rules of the style",
+  "how": "to compare: same passage, same loudness, one feature at a time, several listenings, and write what you hear before what you like",
+  "length": "a longer recording is not always slower: it may play the repeats; Glenn Gould’s Goldberg Variations last 38:34 (recorded 1955) and 51:18 (1981), and in the second he also repeats many sections",
+  "eyes": "in one set of experiments people picked competition winners better from silent video than from sound alone; what we see changes how we judge",
+  "taste": "which one you like is your own matter; what is in the sound can be checked by anybody"
+ },
+ "can": {
+  "hear": {
+   "claim": "recognize",
+   "does": "tells which of two takes has the faster beat"
+  },
+  "calc": {
+   "claim": "produce",
+   "does": "works out tempo and length of takes"
+  },
+  "feature": {
+   "claim": "recognize",
+   "does": "names the feature in which two takes differ"
+  },
+  "fair": {
+   "claim": "explain",
+   "does": "finds what is wrong with a comparison"
+  },
+  "chart": {
+   "claim": "transfer",
+   "does": "makes two versions and compares them"
+  }
+ },
+ "errors": {
+  "mixed-up": {
+   "looks": "taps the other sound",
+   "suggests": "may have mixed up the words, or not heard the difference",
+   "next": "use the games without sound instead; they train the same idea by eye"
+  },
+  "picks-faster-always": {
+   "looks": "always taps the faster sound",
+   "suggests": "may listen for one word only",
+   "next": "read the question again before you tap"
+  },
+  "picks-slower-always": {
+   "looks": "always taps the slower sound",
+   "suggests": "may listen for one word only",
+   "next": "read the question again before you tap"
+  },
+  "follows-the-loudness": {
+   "looks": "taps by loudness",
+   "suggests": "the two takes are not equally loud, and that is a trap",
+   "next": "ask only: how fast do the beats follow each other?"
+  },
+  "forgets-the-beats-in-a-bar": {
+   "looks": "works with bars instead of beats",
+   "suggests": "tempo counts beats",
+   "next": "bars times beats in a bar comes first"
+  },
+  "forgets-the-seconds": {
+   "looks": "mixes up minutes and seconds",
+   "suggests": "a minute has 60 seconds",
+   "next": "find the beats in one second first"
+  },
+  "one-off": {
+   "looks": "is close but not right",
+   "suggests": "a small slip in the sum",
+   "next": "do it once more backward"
+  },
+  "takes-length-for-tempo": {
+   "looks": "calls the longer take the slower one",
+   "suggests": "one take may have repeats or a pause",
+   "next": "compare the same passage"
+  },
+  "names-another-feature": {
+   "looks": "chooses a feature that has not changed",
+   "suggests": "two features go together so often that they seem one",
+   "next": "keep three of them fixed in your head and ask what is left"
+  },
+  "takes-taste-for-evidence": {
+   "looks": "lets “beautiful” or “best” pass as a finding",
+   "suggests": "liking and hearing are mixed",
+   "next": "ask: could another person check it in the recording?"
+  },
+  "misses-the-unfair-setup": {
+   "looks": "overlooks that something else differs",
+   "suggests": "the setting changes what we hear",
+   "next": "list what was the same for both takes"
+  },
+  "doubts-a-fair-comparison": {
+   "looks": "rejects a comparison that is fair",
+   "suggests": "may expect a judgment at the end",
+   "next": "does it name a place, a feature, and the same conditions?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-take-is-faster",
+   "can": "hear",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "soundPair",
+   "items": 8,
+   "params": {
+    "by": "speed",
+    "ratio": 1.25
+   }
+  },
+  {
+   "id": "tempo-with-a-stopwatch",
+   "can": "calc",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "calc",
+    "items": [
+     {
+      "id": "i1",
+      "a": "72",
+      "no": {
+       "24": "forgets-the-beats-in-a-bar",
+       "84": "one-off"
+      },
+      "show": "One take of a dance: 16 bars of 3 beats in 40 seconds."
+     },
+     {
+      "id": "i2",
+      "a": "100",
+      "no": {
+       "25": "forgets-the-beats-in-a-bar",
+       "96": "one-off"
+      },
+      "show": "A band plans 40 bars of 4 beats at 96 beats a minute."
+     },
+     {
+      "id": "i3",
+      "a": "96",
+      "no": {
+       "108": "one-off",
+       "120": "one-off"
+      },
+      "show": "You time a pianist with a watch. 12 bars, 2 beats in each, take 15 seconds."
+     },
+     {
+      "id": "i4",
+      "a": "48",
+      "no": {
+       "16": "forgets-the-beats-in-a-bar",
+       "72": "forgets-the-seconds"
+      },
+      "show": "A dancer needs to know how long the music lasts: 24 bars, 3 beats each, at 90 a minute."
+     },
+     {
+      "id": "i5",
+      "a": "60",
+      "no": {
+       "20": "forgets-the-beats-in-a-bar",
+       "48": "one-off"
+      },
+      "show": "A choir sings 40 bars, 3 beats to a bar. The clock shows 120 seconds."
+     },
+     {
+      "id": "i6",
+      "a": "18",
+      "no": {
+       "24": "forgets-the-seconds",
+       "22": "one-off"
+      },
+      "show": "The metronome blinks 80 times a minute. The étude has 8 bars of 3 beats."
+     },
+     {
+      "id": "i7",
+      "a": "60",
+      "no": {
+       "15": "forgets-the-beats-in-a-bar",
+       "128": "forgets-the-seconds"
+      },
+      "show": "Two videos of one song. In the first, 32 bars of 4 beats last 128 seconds."
+     },
+     {
+      "id": "i8",
+      "a": "64",
+      "no": {
+       "32": "forgets-the-beats-in-a-bar",
+       "60": "one-off"
+      },
+      "show": "A band plans 32 bars of 2 beats at 60 beats a minute."
+     },
+     {
+      "id": "i9",
+      "a": "120",
+      "no": {
+       "132": "one-off",
+       "144": "one-off"
+      },
+      "show": "One take of a dance: 12 bars of 3 beats in 18 seconds."
+     },
+     {
+      "id": "i10",
+      "a": "48",
+      "no": {
+       "16": "forgets-the-beats-in-a-bar",
+       "52": "one-off"
+      },
+      "show": "A dancer needs to know how long the music lasts: 16 bars, 3 beats each, at 60 a minute."
+     },
+     {
+      "id": "i11",
+      "a": "72",
+      "no": {
+       "36": "forgets-the-beats-in-a-bar",
+       "48": "forgets-the-seconds"
+      },
+      "show": "You time a pianist with a watch. 24 bars, 2 beats in each, take 40 seconds."
+     },
+     {
+      "id": "i12",
+      "a": "36",
+      "no": {
+       "60": "forgets-the-seconds",
+       "40": "one-off"
+      },
+      "show": "The metronome blinks 100 times a minute. The étude has 20 bars of 3 beats."
+     },
+     {
+      "id": "i13",
+      "a": "96",
+      "no": {
+       "48": "forgets-the-beats-in-a-bar",
+       "108": "one-off"
+      },
+      "show": "A choir sings 24 bars, 2 beats to a bar. The clock shows 30 seconds."
+     },
+     {
+      "id": "i14",
+      "a": "10",
+      "no": {
+       "5": "forgets-the-beats-in-a-bar",
+       "6": "one-off"
+      },
+      "show": "A band plans 8 bars of 2 beats at 96 beats a minute."
+     },
+     {
+      "id": "i15",
+      "a": "120",
+      "no": {
+       "132": "one-off",
+       "144": "one-off"
+      },
+      "show": "Two videos of one song. In the first, 24 bars of 2 beats last 24 seconds."
+     },
+     {
+      "id": "i16",
+      "a": "100",
+      "no": {
+       "25": "forgets-the-beats-in-a-bar",
+       "120": "forgets-the-seconds"
+      },
+      "show": "A dancer needs to know how long the music lasts: 30 bars, 4 beats each, at 72 a minute."
+     },
+     {
+      "id": "i17",
+      "a": "120",
+      "no": {
+       "40": "forgets-the-beats-in-a-bar",
+       "96": "forgets-the-seconds"
+      },
+      "show": "One take of a dance: 32 bars of 3 beats in 48 seconds."
+     },
+     {
+      "id": "i18",
+      "a": "30",
+      "no": {
+       "60": "forgets-the-seconds",
+       "34": "one-off"
+      },
+      "show": "The metronome blinks 120 times a minute. The étude has 20 bars of 3 beats."
+     },
+     {
+      "id": "i19",
+      "a": "144",
+      "no": {
+       "48": "forgets-the-beats-in-a-bar",
+       "156": "one-off"
+      },
+      "show": "You time a pianist with a watch. 40 bars, 3 beats in each, take 50 seconds."
+     },
+     {
+      "id": "i20",
+      "a": "30",
+      "no": {
+       "15": "forgets-the-beats-in-a-bar",
+       "26": "one-off"
+      },
+      "show": "A band plans 20 bars of 2 beats at 80 beats a minute."
+     },
+     {
+      "id": "i21",
+      "a": "120",
+      "no": {
+       "132": "one-off",
+       "144": "one-off"
+      },
+      "show": "A choir sings 20 bars, 4 beats to a bar. The clock shows 40 seconds."
+     },
+     {
+      "id": "i22",
+      "a": "8",
+      "no": {
+       "4": "forgets-the-beats-in-a-bar",
+       "16": "forgets-the-seconds"
+      },
+      "show": "A dancer needs to know how long the music lasts: 8 bars, 2 beats each, at 120 a minute."
+     },
+     {
+      "id": "i23",
+      "a": "80",
+      "no": {
+       "27": "forgets-the-beats-in-a-bar",
+       "36": "forgets-the-seconds"
+      },
+      "show": "Two videos of one song. In the first, 12 bars of 3 beats last 27 seconds."
+     },
+     {
+      "id": "i24",
+      "a": "80",
+      "no": {
+       "120": "forgets-the-seconds",
+       "84": "one-off"
+      },
+      "show": "The metronome blinks 90 times a minute. The étude has 40 bars of 3 beats."
+     },
+     {
+      "id": "i25",
+      "a": "both the same",
+      "no": {
+       "take A": "takes-length-for-tempo",
+       "take B": "takes-length-for-tempo"
+      },
+      "show": "Take A plays 16 bars twice in 64 seconds. Take B plays them once in 32 seconds."
+     },
+     {
+      "id": "i26",
+      "a": "take B",
+      "no": {
+       "take A": "takes-length-for-tempo",
+       "both the same": "takes-length-for-tempo"
+      },
+      "show": "Take A: 24 bars in 48 seconds. Take B: the same 24 bars, played twice, in 80 seconds."
+     },
+     {
+      "id": "i27",
+      "a": "both the same",
+      "no": {
+       "the first one": "takes-length-for-tempo",
+       "the second one": "takes-length-for-tempo"
+      },
+      "show": "One recording lasts 5 minutes, with 1 minute of applause. The other lasts 4 minutes, with none. Both play all the notes once."
+     },
+     {
+      "id": "i28",
+      "a": "Amal’s",
+      "no": {
+       "Ben’s": "takes-length-for-tempo",
+       "both the same": "takes-length-for-tempo"
+      },
+      "show": "Amal’s video runs 90 seconds; the first 30 are talk. Ben’s video of the same piece runs 75 seconds, all music."
+     },
+     {
+      "id": "i29",
+      "a": "record 1",
+      "no": {
+       "record 2": "takes-length-for-tempo",
+       "both the same": "takes-length-for-tempo"
+      },
+      "show": "Record 1: 36 bars in 72 seconds. Record 2: it leaves out 12 bars and needs 60 seconds."
+     },
+     {
+      "id": "i30",
+      "a": "both the same",
+      "no": {
+       "the short version": "takes-length-for-tempo",
+       "the long version": "takes-length-for-tempo"
+      },
+      "show": "The long version plays both halves twice and lasts 160 seconds. The short one plays each half once and lasts 80."
+     },
+     {
+      "id": "i31",
+      "a": "Dana’s",
+      "no": {
+       "Eli’s": "takes-length-for-tempo",
+       "both the same": "takes-length-for-tempo"
+      },
+      "show": "Dana holds the last chord for 10 seconds, Eli for 2. Up to there Dana needs 50 seconds, Eli 55."
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-different",
+   "can": "feature",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "diff",
+    "groups": {
+     "t": "the tempo or timing",
+     "d": "the dynamics",
+     "a": "the articulation",
+     "c": "the tone color"
+    },
+    "items": [
+     {
+      "t": "In take 2 the singer waits before the last line.",
+      "g": "t",
+      "e": {
+       "d": "names-another-feature",
+       "a": "names-another-feature",
+       "c": "names-another-feature"
+      }
+     },
+     {
+      "t": "Take 1 gets through the same page in 40 seconds, take 2 in 55.",
+      "g": "t",
+      "e": {
+       "d": "names-another-feature",
+       "a": "names-another-feature",
+       "c": "names-another-feature"
+      }
+     },
+     {
+      "t": "The second drummer leans forward: each verse goes a little quicker.",
+      "g": "t",
+      "e": {
+       "d": "names-another-feature",
+       "a": "names-another-feature",
+       "c": "names-another-feature"
+      }
+     },
+     {
+      "t": "One organist stretches the final bar until it is twice as long.",
+      "g": "t",
+      "e": {
+       "d": "names-another-feature",
+       "a": "names-another-feature",
+       "c": "names-another-feature"
+      }
+     },
+     {
+      "t": "Your foot taps 100 times a minute with one, 120 with the other.",
+      "g": "t",
+      "e": {
+       "d": "names-another-feature",
+       "a": "names-another-feature",
+       "c": "names-another-feature"
+      }
+     },
+     {
+      "t": "She lingers on the high note and then catches up.",
+      "g": "t",
+      "e": {
+       "d": "names-another-feature",
+       "a": "names-another-feature",
+       "c": "names-another-feature"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Both start together; ten bars later take 2 is a bar behind.",
+      "g": "t",
+      "e": {
+       "d": "names-another-feature",
+       "a": "names-another-feature",
+       "c": "names-another-feature"
+      }
+     },
+     {
+      "t": "The pianist takes the middle part at half speed.",
+      "g": "t",
+      "e": {
+       "d": "names-another-feature",
+       "a": "names-another-feature",
+       "c": "names-another-feature"
+      }
+     },
+     {
+      "t": "The echo is a whisper in take 2; in take 1 it is as strong as the call.",
+      "g": "d",
+      "e": {
+       "t": "names-another-feature",
+       "a": "names-another-feature",
+       "c": "names-another-feature"
+      }
+     },
+     {
+      "t": "Take 1 grows bit by bit to the end; take 2 stays level.",
+      "g": "d",
+      "e": {
+       "t": "names-another-feature",
+       "a": "names-another-feature",
+       "c": "names-another-feature"
+      }
+     },
+     {
+      "t": "On the screen of the recorder the bars of take 2 reach twice as high.",
+      "g": "d",
+      "e": {
+       "t": "names-another-feature",
+       "a": "names-another-feature",
+       "c": "names-another-feature"
+      }
+     },
+     {
+      "t": "One player lets the last note fade, the other keeps it strong to its end.",
+      "g": "d",
+      "e": {
+       "t": "names-another-feature",
+       "a": "names-another-feature",
+       "c": "names-another-feature"
+      }
+     },
+     {
+      "t": "With the second choir you must lean forward to catch the first line.",
+      "g": "d",
+      "e": {
+       "t": "names-another-feature",
+       "a": "names-another-feature",
+       "c": "names-another-feature"
+      }
+     },
+     {
+      "t": "The first cellist makes one note much louder than its neighbors.",
+      "g": "d",
+      "e": {
+       "t": "names-another-feature",
+       "a": "names-another-feature",
+       "c": "names-another-feature"
+      }
+     },
+     {
+      "t": "Take 2 drops suddenly at the start of the second page and rises again later.",
+      "g": "d",
+      "e": {
+       "t": "names-another-feature",
+       "a": "names-another-feature",
+       "c": "names-another-feature"
+      }
+     },
+     {
+      "t": "In one take tune and chords are equally strong; in the other the chords step back.",
+      "g": "d",
+      "e": {
+       "t": "names-another-feature",
+       "a": "names-another-feature",
+       "c": "names-another-feature"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "One flute links the eight notes in a single breath; the other separates each.",
+      "g": "a",
+      "e": {
+       "t": "names-another-feature",
+       "d": "names-another-feature",
+       "c": "names-another-feature"
+      }
+     },
+     {
+      "t": "In take 2 you can see a small gap after every note on the sound graph.",
+      "g": "a",
+      "e": {
+       "t": "names-another-feature",
+       "d": "names-another-feature",
+       "c": "names-another-feature"
+      }
+     },
+     {
+      "t": "The first violinist changes the bow for each note, with a stop in between; the second draws one long bow.",
+      "g": "a",
+      "e": {
+       "t": "names-another-feature",
+       "d": "names-another-feature",
+       "c": "names-another-feature"
+      }
+     },
+     {
+      "t": "He plucks and lets it ring; she plucks and stops the string at once with her palm.",
+      "g": "a",
+      "e": {
+       "t": "names-another-feature",
+       "d": "names-another-feature",
+       "c": "names-another-feature"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The singer of take 1 glides through “hallelujah”; the other gives each syllable its own little push and space.",
+      "g": "a",
+      "e": {
+       "t": "names-another-feature",
+       "d": "names-another-feature",
+       "c": "names-another-feature"
+      }
+     },
+     {
+      "t": "Same speed, same strength, but take 2 sounds like pearls that do not touch.",
+      "g": "a",
+      "e": {
+       "t": "names-another-feature",
+       "d": "names-another-feature",
+       "c": "names-another-feature"
+      }
+     },
+     {
+      "t": "Take 1 holds each note up to the next one; take 2 lets go halfway.",
+      "g": "a",
+      "e": {
+       "t": "names-another-feature",
+       "d": "names-another-feature",
+       "c": "names-another-feature"
+      }
+     },
+     {
+      "t": "The tabla player lets each note ring on in one take and stops it early in the other.",
+      "g": "a",
+      "e": {
+       "t": "names-another-feature",
+       "d": "names-another-feature",
+       "c": "names-another-feature"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The second trumpeter has put a mute into the bell and blows just as strongly.",
+      "g": "c",
+      "e": {
+       "t": "names-another-feature",
+       "d": "names-another-feature",
+       "a": "names-another-feature"
+      }
+     },
+     {
+      "t": "Take 1 is played on a harpsichord, take 2 on a piano, at one volume and one speed.",
+      "g": "c",
+      "e": {
+       "t": "names-another-feature",
+       "d": "names-another-feature",
+       "a": "names-another-feature"
+      }
+     },
+     {
+      "t": "One guitarist plucks close to the bridge, the other over the sound hole.",
+      "g": "c",
+      "e": {
+       "t": "names-another-feature",
+       "d": "names-another-feature",
+       "a": "names-another-feature"
+      }
+     },
+     {
+      "t": "The first singer uses a breathy voice, the second a clear, ringing one, equally loud.",
+      "g": "c",
+      "e": {
+       "t": "names-another-feature",
+       "d": "names-another-feature",
+       "a": "names-another-feature"
+      }
+     },
+     {
+      "t": "The violinist bows near the bridge in take 2; it gets glassy, not louder.",
+      "g": "c",
+      "e": {
+       "t": "names-another-feature",
+       "d": "names-another-feature",
+       "a": "names-another-feature"
+      }
+     },
+     {
+      "t": "For the same line one group chose steel strings, one chose nylon.",
+      "g": "c",
+      "e": {
+       "t": "names-another-feature",
+       "d": "names-another-feature",
+       "a": "names-another-feature"
+      }
+     },
+     {
+      "t": "Two flutes, one of bamboo and one of metal; everything else was kept equal.",
+      "g": "c",
+      "e": {
+       "t": "names-another-feature",
+       "d": "names-another-feature",
+       "a": "names-another-feature"
+      }
+     },
+     {
+      "t": "One drummer uses brushes instead of sticks and takes care to be just as loud and as quick.",
+      "g": "c",
+      "e": {
+       "t": "names-another-feature",
+       "d": "names-another-feature",
+       "a": "names-another-feature"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "is-the-comparison-fair",
+   "can": "fair",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fair",
+    "groups": {
+     "f": "fair: one thing named, and it can be checked",
+     "o": "an opinion, not a finding",
+     "u": "not a fair test: something else differs"
+    },
+    "items": [
+     {
+      "t": "“In bar 12, version B holds the top note about a second longer. I timed it twice.”",
+      "g": "f",
+      "e": {
+       "o": "doubts-a-fair-comparison",
+       "u": "doubts-a-fair-comparison"
+      }
+     },
+     {
+      "t": "“A cuts the notes short in the first line; B joins them. Listen from 0:20 to 0:35 in both.”",
+      "g": "f",
+      "e": {
+       "o": "doubts-a-fair-comparison",
+       "u": "doubts-a-fair-comparison"
+      }
+     },
+     {
+      "t": "“Same speakers, same volume, same eight bars: B slows down at the end.”",
+      "g": "f",
+      "e": {
+       "o": "doubts-a-fair-comparison",
+       "u": "doubts-a-fair-comparison"
+      }
+     },
+     {
+      "t": "“We hid the names, played both clips twice and wrote down the tempo of each.”",
+      "g": "f",
+      "e": {
+       "o": "doubts-a-fair-comparison",
+       "u": "doubts-a-fair-comparison"
+      }
+     },
+     {
+      "t": "“The chords are softer in A. On the sound graph they reach half as high.”",
+      "g": "f",
+      "e": {
+       "o": "doubts-a-fair-comparison",
+       "u": "doubts-a-fair-comparison"
+      }
+     },
+     {
+      "t": "“I marked every breath in both. The first singer breathes after line 1, the second after line 2.”",
+      "g": "f",
+      "e": {
+       "o": "doubts-a-fair-comparison",
+       "u": "doubts-a-fair-comparison"
+      }
+     },
+     {
+      "t": "“Both skip the repeat, so I can compare the lengths: 2:10 and 2:40.”",
+      "g": "f",
+      "e": {
+       "o": "doubts-a-fair-comparison",
+       "u": "doubts-a-fair-comparison"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“Version B adds three notes in bar 5 that A does not play.”",
+      "g": "f",
+      "e": {
+       "o": "doubts-a-fair-comparison",
+       "u": "doubts-a-fair-comparison"
+      }
+     },
+     {
+      "t": "“My ears said A is louder; the meter said they were equal. So I dropped that point.”",
+      "g": "f",
+      "e": {
+       "o": "doubts-a-fair-comparison",
+       "u": "doubts-a-fair-comparison"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“Two of us listened apart and both noted the pause before the last chord.”",
+      "g": "f",
+      "e": {
+       "o": "doubts-a-fair-comparison",
+       "u": "doubts-a-fair-comparison"
+      }
+     },
+     {
+      "t": "“A has more soul.”",
+      "g": "o",
+      "e": {
+       "f": "takes-taste-for-evidence",
+       "u": "takes-taste-for-evidence"
+      }
+     },
+     {
+      "t": "“The second singer simply understands the song.”",
+      "g": "o",
+      "e": {
+       "f": "takes-taste-for-evidence",
+       "u": "takes-taste-for-evidence"
+      }
+     },
+     {
+      "t": "“Nobody plays this better than she does.”",
+      "g": "o",
+      "e": {
+       "f": "takes-taste-for-evidence",
+       "u": "takes-taste-for-evidence"
+      }
+     },
+     {
+      "t": "“B is how the piece should go.”",
+      "g": "o",
+      "e": {
+       "f": "takes-taste-for-evidence",
+       "u": "takes-taste-for-evidence"
+      }
+     },
+     {
+      "t": "“The slow one is boring from the first bar to the last.”",
+      "g": "o",
+      "e": {
+       "f": "takes-taste-for-evidence",
+       "u": "takes-taste-for-evidence"
+      }
+     },
+     {
+      "t": "“I got goose bumps at the end, so A wins.”",
+      "g": "o",
+      "e": {
+       "f": "takes-taste-for-evidence",
+       "u": "takes-taste-for-evidence"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "“He is the only true master of this music.”",
+      "g": "o",
+      "e": {
+       "f": "takes-taste-for-evidence",
+       "u": "takes-taste-for-evidence"
+      }
+     },
+     {
+      "t": "“A young player cannot play sad music well.”",
+      "g": "o",
+      "e": {
+       "f": "takes-taste-for-evidence",
+       "u": "takes-taste-for-evidence"
+      }
+     },
+     {
+      "t": "“The old recordings had more heart.”",
+      "g": "o",
+      "e": {
+       "f": "takes-taste-for-evidence",
+       "u": "takes-taste-for-evidence"
+      }
+     },
+     {
+      "t": "“It is the most beautiful version there is.”",
+      "g": "o",
+      "e": {
+       "f": "takes-taste-for-evidence",
+       "u": "takes-taste-for-evidence"
+      }
+     },
+     {
+      "t": "“I heard A on good speakers and B on my phone. A sounds fuller.”",
+      "g": "u",
+      "e": {
+       "f": "misses-the-unfair-setup",
+       "o": "misses-the-unfair-setup"
+      }
+     },
+     {
+      "t": "“B was turned up louder, and it seemed more exciting.”",
+      "g": "u",
+      "e": {
+       "f": "misses-the-unfair-setup",
+       "o": "misses-the-unfair-setup"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "“A is three minutes longer, so she plays more slowly.” (A plays the repeats.)",
+      "g": "u",
+      "e": {
+       "f": "misses-the-unfair-setup",
+       "o": "misses-the-unfair-setup"
+      }
+     },
+     {
+      "t": "“I had been told that A was the famous one before I listened.”",
+      "g": "u",
+      "e": {
+       "f": "misses-the-unfair-setup",
+       "o": "misses-the-unfair-setup"
+      }
+     },
+     {
+      "t": "“I watched B on video and only heard A. B seemed more alive.”",
+      "g": "u",
+      "e": {
+       "f": "misses-the-unfair-setup",
+       "o": "misses-the-unfair-setup"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "“A: the fast last part. B: the slow first part. A has more energy.”",
+      "g": "u",
+      "e": {
+       "f": "misses-the-unfair-setup",
+       "o": "misses-the-unfair-setup"
+      }
+     },
+     {
+      "t": "“I listened to A in a quiet room, B on a noisy bus. B has no soft places.”",
+      "g": "u",
+      "e": {
+       "f": "misses-the-unfair-setup",
+       "o": "misses-the-unfair-setup"
+      }
+     },
+     {
+      "t": "“B sounds sadder.” (He sings another text to the tune.)",
+      "g": "u",
+      "e": {
+       "f": "misses-the-unfair-setup",
+       "o": "misses-the-unfair-setup"
+      }
+     },
+     {
+      "t": "“I had practiced along with A for a year; B felt odd.”",
+      "g": "u",
+      "e": {
+       "f": "misses-the-unfair-setup",
+       "o": "misses-the-unfair-setup"
+      }
+     },
+     {
+      "t": "“In the church A rang on much longer than B did in the studio, so she holds her notes longer.”",
+      "g": "u",
+      "e": {
+       "f": "misses-the-unfair-setup",
+       "o": "misses-the-unfair-setup"
+      },
+      "w": "w6"
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-takes-of-one-line",
+   "can": "chart",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "“The rain has stopped, and somebody is singing.”",
+      "f": "speed"
+     },
+     {
+      "l": "“I waited at the gate until the last bus had gone.”",
+      "f": "loudness"
+     },
+     {
+      "l": "“Come in, come in, the soup is getting cold.”",
+      "f": "how you join or cut the words"
+     },
+     {
+      "l": "“Nobody told me that the bridge was closed.”",
+      "f": "where you pause"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a phone or recorder if you have one",
+   "setup": "your line: {l}",
+   "ask": "read it aloud twice, or sign it, or tap its rhythm twice | change only this between the takes: {f}; keep all else the same | draw a table: tempo, loudness, joining, pauses; one column for each take | fill it in from the recording or a film, not from memory | give both takes to a partner with no hint; or wait a day and judge them yourself | what did they notice first: what you changed, or something else? | write two sentences: one that anybody can check, one that says what you like",
+   "watch": [
+    {
+     "see": "more than one thing changed",
+     "means": "that happens to professionals too: slower often gets softer",
+     "next": "do the second take again and watch only that point"
+    },
+    {
+     "see": "your table has words like “nice”",
+     "means": "those are for the last sentence",
+     "next": "write what a stopwatch or a sound graph could show"
+    },
+    {
+     "see": "your partner hears no difference",
+     "means": "the change may be too small",
+     "next": "double it"
+    },
+    {
+     "see": "you like neither take",
+     "means": "no matter; the comparison still counts",
+     "next": "say what a third take should change"
+    }
+   ],
+   "safety": "record only yourself, or people who said yes; keep the recording to yourself; sing, do not shout; nothing loud close to an ear; music at a volume you can talk over; headphones low, or none"
+  }
+ ],
+ "left_out": {
+  "which recording is better": "taste",
+  "famous recordings to stream": "links change; search tips are in the lesson",
+  "naming the performer by ear": "needs real recordings"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Bach:_The_Goldberg_Variations_(Glenn_Gould_album)",
+  "https://news.harvard.edu/gazette/story/2013/08/the-look-of-music",
+  "https://en.wikipedia.org/wiki/Dynamics_(music)"
+ ],
+ "lines": {
+  "calc.i1": "how many beats a minute is that?",
+  "calc.i1.why": "16 × 3 = 48 beats; 48 ÷ 40 × 60 = 72",
+  "calc.i2": "how many seconds does it last?",
+  "calc.i2.why": "40 × 4 = 160 beats; 160 ÷ 96 × 60 = 100",
+  "calc.i3": "how many beats a minute is that?",
+  "calc.i3.why": "12 × 2 = 24 beats; 24 ÷ 15 × 60 = 96",
+  "calc.i4": "how many seconds does it last?",
+  "calc.i4.why": "24 × 3 = 72 beats; 72 ÷ 90 × 60 = 48",
+  "calc.i5": "how many beats a minute is that?",
+  "calc.i5.why": "40 × 3 = 120 beats; 120 ÷ 120 × 60 = 60",
+  "calc.i6": "how many seconds does it last?",
+  "calc.i6.why": "8 × 3 = 24 beats; 24 ÷ 80 × 60 = 18",
+  "calc.i7": "how many beats a minute is that?",
+  "calc.i7.why": "32 × 4 = 128 beats; 128 ÷ 128 × 60 = 60",
+  "calc.i8": "how many seconds does it last?",
+  "calc.i8.why": "32 × 2 = 64 beats; 64 ÷ 60 × 60 = 64",
+  "calc.i9": "how many beats a minute is that?",
+  "calc.i9.why": "12 × 3 = 36 beats; 36 ÷ 18 × 60 = 120",
+  "calc.i10": "how many seconds does it last?",
+  "calc.i10.why": "16 × 3 = 48 beats; 48 ÷ 60 × 60 = 48",
+  "calc.i11": "how many beats a minute is that?",
+  "calc.i11.why": "24 × 2 = 48 beats; 48 ÷ 40 × 60 = 72",
+  "calc.i12": "how many seconds does it last?",
+  "calc.i12.why": "20 × 3 = 60 beats; 60 ÷ 100 × 60 = 36",
+  "calc.i13": "how many beats a minute is that?",
+  "calc.i13.why": "24 × 2 = 48 beats; 48 ÷ 30 × 60 = 96",
+  "calc.i14": "how many seconds does it last?",
+  "calc.i14.why": "8 × 2 = 16 beats; 16 ÷ 96 × 60 = 10",
+  "calc.i15": "how many beats a minute is that?",
+  "calc.i15.why": "24 × 2 = 48 beats; 48 ÷ 24 × 60 = 120",
+  "calc.i16": "how many seconds does it last?",
+  "calc.i16.why": "30 × 4 = 120 beats; 120 ÷ 72 × 60 = 100",
+  "calc.i17": "how many beats a minute is that?",
+  "calc.i17.why": "32 × 3 = 96 beats; 96 ÷ 48 × 60 = 120",
+  "calc.i18": "how many seconds does it last?",
+  "calc.i18.why": "20 × 3 = 60 beats; 60 ÷ 120 × 60 = 30",
+  "calc.i19": "how many beats a minute is that?",
+  "calc.i19.why": "40 × 3 = 120 beats; 120 ÷ 50 × 60 = 144",
+  "calc.i20": "how many seconds does it last?",
+  "calc.i20.why": "20 × 2 = 40 beats; 40 ÷ 80 × 60 = 30",
+  "calc.i21": "how many beats a minute is that?",
+  "calc.i21.why": "20 × 4 = 80 beats; 80 ÷ 40 × 60 = 120",
+  "calc.i22": "how many seconds does it last?",
+  "calc.i22.why": "8 × 2 = 16 beats; 16 ÷ 120 × 60 = 8",
+  "calc.i23": "how many beats a minute is that?",
+  "calc.i23.why": "12 × 3 = 36 beats; 36 ÷ 27 × 60 = 80",
+  "calc.i24": "how many seconds does it last?",
+  "calc.i24.why": "40 × 3 = 120 beats; 120 ÷ 90 × 60 = 80",
+  "calc.i25": "in which one does the beat go faster?",
+  "calc.i25.why": "64 seconds for 32 bars, 32 seconds for 16 bars: 2 seconds a bar in both",
+  "calc.i26": "in which one does the beat go faster?",
+  "calc.i26.why": "A needs 2 seconds a bar; B plays 48 bars in 80 seconds, less than 2 seconds a bar",
+  "calc.i27": "in which one does the beat go faster?",
+  "calc.i27.why": "without the applause both last 4 minutes",
+  "calc.i28": "in which one does the beat go faster?",
+  "calc.i28.why": "Amal plays for 60 seconds, Ben for 75",
+  "calc.i29": "in which one does the beat go faster?",
+  "calc.i29.why": "record 1 needs 2 seconds a bar; record 2 plays 24 bars in 60 seconds, 2 1/2 seconds a bar",
+  "calc.i30": "in which one does the beat go faster?",
+  "calc.i30.why": "twice the music in twice the time",
+  "calc.i31": "in which one does the beat go faster?",
+  "calc.i31.why": "the long last chord hides that Dana came there first",
+  "diff": "take 1 and take 2 differ in one thing: which?",
+  "diff.t": "it is about when the notes come",
+  "diff.d": "it is about how loud",
+  "diff.a": "it is about how notes are joined or cut apart",
+  "diff.c": "it is about the kind of sound, with pitch and loudness the same",
+  "diff.w1": "borrowing time like this is called rubato",
+  "diff.w2": "balance is a matter of loudness",
+  "diff.w3": "stopping the string shortens the note and leaves the pitch alone",
+  "diff.w4": "A note that is stopped early leaves a gap before the next one.",
+  "fair": "somebody compares two performances: what do you say to it?",
+  "fair.f": "it says where, what, and how one can check it",
+  "fair.o": "others may feel otherwise, and no recording can settle it",
+  "fair.u": "the setting differs, so we do not know what makes the difference",
+  "fair.w1": "the repeat is the usual trap, and it is ruled out",
+  "fair.w2": "changing your mind after a check is good practice",
+  "fair.w3": "your goose bumps are real, but they are yours; another person may have none",
+  "fair.w4": "people often like the louder of two clips better, so make them equal first",
+  "fair.w5": "seeing the player changes how we judge",
+  "fair.w6": "the room makes the notes ring"
+ }
+}

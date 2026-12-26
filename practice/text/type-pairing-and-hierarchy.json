@@ -1,0 +1,156 @@
+{
+ "title": "Pairing typefaces",
+ "intro": "You are learning to give each typeface a job of its own. You also check a partner against conditions that you wrote down first.",
+ "errors": {
+  "overlooks-the-job": {
+   "means": "The shapes may catch your eye before the use does.",
+   "next": "Ask what a change of type tells the reader here."
+  },
+  "near-twins": {
+   "means": "Two faces that are nearly the same can seem to promise harmony.",
+   "next": "Ask whether a reader could say which is which."
+  },
+  "no-job": {
+   "means": "Variety can look like skill.",
+   "next": "Ask what would be lost without this typeface."
+  },
+  "ignores-the-brief": {
+   "means": "It is easy to keep one condition and forget another.",
+   "next": "Tick off each condition."
+  },
+  "same-size-looks-equal": {
+   "means": "An equal type size sounds like an equal look.",
+   "next": "Compare the height of the small x."
+  },
+  "kind-as-law": {
+   "means": "One common recipe can sound like the only one.",
+   "next": "Ask whether one family could do it too."
+  }
+ },
+ "tasks": {
+  "keep-the-brief": {
+   "title": "Keep the brief",
+   "about": "This checks that you can choose a partner by written conditions and judge claims."
+  },
+  "has-it-a-job": {
+   "title": "Does each have a job?",
+   "about": "This checks that you can tell clear jobs from shared jobs and near twins."
+  },
+  "write-the-brief-first": {
+   "title": "Write the brief first",
+   "materials": "paper, pencil, five or six printed things with different letters",
+   "setup": "Your booklet: {p}.",
+   "say": "List the kinds of lines and rank them. Could one family do it? Write which looks you would use: large, bold or slanted. Now allow one partner and write its job in one sentence.\nWrite three conditions that somebody else could check, such as “its ends differ from the text type”. Look through five or six printed things for a type that keeps all three. Copy ten of its letters. Letter one page with both. Let a partner use your conditions, or read them again tomorrow. Does the same type win?",
+   "watch": [
+    {
+     "see": "If a condition says “nice” or “modern”:",
+     "means": "Nobody can check that.",
+     "next": "Turn it into something you can see, such as thick, narrow or with feet."
+    },
+    {
+     "see": "If no type keeps all three:",
+     "means": "You may have too many conditions.",
+     "next": "Drop the one that readers would miss least."
+    },
+    {
+     "see": "If the partner has no job of its own:",
+     "means": "Then one family is enough.",
+     "next": "Say so, since that is a good result."
+    }
+   ]
+  },
+  "strangers-or-twins": {
+   "title": "Strangers or twins?",
+   "materials": "paper cut into 12 strips, pencil",
+   "setup": "Kind 1: {a}.\nKind 2: {b}.\nKind 3: {c}.",
+   "say": "Cut paper into 12 strips. Write four short lines in each kind, one per strip. Mix the strips of kinds 1 and 2. After ten minutes sort them by kind, or let somebody sort who does not know the numbers. Count the slips in sorting. Do the same with kinds 1 and 3.\nWhich two could share a booklet as heading and text? Finish this sentence: “A pair must differ so much that …”",
+   "watch": [
+    {
+     "see": "If nobody mixes up kinds 1 and 2:",
+     "means": "You drew them more different than planned, or the words were remembered.",
+     "next": "Let somebody else sort."
+    },
+    {
+     "see": "If kind 3 cannot be read:",
+     "means": "Being different is not the only aim.",
+     "next": "Write it larger or simpler and sort again."
+    },
+    {
+     "see": "If somebody finds the twins prettier:",
+     "means": "Liking is a separate question.",
+     "next": "Write the two answers down apart."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "brief.i1": "Which partner may be used? Tap one. Then tap the check mark.",
+  "brief.i1.why": "Birch has the other ends and differs by 1. Cedar has the same ends, and Alder differs by 6.",
+  "brief.i2": "Which one keeps the rule? Tap one. Then tap the check mark.",
+  "brief.i2.why": "Heron has the other ends and differs by 2. Finch has the same ends, and Robin differs by 6.",
+  "brief.i3": "Which one keeps the rule? Tap one. Then tap the check mark.",
+  "brief.i3.why": "Topaz has the other ends and differs by 2. Pearl has the same ends, and Amber differs by 7.",
+  "brief.i4": "Which partner may be used? Tap one. Then tap the check mark.",
+  "brief.i4.why": "Basin has the other ends and differs by 2. Delta has the same ends, and Fjord differs by 6.",
+  "brief.i5": "Which one keeps the rule? Tap one. Then tap the check mark.",
+  "brief.i5.why": "Maple has the other ends and differs by 1. Rowan has the same ends, and Hazel differs by 8.",
+  "brief.i6": "Which one keeps the rule? Tap one. Then tap the check mark.",
+  "brief.i6.why": "Lunar has the other ends and differs by 1. Comet has the same ends, and Orbit differs by 9.",
+  "brief.i7": "Which partner may be used? Tap one. Then tap the check mark.",
+  "brief.i7.why": "Sage has the other ends and differs by 1. Mint has the same ends, and Dill differs by 9.",
+  "brief.i8": "Which one keeps the rule? Tap one. Then tap the check mark.",
+  "brief.i8.why": "Birch has the other ends and differs by 2. Alder has the same ends, and Cedar differs by 8.",
+  "brief.i9": "Which one keeps the rule? Tap one. Then tap the check mark.",
+  "brief.i9.why": "Finch has the other ends and differs by 1. Robin has the same ends, and Heron differs by 8.",
+  "brief.i10": "Which partner may be used? Tap one. Then tap the check mark.",
+  "brief.i10.why": "Topaz has the other ends and differs by 2. Pearl has the same ends, and Amber differs by 8.",
+  "brief.i11": "Which one keeps the rule? Tap one. Then tap the check mark.",
+  "brief.i11.why": "Fjord has the other ends and differs by 2. Basin has the same ends, and Delta differs by 7.",
+  "brief.i12": "Which one keeps the rule? Tap one. Then tap the check mark.",
+  "brief.i12.why": "Maple has the other ends and differs by 1. Rowan has the same ends, and Hazel differs by 6.",
+  "brief.i13": "Which partner may be used? Tap one. Then tap the check mark.",
+  "brief.i13.why": "Comet has the other ends and differs by 2. Lunar has the same ends, and Orbit differs by 7.",
+  "brief.i14": "Which one keeps the rule? Tap one. Then tap the check mark.",
+  "brief.i14.why": "Mint has the other ends and differs by 2. Dill has the same ends, and Sage differs by 8.",
+  "brief.i15": "At which size do the small letters of B have the same height? Tap one. Then tap the check mark.",
+  "brief.i15.why": "40 percent of 20 is 8. At 16 px the x of B would be 6.4 px high.",
+  "brief.i16": "At which size do the small letters of B have the same height? Tap one. Then tap the check mark.",
+  "brief.i16.why": "40 percent of 12 is 4.8. At 10 px the x of B would be 4 px high.",
+  "brief.i17": "At which size do the small letters of B have the same height? Tap one. Then tap the check mark.",
+  "brief.i17.why": "50 percent of 18 is 9. At 20 px the x of B would be 10 px high.",
+  "brief.i18": "At which size do the small letters of B have the same height? Tap one. Then tap the check mark.",
+  "brief.i18.why": "50 percent of 12 is 6. At 15 px the x of B would be 7.5 px high.",
+  "brief.i19": "At which size do the small letters of B have the same height? Tap one. Then tap the check mark.",
+  "brief.i19.why": "45 percent of 24 is 10.8. At 20 px the x of B would be 9 px high.",
+  "brief.i20": "What is the likely cause? Tap one. Then tap the check mark.",
+  "brief.i20.why": "Two near twins look like a slip. Take one of them for both jobs, or a partner that clearly differs.",
+  "brief.i21": "What is missing? Tap one. Then tap the check mark.",
+  "brief.i21.why": "Three jobs, three looks, one family. Pairing is a choice and not a duty.",
+  "brief.i22": "What must the reader learn? Tap one. Then tap the check mark.",
+  "brief.i22.why": "Every new face is one more thing to learn. Size and thickness could carry most levels.",
+  "brief.i23": "What has gone wrong? Tap one. Then tap the check mark.",
+  "brief.i23.why": "A pair works by repetition. One heading in B makes readers wonder whether it is a heading.",
+  "brief.i24": "What do they share for certain? Tap one. Then tap the check mark.",
+  "brief.i24.why": "Such families are drawn from the same letter shapes. Who does which job is up to you.",
+  "brief.i25": "What would you try first? Tap one. Then tap the check mark.",
+  "brief.i25.why": "If a style you already have can do the job, the page stays simpler.",
+  "brief.i26": "What breaks this rule? Tap one. Then tap the check mark.",
+  "brief.i26.why": "Against “only” one counterexample is enough. A case that fits the rule cannot break it.",
+  "brief.i27": "What do you compare? Tap one. Then tap the check mark.",
+  "brief.i27.why": "The type size counts the whole body of the letter with its room. The small x can be tall or low in it.",
+  "brief.i28": "Which use of the script keeps the brief? Tap one. Then tap the check mark.",
+  "brief.i28.why": "Loops cost clarity from afar. The script has one short job, and the plain type carries the facts.",
+  "brief.i29": "Who decides now? Tap one. Then tap the check mark.",
+  "brief.i29.why": "A brief rules out what does not work. Between two that do, taste may speak.",
+  "brief.i30": "When does this matter? Tap one. Then tap the check mark.",
+  "brief.i30.why": "Look at the real headings. “Café” in a title needs the é.",
+  "brief.i31": "What does this test not show? Tap one. Then tap the check mark.",
+  "brief.i31.why": "Pairs meet on a page, large above small. Test them in their jobs.",
+  "brief.i32": "What does this trial show? Tap one. Then tap the check mark.",
+  "brief.i32.why": "Size and thickness carried the levels. A may stay for its look, but that is another reason.",
+  "job": "Two typefaces, A and B, stand in one booklet. What will a reader notice? Tap one. Then tap the check mark.",
+  "job.j": "Seeing the type, you know what kind of line it is.",
+  "job.t": "The same kind of line appears in A and in B, for no reason that a reader can see.",
+  "job.n": "Readers can hardly tell which of the two they see."
+ }
+}

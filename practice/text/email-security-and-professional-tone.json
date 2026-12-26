@@ -1,0 +1,218 @@
+{
+ "title": "Safe and clear email",
+ "intro": "You are learning to write a clear, polite email to somebody who does not know you. You also learn what an email can and cannot prove.",
+ "errors": {
+  "trusts-the-surface": {
+   "means": "You may be going by the friendly or official look.",
+   "next": "Ask what the sender would gain if you did it."
+  },
+  "takes-it-for-a-proof": {
+   "means": "You took something that anybody can copy as a warning. You may think that every detail must show something.",
+   "next": "Ask whether an honest sender and a cheat could both have it."
+  },
+  "loses-a-fact": {
+   "means": "You picked a polite line that leaves out the point. You may be listening to the tone only.",
+   "next": "Read it as the stranger. What would you have to ask back?"
+  },
+  "keeps-the-sting": {
+   "means": "You picked a line that has all the facts and a blow. Being right can feel like permission.",
+   "next": "Cross out what is about the reader and not about the matter."
+  }
+ },
+ "tasks": {
+  "warning-or-nothing": {
+   "title": "Warning or nothing?",
+   "about": "This checks that you can tell a warning from a detail that proves nothing."
+  },
+  "the-line-that-works": {
+   "title": "The line that works",
+   "about": "This checks that you can pick a line that keeps the facts and drops the sting."
+  },
+  "one-email-to-a-stranger": {
+   "title": "One email to a stranger",
+   "materials": "paper and a pencil, or a blank document",
+   "setup": "You write to {w}, who has never heard of you.\nThe matter: {x}.\nThis is practice. Nothing is sent.",
+   "say": "Write the email in six parts, each on its own line. They are subject, greeting, who you are, wish, facts, and thanks with your name.\nThe reader will want to know: {q}. Is it in?\nCover everything except the subject and the first two lines. Can you already guess the wish?\nImagine that it is printed and pinned to a wall. Which word would you change?\nCut every sentence that nobody would miss.\nLet a partner answer it as the reader, or do it yourself. Every question they must ask shows a gap.",
+   "watch": [
+    {
+     "see": "If your email is polite and very long:",
+     "means": "Politeness does not need many words.",
+     "next": "Keep one greeting and one thank-you, and cut the rest."
+    },
+    {
+     "see": "If the wish stands in the last line:",
+     "means": "Many people begin with the story.",
+     "next": "Move it up, right after who you are."
+    },
+    {
+     "see": "If it sounds like a law book:",
+     "means": "Formal words are not the aim.",
+     "next": "Read it aloud, then write what you would say to a friendly stranger."
+    },
+    {
+     "see": "If it tells more about you than the reader needs:",
+     "means": "Your school, your street or your age may not be needed.",
+     "next": "For each fact, ask whether the answer depends on it."
+    }
+   ],
+   "safety": "Use made-up names and addresses on this sheet. If you ever want to send such an email for real, show it to a grown-up first when the reader is somebody you do not know."
+  },
+  "where-does-the-reasoning-break": {
+   "title": "Where the reasoning breaks",
+   "materials": "paper and a pencil",
+   "setup": "Somebody made up this train of thought:\n{r}",
+   "say": "Put a line under the first step that does not follow, and say why.\nCompare: {b}.\nWrite the train again from there, so that it ends well. For example: {g}.\nWhat would be worse: a real email checked for nothing, or a false one trusted?\nWrite the rule behind your mended step in ten words or fewer.",
+   "watch": [
+    {
+     "see": "If you mark the last step only:",
+     "means": "The harm shows there, but the mistake is earlier.",
+     "next": "Go up one step at a time. Does each follow from the lines above?"
+    },
+    {
+     "see": "If you say to just delete everything:",
+     "means": "Then real messages get lost too.",
+     "next": "Find a check that takes one minute."
+    },
+    {
+     "see": "If something like this has happened to you:",
+     "means": "It happens to careful people too.",
+     "next": "Read the safety lines below and tell a grown-up today."
+    }
+   ],
+   "values": {
+    "“1 The name says my bank. 2 The logo is right. 3 The address looks right. 4 So it is from my bank. 5 I open the file.”": "1. The name says my bank.\n2. The logo is right.\n3. The address looks right.\n4. So it is from my bank.\n5. I open the file.",
+    "“1 It has spelling mistakes. 2 Only cheats make mistakes. 3 So my aunt’s email is fake. 4 I delete it.”": "1. It has spelling mistakes.\n2. Only cheats make mistakes.\n3. So my aunt’s email is fake.\n4. I delete it.",
+    "“1 I did not expect this link. 2 It comes from my friend’s account. 3 My friend is honest. 4 So the link is safe.”": "1. I did not expect this link.\n2. It comes from my friend’s account.\n3. My friend is honest.\n4. So the link is safe.",
+    "“1 It looks odd. 2 I want to be sure. 3 So I answer and ask whether it is real. 4 They say yes. 5 So it is real.”": "1. It looks odd.\n2. I want to be sure.\n3. So I answer and ask whether it is real.\n4. They say yes.\n5. So it is real."
+   },
+   "safety": "A real message that looks wrong: do not click, do not open the file, do not answer. Show it to a grown-up, report it in the mail program, then delete it.\nIf you clicked, typed a password or paid: that happens to careful people too, and it is not your fault.\nTell a grown-up you trust at once. If the first one does not help, tell another.\nThe owner of the account changes the password on the real site and everywhere the same or a similar one was used, and turns on a second step.\nA card or bank number: a grown-up calls the number on the back of the card at once.\nA file was opened: a grown-up updates the security program and lets it search the device."
+  }
+ },
+ "lines": {
+  "mail": "An email says it is from Milltown Library; the real address is milltown-library.example. What does this detail tell you? Tap one. Then tap the check mark.",
+  "mail.w": "An honest office would not ask for this or hide this.",
+  "mail.n": "Both an honest sender and a cheat can have it.",
+  "mail.r1": "No honest office needs your password. The people who run the system can help you without it.",
+  "mail.r2": "The owner of an address stands at its end. This one belongs to help-desk.example, not to the library.",
+  "mail.r3": "The code is the second lock. Somebody who asks for it is trying to get in as you.",
+  "mail.r4": "The text of a link can say anything. The address behind it goes somewhere else.",
+  "mail.r5": "An honest office does not mind if you ask its own people. Secrecy protects the sender, not you.",
+  "mail.r6": "Whoever has the numbers has the money, and it is hard to get back. No library collects fines this way.",
+  "mail.r7": "A threat with a clock is meant to stop you from thinking. A real deadline can be checked at the desk.",
+  "mail.r8": "The last ending counts. This file is a program, not a letter.",
+  "mail.r9": "The guard is sent away because it would find something.",
+  "mail.r10": "The card shows name, school and face. The library knows its members already.",
+  "mail.r11": "Nobody wins what they did not enter. The prize is the bait.",
+  "mail.r12": "A changed way to pay is a well-known trick. Ask at the desk before anybody pays.",
+  "mail.r13": "It makes you curious or cross so that you open the file.",
+  "mail.r14": "It closes the one way by which you could check.",
+  "mail.r15": "An account can be stolen and a name can be borrowed. Ask her in another way first.",
+  "mail.r16": "You have the message open already. The page only collects passwords.",
+  "mail.r17": "Anybody can type any name into that field.",
+  "mail.r18": "A logo can be copied from the real site in a moment.",
+  "mail.r19": "Names stand in many lists, and some lists are stolen. A right name does not show who writes.",
+  "mail.r20": "Cheats can write well too, or let a program write for them.",
+  "mail.r21": "It is printed on the library’s own page, where anybody can copy it.",
+  "mail.r22": "Anybody can send an email on a Tuesday morning.",
+  "mail.r23": "Her name stands on the site and on the door. Others can use it.",
+  "mail.r24": "It is only a sentence. Whoever writes the email can write that as well.",
+  "mail.r25": "A kind tone costs nothing and shows nothing about the sender.",
+  "mail.r26": "A picture of a name can be copied like any other picture.",
+  "mail.r27": "Busy, honest people make them too. Mistakes alone show neither.",
+  "mail.r28": "Real and false messages can both be short.",
+  "mail.r29": "Offices write to many people, and so do cheats.",
+  "mail.r30": "Writing the word does not make it so.",
+  "mail.r31": "The s means that others cannot read along on the way. A false site can have it as well.",
+  "mail.r32": "A wrong address shows a fake, but a right one can be forged. It does not settle the matter.",
+  "mail.r33": "That is an ordinary request. Look into your own account, opened in your own way, and you will know.",
+  "mail.r34": "They are public. Everybody can look them up.",
+  "line.i1": "Which line would you send? Tap one. Then tap the check mark.",
+  "line.i1.why": "It names the thing and the day, and it asks.",
+  "line.i2": "Which line would you send? Tap one. Then tap the check mark.",
+  "line.i2.why": "It says what differs and where, so somebody can mend it.",
+  "line.i3": "Which line would you send? Tap one. Then tap the check mark.",
+  "line.i3.why": "The coach knows the day, the reason and when to expect you.",
+  "line.i4": "Which line would you send? Tap one. Then tap the check mark.",
+  "line.i4.why": "With the number and the date the shop can look it up at once.",
+  "line.i5": "Which line would you send? Tap one. Then tap the check mark.",
+  "line.i5.why": "It names the file, the trouble and the help you want.",
+  "line.i6": "Which line would you send? Tap one. Then tap the check mark.",
+  "line.i6.why": "Place, trouble and time are there, without a push.",
+  "line.i7": "Which line would you send? Tap one. Then tap the check mark.",
+  "line.i7.why": "The club learns who asks and what you want to know.",
+  "line.i8": "Which line would you send? Tap one. Then tap the check mark.",
+  "line.i8.why": "Line, day, hour and color let somebody look for it.",
+  "line.i9": "Which line would you send? Tap one. Then tap the check mark.",
+  "line.i9.why": "It says what you hear, when, and one thing that would help.",
+  "line.i10": "Which line would you send? Tap one. Then tap the check mark.",
+  "line.i10.why": "It gives a reason for writing and asks something one can answer.",
+  "line.i11": "Which line would you send? Tap one. Then tap the check mark.",
+  "line.i11.why": "Title and day help to find the book, and nobody is blamed.",
+  "line.i12": "Which line would you send? Tap one. Then tap the check mark.",
+  "line.i12.why": "It gives the reason and offers a way out.",
+  "line.i13": "Which line would you send? Tap one. Then tap the check mark.",
+  "line.i13.why": "The office knows what happened and what you ask.",
+  "line.i14": "Which line would you send? Tap one. Then tap the check mark.",
+  "line.i14.why": "The band learns the day, the place and, honestly, that there is no money.",
+  "line.i15": "Which line would you send? Tap one. Then tap the check mark.",
+  "line.i15.why": "A shop can name a price only if it knows the damage.",
+  "line.i16": "Which line would you send? Tap one. Then tap the check mark.",
+  "line.i16.why": "It names the gap and the day and asks for one thing.",
+  "line.i17": "Which line would you send? Tap one. Then tap the check mark.",
+  "line.i17.why": "The word nuts must be there: the kitchen has to know exactly.",
+  "line.i18": "Which line would you send? Tap one. Then tap the check mark.",
+  "line.i18.why": "Age and wish are clear, and it is still a question.",
+  "line.i19": "Which line would you send? Tap one. Then tap the check mark.",
+  "line.i19.why": "It asks about one point, and that can be answered.",
+  "line.i20": "Which line would you send? Tap one. Then tap the check mark.",
+  "line.i20.why": "The guide can plan with the number and the time.",
+  "line.i21": "Which line would you send? Tap one. Then tap the check mark.",
+  "line.i21.why": "Old day, new day, and a question mark.",
+  "line.i22": "Which line would you send? Tap one. Then tap the check mark.",
+  "line.i22.why": "A thank-you that names one thing sounds meant.",
+  "line.i23": "Which line would you send? Tap one. Then tap the check mark.",
+  "line.i23.why": "Hall and evening are named, and the question helps to find the cause.",
+  "line.i24": "Which line would you send? Tap one. Then tap the check mark.",
+  "line.i24.why": "It thanks first, then gives place and time.",
+  "line.i25": "Which line would you send? Tap one. Then tap the check mark.",
+  "line.i25.why": "The paper sees what is wrong and what is right.",
+  "line.i26": "Which line would you send? Tap one. Then tap the check mark.",
+  "line.i26.why": "It asks one thing and says for which lesson.",
+  "line.i27": "Which line would you send? Tap one. Then tap the check mark.",
+  "line.i27.why": "Flat, trouble and day are there; no word is wasted on anger.",
+  "line.i28": "Which line would you send? Tap one. Then tap the check mark.",
+  "line.i28.why": "One exact question can be answered in a few lines.",
+  "line.i29": "Which line would you send? Tap one. Then tap the check mark.",
+  "line.i29.why": "The theater can keep the right places free.",
+  "line.i30": "Which line would you send? Tap one. Then tap the check mark.",
+  "line.i30.why": "She knows whom, what and why.",
+  "line.i31": "Which line would you send? Tap one. Then tap the check mark.",
+  "line.i31.why": "It praises honestly, names one point and says what would help.",
+  "line.i32": "Which line would you send? Tap one. Then tap the check mark.",
+  "line.i32.why": "It asks for something that the teacher can really give you."
+ },
+ "words": {
+  "Your page is wrong again. Does nobody ever check it?": "Your page is wrong again. Please check your hours before you post them.",
+  "I can’t come on Tuesday. You would not let me play anyway.": "I can’t come on Tuesday. I hardly get to play, so it makes no difference.",
+  "Order 4471 of March 2 is late. Is that how you treat people?": "Order 4471 of March 2 is late. I expected better from your shop.",
+  "You sent homework3.pdf, and it is broken. Now I can’t do it.": "The file homework3.pdf that you sent is broken. Please be more careful.",
+  "The lamp at Mill Street 5 has been out for a week. Wake up, please!": "The lamp at Mill Street 5 has been out for a week. It should not take this long.",
+  "Your drums start at 10 p.m. Do you ever think of others?": "Your drums start at 10 p.m. Some of us would like to sleep.",
+  "I liked your owl book, so the least you can do is send me one.": "I liked your owl book, so I think you should send me one.",
+  "I brought back Moss and Stone on May 3. Learn to count your books.": "I brought back Moss and Stone on May 3. Your list must be wrong.",
+  "Two of us can’t come before 5, as you should have known.": "Two of us can’t come before 5, as I have said before.",
+  "My lunch card is gone. Make me a new one today.": "My lunch card is gone. I need a new one from you today.",
+  "Our tablet’s screen is cracked. Don’t try to overcharge us.": "Our tablet’s screen is cracked. We will only pay a fair price.",
+  "The rivers are still missing, and it’s due on Monday, thanks to you.": "The rivers are still missing, and it’s due on Monday. That was your part.",
+  "I’m allergic to nuts, and you had better get it right.": "I’m allergic to nuts, so please do not make any mistakes.",
+  "No points for color? Did you look at my drawing at all?": "No points for color? I think you should look at my drawing again.",
+  "Our group of 11 comes at 2:20. You will just have to wait.": "Our group of 11 comes at 2:20, so do not start without us.",
+  "Tuesday is a stupid day. Put me on Thursday.": "Tuesday is no good. Move me to Thursday.",
+  "Thanks for the visit. The talk was dull, but the machine was good.": "Thanks for the visit. The talk was too long, but the machine was good.",
+  "Hall 2 was freezing on Wednesday. Are you saving money on us?": "Hall 2 was freezing on Wednesday. You should have turned the heating on.",
+  "My name is Noor, not Nora. How hard can that be?": "My name is Noor, not Nora. Please get it right this time.",
+  "The bell of flat 3 is broken since Monday, like everything here.": "The bell of flat 3 has been broken since Monday, and nothing has been done.",
+  "My books can’t say why lava has different colors. You must know it.": "My books can’t say why lava has different colors. You should tell me.",
+  "Two seats on June 3, one for a wheelchair, and no excuses.": "Two seats on June 3, one for a wheelchair. Please don’t get it wrong."
+ }
+}

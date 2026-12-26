@@ -23,35 +23,53 @@ status: validated
 # Subsistence Modes and Ecological Adaptation
 
 ## Core Idea
-Human societies develop distinct subsistence strategies—foraging, pastoralism, horticulture, agriculture, and industrial production—shaped by their environment and available technology. Each subsistence mode creates different settlement patterns, social organization, and cultural priorities. Understanding these relationships reveals how material conditions influence kinship systems, political structures, and religious beliefs.
+People get their food in different ways. They gather and hunt, lead herds, plant gardens that move or work fields each year. Today many farms run on machines. Most groups mix several ways. Each way makes some things easy and others hard. None of them is a step on a ladder, and people live in all these ways today.
 
 ## How It's Best Learned
-Study case examples: the Ju/'hoansi foragers, Samburu pastoralists, Yanomami horticulturalists, and industrial societies. Compare ecological constraints with the resulting social institutions.
+1. Take one people of today, such as the Hadza, the Samburu or the Yanomami.
+2. Write what they gather, herd, plant, buy and sell.
+3. Ask what moves and what stays: people, animals and plots.
+4. Name one thing this way of living makes easy and one that it makes hard.
+5. Look for a group that breaks your rule.
+6. Write three sentences in the present, without “still”.
+
+You can do this alone or talk it over with a partner. If you are stuck, follow one meal: where did each part of it come from?
 
 ## Common Misconceptions
-- Subsistence modes form a linear evolutionary progression from 'primitive' to 'advanced'.
-- Modern foragers represent unchanged remnants of prehistoric life; they have also adapted and changed over millennia.
+- “First came hunters, then farmers, then we.” All these ways exist today; none is a lower step.
+- “Foragers live as in the Stone Age.” They live now, with neighbors, laws and trade, and their history is as long as yours.
+- “Foragers always move.” On the Pacific Northwest Coast people lived from salmon, in villages with stores.
+- “Resting land is unused.” Rest is part of moving gardens.
+- “The land decides.” In the same valley one group herds and another farms.
 
 ## Explainer
 
-Your prerequisite study of the **culture concept** established that culture is an integrated whole — beliefs, practices, and material conditions are mutually reinforcing rather than independent. The study of subsistence modes is one of the most concrete applications of this principle. A **subsistence mode** is how a society acquires food and material resources, but it also shapes — and is shaped by — nearly every other aspect of social life. The key insight is not that environment determines culture, but that different resource acquisition strategies create different incentive structures, population densities, and social problems, which in turn select for different institutional arrangements.
+Think of your last meal and follow it back. Who grew it, caught it or raised it?
 
-**Foraging** (hunting and gathering) provides the baseline case. Foragers typically live in small, mobile bands of 20–50 people, moving to follow game and plant cycles. Mobility limits accumulation — you cannot carry more than you can walk with, so wealth inequality is structurally constrained. Foraging societies tend to have flat social hierarchies, strong norms of sharing, and fluid band membership. The Ju/'hoansi of the Kalahari famously practice **demand sharing** and social leveling mechanisms (mocking hunters who boast, for example) that prevent prestige from converting into power. This is not an accident of their personalities; it is an adaptive response to the material conditions of foraging, where cooperation and sharing reduce individual risk in unpredictable environments.
+A **subsistence mode** is the main way a group gets its food. Most groups mix several ways.
 
-**Horticulture** (small-scale garden cultivation without plows) and **pastoralism** (herding animals) represent different adaptive strategies with different social consequences. Horticulturalists like the Yanomami are semi-sedentary, which allows for larger populations and some surplus — but also raises the stakes of territorial conflict. Pastoralists are mobile but in a different pattern than foragers, tied to grazing cycles and often living in more hierarchical, kin-organized structures that manage communal herd assets. **Agriculture** — intensive, plow-based cultivation — typically enables dense sedentary populations, significant surplus, and the social complexity (craft specialization, state formation, writing) that follows from managing that surplus. This is why agricultural civilizations historically developed stratification and gender hierarchy more pronounced than in foraging societies: surplus creates something worth controlling.
+**Foraging** means gathering, hunting and fishing what lives wild. Some Hadza of Tanzania gather roots, hunt game and collect honey, and they share. **Pastoralism** means living from herds that move to pasture. The Samburu of Kenya keep herds and also buy maize. **Horticulture** means gardens worked with hand tools, often moved after some years so the soil can rest. The Yanomami of Brazil and Venezuela garden, and they also hunt, fish and gather. **Agriculture** uses the same fields again and again, as many rice or wheat farmers do. **Industrial farming** uses machines and bought fuel, and few farmers feed many people.
 
-The critical anthropological caution here connects directly to the misconception: do not read this as a **unilinear evolutionary ladder** in which foragers are "primitive" and industrialists "advanced." All living societies have histories equally as long as your own, and all have adapted and changed. The Ju/'hoansi have responded to states, markets, and conservation policies for centuries. More fundamentally, the question is not which mode is more evolved but what each mode makes possible and what it forecloses. Industrial production enables unprecedented material abundance but has also created ecological crises and social alienation that hunter-gatherer societies do not face. Each subsistence mode is an adaptation, not a rank.
+Here is one invented case from start to end. A plot feeds a family for 3 years and then rests for 12. So the family needs 5 plots. A planner sees four “empty” ones and wants to sell them. He has missed that they are resting. Without them, the family has nowhere to go next.
+
+Each way makes some things easy and others hard. Herds can walk to water, but a drought can kill them. A moving camp makes large stores hard to keep. Fields can feed many people, but one bad harvest is a big risk. Sharing and owning also differ.
+
+These are tendencies, not laws. On the Pacific Northwest Coast, people lived from salmon and other wild foods, in settled villages with ranks and stores.
+
+This list is not a ladder. All peoples living now have a history of the same length. So leave out words like “simple”, “advanced”, “primitive” or “still”.
+
+Today, gold mining and mercury harm Yanomami land. And how much work is food? Richard Lee found the Dobe Ju/’hoansi spent about three to four days a week getting it. Critics say cooking and firewood were not counted.
 
 ## Questions
 
 ```yaml
-- question: "Why do foraging societies tend to have lower levels of wealth inequality than agricultural societies, even when foragers have access to abundant resources?"
+- question: "A band moves camp eight times a year on foot. Give two reasons why nobody there piles up many goods."
   type: short-answer
-  answer: "Because mobility constrains accumulation — you cannot store and transport significant wealth when you must move regularly. Additionally, foragers typically have strong sharing norms and social leveling mechanisms that prevent surpluses from converting into durable hierarchies."
-  explanation: "This is a key example of how material conditions create incentive structures that shape social institutions. It is not that foragers lack the desire for status; it is that the adaptive pressures of their subsistence mode make inequality structurally costly."
+  answer: "For example: everything has to be carried. And sharing protects them on bad days, so people expect a full hand to share."
+  explanation: "It is a tendency, not a law: peoples who lived from salmon in one place did have stores and ranks."
 
-- question: "Why is it misleading to call foragers 'remnants of prehistoric life'?"
+- question: "Correct this sentence: “The Hadza still live like Stone Age people.”"
   type: short-answer
-  answer: "Because all contemporary societies have continued adapting and changing throughout their histories. Modern foragers have responded to states, trade networks, epidemics, and colonial pressures — they are not unchanged. They cannot serve as direct windows into the Paleolithic."
-  explanation: "This misconception often serves ideological functions — either romanticizing foragers as 'noble primitives' or dismissing them as backward. Both framings deny historical agency. Contemporary foraging communities are products of their own histories, not frozen representatives of the past."
+  answer: "For example: The Hadza of Tanzania live today. About a third live in foraging bands, and about two thirds live part of the time in villages."
+  explanation: "“Still” puts them in the past. Every people alive now has a history of the same length."
 ```

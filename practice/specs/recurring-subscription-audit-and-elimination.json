@@ -1,0 +1,1155 @@
+{
+ "topic": "recurring-subscription-audit-and-elimination",
+ "learner": "self",
+ "understand": {
+  "again": "a subscription goes on by itself until somebody ends it; doing nothing means paying",
+  "trial": "a free trial often turns into a paid plan on a certain day; write the day down before starting it (FTC)",
+  "use": "price for one use: the price of a month shared by the times it was used",
+  "year": "a yearly plan is cheaper only if it is used long enough",
+  "audit": "an audit: list all, last use, price, next date, how to end it; then the person decides",
+  "cancel": "deleting an app does not end the plan; keep the proof that it was ended",
+  "keep": "something seldom used can be worth keeping; that is for the person to say"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells what renews by itself"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "works out the price of a use, a forgotten trial, and two plans"
+  },
+  "trap": {
+   "claim": "explain",
+   "does": "finds what keeps a plan running or what a rule leaves out"
+  },
+  "audit": {
+   "claim": "transfer",
+   "does": "makes an audit and leaves the choice to the person"
+  }
+ },
+ "errors": {
+  "doesitgoon-as-g": {
+   "looks": "puts something else under \"it goes on by itself\"",
+   "suggests": "may think that everything paid for a time goes on",
+   "next": "does the text name an end, or a next payment?"
+  },
+  "doesitgoon-as-e": {
+   "looks": "puts something else under \"it ends by itself\"",
+   "suggests": "may have missed the words that it goes on",
+   "next": "is there a last day after which nothing is taken?"
+  },
+  "doesitgoon-as-o": {
+   "looks": "puts something else under \"it was paid once\"",
+   "suggests": "may have mixed up a purchase with a plan",
+   "next": "will anybody take money again?"
+  },
+  "price-of-a-month": {
+   "looks": "gives the price of a month",
+   "suggests": "it is the number on the page",
+   "next": "share it by the times it was used"
+  },
+  "times-not-shared": {
+   "looks": "multiplies in place of sharing",
+   "suggests": "may have lost the question",
+   "next": "more uses make one use cheaper"
+  },
+  "one-month-only": {
+   "looks": "counts one month",
+   "suggests": "may have stopped early",
+   "next": "it goes on until it is ended"
+  },
+  "one-off": {
+   "looks": "is off by one month",
+   "suggests": "may have slipped while counting",
+   "next": "count the paid months on your fingers"
+  },
+  "compares-a-full-year": {
+   "looks": "counts the monthly plan for the full year",
+   "suggests": "twelve is the usual number",
+   "next": "how long is it needed?"
+  },
+  "gives-one-plan": {
+   "looks": "gives the price of one plan",
+   "suggests": "may have stopped one step early",
+   "next": "now the other one, and compare"
+  },
+  "shared-by-twelve": {
+   "looks": "shares by twelve",
+   "suggests": "twelve is the usual number for months",
+   "next": "how often was it used?"
+  },
+  "turned-around": {
+   "looks": "shares the wrong way round",
+   "suggests": "both numbers are there",
+   "next": "dollars for one use: dollars go first"
+  },
+  "free-month-paid": {
+   "looks": "counts the free time as paid",
+   "suggests": "may have missed the word free",
+   "next": "take the free months off first"
+  },
+  "forgets-it-runs": {
+   "looks": "counts only the months it was used",
+   "suggests": "that would be fair, and it is not so",
+   "next": "who ended it, and when?"
+  },
+  "app-is-plan": {
+   "looks": "thinks that deleting or not using ends it",
+   "suggests": "it is gone from the screen",
+   "next": "who has told the company?"
+  },
+  "free-is-free": {
+   "looks": "takes a trial for a gift",
+   "suggests": "the word is printed large",
+   "next": "what happens on the day after?"
+  },
+  "judge-the-use": {
+   "looks": "decides for the person what is worth it",
+   "suggests": "a rule is quicker",
+   "next": "what does the person say it is worth?"
+  },
+  "spent-decides": {
+   "looks": "lets the money already paid decide",
+   "suggests": "it hurts to have paid for nothing",
+   "next": "which money can still be saved?"
+  },
+  "small-is-nothing": {
+   "looks": "takes a small amount for none",
+   "suggests": "2 dollars are easy to overlook",
+   "next": "how many times a year?"
+  },
+  "does-not-fit-the-scene": {
+   "looks": "picks something that sounds possible",
+   "suggests": "may have gone by what sounds right",
+   "next": "read the scene again: what follows from it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "does-it-go-on",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "doesitgoon",
+    "groups": {
+     "g": "it goes on by itself",
+     "e": "it ends by itself",
+     "o": "it was paid once"
+    },
+    "items": [
+     {
+      "t": "Music for 9 dollars a month, until canceled",
+      "g": "g",
+      "e": {
+       "e": "doesitgoon-as-e",
+       "o": "doesitgoon-as-o"
+      }
+     },
+     {
+      "t": "A trial that turns into a plan on day eight",
+      "g": "g",
+      "e": {
+       "e": "doesitgoon-as-e",
+       "o": "doesitgoon-as-o"
+      }
+     },
+     {
+      "t": "A gym that takes 25 dollars on each 1st",
+      "g": "g",
+      "e": {
+       "e": "doesitgoon-as-e",
+       "o": "doesitgoon-as-o"
+      }
+     },
+     {
+      "t": "A box of socks, sent and billed every month",
+      "g": "g",
+      "e": {
+       "e": "doesitgoon-as-e",
+       "o": "doesitgoon-as-o"
+      }
+     },
+     {
+      "t": "Extra storage for photos, billed each month",
+      "g": "g",
+      "e": {
+       "e": "doesitgoon-as-e",
+       "o": "doesitgoon-as-o"
+      }
+     },
+     {
+      "t": "A club whose yearly fee renews each May",
+      "g": "g",
+      "e": {
+       "e": "doesitgoon-as-e",
+       "o": "doesitgoon-as-o"
+      }
+     },
+     {
+      "t": "A game pass that renews every four weeks",
+      "g": "g",
+      "e": {
+       "e": "doesitgoon-as-e",
+       "o": "doesitgoon-as-o"
+      }
+     },
+     {
+      "t": "An antivirus plan with the box “renew” ticked",
+      "g": "g",
+      "e": {
+       "e": "doesitgoon-as-e",
+       "o": "doesitgoon-as-o"
+      }
+     },
+     {
+      "t": "A magazine, billed anew each fall unless one writes",
+      "g": "g",
+      "e": {
+       "e": "doesitgoon-as-e",
+       "o": "doesitgoon-as-o"
+      }
+     },
+     {
+      "t": "A monthly gift to a shelter, set up at the bank",
+      "g": "g",
+      "e": {
+       "e": "doesitgoon-as-e",
+       "o": "doesitgoon-as-o"
+      }
+     },
+     {
+      "t": "A bus pass for June",
+      "g": "e",
+      "e": {
+       "g": "doesitgoon-as-g",
+       "o": "doesitgoon-as-o"
+      }
+     },
+     {
+      "t": "A ticket for the pool, valid for the summer",
+      "g": "e",
+      "e": {
+       "g": "doesitgoon-as-g",
+       "o": "doesitgoon-as-o"
+      }
+     },
+     {
+      "t": "Ten piano lessons, paid in advance",
+      "g": "e",
+      "e": {
+       "g": "doesitgoon-as-g",
+       "o": "doesitgoon-as-o"
+      }
+     },
+     {
+      "t": "A course of six evenings",
+      "g": "e",
+      "e": {
+       "g": "doesitgoon-as-g",
+       "o": "doesitgoon-as-o"
+      }
+     },
+     {
+      "t": "A loan with 24 payments and a last day",
+      "g": "e",
+      "e": {
+       "g": "doesitgoon-as-g",
+       "o": "doesitgoon-as-o"
+      }
+     },
+     {
+      "t": "A gift card for three months, with no card number given",
+      "g": "e",
+      "e": {
+       "g": "doesitgoon-as-g",
+       "o": "doesitgoon-as-o"
+      }
+     },
+     {
+      "t": "A locker rented until the last day of school",
+      "g": "e",
+      "e": {
+       "g": "doesitgoon-as-g",
+       "o": "doesitgoon-as-o"
+      }
+     },
+     {
+      "t": "A camp in July",
+      "g": "e",
+      "e": {
+       "g": "doesitgoon-as-g",
+       "o": "doesitgoon-as-o"
+      }
+     },
+     {
+      "t": "A year of a magazine, given as a gift, with no renewal",
+      "g": "e",
+      "e": {
+       "g": "doesitgoon-as-g",
+       "o": "doesitgoon-as-o"
+      }
+     },
+     {
+      "t": "A fishing license for one season",
+      "g": "e",
+      "e": {
+       "g": "doesitgoon-as-g",
+       "o": "doesitgoon-as-o"
+      }
+     },
+     {
+      "t": "A used book",
+      "g": "o",
+      "e": {
+       "g": "doesitgoon-as-g",
+       "e": "doesitgoon-as-e"
+      }
+     },
+     {
+      "t": "A game bought on a disk",
+      "g": "o",
+      "e": {
+       "g": "doesitgoon-as-g",
+       "e": "doesitgoon-as-e"
+      }
+     },
+     {
+      "t": "A pair of skates",
+      "g": "o",
+      "e": {
+       "g": "doesitgoon-as-g",
+       "e": "doesitgoon-as-e"
+      }
+     },
+     {
+      "t": "A haircut",
+      "g": "o",
+      "e": {
+       "g": "doesitgoon-as-g",
+       "e": "doesitgoon-as-e"
+      }
+     },
+     {
+      "t": "A frying pan",
+      "g": "o",
+      "e": {
+       "g": "doesitgoon-as-g",
+       "e": "doesitgoon-as-e"
+      }
+     },
+     {
+      "t": "A poster from the museum shop",
+      "g": "o",
+      "e": {
+       "g": "doesitgoon-as-g",
+       "e": "doesitgoon-as-e"
+      }
+     },
+     {
+      "t": "A song bought and kept",
+      "g": "o",
+      "e": {
+       "g": "doesitgoon-as-g",
+       "e": "doesitgoon-as-e"
+      }
+     },
+     {
+      "t": "A sandwich at the station",
+      "g": "o",
+      "e": {
+       "g": "doesitgoon-as-g",
+       "e": "doesitgoon-as-e"
+      }
+     },
+     {
+      "t": "A tent from a yard sale",
+      "g": "o",
+      "e": {
+       "g": "doesitgoon-as-g",
+       "e": "doesitgoon-as-e"
+      }
+     },
+     {
+      "t": "A flute",
+      "g": "o",
+      "e": {
+       "g": "doesitgoon-as-g",
+       "e": "doesitgoon-as-e"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-it-really-cost",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatdoesitreal",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A plan costs $20 a month. Zoe used it 4 times this month.",
+      "a": "$5",
+      "no": {
+       "$20": "price-of-a-month",
+       "$80": "times-not-shared"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The first 3 months are free, then $16 a month. Kira stops using it after 3 paid months and cancels at the end of month 7.",
+      "a": "$64",
+      "no": {
+       "$16": "one-month-only",
+       "$80": "one-off"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Yearly plan: $96 at once. Monthly plan: $12 a month. Yara needs it for 3 months.",
+      "a": "$60",
+      "no": {
+       "$48": "compares-a-full-year",
+       "$36": "gives-one-plan"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Swimming club: $37.50 a month. 5 visits in May.",
+      "a": "$7.50",
+      "no": {
+       "$37.50": "price-of-a-month",
+       "$3.13": "shared-by-twelve"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Yara forgot a plan: 2 free months, after that $9 each month. It ran for 10 months in all; the last look was long ago.",
+      "a": "$72",
+      "no": {
+       "$9": "one-month-only",
+       "$63": "one-off"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Hana wants skating lessons online for 4 months: $5 a month, or $45 for a full year.",
+      "a": "$25",
+      "no": {
+       "$45": "gives-one-plan",
+       "$40": "one-month-only"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Kira pays $38.50 each month for films and saw 7.",
+      "a": "$5.50",
+      "no": {
+       "$0.18": "turned-around",
+       "$3.21": "shared-by-twelve"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A plan ran for 6 months, 3 of them free, the others $8 each.",
+      "a": "$24",
+      "no": {
+       "$48": "free-month-paid",
+       "$32": "one-off"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "For 2 months of use: month by month $7 each, or the year for $63.",
+      "a": "$49",
+      "no": {
+       "$21": "compares-a-full-year",
+       "$63": "gives-one-plan"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A plan costs $72 a month. Nia used it 9 times this month.",
+      "a": "$8",
+      "no": {
+       "$648": "times-not-shared",
+       "$6": "shared-by-twelve"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The first 2 months are free, then $11 a month. Jamal stops using it after 2 paid months and cancels at the end of month 7.",
+      "a": "$55",
+      "no": {
+       "$11": "one-month-only",
+       "$22": "forgets-it-runs"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Yearly plan: $50 at once. Monthly plan: $5 a month. Hana needs it for 10 months.",
+      "a": "$0",
+      "no": {
+       "$10": "compares-a-full-year",
+       "$45": "one-month-only"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Swimming club: $9 a month. 2 visits in May.",
+      "a": "$4.50",
+      "no": {
+       "$0.22": "turned-around",
+       "$0.75": "shared-by-twelve"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Diego forgot a plan: 2 free months, after that $6 each month. It ran for 11 months in all; the last look was long ago.",
+      "a": "$54",
+      "no": {
+       "$66": "free-month-paid",
+       "$60": "one-off"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Goran wants skating lessons online for 4 months: $15 a month, or $150 for a full year.",
+      "a": "$90",
+      "no": {
+       "$60": "gives-one-plan",
+       "$150": "gives-one-plan"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Mina pays $8 each month for films and saw 8.",
+      "a": "$1",
+      "no": {
+       "$8": "price-of-a-month",
+       "$64": "times-not-shared"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A plan ran for 12 months, 3 of them free, the others $16 each.",
+      "a": "$144",
+      "no": {
+       "$192": "free-month-paid",
+       "$16": "one-month-only"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "For 2 months of use: month by month $10 each, or the year for $90.",
+      "a": "$70",
+      "no": {
+       "$30": "compares-a-full-year",
+       "$20": "gives-one-plan"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A plan costs $40.50 a month. Mateo used it 9 times this month.",
+      "a": "$4.50",
+      "no": {
+       "$0.22": "turned-around",
+       "$3.38": "shared-by-twelve"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The first 2 months are free, then $11 a month. Yara stops using it after 7 paid months and cancels at the end of month 10.",
+      "a": "$88",
+      "no": {
+       "$110": "free-month-paid",
+       "$99": "one-off"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Yearly plan: $100 at once. Monthly plan: $10 a month. Ben needs it for 4 months.",
+      "a": "$60",
+      "no": {
+       "$20": "compares-a-full-year",
+       "$100": "gives-one-plan"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Swimming club: $48 a month. 6 visits in May.",
+      "a": "$8",
+      "no": {
+       "$48": "price-of-a-month",
+       "$288": "times-not-shared"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Sam forgot a plan: 2 free months, after that $5 each month. It ran for 10 months in all; the last look was long ago.",
+      "a": "$40",
+      "no": {
+       "$50": "free-month-paid",
+       "$5": "one-month-only"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Ivo wants skating lessons online for 3 months: $9 a month, or $90 for a full year.",
+      "a": "$63",
+      "no": {
+       "$18": "compares-a-full-year",
+       "$27": "gives-one-plan"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Kira pays $12 each month for films and saw 2.",
+      "a": "$6",
+      "no": {
+       "$12": "price-of-a-month",
+       "$1": "shared-by-twelve"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A plan ran for 9 months, 3 of them free, the others $6 each.",
+      "a": "$36",
+      "no": {
+       "$6": "one-month-only",
+       "$30": "one-off"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "For 8 months of use: month by month $13 each, or the year for $130.",
+      "a": "$26",
+      "no": {
+       "$130": "gives-one-plan",
+       "$117": "one-month-only"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A plan costs $20 a month. Tia used it 10 times this month.",
+      "a": "$2",
+      "no": {
+       "$20": "price-of-a-month",
+       "$200": "times-not-shared"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The first 3 months are free, then $11 a month. Mateo stops using it after 7 paid months and cancels at the end of month 11.",
+      "a": "$88",
+      "no": {
+       "$121": "free-month-paid",
+       "$77": "forgets-it-runs"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Yearly plan: $80 at once. Monthly plan: $10 a month. Mateo needs it for 3 months.",
+      "a": "$50",
+      "no": {
+       "$40": "compares-a-full-year",
+       "$30": "gives-one-plan"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Swimming club: $24 a month. 6 visits in May.",
+      "a": "$4",
+      "no": {
+       "$144": "times-not-shared",
+       "$2": "shared-by-twelve"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Tia forgot a plan: 2 free months, after that $18 each month. It ran for 9 months in all; the last look was long ago.",
+      "a": "$126",
+      "no": {
+       "$18": "one-month-only",
+       "$162": "free-month-paid"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Wen wants skating lessons online for 8 months: $13 a month, or $117 for a full year.",
+      "a": "$13",
+      "no": {
+       "$39": "compares-a-full-year",
+       "$117": "gives-one-plan"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Uma pays $22.50 each month for films and saw 3.",
+      "a": "$7.50",
+      "no": {
+       "$0.13": "turned-around",
+       "$1.88": "shared-by-twelve"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "A plan ran for 6 months, 3 of them free, the others $16 each.",
+      "a": "$48",
+      "no": {
+       "$96": "free-month-paid",
+       "$64": "one-off"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "For 3 months of use: month by month $4 each, or the year for $32.",
+      "a": "$20",
+      "no": {
+       "$12": "gives-one-plan",
+       "$28": "one-month-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-was-overlooked",
+   "can": "trap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatwasoverloo",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Ari deletes the app. The 6 dollars are taken again in May.",
+      "a": "The plan was not ended.",
+      "no": {
+       "The app is still on the phone.": "app-is-plan",
+       "May is a free month.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“Free for 7 days!” The small print: then 12 dollars a month.",
+      "a": "the last day to cancel",
+      "no": {
+       "the number of films": "free-is-free",
+       "the word free": "free-is-free"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Lena used her museum card twice this year: 40 dollars. “Best 40 dollars of my year.”",
+      "a": "She may keep it.",
+      "no": {
+       "Two visits are too few, by a rule.": "judge-the-use",
+       "She must go ten times now.": "spent-decides"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“I paid for eight months and never went. So I will keep it, or the money is lost.”",
+      "a": "The eight months are gone either way.",
+      "no": {
+       "Eight months are too short to tell.": "spent-decides",
+       "The money comes back if he goes now.": "spent-decides"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A page says: “Cancel one in five of your plans, whatever they are.”",
+      "a": "The number knows nothing of the person.",
+      "no": {
+       "One in five is always too few.": "does-not-fit-the-scene",
+       "Plans can never be canceled.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A letter: “Your plan ends! Send your card number to renew.” Noah never had this plan.",
+      "a": "throw it away and answer nothing",
+      "no": {
+       "send the number, to be safe": "free-is-free",
+       "call the number in the letter": "free-is-free"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Four plans at 3 dollars a month each. “That is nothing.”",
+      "a": "144 dollars",
+      "no": {
+       "12 dollars": "small-is-nothing",
+       "36 dollars": "small-is-nothing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Mia cancels on the website. The page says: “Are you sure?” She closes it.",
+      "a": "The last click is missing.",
+      "no": {
+       "It is ended, since she was there.": "app-is-plan",
+       "The company owes her money.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Two sisters each pay 10 for the same music plan. A plan for two costs 14.",
+      "a": "6 dollars",
+      "no": {
+       "4 dollars": "does-not-fit-the-scene",
+       "14 dollars": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A yearly plan costs 60, a monthly one 8. Tom needs it from June to August.",
+      "a": "60 with 24",
+      "no": {
+       "60 with 96": "does-not-fit-the-scene",
+       "60 with 8": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Eva ended a plan and wrote down the date and the number of the confirmation. In July money is taken again.",
+      "a": "They show that she ended it.",
+      "no": {
+       "They end the plan once more.": "does-not-fit-the-scene",
+       "They make July free.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The gym closes for repairs in March and still takes 30 dollars.",
+      "a": "ask for March to be paid back",
+      "no": {
+       "say nothing, it is a contract": "does-not-fit-the-scene",
+       "go twice as often in April": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“I do not look at it, or I would have to cancel something.”",
+      "a": "only a list",
+      "no": {
+       "a promise to cancel half": "judge-the-use",
+       "a reason to feel bad": "judge-the-use"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Zane, 13, wants to start a free trial with his mother's card.",
+      "a": "asking her",
+      "no": {
+       "starting it, since it is free": "free-is-free",
+       "typing in a birthday that makes him 18": "free-is-free"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A plan costs 5 dollars and shows ads. Without ads it costs 11.",
+      "a": "6 dollars for quiet",
+      "no": {
+       "11 dollars for quiet": "does-not-fit-the-scene",
+       "nothing": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The box “renew for me” is already ticked.",
+      "a": "It says yes for the person.",
+      "no": {
+       "It asks again next year.": "does-not-fit-the-scene",
+       "It does nothing.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Ana wants to end her plan. The site says how to join, and nothing about leaving.",
+      "a": "not to join at all",
+      "no": {
+       "to join and see later": "free-is-free",
+       "to join for a year": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A list has nine plans. One has “last used: 14 months ago.”",
+      "a": "that it is worth a question",
+      "no": {
+       "that it was a stupid purchase": "judge-the-use",
+       "that it has ended by itself": "app-is-plan"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“I can come back at any time, for the same price.” The offer says: “Old price only while you stay.”",
+      "a": "Coming back may cost more.",
+      "no": {
+       "Coming back is always free.": "does-not-fit-the-scene",
+       "Coming back is forbidden.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A grandmother pays for a phone line that she uses only in the hospital.",
+      "a": "That is for her to say.",
+      "no": {
+       "Yes, used once a year is waste.": "judge-the-use",
+       "Yes, all old phones are waste.": "judge-the-use"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Sam puts all his yearly plans into one list with their dates.",
+      "a": "decide before each date",
+      "no": {
+       "skip each payment": "does-not-fit-the-scene",
+       "pay all of them on one day for less": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A family ends a plan at 14 dollars and starts two at 8.",
+      "a": "It rose by 2.",
+      "no": {
+       "It fell by 6.": "does-not-fit-the-scene",
+       "It fell by 14.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“Cancel by phone only, Mondays from 9 to 10.”",
+      "a": "It makes leaving hard.",
+      "no": {
+       "It makes leaving impossible.": "does-not-fit-the-scene",
+       "It proves the plan is good.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Kofi checks one month of payments and finds five plans. His cousin finds a sixth after looking at a whole year.",
+      "a": "One is billed once a year.",
+      "no": {
+       "The cousin counts wrong.": "does-not-fit-the-scene",
+       "Plans grow in number by themselves.": "does-not-fit-the-scene"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "audit-for-somebody-invented",
+   "can": "audit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper and pencil",
+   "setup": "the plans of an invented person: {p}",
+   "ask": "make a table: plan, price a month, times used, price of one use, next date | fill in what you know and mark what you would have to ask | ask the person two questions for each plan, and none that blames | let the person say what matters most: {m} | decide with that in mind: keep, change, end | write the steps to end one plan: where, by when, which proof | write down when the next look will be",
+   "watch": [
+    {
+     "see": "you ended everything that is seldom used",
+     "means": "a rule decided, not the person",
+     "next": "read again what matters most to them"
+    },
+    {
+     "see": "a yearly plan is missing from your sum",
+     "means": "it is not on the page of this month",
+     "next": "share its price by 12"
+    },
+    {
+     "see": "you wrote “delete the app”",
+     "means": "the plan would go on",
+     "next": "write where the contract is ended"
+    },
+    {
+     "see": "your question has the word waste in it",
+     "means": "it closes the ears",
+     "next": "ask when it was last used, and what for"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home | nobody cancels or starts a real plan for this",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "films 12 (seen 2), gym 30 (went 0), photo storage 3, choir 96 a year (each week)",
+      "m": "singing, and getting well after an injury"
+     },
+     {
+      "p": "games 10 (each day), music 9 (each day), a second music plan 9 (never), news 6 (weekly)",
+      "m": "quiet evenings"
+     },
+     {
+      "p": "meal boxes 60 (4 meals), language course 14 (began last week), a trial that ends on Friday, then 20",
+      "m": "a trip to Portugal"
+     },
+     {
+      "p": "car club 72 a year (never needed), magazine 5 (unread), radio play club 4 (weekly)",
+      "m": "feeling safe on the road at night"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "asking for a lower price": "bill-negotiation-and-rate-reduction",
+  "what a change saves in a year": "expense-categorization-and-analysis",
+  "a fixed share to cancel, such as the bottom 20%": "left out: a made-up rule",
+  "how much people waste on average": "no sound source was opened"
+ },
+ "sources": [
+  "https://consumer.ftc.gov/articles/getting-and-out-free-trials-auto-renewals-and-negative-option-subscriptions",
+  "https://www.consumerfinance.gov/ask-cfpb/what-is-an-overdraft-en-1035/"
+ ],
+ "lines": {
+  "doesitgoon": "an invented person does nothing more; what happens to this payment?",
+  "doesitgoon.g": "it is taken again until somebody ends it",
+  "doesitgoon.e": "it was agreed for a set time, and then it stops",
+  "doesitgoon.o": "one payment, and the thing is there",
+  "whatdoesitreal.i1": "What did one use cost?",
+  "whatdoesitreal.i1.why": "20 shared by 4 is 5",
+  "whatdoesitreal.i2": "How much was paid in all?",
+  "whatdoesitreal.i2.why": "7 less 3 is 4; 4 times 16 is 64",
+  "whatdoesitreal.i3": "How far apart are the two in cost?",
+  "whatdoesitreal.i3.why": "3 times 12 is 36; 36 and 96 are 60 apart",
+  "whatdoesitreal.i4": "What was the price of a visit?",
+  "whatdoesitreal.i4.why": "37.50 shared by 5 is 7.50",
+  "whatdoesitreal.i5": "What did it cost?",
+  "whatdoesitreal.i5.why": "10 less 2 is 8; 8 times 9 is 72",
+  "whatdoesitreal.i6": "By how many dollars do the two differ?",
+  "whatdoesitreal.i6.why": "4 times 5 is 20; 20 and 45 are 25 apart",
+  "whatdoesitreal.i7": "How much was that for one film?",
+  "whatdoesitreal.i7.why": "38.50 shared by 7 is 5.50",
+  "whatdoesitreal.i8": "How much money went out?",
+  "whatdoesitreal.i8.why": "6 less 3 is 3; 3 times 8 is 24",
+  "whatdoesitreal.i9": "What is the difference?",
+  "whatdoesitreal.i9.why": "2 times 7 is 14; 14 and 63 are 49 apart",
+  "whatdoesitreal.i10": "What did one use cost?",
+  "whatdoesitreal.i10.why": "72 shared by 9 is 8",
+  "whatdoesitreal.i11": "How much was paid in all?",
+  "whatdoesitreal.i11.why": "7 less 2 is 5; 5 times 11 is 55",
+  "whatdoesitreal.i12": "How far apart are the two in cost?",
+  "whatdoesitreal.i12.why": "10 times 5 is 50; 50 and 50 are 0 apart",
+  "whatdoesitreal.i13": "What was the price of a visit?",
+  "whatdoesitreal.i13.why": "9 shared by 2 is 4.50",
+  "whatdoesitreal.i14": "What did it cost?",
+  "whatdoesitreal.i14.why": "11 less 2 is 9; 9 times 6 is 54",
+  "whatdoesitreal.i15": "By how many dollars do the two differ?",
+  "whatdoesitreal.i15.why": "4 times 15 is 60; 60 and 150 are 90 apart",
+  "whatdoesitreal.i16": "How much was that for one film?",
+  "whatdoesitreal.i16.why": "8 shared by 8 is 1",
+  "whatdoesitreal.i17": "How much money went out?",
+  "whatdoesitreal.i17.why": "12 less 3 is 9; 9 times 16 is 144",
+  "whatdoesitreal.i18": "What is the difference?",
+  "whatdoesitreal.i18.why": "2 times 10 is 20; 20 and 90 are 70 apart",
+  "whatdoesitreal.i19": "What did one use cost?",
+  "whatdoesitreal.i19.why": "40.50 shared by 9 is 4.50",
+  "whatdoesitreal.i20": "How much was paid in all?",
+  "whatdoesitreal.i20.why": "10 less 2 is 8; 8 times 11 is 88",
+  "whatdoesitreal.i21": "How far apart are the two in cost?",
+  "whatdoesitreal.i21.why": "4 times 10 is 40; 40 and 100 are 60 apart",
+  "whatdoesitreal.i22": "What was the price of a visit?",
+  "whatdoesitreal.i22.why": "48 shared by 6 is 8",
+  "whatdoesitreal.i23": "What did it cost?",
+  "whatdoesitreal.i23.why": "10 less 2 is 8; 8 times 5 is 40",
+  "whatdoesitreal.i24": "By how many dollars do the two differ?",
+  "whatdoesitreal.i24.why": "3 times 9 is 27; 27 and 90 are 63 apart",
+  "whatdoesitreal.i25": "How much was that for one film?",
+  "whatdoesitreal.i25.why": "12 shared by 2 is 6",
+  "whatdoesitreal.i26": "How much money went out?",
+  "whatdoesitreal.i26.why": "9 less 3 is 6; 6 times 6 is 36",
+  "whatdoesitreal.i27": "What is the difference?",
+  "whatdoesitreal.i27.why": "8 times 13 is 104; 104 and 130 are 26 apart",
+  "whatdoesitreal.i28": "What did one use cost?",
+  "whatdoesitreal.i28.why": "20 shared by 10 is 2",
+  "whatdoesitreal.i29": "How much was paid in all?",
+  "whatdoesitreal.i29.why": "11 less 3 is 8; 8 times 11 is 88",
+  "whatdoesitreal.i30": "How far apart are the two in cost?",
+  "whatdoesitreal.i30.why": "3 times 10 is 30; 30 and 80 are 50 apart",
+  "whatdoesitreal.i31": "What was the price of a visit?",
+  "whatdoesitreal.i31.why": "24 shared by 6 is 4",
+  "whatdoesitreal.i32": "What did it cost?",
+  "whatdoesitreal.i32.why": "9 less 2 is 7; 7 times 18 is 126",
+  "whatdoesitreal.i33": "By how many dollars do the two differ?",
+  "whatdoesitreal.i33.why": "8 times 13 is 104; 104 and 117 are 13 apart",
+  "whatdoesitreal.i34": "How much was that for one film?",
+  "whatdoesitreal.i34.why": "22.50 shared by 3 is 7.50",
+  "whatdoesitreal.i35": "How much money went out?",
+  "whatdoesitreal.i35.why": "6 less 3 is 3; 3 times 16 is 48",
+  "whatdoesitreal.i36": "What is the difference?",
+  "whatdoesitreal.i36.why": "3 times 4 is 12; 12 and 32 are 20 apart",
+  "whatwasoverloo.i1": "Why?",
+  "whatwasoverloo.i1.why": "the app and the contract are two things",
+  "whatwasoverloo.i2": "What should be written down first?",
+  "whatwasoverloo.i2.why": "without the day the trial becomes a plan",
+  "whatwasoverloo.i3": "What is fair?",
+  "whatwasoverloo.i3.why": "the price of a visit is a fact; its worth is hers to say",
+  "whatwasoverloo.i4": "What is the slip?",
+  "whatwasoverloo.i4.why": "only the coming months can still be saved",
+  "whatwasoverloo.i5": "What is weak about this?",
+  "whatwasoverloo.i5.why": "one person has two plans they love, another nine they forgot",
+  "whatwasoverloo.i6": "What is a careful step?",
+  "whatwasoverloo.i6.why": "the FTC says: do not use the contact in such a notice; show it to a grown-up",
+  "whatwasoverloo.i7": "What is it in a year?",
+  "whatwasoverloo.i7.why": "4 times 3 is 12; 12 times 12 is 144",
+  "whatwasoverloo.i8": "What may have happened?",
+  "whatwasoverloo.i8.why": "without a confirmation it may go on",
+  "whatwasoverloo.i9": "What would they save together each month?",
+  "whatwasoverloo.i9.why": "10 plus 10 is 20; 20 less 14 is 6",
+  "whatwasoverloo.i10": "What does he compare?",
+  "whatwasoverloo.i10.why": "8 times 3 is 24",
+  "whatwasoverloo.i11": "What are her notes good for?",
+  "whatwasoverloo.i11.why": "with proof the company or the card issuer can put it right",
+  "whatwasoverloo.i12": "What is a fair first step?",
+  "whatwasoverloo.i12.why": "it was paid for something that was not given",
+  "whatwasoverloo.i13": "What does an audit ask for first?",
+  "whatwasoverloo.i13.why": "whoever has the list can still keep everything",
+  "whatwasoverloo.i14": "What comes first?",
+  "whatwasoverloo.i14.why": "the card is hers, and trials can turn into plans",
+  "whatwasoverloo.i15": "What does the person pay for without ads?",
+  "whatwasoverloo.i15.why": "11 less 5 is 6; whether it is worth it is theirs to say",
+  "whatwasoverloo.i16": "What does it do if nobody looks?",
+  "whatwasoverloo.i16.why": "a tick set by the company is easy to miss; the FTC says: look for it",
+  "whatwasoverloo.i17": "What does the FTC advise in such a case?",
+  "whatwasoverloo.i17.why": "if it is not clear how to end it, walk away",
+  "whatwasoverloo.i18": "What does this line tell?",
+  "whatwasoverloo.i18.why": "the owner may have forgotten it, or keep it for a reason",
+  "whatwasoverloo.i19": "What is true for this plan?",
+  "whatwasoverloo.i19.why": "that is why one reads this line before ending it",
+  "whatwasoverloo.i20": "Is it wasted?",
+  "whatwasoverloo.i20.why": "some things are paid for in case they are needed",
+  "whatwasoverloo.i21": "What can he now do?",
+  "whatwasoverloo.i21.why": "the best moment is before the renewal",
+  "whatwasoverloo.i22": "What did the month do?",
+  "whatwasoverloo.i22.why": "8 plus 8 is 16; 16 less 14 is 2",
+  "whatwasoverloo.i23": "What does this do?",
+  "whatwasoverloo.i23.why": "some companies make the way out long; a note on the calendar helps",
+  "whatwasoverloo.i24": "Why?",
+  "whatwasoverloo.i24.why": "one month does not show what comes once a year"
+ }
+}

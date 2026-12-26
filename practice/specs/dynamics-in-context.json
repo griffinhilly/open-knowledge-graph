@@ -1,0 +1,1207 @@
+{
+ "topic": "dynamics-in-context",
+ "learner": "self",
+ "understand": {
+  "terms": "school terms: dynamics, relative, balance, decibel, range (from softest to loudest)",
+  "relative": "f and p are places on a scale from soft to loud; how loud that is depends on who plays, where, what came before and in which style",
+  "who": "a tuba playing mp may be louder than a guitar playing f",
+  "balance": "one mark for everybody does not mean equal strength: the tune usually needs a little more than what supports it",
+  "before": "the ear compares with what it has just heard: p after ff seems softer than p after pp",
+  "number": "rules of thumb: twice as many equal players add about 3 decibels, ten times as many add 10, and 10 decibels more sound about twice as loud; in the open, double the distance takes off about 6",
+  "room": "a room with hard walls gives sound back; a full hall or a carpet takes some away",
+  "care": "ears have no notion of style: sound at 85 decibels and more can harm them if it lasts; the louder, the shorter the safe time"
+ },
+ "can": {
+  "hear": {
+   "claim": "recognize",
+   "does": "hears which of two notes is a little louder"
+  },
+  "calc": {
+   "claim": "produce",
+   "does": "works with the rules of thumb for decibels"
+  },
+  "cause": {
+   "claim": "explain",
+   "does": "says which part of the context makes the difference"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds the first step to better balance"
+  },
+  "scale": {
+   "claim": "transfer",
+   "does": "sets a scale of own and tests it in two places"
+  }
+ },
+ "errors": {
+  "high-means-loud": {
+   "looks": "picks the higher sound as the louder one",
+   "suggests": "may mix up high and loud",
+   "next": "ask only: how strong is it?"
+  },
+  "mixed-up": {
+   "looks": "taps the other sound",
+   "suggests": "may have mixed up the words, or not heard the difference",
+   "next": "use the games without sound; or check that the volume is not too low"
+  },
+  "picks-louder-always": {
+   "looks": "always taps the louder sound",
+   "suggests": "may listen for one word only",
+   "next": "read the question again before you tap"
+  },
+  "picks-quieter-always": {
+   "looks": "always taps the quieter sound",
+   "suggests": "may listen for one word only",
+   "next": "read the question again before you tap"
+  },
+  "adds-the-decibels": {
+   "looks": "adds or doubles the decibels themselves",
+   "suggests": "decibels work by multiplying the sound, not by adding",
+   "next": "two equal voices: only 3 more"
+  },
+  "uses-the-other-rule": {
+   "looks": "takes the rule for distance or for tenfold",
+   "suggests": "there are three rules",
+   "next": "what changes: how many, or how far?"
+  },
+  "goes-the-wrong-way": {
+   "looks": "makes it louder where it gets softer",
+   "suggests": "may have read too fast",
+   "next": "farther is softer, more is louder"
+  },
+  "names-another-cause": {
+   "looks": "names another part of the context",
+   "suggests": "several play a part in real life",
+   "next": "what is different here, and what is the same?"
+  },
+  "makes-everything-louder": {
+   "looks": "adds sound where something is in the way",
+   "suggests": "the loudest seems to win",
+   "next": "first take away what covers"
+  },
+  "changes-another-thing": {
+   "looks": "changes speed, notes or joining",
+   "suggests": "it may help the mood, not the balance",
+   "next": "ask who is too strong here"
+  }
+ },
+ "tasks": [
+  {
+   "id": "a-little-louder",
+   "can": "hear",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "louder",
+   "items": 8,
+   "params": {
+    "gapDb": 8,
+    "durs": [
+     0.6,
+     0.9
+    ],
+    "freqPairs": [
+     [
+      700,
+      784
+     ],
+     [
+      880,
+      988
+     ],
+     [
+      784,
+      880
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rules-for-loudness",
+   "can": "calc",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "db",
+    "items": [
+     {
+      "id": "i1",
+      "a": "63",
+      "no": {
+       "120": "adds-the-decibels",
+       "66": "uses-the-other-rule"
+      },
+      "show": "One violin gives 60 decibels at your seat. Now 2 equal ones play the same."
+     },
+     {
+      "id": "i2",
+      "a": "61",
+      "no": {
+       "220": "adds-the-decibels",
+       "59": "adds-the-decibels"
+      },
+      "show": "Singer at your seat: 55 decibels for one, by a meter. 4 of them start together."
+     },
+     {
+      "id": "i3",
+      "a": "60",
+      "no": {
+       "56": "uses-the-other-rule",
+       "47": "goes-the-wrong-way"
+      },
+      "show": "A meter shows 50 decibels for a single flute. The group grows to 10."
+     },
+     {
+      "id": "i4",
+      "a": "65",
+      "no": {
+       "124": "adds-the-decibels",
+       "59": "goes-the-wrong-way"
+      },
+      "show": "One clarinet gives 62 decibels at your seat. Now 2 equal ones play the same."
+     },
+     {
+      "id": "i5",
+      "a": "67",
+      "no": {
+       "464": "adds-the-decibels",
+       "66": "adds-the-decibels"
+      },
+      "show": "Guitar at your seat: 58 decibels for one, by a meter. 8 of them start together."
+     },
+     {
+      "id": "i6",
+      "a": "58",
+      "no": {
+       "54": "uses-the-other-rule",
+       "45": "goes-the-wrong-way"
+      },
+      "show": "A meter shows 48 decibels for a single drum. The group grows to 10."
+     },
+     {
+      "id": "i7",
+      "a": "70",
+      "no": {
+       "256": "adds-the-decibels",
+       "74": "uses-the-other-rule"
+      },
+      "show": "One trumpet gives 64 decibels at your seat. Now 4 equal ones play the same."
+     },
+     {
+      "id": "i8",
+      "a": "55",
+      "no": {
+       "104": "adds-the-decibels",
+       "49": "goes-the-wrong-way"
+      },
+      "show": "Cello at your seat: 52 decibels for one, by a meter. 2 of them start together."
+     },
+     {
+      "id": "i9",
+      "a": "66",
+      "no": {
+       "62": "uses-the-other-rule",
+       "53": "goes-the-wrong-way"
+      },
+      "show": "A meter shows 56 decibels for a single violin. The group grows to 10."
+     },
+     {
+      "id": "i10",
+      "a": "63",
+      "no": {
+       "432": "adds-the-decibels",
+       "64": "uses-the-other-rule"
+      },
+      "show": "One singer gives 54 decibels at your seat. Now 8 equal ones play the same."
+     },
+     {
+      "id": "i11",
+      "a": "51",
+      "no": {
+       "180": "adds-the-decibels",
+       "49": "adds-the-decibels"
+      },
+      "show": "Flute at your seat: 45 decibels for one, by a meter. 4 of them start together."
+     },
+     {
+      "id": "i12",
+      "a": "60",
+      "no": {
+       "54": "goes-the-wrong-way",
+       "59": "uses-the-other-rule"
+      },
+      "show": "A meter shows 57 decibels for a single clarinet. The group grows to 2."
+     },
+     {
+      "id": "i13",
+      "a": "64",
+      "no": {
+       "76": "goes-the-wrong-way",
+       "67": "uses-the-other-rule"
+      },
+      "show": "In an open field a drum gives 70 decibels at 5 meters. You walk back to 10 meters."
+     },
+     {
+      "id": "i14",
+      "a": "54",
+      "no": {
+       "78": "goes-the-wrong-way",
+       "16": "adds-the-decibels"
+      },
+      "show": "No walls around: a singer, 4 meters away, 66 decibels. The camera moves off to 16 meters."
+     },
+     {
+      "id": "i15",
+      "a": "58",
+      "no": {
+       "32": "adds-the-decibels",
+       "54": "uses-the-other-rule"
+      },
+      "show": "A lake, no echo: a horn gives 64 decibels at 10 meters. A boat lies at 20 meters."
+     },
+     {
+      "id": "i16",
+      "a": "66",
+      "no": {
+       "78": "goes-the-wrong-way",
+       "69": "uses-the-other-rule"
+      },
+      "show": "In an open field a drum gives 72 decibels at 3 meters. You walk back to 6 meters."
+     },
+     {
+      "id": "i17",
+      "a": "56",
+      "no": {
+       "80": "goes-the-wrong-way",
+       "17": "adds-the-decibels"
+      },
+      "show": "No walls around: a singer, 5 meters away, 68 decibels. The camera moves off to 20 meters."
+     },
+     {
+      "id": "i18",
+      "a": "54",
+      "no": {
+       "30": "adds-the-decibels",
+       "50": "uses-the-other-rule"
+      },
+      "show": "A lake, no echo: a horn gives 60 decibels at 8 meters. A boat lies at 16 meters."
+     },
+     {
+      "id": "i19",
+      "a": "56",
+      "no": {
+       "92": "goes-the-wrong-way",
+       "65": "uses-the-other-rule"
+      },
+      "show": "In an open field a drum gives 74 decibels at 2 meters. You walk back to 16 meters."
+     },
+     {
+      "id": "i20",
+      "a": "about twice as loud",
+      "no": {
+       "a little louder": "adds-the-decibels",
+       "ten times as loud": "uses-the-other-rule"
+      },
+      "show": "A band goes from 60 to 70 decibels."
+     },
+     {
+      "id": "i21",
+      "a": "about twice as loud",
+      "no": {
+       "ten times as loud": "adds-the-decibels",
+       "equally loud": "uses-the-other-rule"
+      },
+      "show": "One violin against ten violins, all playing equally hard."
+     },
+     {
+      "id": "i22",
+      "a": "a small step",
+      "no": {
+       "a doubling of loudness": "adds-the-decibels",
+       "no change at all": "uses-the-other-rule"
+      },
+      "show": "A single flute and two flutes, the same note."
+     },
+     {
+      "id": "i23",
+      "a": "53",
+      "no": {
+       "100": "adds-the-decibels",
+       "60": "uses-the-other-rule"
+      },
+      "show": "Two radios, 50 decibels each at your chair, run side by side."
+     },
+     {
+      "id": "i24",
+      "a": "go to ten meters",
+      "no": {
+       "go to six meters": "adds-the-decibels",
+       "turn your back to it": "uses-the-other-rule"
+      },
+      "show": "Five meters from a speaker outdoors it is too loud for you."
+     },
+     {
+      "id": "i25",
+      "a": "about 3 decibels",
+      "no": {
+       "to half the decibels": "adds-the-decibels",
+       "about 10 decibels": "uses-the-other-rule"
+      },
+      "show": "A choir of 40 sends 20 home."
+     },
+     {
+      "id": "i26",
+      "a": "near the limit of hearing",
+      "no": {
+       "there is no sound at all": "adds-the-decibels",
+       "the meter is broken": "uses-the-other-rule"
+      },
+      "show": "A sound meter reads 0 decibels."
+     },
+     {
+      "id": "i27",
+      "a": "a tenth of the time",
+      "no": {
+       "half of the time": "adds-the-decibels",
+       "almost the same time": "uses-the-other-rule"
+      },
+      "show": "WHO table: 80 decibels, 40 hours a week; 90 decibels, 4 hours a week."
+     },
+     {
+      "id": "i28",
+      "a": "six times the limit",
+      "no": {
+       "just within the limit": "adds-the-decibels",
+       "twice the limit": "uses-the-other-rule"
+      },
+      "show": "WHO table: 100 decibels, 20 minutes a week. A film night with friends has 100 decibels and lasts 2 hours."
+     },
+     {
+      "id": "i29",
+      "a": "they are relative",
+      "no": {
+       "one of them reads badly": "adds-the-decibels",
+       "ff is a wrong mark": "uses-the-other-rule"
+      },
+      "show": "At 95 decibels one singer’s f is as strong as another’s ff."
+     },
+     {
+      "id": "i30",
+      "a": "not for certain",
+      "no": {
+       "yes, 60% is 60%": "adds-the-decibels",
+       "no, the newer one is louder": "uses-the-other-rule"
+      },
+      "show": "A phone shows 60% volume in two different headphones."
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-makes-the-difference",
+   "can": "cause",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "cause",
+    "groups": {
+     "w": "who plays: instruments, voices, how many",
+     "b": "what came just before, or sounds at the same time",
+     "r": "the room or the distance",
+     "s": "the style or the time the music comes from"
+    },
+    "items": [
+     {
+      "t": "f on a guitar can be softer than mp on a tuba.",
+      "g": "w",
+      "e": {
+       "b": "names-another-cause",
+       "r": "names-another-cause",
+       "s": "names-another-cause"
+      }
+     },
+     {
+      "t": "A string quartet at ff, an orchestra at ff.",
+      "g": "w",
+      "e": {
+       "b": "names-another-cause",
+       "r": "names-another-cause",
+       "s": "names-another-cause"
+      }
+     },
+     {
+      "t": "The clarinet can sink to almost nothing; the oboe’s lowest notes come out strong.",
+      "g": "w",
+      "e": {
+       "b": "names-another-cause",
+       "r": "names-another-cause",
+       "s": "names-another-cause"
+      }
+     },
+     {
+      "t": "On Monday a choir of twelve sings the mf, on Tuesday a choir of ninety.",
+      "g": "w",
+      "e": {
+       "b": "names-another-cause",
+       "r": "names-another-cause",
+       "s": "names-another-cause"
+      }
+     },
+     {
+      "t": "A child’s voice and an opera singer’s voice, both marked ff.",
+      "g": "w",
+      "e": {
+       "b": "names-another-cause",
+       "r": "names-another-cause",
+       "s": "names-another-cause"
+      }
+     },
+     {
+      "t": "Harpsichord: a harder touch hardly changes the loudness; on a piano it does.",
+      "g": "w",
+      "e": {
+       "b": "names-another-cause",
+       "r": "names-another-cause",
+       "s": "names-another-cause"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A clavichord’s loudest note is softer than a trumpet’s softest.",
+      "g": "w",
+      "e": {
+       "b": "names-another-cause",
+       "r": "names-another-cause",
+       "s": "names-another-cause"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Low notes of a flute stay soft; its high ones carry easily, at the same mark.",
+      "g": "w",
+      "e": {
+       "b": "names-another-cause",
+       "r": "names-another-cause",
+       "s": "names-another-cause"
+      }
+     },
+     {
+      "t": "p after a page of ff seems like a whisper.",
+      "g": "b",
+      "e": {
+       "w": "names-another-cause",
+       "r": "names-another-cause",
+       "s": "names-another-cause"
+      }
+     },
+     {
+      "t": "The same p, right after pp, seems to come forward.",
+      "g": "b",
+      "e": {
+       "w": "names-another-cause",
+       "r": "names-another-cause",
+       "s": "names-another-cause"
+      }
+     },
+     {
+      "t": "One loud chord in a quiet piece makes you jump; in a loud one you would hardly notice it.",
+      "g": "b",
+      "e": {
+       "w": "names-another-cause",
+       "r": "names-another-cause",
+       "s": "names-another-cause"
+      }
+     },
+     {
+      "t": "The flute’s mf is lost as soon as three trombones enter.",
+      "g": "b",
+      "e": {
+       "w": "names-another-cause",
+       "r": "names-another-cause",
+       "s": "names-another-cause"
+      }
+     },
+     {
+      "t": "After a long silence the first soft note seems clear and near.",
+      "g": "b",
+      "e": {
+       "w": "names-another-cause",
+       "r": "names-another-cause",
+       "s": "names-another-cause"
+      }
+     },
+     {
+      "t": "With f from the first bar to the last, the ear soon takes it for normal.",
+      "g": "b",
+      "e": {
+       "w": "names-another-cause",
+       "r": "names-another-cause",
+       "s": "names-another-cause"
+      }
+     },
+     {
+      "t": "The accompaniment drops to p, and the singer’s unchanged mf stands out.",
+      "g": "b",
+      "e": {
+       "w": "names-another-cause",
+       "r": "names-another-cause",
+       "s": "names-another-cause"
+      }
+     },
+     {
+      "t": "An accent among even notes catches the ear; ten accents in a row do not.",
+      "g": "b",
+      "e": {
+       "w": "names-another-cause",
+       "r": "names-another-cause",
+       "s": "names-another-cause"
+      }
+     },
+     {
+      "t": "In the tiled swimming hall a mp fills everything.",
+      "g": "r",
+      "e": {
+       "w": "names-another-cause",
+       "b": "names-another-cause",
+       "s": "names-another-cause"
+      }
+     },
+     {
+      "t": "On the open field nobody hears the solo from the back.",
+      "g": "r",
+      "e": {
+       "w": "names-another-cause",
+       "b": "names-another-cause",
+       "s": "names-another-cause"
+      }
+     },
+     {
+      "t": "The dress rehearsal was in an empty hall; with 600 people in it the f is duller.",
+      "g": "r",
+      "e": {
+       "w": "names-another-cause",
+       "b": "names-another-cause",
+       "s": "names-another-cause"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "From the last row the pp is only seen, not heard.",
+      "g": "r",
+      "e": {
+       "w": "names-another-cause",
+       "b": "names-another-cause",
+       "s": "names-another-cause"
+      }
+     },
+     {
+      "t": "In the cave each soft note rings on and joins the next.",
+      "g": "r",
+      "e": {
+       "w": "names-another-cause",
+       "b": "names-another-cause",
+       "s": "names-another-cause"
+      }
+     },
+     {
+      "t": "A carpet and thick curtains swallow the end of the phrase.",
+      "g": "r",
+      "e": {
+       "w": "names-another-cause",
+       "b": "names-another-cause",
+       "s": "names-another-cause"
+      }
+     },
+     {
+      "t": "Beside the piano its p is stronger than its own f from the last row.",
+      "g": "r",
+      "e": {
+       "w": "names-another-cause",
+       "b": "names-another-cause",
+       "s": "names-another-cause"
+      }
+     },
+     {
+      "t": "The band moves from the garage to the park and wonders where its sound has gone.",
+      "g": "r",
+      "e": {
+       "w": "names-another-cause",
+       "b": "names-another-cause",
+       "s": "names-another-cause"
+      }
+     },
+     {
+      "t": "In quiet dinner jazz f means “solid”; in a street march it means “to the last house”.",
+      "g": "s",
+      "e": {
+       "w": "names-another-cause",
+       "b": "names-another-cause",
+       "r": "names-another-cause"
+      }
+     },
+     {
+      "t": "Many scores from Bach’s time carry few marks; the kind of piece tells players what to do.",
+      "g": "s",
+      "e": {
+       "w": "names-another-cause",
+       "b": "names-another-cause",
+       "r": "names-another-cause"
+      }
+     },
+     {
+      "t": "Court music on Java knows a loud style and a soft style.",
+      "g": "s",
+      "e": {
+       "w": "names-another-cause",
+       "b": "names-another-cause",
+       "r": "names-another-cause"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "For a lullaby, singers in many places take even an f gently.",
+      "g": "s",
+      "e": {
+       "w": "names-another-cause",
+       "b": "names-another-cause",
+       "r": "names-another-cause"
+      }
+     },
+     {
+      "t": "A composer of 1890 writes ppppp where one of 1790 would have written pp.",
+      "g": "s",
+      "e": {
+       "w": "names-another-cause",
+       "b": "names-another-cause",
+       "r": "names-another-cause"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "In much punk a real p is rare; in many ballads it lasts for whole verses.",
+      "g": "s",
+      "e": {
+       "w": "names-another-cause",
+       "b": "names-another-cause",
+       "r": "names-another-cause"
+      }
+     },
+     {
+      "t": "One conductor takes Mozart’s f as “firm”, a fan of Wagner as “huge”.",
+      "g": "s",
+      "e": {
+       "w": "names-another-cause",
+       "b": "names-another-cause",
+       "r": "names-another-cause"
+      }
+     },
+     {
+      "t": "Pop songs often stay near one level; film scores go from pp to fff.",
+      "g": "s",
+      "e": {
+       "w": "names-another-cause",
+       "b": "names-another-cause",
+       "r": "names-another-cause"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "mend-the-balance",
+   "can": "mend",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mend",
+    "items": [
+     {
+      "id": "i1",
+      "a": "trumpets softer",
+      "no": {
+       "the violas play a sad tune": "changes-another-thing",
+       "the drums play more": "makes-everything-louder"
+      },
+      "show": "The violas have the tune, the trumpets hold chords. Everybody has f. You cannot hear the violas."
+     },
+     {
+      "id": "i2",
+      "a": "turn the guitar down",
+      "no": {
+       "make the singer shout": "makes-everything-louder",
+       "sing the words twice": "changes-another-thing"
+      },
+      "show": "A singer without a microphone, an electric guitar with a big amplifier. The words are lost."
+     },
+     {
+      "id": "i3",
+      "a": "a lighter left hand",
+      "no": {
+       "a faster left hand": "changes-another-thing",
+       "more pedal": "makes-everything-louder"
+      },
+      "show": "The pianist’s left hand drowns the right hand, and both are marked mf."
+     },
+     {
+      "id": "i4",
+      "a": "begin it more softly",
+      "no": {
+       "add a second f": "makes-everything-louder",
+       "stop at bar 10": "changes-another-thing"
+      },
+      "show": "The crescendo should reach f in bar 16. In bar 10 you are already there."
+     },
+     {
+      "id": "i5",
+      "a": "a little more than pp",
+      "no": {
+       "the next page at once": "changes-another-thing",
+       "a full f": "makes-everything-louder"
+      },
+      "show": "The score says pp, and the wind players’ notes break off."
+     },
+     {
+      "id": "i6",
+      "a": "a wider gap",
+      "no": {
+       "play the soft one twice": "changes-another-thing",
+       "play both louder": "makes-everything-louder"
+      },
+      "show": "A soft passage after a loud one makes no effect. Both came out as mf."
+     },
+     {
+      "id": "i7",
+      "a": "the forty sing p",
+      "no": {
+       "the ten sing higher": "changes-another-thing",
+       "the forty sing f": "makes-everything-louder"
+      },
+      "show": "Ten singers have the tune, forty sing the harmony, all at mf."
+     },
+     {
+      "id": "i8",
+      "a": "play less strongly",
+      "no": {
+       "play all of it legato": "changes-another-thing",
+       "play still more strongly": "makes-everything-louder"
+      },
+      "show": "In a church the fast f passage turns into mud."
+     },
+     {
+      "id": "i9",
+      "a": "go nearer",
+      "no": {
+       "play it an octave lower": "changes-another-thing",
+       "play each note once more": "changes-another-thing"
+      },
+      "show": "In the garden the same passage sounds thin."
+     },
+     {
+      "id": "i10",
+      "a": "take brushes",
+      "no": {
+       "take a second drum": "makes-everything-louder",
+       "play faster": "changes-another-thing"
+      },
+      "show": "The drummer’s softest beat with sticks still covers the flute."
+     },
+     {
+      "id": "i11",
+      "a": "move the phone away",
+      "no": {
+       "play all in one breath": "changes-another-thing",
+       "hold it closer": "makes-everything-louder"
+      },
+      "show": "A phone recording of the band crackles at each ff."
+     },
+     {
+      "id": "i12",
+      "a": "all go back down",
+      "no": {
+       "the bass turns up once more": "makes-everything-louder",
+       "they play another song": "changes-another-thing"
+      },
+      "show": "Everyone in the band turns up a little, again and again. By the end nobody can hear their own part."
+     },
+     {
+      "id": "i13",
+      "a": "play it softly",
+      "no": {
+       "play it backwards": "changes-another-thing",
+       "let more people play it": "makes-everything-louder"
+      },
+      "show": "The echo phrase should sound far away. It is played as loudly as the call."
+     },
+     {
+      "id": "i14",
+      "a": "softer strings",
+      "no": {
+       "the solo is left out": "changes-another-thing",
+       "the strings add players": "makes-everything-louder"
+      },
+      "show": "The oboe has a solo in p. The strings accompany in p and hide it."
+     },
+     {
+      "id": "i15",
+      "a": "clear consonants",
+      "no": {
+       "a new text": "changes-another-thing",
+       "a piano that doubles the tune in f": "makes-everything-louder"
+      },
+      "show": "The choir sings p, and the words cannot be understood."
+     },
+     {
+      "id": "i16",
+      "a": "lower the music",
+      "no": {
+       "cut every second word": "changes-another-thing",
+       "raise music and talk alike": "makes-everything-louder"
+      },
+      "show": "A film scene: the talk is lost under the music."
+     },
+     {
+      "id": "i17",
+      "a": "the upper one gives a little less",
+      "no": {
+       "the lower one stops": "changes-another-thing",
+       "a third one joins on top": "makes-everything-louder"
+      },
+      "show": "Two flutes play in thirds. The upper one is much stronger."
+     },
+     {
+      "id": "i18",
+      "a": "it is one f of many",
+      "no": {
+       "that f means fast": "changes-another-thing",
+       "that a tuba cannot play softly": "makes-everything-louder"
+      },
+      "show": "“This part is f, so I give all I have,” says the tuba player. The clarinets beside her have f too."
+     },
+     {
+      "id": "i19",
+      "a": "let go bit by bit",
+      "no": {
+       "play the chord shorter": "changes-another-thing",
+       "begin it with ff": "makes-everything-louder"
+      },
+      "show": "The last chord is to fade to nothing. It ends with a bump."
+     },
+     {
+      "id": "i20",
+      "a": "softer, with breaks",
+      "no": {
+       "get used to it": "makes-everything-louder",
+       "practice other pieces": "changes-another-thing"
+      },
+      "show": "A pianist practices in a small room with a grand piano, and her ears ring afterward."
+     },
+     {
+      "id": "i21",
+      "a": "bring the singer down a little",
+      "no": {
+       "mute the choir": "changes-another-thing",
+       "push both up": "makes-everything-louder"
+      },
+      "show": "The sound engineer sees the singer’s line at the top of the meter, the choir’s at the bottom. She wants both to be heard."
+     },
+     {
+      "id": "i22",
+      "a": "the tabla plays more lightly",
+      "no": {
+       "the sitar plays another raga": "changes-another-thing",
+       "the hall gets a second drum": "makes-everything-louder"
+      },
+      "show": "The tabla’s bass drum booms in the bathroom-like hall, and the sitar disappears."
+     },
+     {
+      "id": "i23",
+      "a": "the band steps back",
+      "no": {
+       "the solo is made longer": "changes-another-thing",
+       "the band adds cymbals": "makes-everything-louder"
+      },
+      "show": "The trumpet solo starts. The band goes on as strongly as in the chorus."
+     },
+     {
+      "id": "i24",
+      "a": "use only half of them",
+      "no": {
+       "let them play it in another key": "changes-another-thing",
+       "add the violas": "makes-everything-louder"
+      },
+      "show": "The conductor wants a real p at the start; the violins, thirty of them, are too much."
+     },
+     {
+      "id": "i25",
+      "a": "find places to come down",
+      "no": {
+       "play them at double speed": "changes-another-thing",
+       "make the best places fff": "makes-everything-louder"
+      },
+      "show": "Two pages of f, and the audience is tired of it."
+     },
+     {
+      "id": "i26",
+      "a": "try larger speakers",
+      "no": {
+       "write a new bass line": "changes-another-thing",
+       "turn the phone up as far as it goes": "makes-everything-louder"
+      },
+      "show": "The bass line is hardly heard on a phone, though it was strong in the studio."
+     },
+     {
+      "id": "i27",
+      "a": "turn the recording down",
+      "no": {
+       "choose a slower song": "changes-another-thing",
+       "turn the recording up": "makes-everything-louder"
+      },
+      "show": "You sing with a recording through headphones and notice that you are shouting."
+     },
+     {
+      "id": "i28",
+      "a": "the horn plays p",
+      "no": {
+       "the harp plays another tune": "changes-another-thing",
+       "the horn plays f, to lead": "makes-everything-louder"
+      },
+      "show": "The harp and the horn have one melody together, and only the horn is heard."
+     },
+     {
+      "id": "i29",
+      "a": "soften bars 1 to 4",
+      "no": {
+       "leave bar 5 out": "changes-another-thing",
+       "play the sf louder still": "makes-everything-louder"
+      },
+      "show": "A sudden sf in bar 5 is meant to surprise. All the notes before it were strong as well."
+     },
+     {
+      "id": "i30",
+      "a": "put the drum in the middle",
+      "no": {
+       "change the drum’s rhythm": "changes-another-thing",
+       "put a second drum on the right": "makes-everything-louder"
+      },
+      "show": "The two halves of a hall hear different things: on the left there is only drum."
+     }
+    ]
+   }
+  },
+  {
+   "id": "your-own-scale",
+   "can": "scale",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "a pencil tapping on a book",
+      "p": "a small room with a carpet, then the bathroom or a stairway"
+     },
+     {
+      "o": "your voice, humming",
+      "p": "close to a partner, then from across the room"
+     },
+     {
+      "o": "a flat hand rubbing on paper",
+      "p": "with a quiet room, then with a radio playing softly"
+     },
+     {
+      "o": "finger drumming on a table",
+      "p": "with one hand, then with a partner who drums the same"
+     }
+    ]
+   },
+   "materials": "{o}; paper, pencil; a free sound meter app if you like",
+   "setup": "your instrument: {o}\nTwo situations: {p}",
+   "ask": "find the softest sound that can still be noticed: call it pp | find the strongest that is still comfortable: call it ff; it stays below the level at which you must raise your voice to be heard | fill in p, mp, mf and f between them; play all six up and down until the steps are even | write a line of eight taps with three marks; perform it in both situations | what do you have to change so that p is still p and f still f? | a partner writes down the marks they notice; or film it, or watch the meter | without sound: put a hand on the table and feel the steps, or use the size of the movement | finish the sentence: “f is not a number, because ...”",
+   "watch": [
+    {
+     "see": "mf and f sound the same",
+     "means": "the upper steps are often crowded",
+     "next": "start lower and leave ff for the end"
+    },
+    {
+     "see": "in the second place all is too strong",
+     "means": "the room or the partner adds sound",
+     "next": "lower every step; the order stays"
+    },
+    {
+     "see": "the meter app shows other numbers than a friend’s",
+     "means": "phones differ, and so do places",
+     "next": "compare only numbers from one phone in one place"
+    },
+    {
+     "see": "your ff hurts or your ears ring",
+     "means": "then it is too loud, whatever the mark says",
+     "next": "stop, make it softer; if ringing or dull hearing stays, tell a grown-up"
+    }
+   ],
+   "safety": "no shouting; ears never close to the sound; no loud music for this; sing, do not shout; nothing loud close to an ear; music at a volume you can talk over; headphones low, or none"
+  }
+ ],
+ "left_out": {
+  "one right decibel number for f": "there is none",
+  "putting all marks in order": "dynamics and expression marks covers it",
+  "measuring real concerts": "would need loud places"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Dynamics_(music)",
+  "https://www.animations.physics.unsw.edu.au/jw/dB.htm",
+  "https://www.nidcd.nih.gov/health/noise-induced-hearing-loss",
+  "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening"
+ ],
+ "lines": {
+  "db.i1": "about how many decibels?",
+  "db.i1.why": "twice as many: +3",
+  "db.i2": "about how many decibels?",
+  "db.i2.why": "doubled twice: +3 +3",
+  "db.i3": "about how many decibels?",
+  "db.i3.why": "ten times as many: +10",
+  "db.i4": "about how many decibels?",
+  "db.i4.why": "twice as many: +3",
+  "db.i5": "about how many decibels?",
+  "db.i5.why": "doubled three times: +3 +3 +3",
+  "db.i6": "about how many decibels?",
+  "db.i6.why": "ten times as many: +10",
+  "db.i7": "about how many decibels?",
+  "db.i7.why": "doubled twice: +3 +3",
+  "db.i8": "about how many decibels?",
+  "db.i8.why": "twice as many: +3",
+  "db.i9": "about how many decibels?",
+  "db.i9.why": "ten times as many: +10",
+  "db.i10": "about how many decibels?",
+  "db.i10.why": "doubled three times: +3 +3 +3",
+  "db.i11": "about how many decibels?",
+  "db.i11.why": "doubled twice: +3 +3",
+  "db.i12": "about how many decibels?",
+  "db.i12.why": "twice as many: +3",
+  "db.i13": "about how many decibels there?",
+  "db.i13.why": "distance doubled once: −6",
+  "db.i14": "about how many decibels there?",
+  "db.i14.why": "distance doubled twice: −6 −6",
+  "db.i15": "about how many decibels there?",
+  "db.i15.why": "distance doubled once: −6",
+  "db.i16": "about how many decibels there?",
+  "db.i16.why": "distance doubled once: −6",
+  "db.i17": "about how many decibels there?",
+  "db.i17.why": "distance doubled twice: −6 −6",
+  "db.i18": "about how many decibels there?",
+  "db.i18.why": "distance doubled once: −6",
+  "db.i19": "about how many decibels there?",
+  "db.i19.why": "distance doubled three times: −6 −6 −6",
+  "db.i20": "how does that seem to most ears?",
+  "db.i20.why": "10 decibels more: ten times the power, but about twice as loud to the ear",
+  "db.i21": "how much louder do ten seem?",
+  "db.i21.why": "+10 decibels, and that seems about twice as loud",
+  "db.i22": "what does the ear notice?",
+  "db.i22.why": "+3 decibels can be heard, but it is far from twice as loud",
+  "db.i23": "what does a meter show?",
+  "db.i23.why": "twice the sound: +3; decibels are not added like apples",
+  "db.i24": "which step takes off about 6 decibels?",
+  "db.i24.why": "double the distance: about −6",
+  "db.i25": "by how much does the level drop?",
+  "db.i25.why": "half as many: −3",
+  "db.i26": "what does that mean?",
+  "db.i26.why": "0 is a reference point near the softest sound that good ears can hear; it is not nothing",
+  "db.i27": "what follows for 90?",
+  "db.i27.why": "4 is a tenth of 40: a few decibels more cost a lot of time",
+  "db.i28": "how does that compare?",
+  "db.i28.why": "120 minutes is six times 20. Turn it well down for the whole night.",
+  "db.i29": "what does this show about marks?",
+  "db.i29.why": "the marks name a place on each singer’s own scale",
+  "db.i30": "is it equally loud?",
+  "db.i30.why": "the percent says how far the control is turned, not how strong the sound is at your ear",
+  "cause": "the same mark sounds different: what makes the difference here?",
+  "cause.w": "each instrument and each group has its own softest and loudest sound",
+  "cause.b": "the ear compares with what is next to it",
+  "cause.r": "walls, people and distance change what arrives",
+  "cause.s": "players read the mark by the habits of a music",
+  "cause.w1": "the harpsichord plucks its strings, so the touch has little effect",
+  "cause.w2": "the clavichord is a very quiet keyboard instrument",
+  "cause.w3": "clothes and bodies take up sound",
+  "cause.w4": "the soft style brings out voice, flute and fiddle, the loud style gongs and drums",
+  "cause.w5": "the scale of marks was stretched in the 19th century",
+  "mend.i1": "what is the best first step?",
+  "mend.i1.why": "take away what covers the tune; f for a trumpet is far more than f for a viola",
+  "mend.i2": "what is the best first step?",
+  "mend.i2.why": "shouting harms the voice, and the guitar has a knob",
+  "mend.i3": "what is the best first step?",
+  "mend.i3.why": "one mark for both, but the tune needs a little more than the chords",
+  "mend.i4": "what is the best first step?",
+  "mend.i4.why": "a crescendo needs room; the start decides how much",
+  "mend.i5": "what is the best first step?",
+  "mend.i5.why": "pp means as soft as it will still speak on this instrument",
+  "mend.i6": "what is the best first step?",
+  "mend.i6.why": "contrast is the distance between the two",
+  "mend.i7": "what is the best first step?",
+  "mend.i7.why": "four times as many need less strength for a good balance",
+  "mend.i8": "what is the best first step?",
+  "mend.i8.why": "the room keeps old notes alive; less sound leaves less to cover the new ones",
+  "mend.i9": "what is the best first step?",
+  "mend.i9.why": "no walls send sound back, so shorten the way",
+  "mend.i10": "what is the best first step?",
+  "mend.i10.why": "another tool has another scale of loudness",
+  "mend.i11": "what is the best first step?",
+  "mend.i11.why": "the microphone gets too much; more distance helps, and nobody’s ff has to go",
+  "mend.i12": "what is the best first step?",
+  "mend.i12.why": "each step up covers someone else; only a common way back ends it",
+  "mend.i13": "what is the best first step?",
+  "mend.i13.why": "far away means softer",
+  "mend.i14": "what is the best first step?",
+  "mend.i14.why": "p for a soloist is more than p for those who support",
+  "mend.i15": "what is the best first step?",
+  "mend.i15.why": "soft singing needs strong “t”, “k” and “s”, not more voice",
+  "mend.i16": "what is the best first step?",
+  "mend.i16.why": "raising both keeps the same gap",
+  "mend.i17": "what is the best first step?",
+  "mend.i17.why": "balance first by taking away",
+  "mend.i18": "what does she overlook?",
+  "mend.i18.why": "one mark, many instruments: listen to the whole",
+  "mend.i19": "what is the best first step?",
+  "mend.i19.why": "the drop at the end is too big; many small steps hide it",
+  "mend.i20": "what is the best first step?",
+  "mend.i20.why": "ringing is a warning sign: less sound, less time, rest; tell a grown-up if it stays",
+  "mend.i21": "what is the best first step?",
+  "mend.i21.why": "the meter is already at its top; there is only one way to go",
+  "mend.i22": "what is the best first step?",
+  "mend.i22.why": "low sounds build up between hard walls",
+  "mend.i23": "what is the best first step?",
+  "mend.i23.why": "the solo needs a space around it",
+  "mend.i24": "what is the best first step?",
+  "mend.i24.why": "fewer players at the same touch make less sound",
+  "mend.i25": "what is the best first step?",
+  "mend.i25.why": "without lower ground there are no hills",
+  "mend.i26": "what is the best first step?",
+  "mend.i26.why": "tiny speakers cannot give low notes; the fault may not be in the mix",
+  "mend.i27": "what is the best first step?",
+  "mend.i27.why": "you sing against what you hear; less in the ear, less from the throat",
+  "mend.i28": "what is the best first step?",
+  "mend.i28.why": "a plucked string cannot catch up with a horn",
+  "mend.i29": "what is the best first step?",
+  "mend.i29.why": "the surprise comes from the ground it stands on",
+  "mend.i30": "what is the best first step?",
+  "mend.i30.why": "distance is part of the balance"
+ }
+}

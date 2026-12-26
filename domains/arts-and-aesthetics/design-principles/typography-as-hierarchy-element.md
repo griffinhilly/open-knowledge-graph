@@ -22,61 +22,89 @@ status: validated
 # Typography as a Hierarchy Element
 
 ## Core Idea
-Typography is far more than selecting a readable font; it is a powerful tool for creating visual hierarchy and organizing information. By varying type size, weight, color, and spacing, designers guide viewers to read content in a specific order. A large, bold headline announces the main idea; smaller, lighter body text provides supporting detail. Typeface choice itself communicates tone and personality beyond the words.
+Letters alone can show what comes first, second and third. Your signs are size, thickness, light or dark, and the room around a line. The signs must agree: a large pale title over small bold text sends two messages. A difference must be clear, since one point more is hardly seen. If everything is bold, nothing stands out.
 
 ## How It's Best Learned
-Take a paragraph of plain text and redesign it using only typography (no other visual elements) to create a clear hierarchy and visual interest. Experiment with different typeface combinations and see which pairings feel harmonious.
+Work alone or with any partner. You need paper and a soft pencil.
+
+1. Write a notice of four lines, all in the same letters.
+2. Number the lines by rank for your reader.
+3. Change only the thickness of line one. Look from across the table.
+4. Change its size too. Does the rank get clearer?
+5. Cover the words and look at the gray shapes. How many levels do you see?
+6. Take one sign away again. If it is still clear, leave that sign out.
+7. Read the page aloud. Does each heading say what follows?
+
+If you are stuck, allow yourself only two looks, one for the heading and one for the text.
 
 ## Common Misconceptions
-- Good typography is invisible; actually, good typography works hard to guide and influence the reader.
-- Any font is fine as long as it's readable; typeface choice significantly affects tone and perception.
-- Hierarchy requires many different font sizes; skilled use of weight and color can create hierarchy subtly.
+- “Only size shows rank.” Bold letters, a darker tone or room around a line do it too.
+- “13 points over 12 points makes a heading.” The difference is too small to be seen as meant.
+- “Underline what matters.” On a screen people take underlined words for links.
+- “Who sees the page sees the levels.” People who listen hear only the words, so headings must also be marked as headings.
 
 ## Questions
 
 ```yaml
-- question: "A designer wants to distinguish subheadings from body text without changing type size. Which approach creates the clearest hierarchy?"
+- question: "A heading must have the same size as the text. Which change sets it off most clearly on a web page?"
   type: multiple-choice
   options:
-    - "Switch to a completely different font family for the subheadings"
-    - "Use a bolder weight for the subheadings, keeping the same typeface"
-    - "Add more words to subheadings to increase their visual footprint"
-    - "Underline subheadings to mark them as distinct"
-  answer: 1
-  explanation: "Bold weight adds visual mass — thicker strokes carry more weight on the page — creating a clear hierarchy without any size change. Switching to a completely different font family might work, but it risks incoherence if the two fonts clash. Underlining is a legacy convention from typewriters and generally reads as a hyperlink in digital contexts. Adding more words doesn't create typographic hierarchy — it changes content, not visual weight."
+    - "make it bold, with room above"
+    - "underline it"
+    - "make the heading one word longer"
+    - "make it a little gray"
+  answer: 0
+  explanation: "Thicker letters and room are two signs that agree. An underline looks like a link, gray makes it weaker, and one word more changes nothing in rank."
 
-- question: "A designer pairs two geometric sans-serif typefaces — one for headings, one for body text. What problem is this likely to create?"
+- question: "Title: 24 points, pale gray. Text: 12 points, black and bold. What is the trouble?"
   type: multiple-choice
   options:
-    - "The layout will load too slowly because sans-serif fonts are larger files"
-    - "Readers will sense a visual difference between the two but won't be able to clearly read which level of hierarchy is which"
-    - "Both typefaces will look identical, eliminating any hierarchy"
-    - "The layout will appear too formal and authoritative for most audiences"
-  answer: 1
-  explanation: "Two similar typefaces create what designers call 'awkward tension' — the eye detects a difference but cannot clearly interpret it as intentional hierarchy. The goal of pairing is contrast with compatibility: typefaces that have clearly distinct visual roles (a heavy serif heading with a light humanist body, for instance) each 'own' a level of the hierarchy. Very similar faces fight for the same visual territory instead of dividing it."
+    - "Size and tone point to different lines."
+    - "The title is much too large for this page."
+    - "Text must never be bold."
+    - "Two sizes are not enough."
+  answer: 0
+  explanation: "Size favors the title, while tone and thickness favor the text. Readers get two messages."
 
-- question: "Good typography is essentially invisible — when a design is working well, readers don't consciously notice the type choices."
+- question: "A line in 13 points above a text in 12 points is seen by most readers as a heading."
   type: true-false
   answer: false
-  explanation: "This is a common misconception. Good typography works hard to guide and influence the reader — shaping reading order, establishing hierarchy, and communicating tone beyond the words themselves. The experience of following a well-designed typographic hierarchy may feel effortless, but that's the result of the design working, not of nothing happening. Typeface choice actively communicates personality and authority; spacing and weight actively direct attention. The design is highly intentional even when its influence goes unnoticed."
+  explanation: "One point is hardly noticed. It looks like a slip, not like a rank. Make it bold or clearly larger."
 
-- question: "A single word surrounded by generous white space can command more visual attention than a full paragraph set in bold type."
+- question: "A small line can stand out if there is a lot of empty room around it."
   type: true-false
   answer: true
-  explanation: "Isolation is itself a hierarchy signal — surrounding a typographic element with open space elevates its importance regardless of its point size. White space around an element directs the eye to it and signals that it deserves attention. A word floating in open space reads as the most important element on the page. This is why pull quotes, product names, and call-to-action buttons are often set with generous margins even when they're not the largest text on the screen."
+  explanation: "Rank comes from comparing. With nothing near it, even a small line is easy to notice."
 
-- question: "A student designs a flyer using five different font sizes but finds it still looks disorganized. What typographic dimensions beyond size might they be neglecting, and why do those matter?"
+- question: "A flyer has five sizes: 20, 19, 18, 12 and 11 points, all in the same thickness and tone. How many levels will readers see, and how would you mend it?"
   type: short-answer
-  answer: "Weight (light, regular, bold, black) and color (hue, saturation, value) are the two primary dimensions beyond size. If all five size levels use the same weight and color, the hierarchy relies entirely on size, which creates a coarse, stepped feel rather than a nuanced reading path. Weight adds contrast within the same size level; color allows secondary information to recede while accented content pulls focus. Spacing — leading between lines, tracking between letters, and margins around elements — also signals hierarchy: isolation elevates importance and breathing room improves legibility."
-  explanation: "Typography creates hierarchy by combining size, weight, color, and spacing into a system where each level of content is visually distinct. Using only size is like mixing only with volume — you lose the nuance available from the full toolkit. Skilled typographic hierarchy feels effortless to follow not because it's simple, but because all four variables are working together coherently."
+  answer: "About two: 20, 19 and 18 look alike, and so do 12 and 11. For example: title 24 bold, heading 14 bold, text 11 regular."
+  explanation: "Three clear levels beat five that cannot be told apart. Size and thickness now point the same way."
 ```
 
 ## Explainer
 
-You already understand visual hierarchy — the principle that design should guide the viewer's eye through content in a deliberate order. And you know the basics of typography — typeface categories, legibility, and spacing. Now these two ideas converge: typography is not just a vehicle for words but one of the most powerful tools for building hierarchy into a layout. A page of uniformly styled text is like a room where everyone speaks at the same volume — nothing stands out, and the viewer has no idea where to begin.
+If every line on a page looks the same, you must read it all to find what you need. Your signs are size, thickness, tone (how light or dark) and empty room.
 
-The primary lever is **size contrast**. A headline set at 48 points against 12-point body text creates an unmistakable entry point — the eye lands on the largest text first, then naturally steps down to the smaller. But size alone is a blunt instrument. **Weight** (light, regular, bold, black) adds a second dimension of contrast. A bold subheading at the same size as the body text still pops because the thicker strokes carry more visual mass. **Color** provides a third lever: a muted gray for secondary information recedes, while a saturated accent color on a key phrase pulls focus. The skill is combining these three variables — size, weight, and color — so that each level of your content hierarchy is visually distinct without the design feeling chaotic.
+Here is an example. A notice has four lines:
 
-**Typeface pairing** introduces hierarchy at a deeper level. A serif heading paired with a sans-serif body creates contrast not just in style but in tone — the serif suggests tradition or authority while the sans-serif feels clean and modern. The key rule for pairing is to seek contrast with compatibility: two typefaces that are too similar (say, two geometric sans-serifs) create awkward tension because the viewer senses difference but cannot clearly read it. Two typefaces that are dramatically different — a heavy slab serif headline with a delicate humanist body font — create clear roles. Each face "owns" a level of the hierarchy.
+“Lost: green scarf”
+“Left on the 8 o’clock bus on Monday”
+“Knitted by my aunt”
+“Please call the school office”
 
-Spacing completes the picture. **Leading** (line spacing), **tracking** (letter spacing), and **margins** all affect how a block of text breathes on the page. Generous leading in body text improves readability; tight tracking in a large uppercase heading creates density and impact. White space around a typographic element is itself a hierarchy signal — isolation elevates importance. A single word floating in open space commands more attention than a paragraph, regardless of its point size. The best typographic hierarchy feels effortless to follow: the reader absorbs the main idea, then the supporting structure, then the details, all without consciously noticing the design decisions that guided them there.
+In the first try, all four are in 14 points, regular. Nobody sees at once what the notice is about.
+
+In the second try, line one is 28 points and bold. Now it is found first. The last line is what you want people to do. It becomes 14 points bold, with room above. The other two stay 14 regular.
+
+Count the result: three looks for four lines. The two regular lines share a rank.
+
+Test it by covering the words. You should see one large dark line, one dark line and two gray ones.
+
+The signs must agree. If line one were large but pale gray, the bold line below might win. Differences must also be clear. A line of 15 points against one of 14 is not a level of its own.
+
+Do not use every sign at once. Larger, bold, red and underlined makes four signs for one job. On screens, underlined means link, so keep it for links.
+
+A color should not be the only sign. A copier may lose it, and so may the eye of a color-blind reader.
+
+Some people listen to a page. They hear no bold and no size. So mark your headings as headings.

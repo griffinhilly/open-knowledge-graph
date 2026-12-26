@@ -1,0 +1,968 @@
+{
+ "topic": "ear-structure-and-proportion",
+ "learner": "self",
+ "understand": {
+  "parts": "helix: the rolled outer rim; antihelix: the ridge inside it, forked at the top like a Y; concha: the deep bowl; tragus: the small flap in front of the opening; lobe: the soft lower end",
+  "place": "guide for a drawn adult: top about at the brows, bottom about at the bottom of the nose; behind the middle of the head in a side view; the upper end leans back a little",
+  "pair": "the left ear is about a mirror picture of the right one; in one person the two differ a little",
+  "views": "from the side you see the whole form; from the front a narrow strip; in a turned head one ear may be hidden",
+  "tone": "the bowl is mostly the darkest, the rim catches light and throws a thin shadow inside; the lamp decides",
+  "vary": "size, lobe, points, how far it stands out, holes for earrings, hearing aids: all normal; many ears do not follow the guide"
+ },
+ "can": {
+  "part": {
+   "claim": "recognize",
+   "does": "names the five parts of the ear from a description"
+  },
+  "place": {
+   "claim": "explain",
+   "does": "places an ear, turns it and finds mistakes"
+  },
+  "paper": {
+   "claim": "transfer",
+   "does": "builds an ear from paper layers and shades it"
+  },
+  "words": {
+   "claim": "produce",
+   "does": "draws an ear from words and describes one so that somebody can draw it"
+  }
+ },
+ "errors": {
+  "mixes-the-parts": {
+   "looks": "gives the wrong part",
+   "suggests": "five new names",
+   "next": "go from outside in: rim, ridge, bowl; then flap and lobe"
+  },
+  "puts-it-in-the-wrong-place": {
+   "looks": "sets the ear too high, too low or too far forward",
+   "suggests": "faces take all the attention",
+   "next": "draw two level lines, from brows and nose"
+  },
+  "draws-a-flat-loop": {
+   "looks": "draws the outline only",
+   "suggests": "that is the sign for an ear",
+   "next": "ask at each edge: what lies in front?"
+  },
+  "mixes-left-and-right": {
+   "looks": "turns the mirror picture the wrong way",
+   "suggests": "the rim always lies toward the back of the head",
+   "next": "say first where the face is"
+  },
+  "one-ear-for-all": {
+   "looks": "mends an ear that only differs",
+   "suggests": "may think of a model ear",
+   "next": "the guide is a start"
+  }
+ },
+ "tasks": [
+  {
+   "id": "five-parts-of-an-ear",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "ear",
+    "groups": {
+     "h": "the rolled outer rim (helix)",
+     "a": "the forked inner ridge (antihelix)",
+     "c": "the deep bowl (concha)",
+     "t": "the small flap (tragus)",
+     "l": "the soft lower end (lobe)"
+    },
+    "items": [
+     {
+      "t": "It gives the ear its outline, from the front over the top and down the back.",
+      "g": "h",
+      "e": {
+       "a": "mixes-the-parts",
+       "c": "mixes-the-parts",
+       "t": "mixes-the-parts",
+       "l": "mixes-the-parts"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Its edge is turned in, like the hem of a sleeve.",
+      "g": "h",
+      "e": {
+       "a": "mixes-the-parts",
+       "c": "mixes-the-parts",
+       "t": "mixes-the-parts",
+       "l": "mixes-the-parts"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "In a side view it is the part nearest to the back of the head.",
+      "g": "h",
+      "e": {
+       "a": "mixes-the-parts",
+       "c": "mixes-the-parts",
+       "t": "mixes-the-parts",
+       "l": "mixes-the-parts"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "It begins just above the bowl, climbs, and ends near the soft part.",
+      "g": "h",
+      "e": {
+       "a": "mixes-the-parts",
+       "c": "mixes-the-parts",
+       "t": "mixes-the-parts",
+       "l": "mixes-the-parts"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "In many ears a small bump sits on it, high at the back.",
+      "g": "h",
+      "e": {
+       "a": "mixes-the-parts",
+       "c": "mixes-the-parts",
+       "t": "mixes-the-parts",
+       "l": "mixes-the-parts"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A cold wind reaches it first, for it stands out farthest.",
+      "g": "h",
+      "e": {
+       "a": "mixes-the-parts",
+       "c": "mixes-the-parts",
+       "t": "mixes-the-parts",
+       "l": "mixes-the-parts"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "When you comb long hair back, it hooks behind this.",
+      "g": "h",
+      "e": {
+       "a": "mixes-the-parts",
+       "c": "mixes-the-parts",
+       "t": "mixes-the-parts",
+       "l": "mixes-the-parts"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "It looks like a letter Y with a long, bent foot.",
+      "g": "a",
+      "e": {
+       "h": "mixes-the-parts",
+       "c": "mixes-the-parts",
+       "t": "mixes-the-parts",
+       "l": "mixes-the-parts"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "It lies inside the edge, with a narrow valley between the two.",
+      "g": "a",
+      "e": {
+       "h": "mixes-the-parts",
+       "c": "mixes-the-parts",
+       "t": "mixes-the-parts",
+       "l": "mixes-the-parts"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "It splits into two arms near the top.",
+      "g": "a",
+      "e": {
+       "h": "mixes-the-parts",
+       "c": "mixes-the-parts",
+       "t": "mixes-the-parts",
+       "l": "mixes-the-parts"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "It is the back wall of the bowl.",
+      "g": "a",
+      "e": {
+       "h": "mixes-the-parts",
+       "c": "mixes-the-parts",
+       "t": "mixes-the-parts",
+       "l": "mixes-the-parts"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A drawing that stops at the outline forgets this long rise inside.",
+      "g": "a",
+      "e": {
+       "h": "mixes-the-parts",
+       "c": "mixes-the-parts",
+       "t": "mixes-the-parts",
+       "l": "mixes-the-parts"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Coming from the edge, you cross a valley and then climb this.",
+      "g": "a",
+      "e": {
+       "h": "mixes-the-parts",
+       "c": "mixes-the-parts",
+       "t": "mixes-the-parts",
+       "l": "mixes-the-parts"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "In a smooth clay ear, you would press it up from inside, about in step with the edge.",
+      "g": "a",
+      "e": {
+       "h": "mixes-the-parts",
+       "c": "mixes-the-parts",
+       "t": "mixes-the-parts",
+       "l": "mixes-the-parts"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "It is mostly the darkest place, since little light gets in.",
+      "g": "c",
+      "e": {
+       "h": "mixes-the-parts",
+       "a": "mixes-the-parts",
+       "t": "mixes-the-parts",
+       "l": "mixes-the-parts"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Rain would collect here if you lay on your side.",
+      "g": "c",
+      "e": {
+       "h": "mixes-the-parts",
+       "a": "mixes-the-parts",
+       "t": "mixes-the-parts",
+       "l": "mixes-the-parts"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Small earphones that do not go into the canal sit here.",
+      "g": "c",
+      "e": {
+       "h": "mixes-the-parts",
+       "a": "mixes-the-parts",
+       "t": "mixes-the-parts",
+       "l": "mixes-the-parts"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Its name comes from a word for shell.",
+      "g": "c",
+      "e": {
+       "h": "mixes-the-parts",
+       "a": "mixes-the-parts",
+       "t": "mixes-the-parts",
+       "l": "mixes-the-parts"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "It leads down to the opening.",
+      "g": "c",
+      "e": {
+       "h": "mixes-the-parts",
+       "a": "mixes-the-parts",
+       "t": "mixes-the-parts",
+       "l": "mixes-the-parts"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A thumbprint in the clay ear would make it.",
+      "g": "c",
+      "e": {
+       "h": "mixes-the-parts",
+       "a": "mixes-the-parts",
+       "t": "mixes-the-parts",
+       "l": "mixes-the-parts"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The Y stands behind it, the flap in front of it.",
+      "g": "c",
+      "e": {
+       "h": "mixes-the-parts",
+       "a": "mixes-the-parts",
+       "t": "mixes-the-parts",
+       "l": "mixes-the-parts"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "You press it to shut out noise.",
+      "g": "t",
+      "e": {
+       "h": "mixes-the-parts",
+       "a": "mixes-the-parts",
+       "c": "mixes-the-parts",
+       "l": "mixes-the-parts"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "It is a small bump on the side of the face, before the opening.",
+      "g": "t",
+      "e": {
+       "h": "mixes-the-parts",
+       "a": "mixes-the-parts",
+       "c": "mixes-the-parts",
+       "l": "mixes-the-parts"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "It stands like a half-open door at the canal.",
+      "g": "t",
+      "e": {
+       "h": "mixes-the-parts",
+       "a": "mixes-the-parts",
+       "c": "mixes-the-parts",
+       "l": "mixes-the-parts"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "It is the smallest of these five and lies nearest to the cheek.",
+      "g": "t",
+      "e": {
+       "h": "mixes-the-parts",
+       "a": "mixes-the-parts",
+       "c": "mixes-the-parts",
+       "l": "mixes-the-parts"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A hook of a mask loop does not touch it, for it lies in front of the bowl.",
+      "g": "t",
+      "e": {
+       "h": "mixes-the-parts",
+       "a": "mixes-the-parts",
+       "c": "mixes-the-parts",
+       "l": "mixes-the-parts"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "It grows out from the cheek side and points back, over the opening.",
+      "g": "t",
+      "e": {
+       "h": "mixes-the-parts",
+       "a": "mixes-the-parts",
+       "c": "mixes-the-parts",
+       "l": "mixes-the-parts"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "When a face looks at you, it is the bump at the inner edge of the ear strip.",
+      "g": "t",
+      "e": {
+       "h": "mixes-the-parts",
+       "a": "mixes-the-parts",
+       "c": "mixes-the-parts",
+       "l": "mixes-the-parts"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Many people wear an earring here.",
+      "g": "l",
+      "e": {
+       "h": "mixes-the-parts",
+       "a": "mixes-the-parts",
+       "c": "mixes-the-parts",
+       "t": "mixes-the-parts"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "It bends without any stiffness, unlike the rest of the ear.",
+      "g": "l",
+      "e": {
+       "h": "mixes-the-parts",
+       "a": "mixes-the-parts",
+       "c": "mixes-the-parts",
+       "t": "mixes-the-parts"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "In some people it hangs free, in others it goes straight into the cheek.",
+      "g": "l",
+      "e": {
+       "h": "mixes-the-parts",
+       "a": "mixes-the-parts",
+       "c": "mixes-the-parts",
+       "t": "mixes-the-parts"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "It is the lowest part, where the outline turns back to the cheek.",
+      "g": "l",
+      "e": {
+       "h": "mixes-the-parts",
+       "a": "mixes-the-parts",
+       "c": "mixes-the-parts",
+       "t": "mixes-the-parts"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "It is soft like the tip of a pillow.",
+      "g": "l",
+      "e": {
+       "h": "mixes-the-parts",
+       "a": "mixes-the-parts",
+       "c": "mixes-the-parts",
+       "t": "mixes-the-parts"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "Drawn as a small round pocket, it closes the outline.",
+      "g": "l",
+      "e": {
+       "h": "mixes-the-parts",
+       "a": "mixes-the-parts",
+       "c": "mixes-the-parts",
+       "t": "mixes-the-parts"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "With age it may get longer.",
+      "g": "l",
+      "e": {
+       "h": "mixes-the-parts",
+       "a": "mixes-the-parts",
+       "c": "mixes-the-parts",
+       "t": "mixes-the-parts"
+      },
+      "w": "w35"
+     }
+    ]
+   }
+  },
+  {
+   "id": "place-turn-mend",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "place",
+    "items": [
+     {
+      "id": "i1",
+      "show": "An ear has the right height and place, but it looks like a cookie.",
+      "a": "overlaps",
+      "no": {
+       "a thicker outline": "draws-a-flat-loop",
+       "a second earring": "draws-a-flat-loop"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "In a side view a pupil puts the ear right behind the eye.",
+      "a": "behind the middle of the head",
+      "no": {
+       "in front of the middle": "puts-it-in-the-wrong-place",
+       "at the back edge of the head": "puts-it-in-the-wrong-place"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "You draw a left ear. The next head needs a right ear of the same person.",
+      "a": "flip the tracing paper",
+      "no": {
+       "trace it as it is": "mixes-left-and-right",
+       "turn the sheet upside down": "mixes-left-and-right"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A face looks to the left edge of the sheet, in side view. You see one ear.",
+      "a": "on the right side of the ear",
+      "no": {
+       "on the left side of the ear": "mixes-left-and-right",
+       "under the ear": "mixes-left-and-right"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A side view, the face looks to the right edge of the sheet.",
+      "a": "on the right",
+      "no": {
+       "on the left": "mixes-left-and-right",
+       "at the top": "mixes-the-parts"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Somebody looks straight at you. The ears are drawn as wide as in a side view.",
+      "a": "They should be much narrower.",
+      "no": {
+       "They should be much lower.": "puts-it-in-the-wrong-place",
+       "They should have no lobe.": "mixes-the-parts"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The head turns away until the far cheek is only a strip.",
+      "a": "It is hidden.",
+      "no": {
+       "It gets wider.": "mixes-left-and-right",
+       "It moves up to the brow.": "puts-it-in-the-wrong-place"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The head bends down. The brows and the nose sink in the picture.",
+      "a": "They seem to rise.",
+      "no": {
+       "They sink just as much.": "puts-it-in-the-wrong-place",
+       "They stay beside the brows.": "puts-it-in-the-wrong-place"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The head tips back.",
+      "a": "lower than before",
+      "no": {
+       "higher than before": "puts-it-in-the-wrong-place",
+       "behind the eyes": "puts-it-in-the-wrong-place"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A line from the top of the ear to the lobe stands straight up like a post in your side view.",
+      "a": "The top leans back a little.",
+      "no": {
+       "The top leans to the face.": "mixes-left-and-right",
+       "The top lies under the lobe.": "puts-it-in-the-wrong-place"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The sitter has a lobe that goes straight into the cheek.",
+      "a": "no free tip below",
+      "no": {
+       "a round free tip, as in the book": "one-ear-for-all",
+       "a lobe hidden by hair": "one-ear-for-all"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A drawn ear reaches from the brows to the mouth. The sitter is very old.",
+      "a": "Not if you measured it.",
+      "no": {
+       "Yes, the guide says the nose.": "one-ear-for-all",
+       "Yes, ears cannot be so long.": "one-ear-for-all"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Light from above.",
+      "a": "the rolled rim",
+      "no": {
+       "the lobe": "mixes-the-parts",
+       "the small flap": "mixes-the-parts"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The lamp stands behind the head, and the sitter’s ear glows at its thin places.",
+      "a": "the thin rim and lobe",
+      "no": {
+       "the bowl": "mixes-the-parts",
+       "the hair behind it": "draws-a-flat-loop"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You shade the whole ear in one middle gray.",
+      "a": "bowl darker, rim lighter",
+      "no": {
+       "bowl lighter, rim darker": "mixes-the-parts",
+       "lobe black, flap white": "mixes-the-parts"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Plan: 1 fine folds, 2 outline as a leaning egg, 3 bowl and Y.",
+      "a": "2, 3, 1",
+      "no": {
+       "1, 2, 3": "draws-a-flat-loop",
+       "3, 1, 2": "draws-a-flat-loop"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A girl wears a hearing aid behind the ear, with a thin tube into the bowl.",
+      "a": "with the ear, as you see it",
+      "no": {
+       "without it, for the ear counts": "one-ear-for-all",
+       "hidden under added hair": "one-ear-for-all"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You lay a pencil level from the brow to the ear of a carved head. It meets the ear a thumb’s width below its top.",
+      "a": "This ear begins higher than the brow.",
+      "no": {
+       "This ear begins lower than the brow.": "puts-it-in-the-wrong-place",
+       "The pencil was too short.": "draws-a-flat-loop"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A friend says, “My two ears are not quite alike.”",
+      "a": "That is so in most people.",
+      "no": {
+       "One of them must be drawn wrongly.": "one-ear-for-all",
+       "Then one of them is not healthy.": "one-ear-for-all"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You draw a mask from words: “The rim touches the cheek in front, the bowl opens to the back of the head.”",
+      "a": "The rim must open toward the face.",
+      "no": {
+       "The bowl must lie outside the rim.": "mixes-the-parts",
+       "Nothing, it is a usual ear.": "mixes-left-and-right"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Hair covers the upper half of the ear.",
+      "a": "a level line from the nose",
+      "no": {
+       "the length of the hair": "draws-a-flat-loop",
+       "the width of the neck": "draws-a-flat-loop"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The front view of a head shows two narrow ears. One stands out farther.",
+      "a": "draw the difference",
+      "no": {
+       "make both stand out alike": "one-ear-for-all",
+       "press both flat to the head": "one-ear-for-all"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You press a lump of clay flat and cut out an ear shape.",
+      "a": "roll the rim and press in the bowl",
+      "no": {
+       "draw a line round it": "draws-a-flat-loop",
+       "make a hole in the middle, no more": "draws-a-flat-loop"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Side view of a drawn adult. Brows 9 cm below the top of the head, bottom of the nose 14 cm.",
+      "a": "5 cm",
+      "no": {
+       "9 cm": "puts-it-in-the-wrong-place",
+       "4 cm": "puts-it-in-the-wrong-place"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Two level lines on your sheet: brows at 6 cm, bottom of the nose at 10 cm.",
+      "a": "4 cm",
+      "no": {
+       "3 cm": "puts-it-in-the-wrong-place",
+       "10 cm": "puts-it-in-the-wrong-place"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "On a poster head the brows lie at 12 cm, the bottom of the nose at 18 cm, both from the top.",
+      "a": "6 cm",
+      "no": {
+       "9 cm": "puts-it-in-the-wrong-place",
+       "12 cm": "puts-it-in-the-wrong-place"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Brows at 8 cm, nose at 13 cm from the top. Ear from 8 to 13 cm.",
+      "a": "on the guide",
+      "no": {
+       "longer than the guide": "puts-it-in-the-wrong-place",
+       "too low for the guide": "puts-it-in-the-wrong-place"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "From the top of the head: ear 5 to 10 cm, brows 8 cm, bottom of the nose 13 cm.",
+      "a": "too high for the guide",
+      "no": {
+       "on the guide": "puts-it-in-the-wrong-place",
+       "too low for the guide": "puts-it-in-the-wrong-place"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You set the ear between 10 cm and 15 cm. The brows lie at 7 cm, the bottom of the nose at 12 cm.",
+      "a": "too low for the guide",
+      "no": {
+       "on the guide": "puts-it-in-the-wrong-place",
+       "too high for the guide": "puts-it-in-the-wrong-place"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A statue: brows 10 cm from the top, bottom of the nose 16 cm, ear from 10 cm to 19 cm.",
+      "a": "longer than the guide",
+      "no": {
+       "on the guide": "puts-it-in-the-wrong-place",
+       "too high for the guide": "puts-it-in-the-wrong-place"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "an-ear-of-paper",
+   "can": "paper",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "from above",
+      "d": "the bowl and the valley under the rim"
+     },
+     {
+      "l": "from the left",
+      "d": "the slopes that look to the right"
+     },
+     {
+      "l": "from below",
+      "d": "the lower part of the bowl, above the lobe"
+     }
+    ]
+   },
+   "materials": "paper, blunt scissors, white school glue with the AP seal, pencil, thin paper to trace on, a flashlight, string 25 cm long",
+   "setup": "cut a leaning egg shape 10 cm high; use string glued on for the rim, a paper roll bent like a Y for the ridge, a scrap of paper folded up for the flap",
+   "ask": "make the parts: rim round the outside, Y inside, a sunk bowl (a hole with paper behind it), flap in front, lobe free | say all five names aloud and point | light it {l} | bet first: what will be dark? then look: mostly {d} | draw it in three tones | trace your drawing on thin paper and flip the paper: which ear is it now?",
+   "watch": [
+    {
+     "see": "the ear looks flat in your drawing",
+     "means": "only edges were drawn",
+     "next": "shade under the rim and in the bowl"
+    },
+    {
+     "see": "the Y lies outside the rim",
+     "means": "the order got mixed up",
+     "next": "from outside in: rim, valley, ridge, bowl"
+    },
+    {
+     "see": "the flap is on the side of the rim",
+     "means": "then the ear is turned round",
+     "next": "the flap lies next to the cheek"
+    },
+    {
+     "see": "the flipped tracing looks wrong",
+     "means": "it is the other ear",
+     "next": "write left and right on them"
+    }
+   ],
+   "safety": "blunt scissors, sitting down | glue stick or white school glue with the AP seal, not for eating; no super glue and no hot glue gun here: those are for a grown-up only | a flashlight or a cool LED lamp, never into eyes; no candle, no bulb that gets hot; no cloth or paper laid over a lamp; clear the floor before you darken the room; put the cord where nobody trips | nothing goes into an ear, no finger, pencil, string or paper; nobody touches another person’s ear | string: not round a neck; put it away after | do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade"
+  },
+  {
+   "id": "draw-it-from-words",
+   "can": "words",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "long and narrow; rim rolled wide at the top; deep bowl; lobe goes straight into the cheek; face to the left"
+     },
+     {
+      "e": "short and broad; small bump on the rim, high at the back; shallow bowl; large free lobe with a small ring; face to the right"
+     },
+     {
+      "e": "wide at the top, narrow at the bottom; rim flat, hardly rolled; clear Y; small flap; thin free lobe; face to the left"
+     }
+    ]
+   },
+   "materials": "pencil, paper",
+   "setup": "these words describe an ear in side view: {e}",
+   "ask": "draw it, 10 cm high: leaning egg, then rim, Y, bowl, flap, lobe, then tones | check each word against your drawing and tick it | now make up another ear, draw it, and describe it in 25 words or fewer; use the five names | cover your drawing and draw it again from your words; or let a partner do it | compare: which word was missing?",
+   "watch": [
+    {
+     "see": "the rim lies next to the cheek",
+     "means": "face and back were swapped",
+     "next": "the rim opens toward the face"
+    },
+    {
+     "see": "words such as normal or nice are in your description",
+     "means": "nobody can draw them",
+     "next": "say a size, a form or a place"
+    },
+    {
+     "see": "the second drawing differs a lot",
+     "means": "one word was open to several forms",
+     "next": "make it exact: how long, compared with what?"
+    },
+    {
+     "see": "your ear does not follow the guide",
+     "means": "made-up ears need not",
+     "next": "tick only the words"
+    }
+   ],
+   "safety": "do not blow the gray dust: tip it onto newspaper, wipe the table with a damp cloth; hands off the face, wash them after | sharpen with a pencil sharpener, never with a knife or loose blade | made-up faces and people only; nobody’s real face or body is judged, copied, measured or photographed"
+  }
+ ],
+ "left_out": {
+  "the head as a whole": "basic-facial-proportions-and-measuring",
+  "how hearing works": "a science topic"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Tragus_(ear) (opened by the second reader: small and pointed, in front of the bowl, projecting backward over the canal)",
+  "https://en.wikipedia.org/wiki/Auricle_(anatomy) (opened: folded outer rim, Y-shaped inner ridge, bowl next to the canal, lobe)",
+  "https://www.jstage.jst.go.jp/article/jsma1939/46/5/46_5_663/_article/-char/en (summary only: long axis of the ear about 16 to 18 degrees off the line of the nose in one group)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC12502933 and https://pubmed.ncbi.nlm.nih.gov/10731092/ (summary only: left and right ears nearly symmetric on average, small differences in one person)",
+  "https://doaj.org/article/f02ccfbebebf4a98a5ed41b1a17f9db8 (summary only: few people fit the old rule for nose and ear)"
+ ],
+ "lines": {
+  "ear": "which part of the outer ear is meant?",
+  "ear.h": "the helix is folded over like a hem",
+  "ear.a": "the antihelix runs inside the rim and forks like a Y",
+  "ear.c": "the concha leads to the opening",
+  "ear.t": "the tragus stands in front of the opening",
+  "ear.l": "the lobe has no cartilage",
+  "ear.w1": "it is the outermost edge",
+  "ear.w2": "the skin and cartilage roll over",
+  "ear.w3": "the outline runs along the back",
+  "ear.w4": "it goes nearly all the way round",
+  "ear.w5": "many people have this bump, many do not",
+  "ear.w6": "nothing lies outside it",
+  "ear.w7": "the hair lies over the top edge",
+  "ear.w8": "the two arms of the Y point up and forward",
+  "ear.w9": "the valley follows the rim",
+  "ear.w10": "the fork is in the upper third",
+  "ear.w11": "behind it the ground sinks to the valley",
+  "ear.w12": "it is the second large form",
+  "ear.w13": "valley first, then ridge",
+  "ear.w14": "it runs nearly parallel to the rim",
+  "ear.w15": "deep places are shaded",
+  "ear.w16": "it is shaped like a dish",
+  "ear.w17": "they rest in the hollow",
+  "ear.w18": "think of a sea shell",
+  "ear.w19": "the canal starts at its front",
+  "ear.w20": "it is a round hollow",
+  "ear.w21": "it lies between the two",
+  "ear.w22": "it folds over the opening",
+  "ear.w23": "it is nearest to the cheek",
+  "ear.w24": "it hides a part of the opening",
+  "ear.w25": "rim, ridge, bowl and lobe lie behind it",
+  "ear.w26": "the loop lies behind the ear",
+  "ear.w27": "it covers a part of the canal from the front",
+  "ear.w28": "the inner edge is next to the cheek",
+  "ear.w29": "it is soft and has a good hold",
+  "ear.w30": "there is no cartilage in it",
+  "ear.w31": "both are normal",
+  "ear.w32": "in a guide head it lies near the height of the bottom of the nose",
+  "ear.w33": "skin and fat, no cartilage",
+  "ear.w34": "rim and cheek meet there",
+  "ear.w35": "soft tissue changes over the years",
+  "place.i1": "What is missing?",
+  "place.i1.why": "Rim over valley, flap over opening: such overlaps make it deep.",
+  "place.i2": "Where does it belong?",
+  "place.i2.why": "The jaw goes up to the ear. In a side view the ear lies just behind the middle.",
+  "place.i3": "How do you get it?",
+  "place.i3.why": "A right ear is about the mirror picture of the left one.",
+  "place.i4": "Where does its rolled rim lie?",
+  "place.i4.why": "The rim lies toward the back of the head. The face is on the left, so the back is on the right.",
+  "place.i5": "On which side of the ear is the small flap?",
+  "place.i5.why": "The flap is next to the cheek, and the face is on the right.",
+  "place.i6": "What is wrong?",
+  "place.i6.why": "From the front you see the ear from its edge.",
+  "place.i7": "What happens to the far ear?",
+  "place.i7.why": "The head itself covers it.",
+  "place.i8": "Where do the ears go?",
+  "place.i8.why": "The face turns down round the neck. The ears lie farther back and seem to rise.",
+  "place.i9": "Where do the ears seem to go?",
+  "place.i9.why": "The nose rises, the ears stay back and look low.",
+  "place.i10": "What do you see in many heads?",
+  "place.i10.why": "In many people the upper end leans back. How much differs.",
+  "place.i11": "What do you draw?",
+  "place.i11.why": "Both kinds are normal.",
+  "place.i12": "Is it a mistake?",
+  "place.i12.why": "Guides are for a start. Ears of old people are often longer.",
+  "place.i13": "Which part throws a thin shadow into the valley?",
+  "place.i13.why": "The rim hangs over the valley like a small roof.",
+  "place.i14": "What do you leave light?",
+  "place.i14.why": "Light passes through thin parts and comes out weaker and warmer.",
+  "place.i15": "Which two places do you change first?",
+  "place.i15.why": "Two steps are enough for depth in usual light.",
+  "place.i16": "Which order works?",
+  "place.i16.why": "Large form, large parts, small folds.",
+  "place.i17": "How do you draw it?",
+  "place.i17.why": "It belongs to this portrait.",
+  "place.i18": "What does that tell you?",
+  "place.i18.why": "A part of the ear lies above the level line.",
+  "place.i19": "What do you answer?",
+  "place.i19.why": "Left and right match about, not exactly.",
+  "place.i20": "What is odd?",
+  "place.i20.why": "Bowl and flap lie next to the cheek, the rim runs round behind them.",
+  "place.i21": "What helps you to put the lobe at the right height?",
+  "place.i21.why": "The guide works with the part that you can see.",
+  "place.i22": "What do you do?",
+  "place.i22.why": "It belongs to this person.",
+  "place.i23": "What do you do next to make it an ear?",
+  "place.i23.why": "The ear is made of rises and hollows.",
+  "place.i24": "How high is the ear, by the guide?",
+  "place.i24.why": "From 9 to 14 are 5 centimeters.",
+  "place.i25": "How high is the ear, by the guide?",
+  "place.i25.why": "From 6 to 10 are 4 centimeters.",
+  "place.i26": "How high is the ear, by the guide?",
+  "place.i26.why": "From 12 to 18 are 6 centimeters.",
+  "place.i27": "Where does the ear lie?",
+  "place.i27.why": "By the guide it goes from the brows to the bottom of the nose: from 8 to 13.",
+  "place.i28": "Where does the ear lie?",
+  "place.i28.why": "By the guide it goes from the brows to the bottom of the nose: from 8 to 13.",
+  "place.i29": "Where does the ear lie?",
+  "place.i29.why": "By the guide it goes from the brows to the bottom of the nose: from 7 to 12.",
+  "place.i30": "Where does the ear lie?",
+  "place.i30.why": "By the guide it goes from the brows to the bottom of the nose: from 10 to 16."
+ }
+}

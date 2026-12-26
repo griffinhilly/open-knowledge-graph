@@ -26,60 +26,80 @@ status: validated
 # Alignment and Proximity in Layout
 
 ## Core Idea
-Alignment and proximity are the two layout principles that most directly signal organization and intent to the viewer. Every element on a page should have a visual connection to something else — random placement destroys credibility. Edge alignment (left, right, center, top, bottom) creates invisible lines that bind compositions together. Proximity communicates belonging: elements placed near each other are understood as related, regardless of whether a label says so. Together, these principles reduce the cognitive effort required to read a layout by translating spatial relationships into semantic ones. Optical alignment — adjusting mathematically centered elements slightly to feel visually centered — is the advanced refinement that separates professional from amateur work.
+Things are aligned when they share a line: their left edges, right edges or middles. Shared lines make a page look ordered, while near misses look like slips. Things that stand close together are seen as a group. So align what shares a job, and put close together what belongs together. Some shapes, such as triangles, look off center even when measured right, so people move them a little.
 
 ## How It's Best Learned
-Audit a design by drawing alignment lines: are elements aligned to a shared edge or a grid column? Group all elements that belong together and measure their spacing — does proximity match semantic relationships? Correct any violations.
+Take a printed page and a ruler. Work alone or with any partner.
+
+1. Choose a few things on the page.
+2. Write down the left edge of each in millimeters.
+3. Count the different numbers. Circle the near misses.
+4. Work out two middles: add the left and right edge, then halve.
+5. Now measure gaps. Which is smaller, the gap inside a group or between groups?
+6. Write six short lines on six slips. Lay them on at most three upright lines.
+7. Cut out a triangle. Set it in a circle by measure, then by eye.
+
+If you are stuck, draw one single upright line and bring everything to it. Then allow a second line.
 
 ## Common Misconceptions
-- Center alignment is always the safest choice — it creates weak compositions with no dominant visual axis and is the hardest to use well.
-- Optical alignment is a matter of taste — it is a measurable perceptual correction required because the human eye does not perceive geometric centers as visual centers.
+- “Centered is always the safe choice.” It works well for a few short lines; in long texts every line starts at another place.
+- “Nearly on the line is good enough.” Two millimeters off looks like a slip, so meet the line or stay clearly away.
+- “A shape centered by its edges always looks centered.” In a triangle, more of the area lies near the flat side.
+- “If all is aligned, the groups are clear.” The gaps decide what belongs together.
 
 ## Questions
 
 ```yaml
-- question: "A business card has a name, job title, phone number, and email address. Which arrangement best applies the principle of proximity to communicate organization?"
+- question: "A card has name, job, phone and e-mail, all on one left edge with equal gaps. What shows best that these are two pairs?"
   type: multiple-choice
   options:
-    - "All four items equally spaced in a single column with identical gaps between each"
-    - "Name and job title grouped closely together at the top, phone and email in a tighter cluster below, with clear white space between the two groups"
-    - "All items centered horizontally with slightly larger gaps between name and title than between phone and email"
-    - "Items arranged in a single row across the card to minimize vertical space"
-  answer: 1
-  explanation: "Proximity encodes semantic relationships spatially: items that belong together should sit near each other, and groups should be visually separated by white space. The name and title describe the same person; the phone and email are contact methods — two distinct categories. Grouping them separately allows the viewer to parse the structure before reading a single word. Equal spacing (option A) treats all four items as equally related, erasing the categorical distinction. The white space between groups is not empty — it is doing active organizational work."
+    - "centering all four lines"
+    - "larger letters for the e-mail"
+    - "a larger gap after the job"
+    - "a second left edge for the name"
+  answer: 2
+  explanation: "The left edge may stay. The larger gap in the middle makes two groups: who it is, and how to reach them."
 
-- question: "A design student believes center alignment is the safest default choice because it looks balanced and formal. What is the most accurate critique of this reasoning?"
+- question: "Why is a long story hard to read when all its lines are centered?"
   type: multiple-choice
   options:
-    - "Center alignment is inappropriate for any professional context and should be avoided entirely"
-    - "Center alignment creates weak compositions with no dominant visual axis and ragged edges on both sides, making it the hardest alignment to use well — not the safest"
-    - "Center alignment is safe for headings but cannot be used for body copy or captions"
-    - "Center alignment works well in most situations but creates problems only when text lengths vary widely"
-  answer: 1
-  explanation: "The 'center alignment is safe' instinct is one of the most common beginner errors. Center alignment creates a symmetrical axis, but with ragged irregular edges on both sides, it produces compositions with no clear visual anchor. Left alignment gives a strong, consistent left edge that the eye can track. The feeling of 'balance' that center alignment produces is real but weak — it distributes weight evenly rather than creating deliberate structure. Center alignment is appropriate in limited contexts (short headlines, invitations) but is the hardest to execute well, not the easiest."
+    - "Every line starts at another place."
+    - "The lines get longer."
+    - "Centered letters are smaller."
+    - "The gaps between the words get smaller."
+  answer: 0
+  explanation: "After each line your eye must look for the next beginning. In an invitation with four short lines that hardly matters."
 
-- question: "A circle centered mathematically in a square by its bounding box will appear to sit slightly low, requiring an upward optical adjustment to look centered."
-  type: true-false
-  answer: false
-  explanation: "The circle appears to float slightly *high*, not low. The eye perceives the visual center of mass (roughly the centroid), which for a circle is the geometric center — but the bounding box of a circle has more visual 'weight' below center due to how we perceive area. Professional designers nudge circular elements slightly below mathematical center to achieve perceptual center. The specific direction matters less here than the principle: mathematical center and visual center are not the same, and optical alignment is a measurable perceptual correction, not subjective taste."
-
-- question: "When every element on a page shares a visual edge or axis with at least one other element, the composition has alignment — and removing that shared edge makes elements feel scattered and accidental."
+- question: "A circle that is centered by its edges also has its center of area in the middle."
   type: true-false
   answer: true
-  explanation: "Alignment creates invisible lines through the composition. When a heading, paragraph, and image all share a left edge, the eye perceives a unified structure even without visible borders. Break that alignment — move one element slightly — and the composition immediately feels disorganized. This is why auditing a design by drawing alignment lines is a standard diagnostic technique: if elements cannot be connected to invisible shared axes, they need repositioning."
+  explanation: "A circle is equal in all directions. In a triangle it is different: the center of area lies a third of the way from the flat side."
 
-- question: "Why does proximity communicate semantic relationships without relying on labels or headings, and how does white space contribute to that effect?"
+- question: "Left edges at 20, 20 and 22 millimeters look like a clear, meant step."
+  type: true-false
+  answer: false
+  explanation: "Two millimeters look like a slip. A meant step must be easy to see, for example 20 and 30."
+
+- question: "A title goes from 20 to 80 millimeters, a photo from 30 to 70, a text from 10 to 90. Which line do they share? Work it out."
   type: short-answer
-  answer: "The brain interprets spatial closeness as evidence of conceptual relatedness — this is the Gestalt principle of proximity. Elements placed near each other are grouped perceptually before any reading occurs; the structure is visible from a distance. White space between groups acts as a visual barrier that signals separation, just as physical distance signals distinctness. When proximity is correct, viewers parse the layout's categories instantly. When it is wrong, viewers must read every label to understand what goes together, which increases cognitive effort and slows comprehension."
-  explanation: "This is why proximity is such a powerful layout tool: it works pre-attentively, before conscious reading begins. A well-designed business card communicates its structure at a glance even to someone who cannot read the language. The corollary is that incorrect proximity is actively misleading — placing unrelated elements near each other creates a false impression of relationship that labels then have to correct."
+  answer: "The middle: (20 + 80) ÷ 2 = 50, (30 + 70) ÷ 2 = 50, (10 + 90) ÷ 2 = 50. The left and right edges all differ."
+  explanation: "Three different left edges do not mean disorder. Always work out the middles before you decide."
 ```
 
 ## Explainer
 
-From your work with grid systems, you know that layout is fundamentally about creating structure — columns, rows, and margins that organize content into a predictable framework. Alignment and proximity are the principles that make that structure legible to the human eye. A grid gives you the scaffolding; alignment and proximity tell you how to place elements on that scaffolding so that viewers instantly understand what belongs together, what is separate, and where to look next.
+When you lay out a page, ask two questions about each thing on it. Which line does it share? What does it stand close to?
 
-**Alignment** means that every element on a page shares a visual edge or axis with at least one other element. Think of it as invisible lines running through your composition. When a heading, a paragraph, and an image all share a left edge, the eye perceives them as part of a unified column — even if no visible border connects them. Break that alignment and the elements feel scattered, accidental. The most common alignment types are left-aligned (strong, readable, the default for body text in left-to-right languages), right-aligned (useful for secondary information or captions), and center-aligned. Center alignment deserves special caution: it creates a weak, symmetrical axis with ragged edges on both sides, making it the hardest alignment to use well. Beginners reach for center alignment because it feels "safe," but it actually produces compositions with no clear visual anchor.
+Three lines can be shared: the left edge, the right edge and the middle. Things that share one of these are aligned.
 
-**Proximity** is the spatial expression of relationship. Elements placed close together are perceived as a group — this is a direct application of the Gestalt principle of proximity you may have encountered. On a business card, the name and job title sit close together because they describe the same person; the phone number and email sit in a separate cluster because they are a different category of information. The white space between groups is not empty — it is doing active organizational work. When proximity is wrong, viewers have to read labels and headings to understand what goes with what; when proximity is right, the structure is self-evident before a single word is read.
+Here is an example, in millimeters. A title runs from 20 to 60, a picture from 20 to 90, and a text from 22 to 85. The left edges are 20, 20 and 22, which is nearly the same. The right edges are 60, 90 and 85, so they do not match. The middles are 40, 55 and 53.5, so they do not match either. The text is off by 2 on the left. Move it so that it runs from 20 to 83. Now all three share the left edge.
 
-The advanced skill is **optical alignment** — adjusting elements so they *look* aligned even when they are not mathematically centered. A triangle centered in a square by its bounding box will appear to lean slightly, because the eye finds the visual center of mass (the centroid), not the geometric center. Circular elements centered by their bounding box next to rectangular text will appear to float slightly high. Professional designers learn to nudge elements a pixel or two off mathematical center to achieve perceptual center. This is not subjective taste — it is a measurable correction for how human vision processes shape. The difference between amateur and professional layout often comes down to whether alignment is geometric (computer-measured) or optical (eye-measured).
+Left edges suit running text in English. Arabic and Hebrew run from right to left, so there it is the right edge. Text with a straight left edge is called left-aligned. With a straight right edge it is right-aligned, and with both edges straight, justified. Numbers in a column are lined up by their decimal points. Centering is fine for a few short lines.
+
+Now look at what stands near what. A label belongs near its box, and a name near its job. The gap inside a group is smaller than the gap between groups.
+
+Sometimes measuring is not enough. Picture a triangle like the one on a play button, 60 wide. The middle of its box is 30 from the flat side. Its center of area, the balance point of its surface, is only 20 from that side. So it can look pushed toward the flat side. Move it 10 toward the point and look.
+
+A circle has no such trouble, because both centers are one point. In letters, the round O is drawn a little taller than H, by about 1 to 3 percent. Then both look equally tall.
+
+Whether something looks right, other people can tell you. Show them both versions without saying which is which.

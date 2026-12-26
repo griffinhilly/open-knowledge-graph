@@ -24,59 +24,90 @@ status: validated
 # Door and Window Adjustment and Alignment
 
 ## Core Idea
-Doors and windows that don't close smoothly, stick, or leave gaps can often be adjusted by shimming the frame or tightening hinges and hardware. Proper alignment prevents air leaks, improves function, and extends component life.
+Many doors and windows that stick need a small move and no new door. Try a loose screw first, then a shim (a thin wedge or card), then a new part. A shim behind the lower hinge lifts the latch side, and one behind the upper hinge lowers it. Change one thing, then test again. A grown-up does the work, because doors are heavy; you measure, draw and test.
 
 ## How It's Best Learned
-Practice on a door with problems. Use shims to adjust frame position until the door operates smoothly. Learn to identify binding points and understand how small adjustments significantly affect function.
+1. Ask how old the home is. If it was built before 1978, or nobody knows, leave painted doors and windows that rub alone: rubbing can make lead dust. Use the paper door.
+2. Open and shut the door slowly and watch the gap. Do not shut yourself in behind a door that jams.
+3. Pull a strip of paper around the shut door and note where it holds.
+4. Look at the screws of each hinge, and touch none.
+5. Draw the door with its gaps, larger than they are.
+6. Use the paper door from the card to find which way it must turn.
+7. Give a grown-up the drawing and the first thing to try.
+8. After each change, test again and write it down.
+
+Fingers stay away from the hinge side.
+
+If you are stuck, ask: is only one door affected, or many?
+
+Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up.
 
 ## Common Misconceptions
-A sticking door requires replacement (usually fixable with adjustment); shimming permanently weakens the frame structure (proper shimming is structural); all gaps indicate poor installation or settling (can be simple adjustment issues).
+- “It sticks, so we need a new one.” Often a screw or a thin card is enough.
+- “A shim weakens the frame.” Frames are set with shims from the start.
+- “Rubbing means planing.” Wood that is gone does not come back in the dry season.
+- “The shim always goes to the place that rubs.” It goes behind a hinge, on the other side.
+- “More changes give a faster result.” Then nobody knows what helped.
 
 ## Questions
 
 ```yaml
-- question: "A door sags and scrapes the floor on the latch side. What should you check first?"
+- question: "A door has sunk and scrapes the floor on the latch side. What does a grown-up check first?"
   type: multiple-choice
   options:
-    - "The door frame needs to be rebuilt — sagging indicates a structural failure"
-    - "The hinge screws on the hinge side are likely loose and need tightening"
-    - "The door itself must be trimmed at the bottom to clear the floor"
-    - "The floor has settled and requires leveling before the door can be adjusted"
+    - "The floor under the house"
+    - "The screws of the top hinge"
+    - "The height of the door, to cut it"
   answer: 1
-  explanation: "A door that sags and scrapes almost always has loose hinge screws — the hinge is no longer holding the door in its correct position. Tightening the screws is the first and often the entire fix. The common misconception is to assume the problem is structural (frame or floor), which leads people to undertake expensive work when simple hardware adjustment would solve it."
+  explanation: "A loose top hinge lets the door lean, and the far corner sinks. Tightening costs nothing and can be undone. Cutting cannot."
 
-- question: "When shimming behind a hinge to reposition a door frame, the shim..."
+- question: "What do shims do behind a new door frame?"
   type: multiple-choice
   options:
-    - "Creates a weak point in the frame that will need reinforcement later"
-    - "Is purely spacial — it positions the frame but does not bear structural load"
-    - "Transfers force to the structural framing, strengthening the assembly when correctly placed"
-    - "Works by compressing the wood and should be removed once the frame has set"
-  answer: 2
-  explanation: "This is the key misconception about shimming: people assume inserting a wedge weakens the frame. In reality, shims transfer load to the structural rough opening — they are load-bearing elements. Proper shimming doesn't weaken the frame; it restores correct force distribution. This is why shimming is considered a structural fix, not a temporary patch."
+    - "They weaken it at that spot"
+    - "They hold it straight on the studs"
+    - "They come out when the paint is dry"
+  answer: 1
+  explanation: "There is always some space around a new frame. Wedges in pairs fill it at the hinges and the latch. Without them the frame could bend."
 
-- question: "A stripped screw hole in a door hinge can be repaired by filling it with wooden toothpicks and wood glue, letting it dry, trimming flush, and re-driving the screw."
+- question: "A grown-up can refill a worn screw hole in a hinge with thin wood and wood glue."
   type: true-false
   answer: true
-  explanation: "This is a standard repair technique that works reliably. The wood filler (toothpicks and glue) fills the stripped void and gives the screw fresh wood fibers to grip. It restores the mechanical strength of the connection without needing to replace the hinge or the door jamb. This illustrates the broader principle: most door hardware problems are fixable with simple techniques, not replacement."
+  explanation: "When the glue is dry, the screw finds fresh wood to bite into. First a grown-up wedges the door, because it is heavy."
 
-- question: "A double-hung window that won't stay open in the raised position typically requires a full window replacement, since the sash mechanism cannot be repaired separately."
+- question: "A window that slides down by itself must be replaced as a whole."
   type: true-false
   answer: false
-  explanation: "A window that won't stay open has a weakened or broken balance spring — the spring-loaded mechanism that counterbalances the sash weight. Balance springs are replaceable parts that can be ordered by window brand and size. This is a component repair, not a whole-unit replacement. The broader misconception — that malfunctioning windows or doors need full replacement — is the most expensive mistake homeowners make."
+  explanation: "Mostly the spring that carries the sash is worn, and it can be ordered. It is under tension, so a trained person changes it. Until then nobody puts hands under the sash."
 
-- question: "Why does proper shimming strengthen rather than weaken a door frame assembly?"
+- question: "All hinge screws are tight. The latch corner scrapes the floor. Behind which hinge goes the shim, and why?"
   type: short-answer
-  answer: "Shims transfer load from the door frame to the structural rough opening (the framing around the opening). Without shims, the frame floats without proper support; with shims correctly placed, force is distributed to the structural framing members. This is why shimming is considered structural — it creates load paths that didn't exist before."
-  explanation: "The intuition that 'adding something thin must create a weak point' is wrong. A shim under compression between two structural members bridges the gap between them and makes the assembly act as a unit. This is the same principle used in construction everywhere: tapered wedges and shims are used precisely because they can transmit compressive loads effectively."
+  answer: "Behind the lower one. It pushes the bottom of the door out, so the door turns and the latch side rises."
+  explanation: "A shim behind the upper hinge would turn it the other way and make it scrape more. A paper model shows it in a minute."
 ```
 
 ## Explainer
 
-Your troubleshooting prerequisite taught you to diagnose *what* is wrong with a door or window — where it sticks, where it gaps, whether the problem is in the hardware or the frame. Adjustment and alignment is the next step: actually fixing what you diagnosed. The key insight is that most door and window problems are mechanical, not structural — they can be corrected with simple hardware adjustments or shimming without replacing any components.
+A door that sticks often needs only a small move. There are four answers, tried in this order. A loose screw is tightened, or its worn hole is refilled. A shim is set where all is tight but something sits too deep. A broken or worn part is replaced. And some faults call for a trained person.
 
-For doors, the **hinge** is the first place to look. A door that sags and scrapes the floor or binds on the latch side almost always has loose hinge screws on one or more leaves. Tightening those screws is often the entire fix. If screws spin freely because the holes are stripped, insert wooden toothpicks or a golf tee into the holes with wood glue, let it dry, trim flush, and re-drive the screw — this fills the void and gives the screw fresh material to grip. For a door that rubs against the top of the frame on the latch side, the top hinge may need to be recessed slightly deeper into the jamb (a process called "mortising") or the door may need the hinge side adjusted inward by shimming behind the lower hinge.
+A shim is a thin wedge or a piece of card. Behind a hinge, it pushes that end of the door out. The door hangs on two hinges, so it turns a little.
 
-**Shimming** is the core technique for frame-level adjustment. A shim is a thin tapered wedge — most often cedar — driven behind a framing component to push it into the correct position. When a door frame is out of square (a common result of house settling or poor original installation), shimming behind one hinge or behind the strike plate area can bring everything back into alignment without touching the rough opening. Shims are load-bearing when correctly placed: they transfer force to the structural framing, which is why proper shimming strengthens rather than weakens the assembly.
+A shim behind the lower hinge lifts the latch side. A shim behind the upper hinge lowers it. Equal shims behind both move the door straight toward the latch.
 
-For windows, **sash adjusters** and **balance springs** govern how smoothly the sash slides. A double-hung window that won't stay open has a broken or weakened balance spring — replaceable parts that can be ordered by window brand and size. A casement window that gaps on one side usually has a worn or bent **hinge arm**; replacing the arm restores the sweep geometry that creates a proper seal. The general principle is the same as doors: identify which component is out of position or worn, adjust it mechanically before assuming the whole unit needs replacement. A door or window that costs $500–$2,000 to replace often costs $10 in hardware and 30 minutes to fix properly.
+Here is one example from start to end. A bedroom door is 30 inches wide, and its hinges are 60 inches apart. The latch corner scrapes the floor. All the screws are tight.
+
+A grown-up wedges the door, so that it cannot fall. Then a card 1/8 inch thick goes behind the lower hinge. The latch edge rises 1/16 inch, because 30 is half of 60.
+
+You can try the direction first with a paper door, which costs nothing. After the change, open and shut the real door. Test it a second time after a week of rain.
+
+If the door had rubbed above, near the latch, the card would go behind the upper hinge.
+
+Windows have their own parts: springs, cranks and rubber strips. A worn part is replaced. A window spring is under tension, so a trained person handles it.
+
+Some signs mean stop and call. These are many doors sticking at once, soft wood, cracked glass and old paint. So is anything outside an upper window. Remember that each bedroom needs a window or door that opens at once in a fire.
+
+Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up.
+
+A wall can hide live cables, pipes and gas lines. Nobody cuts, drills or screws into it before knowing what is behind it.
+
+If you rent: tell the landlord in writing, with a dated photo; change nothing yourself.

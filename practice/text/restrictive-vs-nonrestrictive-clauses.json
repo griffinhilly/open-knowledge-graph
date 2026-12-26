@@ -1,0 +1,184 @@
+{
+ "title": "Which one, or just more about it?",
+ "intro": "You are learning when a clause tells which one is meant, and when it only adds something.",
+ "errors": {
+  "marks-off-what-is-needed": {
+   "means": "You set off a part that picks out. The sentence can be read without it, so it seems extra.",
+   "next": "Lift it out and see whether the sentence is still true."
+  },
+  "needs-what-is-extra": {
+   "means": "You took an extra for a needed part. It is interesting, so it seems important.",
+   "next": "Ask whether you know who is meant before the clause begins."
+  },
+  "needs-more-facts": {
+   "means": "You said that more facts are needed, though the words decide. You may be careful.",
+   "next": "Ask whether there can be more than one of them."
+  },
+  "decides-without-the-facts": {
+   "means": "You decided though the words leave it open. One picture may have come first.",
+   "next": "Ask how many there may be. The sentence may not say."
+  },
+  "reads-over-the-commas": {
+   "means": "You read a clause with commas as if it picked some out. Commas are small.",
+   "next": "Say “by the way” before the clause."
+  },
+  "overlooks-that-commas-are-missing": {
+   "means": "You read a clause without commas as if it told of all. It can sound like an extra.",
+   "next": "Say “only those” before the clause."
+  },
+  "adds-a-fact": {
+   "means": "You added something that is not said, though it is likely.",
+   "next": "Ask which word says so."
+  }
+ },
+ "tasks": {
+  "needed-extra-or-ask-first": {
+   "title": "Needed, extra or ask first?",
+   "about": "This checks that you can tell whether a part picks out, only adds or needs more facts."
+  },
+  "can-both-be-true": {
+   "title": "Can both be true?",
+   "about": "This checks that you can use the commas to see which second sentence cannot be true."
+  },
+  "two-worlds-for-one-sentence": {
+   "title": "Two worlds, one sentence",
+   "materials": "paper, pencil",
+   "setup": "A sentence with no commas:\n{l}",
+   "say": "Draw two small pictures: a world with one of them or with all, and a world with several. Write the sentence under each, with or without commas. Compare:\n{a}\nAnd:\n{b}\nRead both aloud. Some voices drop at the commas, others do not. What else could show it? Tell a friend why nobody could mark your first sentence right or wrong.",
+   "watch": [
+    {
+     "see": "If you put only one comma:",
+     "means": "Then the subject and verb are cut apart.",
+     "next": "Use two or none, and at the end let the period take the second place."
+    },
+    {
+     "see": "If both pictures look alike:",
+     "means": "The number is missing.",
+     "next": "Draw all the cousins or all the lamps."
+    },
+    {
+     "see": "If you say that commas make it more correct:",
+     "means": "Each fits its own world.",
+     "next": "Ask how many there are."
+    },
+    {
+     "see": "If you use “that” between commas:",
+     "means": "After a comma, “who” or “which” does this job.",
+     "next": "Change the word or take the commas out."
+    }
+   ]
+  },
+  "the-costly-comma": {
+   "title": "The costly comma",
+   "materials": "paper, pencil",
+   "setup": "A line from an agreement between friends:\n{l}",
+   "say": "Who or what is meant, word for word? A case:\n{q}\nArgue for one side, then for the other, using only the words on the paper. Rewrite the line so that both sides must read it alike, for example:\n{f}\nExplain what your repair does besides the commas.",
+   "watch": [
+    {
+     "see": "If you say that everybody knows what is meant:",
+     "means": "Then nobody would need to write an agreement.",
+     "next": "Play the one who wants to win."
+    },
+    {
+     "see": "If your repair hangs on a comma alone:",
+     "means": "A comma is easily lost in copying.",
+     "next": "Use “every … who” or “only those that.”"
+    },
+    {
+     "see": "If you change what the line grants:",
+     "means": "That is a new agreement.",
+     "next": "Ask what both wanted at first."
+    },
+    {
+     "see": "If both sides can still argue:",
+     "means": "That is a good find.",
+     "next": "Say it with a number or a list."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "need": "All commas are left out. What does the part in capital letters do? Tap one. Then tap the check mark.",
+  "need.n": "Without it, the sentence says something else, or nobody knows who is meant.",
+  "need.x": "Who or what is meant is clear before the part begins.",
+  "need.e": "The words do not tell whether there is one or several, so both ways can be right.",
+  "need.n1": "Without it, everyone would have to ring.",
+  "need.x1": "We have only one sun.",
+  "need.e1": "With one brother you need commas, and with more than one you need none.",
+  "need.n2": "Without it, the speaker would say they had never met a cat.",
+  "need.x2": "The name says which lake it is.",
+  "need.e2": "There may be one dog in the story or several.",
+  "need.n3": "The words “the only person” need to be told in what.",
+  "need.x3": "There is only one left thumb.",
+  "need.e3": "She may have one uncle or more.",
+  "need.n4": "Without it, nobody at all would go near the pit.",
+  "need.x4": "The name says who it is.",
+  "need.e4": "All may have come by boat, or only some.",
+  "need.n5": "He did not find every coin in the world.",
+  "need.x5": "There is only one letter A.",
+  "need.e5": "This may be one neighbor of several, or the only one.",
+  "need.n6": "The words “the kind of man” say nothing yet.",
+  "need.x6": "We have one planet.",
+  "need.e6": "All the cookies may have been burned, or only some.",
+  "need.n7": "Without it, all people would have to take that path.",
+  "need.x7": "A person has one nose.",
+  "need.e7": "There may be one shed or several.",
+  "need.n8": "The clause tells what thing is meant.",
+  "need.x8": "The number says which year it is.",
+  "need.e8": "All the teachers may have been tired, or only some.",
+  "need.n9": "Only the shiny things in the box are meant.",
+  "need.x9": "The speaker means the one well-known city.",
+  "need.e9": "He may have one cousin or more.",
+  "need.n10": "The clause tells first in what.",
+  "need.x10": "It speaks of human hearts in general, all of them.",
+  "need.e10": "We may have slept in all the rooms or only some.",
+  "infer.i1": "Which sentence cannot be true if the first one is? Tap one. Then tap the check mark.",
+  "infer.i1.why": "The commas say it of all these cups.",
+  "infer.i2": "Which sentence cannot be true if the first one is? Tap one. Then tap the check mark.",
+  "infer.i2.why": "Only the cracked ones went into the trash.",
+  "infer.i3": "Which sentence cannot be true if the first one is? Tap one. Then tap the check mark.",
+  "infer.i3.why": "The commas say it of all my sisters.",
+  "infer.i4": "Which sentence cannot be true if the first one is? Tap one. Then tap the check mark.",
+  "infer.i4.why": "The clause picks one out of several.",
+  "infer.i5": "Which sentence cannot be true if the first one is? Tap one. Then tap the check mark.",
+  "infer.i5.why": "The commas say it of all the hikers.",
+  "infer.i6": "Which sentence cannot be true if the first one is? Tap one. Then tap the check mark.",
+  "infer.i6.why": "The hikers with water did not turn back.",
+  "infer.i7": "Which sentence cannot be true if the first one is? Tap one. Then tap the check mark.",
+  "infer.i7.why": "All the keys hung by the door, and all are gone.",
+  "infer.i8": "Which sentence cannot be true if the first one is? Tap one. Then tap the check mark.",
+  "infer.i8.why": "An added clause is still a statement, so it has to be true.",
+  "infer.i9": "Which sentence cannot be true if the first one is? Tap one. Then tap the check mark.",
+  "infer.i9.why": "All of these songs come from his school days.",
+  "infer.i10": "Which sentence cannot be true if the first one is? Tap one. Then tap the check mark.",
+  "infer.i10.why": "The clause picks out songs from his school days, so there must be some.",
+  "infer.i11": "Which sentence cannot be true if the first one is? Tap one. Then tap the check mark.",
+  "infer.i11.why": "The added clause says where the mayor was.",
+  "infer.i12": "Which sentence cannot be true if the first one is? Tap one. Then tap the check mark.",
+  "infer.i12.why": "The commas say it of all these trees.",
+  "infer.i13": "Which sentence cannot be true if the first one is? Tap one. Then tap the check mark.",
+  "infer.i13.why": "The clause sets a condition, and ten years are too few.",
+  "infer.i14": "Which sentence cannot be true if the first one is? Tap one. Then tap the check mark.",
+  "infer.i14.why": "The rule touches only those who are late.",
+  "infer.i15": "Which sentence cannot be true if the first one is? Tap one. Then tap the check mark.",
+  "infer.i15.why": "With commas, all the players were late.",
+  "infer.i16": "Which sentence cannot be true if the first one is? Tap one. Then tap the check mark.",
+  "infer.i16.why": "The added clause is a statement too.",
+  "infer.i17": "Which sentence cannot be true if the first one is? Tap one. Then tap the check mark.",
+  "infer.i17.why": "The clause picks out the one without a bell.",
+  "infer.i18": "Which sentence cannot be true if the first one is? Tap one. Then tap the check mark.",
+  "infer.i18.why": "The clause says who cooked the soup.",
+  "infer.i19": "Which sentence cannot be true if the first one is? Tap one. Then tap the check mark.",
+  "infer.i19.why": "The sentence keeps its person without the clause, but the clause itself still says something.",
+  "infer.i20": "Which sentence cannot be true if the first one is? Tap one. Then tap the check mark.",
+  "infer.i20.why": "There are other rooms, so not all face the harbor.",
+  "infer.i21": "Which sentence cannot be true if the first one is? Tap one. Then tap the check mark.",
+  "infer.i21.why": "The clause says it of both twins.",
+  "infer.i22": "Which sentence cannot be true if the first one is? Tap one. Then tap the check mark.",
+  "infer.i22.why": "The clause picks out exactly these books.",
+  "infer.i23": "Which sentence cannot be true if the first one is? Tap one. Then tap the check mark.",
+  "infer.i23.why": "A noun between commas adds a statement, just as a clause does.",
+  "infer.i24": "Which sentence cannot be true if the first one is? Tap one. Then tap the check mark.",
+  "infer.i24.why": "The clause gives the time of the first train."
+ }
+}

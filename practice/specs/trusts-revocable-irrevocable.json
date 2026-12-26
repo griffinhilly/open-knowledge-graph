@@ -1,0 +1,1445 @@
+{
+ "topic": "trusts-revocable-irrevocable",
+ "learner": "self",
+ "understand": {
+  "what": "a trust: one person hands things over so that a second looks after them for a third, by written rules",
+  "roles": "the maker (grantor) writes the rules; the trustee looks after it; the beneficiary receives. One person can have more than one role",
+  "rev": "revocable: the maker can change or end it while alive; it does not keep creditors away",
+  "irr": "irrevocable: in most cases the maker cannot take things back; what is given away may be out of reach of later creditors",
+  "fund": "a trust holds only what was put into its name",
+  "why": "reasons: a child is too young, a person needs help for life, no court case for what is inside, somebody can step in at an illness",
+  "cost": "a trust costs money and work; many people do well with a will and forms"
+ },
+ "can": {
+  "role": {
+   "claim": "recognize",
+   "does": "tells the three roles in a trust apart"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "tells a revocable trust from an irrevocable one"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "works out what a trust holds and what each one receives"
+  },
+  "gap": {
+   "claim": "explain",
+   "does": "finds what is wrong or missing in a plan with a trust"
+  },
+  "write": {
+   "claim": "transfer",
+   "does": "writes rules for a small trust and tests them"
+  }
+ },
+ "errors": {
+  "whodoesthis-as-m": {
+   "looks": "puts something else under \"the maker\"",
+   "suggests": "may take the one who follows the rules for the one who wrote them",
+   "next": "who decided this in the first place?"
+  },
+  "whodoesthis-as-t": {
+   "looks": "puts something else under \"the trustee\"",
+   "suggests": "may take the maker or the receiver for the one who does the work",
+   "next": "who holds the money and follows the rules?"
+  },
+  "whodoesthis-as-b": {
+   "looks": "puts something else under \"the beneficiary\"",
+   "suggests": "may take one who gives or works for the one who receives",
+   "next": "who is better off in the end?"
+  },
+  "whichkind-as-r": {
+   "looks": "puts something else under \"the kind that can be changed\"",
+   "suggests": "may think that every trust can be changed",
+   "next": "what did the maker give up?"
+  },
+  "whichkind-as-i": {
+   "looks": "puts something else under \"the kind that cannot be changed\"",
+   "suggests": "may think that the maker always gives up control",
+   "next": "can the maker still take it back?"
+  },
+  "whichkind-as-b": {
+   "looks": "puts something else under \"both kinds\"",
+   "suggests": "may think that the two kinds are alike here",
+   "next": "would this change if the maker gave up control?"
+  },
+  "counts-all-owned": {
+   "looks": "counts everything the person owns",
+   "suggests": "it all belongs to the person",
+   "next": "which things were put into the name of the trust?"
+  },
+  "counts-the-left-out": {
+   "looks": "gives what is outside",
+   "suggests": "may have answered another question",
+   "next": "the other pile"
+  },
+  "one-thing-only": {
+   "looks": "counts one thing only",
+   "suggests": "may have stopped early",
+   "next": "go through the list once more"
+  },
+  "one-inside": {
+   "looks": "gives one of the things that are inside",
+   "suggests": "may have answered another question",
+   "next": "what was never moved?"
+  },
+  "forgets-the-cost": {
+   "looks": "shares before the cost is taken off",
+   "suggests": "may have missed a line",
+   "next": "the cost comes off first"
+  },
+  "whole-pot": {
+   "looks": "gives the whole amount",
+   "suggests": "may have stopped early",
+   "next": "how many shares are there?"
+  },
+  "one-share-too-many": {
+   "looks": "counts one person too many",
+   "suggests": "the trustee is named, too",
+   "next": "who receives?"
+  },
+  "intent-is-enough": {
+   "looks": "counts what was only planned",
+   "suggests": "the person wanted it",
+   "next": "was the paper for it changed?"
+  },
+  "counts-the-inside": {
+   "looks": "gives what is inside",
+   "suggests": "may have answered another question",
+   "next": "the other pile"
+  },
+  "one-share-too-few": {
+   "looks": "leaves one person out",
+   "suggests": "may have counted wrongly",
+   "next": "read the names again"
+  },
+  "signed-is-done": {
+   "looks": "thinks that signing is all",
+   "suggests": "the paper looks finished",
+   "next": "what does the trust hold?"
+  },
+  "trustee-owns": {
+   "looks": "takes the trustee for the owner",
+   "suggests": "the trustee signs everything",
+   "next": "for whom?"
+  },
+  "trust-is-a-shield": {
+   "looks": "takes every trust for a shield",
+   "suggests": "the word sounds safe",
+   "next": "can the maker take it back?"
+  },
+  "can-always-change": {
+   "looks": "thinks that it can always be changed",
+   "suggests": "some can",
+   "next": "which kind is it?"
+  },
+  "must-have-one": {
+   "looks": "thinks that everybody needs one",
+   "suggests": "a page praised it",
+   "next": "would a will or a form do?"
+  },
+  "only-for-the-rich": {
+   "looks": "thinks trusts are for the rich only",
+   "suggests": "films show them like that",
+   "next": "what problem would it solve here?"
+  },
+  "does-not-fit-the-scene": {
+   "looks": "picks something that sounds possible",
+   "suggests": "may have gone by what sounds right",
+   "next": "read the scene again: what follows from it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-does-this",
+   "can": "role",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whodoesthis",
+    "groups": {
+     "m": "the maker",
+     "t": "the trustee",
+     "b": "the beneficiary"
+    },
+    "items": [
+     {
+      "t": "Decides what the money may be used for",
+      "g": "m",
+      "e": {
+       "t": "whodoesthis-as-t",
+       "b": "whodoesthis-as-b"
+      }
+     },
+     {
+      "t": "Puts her house into the name of the trust",
+      "g": "m",
+      "e": {
+       "t": "whodoesthis-as-t",
+       "b": "whodoesthis-as-b"
+      }
+     },
+     {
+      "t": "Chooses who is to look after it",
+      "g": "m",
+      "e": {
+       "t": "whodoesthis-as-t",
+       "b": "whodoesthis-as-b"
+      }
+     },
+     {
+      "t": "Writes: “School first, the rest at 25”",
+      "g": "m",
+      "e": {
+       "t": "whodoesthis-as-t",
+       "b": "whodoesthis-as-b"
+      }
+     },
+     {
+      "t": "Names a second person, in case the first falls ill",
+      "g": "m",
+      "e": {
+       "t": "whodoesthis-as-t",
+       "b": "whodoesthis-as-b"
+      }
+     },
+     {
+      "t": "Signs the trust into being",
+      "g": "m",
+      "e": {
+       "t": "whodoesthis-as-t",
+       "b": "whodoesthis-as-b"
+      }
+     },
+     {
+      "t": "Says for whom it is meant",
+      "g": "m",
+      "e": {
+       "t": "whodoesthis-as-t",
+       "b": "whodoesthis-as-b"
+      }
+     },
+     {
+      "t": "Hands over 5,000 dollars of her own",
+      "g": "m",
+      "e": {
+       "t": "whodoesthis-as-t",
+       "b": "whodoesthis-as-b"
+      }
+     },
+     {
+      "t": "Picks the age for the last payment",
+      "g": "m",
+      "e": {
+       "t": "whodoesthis-as-t",
+       "b": "whodoesthis-as-b"
+      }
+     },
+     {
+      "t": "Has the wish that started it all",
+      "g": "m",
+      "e": {
+       "t": "whodoesthis-as-t",
+       "b": "whodoesthis-as-b"
+      }
+     },
+     {
+      "t": "Keeps a list of all that comes in and goes out",
+      "g": "t",
+      "e": {
+       "m": "whodoesthis-as-m",
+       "b": "whodoesthis-as-b"
+      }
+     },
+     {
+      "t": "Pays the school out of the trust's account",
+      "g": "t",
+      "e": {
+       "m": "whodoesthis-as-m",
+       "b": "whodoesthis-as-b"
+      }
+     },
+     {
+      "t": "Must keep the trust's money apart from his own",
+      "g": "t",
+      "e": {
+       "m": "whodoesthis-as-m",
+       "b": "whodoesthis-as-b"
+      }
+     },
+     {
+      "t": "Reads the rules before he pays",
+      "g": "t",
+      "e": {
+       "m": "whodoesthis-as-m",
+       "b": "whodoesthis-as-b"
+      }
+     },
+     {
+      "t": "Has the roof of the house inside the trust repaired",
+      "g": "t",
+      "e": {
+       "m": "whodoesthis-as-m",
+       "b": "whodoesthis-as-b"
+      }
+     },
+     {
+      "t": "Files the tax form for the trust",
+      "g": "t",
+      "e": {
+       "m": "whodoesthis-as-m",
+       "b": "whodoesthis-as-b"
+      }
+     },
+     {
+      "t": "Says no when a payment does not fit the rules",
+      "g": "t",
+      "e": {
+       "m": "whodoesthis-as-m",
+       "b": "whodoesthis-as-b"
+      }
+     },
+     {
+      "t": "Answers questions about where the money went",
+      "g": "t",
+      "e": {
+       "m": "whodoesthis-as-m",
+       "b": "whodoesthis-as-b"
+      }
+     },
+     {
+      "t": "Must act for the good of another, not for himself",
+      "g": "t",
+      "e": {
+       "m": "whodoesthis-as-m",
+       "b": "whodoesthis-as-b"
+      }
+     },
+     {
+      "t": "Steps in when the first helper is ill",
+      "g": "t",
+      "e": {
+       "m": "whodoesthis-as-m",
+       "b": "whodoesthis-as-b"
+      }
+     },
+     {
+      "t": "Gets her school fees paid",
+      "g": "b",
+      "e": {
+       "m": "whodoesthis-as-m",
+       "t": "whodoesthis-as-t"
+      }
+     },
+     {
+      "t": "Will receive the rest at the age of 25",
+      "g": "b",
+      "e": {
+       "m": "whodoesthis-as-m",
+       "t": "whodoesthis-as-t"
+      }
+     },
+     {
+      "t": "May ask to see where the money went",
+      "g": "b",
+      "e": {
+       "m": "whodoesthis-as-m",
+       "t": "whodoesthis-as-t"
+      }
+     },
+     {
+      "t": "Is six years old and need not do a thing",
+      "g": "b",
+      "e": {
+       "m": "whodoesthis-as-m",
+       "t": "whodoesthis-as-t"
+      }
+     },
+     {
+      "t": "The one all this is for",
+      "g": "b",
+      "e": {
+       "m": "whodoesthis-as-m",
+       "t": "whodoesthis-as-t"
+      }
+     },
+     {
+      "t": "Can live in the house because the rules say so",
+      "g": "b",
+      "e": {
+       "m": "whodoesthis-as-m",
+       "t": "whodoesthis-as-t"
+      }
+     },
+     {
+      "t": "Gets help each month for a lifelong illness",
+      "g": "b",
+      "e": {
+       "m": "whodoesthis-as-m",
+       "t": "whodoesthis-as-t"
+      }
+     },
+     {
+      "t": "Receives, but did not write the rules",
+      "g": "b",
+      "e": {
+       "m": "whodoesthis-as-m",
+       "t": "whodoesthis-as-t"
+      }
+     },
+     {
+      "t": "Is given a violin out of the trust",
+      "g": "b",
+      "e": {
+       "m": "whodoesthis-as-m",
+       "t": "whodoesthis-as-t"
+      }
+     },
+     {
+      "t": "Is told at 18 what is there for her",
+      "g": "b",
+      "e": {
+       "m": "whodoesthis-as-m",
+       "t": "whodoesthis-as-t"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-kind",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whichkind",
+    "groups": {
+     "r": "the kind that can be changed",
+     "i": "the kind that cannot be changed",
+     "b": "both kinds"
+    },
+    "items": [
+     {
+      "t": "The maker can end it on any day",
+      "g": "r",
+      "e": {
+       "i": "whichkind-as-i",
+       "b": "whichkind-as-b"
+      }
+     },
+     {
+      "t": "The maker can take the house back out",
+      "g": "r",
+      "e": {
+       "i": "whichkind-as-i",
+       "b": "whichkind-as-b"
+      }
+     },
+     {
+      "t": "It turns into the other kind when the maker dies",
+      "g": "r",
+      "e": {
+       "i": "whichkind-as-i",
+       "b": "whichkind-as-b"
+      }
+     },
+     {
+      "t": "New names can be written in next year, as the maker likes",
+      "g": "r",
+      "e": {
+       "i": "whichkind-as-i",
+       "b": "whichkind-as-b"
+      }
+     },
+     {
+      "t": "The maker's creditors can still reach what is inside",
+      "g": "r",
+      "e": {
+       "i": "whichkind-as-i",
+       "b": "whichkind-as-b"
+      }
+     },
+     {
+      "t": "The word for it is revocable",
+      "g": "r",
+      "e": {
+       "i": "whichkind-as-i",
+       "b": "whichkind-as-b"
+      }
+     },
+     {
+      "t": "For the law the things still count as the maker's own",
+      "g": "r",
+      "e": {
+       "i": "whichkind-as-i",
+       "b": "whichkind-as-b"
+      }
+     },
+     {
+      "t": "A change of mind is no problem",
+      "g": "r",
+      "e": {
+       "i": "whichkind-as-i",
+       "b": "whichkind-as-b"
+      }
+     },
+     {
+      "t": "The maker gives up nothing while alive",
+      "g": "r",
+      "e": {
+       "i": "whichkind-as-i",
+       "b": "whichkind-as-b"
+      }
+     },
+     {
+      "t": "It suits someone who wants to stay flexible",
+      "g": "r",
+      "e": {
+       "i": "whichkind-as-i",
+       "b": "whichkind-as-b"
+      }
+     },
+     {
+      "t": "What is inside is given away for good",
+      "g": "i",
+      "e": {
+       "r": "whichkind-as-r",
+       "b": "whichkind-as-b"
+      }
+     },
+     {
+      "t": "A change of mind comes too late",
+      "g": "i",
+      "e": {
+       "r": "whichkind-as-r",
+       "b": "whichkind-as-b"
+      }
+     },
+     {
+      "t": "Later creditors of the maker often cannot reach it",
+      "g": "i",
+      "e": {
+       "r": "whichkind-as-r",
+       "b": "whichkind-as-b"
+      }
+     },
+     {
+      "t": "The word for it is irrevocable",
+      "g": "i",
+      "e": {
+       "r": "whichkind-as-r",
+       "b": "whichkind-as-b"
+      }
+     },
+     {
+      "t": "The maker gives up control",
+      "g": "i",
+      "e": {
+       "r": "whichkind-as-r",
+       "b": "whichkind-as-b"
+      }
+     },
+     {
+      "t": "It asks for more thought before signing, since there is no way back",
+      "g": "i",
+      "e": {
+       "r": "whichkind-as-r",
+       "b": "whichkind-as-b"
+      }
+     },
+     {
+      "t": "The maker cannot simply spend it any more",
+      "g": "i",
+      "e": {
+       "r": "whichkind-as-r",
+       "b": "whichkind-as-b"
+      }
+     },
+     {
+      "t": "What is inside may no longer count as the maker's own",
+      "g": "i",
+      "e": {
+       "r": "whichkind-as-r",
+       "b": "whichkind-as-b"
+      }
+     },
+     {
+      "t": "To change it, a court or all the others may be needed",
+      "g": "i",
+      "e": {
+       "r": "whichkind-as-r",
+       "b": "whichkind-as-b"
+      }
+     },
+     {
+      "t": "It is a true gift, with rules",
+      "g": "i",
+      "e": {
+       "r": "whichkind-as-r",
+       "b": "whichkind-as-b"
+      }
+     },
+     {
+      "t": "There are written rules",
+      "g": "b",
+      "e": {
+       "r": "whichkind-as-r",
+       "i": "whichkind-as-i"
+      }
+     },
+     {
+      "t": "Somebody has to look after it",
+      "g": "b",
+      "e": {
+       "r": "whichkind-as-r",
+       "i": "whichkind-as-i"
+      }
+     },
+     {
+      "t": "It is meant for somebody",
+      "g": "b",
+      "e": {
+       "r": "whichkind-as-r",
+       "i": "whichkind-as-i"
+      }
+     },
+     {
+      "t": "It holds only what was put into its name",
+      "g": "b",
+      "e": {
+       "r": "whichkind-as-r",
+       "i": "whichkind-as-i"
+      }
+     },
+     {
+      "t": "The trustee must act for the beneficiary",
+      "g": "b",
+      "e": {
+       "r": "whichkind-as-r",
+       "i": "whichkind-as-i"
+      }
+     },
+     {
+      "t": "It costs work, and often money, to set up",
+      "g": "b",
+      "e": {
+       "r": "whichkind-as-r",
+       "i": "whichkind-as-i"
+      }
+     },
+     {
+      "t": "What is inside can pass on without a probate case",
+      "g": "b",
+      "e": {
+       "r": "whichkind-as-r",
+       "i": "whichkind-as-i"
+      }
+     },
+     {
+      "t": "A child can be named",
+      "g": "b",
+      "e": {
+       "r": "whichkind-as-r",
+       "i": "whichkind-as-i"
+      }
+     },
+     {
+      "t": "A second trustee can be named in case of illness",
+      "g": "b",
+      "e": {
+       "r": "whichkind-as-r",
+       "i": "whichkind-as-i"
+      }
+     },
+     {
+      "t": "Whoever looks after it must keep good lists",
+      "g": "b",
+      "e": {
+       "r": "whichkind-as-r",
+       "i": "whichkind-as-i"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-trust-hold",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatdoesthetru",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Nia has a trust. Into its name went savings of $16,000 and land worth $4,000. A boat worth $37,000 is still in Nia’s own name.",
+      "a": "$20,000",
+      "no": {
+       "$57,000": "counts-all-owned",
+       "$37,000": "counts-the-left-out"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Tia owns $64,000 in all. Things worth $38,000 and $10,000 were put into the trust.",
+      "a": "$16,000",
+      "no": {
+       "$26,000": "one-thing-only",
+       "$10,000": "one-inside"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A trust holds $3,400. Costs of $800 come off; then 2 children get equal shares. The trustee gets no share.",
+      "a": "$1,300",
+      "no": {
+       "$1,700": "forgets-the-cost",
+       "$2,600": "whole-pot"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "In the name of the trust: $14,000 and $24,000. Planned for next year: $28,000.",
+      "a": "$38,000",
+      "no": {
+       "$66,000": "counts-all-owned",
+       "$24,000": "one-thing-only"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Everything together: $59,000. In the name of the trust: $3,000 and $23,000.",
+      "a": "$33,000",
+      "no": {
+       "$3,000": "one-inside",
+       "$23,000": "one-inside"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "$1,200 in the trust, $800 for its costs, 2 equal shares for those it is meant for.",
+      "a": "$200",
+      "no": {
+       "$600": "forgets-the-cost",
+       "$400": "whole-pot"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Papers changed over to the trust: a van, $32,000, and an account, $31,000. Forgotten: a second account, $34,000.",
+      "a": "$63,000",
+      "no": {
+       "$34,000": "counts-the-left-out",
+       "$32,000": "one-thing-only"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Of $65,000, the trust holds an account of $21,000 and a cabin of $24,000. The rest was never moved.",
+      "a": "$20,000",
+      "no": {
+       "$41,000": "one-thing-only",
+       "$21,000": "one-inside"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The trustee pays bills of $600 out of $8,100 and shares the rest equally among 5.",
+      "a": "$1,500",
+      "no": {
+       "$7,500": "whole-pot",
+       "$1,250": "one-share-too-many"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Hana has a trust. Into its name went savings of $28,000 and land worth $27,000. A boat worth $16,000 is still in Hana’s own name.",
+      "a": "$55,000",
+      "no": {
+       "$71,000": "counts-all-owned",
+       "$44,000": "intent-is-enough"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Uma owns $60,000 in all. Things worth $12,000 and $9,000 were put into the trust.",
+      "a": "$39,000",
+      "no": {
+       "$21,000": "counts-the-inside",
+       "$9,000": "one-inside"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A trust holds $7,700. Costs of $1,200 come off; then 5 children get equal shares. The trustee gets no share.",
+      "a": "$1,300",
+      "no": {
+       "$1,540": "forgets-the-cost",
+       "$6,500": "whole-pot"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "In the name of the trust: $16,000 and $21,000. Planned for next year: $24,000.",
+      "a": "$37,000",
+      "no": {
+       "$24,000": "counts-the-left-out",
+       "$21,000": "one-thing-only"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Everything together: $81,000. In the name of the trust: $25,000 and $36,000.",
+      "a": "$20,000",
+      "no": {
+       "$61,000": "counts-the-inside",
+       "$36,000": "one-inside"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "$5,400 in the trust, $400 for its costs, 5 equal shares for those it is meant for.",
+      "a": "$1,000",
+      "no": {
+       "$833": "one-share-too-many",
+       "$1,250": "one-share-too-few"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Papers changed over to the trust: a van, $29,000, and an account, $27,000. Forgotten: a second account, $38,000.",
+      "a": "$56,000",
+      "no": {
+       "$94,000": "counts-all-owned",
+       "$67,000": "intent-is-enough"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Of $15,000, the trust holds an account of $5,000 and a cabin of $4,000. The rest was never moved.",
+      "a": "$6,000",
+      "no": {
+       "$9,000": "counts-the-inside",
+       "$5,000": "one-inside"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The trustee pays bills of $600 out of $6,000 and shares the rest equally among 3.",
+      "a": "$1,800",
+      "no": {
+       "$2,000": "forgets-the-cost",
+       "$5,400": "whole-pot"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Farah has a trust. Into its name went savings of $33,000 and land worth $12,000. A boat worth $19,000 is still in Farah’s own name.",
+      "a": "$45,000",
+      "no": {
+       "$19,000": "counts-the-left-out",
+       "$33,000": "one-thing-only"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Goran owns $54,000 in all. Things worth $4,000 and $12,000 were put into the trust.",
+      "a": "$38,000",
+      "no": {
+       "$54,000": "counts-all-owned",
+       "$42,000": "one-thing-only"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A trust holds $5,600. Costs of $800 come off; then 4 children get equal shares. The trustee gets no share.",
+      "a": "$1,200",
+      "no": {
+       "$960": "one-share-too-many",
+       "$1,600": "one-share-too-few"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "In the name of the trust: $35,000 and $15,000. Planned for next year: $21,000.",
+      "a": "$50,000",
+      "no": {
+       "$71,000": "counts-all-owned",
+       "$56,000": "intent-is-enough"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Everything together: $78,000. In the name of the trust: $31,000 and $13,000.",
+      "a": "$34,000",
+      "no": {
+       "$65,000": "one-thing-only",
+       "$31,000": "one-inside"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "$2,400 in the trust, $800 for its costs, 4 equal shares for those it is meant for.",
+      "a": "$400",
+      "no": {
+       "$600": "forgets-the-cost",
+       "$1,600": "whole-pot"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Papers changed over to the trust: a van, $14,000, and an account, $27,000. Forgotten: a second account, $23,000.",
+      "a": "$41,000",
+      "no": {
+       "$64,000": "counts-all-owned",
+       "$27,000": "one-thing-only"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Of $76,000, the trust holds an account of $32,000 and a cabin of $9,000. The rest was never moved.",
+      "a": "$35,000",
+      "no": {
+       "$32,000": "one-inside",
+       "$9,000": "one-inside"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The trustee pays bills of $200 out of $9,700 and shares the rest equally among 5.",
+      "a": "$1,900",
+      "no": {
+       "$1,940": "forgets-the-cost",
+       "$2,375": "one-share-too-few"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Yara has a trust. Into its name went savings of $18,000 and land worth $9,000. A boat worth $26,000 is still in Yara’s own name.",
+      "a": "$27,000",
+      "no": {
+       "$53,000": "counts-all-owned",
+       "$44,000": "intent-is-enough"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Emre owns $86,000 in all. Things worth $29,000 and $23,000 were put into the trust.",
+      "a": "$34,000",
+      "no": {
+       "$52,000": "counts-the-inside",
+       "$23,000": "one-inside"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A trust holds $3,600. Costs of $400 come off; then 4 children get equal shares. The trustee gets no share.",
+      "a": "$800",
+      "no": {
+       "$900": "forgets-the-cost",
+       "$3,200": "whole-pot"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "In the name of the trust: $28,000 and $38,000. Planned for next year: $25,000.",
+      "a": "$66,000",
+      "no": {
+       "$91,000": "counts-all-owned",
+       "$38,000": "one-thing-only"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Everything together: $38,000. In the name of the trust: $7,000 and $3,000.",
+      "a": "$28,000",
+      "no": {
+       "$7,000": "one-inside",
+       "$3,000": "one-inside"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "$6,400 in the trust, $400 for its costs, 5 equal shares for those it is meant for.",
+      "a": "$1,200",
+      "no": {
+       "$6,000": "whole-pot",
+       "$1,500": "one-share-too-few"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Papers changed over to the trust: a van, $26,000, and an account, $30,000. Forgotten: a second account, $22,000.",
+      "a": "$56,000",
+      "no": {
+       "$22,000": "counts-the-left-out",
+       "$48,000": "intent-is-enough"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Of $58,000, the trust holds an account of $3,000 and a cabin of $22,000. The rest was never moved.",
+      "a": "$33,000",
+      "no": {
+       "$58,000": "counts-all-owned",
+       "$36,000": "one-thing-only"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "The trustee pays bills of $1,200 out of $2,700 and shares the rest equally among 3.",
+      "a": "$500",
+      "no": {
+       "$900": "forgets-the-cost",
+       "$375": "one-share-too-many"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-missing-here",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatismissingh",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Vera signed a trust in May. Her house and her account are still in her own name.",
+      "a": "so far nothing",
+      "no": {
+       "the house alone": "does-not-fit-the-scene",
+       "all she owns, since she signed": "signed-is-done"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Paul is the trustee. He pays his own vacation from it and plans to pay it back.",
+      "a": "The money is not his to use.",
+      "no": {
+       "Nothing, since he pays all of it back.": "trustee-owns",
+       "He should have taken less.": "trustee-owns"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“I have a trust that I can change, so nobody I owe can touch it.”",
+      "a": "What one can take back still counts as one’s own.",
+      "no": {
+       "A trust like this has to be a secret first.": "does-not-fit-the-scene",
+       "Creditors can touch no trust at all.": "trust-is-a-shield"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Ana wants to give land for good, and to take it back if she likes.",
+      "a": "The two wishes do not fit together.",
+      "no": {
+       "She only needs a longer paper for it.": "can-always-change",
+       "Land can never go into a trust.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A father of two small children has little money and a life insurance policy.",
+      "a": "Someone could look after the money until they are grown.",
+      "no": {
+       "It cannot, since trusts are made for rich families only.": "only-for-the-rich",
+       "It would make the money grow for sure.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A page says: “Without a trust your family will suffer.” It sells trusts.",
+      "a": "For many people a will and some forms are enough.",
+      "no": {
+       "The page is right, each family needs its own trust.": "must-have-one",
+       "Trusts are never of any use.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Tom made an irrevocable trust. Now he quarrels with his son and wants to cross out his name.",
+      "a": "He cannot simply do that.",
+      "no": {
+       "He crosses it out and signs.": "can-always-change",
+       "The trust ends by itself in a quarrel.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Mei is maker and trustee of her own revocable trust.",
+      "a": "hardly anything",
+      "no": {
+       "She must ask a court for each dollar.": "does-not-fit-the-scene",
+       "Nothing in it can be spent any more.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Mei names nobody to follow her as trustee. She falls ill.",
+      "a": "a person who may step in",
+      "no": {
+       "a second trust with the same rules": "does-not-fit-the-scene",
+       "a note that she is ill, on the fridge": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“The rules say: money for school.” Leo, 16, asks for a motorbike. The trustee says no.",
+      "a": "No, he has to follow the rules.",
+      "no": {
+       "Yes, the money is Leo’s to spend.": "does-not-fit-the-scene",
+       "Yes, the trustee wants to keep it.": "trustee-owns"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A trust is for Sam, who needs care all his life. His aunt looks after it.",
+      "a": "Someone should help to manage it for years.",
+      "no": {
+       "Sam is not allowed to own anything.": "does-not-fit-the-scene",
+       "Gifts are against the law.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Half of what Lina owns is in the trust. She has a will, too.",
+      "a": "for what is outside the trust",
+      "no": {
+       "for nothing, the trust is stronger": "signed-is-done",
+       "for changing the trust after her death": "can-always-change"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Jo buys a house after making the trust and forgets about it.",
+      "a": "only if its papers name the trust",
+      "no": {
+       "yes, everything new goes in by itself": "signed-is-done",
+       "no, and it never can be": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A film shows trusts as something for castles.",
+      "a": "for a child, or to spare a court case",
+      "no": {
+       "for hiding what they own from others": "trust-is-a-shield",
+       "for nothing": "only-for-the-rich"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "An uncle says: “Trust me with your savings. I call it a trust.” There is no paper.",
+      "a": "written rules",
+      "no": {
+       "a warm handshake": "does-not-fit-the-scene",
+       "a larger sum": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The trustee keeps no lists. The children ask where 900 dollars went.",
+      "a": "ask for an account of it, if need be in court",
+      "no": {
+       "nothing, it is the trustee’s money": "trustee-owns",
+       "take 900 dollars from his house": "trustee-owns"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A maker names herself, then her sister, as trustee. She dies.",
+      "a": "the sister",
+      "no": {
+       "nobody, the trust has ended": "does-not-fit-the-scene",
+       "a judge has to be the trustee": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“Our grandma has a trust, so she never needs a doctor's paper.”",
+      "a": "money matters with medical ones",
+      "no": {
+       "a trust with a bank": "does-not-fit-the-scene",
+       "nothing, a trust covers all of it": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Two sisters are to get equal shares, each at 18. One is 17, one 9.",
+      "a": "keeps both shares safe",
+      "no": {
+       "pays the older one early": "does-not-fit-the-scene",
+       "pays both today": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "To set up the trust costs 2,000. What Ed owns is worth 3,000 and has a name on each form.",
+      "a": "Is it worth the cost?",
+      "no": {
+       "Why not two trusts?": "must-have-one",
+       "How rich must one be?": "only-for-the-rich"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The trustee is also one of the two who receive.",
+      "a": "He must be fair to the other one.",
+      "no": {
+       "He may take the larger share for himself.": "trustee-owns",
+       "That is never allowed.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“Irrevocable means that no one can ever change a word.”",
+      "a": "In some cases a court or all together can.",
+      "no": {
+       "The maker can on Mondays.": "can-always-change",
+       "The trustee can as he likes.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“My estate is 90,000. I need a trust because of the estate tax.” US, 2026.",
+      "a": "That tax begins far above this.",
+      "no": {
+       "That tax begins at 50,000 dollars.": "does-not-fit-the-scene",
+       "Trusts pay a double tax.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Nia, 12, hears that there is a trust for her.",
+      "a": "nothing, and she may ask questions",
+      "no": {
+       "pay the costs of it out of her savings": "does-not-fit-the-scene",
+       "sign the rules, or it is lost": "does-not-fit-the-scene"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "write-the-rules",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper and pencil, a box and slips of paper as money",
+   "setup": "an invented case: {p}",
+   "ask": "name three people: maker, trustee, beneficiary | write four rules: what for, how much, when it ends, who follows if the trustee cannot go on | choose: may the maker change it? write one good side and one bad side of your choice | write on slips what goes into the box; only what lies in it belongs to the trust | play the trustee: which of these may be paid? {e} | point to the rule for each yes and each no | change one rule that did not work",
+   "watch": [
+    {
+     "see": "the trustee decided by feeling",
+     "means": "the rule was not clear",
+     "next": "write the rule so that a stranger could use it"
+    },
+    {
+     "see": "something is on the list and not in the box",
+     "means": "that is how it is with real trusts",
+     "next": "put it in, or cross it out"
+    },
+    {
+     "see": "two roles were mixed up",
+     "means": "one person can hold both",
+     "next": "say which hat is on right now"
+    },
+    {
+     "see": "the talk turns sad",
+     "means": "death is part of this topic",
+     "next": "stop, or go on with the case of the club"
+    }
+   ],
+   "safety": "invented people only | nobody has to talk about a death or an illness in the family | who would rather not do this topic today may leave it",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a grandmother gives 1,000 dollars for the music lessons of a grandchild who is nine",
+      "e": "a violin string; a phone; a concert ticket"
+     },
+     {
+      "p": "a club gives its old boat into good hands, for all children of the town",
+      "e": "new paint; a party for grown-ups; life jackets"
+     },
+     {
+      "p": "a mother wants her sister to look after 5,000 dollars until the children are 21",
+      "e": "school books; a car at 17; new glasses"
+     },
+     {
+      "p": "an old man wants his dog to be cared for as long as it lives",
+      "e": "food; the vet; a golden bowl"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "which paper for which purpose": "estate-planning-basics",
+  "probate itself": "wills-and-probate-basics",
+  "estate tax": "touches only very large estates (US 2026: above 15 million dollars a person); the number changes",
+  "help for a nursing home, tax plans": "special law; left out"
+ },
+ "sources": [
+  "https://www.consumerfinance.gov/ask-cfpb/what-is-a-revocable-living-trust-en-1775/",
+  "https://www.irs.gov/businesses/small-businesses-self-employed/estate-tax",
+  "https://selfhelp.courts.ca.gov/probate"
+ ],
+ "lines": {
+  "whodoesthis": "Rosa makes a trust; Omar looks after it; it is meant for little Ida. whose part is this?",
+  "whodoesthis.m": "the maker sets the rules and puts things in",
+  "whodoesthis.t": "the trustee looks after what is inside, by the rules",
+  "whodoesthis.b": "the trust is there for this person",
+  "whichkind": "in most cases, is this true of a trust that can be changed, of one that cannot, or of both?",
+  "whichkind.r": "the maker keeps the last word",
+  "whichkind.i": "the maker has truly given it away",
+  "whichkind.b": "it belongs to every trust",
+  "whatdoesthetru.i1": "How much does the trust hold?",
+  "whatdoesthetru.i1.why": "16,000 plus 4,000 is 20,000; the 37,000 were never put into its name",
+  "whatdoesthetru.i2": "How much is still outside?",
+  "whatdoesthetru.i2.why": "38,000 plus 10,000 is 48,000; 64,000 less 48,000 is 16,000",
+  "whatdoesthetru.i3": "How much is one share?",
+  "whatdoesthetru.i3.why": "3,400 less 800 is 2,600; 2,600 shared by 2 is 1,300",
+  "whatdoesthetru.i4": "What is in the trust today?",
+  "whatdoesthetru.i4.why": "14,000 plus 24,000 is 38,000; the 28,000 were never put into its name",
+  "whatdoesthetru.i5": "What did the trust not get?",
+  "whatdoesthetru.i5.why": "3,000 plus 23,000 is 26,000; 59,000 less 26,000 is 33,000",
+  "whatdoesthetru.i6": "What does each one get?",
+  "whatdoesthetru.i6.why": "1,200 less 800 is 400; 400 shared by 2 is 200",
+  "whatdoesthetru.i7": "What does it hold?",
+  "whatdoesthetru.i7.why": "32,000 plus 31,000 is 63,000; the 34,000 were never put into its name",
+  "whatdoesthetru.i8": "How large is the rest?",
+  "whatdoesthetru.i8.why": "21,000 plus 24,000 is 45,000; 65,000 less 45,000 is 20,000",
+  "whatdoesthetru.i9": "How large is a share?",
+  "whatdoesthetru.i9.why": "8,100 less 600 is 7,500; 7,500 shared by 5 is 1,500",
+  "whatdoesthetru.i10": "How much does the trust hold?",
+  "whatdoesthetru.i10.why": "28,000 plus 27,000 is 55,000; the 16,000 were never put into its name",
+  "whatdoesthetru.i11": "How much is still outside?",
+  "whatdoesthetru.i11.why": "12,000 plus 9,000 is 21,000; 60,000 less 21,000 is 39,000",
+  "whatdoesthetru.i12": "How much is one share?",
+  "whatdoesthetru.i12.why": "7,700 less 1,200 is 6,500; 6,500 shared by 5 is 1,300",
+  "whatdoesthetru.i13": "What is in the trust today?",
+  "whatdoesthetru.i13.why": "16,000 plus 21,000 is 37,000; the 24,000 were never put into its name",
+  "whatdoesthetru.i14": "What did the trust not get?",
+  "whatdoesthetru.i14.why": "25,000 plus 36,000 is 61,000; 81,000 less 61,000 is 20,000",
+  "whatdoesthetru.i15": "What does each one get?",
+  "whatdoesthetru.i15.why": "5,400 less 400 is 5,000; 5,000 shared by 5 is 1,000",
+  "whatdoesthetru.i16": "What does it hold?",
+  "whatdoesthetru.i16.why": "29,000 plus 27,000 is 56,000; the 38,000 were never put into its name",
+  "whatdoesthetru.i17": "How large is the rest?",
+  "whatdoesthetru.i17.why": "5,000 plus 4,000 is 9,000; 15,000 less 9,000 is 6,000",
+  "whatdoesthetru.i18": "How large is a share?",
+  "whatdoesthetru.i18.why": "6,000 less 600 is 5,400; 5,400 shared by 3 is 1,800",
+  "whatdoesthetru.i19": "How much does the trust hold?",
+  "whatdoesthetru.i19.why": "33,000 plus 12,000 is 45,000; the 19,000 were never put into its name",
+  "whatdoesthetru.i20": "How much is still outside?",
+  "whatdoesthetru.i20.why": "4,000 plus 12,000 is 16,000; 54,000 less 16,000 is 38,000",
+  "whatdoesthetru.i21": "How much is one share?",
+  "whatdoesthetru.i21.why": "5,600 less 800 is 4,800; 4,800 shared by 4 is 1,200",
+  "whatdoesthetru.i22": "What is in the trust today?",
+  "whatdoesthetru.i22.why": "35,000 plus 15,000 is 50,000; the 21,000 were never put into its name",
+  "whatdoesthetru.i23": "What did the trust not get?",
+  "whatdoesthetru.i23.why": "31,000 plus 13,000 is 44,000; 78,000 less 44,000 is 34,000",
+  "whatdoesthetru.i24": "What does each one get?",
+  "whatdoesthetru.i24.why": "2,400 less 800 is 1,600; 1,600 shared by 4 is 400",
+  "whatdoesthetru.i25": "What does it hold?",
+  "whatdoesthetru.i25.why": "14,000 plus 27,000 is 41,000; the 23,000 were never put into its name",
+  "whatdoesthetru.i26": "How large is the rest?",
+  "whatdoesthetru.i26.why": "32,000 plus 9,000 is 41,000; 76,000 less 41,000 is 35,000",
+  "whatdoesthetru.i27": "How large is a share?",
+  "whatdoesthetru.i27.why": "9,700 less 200 is 9,500; 9,500 shared by 5 is 1,900",
+  "whatdoesthetru.i28": "How much does the trust hold?",
+  "whatdoesthetru.i28.why": "18,000 plus 9,000 is 27,000; the 26,000 were never put into its name",
+  "whatdoesthetru.i29": "How much is still outside?",
+  "whatdoesthetru.i29.why": "29,000 plus 23,000 is 52,000; 86,000 less 52,000 is 34,000",
+  "whatdoesthetru.i30": "How much is one share?",
+  "whatdoesthetru.i30.why": "3,600 less 400 is 3,200; 3,200 shared by 4 is 800",
+  "whatdoesthetru.i31": "What is in the trust today?",
+  "whatdoesthetru.i31.why": "28,000 plus 38,000 is 66,000; the 25,000 were never put into its name",
+  "whatdoesthetru.i32": "What did the trust not get?",
+  "whatdoesthetru.i32.why": "7,000 plus 3,000 is 10,000; 38,000 less 10,000 is 28,000",
+  "whatdoesthetru.i33": "What does each one get?",
+  "whatdoesthetru.i33.why": "6,400 less 400 is 6,000; 6,000 shared by 5 is 1,200",
+  "whatdoesthetru.i34": "What does it hold?",
+  "whatdoesthetru.i34.why": "26,000 plus 30,000 is 56,000; the 22,000 were never put into its name",
+  "whatdoesthetru.i35": "How large is the rest?",
+  "whatdoesthetru.i35.why": "3,000 plus 22,000 is 25,000; 58,000 less 25,000 is 33,000",
+  "whatdoesthetru.i36": "How large is a share?",
+  "whatdoesthetru.i36.why": "2,700 less 1,200 is 1,500; 1,500 shared by 3 is 500",
+  "whatismissingh.i1": "What does the trust hold?",
+  "whatismissingh.i1.why": "things have to be put into its name",
+  "whatismissingh.i2": "What is wrong?",
+  "whatismissingh.i2.why": "a trustee must act only for those it is meant for",
+  "whatismissingh.i3": "What was overlooked?",
+  "whatismissingh.i3.why": "control and protection do not come together",
+  "whatismissingh.i4": "What is the trouble?",
+  "whatismissingh.i4.why": "one kind keeps control, the other gives it up",
+  "whatismissingh.i5": "Why could a trust still help?",
+  "whatismissingh.i5.why": "the size of the money is not the only reason",
+  "whatismissingh.i6": "What is a fair answer?",
+  "whatismissingh.i6.why": "whoever sells something is no neutral source",
+  "whatismissingh.i7": "What is likely?",
+  "whatismissingh.i7.why": "he gave up that right",
+  "whatismissingh.i8": "What changes in her daily life?",
+  "whatismissingh.i8.why": "she still decides; a second trustee steps in later",
+  "whatismissingh.i9": "What is missing?",
+  "whatismissingh.i9.why": "one of the reasons for a trust is that somebody can go on",
+  "whatismissingh.i10": "Is that mean?",
+  "whatismissingh.i10.why": "Leo can ask what the rules allow",
+  "whatismissingh.i11": "Why not simply give Sam all the money?",
+  "whatismissingh.i11.why": "a large sum can also change which public help he gets; a lawyer knows more",
+  "whatismissingh.i12": "What is the will still good for?",
+  "whatismissingh.i12.why": "each paper takes care of its own part",
+  "whatismissingh.i13": "Is the house inside?",
+  "whatismissingh.i13.why": "a trust has to be kept up to date",
+  "whatismissingh.i14": "What do people with small savings use them for?",
+  "whatismissingh.i14.why": "the reasons are ordinary; the cost has to be worth it",
+  "whatismissingh.i15": "What is missing?",
+  "whatismissingh.i15.why": "the word alone protects nobody",
+  "whatismissingh.i16": "What can they do?",
+  "whatismissingh.i16.why": "those it is meant for have the right to know",
+  "whatismissingh.i17": "Who pays the bills of the trust now?",
+  "whatismissingh.i17.why": "that is what the second name is for",
+  "whatismissingh.i18": "What was mixed up?",
+  "whatismissingh.i18.why": "decisions about her health need another paper",
+  "whatismissingh.i19": "What does the trustee do now?",
+  "whatismissingh.i19.why": "the rules name the age",
+  "whatismissingh.i20": "What would you ask?",
+  "whatismissingh.i20.why": "the forms may do the job already",
+  "whatismissingh.i21": "What needs care?",
+  "whatismissingh.i21.why": "one person can have two roles, and still has to follow the rules",
+  "whatismissingh.i22": "What is more exact?",
+  "whatismissingh.i22.why": "it is hard and rare, and differs by state",
+  "whatismissingh.i23": "What is the slip?",
+  "whatismissingh.i23.why": "in 2026 it begins above 15 million dollars a person; some states have their own",
+  "whatismissingh.i24": "What must she do?",
+  "whatismissingh.i24.why": "others look after it for her"
+ }
+}

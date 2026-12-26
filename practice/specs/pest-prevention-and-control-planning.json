@@ -1,0 +1,973 @@
+{
+ "topic": "pest-prevention-and-control-planning",
+ "learner": "self",
+ "understand": {
+  "plan": "planned pest control has four steps: set a limit, watch and name, prevent, and only then control",
+  "limit": "one insect is seldom a reason for poison; a limit says beforehand when somebody acts, and for some pests one sign is enough",
+  "data": "counts at the same places with dates show whether a plan works",
+  "least": "the mildest way that works comes first; spraying a whole home is the last resort",
+  "who": "you look from a distance, note, store food and wipe; grown-ups seal and set traps; bats, wasps, rodents, termites and poison are for grown-ups and licensed people"
+ },
+ "can": {
+  "step": {
+   "claim": "recognize",
+   "does": "names the step of a plan"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "judges a plan or a claim by its notes"
+  },
+  "chart": {
+   "claim": "produce",
+   "does": "reads counts from a chart"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "writes a plan with a limit and a date to look again"
+  }
+ },
+ "errors": {
+  "sure-too-soon": {
+   "looks": "calls something proved that is only possible",
+   "suggests": "may take one sign for the whole story",
+   "next": "name one other cause that would leave the same sign"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer that does not fit the case",
+   "suggests": "may not have met this fact yet",
+   "next": "read the reason, then find the word in the case that points to it"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or a bigger size",
+   "suggests": "may think that more always helps",
+   "next": "ask: where does the extra go?"
+  },
+  "reads-past-the-case": {
+   "looks": "overlooks a word or a number in the case",
+   "suggests": "may have read fast",
+   "next": "read the case again and put a finger on each number, time and place"
+  },
+  "old-rule": {
+   "looks": "uses a rule that many people repeat",
+   "suggests": "may have heard it often and never tested it",
+   "next": "ask: what would have to be true for this rule to work here?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  },
+  "waits-too-long": {
+   "looks": "puts off something that gets worse by itself",
+   "suggests": "may look at today and not at next month",
+   "next": "ask: what does water, weight or weather do to this in a year?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that belongs to a grown-up or a licensed professional",
+   "suggests": "may want to help or to save money, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained for it?"
+  },
+  "counts-the-lines": {
+   "looks": "counts the lines of the chart and leaves out their value",
+   "suggests": "may take each line for one",
+   "next": "read the number beside the first line: how much is one step?"
+  },
+  "leaves-a-bar-out": {
+   "looks": "adds, but misses one bar",
+   "suggests": "may have jumped over a small bar",
+   "next": "touch each bar once while adding"
+  },
+  "adds-instead": {
+   "looks": "adds where the question asks how many more",
+   "suggests": "may hear “more” as a sign to add",
+   "next": "draw a line from the lower bar to the higher one and read the gap"
+  },
+  "reads-one-bar": {
+   "looks": "gives the height of one bar for the difference",
+   "suggests": "may have stopped after the first reading",
+   "next": "read the second bar too, then compare"
+  },
+  "reads-the-wrong-bar": {
+   "looks": "reads the bar of another room",
+   "suggests": "may have slipped to the neighbor",
+   "next": "find the name first, then go up"
+  },
+  "one-line-off": {
+   "looks": "is one line too high or too low",
+   "suggests": "may have counted a line twice",
+   "next": "follow the top of the bar to the side with a finger"
+  },
+  "step-as-l": {
+   "looks": "chooses this group by mistake",
+   "suggests": "It belongs to a good plan, so it sounds like a rule. But nothing here says when to act.",
+   "next": "Look for a number or a sign that starts the next step."
+  },
+  "step-as-w": {
+   "looks": "chooses this group by mistake",
+   "suggests": "Somebody has looked closely before this. But here something is decided or changed.",
+   "next": "Ask whether this only collects facts."
+  },
+  "step-as-p": {
+   "looks": "chooses this group by mistake",
+   "suggests": "It helps against pests, so it sounds like prevention. But it takes away no food, water, shelter or way in.",
+   "next": "Ask whether it works before an animal comes."
+  },
+  "step-as-c": {
+   "looks": "chooses this group by mistake",
+   "suggests": "Something is done about pests, so it sounds like control. But no animal that is there is removed.",
+   "next": "Ask which animals are fewer right afterward."
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-step-of-the-plan",
+   "can": "step",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "ipm",
+    "groups": {
+     "l": "set the limit: when do we act?",
+     "w": "watch and name",
+     "p": "prevent",
+     "c": "control, the mildest way first"
+    },
+    "items": [
+     {
+      "t": "One ant on the sill is fine. A trail of ants is not.",
+      "g": "l",
+      "e": {
+       "w": "step-as-w",
+       "p": "step-as-p",
+       "c": "step-as-c"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "More than five moths a week, and we call somebody.",
+      "g": "l",
+      "e": {
+       "w": "step-as-w",
+       "p": "step-as-p",
+       "c": "step-as-c"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "For termites, a single sign is enough.",
+      "g": "l",
+      "e": {
+       "w": "step-as-w",
+       "p": "step-as-p",
+       "c": "step-as-c"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Spiders in the shed may stay as they are.",
+      "g": "l",
+      "e": {
+       "w": "step-as-w",
+       "p": "step-as-p",
+       "c": "step-as-c"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The school allows two flies in a classroom and none in the kitchen.",
+      "g": "l",
+      "e": {
+       "w": "step-as-w",
+       "p": "step-as-p",
+       "c": "step-as-c"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A mouse sign anywhere means: tell a grown-up on that day.",
+      "g": "l",
+      "e": {
+       "w": "step-as-w",
+       "p": "step-as-p",
+       "c": "step-as-c"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Fruit flies count as too many when they come back after the bowl is empty.",
+      "g": "l",
+      "e": {
+       "w": "step-as-w",
+       "p": "step-as-p",
+       "c": "step-as-c"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A bat in a bedroom: at once, day or night.",
+      "g": "l",
+      "e": {
+       "w": "step-as-w",
+       "p": "step-as-p",
+       "c": "step-as-c"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A sticky card from the kitchen is read each Friday.",
+      "g": "w",
+      "e": {
+       "l": "step-as-l",
+       "p": "step-as-p",
+       "c": "step-as-c"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "You compare a photo of a winged insect with the page of the extension office.",
+      "g": "w",
+      "e": {
+       "l": "step-as-l",
+       "p": "step-as-p",
+       "c": "step-as-c"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A dot on the floor plan shows where a wasp was seen.",
+      "g": "w",
+      "e": {
+       "l": "step-as-l",
+       "p": "step-as-p",
+       "c": "step-as-c"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Dad looks behind the fridge with a flashlight and writes down what he finds.",
+      "g": "w",
+      "e": {
+       "l": "step-as-l",
+       "p": "step-as-p",
+       "c": "step-as-c"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The notes say: “Tuesday, 7 a.m., three ants, window side.”",
+      "g": "w",
+      "e": {
+       "l": "step-as-l",
+       "p": "step-as-p",
+       "c": "step-as-c"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A jar with a beetle goes to an expert who can tell what it is.",
+      "g": "w",
+      "e": {
+       "l": "step-as-l",
+       "p": "step-as-p",
+       "c": "step-as-c"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The two counts from May and June are laid side by side.",
+      "g": "w",
+      "e": {
+       "l": "step-as-l",
+       "p": "step-as-p",
+       "c": "step-as-c"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "From the lawn you see how many wasps fly in and out of the shed.",
+      "g": "w",
+      "e": {
+       "l": "step-as-l",
+       "p": "step-as-p",
+       "c": "step-as-c"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The rice moves into a jar with a tight lid.",
+      "g": "p",
+      "e": {
+       "l": "step-as-l",
+       "w": "step-as-w",
+       "c": "step-as-c"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A grown-up closes the gap around the drain pipe with steel wool and sealant.",
+      "g": "p",
+      "e": {
+       "l": "step-as-l",
+       "w": "step-as-w",
+       "c": "step-as-c"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The leaking hose under the sink is replaced.",
+      "g": "p",
+      "e": {
+       "l": "step-as-l",
+       "w": "step-as-w",
+       "c": "step-as-c"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The branch that touches the roof is cut by a tree worker.",
+      "g": "p",
+      "e": {
+       "l": "step-as-l",
+       "w": "step-as-w",
+       "c": "step-as-c"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A brush strip goes under the back door.",
+      "g": "p",
+      "e": {
+       "l": "step-as-l",
+       "w": "step-as-w",
+       "c": "step-as-c"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Firewood is stacked away from the wall.",
+      "g": "p",
+      "e": {
+       "l": "step-as-l",
+       "w": "step-as-w",
+       "c": "step-as-c"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Trash goes out each evening in a can with a lid.",
+      "g": "p",
+      "e": {
+       "l": "step-as-l",
+       "w": "step-as-w",
+       "c": "step-as-c"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Old boxes leave the basement.",
+      "g": "p",
+      "e": {
+       "l": "step-as-l",
+       "w": "step-as-w",
+       "c": "step-as-c"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A grown-up sets three traps along the wall and checks them daily.",
+      "g": "c",
+      "e": {
+       "l": "step-as-l",
+       "w": "step-as-w",
+       "p": "step-as-p"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The trail of ants is wiped away with soapy water.",
+      "g": "c",
+      "e": {
+       "l": "step-as-l",
+       "w": "step-as-w",
+       "p": "step-as-p"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A grown-up sets a closed bait box behind the stove, by the label.",
+      "g": "c",
+      "e": {
+       "l": "step-as-l",
+       "w": "step-as-w",
+       "p": "step-as-p"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A licensed firm treats the beams for termites.",
+      "g": "c",
+      "e": {
+       "l": "step-as-l",
+       "w": "step-as-w",
+       "p": "step-as-p"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The vacuum takes the moths from the shelf.",
+      "g": "c",
+      "e": {
+       "l": "step-as-l",
+       "w": "step-as-w",
+       "p": "step-as-p"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A bed bug firm heats the room.",
+      "g": "c",
+      "e": {
+       "l": "step-as-l",
+       "w": "step-as-w",
+       "p": "step-as-p"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "One crack is treated instead of the whole room.",
+      "g": "c",
+      "e": {
+       "l": "step-as-l",
+       "w": "step-as-w",
+       "p": "step-as-p"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "A beekeeper takes the swarm away alive.",
+      "g": "c",
+      "e": {
+       "l": "step-as-l",
+       "w": "step-as-w",
+       "p": "step-as-p"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-the-plan-work",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "plan",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Ants on the sticky cards: 24, 15, 6, 1 in four weeks. Food was sealed in week one.",
+      "a": "They fit a plan that works",
+      "no": {
+       "The ants avoid paper": "sure-too-soon",
+       "The cards came too late": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Roaches: 12, 11, 13, 12 after four sprays.",
+      "a": "The food, the water and the gaps",
+      "no": {
+       "The brand of the spray": "more-is-better",
+       "Nothing, for 11 is below 12": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Counts were taken in the kitchen in May and in the garage in June.",
+      "a": "They come from different places",
+      "no": {
+       "June is longer than May": "does-not-know-it-yet",
+       "Garages have no insects": "old-rule"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A gap around a pipe is 1/4 inch wide.",
+      "a": "Yes, a pencil's width is enough",
+      "no": {
+       "No, a mouse needs a hole as big as a coin": "old-rule",
+       "Only a newborn mouse, for a few days": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "One wasp flies through the kitchen and out again.",
+      "a": "Nothing has to be done",
+      "no": {
+       "Spray, before a second wasp has the same idea": "more-is-better",
+       "Look for a nest inside each wall": "more-is-better"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Wasps fly in and out of a hole under the roof, many each minute.",
+      "a": "Stay away and tell a grown-up",
+      "no": {
+       "Close the hole at night, when they sleep": "stays-in-danger",
+       "Nothing, for they move out within a week": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A plan: 1 foggers in all rooms, 2 find out what it is.",
+      "a": "The order",
+      "no": {
+       "The number of rooms, since one fogger does for all": "goes-by-price",
+       "Nothing, because speed is what counts": "old-rule"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "In a photo there is a brown insect. One says roach, one says beetle.",
+      "a": "The county extension office",
+      "no": {
+       "The person who shouts louder": "does-not-know-it-yet",
+       "A second photo of another insect": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The bait for roaches is set, and then the kitchen is sprayed as well, “to be sure”.",
+      "a": "They stay away from the bait",
+      "no": {
+       "They eat it twice as fast": "more-is-better",
+       "The spray makes the bait safe to touch": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A bat lies on the porch and does not move.",
+      "a": "Leave it, keep pets in, tell a grown-up",
+      "no": {
+       "Carry it to a tree with a towel": "stays-in-danger",
+       "Let it lie and tell nobody, for it only sleeps": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Mouse droppings lie on a pantry shelf.",
+      "a": "A grown-up, wet, with gloves",
+      "no": {
+       "You, with a dry brush and a dustpan": "stays-in-danger",
+       "The vacuum cleaner, because it is quick": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Boxes on the floor, a wet corner, crumbs, a hole by the pipe. Money is short.",
+      "a": "Wiping, sorting and lifting the boxes",
+      "no": {
+       "A contract for monthly spraying": "goes-by-price",
+       "New walls": "more-is-better"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The neighbors in the next apartment have roaches. Yours is clean.",
+      "a": "They come through shared walls and pipes",
+      "no": {
+       "Clean homes attract roaches": "old-rule",
+       "Cleaning takes a year to work": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A renter sees mice. The landlord says: “Buy a cat.”",
+      "a": "Dated photos and a letter",
+      "no": {
+       "Poison in every corner, bought today": "stays-in-danger",
+       "Waiting, since mice leave in spring": "waits-too-long"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“Ultrasound from the plug drives mice away forever.”",
+      "a": "Tests by somebody who does not sell it",
+      "no": {
+       "The number of stars": "goes-by-the-look",
+       "A louder one": "more-is-better"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A family sets its limit for moths at five a week. It counts 2, 3, 2.",
+      "a": "Goes on watching",
+      "no": {
+       "Calls a firm, for 2 + 3 + 2 is more than five": "reads-past-the-case",
+       "Raises the limit to ten": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Spring: 4 mice caught. The hole stays open. Fall: 5 mice.",
+      "a": "They did not shut the way in",
+      "no": {
+       "They did not work at all": "reads-past-the-case",
+       "They called more mice": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A spider has a web outside the window. Moths hang in it.",
+      "a": "It catches insects",
+      "no": {
+       "It is building a way in for the moths": "sure-too-soon",
+       "It is a sign that the window is broken": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The can says: “Kills 100 kinds.”",
+      "a": "It hits helpful insects too",
+      "no": {
+       "A hundred is too few": "more-is-better",
+       "The can will be empty too soon": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Notes: “Saw ants.” Better notes?",
+      "a": "“June 4, 8 a.m., about 20 ants, sink to window”",
+      "no": {
+       "“Saw really a lot of ants again, it is awful!”": "does-not-know-it-yet",
+       "“June: ants in the kitchen”": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two ways to fight pantry moths. A: throw out the open bags, wipe, use jars. B: spray the shelf.",
+      "a": "It takes away what they live on",
+      "no": {
+       "It smells better than any spray": "goes-by-the-look",
+       "Jars are more modern than bags": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A trap company wants 40 dollars a month. The family closes gaps once for 120 dollars.",
+      "a": "After 3",
+      "no": {
+       "After 80": "wrong-number",
+       "After 160": "wrong-number"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A mouse trap catches nothing for two weeks. No new signs are found.",
+      "a": "Keep the gaps shut and look again in a month",
+      "no": {
+       "Put out poison, because the trap is too kind": "more-is-better",
+       "Stop taking notes for good": "waits-too-long"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Small piles of sand stand along the outside wall, and pencil-thin tubes of mud climb up it.",
+      "a": "Termites",
+      "no": {
+       "Wasps, which paint with mud each fall": "sure-too-soon",
+       "Mud that the rain has splashed up": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Wasps killed in July, raccoons in August, mice in fall. Each time a new firm came.",
+      "a": "A plan for the gaps and the food",
+      "no": {
+       "A list of all the firms in the state": "does-not-know-it-yet",
+       "A bigger trap": "more-is-better"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Someone wants to put mouse poison behind the couch. A toddler crawls there.",
+      "a": "Who else could find it?",
+      "no": {
+       "How much of it fits behind the couch?": "more-is-better",
+       "Is it cheaper by the bag?": "goes-by-price"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The garden needs help: aphids on one rose, ladybugs beside them.",
+      "a": "Waits a few days and looks",
+      "no": {
+       "Sprays the whole bed at once": "more-is-better",
+       "Takes away the ladybugs": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“We have never seen a mouse, so we need no look around the outside.”",
+      "a": "Gaps",
+      "no": {
+       "Mice that hide by day": "does-not-know-it-yet",
+       "The nests of other animals": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Your part in the plan, at 12 years old.",
+      "a": "Read the count on Fridays, without touching the cards",
+      "no": {
+       "Set the traps along the wall and empty them on Sundays": "does-too-much",
+       "Mix the spray": "does-too-much"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Birds nest in a vent of the dryer. The dryer gets hot.",
+      "a": "The dryer stays off, and a grown-up calls for help",
+      "no": {
+       "The nest is pushed out with a broom from below": "stays-in-danger",
+       "The dryer runs, so that the birds leave": "stays-in-danger"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "count-on-the-cards",
+   "can": "chart",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "barGraph",
+   "items": 8,
+   "params": {
+    "line": "beetles",
+    "labels": [
+     "kitchen",
+     "pantry",
+     "garage",
+     "basement",
+     "hall",
+     "laundry"
+    ],
+    "scale": [
+     2,
+     5,
+     10
+    ],
+    "tall": [
+     2,
+     8
+    ],
+    "asks": [
+     "read",
+     "more",
+     "all"
+    ]
+   },
+   "note": "invented counts from sticky cards that a grown-up set out in four rooms"
+  },
+  {
+   "id": "plan-with-a-limit",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "small ants in the snack corner of a club room",
+      "key": "limit: a few single ants are fine, a trail is not. Prevent: lidded boxes, wiped table, closed gap. Control: soapy water on the trail. Success: no trail for two weeks"
+     },
+     {
+      "case": "moths fly out of a kitchen shelf",
+      "key": "limit: more than one or two a week. Prevent: throw out what is infested, wipe, jars. Control: the vacuum. Success: no moths for six weeks"
+     },
+     {
+      "case": "scratching at night in the ceiling of a rented apartment",
+      "key": "limit: one sign is enough. Watch: hour and place, from the bed. Prevent and control: the landlord’s job; letter with dates. You touch no droppings"
+     },
+     {
+      "case": "many wasps fly in and out under the roof edge above the door",
+      "key": "limit: a nest above a door is too much. Watch from far away. Control: a trained firm. Prevent: gaps are closed later, when the nest is empty"
+     }
+    ]
+   },
+   "materials": "paper, a pencil, a ruler",
+   "setup": "the case: {case}",
+   "ask": "make four boxes: limit, watch, prevent, control | limit: what is still fine, and what is not? | watch: who looks where, how often, and what goes into the notes | prevent: three things that take away food, water, shelter or the way in | control: the mildest way that could work, and who does it | compare: {key} | write the date of the next look, and one number that would show success",
+   "watch": [
+    {
+     "see": "If your limit says “none at all”",
+     "means": "For mice and termites that is right, for ants it brings endless work.",
+     "next": "Ask: what harm does one do?"
+    },
+    {
+     "see": "If the box for control is the fullest",
+     "means": "The plan has turned into a hunt.",
+     "next": "Move one idea to the box for prevention."
+    },
+    {
+     "see": "If your own name stands beside a trap, a bait or a nest",
+     "means": "That is work for a grown-up or a firm.",
+     "next": "Take the looking and the writing."
+    },
+    {
+     "see": "If you have no number for success",
+     "means": "Then nobody can tell whether it works.",
+     "next": "Write a count, a place and a number of weeks."
+    }
+   ],
+   "safety": "made-up cases, paper only | Bats, wasps, mice, rats, nests and droppings: you never touch, sweep or chase them. Tell a grown-up. After any contact with a bat, alive or dead, a grown-up calls a doctor or the health department. | Bait, traps and sprays are for grown-ups, by the label, in their own container, locked up. Swallowed, breathed in, on skin or in an eye: call Poison Help 1-800-222-1222 at once; 911 if somebody collapses, has a seizure, has trouble breathing or cannot be woken."
+  }
+ ],
+ "lines": {
+  "ipm": "A family makes a pest plan. Which step is this?",
+  "ipm.l": "it says beforehand what is too much",
+  "ipm.w": "it collects facts and changes nothing yet",
+  "ipm.p": "it takes away food, water, shelter or the way in",
+  "ipm.c": "it acts on the animals that are there",
+  "ipm.w1": "the family has drawn a line before it is crossed",
+  "ipm.w2": "a number says when it is time",
+  "ipm.w3": "a dangerous pest gets a strict line",
+  "ipm.w4": "the line says that nothing has to happen",
+  "ipm.w5": "each room has its own line",
+  "ipm.w6": "the line is one sign, because mice carry germs and multiply",
+  "ipm.w7": "the line is written before anybody is annoyed",
+  "ipm.w8": "there is no number for a bat, since rabies kills",
+  "ipm.w9": "the count goes into the notes",
+  "ipm.w10": "the name comes before the plan",
+  "ipm.w11": "a map of sightings",
+  "ipm.w12": "looking and noting",
+  "ipm.w13": "time and place are facts",
+  "ipm.w14": "naming by somebody who knows",
+  "ipm.w15": "comparing shows if it gets better",
+  "ipm.w16": "watching from far away",
+  "ipm.w17": "no food left open",
+  "ipm.w18": "the way in is shut",
+  "ipm.w19": "no water for thirsty insects",
+  "ipm.w20": "the bridge is gone",
+  "ipm.w21": "the gap at the floor is closed",
+  "ipm.w22": "no shelter beside the home",
+  "ipm.w23": "the smell no longer calls anybody",
+  "ipm.w24": "fewer dark hiding places",
+  "ipm.w25": "traps act on the mice that are there",
+  "ipm.w26": "this trail ends, by the mildest means",
+  "ipm.w27": "It acts on the roaches that are there, in one closed place.",
+  "ipm.w28": "a trained person acts on a dangerous pest",
+  "ipm.w29": "the animals are removed without poison",
+  "ipm.w30": "heat kills them, and trained people do it",
+  "ipm.w31": "a small spot, not a cloud over everything",
+  "ipm.w32": "the insects leave, and nobody is harmed",
+  "plan.i1": "What do the counts say?",
+  "plan.i1.why": "the number falls week by week; keep on and look again",
+  "plan.i2": "What does the family change?",
+  "plan.i2.why": "the numbers stand still, so the cause is still there",
+  "plan.i3": "Why can they not be compared?",
+  "plan.i3.why": "same place, same card, same number of days",
+  "plan.i4": "Can a mouse get in?",
+  "plan.i4.why": "the CDC says: 1/4 inch, as wide as a pencil",
+  "plan.i5": "What does a good plan say?",
+  "plan.i5.why": "a plan has a limit, and one wasp is below it",
+  "plan.i6": "What do you do?",
+  "plan.i6.why": "a nest at a home is for a trained firm; a closed hole can drive them indoors",
+  "plan.i7": "What is wrong with it?",
+  "plan.i7.why": "the name comes first; broad spraying is the last resort, says the EPA",
+  "plan.i8": "Who can settle it?",
+  "plan.i8.why": "the plan for one does not fit the other",
+  "plan.i9": "What may happen?",
+  "plan.i9.why": "spray near bait can spoil it; the label says so",
+  "plan.i10": "What do you do?",
+  "plan.i10.why": "a bite may not show, and rabies kills; after contact a doctor or the health department is called at once",
+  "plan.i11": "Who cleans, and how?",
+  "plan.i11.why": "dry sweeping sends germs into the air; the CDC says to soak them with disinfectant first",
+  "plan.i12": "What costs nothing and can start today?",
+  "plan.i12.why": "prevention is mostly work and little money",
+  "plan.i13": "Why does cleaning alone not do it?",
+  "plan.i13.why": "the landlord has to plan for the whole building",
+  "plan.i14": "What helps the family most?",
+  "plan.i14.why": "a written note with dates shows since when the owner has known",
+  "plan.i15": "What would you ask for?",
+  "plan.i15.why": "the FTC has warned sellers of such devices about claims without proof",
+  "plan.i16": "What does it do?",
+  "plan.i16.why": "the limit is per week, and no week has reached it",
+  "plan.i17": "What did the traps not do?",
+  "plan.i17.why": "traps take the animals that are there; the open hole brings new ones",
+  "plan.i18": "What is it doing for the family?",
+  "plan.i18.why": "many small hunters help; a broad spray would kill them too",
+  "plan.i19": "Why is that no praise in a pest plan?",
+  "plan.i19.why": "a good plan aims at one pest in one place",
+  "plan.i20": "Which ones?",
+  "plan.i20.why": "date, hour, number and path can be compared next week",
+  "plan.i21": "Why does A come first?",
+  "plan.i21.why": "and no poison gets near food",
+  "plan.i22": "After how many months is closing cheaper?",
+  "plan.i22.why": "3 × 40 is 120; from the fourth month on it costs less (invented prices)",
+  "plan.i23": "What is the next line of the plan?",
+  "plan.i23.why": "no new signs is good news, and a later look makes sure",
+  "plan.i24": "What could the tubes be?",
+  "plan.i24.why": "one such sign is enough: a grown-up calls a licensed firm",
+  "plan.i25": "What was never made?",
+  "plan.i25.why": "treating the visitor of the day leaves the door open",
+  "plan.i26": "What is the first thought?",
+  "plan.i26.why": "children and pets eat what they find; Poison Help is 1-800-222-1222",
+  "plan.i27": "What does a patient plan do?",
+  "plan.i27.why": "ladybugs eat aphids; the limit is not reached by one rose",
+  "plan.i28": "What does the look find that nobody has seen yet?",
+  "plan.i28.why": "a gap closed in summer is cheaper than a nest in winter",
+  "plan.i29": "Which line may carry your name?",
+  "plan.i29.why": "looking and writing hurt nobody and hold the plan together",
+  "plan.i30": "What happens first?",
+  "plan.i30.why": "a blocked vent can start a fire; many nests are protected by law",
+  "beetles.read": "How many beetles were counted in this room: {a}?",
+  "beetles.more": "How many more were counted in the first room than in the second? First: {a}. Second: {b}.",
+  "beetles.all": "How many were counted in all four rooms together?"
+ },
+ "jobs": "counterexample: does-the-plan-work (cleaning alone, zero as a limit); find the error: does-the-plan-work; new place: plan-with-a-limit",
+ "left_out": {
+  "which animal it is and the first two steps": "in pest-control-basics",
+  "reading a pesticide label": "in pest-control-basics"
+ },
+ "sources": [
+  "https://www.epa.gov/safepestcontrol/integrated-pest-management-ipm-principles (opened: limit, monitor and identify, prevent, control; broadcast spraying as the last resort)",
+  "https://www.cdc.gov/healthy-pets/rodent-control/seal-up.html (opened: 1/4 inch, steel wool with caulk)",
+  "https://www.cdc.gov/healthy-pets/rodent-control/clean-up.html (opened for the sister topic)",
+  "practice/SAFETY-FACTS.md: wild animals, poison",
+  "from memory, please check: FTC warnings about ultrasonic devices, protected nests, birds in dryer vents",
+  "counts and prices are invented"
+ ]
+}

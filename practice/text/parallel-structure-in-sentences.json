@@ -1,0 +1,180 @@
+{
+ "title": "Parallel parts in a sentence",
+ "intro": "You are learning to see what “and,” “or” and “but” join, and to give the partners the same form.",
+ "errors": {
+  "too-small": {
+   "means": "You took too small a piece. You may be looking only at the word right after “and.”",
+   "next": "Read on and check for a verb or a new subject."
+  },
+  "too-large": {
+   "means": "You took too large a piece. A second verb can look like a new sentence.",
+   "next": "Ask whether the part after the joining word has its own subject."
+  },
+  "takes-nouns-for-actions": {
+   "means": "You took things for actions. A noun can make you think of doing something.",
+   "next": "Check what comes first after the joining word: a verb or a noun."
+  },
+  "even-but-changed": {
+   "means": "You chose an even sentence that says something else. You may be looking only at the form.",
+   "next": "Count the facts before and after."
+  },
+  "still-uneven": {
+   "means": "You chose a sentence whose parts still differ. You may be looking only at the facts.",
+   "next": "Write the parts under one another."
+  },
+  "compares-unlike-things": {
+   "means": "You compared a thing with its owner or place. The sense is easy to guess.",
+   "next": "Ask what exactly is set beside what."
+  }
+ },
+ "tasks": {
+  "what-does-and-join": {
+   "title": "What does it join?",
+   "about": "This checks that you can tell whether a joining word joins things, actions or clauses."
+  },
+  "mend-it-and-lose-nothing": {
+   "title": "Mend it, lose nothing",
+   "about": "This checks that you can choose a repair that is even and says the same."
+  },
+  "equal-or-only-even": {
+   "title": "Equal, or only even?",
+   "materials": "paper, pencil",
+   "setup": "An even list:\n{l}",
+   "say": "Write the parts under one another. Are they of one kind and one weight? Look:\n{q}\nWhat does the even form make you believe or feel? One view:\n{p}\nWrite a plain list for the same facts, with all parts of one kind. Write your own list that is even in form and uneven in sense. Write one sentence of advice for a reader who meets such a list in an ad.",
+   "watch": [
+    {
+     "see": "If you say that the list is wrong:",
+     "means": "The form is even, or nearly, and the surprise lies in the sense.",
+     "next": "Ask what the writer may want by it."
+    },
+    {
+     "see": "If you see nothing special:",
+     "means": "The form does its work without a sound.",
+     "next": "Read only the last part, alone."
+    },
+    {
+     "see": "If your own list is only long:",
+     "means": "Length is no surprise.",
+     "next": "Let the last part come from another world."
+    },
+    {
+     "see": "If you decide that even lists are tricks:",
+     "means": "Most are honest and help the reader.",
+     "next": "Ask each time whether these things belong side by side."
+    }
+   ]
+  },
+  "column-test": {
+   "title": "The column test",
+   "materials": "paper, pencil, a printed text",
+   "setup": "Look at {w}.",
+   "say": "Find three places with “and” or “or.” Write the joined parts in a column, one under the other. Ring the first word of each. Is it one form or several? An uneven one would look like this:\n{e}\nMend one. If all are even, spoil one and give it to a partner to mend. Say in one sentence what the column shows that the line hides.",
+   "watch": [
+    {
+     "see": "If you find no uneven list:",
+     "means": "Printed texts are often checked.",
+     "next": "Spoil one on purpose."
+    },
+    {
+     "see": "If you put “and we” under a noun:",
+     "means": "It joins two clauses, not two things.",
+     "next": "Look for the partner clause before it."
+    },
+    {
+     "see": "If your repair drops a fact:",
+     "means": "It is even, but poorer.",
+     "next": "Count the facts again."
+    },
+    {
+     "see": "If a list mixes forms and still reads well:",
+     "means": "That happens in good writing.",
+     "next": "Write why you would leave it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "join": "What does the word in capital letters join? Tap one. Then tap the check mark.",
+  "join.n": "After the joining word stands a noun, and its partner is a noun too.",
+  "join.v": "A verb follows, and the subject is not named again.",
+  "join.c": "After the joining word, a new subject and its verb begin.",
+  "join.n1": "It joins two things: “a rope” and “three oranges.”",
+  "join.v1": "“Packed” and “climbed” are both Fatima’s actions.",
+  "join.c1": "“Her brother” is the subject of “found.”",
+  "join.n2": "It joins the mayor and her deputy, and one verb serves both.",
+  "join.v2": "“Stood” and “watched” are both what the heron did.",
+  "join.c2": "“The frogs” is a new subject.",
+  "join.n3": "It joins “wasps” and “thunder,” and the small word “of” comes twice.",
+  "join.v3": "“Take” and “wait” both go with “can.”",
+  "join.c3": "“The ferry” is a new subject.",
+  "join.n4": "It joins two things: a longer ladder and a taller friend.",
+  "join.v4": "It joins “found” and “forgot.”",
+  "join.c4": "“We” is a new subject.",
+  "join.n5": "It joins the smell of tar and the cry of gulls.",
+  "join.v5": "It joins “tore” and “carried.”",
+  "join.c5": "“Nobody” is a new subject.",
+  "join.n6": "It joins “the wheel” and “the brake.”",
+  "join.v6": "It joins “washed” and “put,” and “has” serves both.",
+  "join.c6": "“It” means the door, yet it is a subject of its own.",
+  "join.n7": "It adds the last of three things.",
+  "join.v7": "It joins “sings” and “hums.”",
+  "join.c7": "“We” is the subject of “shall go.”",
+  "join.n8": "Here “running shoes” are a thing, not an action.",
+  "join.v8": "It joins “fix” and “carry,” and “must” serves both.",
+  "join.c8": "“The river” is a new subject.",
+  "join.n9": "It joins a truck and a school bus.",
+  "join.v9": "It joins “stamped” and “shook.”",
+  "join.c9": "“He” is named again, so a new clause begins.",
+  "join.n10": "It joins “the window seat” and “my dessert.”",
+  "join.v10": "It joins “wanted” and “had to.”",
+  "join.c10": "These are two short clauses, with “she” and “he” as subjects.",
+  "repair.i1": "Which repair makes the forms alike and keeps the facts? Tap one. Then tap the check mark.",
+  "repair.i1.why": "The three descriptions are “patient,” “strong” and “polite.”",
+  "repair.i2": "Which repair makes the forms alike and keeps the facts? Tap one. Then tap the check mark.",
+  "repair.i2.why": "There are three times “to” and a verb.",
+  "repair.i3": "Which repair makes the forms alike and keeps the facts? Tap one. Then tap the check mark.",
+  "repair.i3.why": "Streets stand beside streets, and “those” means the streets.",
+  "repair.i4": "Which repair makes the forms alike and keeps the facts? Tap one. Then tap the check mark.",
+  "repair.i4.why": "All three are things that belong to him.",
+  "repair.i5": "Which repair makes the forms alike and keeps the facts? Tap one. Then tap the check mark.",
+  "repair.i5.why": "All three are things in the box.",
+  "repair.i6": "Which repair makes the forms alike and keeps the facts? Tap one. Then tap the check mark.",
+  "repair.i6.why": "Two questions sit inside the sentence, beginning with “where” and “what.”",
+  "repair.i7": "The writer means two bikes. Which sentence says so? Tap one. Then tap the check mark.",
+  "repair.i7.why": "Bike stands beside bike, and “brother’s” means the brother’s bike.",
+  "repair.i8": "Which repair makes the forms alike and keeps the facts? Tap one. Then tap the check mark.",
+  "repair.i8.why": "One “to” serves three plain verbs.",
+  "repair.i9": "Which repair makes the forms alike and keeps the facts? Tap one. Then tap the check mark.",
+  "repair.i9.why": "Both parts end in “-ing.” In “likes … and walks,” he only does the walking.",
+  "repair.i10": "Which repair makes the forms alike and keeps the facts? Tap one. Then tap the check mark.",
+  "repair.i10.why": "All three are things that “was” can carry.",
+  "repair.i11": "Which repair makes the forms alike and keeps the facts? Tap one. Then tap the check mark.",
+  "repair.i11.why": "The sentence has three orders: “lock,” “turn off” and “feed.”",
+  "repair.i12": "The writer compares two sounds. Which sentence says so? Tap one. Then tap the check mark.",
+  "repair.i12.why": "Sound stands beside sound: voice and trumpet.",
+  "repair.i13": "Which version makes it plain? Tap one. Then tap the check mark.",
+  "repair.i13.why": "The second “that” shows that this, too, stands in the letter.",
+  "repair.i14": "Which repair makes the forms alike and keeps the facts? Tap one. Then tap the check mark.",
+  "repair.i14.why": "The cooks do three things: taste, waste and keep.",
+  "repair.i15": "Which repair makes the forms alike and keeps the facts? Tap one. Then tap the check mark.",
+  "repair.i15.why": "The trip was a joy for one group and a strain for the other.",
+  "repair.i16": "Which repair makes the forms alike and keeps the facts? Tap one. Then tap the check mark.",
+  "repair.i16.why": "A plain verb stands beside a plain verb: “walk” and “take.”",
+  "repair.i17": "Which repair makes the forms alike and keeps the facts? Tap one. Then tap the check mark.",
+  "repair.i17.why": "All three are descriptions, and the last keeps the sense.",
+  "repair.i18": "Which repair makes the forms alike and keeps the facts? Tap one. Then tap the check mark.",
+  "repair.i18.why": "Three ways follow “reach us,” and “in person” is a phrase like “by phone.”",
+  "repair.i19": "Which repair makes the forms alike and keeps the facts? Tap one. Then tap the check mark.",
+  "repair.i19.why": "Place stands beside place, with “in” before both.",
+  "repair.i20": "Which repair makes the forms alike and keeps the facts? Tap one. Then tap the check mark.",
+  "repair.i20.why": "There are two actions, “thanked” and “waved.” The first has two people.",
+  "repair.i21": "Which repair makes the forms alike and keeps the facts? Tap one. Then tap the check mark.",
+  "repair.i21.why": "All three are things that the class wants.",
+  "repair.i22": "Which repair makes the forms alike and keeps the facts? Tap one. Then tap the check mark.",
+  "repair.i22.why": "There are two question words, and “when” stands for the whole question.",
+  "repair.i23": "Which repair makes the forms alike and keeps the facts? Tap one. Then tap the check mark.",
+  "repair.i23.why": "Two descriptions stand side by side: “light” and “strong.”",
+  "repair.i24": "Which repair makes the forms alike and keeps the facts? Tap one. Then tap the check mark.",
+  "repair.i24.why": "The same form stands on both sides of the comparison."
+ }
+}

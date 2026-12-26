@@ -84,7 +84,7 @@
   }
  },
  "lines": {
-  "lead": "Tones from 0 white to 9 black. Contrast is the difference of the two tones. Lead means contrast at the focus minus the strongest contrast elsewhere. What happened to the lead?",
+  "lead": "Tones from 0 white to 9 black. Contrast is the difference of the two tones. Lead means contrast at the focus minus the strongest contrast elsewhere. What happened to the lead? Tap one. Then tap the check mark.",
   "lead.g": "The focus is now farther ahead of the rest.",
   "lead.w": "The rest has come closer to the focus.",
   "lead.s": "Both changed by the same amount.",
@@ -127,7 +127,7 @@
   "lead.w37": "Before: 8 minus 4, a lead of 4. After: 8 minus 1, a lead of 7.",
   "lead.w38": "Before: 4 minus 2, a lead of 2. After: 2 minus 2, a lead of 0.",
   "lead.w39": "Before: 5 minus 3, a lead of 2. After: 4 minus 2, a lead of 2.",
-  "act": "The focus is named. What does the change do for it?",
+  "act": "The focus is named. What does the change do for it? Tap one. Then tap the check mark.",
   "act.u": "The work happens at the focus: more contrast, sharper edges or stronger color there.",
   "act.q": "The focus is untouched, but its rivals become weaker.",
   "act.z": "The focus gets no lead: all parts changed alike, or a rival grew.",

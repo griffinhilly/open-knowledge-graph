@@ -1,0 +1,213 @@
+{
+ "title": "Skin, light and tone",
+ "intro": "You are learning why a place on a face looks lighter or darker, and how to plan tones for any skin. Every skin has its own first tone.",
+ "errors": {
+  "mixes-skin-tone-and-shadow": {
+   "means": "You may be taking the skin’s own tone for shadow, or the other way round.",
+   "next": "Ask: would it go away if the lamp moved?"
+  },
+  "one-skin-for-all": {
+   "means": "You may be drawing one model skin and not the skin of this person.",
+   "next": "Put down what this person’s skin shows in the light."
+  },
+  "follows-a-color-rule": {
+   "means": "You may be answering with a fixed rule about warm or cool.",
+   "next": "Ask what light falls in, and from where."
+  },
+  "forgets-the-edge": {
+   "means": "You may be making all changes of tone alike.",
+   "next": "Ask: does the form turn slowly or fast, or does something throw a shadow?"
+  },
+  "miscounts-steps": {
+   "means": "Your number may not fit the scale, where 1 is white and 9 is black.",
+   "next": "Lay the scale beside the numbers."
+  },
+  "overworks": {
+   "means": "You may be drawing pores and spots everywhere.",
+   "next": "Half close your eyes and look at three big shapes."
+  },
+  "takes-light-for-skin-tone": {
+   "means": "You may be taking light or shadow for the skin’s own tone.",
+   "next": "Ask: would it go away if the lamp moved?"
+  },
+  "sees-a-turn": {
+   "means": "You may be thinking of a form that turns, although the place does not follow the bend.",
+   "next": "Ask: does the tone change slowly along a round part?"
+  },
+  "looks-for-a-blocker": {
+   "means": "You may be thinking that something blocks the light, although nothing stands in the way.",
+   "next": "Name the thing between lamp and skin. Is there one?"
+  },
+  "takes-it-for-shine": {
+   "means": "You may be taking a light place for a mirror spot.",
+   "next": "Ask: is it small and bright, and does it move when you move?"
+  }
+ },
+ "tasks": {
+  "why-lighter-or-darker": {
+   "title": "Why lighter or darker",
+   "about": "This checks that you can say why a place on a face is lighter or darker."
+  },
+  "plan-the-tones": {
+   "title": "Plan the tones",
+   "about": "This checks that you can plan tones for any skin and find mistakes."
+  },
+  "three-skins-one-lamp": {
+   "title": "Three skins, one lamp",
+   "materials": "Pencil, or a pencil and colored pencils in light, middle and dark brown; paper.",
+   "setup": "Draw three egg shapes, each with a simple nose. 1 is white, 9 the darkest. Use these {a}. Put the lamp at the {l}.",
+   "say": "1. Write a small table first: lit side, turning, darkest band and highlight for each egg.\n2. Go two or three steps down for each dark side. Where the scale ends, use finer steps.\n3. Shade the big shapes, with a soft edge on the round side and a firm edge under the nose.\n4. Leave a small highlight on each. On the darkest skin it stands out most.\n5. Half close your eyes. Do all three look equally round?\n6. Say aloud: “No egg is the normal one. Each has its own first tone.”",
+   "watch": [
+    {
+     "see": "If the darkest egg looks flat:",
+     "means": "Shadow and lit side run together.",
+     "next": "Lift the lit side one step, or make finer steps."
+    },
+    {
+     "see": "If the lightest egg looks flat:",
+     "means": "The paper was the lit side and the highlight at once.",
+     "next": "Shade the lit side a little."
+    },
+    {
+     "see": "If all highlights are gray:",
+     "means": "They were covered.",
+     "next": "Lift them out with the eraser."
+    },
+    {
+     "see": "If one egg looks like a ball with stripes:",
+     "means": "Each step has an edge.",
+     "next": "Rub with a clean pencil stroke over the borders."
+    }
+   ],
+   "safety": "Do not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade.\nWith paint: use only paint with the AP seal, the words “conforms to ASTM D4236” and no warning on the label. Paint is not for eating. Cover cuts first.\nNever put the brush in your mouth or shape its tip with your lips.\nPut paint water in a wide, marked jar that nobody drinks from. Keep food and drinks off the table, and pour the water away right after.\nWash your hands with soap and water, never with thinner.\nUse no solvent or thinner at all, also none that is “odorless”. Use no powder pigments and no spray.\nReal oil paint is not used on this card. Real oil paint, also the kind that mixes with water, is only for after sixth grade. A grown-up is beside you and stays. The tube has the AP seal and no warning on the label. No solvent or thinner is used at all, also none that is “odorless”. Oily cloths are for a grown-up only. Cloths with oil paint or linseed oil can heat up and burn with no spark. The grown-up puts them at once under water in a metal can with a tight lid. They are never left crumpled, in a heap, in a bin or in the laundry."
+  },
+  "which-edge-is-it": {
+   "title": "Which edge is it",
+   "materials": "The model, a flashlight or a window, pencil, paper.",
+   "setup": "Your model is {b}. Light it from one side, with other lamps off.",
+   "say": "1. Look for three edges. Soft: the form turns slowly. Firm: it turns fast. Sharp: a shadow is thrown. Here {n}.\n2. Draw three strips, each 6 cm long: soft, firm, sharp.\n3. Draw the model, large and simple. Write s, f or x at each edge.\n4. Move the light a little nearer to the front. Which edges moved? Which marks stayed?\n5. The marks that stayed belong to the skin or the cloth.",
+   "watch": [
+    {
+     "see": "If all edges are soft:",
+     "means": "The light may be wide, such as a big window.",
+     "next": "Use a smaller light, such as a flashlight."
+    },
+    {
+     "see": "If the thrown shadow has a soft edge too:",
+     "means": "It falls far from what throws it.",
+     "next": "Look close to the thumb or the nose."
+    },
+    {
+     "see": "If a mark stayed when the light moved:",
+     "means": "It belongs to the surface.",
+     "next": "Write o for own tone."
+    },
+    {
+     "see": "If you cannot find a firm edge:",
+     "means": "On round things there are few.",
+     "next": "Look at a knuckle or a fold."
+    }
+   ],
+   "safety": "Use a flashlight or a cool LED lamp, never into eyes. Use no candle and no bulb that gets hot. Lay no cloth or paper over a lamp. Clear the floor before you darken the room, and put the cord where nobody trips.\nDo not blow the gray dust. Tip it onto newspaper and wipe the table with a damp cloth. Keep your hands off your face, and wash them after.\nSharpen with a pencil sharpener, never with a knife or a loose blade.\nNobody has to use their own skin."
+  }
+ },
+ "lines": {
+  "cause": "A made-up face under one lamp. Why does this place look lighter or darker than the place beside it? Tap one. Then tap the check mark.",
+  "cause.o": "It would still be there in even light from all sides.",
+  "cause.f": "The change follows the bend of the form.",
+  "cause.t": "The light is blocked by another part.",
+  "cause.s": "A mirror spot moves when lamp or viewer moves.",
+  "cause.w1": "They stay when the lamp moves.",
+  "cause.w2": "It is part of the skin.",
+  "cause.w3": "Such patches are part of the skin.",
+  "cause.w4": "With even light the difference comes from the skin.",
+  "cause.w5": "In dark skin the palm is mostly lighter.",
+  "cause.w6": "Turning does not change it.",
+  "cause.w7": "Their skins have different tones.",
+  "cause.w8": "It belongs to the skin.",
+  "cause.w9": "The form turns away.",
+  "cause.w10": "One plane faces the lamp.",
+  "cause.w11": "The bottom looks down.",
+  "cause.w12": "The cheek bends back.",
+  "cause.w13": "The lip now faces the lamp.",
+  "cause.w14": "The surface dips and turns.",
+  "cause.w15": "Now this side faces the light.",
+  "cause.w16": "The arm looks sideways, not up.",
+  "cause.w17": "The nose blocks the lamp.",
+  "cause.w18": "The brim stands in the way.",
+  "cause.w19": "The slats block the light in turns.",
+  "cause.w20": "The jaw is in the way.",
+  "cause.w21": "The line moves when the hair moves.",
+  "cause.w22": "The frame blocks the light.",
+  "cause.w23": "The hand is between lamp and face.",
+  "cause.w24": "The ring stops the light.",
+  "cause.w25": "Mirrored light depends on where you stand.",
+  "cause.w26": "Damp skin mirrors the lamp.",
+  "cause.w27": "Mirrored light can be bright on any skin.",
+  "cause.w28": "The balm makes it smooth.",
+  "cause.w29": "Powder makes the surface dull.",
+  "cause.w30": "It is a small mirror picture.",
+  "cause.w31": "Mirrored light keeps the lamp’s color.",
+  "cause.w32": "Water is smooth.",
+  "step.i1": "What went wrong? Tap one. Then tap the check mark.",
+  "step.i1.why": "Every skin has its own tone. Look first, then mix.",
+  "step.i2": "Where do you begin? Tap one. Then tap the check mark.",
+  "step.i2.why": "The first tone is the lit skin of this person.",
+  "step.i3": "What is true? Tap one. Then tap the check mark.",
+  "step.i3.why": "Blue sky or an orange wall can fill the same shadow with other colors.",
+  "step.i4": "Which color can creep into the shadow? Tap one. Then tap the check mark.",
+  "step.i4.why": "The shadow gets its light from the sky.",
+  "step.i5": "What do you expect in the shadow? Tap one. Then tap the check mark.",
+  "step.i5.why": "The wall sends its light into the shadow.",
+  "step.i6": "What does it show? Tap one. Then tap the check mark.",
+  "step.i6.why": "It goes in, is thrown about inside and comes out again, mostly reddish.",
+  "step.i7": "What do you do? Tap one. Then tap the check mark.",
+  "step.i7.why": "Form comes from large tones. Few small marks are enough.",
+  "step.i8": "What are they good for? Tap one. Then tap the check mark.",
+  "step.i8.why": "If the big shapes are right, the face has form.",
+  "step.i9": "What do you change? Tap one. Then tap the check mark.",
+  "step.i9.why": "Close to what throws it, a thrown shadow has a sharp edge. A cheek turns slowly.",
+  "step.i10": "What does it look like? Tap one. Then tap the check mark.",
+  "step.i10.why": "A hard edge tells of a sudden turn.",
+  "step.i11": "What carries the form? Tap one. Then tap the check mark.",
+  "step.i11.why": "The eye reads light and dark as form, in any color.",
+  "step.i12": "What could you try? Tap one. Then tap the check mark.",
+  "step.i12.why": "A darker version of the skin color keeps more color than gray does. Try both on scrap paper.",
+  "step.i13": "Is the 2 a mistake? Tap one. Then tap the check mark.",
+  "step.i13.why": "The highlight mirrors the lamp and does not take the tone of the skin.",
+  "step.i14": "What helps? Tap one. Then tap the check mark.",
+  "step.i14.why": "Shadows on dark skin have steps too, only finer ones.",
+  "step.i15": "What is odd? Tap one. Then tap the check mark.",
+  "step.i15.why": "Freckles are flat. They change the tone, not the form.",
+  "step.i16": "What gets most of the time? Tap one. Then tap the check mark.",
+  "step.i16.why": "From large to small.",
+  "step.i17": "What does it tell? Tap one. Then tap the check mark.",
+  "step.i17.why": "A camera chooses how light to make a picture. Set for one face, it can miss the other.",
+  "step.i18": "Choose the best one. Tap one. Then tap the check mark.",
+  "step.i18.why": "Numbers and the place of the light can be used by anybody. No skin is more normal than another.",
+  "step.i19": "How many do you draw? Tap one. Then tap the check mark.",
+  "step.i19.why": "A few well-placed marks let the eye fill in the rest.",
+  "step.i20": "What do you draw first? Tap one. Then tap the check mark.",
+  "step.i20.why": "The patches lie on the form and bend with it.",
+  "step.i21": "What stays where it was? Tap one. Then tap the check mark.",
+  "step.i21.why": "What belongs to the skin does not follow the lamp.",
+  "step.i22": "Which value does the shadow side get? Tap one. Then tap the check mark.",
+  "step.i22.why": "2 plus 3 is 5. This is a simple game model.",
+  "step.i23": "Which value does the shadow side get? Tap one. Then tap the check mark.",
+  "step.i23.why": "5 plus 3 is 8. This is a simple game model.",
+  "step.i24": "Which value does the shadow side get? Tap one. Then tap the check mark.",
+  "step.i24.why": "6 plus 2 is 8. This is a simple game model.",
+  "step.i25": "Which value does the shadow side get? Tap one. Then tap the check mark.",
+  "step.i25.why": "3 plus 4 is 7. This is a simple game model.",
+  "step.i26": "Which shadow value fits the second, with the same number of steps? Tap one. Then tap the check mark.",
+  "step.i26.why": "The first goes 3 steps down, so the second does too: 4 plus 3. This is a simple game model.",
+  "step.i27": "Which shadow value fits the second, with the same number of steps? Tap one. Then tap the check mark.",
+  "step.i27.why": "The first goes 2 steps down, so the second does too: 6 plus 2. This is a simple game model.",
+  "step.i28": "Which shadow value fits the second, with the same number of steps? Tap one. Then tap the check mark.",
+  "step.i28.why": "The first goes 3 steps down, so the second does too: 2 plus 3. This is a simple game model.",
+  "step.i29": "What do you do? Tap one. Then tap the check mark.",
+  "step.i29.why": "There is room for two full steps only, so divide them more finely. The highlight may still be very light.",
+  "step.i30": "How do you make room for the highlight? Tap one. Then tap the check mark.",
+  "step.i30.why": "The highlight must be lighter than what lies round it."
+ }
+}

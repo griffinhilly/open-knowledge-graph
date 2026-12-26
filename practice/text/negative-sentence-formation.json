@@ -1,0 +1,197 @@
+{
+ "title": "How to say “not”",
+ "intro": "You are learning how school English builds a negative sentence, and what the sentence rules out.",
+ "errors": {
+  "ok-as-twice": {
+   "means": "You called a sound negative doubly marked. A plain verb can look like a missing ending.",
+   "next": "Find which word shows the time, and check that only one does."
+  },
+  "ok-as-missing": {
+   "means": "You looked for a helper that is already there. A form of “be” or a short form is easy to miss.",
+   "next": "Point to the word right before “not” or n’t."
+  },
+  "twice-as-ok": {
+   "means": "You missed that the time or the -s shows twice. The sense is clear, so it slips by.",
+   "next": "After “do,” “does” or “did,” check for the plain form of the verb."
+  },
+  "twice-as-missing": {
+   "means": "You said that a helper is missing. You may feel that something is off.",
+   "next": "Look for “do,” “does” or “did,” then look at the main verb."
+  },
+  "missing-as-ok": {
+   "means": "You accepted a negative with no helper. Other languages, old books and some dialects build it so.",
+   "next": "In school English, name the helper. If you find none, one is missing."
+  },
+  "missing-as-twice": {
+   "means": "You said that the time shows twice. You may have looked at the main verb only.",
+   "next": "Check whether there is any helping verb at all."
+  },
+  "too-strong": {
+   "means": "You read “not all” as “none.” The “no” part may be all you heard.",
+   "next": "Ask whether one or two could still be left."
+  },
+  "too-weak": {
+   "means": "You left a door open that the sentence shuts. You may expect an exception.",
+   "next": "Ask whether even one case is still allowed."
+  },
+  "moves-the-not": {
+   "means": "You let “not” work on another part. The word can stand far from what it denies.",
+   "next": "Say the sentence with that part changed, and see which part is denied."
+  },
+  "adds-a-fact": {
+   "means": "You added something that the sentence does not say, though it is likely.",
+   "next": "Ask which word says so."
+  }
+ },
+ "tasks": {
+  "one-mark-is-enough": {
+   "title": "One mark is enough",
+   "about": "This checks that you can tell a sound school negative from a missing helper or a double mark."
+  },
+  "what-is-left-open": {
+   "title": "What is left open?",
+   "about": "This checks that you can say what a negative sentence rules out and what it leaves open."
+  },
+  "find-the-rule-of-a-dialect": {
+   "title": "Find the rule",
+   "materials": "paper, pencil",
+   "setup": "Three sentences from {w}:\n1. {a}\n2. {b}\n3. {c}",
+   "say": "Act like a language researcher. What do the three have in common? Say each one in school English. Write the rule in one sentence. Compare it with this one:\n{r}\nTest your rule with a fourth sentence. Which rule of school English is different? Name the place, not a winner.",
+   "safety": "Use the examples on paper, and do not imitate a person’s way of speaking to their face.",
+   "watch": [
+    {
+     "see": "If you write that the speakers make mistakes:",
+     "means": "Three sentences built alike are a pattern, and a pattern is a rule.",
+     "next": "Say what the pattern is."
+    },
+    {
+     "see": "If your rule only says that it is a negative:",
+     "means": "That is true for all four.",
+     "next": "Say where the negative word stands and what it does to nearby words."
+    },
+    {
+     "see": "If you count two negatives as a yes:",
+     "means": "That is a rule of sums, not of these dialects.",
+     "next": "Ask what the speaker wants to say."
+    },
+    {
+     "see": "If your fourth sentence has the same words with a new name:",
+     "means": "It is a start.",
+     "next": "Change the verb as well."
+    }
+   ]
+  },
+  "say-it-without-not": {
+   "title": "Say it without “not”",
+   "materials": "paper, pencil",
+   "setup": "A sign for {p}:\n{n}",
+   "say": "Write what the sign wants without any negative word. One way:\n{y}\nWhat did the negative sign leave open? For example, {g}. Does the other sign forbid more than the first? Write three rules for a place you make up, each in both ways. Find one case where the negative one is better.",
+   "watch": [
+    {
+     "see": "If you only take out “not,” as in “Do talk loudly”:",
+     "means": "That turns the rule round.",
+     "next": "Ask what people should do instead."
+    },
+    {
+     "see": "If your new sign still has “avoid” or “without”:",
+     "means": "Those words are negative too.",
+     "next": "Name what is left when the bad thing is gone."
+    },
+    {
+     "see": "If you find that one way is always better:",
+     "means": "The two do different work.",
+     "next": "Think of a danger and what must be shut out at once."
+    },
+    {
+     "see": "If both signs allow the same:",
+     "means": "You have found an exact pair.",
+     "next": "Look for a stubborn visitor who could still find a gap."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "mark": "By the rules of school English, how is this negative built? Tap one. Then tap the check mark.",
+  "mark.k": "One helper or form of “be” comes first, then “not,” then the plain verb or the rest.",
+  "mark.t": "The helper shows the time already, so the main verb goes back to its plain form.",
+  "mark.m": "“Not” needs a helping verb or a form of “be” to stand on.",
+  "mark.k1": "“Did” shows the past, and “sell” is plain.",
+  "mark.t1": "“Did” shows the past, so the verb is “stop.”",
+  "mark.m1": "A form of “do” comes in: “I do not understand.”",
+  "mark.k2": "“Is” can carry “not” itself, and here n’t is joined to it.",
+  "mark.t2": "“Does” has the -s already, so the verb is “like.”",
+  "mark.m2": "A form of “be” comes in: “is not working.”",
+  "mark.k3": "“Have” is the helper, and “met” belongs to it: “have met.”",
+  "mark.t3": "“Did” shows the past, so the verb is “see.”",
+  "mark.m3": "“Has” comes in: “she has not finished.”",
+  "mark.k4": "“Does” is the helper, and the plain “do” is the main verb.",
+  "mark.t4": "“Does” has the -s already, so the verb is “fit.”",
+  "mark.m4": "“Did” comes in: “we did not go.”",
+  "mark.k5": "“Were” is a form of “be” and carries “not.”",
+  "mark.t5": "“Did” shows the past, so the verb is “bring.”",
+  "mark.m5": "A form of “be” comes in: “is not tall.”",
+  "mark.k6": "“Should” is the helper, and “feed” is plain.",
+  "mark.t6": "“Did” shows the past, so the verb is “freeze.”",
+  "mark.m6": "“Does” or “is” comes in: “does not open” or “is not open.”",
+  "mark.k7": "“Hurt” looks the same in the past. After “did,” it is the plain form.",
+  "mark.t7": "“Does” has the -s already, so the verb is “have.”",
+  "mark.m7": "A form of “be” comes in: “are not going.”",
+  "mark.k8": "“Has” is the first helper, and n’t joins it.",
+  "mark.t8": "“Did” shows the past, so the verb is “know.”",
+  "mark.m8": "“Does” comes in: “does not eat.”",
+  "mark.k9": "“Do” is the helper, and “have” is the main verb.",
+  "mark.t9": "“Does” has the -s already, so the verb is “open.”",
+  "mark.m9": "“Has” comes in: “he has not been.”",
+  "mark.k10": "“Would” is the first of two helpers, and “not” follows the first.",
+  "mark.t10": "“Did” shows the past, so the verb is “take.”",
+  "mark.m10": "“Do” comes in: “you do not need.”",
+  "scope.i1": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "scope.i1.why": "“Not” stands on “all,” so some cups did not break.",
+  "scope.i2": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "scope.i2.why": "“None” leaves no cup out.",
+  "scope.i3": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "scope.i3.why": "“Not” takes away the duty. It does not forbid.",
+  "scope.i4": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "scope.i4.why": "Here “must not” forbids.",
+  "scope.i5": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "scope.i5.why": "“Not Omar” is short for “Omar did not go.”",
+  "scope.i6": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "scope.i6.why": "“Not” stands by “think,” but it works on the rain.",
+  "scope.i7": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "scope.i7.why": "“Not … but” swaps the day, and the call did happen.",
+  "scope.i8": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "scope.i8.why": "“Hardly” is a negative word, and it means almost nobody.",
+  "scope.i9": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "scope.i9.why": "Two negatives stand on two different words: not bad, but no great praise.",
+  "scope.i10": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "scope.i10.why": "“Except” opens the rule for one group.",
+  "scope.i11": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "scope.i11.why": "“Never” and “without” together mean that her sister always comes.",
+  "scope.i12": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "scope.i12.why": "“Neither” rules out the two roads, not a third one.",
+  "scope.i13": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "scope.i13.why": "“Not yet” says that up to now, he has not.",
+  "scope.i14": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "scope.i14.why": "“No longer” says that it was so before.",
+  "scope.i15": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "scope.i15.why": "“Not a single” means zero.",
+  "scope.i16": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "scope.i16.why": "“Not” denies the reason, and the second part gives the true one.",
+  "scope.i17": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "scope.i17.why": "Only people we knew are ruled out.",
+  "scope.i18": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "scope.i18.why": "No happier state was possible.",
+  "scope.i19": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "scope.i19.why": "“Not” stands on “the price,” not on the worry.",
+  "scope.i20": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "scope.i20.why": "“Not” works on “only,” so it means Mondays and more.",
+  "scope.i21": "What does the singer mean? Tap one. Then tap the check mark.",
+  "scope.i21.why": "In this dialect the negative is marked twice and counts once.",
+  "scope.i22": "What does the speaker mean? Tap one. Then tap the check mark.",
+  "scope.i22.why": "Two marks make one negation, which is a rule of this dialect.",
+  "scope.i23": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "scope.i23.why": "“Not” stands on “say.” What he did stays open.",
+  "scope.i24": "What does this sentence tell you? Tap one. Then tap the check mark.",
+  "scope.i24.why": "“Not” stands on “take.” The saying did happen."
+ }
+}

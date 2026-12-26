@@ -1,0 +1,1215 @@
+{
+ "topic": "understanding-pay-stubs",
+ "learner": "self",
+ "understand": {
+  "gross": "gross pay: hours times wage, or the salary of the period; net pay: what arrives",
+  "law": "US: taken off by law: income tax, Social Security 6.2% (up to a yearly limit of pay), Medicare 1.45%; together 7.65%; the employer pays the same again (IRS, December 2026)",
+  "guess": "income tax on the stub is an estimate made with form W-4; the tax return settles it",
+  "choice": "taken off by choice: insurance, money for later, a club; a court can order something, too",
+  "ytd": "year to date: the sum since January 1",
+  "check": "a stub is checked line by line; US law makes employers keep records of hours and pay; whether a stub must be given depends on the state"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells what kind of line it is"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "works out net pay, one line, and the year to date"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "finds what is wrong with a stub or with how it is read"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "makes a stub for an invented worker and finds a planted slip"
+  }
+ },
+ "errors": {
+  "whichpartofthe-as-e": {
+   "looks": "puts something else under \"it adds to the pay\"",
+   "suggests": "may have taken something else for pay",
+   "next": "does the pay of this period grow with it?"
+  },
+  "whichpartofthe-as-l": {
+   "looks": "puts something else under \"taken off by law\"",
+   "suggests": "may think that all that is taken off is tax",
+   "next": "did somebody have to sign up for it?"
+  },
+  "whichpartofthe-as-c": {
+   "looks": "puts something else under \"taken off by choice\"",
+   "suggests": "may have taken a line set by law or a court for a chosen one",
+   "next": "could the worker say no to it?"
+  },
+  "whichpartofthe-as-i": {
+   "looks": "puts something else under \"it only informs\"",
+   "suggests": "may have missed that this changes the pay of this period",
+   "next": "is something added or taken off now?"
+  },
+  "gives-the-gross": {
+   "looks": "gives the gross pay",
+   "suggests": "it is the largest number on the page",
+   "next": "what arrives after all lines are taken off?"
+  },
+  "forgets-a-line": {
+   "looks": "leaves out one line",
+   "suggests": "may have lost it",
+   "next": "tick each line as you use it"
+  },
+  "decimal-point-off": {
+   "looks": "the digits fit, the size does not",
+   "suggests": "the point may have moved one place",
+   "next": "10% first: is 6.2% more or less?"
+  },
+  "takes-the-other-rate": {
+   "looks": "takes the rate of the other line",
+   "suggests": "the two stand side by side",
+   "next": "which line is asked for?"
+  },
+  "one-period": {
+   "looks": "gives one pay period",
+   "suggests": "may have stopped early",
+   "next": "how many periods since January?"
+  },
+  "one-period-off": {
+   "looks": "counts one period too many or too few",
+   "suggests": "may have slipped while counting",
+   "next": "the period on the stub counts, too"
+  },
+  "takes-a-line-twice": {
+   "looks": "takes one line off twice",
+   "suggests": "may have lost the place in the list",
+   "next": "tick each line as you use it"
+  },
+  "all-year": {
+   "looks": "counts a whole year",
+   "suggests": "year to date sounds like a year",
+   "next": "from January 1 up to this stub"
+  },
+  "gives-what-is-taken": {
+   "looks": "gives what is taken off",
+   "suggests": "may have answered another question",
+   "next": "gross less this sum"
+  },
+  "takes-both-rates": {
+   "looks": "takes both rates together",
+   "suggests": "the two stand side by side",
+   "next": "which one is asked for?"
+  },
+  "not-my-job": {
+   "looks": "thinks that a stub is always right",
+   "suggests": "a computer printed it",
+   "next": "who would notice a missing hour?"
+  },
+  "estimate-is-final": {
+   "looks": "takes the income tax on the stub for the final tax",
+   "suggests": "it looks exact",
+   "next": "what settles it in spring?"
+  },
+  "net-is-promised": {
+   "looks": "takes the pay in the contract for what arrives",
+   "suggests": "the contract names that number",
+   "next": "which lines come between?"
+  },
+  "lost-money": {
+   "looks": "thinks that all that is taken off is lost",
+   "suggests": "it does not arrive",
+   "next": "what is it for, and for whom?"
+  },
+  "all-by-law": {
+   "looks": "takes a chosen line for one set by law",
+   "suggests": "all lines look alike",
+   "next": "who said yes to it?"
+  },
+  "does-not-fit-the-scene": {
+   "looks": "picks something that sounds possible",
+   "suggests": "may have gone by what sounds right",
+   "next": "read the scene again: what follows from it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-part-of-the-stub",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "whichpartofthe",
+    "groups": {
+     "e": "it adds to the pay",
+     "l": "taken off by law",
+     "c": "taken off by choice",
+     "i": "it only informs"
+    },
+    "items": [
+     {
+      "t": "38 hours at 15 dollars",
+      "g": "e",
+      "e": {
+       "l": "whichpartofthe-as-l",
+       "c": "whichpartofthe-as-c",
+       "i": "whichpartofthe-as-i"
+      }
+     },
+     {
+      "t": "4 hours of overtime",
+      "g": "e",
+      "e": {
+       "l": "whichpartofthe-as-l",
+       "c": "whichpartofthe-as-c",
+       "i": "whichpartofthe-as-i"
+      }
+     },
+     {
+      "t": "Tips handed in on Friday",
+      "g": "e",
+      "e": {
+       "l": "whichpartofthe-as-l",
+       "c": "whichpartofthe-as-c",
+       "i": "whichpartofthe-as-i"
+      }
+     },
+     {
+      "t": "A bonus for a good year",
+      "g": "e",
+      "e": {
+       "l": "whichpartofthe-as-l",
+       "c": "whichpartofthe-as-c",
+       "i": "whichpartofthe-as-i"
+      }
+     },
+     {
+      "t": "8 hours of paid vacation",
+      "g": "e",
+      "e": {
+       "l": "whichpartofthe-as-l",
+       "c": "whichpartofthe-as-c",
+       "i": "whichpartofthe-as-i"
+      }
+     },
+     {
+      "t": "Sick pay for Tuesday",
+      "g": "e",
+      "e": {
+       "l": "whichpartofthe-as-l",
+       "c": "whichpartofthe-as-c",
+       "i": "whichpartofthe-as-i"
+      }
+     },
+     {
+      "t": "Extra pay for the night shift",
+      "g": "e",
+      "e": {
+       "l": "whichpartofthe-as-l",
+       "c": "whichpartofthe-as-c",
+       "i": "whichpartofthe-as-i"
+      }
+     },
+     {
+      "t": "Pay for a holiday",
+      "g": "e",
+      "e": {
+       "l": "whichpartofthe-as-l",
+       "c": "whichpartofthe-as-c",
+       "i": "whichpartofthe-as-i"
+      }
+     },
+     {
+      "t": "Social Security, 6.2%",
+      "g": "l",
+      "e": {
+       "e": "whichpartofthe-as-e",
+       "c": "whichpartofthe-as-c",
+       "i": "whichpartofthe-as-i"
+      }
+     },
+     {
+      "t": "Medicare, 1.45%",
+      "g": "l",
+      "e": {
+       "e": "whichpartofthe-as-e",
+       "c": "whichpartofthe-as-c",
+       "i": "whichpartofthe-as-i"
+      }
+     },
+     {
+      "t": "Federal income tax",
+      "g": "l",
+      "e": {
+       "e": "whichpartofthe-as-e",
+       "c": "whichpartofthe-as-c",
+       "i": "whichpartofthe-as-i"
+      }
+     },
+     {
+      "t": "State income tax, in a state that has one",
+      "g": "l",
+      "e": {
+       "e": "whichpartofthe-as-e",
+       "c": "whichpartofthe-as-c",
+       "i": "whichpartofthe-as-i"
+      }
+     },
+     {
+      "t": "Child support ordered by a court",
+      "g": "l",
+      "e": {
+       "e": "whichpartofthe-as-e",
+       "c": "whichpartofthe-as-c",
+       "i": "whichpartofthe-as-i"
+      }
+     },
+     {
+      "t": "City income tax, in a city that has one",
+      "g": "l",
+      "e": {
+       "e": "whichpartofthe-as-e",
+       "c": "whichpartofthe-as-c",
+       "i": "whichpartofthe-as-i"
+      }
+     },
+     {
+      "t": "Money for a debt, taken by order of a court",
+      "g": "l",
+      "e": {
+       "e": "whichpartofthe-as-e",
+       "c": "whichpartofthe-as-c",
+       "i": "whichpartofthe-as-i"
+      }
+     },
+     {
+      "t": "Money for a state disability plan, required by the state",
+      "g": "l",
+      "e": {
+       "e": "whichpartofthe-as-e",
+       "c": "whichpartofthe-as-c",
+       "i": "whichpartofthe-as-i"
+      }
+     },
+     {
+      "t": "The worker's part of the health insurance",
+      "g": "c",
+      "e": {
+       "e": "whichpartofthe-as-e",
+       "l": "whichpartofthe-as-l",
+       "i": "whichpartofthe-as-i"
+      }
+     },
+     {
+      "t": "Money for a retirement plan, 4% as chosen",
+      "g": "c",
+      "e": {
+       "e": "whichpartofthe-as-e",
+       "l": "whichpartofthe-as-l",
+       "i": "whichpartofthe-as-i"
+      }
+     },
+     {
+      "t": "Dental insurance signed up for in May",
+      "g": "c",
+      "e": {
+       "e": "whichpartofthe-as-e",
+       "l": "whichpartofthe-as-l",
+       "i": "whichpartofthe-as-i"
+      }
+     },
+     {
+      "t": "A monthly gift to a food bank",
+      "g": "c",
+      "e": {
+       "e": "whichpartofthe-as-e",
+       "l": "whichpartofthe-as-l",
+       "i": "whichpartofthe-as-i"
+      }
+     },
+     {
+      "t": "Extra life insurance for the husband",
+      "g": "c",
+      "e": {
+       "e": "whichpartofthe-as-e",
+       "l": "whichpartofthe-as-l",
+       "i": "whichpartofthe-as-i"
+      }
+     },
+     {
+      "t": "Parking at work, 20 dollars, as agreed",
+      "g": "c",
+      "e": {
+       "e": "whichpartofthe-as-e",
+       "l": "whichpartofthe-as-l",
+       "i": "whichpartofthe-as-i"
+      }
+     },
+     {
+      "t": "A savings club at work",
+      "g": "c",
+      "e": {
+       "e": "whichpartofthe-as-e",
+       "l": "whichpartofthe-as-l",
+       "i": "whichpartofthe-as-i"
+      }
+     },
+     {
+      "t": "Vision insurance",
+      "g": "c",
+      "e": {
+       "e": "whichpartofthe-as-e",
+       "l": "whichpartofthe-as-l",
+       "i": "whichpartofthe-as-i"
+      }
+     },
+     {
+      "t": "Year to date: 14,200 dollars",
+      "g": "i",
+      "e": {
+       "e": "whichpartofthe-as-e",
+       "l": "whichpartofthe-as-l",
+       "c": "whichpartofthe-as-c"
+      }
+     },
+     {
+      "t": "Pay period: March 1 to March 14",
+      "g": "i",
+      "e": {
+       "e": "whichpartofthe-as-e",
+       "l": "whichpartofthe-as-l",
+       "c": "whichpartofthe-as-c"
+      }
+     },
+     {
+      "t": "Vacation hours left: 31",
+      "g": "i",
+      "e": {
+       "e": "whichpartofthe-as-e",
+       "l": "whichpartofthe-as-l",
+       "c": "whichpartofthe-as-c"
+      }
+     },
+     {
+      "t": "The last four digits of an account",
+      "g": "i",
+      "e": {
+       "e": "whichpartofthe-as-e",
+       "l": "whichpartofthe-as-l",
+       "c": "whichpartofthe-as-c"
+      }
+     },
+     {
+      "t": "Pay date: March 19",
+      "g": "i",
+      "e": {
+       "e": "whichpartofthe-as-e",
+       "l": "whichpartofthe-as-l",
+       "c": "whichpartofthe-as-c"
+      }
+     },
+     {
+      "t": "Employee number 0471",
+      "g": "i",
+      "e": {
+       "e": "whichpartofthe-as-e",
+       "l": "whichpartofthe-as-l",
+       "c": "whichpartofthe-as-c"
+      }
+     },
+     {
+      "t": "What the employer paid on top for insurance",
+      "g": "i",
+      "e": {
+       "e": "whichpartofthe-as-e",
+       "l": "whichpartofthe-as-l",
+       "c": "whichpartofthe-as-c"
+      }
+     },
+     {
+      "t": "Address of the company",
+      "g": "i",
+      "e": {
+       "e": "whichpartofthe-as-e",
+       "l": "whichpartofthe-as-l",
+       "c": "whichpartofthe-as-c"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-the-stub",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "readthestub",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Priya: 25 hours at $13. Taken off: income tax $6, Social Security and Medicare $25, insurance $20.",
+      "a": "$274",
+      "no": {
+       "$325": "gives-the-gross",
+       "$280": "forgets-a-line"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Gross pay $1,900. Medicare takes 1.45% in the US.",
+      "a": "$27.55",
+      "no": {
+       "$2.76": "decimal-point-off",
+       "$117.80": "takes-the-other-rate"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Gross $450 every two weeks, the same each time. This is stub number 10 of the year.",
+      "a": "$4,500",
+      "no": {
+       "$450": "one-period",
+       "$4,050": "one-period-off"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Pay for 29 hours at $27. Three lines: $46, $60 and $35.",
+      "a": "$642",
+      "no": {
+       "$688": "forgets-a-line",
+       "$607": "takes-a-line-twice"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Kira earns $1,050 in two weeks. The line says Social Security, 6.2%.",
+      "a": "$65.10",
+      "no": {
+       "$6.51": "decimal-point-off",
+       "$15.23": "takes-the-other-rate"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Ana has worked 19 pay periods since January 1, each for $900 gross.",
+      "a": "$17,100",
+      "no": {
+       "$18,000": "one-period-off",
+       "$23,400": "all-year"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Gross: 37 times $13. Taken off by law: $19 and $37. Taken off by choice: $25.",
+      "a": "$400",
+      "no": {
+       "$81": "gives-what-is-taken",
+       "$375": "takes-a-line-twice"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Check the stub: gross $1,700, Medicare 1.45%.",
+      "a": "$24.65",
+      "no": {
+       "$246.50": "decimal-point-off",
+       "$105.40": "takes-the-other-rate"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Each stub shows $400 gross. This is pay day number 17 of the year.",
+      "a": "$6,800",
+      "no": {
+       "$400": "one-period",
+       "$7,200": "one-period-off"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Emre: 24 hours at $13. Taken off: income tax $12, Social Security and Medicare $24, insurance $25.",
+      "a": "$251",
+      "no": {
+       "$263": "forgets-a-line",
+       "$226": "takes-a-line-twice"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Gross pay $1,950. Social Security takes 6.2% in the US.",
+      "a": "$120.90",
+      "no": {
+       "$12.09": "decimal-point-off",
+       "$28.28": "takes-the-other-rate"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Gross $400 every two weeks, the same each time. This is stub number 14 of the year.",
+      "a": "$5,600",
+      "no": {
+       "$6,000": "one-period-off",
+       "$10,400": "all-year"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Pay for 16 hours at $16. Three lines: $12, $20 and $30.",
+      "a": "$194",
+      "no": {
+       "$62": "gives-what-is-taken",
+       "$164": "takes-a-line-twice"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Zoe earns $950 in two weeks. The line says Medicare, 1.45%.",
+      "a": "$13.78",
+      "no": {
+       "$137.75": "decimal-point-off",
+       "$58.90": "takes-the-other-rate"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Ana has worked 10 pay periods since January 1, each for $1,400 gross.",
+      "a": "$14,000",
+      "no": {
+       "$12,600": "one-period-off",
+       "$15,400": "one-period-off"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Gross: 25 times $19. Taken off by law: $9 and $36. Taken off by choice: $10.",
+      "a": "$420",
+      "no": {
+       "$430": "forgets-a-line",
+       "$429": "forgets-a-line"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Check the stub: gross $450, Medicare 1.45%.",
+      "a": "$6.53",
+      "no": {
+       "$65.25": "decimal-point-off",
+       "$0.65": "decimal-point-off"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Each stub shows $800 gross. This is pay day number 4 of the year.",
+      "a": "$3,200",
+      "no": {
+       "$800": "one-period",
+       "$2,400": "one-period-off"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Sam: 22 hours at $26. Taken off: income tax $11, Social Security and Medicare $44, insurance $5.",
+      "a": "$512",
+      "no": {
+       "$60": "gives-what-is-taken",
+       "$507": "takes-a-line-twice"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Gross pay $950. Medicare takes 1.45% in the US.",
+      "a": "$13.78",
+      "no": {
+       "$137.75": "decimal-point-off",
+       "$72.68": "takes-both-rates"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Gross $650 every two weeks, the same each time. This is stub number 3 of the year.",
+      "a": "$1,950",
+      "no": {
+       "$1,300": "one-period-off",
+       "$16,900": "all-year"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Pay for 37 hours at $22. Three lines: $48, $62 and $25.",
+      "a": "$679",
+      "no": {
+       "$814": "gives-the-gross",
+       "$727": "forgets-a-line"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Sam earns $1,350 in two weeks. The line says Social Security, 6.2%.",
+      "a": "$83.70",
+      "no": {
+       "$19.58": "takes-the-other-rate",
+       "$103.28": "takes-both-rates"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Goran has worked 3 pay periods since January 1, each for $850 gross.",
+      "a": "$2,550",
+      "no": {
+       "$850": "one-period",
+       "$1,700": "one-period-off"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Gross: 11 times $12. Taken off by law: $7 and $10. Taken off by choice: $10.",
+      "a": "$105",
+      "no": {
+       "$112": "forgets-a-line",
+       "$27": "gives-what-is-taken"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Check the stub: gross $1,300, Social Security 6.2%.",
+      "a": "$80.60",
+      "no": {
+       "$8.06": "decimal-point-off",
+       "$18.85": "takes-the-other-rate"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Each stub shows $1,300 gross. This is pay day number 19 of the year.",
+      "a": "$24,700",
+      "no": {
+       "$26,000": "one-period-off",
+       "$33,800": "all-year"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Ana: 36 hours at $15. Taken off: income tax $21, Social Security and Medicare $41, insurance $20.",
+      "a": "$458",
+      "no": {
+       "$478": "forgets-a-line",
+       "$479": "forgets-a-line"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Gross pay $1,450. Medicare takes 1.45% in the US.",
+      "a": "$21.03",
+      "no": {
+       "$2.10": "decimal-point-off",
+       "$110.93": "takes-both-rates"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Gross $1,050 every two weeks, the same each time. This is stub number 9 of the year.",
+      "a": "$9,450",
+      "no": {
+       "$1,050": "one-period",
+       "$8,400": "one-period-off"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Pay for 32 hours at $21. Three lines: $26, $51 and $10.",
+      "a": "$585",
+      "no": {
+       "$595": "forgets-a-line",
+       "$87": "gives-what-is-taken"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Priya earns $1,800 in two weeks. The line says Social Security, 6.2%.",
+      "a": "$111.60",
+      "no": {
+       "$11.16": "decimal-point-off",
+       "$26.10": "takes-the-other-rate"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Uma has worked 3 pay periods since January 1, each for $1,050 gross.",
+      "a": "$3,150",
+      "no": {
+       "$4,200": "one-period-off",
+       "$27,300": "all-year"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Gross: 32 times $15. Taken off by law: $33 and $37. Taken off by choice: $20.",
+      "a": "$390",
+      "no": {
+       "$90": "gives-what-is-taken",
+       "$370": "takes-a-line-twice"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Check the stub: gross $250, Medicare 1.45%.",
+      "a": "$3.63",
+      "no": {
+       "$15.50": "takes-the-other-rate",
+       "$19.13": "takes-both-rates"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Each stub shows $1,150 gross. This is pay day number 17 of the year.",
+      "a": "$19,550",
+      "no": {
+       "$1,150": "one-period",
+       "$20,700": "one-period-off"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-the-slip-on-the-stub",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "findtheslipont",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Hana worked 36 hours. The stub shows 30.",
+      "a": "compare with her own notes and ask",
+      "no": {
+       "be glad that it is printed": "not-my-job",
+       "wait for the tax return in spring": "estimate-is-final"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“The contract says 2,000 a month, so 2,000 will arrive.”",
+      "a": "taxes and other lines",
+      "no": {
+       "nothing, a contract is a promise": "net-is-promised",
+       "a second pay day": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Ben gets 400 back from the tax office in spring.",
+      "a": "Too much income tax was taken off.",
+      "no": {
+       "His pay was worked out wrong.": "not-my-job",
+       "Social Security was given back to him.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A line says “dental, 9 dollars.” Mina never signed up.",
+      "a": "Ask to have it stopped and paid back.",
+      "no": {
+       "Leave it, all lines are the law.": "all-by-law",
+       "Take it for a kind of tax on teeth.": "all-by-law"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Gross 500. Social Security shows 13.",
+      "a": "6.2% of 500 is 31",
+      "no": {
+       "6.2% of 500 is 3.10": "decimal-point-off",
+       "One cannot, a computer did it.": "not-my-job"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Two people earn the same gross. One gets 60 less.",
+      "a": "One of them pays for insurance.",
+      "no": {
+       "One of them works a little less hard.": "does-not-fit-the-scene",
+       "One stub must be a fake.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“Medicare and Social Security are gone, lost.”",
+      "a": "pay in old age, sickness care later",
+      "no": {
+       "a gift to the employer": "lost-money",
+       "the health plan of this one job": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Leo works 45 hours in one week in a job with overtime pay. The stub shows 45 hours at the normal wage.",
+      "a": "how the 5 extra hours were paid",
+      "no": {
+       "how to hide the 5 hours": "does-not-fit-the-scene",
+       "nothing, since all hours are the same": "not-my-job"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Year to date on stub 6: 7,200. Each stub shows 1,200 gross.",
+      "a": "Yes, 6 times 1,200 is 7,200.",
+      "no": {
+       "No, it should be 1,200.": "one-period",
+       "No, it should be a whole year's pay.": "all-year"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Zoe has a second job. On each stub little income tax is taken off, as if it were her only one.",
+      "a": "She may have to pay some more.",
+      "no": {
+       "She gets both taxes back for sure.": "does-not-fit-the-scene",
+       "Nothing, each stub is final.": "estimate-is-final"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The stub names a net pay of 812.40. The account shows 712.40.",
+      "a": "ask the payroll office about the 100",
+      "no": {
+       "spend the 712.40 and forget it": "not-my-job",
+       "think that the bank took a tax out of it": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Oren moves to a state without income tax.",
+      "a": "state income tax",
+      "no": {
+       "Medicare": "does-not-fit-the-scene",
+       "federal income tax": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The employer pays 80 for insurance, Ana pays 20.",
+      "a": "20",
+      "no": {
+       "100": "takes-both-rates",
+       "80": "takes-the-other-rate"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A salary of 39,000 a year, paid every two weeks.",
+      "a": "1,500",
+      "no": {
+       "39,000": "all-year",
+       "1,560": "one-period-off"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A boss says: “No stub, you get cash, do not ask.”",
+      "a": "no proof of hours and pay",
+      "no": {
+       "too much proof": "does-not-fit-the-scene",
+       "a higher tax by law": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“I want no income tax taken off, so I earn more.”",
+      "a": "It is still due in spring.",
+      "no": {
+       "It is then never due.": "estimate-is-final",
+       "Social Security doubles then.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Emre's tips are missing from the stub.",
+      "a": "Pay and later benefits are counted too low.",
+      "no": {
+       "It does not, for tips are free of any tax.": "does-not-fit-the-scene",
+       "Tips are the boss's money.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Gross 640, all lines together 128.",
+      "a": "one fifth",
+      "no": {
+       "one half": "does-not-fit-the-scene",
+       "one tenth": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Tia's net pay is lower in week two. Her wage is the same.",
+      "a": "at the hours",
+      "no": {
+       "at the address of the firm": "does-not-fit-the-scene",
+       "at last year's tax": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Money for later: Wen puts in 50 a period. “I lose 50.”",
+      "a": "It is still hers, for later.",
+      "no": {
+       "It is only a tax by another name.": "all-by-law",
+       "It goes to the employer.": "lost-money"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The stub says pay period May 1 to 14. A shift on May 16 is missing.",
+      "a": "No, it belongs to the next stub.",
+      "no": {
+       "Yes, all of May must be there.": "all-year",
+       "Yes, and that shift is lost for good.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A stub is handed out by e-mail, from an address nobody knows, with the request to log in.",
+      "a": "ask the payroll office by a known number",
+      "no": {
+       "log in quickly, for it is about pay": "does-not-fit-the-scene",
+       "send the account number back": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Kira throws away each stub. In January she gets form W-2 with a yearly total.",
+      "a": "check the total against her stubs",
+      "no": {
+       "file a tax return": "does-not-fit-the-scene",
+       "go on working there": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“7.65% is all I pay for Social Security and Medicare, and all that is paid.”",
+      "a": "The employer pays the same again.",
+      "no": {
+       "The bank pays a third part.": "does-not-fit-the-scene",
+       "Nothing, for 7.65% is the whole.": "does-not-fit-the-scene"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "write-and-check-a-stub",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper, pencil, a calculator",
+   "setup": "an invented worker in the US: {p}",
+   "ask": "draw a stub with four boxes: earned, taken off by law, taken off by choice, only for information | work out the gross pay | put in Social Security at 6.2% and Medicare at 1.45% | take the income tax as given: {x} | work out the net pay | copy the stub and plant one slip in it | a day later, or with a partner: find it again | now this happens: {e} | write which lines change",
+   "watch": [
+    {
+     "see": "Medicare is larger than Social Security",
+     "means": "the rates may be swapped",
+     "next": "1.45% is the smaller one"
+    },
+    {
+     "see": "net pay is larger than gross",
+     "means": "something was added that comes off",
+     "next": "go through the signs"
+    },
+    {
+     "see": "your planted slip cannot be found",
+     "means": "then nobody at work would find it either",
+     "next": "write which note of one's own would show it"
+    },
+    {
+     "see": "you changed the income tax yourself",
+     "means": "it depends on much that is not told here",
+     "next": "take the number that is given"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home | a real pay stub shows private numbers; it stays with the person it belongs to",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "Jo, 30 hours at 16 dollars, no insurance",
+      "x": "22 dollars",
+      "e": "Jo works 4 hours more"
+     },
+     {
+      "p": "Amal, 40 hours at 21 dollars, insurance 35 dollars",
+      "x": "63 dollars",
+      "e": "Amal gives 10 dollars a period to a food bank"
+     },
+     {
+      "p": "Finn, 24 hours at 15 dollars, savings club 12 dollars",
+      "x": "11 dollars",
+      "e": "Finn leaves the savings club"
+     },
+     {
+      "p": "Rosa, 38 hours at 25 dollars, retirement plan 40 dollars",
+      "x": "70 dollars",
+      "e": "Rosa gets a bonus of 100 dollars"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "what the benefits are worth": "employer-benefits-evaluation-and-selection",
+  "how income tax is worked out": "tax-filing-basics",
+  "changing the amount withheld": "tax-planning-and-liability-management",
+  "state taxes in detail": "they differ; some states have none"
+ },
+ "sources": [
+  "https://www.irs.gov/taxtopics/tc751",
+  "https://www.irs.gov/individuals/tax-withholding-estimator",
+  "https://www.dol.gov/agencies/whd/fact-sheets/21-flsa-recordkeeping",
+  "https://www.irs.gov/forms-pubs/about-form-w-2"
+ ],
+ "lines": {
+  "whichpartofthe": "a line on an invented US pay stub; what is it?",
+  "whichpartofthe.e": "this is money for work or time, before anything is taken off",
+  "whichpartofthe.l": "a law or a court asks for it, not the worker",
+  "whichpartofthe.c": "the worker signed up for it",
+  "whichpartofthe.i": "it changes nothing in the pay of this period",
+  "readthestub.i1": "How much arrives?",
+  "readthestub.i1.why": "25 times 13 is 325; the three lines add up to 51; 325 less 51 is 274",
+  "readthestub.i2": "How many dollars are on that line?",
+  "readthestub.i2.why": "1.45% of 1,900 is 27.55",
+  "readthestub.i3": "What stands under year to date?",
+  "readthestub.i3.why": "10 times 450 is 4,500",
+  "readthestub.i4": "What is the net pay?",
+  "readthestub.i4.why": "29 times 27 is 783; the three lines add up to 141; 783 less 141 is 642",
+  "readthestub.i5": "What amount should stand there?",
+  "readthestub.i5.why": "6.2% of 1,050 is 65.10",
+  "readthestub.i6": "What is the gross pay for the year so far?",
+  "readthestub.i6.why": "19 times 900 is 17,100",
+  "readthestub.i7": "What is left for Farah?",
+  "readthestub.i7.why": "37 times 13 is 481; the three lines add up to 81; 481 less 81 is 400",
+  "readthestub.i8": "Which amount is right?",
+  "readthestub.i8.why": "1.45% of 1,700 is 24.65",
+  "readthestub.i9": "How much gross pay is that since January 1?",
+  "readthestub.i9.why": "17 times 400 is 6,800",
+  "readthestub.i10": "How much arrives?",
+  "readthestub.i10.why": "24 times 13 is 312; the three lines add up to 61; 312 less 61 is 251",
+  "readthestub.i11": "How many dollars are on that line?",
+  "readthestub.i11.why": "6.2% of 1,950 is 120.90",
+  "readthestub.i12": "What stands under year to date?",
+  "readthestub.i12.why": "14 times 400 is 5,600",
+  "readthestub.i13": "What is the net pay?",
+  "readthestub.i13.why": "16 times 16 is 256; the three lines add up to 62; 256 less 62 is 194",
+  "readthestub.i14": "What amount should stand there?",
+  "readthestub.i14.why": "1.45% of 950 is 13.78",
+  "readthestub.i15": "What is the gross pay for the year so far?",
+  "readthestub.i15.why": "10 times 1,400 is 14,000",
+  "readthestub.i16": "What is left for Diego?",
+  "readthestub.i16.why": "25 times 19 is 475; the three lines add up to 55; 475 less 55 is 420",
+  "readthestub.i17": "Which amount is right?",
+  "readthestub.i17.why": "1.45% of 450 is 6.53",
+  "readthestub.i18": "How much gross pay is that since January 1?",
+  "readthestub.i18.why": "4 times 800 is 3,200",
+  "readthestub.i19": "How much arrives?",
+  "readthestub.i19.why": "22 times 26 is 572; the three lines add up to 60; 572 less 60 is 512",
+  "readthestub.i20": "How many dollars are on that line?",
+  "readthestub.i20.why": "1.45% of 950 is 13.78",
+  "readthestub.i21": "What stands under year to date?",
+  "readthestub.i21.why": "3 times 650 is 1,950",
+  "readthestub.i22": "What is the net pay?",
+  "readthestub.i22.why": "37 times 22 is 814; the three lines add up to 135; 814 less 135 is 679",
+  "readthestub.i23": "What amount should stand there?",
+  "readthestub.i23.why": "6.2% of 1,350 is 83.70",
+  "readthestub.i24": "What is the gross pay for the year so far?",
+  "readthestub.i24.why": "3 times 850 is 2,550",
+  "readthestub.i25": "What is left for Chloe?",
+  "readthestub.i25.why": "11 times 12 is 132; the three lines add up to 27; 132 less 27 is 105",
+  "readthestub.i26": "Which amount is right?",
+  "readthestub.i26.why": "6.2% of 1,300 is 80.60",
+  "readthestub.i27": "How much gross pay is that since January 1?",
+  "readthestub.i27.why": "19 times 1,300 is 24,700",
+  "readthestub.i28": "How much arrives?",
+  "readthestub.i28.why": "36 times 15 is 540; the three lines add up to 82; 540 less 82 is 458",
+  "readthestub.i29": "How many dollars are on that line?",
+  "readthestub.i29.why": "1.45% of 1,450 is 21.03",
+  "readthestub.i30": "What stands under year to date?",
+  "readthestub.i30.why": "9 times 1,050 is 9,450",
+  "readthestub.i31": "What is the net pay?",
+  "readthestub.i31.why": "32 times 21 is 672; the three lines add up to 87; 672 less 87 is 585",
+  "readthestub.i32": "What amount should stand there?",
+  "readthestub.i32.why": "6.2% of 1,800 is 111.60",
+  "readthestub.i33": "What is the gross pay for the year so far?",
+  "readthestub.i33.why": "3 times 1,050 is 3,150",
+  "readthestub.i34": "What is left for Kira?",
+  "readthestub.i34.why": "32 times 15 is 480; the three lines add up to 90; 480 less 90 is 390",
+  "readthestub.i35": "Which amount is right?",
+  "readthestub.i35.why": "1.45% of 250 is 3.63",
+  "readthestub.i36": "How much gross pay is that since January 1?",
+  "readthestub.i36.why": "17 times 1,150 is 19,550",
+  "findtheslipont.i1": "What should she do first?",
+  "findtheslipont.i1.why": "a short record of one's own hours makes the question easy",
+  "findtheslipont.i2": "What comes between?",
+  "findtheslipont.i2.why": "2,000 is the gross pay",
+  "findtheslipont.i3": "What does it tell about his stubs?",
+  "findtheslipont.i3.why": "the income tax on the stub is an estimate",
+  "findtheslipont.i4": "What is right?",
+  "findtheslipont.i4.why": "a line by choice needs a yes",
+  "findtheslipont.i5": "How can one see that it is wrong?",
+  "findtheslipont.i5.why": "1% of 500 is 5, so 6.2% must be more than 30",
+  "findtheslipont.i6": "What could be the reason?",
+  "findtheslipont.i6.why": "chosen lines differ from person to person",
+  "findtheslipont.i7": "What are they for?",
+  "findtheslipont.i7.why": "they are paid now and pay people who are old, ill or left behind",
+  "findtheslipont.i8": "What should he ask?",
+  "findtheslipont.i8.why": "US law: in many jobs hours above 40 in a week earn one and a half times the wage",
+  "findtheslipont.i9": "Is that right?",
+  "findtheslipont.i9.why": "the sum since January 1",
+  "findtheslipont.i10": "What may happen in spring?",
+  "findtheslipont.i10.why": "both pays are added up on the return",
+  "findtheslipont.i11": "What comes first?",
+  "findtheslipont.i11.why": "the two numbers should be the same",
+  "findtheslipont.i12": "Which line disappears?",
+  "findtheslipont.i12.why": "the two others are the same in all states",
+  "findtheslipont.i13": "How much of it is taken from her pay?",
+  "findtheslipont.i13.why": "what the employer pays only informs her",
+  "findtheslipont.i14": "What is the gross pay on a stub?",
+  "findtheslipont.i14.why": "39,000 shared by 26 is 1,500",
+  "findtheslipont.i15": "What is the risk for the worker?",
+  "findtheslipont.i15.why": "without a record it is hard to show what is owed; state labor offices help",
+  "findtheslipont.i16": "What is overlooked?",
+  "findtheslipont.i16.why": "the tax depends on the year, not on the stub",
+  "findtheslipont.i17": "Why does it matter?",
+  "findtheslipont.i17.why": "US: tips are income, and records count for Social Security",
+  "findtheslipont.i18": "Which share is taken off?",
+  "findtheslipont.i18.why": "128 times 5 is 640",
+  "findtheslipont.i19": "Where should she look first?",
+  "findtheslipont.i19.why": "fewer hours are the most usual reason",
+  "findtheslipont.i20": "What is more exact?",
+  "findtheslipont.i20.why": "her own part belongs to her; early use usually costs a penalty",
+  "findtheslipont.i21": "Is that a mistake?",
+  "findtheslipont.i21.why": "a stub covers its own days only",
+  "findtheslipont.i22": "What is careful?",
+  "findtheslipont.i22.why": "false pay messages are a known trick",
+  "findtheslipont.i23": "What could she no longer do?",
+  "findtheslipont.i23.why": "the last stub of the year shows the sum to compare",
+  "findtheslipont.i24": "What is missing?",
+  "findtheslipont.i24.why": "7.65 plus 7.65 is 15.3"
+ }
+}

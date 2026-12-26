@@ -17,53 +17,73 @@ status: validated
 # Pest Prevention and Integrated Pest Management
 
 ## Core Idea
-Integrated pest management (IPM) uses prevention as the primary strategy rather than relying on chemicals. Preventing pest entry involves sealing cracks and gaps, removing food sources, reducing moisture, trimming tree branches away from the roof, and storing food in sealed containers. Regular inspection helps identify pest signs early (droppings, gnawed items, nests). Understanding common local pests and their entry points allows homeowners to maintain a pest-free home with minimal pesticide use.
+Planned pest control starts long before a trap. Set a limit, watch and name, prevent, and only then control. Pests come for food, water and shelter, and through gaps. Notes with dates show if a plan works. You look, write and close jars; nests, droppings, traps and poison are for grown-ups.
 
 ## Questions
 
 ```yaml
-- question: "You discover cockroaches in your kitchen cabinet. According to Integrated Pest Management principles, what is the most appropriate first response?"
+- question: "Roaches were seen in a kitchen. What comes first in a planned way?"
   type: multiple-choice
   options:
-    - "Immediately spray the entire kitchen with a broad-spectrum pesticide to kill the infestation"
-    - "Call a professional exterminator for immediate whole-house treatment"
-    - "Identify and eliminate the conditions attracting them — fix leaky pipes, seal food in hard containers, clean under appliances — then use targeted baits"
-    - "Set traps in the cabinet and wait to see if the problem resolves on its own"
-  answer: 2
-  explanation: "IPM's first principle is addressing the root conditions, not just the symptom. Cockroaches cluster near moisture and food sources; fixing a leaky pipe under the sink and storing dry goods in sealed containers removes what drew them there. Targeted baits placed near activity areas address the existing population. A broad pesticide spray — option A — can scatter the colony deeper into walls without eliminating it, and often makes the problem harder to solve."
-
-- question: "Which of the following exclusion measures provides the highest leverage against rodent entry into a home?"
-  type: multiple-choice
-  options:
-    - "Keeping the lawn mowed short to reduce hiding places"
-    - "Sealing gaps around pipes, installing door sweeps, and caulking foundation cracks — since rodents can enter through a hole the size of a dime"
-    - "Placing rodent bait stations in the yard before they reach the house"
-    - "Using ultrasonic repellent devices inside the home"
+    - "Spray all rooms, so that none can hide"
+    - "Remove food and water, and close gaps"
+    - "Wait until there are more of them"
   answer: 1
-  explanation: "Physical exclusion — sealing entry points — is the most effective and durable pest prevention measure. Rodents can compress through gaps as small as a dime (about 18mm), so even small cracks around utility pipes, gaps under doors, or foundation cracks are viable entry points. Yard bait stations (option C) kill individual rodents but don't prevent new ones from entering; ultrasonic devices (option D) have little evidence of effectiveness."
+  explanation: "Roaches stay where they find food, water and a hiding place. A grown-up can then use closed bait by the label. A spray over everything can drive them into other rooms."
 
-- question: "Broadcast pesticide sprays are the recommended first-line response in Integrated Pest Management because they eliminate pests quickly and prevent spread."
+- question: "How wide does a gap have to be for a mouse?"
+  type: multiple-choice
+  options:
+    - "As wide as a pencil"
+    - "As wide as a dime"
+    - "As wide as its tail is long"
+  answer: 0
+  explanation: "The CDC names 1/4 inch, or 6 millimeters. So small gaps around pipes count too. A grown-up closes them with steel wool and sealant."
+
+- question: "Planned pest control starts with a spray for the whole home."
   type: true-false
   answer: false
-  explanation: "IPM applies a hierarchy of least-disruptive interventions first. Broadcast spraying is near the end of the hierarchy, not the beginning. Beyond harming beneficial insects and exposing residents to unnecessary chemicals, broad sprays can scatter pest populations deeper into walls rather than eliminating them. IPM starts with prevention (exclusion, sanitation, moisture control), then targeted traps and baits, then spot treatments, and reserves broad chemical applications for situations where other methods have failed."
+  explanation: "The EPA calls broad spraying a last resort. First come a limit, a name for the pest and prevention."
 
-- question: "Regular quarterly inspections are a key component of IPM because catching an infestation early is significantly cheaper and easier to address than allowing it to establish."
+- question: "Notes from the same places, with dates, show whether a pest plan works."
   type: true-false
   answer: true
-  explanation: "Pest populations grow exponentially when left unchecked. An early mouse sighting — perhaps one or two animals exploring new territory — can be resolved with a few snap traps and a targeted gap-sealing session. An established colony that has been breeding for months requires professional remediation, structural repairs, and multiple rounds of treatment. Quarterly inspection of high-risk areas (under sinks, attic, foundation, garage) is the feedback loop that prevents this escalation."
+  explanation: "Counts that fall week by week fit a plan that works. Counts that stand still say that food, water or a way in is left."
 
-- question: "Why does IPM prioritize prevention over chemical treatment, and what are the three main categories of prevention it uses?"
+- question: "A family catches four mice in spring and five in fall. The hole by the pipe is still open. What is missing in the plan, and who does it?"
   type: short-answer
-  answer: "IPM prioritizes prevention because pests are a symptom of conditions — they appear because they have food, water, shelter, and a way in. Removing those conditions makes the home inhospitable regardless of what pest species appear. Chemical treatment addresses the current population but does nothing about the conditions that will bring the next population. The three main prevention categories are: exclusion (physically blocking entry points — sealing gaps, door sweeps, caulking), sanitation (removing food sources — sealed containers, cleaning under appliances, secured compost), and moisture control (fixing leaks, directing water away from the foundation, ventilating crawl spaces)."
-  explanation: "The strategic insight is that prevention is more effective per dollar spent than reactive treatment, and it avoids the recurring cost and chemical exposure of continuous pesticide application. IPM's hierarchy — prevention first, targeted treatment second, broad treatment last — reflects both ecological and economic principles."
+  answer: "The way in must be closed. A grown-up fills the gap with steel wool and sealant and keeps food in tight boxes."
+  explanation: "Traps take the mice that are there. An open gap brings the next ones."
 ```
 
 ## Explainer
 
-You already know the basics of pest control — how to identify common pests and respond when they appear. **Integrated Pest Management (IPM)** shifts the focus from response to prevention: instead of reaching for a pesticide every time a pest appears, you systematically remove the conditions that allow pests to enter, survive, and reproduce. The goal is a home where pests have no food, no water, no shelter, and no way in — making chemical treatment rarely necessary.
+Planned pest control has four steps, in order: set a limit, watch and name, prevent, and then control.
 
-The three pillars of IPM prevention are **exclusion, sanitation, and moisture control**. Exclusion means physically blocking entry points: sealing gaps around pipes where they penetrate walls, installing door sweeps on exterior doors, caulking cracks in the foundation, trimming tree branches that provide a bridge to the roof. Rodents can squeeze through a hole the size of a dime; insects need only a hairline crack. A systematic walk around your home's perimeter looking for gaps is the highest-leverage pest prevention activity you can do. Sanitation means removing food sources — sealed containers for dry goods, pet food stored in hard-sided bins, compost in sealed bins kept away from the house, and regular cleaning under appliances where crumbs accumulate. Moisture control addresses pests like cockroaches, silverfish, and termites that are drawn to damp areas: fix leaky pipes promptly, ensure gutters direct water away from the foundation, and ventilate crawl spaces.
+The limit comes first, before anybody is annoyed. It says when somebody acts. One ant may be fine, while a trail is not. A few moths may be fine for a week. For mice and termites, one sign is enough. For a bat in a bedroom, act at once.
 
-**Inspection** is the feedback loop that tells you whether prevention is working. Pest activity follows patterns: rodent droppings appear near food sources and along walls (mice run along baseboards); termite tubes appear on foundation walls; cockroaches cluster near heat sources and moisture. A quarterly inspection — checking under sinks, in the attic, along the foundation, in the garage — catches infestations early when they are easy and cheap to address. An early mouse sighting requires a few traps and a gap-sealing session; an established colony requires professional remediation.
+To watch well, look at the same places on the same day. Write the date and a number. Then name the pest. The county extension office, a local advice service, can help.
 
-When treatment is necessary, IPM applies a **hierarchy of least-disruptive first**: targeted traps and baits before broad sprays, spot treatment before whole-house treatment, low-toxicity options before harsh pesticides. This approach protects beneficial insects (pollinators, predators that eat pest species), minimizes chemical exposure to residents and pets, and is often more effective — broadcast pesticides can scatter a pest population, pushing it deeper into walls rather than eliminating it.
+Prevention takes away food, water, shelter and the way in.
+
+Here is one example from start to end. Ants are walking in a kitchen. The family says that a trail is too much. The Friday counts on sticky cards are 24, 15, 6 and 1. In week one, food goes into jars, the counter is wiped and a dripping tap is mended. The trail is wiped away with soapy water. In week two, a grown-up closes the gap at the window. Success means no trail for two weeks. No poison was needed.
+
+Sometimes this is not enough. A grown-up sets closed bait or traps. A licensed firm handles termites, bed bugs and nests. A broad spray also kills helpful insects and can spoil bait. In a building with shared walls, the landlord has to plan for all of it.
+
+To start your own plan:
+
+1. Draw a floor plan of the kitchen.
+2. Mark food, water and gaps that you can see.
+3. Write a limit for ants, moths and mice.
+4. Choose three things for this week that take food or water away.
+5. Look on the same day each week, and write the date and a number.
+6. After four weeks, compare the numbers.
+7. If a limit is passed, show the notes to a grown-up.
+
+If you are stuck, ask what one crumb, one drop and one gap would change.
+
+Bats, wasps, mice, rats, nests and droppings: you never touch, sweep or chase them. Tell a grown-up. After any contact with a bat, alive or dead, a grown-up calls a doctor or the health department.
+
+Bait, traps and sprays are for grown-ups, by the label, in their own container, locked up. Swallowed, breathed in, on skin or in an eye: call Poison Help 1-800-222-1222 at once; 911 if somebody collapses, has a seizure, has trouble breathing or cannot be woken.
+
+If you rent: tell the landlord in writing, with a dated photo; change nothing yourself.

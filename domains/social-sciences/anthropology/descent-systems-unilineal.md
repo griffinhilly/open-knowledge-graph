@@ -24,62 +24,74 @@ status: validated
 # Descent Systems: Unilineal and Cognatic
 
 ## Core Idea
-Societies organize kinship through different descent rules: patrilineal (tracing ancestry through fathers), matrilineal (through mothers), or cognatic (through both). These systems structure property inheritance, group membership, and political authority. Descent rules are not biologically determined but culturally constructed solutions to organizing rights, obligations, and corporate groups.
+A descent rule says to which group of kin a person belongs. It can go through the father, through the mother, through one side by choice, or through both sides alike. Each person has 8 great-grandparents, and a rule of one line picks 1 of them for belonging; the others are still relatives. Groups of this kind may hold land, choose a head and share duties. Counting through mothers does not mean that women rule.
 
 ## How It's Best Learned
-Map kinship diagrams showing how lineages are traced in different systems. Compare how patrilineal and matrilineal societies resolve conflicts between father-child and mother-child relationships.
+1. Draw an invented family of three generations.
+2. Give the four oldest people a clan each.
+3. Go down the tree with the rule “through the mother” and write each person’s clan.
+4. Do it again with the rule “through the father”.
+5. Compare the two sheets. Who has changed group?
+6. Ask who gets the family’s field in each case.
+
+Work alone or check your trees with a partner. If you are stuck, put your finger on one child. Ask only: who is the mother, and what is her clan?
 
 ## Common Misconceptions
-- Matrilineal descent means women hold political power; it actually means group membership passes through women, not that they necessarily control resources.
-- Descent rules are determined by biological paternity certainty; they reflect cultural definitions of relatedness.
+- “The other parent’s family are no relatives.” They are; they only belong to another group.
+- “Through the mother means that women rule.” The line says who belongs, not who decides.
+- “Lineage and clan are the same.” In a lineage all links can be named; in a clan the shared ancestor is told of.
+- “One is born into it, and that is that.” Adoption, choice and new laws count too.
+- “There is only the father’s line or the mother’s line.” Some count both alike, some choose, and some use both lines for different things.
 
 ## Questions
 
 ```yaml
-- question: "In a matrilineal society, who is most likely to inherit a man's property and social position?"
+- question: "Rule: through the mother. Kwame is of the Leopard clan, his wife of the Crow clan. Which clan do their children have?"
   type: multiple-choice
   options:
-    - "His biological son"
-    - "His sister's son"
-    - "His mother's brother"
-    - "His wife's father"
+    - "Leopard"
+    - "Crow"
+    - "both"
+    - "none"
   answer: 1
-  explanation: "In a matrilineal system, group membership and inheritance trace through mothers. A man's own children belong to his wife's lineage, not his. His lineage successors are his sister's children — specifically her sons — who are the next male generation of his matrilineage. This strikes outsiders as counterintuitive because it contradicts the common assumption that biological fatherhood determines inheritance."
+  explanation: "The children follow their mother. Kwame hands on nothing under this rule, but his sister does."
 
-- question: "Why do different societies have different descent systems (patrilineal, matrilineal, cognatic)?"
+- question: "All 60 members can name each step up to Old Anna. What is this group?"
   type: multiple-choice
   options:
-    - "Patrilineal systems developed where fathers could be confident of biological paternity; matrilineal ones developed where they could not"
-    - "Descent rules are culturally constructed organizational solutions — different societies have developed different rules to manage rights, obligations, and group membership, not biological necessities"
-    - "Matrilineal systems are older, and patrilineal systems replaced them as societies modernized"
-    - "Descent systems are determined by economic mode — agricultural societies are patrilineal, foraging societies matrilineal"
-  answer: 1
-  explanation: "The 'paternity certainty' explanation (option A) is a common but discredited theory. Descent rules reflect cultural definitions of relatedness, not biological facts. All three systems are equally valid cultural solutions to the same problem: organizing rights, property, and obligations across generations. Different societies have arrived at different answers through historical, ecological, and social circumstances — not genetic knowledge."
+    - "a clan"
+    - "a moiety"
+    - "a lineage"
+    - "a household"
+  answer: 2
+  explanation: "In a clan the shared ancestor is told of, but the steps cannot all be named."
 
-- question: "In a matrilineal descent system, women typically hold political authority over their lineage groups."
+- question: "If a people counts through the mother, women hold all the power."
   type: true-false
   answer: false
-  explanation: "Matrilineal does not mean matriarchal. While group membership and inheritance trace through women, political authority in matrilineal societies often rests with men — specifically with a woman's brothers, who manage lineage affairs. The Akan of Ghana and the Khasi of northeast India are matrilineal, but authority over lineage property and decisions typically belongs to male kin. Confusing matrilineal with matriarchal is one of the most persistent errors in understanding kinship systems."
+  explanation: "The line says who belongs. Offices are often held by mothers’ brothers, and each case must be looked at."
 
-- question: "Cognatic descent systems allow individuals to trace kinship affiliation through both the mother's and father's sides."
+- question: "Under a rule of one line, 7 of a person’s 8 great-grandparents are still relatives, though not on that line."
   type: true-false
   answer: true
-  explanation: "Unlike unilineal systems, which restrict descent to one line, cognatic (bilateral or ambilineal) systems permit tracing kin through both parents. This gives individuals overlapping kin networks rather than exclusive membership in a single bounded lineage. Western European and North American kinship is cognatic. Some ambilineal variants let a person affiliate primarily with one parent's group by pragmatic choice, such as land availability."
+  explanation: "The rule sorts groups; it does not end kinship."
 
-- question: "Why does it matter whether a society uses patrilineal versus matrilineal descent? What practical aspects of social life does the descent rule determine?"
+- question: "Old Mensah has died. His son Yaw and his sister’s son Kojo ask for the land of the line. Who has the stronger claim through the mother, and who through the father?"
   type: short-answer
-  answer: "The descent rule determines who belongs to your corporate group — and therefore who you share property with, who you may or cannot marry (lineage exogamy rules), where you live after marriage, who fights alongside you, who you owe obligations to, and who inherits your position and property. It organizes the basic structure of political alliances, economic units, and household arrangements."
-  explanation: "Descent rules are not just about family trees — they are the structural skeleton of social organization. Knowing a society's descent system lets you predict residential patterns, property transmission, marriage restrictions, political alliance formation, and the emotional valence of different kin relationships. This is why anthropologists treat descent systems as fundamental to understanding any society's organization — they are culturally constructed solutions with wide-ranging practical consequences."
+  answer: "Through the mother: Kojo, for he and Mensah share a line of mothers. Through the father: Yaw."
+  explanation: "The births are the same in both cases; the rule makes the difference."
 ```
 
 ## Explainer
 
-You have already studied kinship and descent as a general framework — the idea that every society must solve the problem of organizing who counts as related to whom. Descent systems are one of the major solutions to that problem, and they matter because they determine much more than family trees. They determine who inherits land, who may marry whom, who fights alongside you, and who you owe obligations to over a lifetime.
+You have 2 parents, 4 grandparents and 8 great-grandparents. Now picture land that cannot be shared out among all 8 lines. To which group do you belong?
 
-**Patrilineal descent** traces group membership exclusively through fathers. Your father's father's father defines your lineage; your mother's relatives belong to a different group. In a patrilineal society, a man's children belong to his lineage and his wife enters as an outsider to that group. The logic is additive: each generation of fathers links back to a founding male ancestor, and all living members of the patrilineage share that connection. Classic examples include many societies across sub-Saharan Africa, the Middle East, and highland New Guinea, as well as traditional Chinese clan organization. Property, land, and political offices typically pass from father to son.
+A **descent rule** answers this. It chooses among your many ancestors and says which group of kin you belong to. Peoples today answer in different ways. Among the Nuer of South Sudan, belonging goes through the father. That is called **patrilineal**. Among the Akan of Ghana and Ivory Coast, and the Khasi of northeast India, it goes through the mother. That is **matrilineal**. Among Samoans, a tie on either side will do. Many families in the United States count both sides alike. Among the Afikpo of Nigeria, a person has one group through the father and another through the mother.
 
-**Matrilineal descent** works by the same principle but traces exclusively through mothers. Your mother's mother's mother defines your lineage. This creates an arrangement that strikes newcomers as puzzling: a man's children belong not to his lineage but to his wife's. His own heirs and successors are his sisters' sons, not his biological children. The Akan of Ghana and the Khasi of northeast India are well-known matrilineal societies. An important correction here: matrilineal does not mean matriarchal. Political authority in matrilineal societies often rests with men — specifically with a woman's brothers, who manage the lineage's affairs. Property and office pass through women but are often *held* by their male kin.
+Here is one invented case from start to end. Kwame is of the Leopard clan, his wife of the Crow clan. Kwame also has a sister. Through mothers, the couple’s children are Crow. The sister’s children are Leopard, so her son may claim the Leopard field. Through fathers, Kwame’s children are Leopard. Now his son may claim the field. The births are the same, and only the rule has changed.
 
-**Cognatic descent** (also called bilateral or ambilineal) allows group membership to be traced through both parents. This is the system most familiar to people from Western Europe and North America, though the logic of corporate descent groups is weaker there. In fully cognatic systems, individuals have overlapping networks of kin rather than membership in a single bounded lineage. The flexibility is an advantage in mobile or trade-oriented societies; the cost is that the sharp corporate-group solidarity of unilineal systems is harder to maintain. Some societies use ambilineal descent, allowing each person to affiliate primarily with either the mother's or father's group, based on pragmatic considerations like land availability.
+In a **lineage**, members can name each link to a shared ancestor. In a **clan**, they say they share an ancestor but cannot name every link. A **moiety** is one of two halves of a society.
 
-The key insight is that none of these systems is more "natural" than the others. All three are culturally constructed rules that different societies have developed to solve the same fundamental organizational problem. Understanding which rule a society uses lets you predict a remarkable amount: where newly married couples will live, how wealth moves across generations, which conflicts create political alliances, and even how emotional bonds are ideologically structured. Descent systems are among the most elegant illustrations of the culture-concept principle you already know — that human social life is organized by shared symbolic conventions, not biological imperatives.
+The line does not tell you who decides. Matrilineal does not mean that women rule. Among the Akan, a lineage has a male head, and a queen mother has an office of her own. Each case has to be looked at.
+
+Rules also bend. People are adopted. A daughter may take a part that a son usually takes. New laws may let all children inherit. None of these rules is older or better than the others. A common habit is not a law.

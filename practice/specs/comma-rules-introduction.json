@@ -1,0 +1,856 @@
+{
+ "topic": "comma-rules-introduction",
+ "learner": "self",
+ "understand": {
+  "four": "four jobs: after an opening; between items of a list; before and, but, or, so and the like when two whole clauses are joined; on both sides of something extra",
+  "look": "find the job by looking at what stands on both sides of the comma, not by listening for a pause",
+  "two": "extra parts take two commas, or one and the period",
+  "not_": "no comma between two actions of one subject, in most books: She sat down and laughed; none between subject and verb",
+  "differ": "books differ: the last comma in a list (apples, pears, and plums); after a short opening (By noon); between two very short clauses",
+  "sense": "a comma can change the message: No cats are allowed; No, cats are allowed"
+ },
+ "can": {
+  "job": {
+   "claim": "explain",
+   "does": "names the job of the comma or commas in a sentence"
+  },
+  "sense": {
+   "claim": "transfer",
+   "does": "reads what a comma, or its absence, tells"
+  },
+  "restore": {
+   "claim": "transfer",
+   "does": "restores the commas of a text and gives the job of each"
+  },
+  "remove": {
+   "claim": "explain",
+   "does": "finds commas that have no job and explains it to their owner"
+  }
+ },
+ "errors": {
+  "sees-an-opening-where-none-is": {
+   "looks": "sees an opening",
+   "suggests": "something stands before the comma",
+   "next": "could that part stand alone? is it one of several items?"
+  },
+  "sees-a-list-where-none-is": {
+   "looks": "sees a list",
+   "suggests": "there are several commas",
+   "next": "are the parts of the same kind?"
+  },
+  "takes-two-clauses-for-something-else": {
+   "looks": "does not see two clauses",
+   "suggests": "the second may be short",
+   "next": "look for a new subject and its verb after the joining word"
+  },
+  "sees-two-clauses-where-none-are": {
+   "looks": "sees two clauses",
+   "suggests": "there is an “and” or a “but”",
+   "next": "does each side have its own subject and verb?"
+  },
+  "sees-an-extra-where-none-is": {
+   "looks": "sees an extra",
+   "suggests": "commas often work in pairs",
+   "next": "take it out: is anything broken?"
+  },
+  "reads-over-the-comma": {
+   "looks": "reads as if the comma were not there",
+   "suggests": "commas are small",
+   "next": "say the sentence with a wall at the comma"
+  },
+  "reads-in-a-comma": {
+   "looks": "reads as if there were a comma",
+   "suggests": "the other message is more likely",
+   "next": "look: which words stand together with no mark between?"
+  },
+  "adds-a-fact": {
+   "looks": "adds something that is not said",
+   "suggests": "it is likely",
+   "next": "which word says so?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "four-jobs",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "job",
+    "groups": {
+     "o": "It ends an opening",
+     "l": "It separates items in a list",
+     "c": "It stands between two whole clauses",
+     "x": "It sets off something extra"
+    },
+    "items": [
+     {
+      "t": "After three days of rain and hail, the tent gave up.",
+      "g": "o",
+      "w": "o1",
+      "e": {
+       "l": "sees-a-list-where-none-is",
+       "c": "sees-two-clauses-where-none-are",
+       "x": "sees-an-extra-where-none-is"
+      }
+     },
+     {
+      "t": "The drawer held string, stamps and a dead bee.",
+      "g": "l",
+      "w": "l1",
+      "e": {
+       "o": "sees-an-opening-where-none-is",
+       "c": "sees-two-clauses-where-none-are",
+       "x": "sees-an-extra-where-none-is"
+      }
+     },
+     {
+      "t": "The lamp fell, but the bulb did not break.",
+      "g": "c",
+      "w": "c1",
+      "e": {
+       "o": "sees-an-opening-where-none-is",
+       "l": "sees-a-list-where-none-is",
+       "x": "takes-two-clauses-for-something-else"
+      }
+     },
+     {
+      "t": "Our street, the shortest in town, has two bakeries.",
+      "g": "x",
+      "w": "x1",
+      "e": {
+       "o": "sees-an-opening-where-none-is",
+       "l": "sees-a-list-where-none-is",
+       "c": "sees-two-clauses-where-none-are"
+      }
+     },
+     {
+      "t": "Because the ferry was late, we ate on the pier.",
+      "g": "o",
+      "w": "o2",
+      "e": {
+       "l": "sees-a-list-where-none-is",
+       "c": "sees-two-clauses-where-none-are",
+       "x": "sees-an-extra-where-none-is"
+      }
+     },
+     {
+      "t": "She opened the window, whistled twice and waited.",
+      "g": "l",
+      "w": "l2",
+      "e": {
+       "o": "sees-an-opening-where-none-is",
+       "c": "sees-two-clauses-where-none-are",
+       "x": "sees-an-extra-where-none-is"
+      }
+     },
+     {
+      "t": "We called the number, and a child answered.",
+      "g": "c",
+      "w": "c2",
+      "e": {
+       "o": "sees-an-opening-where-none-is",
+       "l": "sees-a-list-where-none-is",
+       "x": "takes-two-clauses-for-something-else"
+      }
+     },
+     {
+      "t": "Mr. Lindqvist, who hates noise, bought a drum.",
+      "g": "x",
+      "w": "x2",
+      "e": {
+       "o": "sees-an-opening-where-none-is",
+       "l": "sees-a-list-where-none-is",
+       "c": "sees-two-clauses-where-none-are"
+      }
+     },
+     {
+      "t": "To reach the top shelf, Ivan stacked two boxes.",
+      "g": "o",
+      "w": "o3",
+      "e": {
+       "l": "sees-a-list-where-none-is",
+       "c": "sees-two-clauses-where-none-are",
+       "x": "sees-an-extra-where-none-is"
+      }
+     },
+     {
+      "t": "It was a long, cold, silent walk.",
+      "g": "l",
+      "w": "l3",
+      "e": {
+       "o": "sees-an-opening-where-none-is",
+       "c": "sees-two-clauses-where-none-are",
+       "x": "sees-an-extra-where-none-is"
+      }
+     },
+     {
+      "t": "You can sit here, or we can walk a little.",
+      "g": "c",
+      "w": "c3",
+      "e": {
+       "o": "sees-an-opening-where-none-is",
+       "l": "sees-a-list-where-none-is",
+       "x": "takes-two-clauses-for-something-else"
+      }
+     },
+     {
+      "t": "The answer, I think, is seven.",
+      "g": "x",
+      "w": "x3",
+      "e": {
+       "o": "sees-an-opening-where-none-is",
+       "l": "sees-a-list-where-none-is",
+       "c": "sees-two-clauses-where-none-are"
+      }
+     },
+     {
+      "t": "Unfortunately, the parrot had heard everything.",
+      "g": "o",
+      "w": "o4",
+      "e": {
+       "l": "sees-a-list-where-none-is",
+       "c": "sees-two-clauses-where-none-are",
+       "x": "sees-an-extra-where-none-is"
+      }
+     },
+     {
+      "t": "Do you want rice, noodles or bread?",
+      "g": "l",
+      "w": "l4",
+      "e": {
+       "o": "sees-an-opening-where-none-is",
+       "c": "sees-two-clauses-where-none-are",
+       "x": "sees-an-extra-where-none-is"
+      }
+     },
+     {
+      "t": "The path was icy, so they held on to the rail.",
+      "g": "c",
+      "w": "c4",
+      "e": {
+       "o": "sees-an-opening-where-none-is",
+       "l": "sees-a-list-where-none-is",
+       "x": "takes-two-clauses-for-something-else"
+      }
+     },
+     {
+      "t": "She drives an old tractor, a green one.",
+      "g": "x",
+      "w": "x4",
+      "e": {
+       "o": "sees-an-opening-where-none-is",
+       "l": "sees-a-list-where-none-is",
+       "c": "sees-two-clauses-where-none-are"
+      }
+     },
+     {
+      "t": "When it snows, the village goes quiet.",
+      "g": "o",
+      "w": "o5",
+      "e": {
+       "l": "sees-a-list-where-none-is",
+       "c": "sees-two-clauses-where-none-are",
+       "x": "sees-an-extra-where-none-is"
+      }
+     },
+     {
+      "t": "He looked under the rug, behind the clock and in the teapot.",
+      "g": "l",
+      "w": "l5",
+      "e": {
+       "o": "sees-an-opening-where-none-is",
+       "c": "sees-two-clauses-where-none-are",
+       "x": "sees-an-extra-where-none-is"
+      }
+     },
+     {
+      "t": "I have eaten, yet I am hungry.",
+      "g": "c",
+      "w": "c5",
+      "e": {
+       "o": "sees-an-opening-where-none-is",
+       "l": "sees-a-list-where-none-is",
+       "x": "takes-two-clauses-for-something-else"
+      }
+     },
+     {
+      "t": "My grandmother, at ninety, learned to dive.",
+      "g": "x",
+      "w": "x5",
+      "e": {
+       "o": "sees-an-opening-where-none-is",
+       "l": "sees-a-list-where-none-is",
+       "c": "sees-two-clauses-where-none-are"
+      }
+     },
+     {
+      "t": "Covered in flour, the baker answered the door.",
+      "g": "o",
+      "w": "o6",
+      "e": {
+       "l": "sees-a-list-where-none-is",
+       "c": "sees-two-clauses-where-none-are",
+       "x": "sees-an-extra-where-none-is"
+      }
+     },
+     {
+      "t": "We learned who had come, what they wanted and when they would leave.",
+      "g": "l",
+      "w": "l6",
+      "e": {
+       "o": "sees-an-opening-where-none-is",
+       "c": "sees-two-clauses-where-none-are",
+       "x": "sees-an-extra-where-none-is"
+      }
+     },
+     {
+      "t": "Hana paints the sets, and her cousin sews the costumes.",
+      "g": "c",
+      "w": "c6",
+      "e": {
+       "o": "sees-an-opening-where-none-is",
+       "l": "sees-a-list-where-none-is",
+       "x": "takes-two-clauses-for-something-else"
+      }
+     },
+     {
+      "t": "The twins, however, did not agree.",
+      "g": "x",
+      "w": "x6",
+      "e": {
+       "o": "sees-an-opening-where-none-is",
+       "l": "sees-a-list-where-none-is",
+       "c": "sees-two-clauses-where-none-are"
+      }
+     },
+     {
+      "t": "In the small shop behind the old mill, two sisters repair violins.",
+      "g": "o",
+      "w": "o7",
+      "e": {
+       "l": "sees-a-list-where-none-is",
+       "c": "sees-two-clauses-where-none-are",
+       "x": "sees-an-extra-where-none-is"
+      }
+     },
+     {
+      "t": "Red, yellow and green lanterns hung over the street.",
+      "g": "l",
+      "w": "l7",
+      "e": {
+       "o": "sees-an-opening-where-none-is",
+       "c": "sees-two-clauses-where-none-are",
+       "x": "sees-an-extra-where-none-is"
+      }
+     },
+     {
+      "t": "The goat had escaped, for somebody had left the gate open.",
+      "g": "c",
+      "w": "c7",
+      "e": {
+       "o": "sees-an-opening-where-none-is",
+       "l": "sees-a-list-where-none-is",
+       "x": "takes-two-clauses-for-something-else"
+      }
+     },
+     {
+      "t": "He came home at dawn, tired and happy.",
+      "g": "x",
+      "w": "x7",
+      "e": {
+       "o": "sees-an-opening-where-none-is",
+       "l": "sees-a-list-where-none-is",
+       "c": "sees-two-clauses-where-none-are"
+      }
+     },
+     {
+      "t": "If the pot is hot, a grown-up moves it.",
+      "g": "o",
+      "w": "o8",
+      "e": {
+       "l": "sees-a-list-where-none-is",
+       "c": "sees-two-clauses-where-none-are",
+       "x": "sees-an-extra-where-none-is"
+      }
+     },
+     {
+      "t": "The plan was cheap, simple and wrong.",
+      "g": "l",
+      "w": "l8",
+      "e": {
+       "o": "sees-an-opening-where-none-is",
+       "c": "sees-two-clauses-where-none-are",
+       "x": "sees-an-extra-where-none-is"
+      }
+     },
+     {
+      "t": "He did not call, nor did he write.",
+      "g": "c",
+      "w": "c8",
+      "e": {
+       "o": "sees-an-opening-where-none-is",
+       "l": "sees-a-list-where-none-is",
+       "x": "takes-two-clauses-for-something-else"
+      }
+     },
+     {
+      "t": "The bridge, built in a single summer, is still strong.",
+      "g": "x",
+      "w": "x8",
+      "e": {
+       "o": "sees-an-opening-where-none-is",
+       "l": "sees-a-list-where-none-is",
+       "c": "sees-two-clauses-where-none-are"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-the-comma-changes",
+   "can": "sense",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "sense",
+    "items": [
+     {
+      "id": "i1",
+      "show": "No, cats are allowed.",
+      "a": "You may bring a cat.",
+      "no": {
+       "Cats must stay outside.": "reads-over-the-comma",
+       "Only cats may come in.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "No cats are allowed.",
+      "a": "Cats must stay outside.",
+      "no": {
+       "You may bring a cat.": "reads-in-a-comma",
+       "No animals are allowed.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Shall we paint, Grandpa?",
+      "a": "Somebody asks Grandpa to join in.",
+      "no": {
+       "Grandpa will be painted.": "reads-over-the-comma",
+       "Grandpa is a painter.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Shall we paint Grandpa?",
+      "a": "The picture will show Grandpa.",
+      "no": {
+       "Grandpa is asked to join in.": "reads-in-a-comma",
+       "Grandpa has asked for a picture.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "I like cooking, my family and my dog.",
+      "a": "I like three things.",
+      "no": {
+       "I cook two of them.": "reads-over-the-comma",
+       "My family likes the dog.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Most of the time, travelers are friendly.",
+      "a": "Travelers are friendly on most days.",
+      "no": {
+       "People who travel in time are friendly.": "reads-over-the-comma",
+       "Travelers are always friendly.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Inside, the cat was asleep.",
+      "a": "The cat was indoors.",
+      "no": {
+       "Something was asleep in the cat.": "reads-over-the-comma",
+       "The cat slept all day.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Call me, Ishmael, when you land.",
+      "a": "Ishmael should call.",
+      "no": {
+       "My name is Ishmael.": "reads-over-the-comma",
+       "Ishmael has landed.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The guide, said the driver, was lost.",
+      "a": "The driver spoke about the guide.",
+      "no": {
+       "The guide spoke about the driver.": "reads-over-the-comma",
+       "Both of them were lost.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The guide said the driver was lost.",
+      "a": "The guide spoke about the driver.",
+      "no": {
+       "The driver spoke about the guide.": "reads-in-a-comma",
+       "The guide knew the way.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "He did not leave, because he was happy.",
+      "a": "He stayed, and joy was the reason.",
+      "no": {
+       "He left for some other reason.": "reads-over-the-comma",
+       "He was happy to leave.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Slowly, moving trucks filled the street.",
+      "a": "More and more trucks came.",
+      "no": {
+       "The trucks drove at low speed.": "reads-over-the-comma",
+       "A family was moving in.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Slowly moving trucks filled the street.",
+      "a": "The trucks drove at low speed.",
+      "no": {
+       "The street filled bit by bit.": "reads-in-a-comma",
+       "The trucks were broken.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "We ate, Rosa and I, on the roof.",
+      "a": "Rosa and I had a meal.",
+      "no": {
+       "We ate something called Rosa.": "reads-over-the-comma",
+       "The others ate indoors.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Thank you, doctor.",
+      "a": "A doctor is thanked.",
+      "no": {
+       "“Thank you” is the name of a doctor.": "reads-over-the-comma",
+       "The doctor has done good work.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "My aunt, the pilot and I went up.",
+      "a": "Three people went up.",
+      "no": {
+       "My aunt is the pilot.": "reads-in-a-comma",
+       "The pilot is my uncle.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "My aunt, the pilot, and I went up. The writer never puts a comma before the last “and” of a list.",
+      "a": "Two people went up.",
+      "no": {
+       "Three people went up.": "reads-over-the-comma",
+       "My aunt was afraid.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Eat, children, before it gets cold.",
+      "a": "The children are told to eat.",
+      "no": {
+       "Somebody is told to eat children.": "reads-over-the-comma",
+       "The food is cold already.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "As we left, the house was dark.",
+      "a": "We went, and the house had no light.",
+      "no": {
+       "We left the house to somebody.": "reads-over-the-comma",
+       "Somebody had turned the light off.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Yes, sir, that is my hat.",
+      "a": "The speaker owns the hat.",
+      "no": {
+       "The hat is called Sir.": "reads-over-the-comma",
+       "The speaker wears the hat.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Above, the bats were circling.",
+      "a": "Bats were in the air over us.",
+      "no": {
+       "Something circled over the bats.": "reads-over-the-comma",
+       "There were hundreds of bats.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Outside, people were dancing.",
+      "a": "The dancing was in the open air.",
+      "no": {
+       "The dancers were strangers to the town.": "reads-over-the-comma",
+       "They danced until the morning.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The winners, Sam and Tess, got a goat.",
+      "a": "Two people won.",
+      "no": {
+       "Four or more people got a goat.": "reads-over-the-comma",
+       "Sam and Tess wanted a goat.": "adds-a-fact"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Not long after, the rain stopped.",
+      "a": "The rain ended soon.",
+      "no": {
+       "It rained for a long time after that.": "reads-over-the-comma",
+       "It did not rain long that day.": "adds-a-fact"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "take-them-out-put-them-back",
+   "can": "restore",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "“When the lights came back the cook who had been singing stopped. The soup was salty the bread was gone and the guests were happy. Later however somebody found a spoon in the piano and nobody would say whose it was.”",
+      "k": "after “back”; round “who had been singing”; after “salty”; round “however”; before the last “and”; some books put one before “and the guests,” too"
+     },
+     {
+      "t": "“Our bus an old blue thing stopped on the bridge. The driver looked at the river the sky and his watch. Since nobody was in a hurry he told us about his goats and we forgot the time.”",
+      "k": "round “an old blue thing”; after “river” (and in some books before “and his watch”); after “hurry”; before “and we”"
+     },
+     {
+      "t": "“To save time Farid packed at night. He took a rope two lemons and a trumpet. The trumpet of course was the reason why everybody woke up but nobody was angry.”",
+      "k": "after “time”; after “rope” (and in some books before “and a trumpet”); round “of course”; before “but”"
+     },
+     {
+      "t": "“If you ask me the statue is smiling. It has stood in rain snow and wind for a century and it has seen every wedding in town. My sister who is a guide greets it each morning.”",
+      "k": "after “me”; after “rain” (and in some books before “and wind”); before “and it has seen”; round “who is a guide,” if there is one sister"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a text without commas: {t}",
+   "ask": "put the commas in, and write the job over each: opening, list, two clauses, extra | compare: {k} | where did you stumble when you read it the first time? is a comma missing there? | find one comma that books do not agree on | write four sentences without commas for a partner, one for each job; keep the key on the back",
+   "watch": [
+    {
+     "see": "you put a comma wherever you took a breath",
+     "means": "breath and grammar often meet, but not always",
+     "next": "name the job; no job, no comma"
+    },
+    {
+     "see": "an extra part has only one comma",
+     "means": "it needs a second, or the period",
+     "next": "lift the part out and see where the gap ends"
+    },
+    {
+     "see": "you set none before “and we”",
+     "means": "a new subject begins there",
+     "next": "compare with two actions of one subject"
+    },
+    {
+     "see": "your key differs before the last “and” of a list",
+     "means": "both customs are fine",
+     "next": "stay with one on the page"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "no-job-no-comma",
+   "can": "remove",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "“The boy in the yellow coat, waved.”",
+      "w": "it cuts the subject off from its verb"
+     },
+     {
+      "l": "“She told us, that the shop was closed.”",
+      "w": "it cuts the verb off from what was told; German puts a comma here, English does not"
+     },
+     {
+      "l": "“We saw geese, and swans.”",
+      "w": "two things are no list of three"
+     },
+     {
+      "l": "“Although, it was late, we went on.”",
+      "w": "“although” belongs to its clause; the comma after “late” is right"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "a sentence with one comma too many: {l}",
+   "ask": "ask of each comma: which of the four jobs does it do? | find the one without a job, and say what it cuts apart | compare: {w} | why may the writer have put it there? find a kind reason | write the owner two sentences: what to take out, and why",
+   "watch": [
+    {
+     "see": "you take out all commas",
+     "means": "one of them may have a job",
+     "next": "test each one"
+    },
+    {
+     "see": "you say: there is no pause",
+     "means": "some people pause there",
+     "next": "say what stands on both sides"
+    },
+    {
+     "see": "you say: before “and” there is never a comma",
+     "means": "there is one when two whole clauses meet",
+     "next": "look for a new subject"
+    },
+    {
+     "see": "your note only says “wrong”",
+     "means": "the owner learns nothing",
+     "next": "name the two parts that belong together"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which clause is extra": "restrictive-vs-nonrestrictive-clauses",
+  "where a long opening ends": "commas-with-introductory-dependent-clauses",
+  "two sentences with a comma alone": "comma-splices-and-run-ons",
+  "last comma in a list; short openings": "books differ; named, not scored"
+ },
+ "sources": [
+  "https://owl.purdue.edu/owl/general_writing/punctuation/commas/index.html"
+ ],
+ "lines": {
+  "job": "What is the job of the comma, or the pair of commas?",
+  "job.o": "the main clause begins right after the comma",
+  "job.l": "the parts are of the same kind; “and” could stand in place of a comma",
+  "job.c": "after the joining word come a new subject and its verb",
+  "job.x": "lift the part out, and a whole sentence is left",
+  "job.o1": "“the tent gave up” is the main clause",
+  "job.l1": "three things",
+  "job.c1": "“the bulb” is a new subject",
+  "job.x1": "left: our street has two bakeries",
+  "job.o2": "“we ate on the pier” is the main clause",
+  "job.l2": "three actions",
+  "job.c2": "“a child” is a new subject",
+  "job.x2": "left: Mr. Lindqvist bought a drum",
+  "job.o3": "the main clause begins with “Ivan”",
+  "job.l3": "three descriptions",
+  "job.c3": "“we” is a new subject",
+  "job.x3": "left: the answer is seven",
+  "job.o4": "one word can be an opening",
+  "job.l4": "three things to choose from",
+  "job.c4": "“they” is a new subject",
+  "job.x4": "the extra stands at the end; the period closes it",
+  "job.o5": "the main clause begins with “the village”",
+  "job.l5": "three places",
+  "job.c5": "“I” comes again, with its own verb",
+  "job.x5": "left: my grandmother learned to dive",
+  "job.o6": "the main clause begins with “the baker”",
+  "job.l6": "three questions in a row",
+  "job.c6": "“her cousin” is a new subject",
+  "job.x6": "left: the twins did not agree",
+  "job.o7": "the main clause begins with “two sisters”",
+  "job.l7": "three colors",
+  "job.c7": "“somebody” is a new subject; “for” means because",
+  "job.x7": "the extra tells how he came",
+  "job.o8": "the main clause begins with “a grown-up”",
+  "job.l8": "three descriptions",
+  "job.c8": "“he” comes again, with its own verb",
+  "job.x8": "left: the bridge is still strong",
+  "sense.i1": "What does this sentence say, just as it stands?",
+  "sense.i1.why": "“No” answers somebody; then comes: cats are allowed",
+  "sense.i2": "What does this sentence say, just as it stands?",
+  "sense.i2.why": "“no” belongs to “cats”",
+  "sense.i3": "What does this sentence say, just as it stands?",
+  "sense.i3.why": "the comma shows that he is spoken to",
+  "sense.i4": "What does this sentence say, just as it stands?",
+  "sense.i4.why": "without a comma he is what they paint",
+  "sense.i5": "What does this sentence say, just as it stands?",
+  "sense.i5.why": "the comma and “and” make a list of three",
+  "sense.i6": "What does this sentence say, just as it stands?",
+  "sense.i6.why": "the comma ends the opening after “time”",
+  "sense.i7": "What does this sentence say, just as it stands?",
+  "sense.i7.why": "the comma ends the opening “inside”",
+  "sense.i8": "What does this sentence say, just as it stands?",
+  "sense.i8.why": "the two commas show who is spoken to",
+  "sense.i9": "What does this sentence say, just as it stands?",
+  "sense.i9.why": "lift out “said the driver”: the guide was lost",
+  "sense.i10": "What does this sentence say, just as it stands?",
+  "sense.i10.why": "with no commas, the guide is the one who said it",
+  "sense.i11": "What does this sentence say, just as it stands?",
+  "sense.i11.why": "the comma closes “he did not leave”; then comes the reason",
+  "sense.i12": "What does this sentence say, just as it stands?",
+  "sense.i12.why": "the comma ties “slowly” to the filling, not to “moving”",
+  "sense.i13": "What does this sentence say, just as it stands?",
+  "sense.i13.why": "without a comma “slowly” belongs to “moving”",
+  "sense.i14": "What does this sentence say, just as it stands?",
+  "sense.i14.why": "the part between the commas says who “we” are",
+  "sense.i15": "What does this sentence say, just as it stands?",
+  "sense.i15.why": "the comma shows who is spoken to",
+  "sense.i16": "What does this sentence say, just as it stands?",
+  "sense.i16.why": "usually read as a list of three; if the aunt were the pilot, a second comma would follow “pilot”",
+  "sense.i17": "What does this sentence say, just as it stands?",
+  "sense.i17.why": "for this writer the pair of commas sets off “the pilot”: that is the aunt",
+  "sense.i18": "What does this sentence say, just as it stands?",
+  "sense.i18.why": "the commas show who is spoken to",
+  "sense.i19": "What does this sentence say, just as it stands?",
+  "sense.i19.why": "the comma ends the opening after “left”",
+  "sense.i20": "What does this sentence say, just as it stands?",
+  "sense.i20.why": "“sir” is the person spoken to",
+  "sense.i21": "What does this sentence say, just as it stands?",
+  "sense.i21.why": "the comma ends the opening “above”",
+  "sense.i22": "What does this sentence say, just as it stands?",
+  "sense.i22.why": "the comma ends the opening “outside”: it tells where, not which people",
+  "sense.i23": "What does this sentence say, just as it stands?",
+  "sense.i23.why": "the pair of commas says who the winners are",
+  "sense.i24": "What does this sentence say, just as it stands?",
+  "sense.i24.why": "the comma ends the opening: a short time after"
+ }
+}

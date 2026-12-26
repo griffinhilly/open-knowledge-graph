@@ -1,0 +1,198 @@
+{
+ "title": "See-through and covering paint",
+ "intro": "You are learning how paint can let the layer below show or hide it. You test your own colors, because a name or a label does not tell the whole story.",
+ "errors": {
+  "goes-by-light-or-dark": {
+   "means": "You may be thinking that light colors cover, or that dark ones do.",
+   "next": "Test, because the color does not tell."
+  },
+  "forgets-the-thickness": {
+   "means": "You may be thinking that one paint always acts the same.",
+   "next": "Thin it with water and test again."
+  },
+  "picks-the-wrong-kind": {
+   "means": "You may be taking covering paint for a glow, or see-through paint for hiding.",
+   "next": "Ask: should the layer below be seen?"
+  },
+  "mistakes-the-test": {
+   "means": "You may be reading the stripe test the wrong way.",
+   "next": "Look at the black part, not at the white."
+  },
+  "trusts-the-label-alone": {
+   "means": "You may be taking a sign or a name for the whole truth.",
+   "next": "Trust your paper, your water and your test."
+  },
+  "expects-something-below": {
+   "means": "You may be looking for a layer below that matters, although there is none here.",
+   "next": "Ask: what lies under the paint, and would you see a difference?"
+  },
+  "overlooks-the-layer-below": {
+   "means": "You may be overlooking that the job says something about the layer below.",
+   "next": "Ask: must it show, or must it vanish?"
+  }
+ },
+ "tasks": {
+  "see-through-or-covering": {
+   "title": "See-through or covering",
+   "about": "This checks that you can say whether a job needs see-through or covering paint."
+  },
+  "read-the-stripe": {
+   "title": "Read the stripe",
+   "about": "This checks that you can read the stripe test and find reasons and mistakes."
+  },
+  "black-stripe-test": {
+   "title": "The black stripe test",
+   "materials": "White paper, a black marker for paper with the AP seal and no strong smell, a ruler; brush and water if you use paint.",
+   "setup": "Draw a black stripe 1 cm wide across the sheet and let it dry. You will test {m}.",
+   "say": "1. Bet first: which one hides the stripe best? Write the order down.\n2. Lay each one over white and black in one even stroke. Change only {c}.\n3. Let it dry.\n4. Compare the part on black with the part on white: alike, a little different or very different?\n5. Write the order from covering to see-through.\n6. Compare with your bet, and with the label if it has a sign.\n7. Write: “… hides more, because …”",
+   "watch": [
+    {
+     "see": "If the black bleeds into the color:",
+     "means": "The marker dissolves in water.",
+     "next": "Use another marker or black colored pencil, and note it."
+    },
+    {
+     "see": "If all of them let the stripe show:",
+     "means": "Your materials are all see-through, and that is a finding.",
+     "next": "Sort them all the same."
+    },
+    {
+     "see": "If the dark colors seem to win:",
+     "means": "On black, dark shows badly either way.",
+     "next": "Tilt the sheet to the light and compare the hue."
+    },
+    {
+     "see": "If a second coat hides more:",
+     "means": "The layer got thicker.",
+     "next": "Note the number of coats."
+    }
+   ],
+   "safety": "Open a window. Put the caps back on the markers, and do not sniff them.\nWith paint: use only paint with the AP seal, the words “conforms to ASTM D4236” and no warning on the label. Paint is not for eating. Cover cuts first.\nNever put the brush in your mouth or shape its tip with your lips.\nPut paint water in a wide, marked jar that nobody drinks from. Keep food and drinks off the table, and pour the water away right after.\nWash your hands with soap and water, never with thinner.\nUse no solvent or thinner at all, also none that is “odorless”. Use no powder pigments and no spray.\nReal oil paint is not used on this card. Real oil paint, also the kind that mixes with water, is only for after sixth grade. A grown-up is beside you and stays. The tube has the AP seal and no warning on the label. No solvent or thinner is used at all, also none that is “odorless”. Oily cloths are for a grown-up only. Cloths with oil paint or linseed oil can heat up and burn with no spark. The grown-up puts them at once under water in a metal can with a tight lid. They are never left crumpled, in a heap, in a bin or in the laundry."
+  },
+  "layers-in-order": {
+   "title": "Layers in order",
+   "materials": "Paper, water-based paint, a brush, water; or colored pencils for see-through color and paper or white pencil for the light places.",
+   "setup": "Plan a small picture, 10 by 10 cm: {p}.",
+   "say": "1. List the things in the picture. Behind each, write: must something show through? Must something be hidden?\n2. Write the order of the layers, from the bottom to the top.\n3. Test the two layers that worry you on a strip.\n4. Paint, and let each layer dry.\n5. Check: does it show where it should? Is it hidden where it should be?\n6. Write one change for next time.",
+   "watch": [
+    {
+     "see": "If light paint sinks into the dark:",
+     "means": "It is see-through or too thin.",
+     "next": "Leave the paper white there, or use a covering paint."
+    },
+    {
+     "see": "If the glow turned muddy:",
+     "means": "The layers mixed while wet.",
+     "next": "Wait longer."
+    },
+    {
+     "see": "If the shadow hides the wall:",
+     "means": "It was too thick.",
+     "next": "Thin it with water and test."
+    },
+    {
+     "see": "If you have no covering white:",
+     "means": "Many paint boxes have none.",
+     "next": "Plan the light places as bare paper."
+    }
+   ],
+   "safety": "With paint: use only paint with the AP seal, the words “conforms to ASTM D4236” and no warning on the label. Paint is not for eating. Cover cuts first.\nNever put the brush in your mouth or shape its tip with your lips.\nPut paint water in a wide, marked jar that nobody drinks from. Keep food and drinks off the table, and pour the water away right after.\nWash your hands with soap and water, never with thinner.\nUse no solvent or thinner at all, also none that is “odorless”. Use no powder pigments and no spray.\nReal oil paint is not used on this card. Real oil paint, also the kind that mixes with water, is only for after sixth grade. A grown-up is beside you and stays. The tube has the AP seal and no warning on the label. No solvent or thinner is used at all, also none that is “odorless”. Oily cloths are for a grown-up only. Cloths with oil paint or linseed oil can heat up and burn with no spark. The grown-up puts them at once under water in a metal can with a tight lid. They are never left crumpled, in a heap, in a bin or in the laundry."
+  }
+ },
+ "lines": {
+  "need": "The lower layer is dry. Which kind of paint does this job need? Tap one. Then tap the check mark.",
+  "need.t": "The layer below should still be seen.",
+  "need.o": "The layer below should not be seen.",
+  "need.e": "Nothing below matters here, or both give a good result.",
+  "need.w1": "The gray has to show.",
+  "need.w2": "Light has to reach the yellow and come back.",
+  "need.w3": "The grain lies below.",
+  "need.w4": "The paper itself gives the light.",
+  "need.w5": "The bricks lie below the shadow color.",
+  "need.w6": "The tree has to show.",
+  "need.w7": "Each layer must let the one below count.",
+  "need.w8": "The grays must go on working.",
+  "need.w9": "A veil hides only a little.",
+  "need.w10": "The writing lies below.",
+  "need.w11": "The black must not come through.",
+  "need.w12": "The blot has to be hidden.",
+  "need.w13": "Light over dark needs covering paint.",
+  "need.w14": "The stripes must be hidden.",
+  "need.w15": "The ink lies below.",
+  "need.w16": "The brown must not shine through.",
+  "need.w17": "Print must be hidden.",
+  "need.w18": "The forest would show through.",
+  "need.w19": "The arm has to go.",
+  "need.w20": "Thin light lines on a dark ground.",
+  "need.w21": "Nothing has to show or to hide.",
+  "need.w22": "Only the line counts.",
+  "need.w23": "Black on black looks the same.",
+  "need.w24": "The ground is white and empty.",
+  "need.w25": "Nothing lies below but the dish.",
+  "need.w26": "Both kinds give a trunk.",
+  "need.w27": "It does not matter what kind of dots.",
+  "need.w28": "Above and below look alike.",
+  "need.w29": "How it looks does not matter.",
+  "need.w30": "Nothing lies below yet.",
+  "read.i1": "What kind is it? Tap one. Then tap the check mark.",
+  "read.i1.why": "On white every color looks good. The black stripe shows how much it hides.",
+  "read.i2": "What do you try? Tap one. Then tap the check mark.",
+  "read.i2.why": "This yellow lets light through to the blue. Thin coats hide little.",
+  "read.i3": "Where does the light turn back? Tap one. Then tap the check mark.",
+  "read.i3.why": "In a see-through layer you see both colors at once.",
+  "read.i4": "What changed? Tap one. Then tap the check mark.",
+  "read.i4.why": "The tube is the same. A thin layer has less to block the light.",
+  "read.i5": "What do you answer? Tap one. Then tap the check mark.",
+  "read.i5.why": "Titanium white covers well. Zinc white lets more show through.",
+  "read.i6": "What happens? Tap one. Then tap the check mark.",
+  "read.i6.why": "The white grains throw light back, so less of it reaches the layer below.",
+  "read.i7": "What does that sign often mean? Tap one. Then tap the check mark.",
+  "read.i7.why": "Empty for see-through, full for covering. Makers differ, so look at their list or test.",
+  "read.i8": "Who is right? Tap one. Then tap the check mark.",
+  "read.i8.why": "The sign speaks of the paint as it comes from the tube, in a normal layer.",
+  "read.i9": "What is unfair? Tap one. Then tap the check mark.",
+  "read.i9.why": "Change one thing only: the paint, not the thickness.",
+  "read.i10": "How can that be? Tap one. Then tap the check mark.",
+  "read.i10.why": "A color name says little. Pigment and amount decide.",
+  "read.i11": "Is it still good for the test? Tap one. Then tap the check mark.",
+  "read.i11.why": "The larger the difference between stripe and paper, the more you see.",
+  "read.i12": "What do you use? Tap one. Then tap the check mark.",
+  "read.i12.why": "The pattern lies below and has to show.",
+  "read.i13": "Why? Tap one. Then tap the check mark.",
+  "read.i13.why": "A covering paint in a very thin layer hides only partly.",
+  "read.i14": "What does this show? Tap one. Then tap the check mark.",
+  "read.i14.why": "Both kinds are found among light and dark colors.",
+  "read.i15": "What else can you do? Tap one. Then tap the check mark.",
+  "read.i15.why": "If the paint cannot cover, plan the light places from the start.",
+  "read.i16": "Is this a see-through layer? Tap one. Then tap the check mark.",
+  "read.i16.why": "Two layers need a dry one below. Here the pigments lie side by side in one layer.",
+  "read.i17": "Why? Tap one. Then tap the check mark.",
+  "read.i17.why": "In thin see-through color the ground helps to make the color.",
+  "read.i18": "Which note on the can helps most? Tap one. Then tap the check mark.",
+  "read.i18.why": "Hiding is another word for covering.",
+  "read.i19": "Must the paint be see-through? Tap one. Then tap the check mark.",
+  "read.i19.why": "A picture of a clear thing can be made with any paint, tone by tone.",
+  "read.i20": "What could you try? Tap one. Then tap the check mark.",
+  "read.i20.why": "Thin layers let more light through. How well it works depends on the paint, so test.",
+  "read.i21": "What is missing? Tap one. Then tap the check mark.",
+  "read.i21.why": "On white you cannot see whether anything is hidden.",
+  "read.i22": "Which one is like covering paint? Tap one. Then tap the check mark.",
+  "read.i22.why": "Tiny drops in the milk throw light back, like pigment grains.",
+  "read.i23": "How do you find out? Tap one. Then tap the check mark.",
+  "read.i23.why": "The test takes a minute and works for every paint.",
+  "read.i24": "Which order fits? Tap one. Then tap the check mark.",
+  "read.i24.why": "See-through layers need a light ground. The boat has to hide the dark water.",
+  "read.i25": "Which paint covers better? Tap one. Then tap the check mark.",
+  "read.i25.why": "Its two parts differ by 1, those of the other by 5. The smaller the difference, the better it covers.",
+  "read.i26": "Which paint covers better? Tap one. Then tap the check mark.",
+  "read.i26.why": "Its two parts differ by 0, those of the other by 5. The smaller the difference, the better it covers.",
+  "read.i27": "What is the order, from most covering to most see-through? Tap one. Then tap the check mark.",
+  "read.i27.why": "The differences are 0, 2 and 6.",
+  "read.i28": "What did the water do? Tap one. Then tap the check mark.",
+  "read.i28.why": "The difference grew from 1 to 5, so the black shows through.",
+  "read.i29": "Which one covers better in this test? Tap one. Then tap the check mark.",
+  "read.i29.why": "Differences: 5 and 1. This holds for these two tubes, not for all yellows and blues.",
+  "read.i30": "Which one covers better in this test? Tap one. Then tap the check mark.",
+  "read.i30.why": "Differences: 1 and 3. Light or dark does not decide it."
+ }
+}

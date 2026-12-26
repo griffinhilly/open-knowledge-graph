@@ -1,0 +1,913 @@
+{
+ "topic": "home-maintenance-routine-and-scheduling",
+ "learner": "self",
+ "understand": {
+  "line": "a line in a home routine works when it says when, who, and what to look for",
+  "rhythm": "things that wear fast are looked at monthly, weather jobs before the season, slow parts once a year",
+  "hook": "a job tied to something that happens anyway is forgotten less often than one that is only meant well",
+  "log": "a note of what was done and seen makes the next look faster and shows change",
+  "now": "gas, smoke, sparks, water near power and a hanging ceiling are never list items: they are for now",
+  "who": "you look, press a test button if allowed and within reach from the floor, write and remind; ladders, filters with the system off, heating, water heaters and roofs belong to grown-ups or professionals"
+ },
+ "can": {
+  "line": {
+   "claim": "recognize",
+   "does": "finds what is missing in a line of a routine"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "judges a routine by its log"
+  },
+  "meet": {
+   "claim": "produce",
+   "does": "works out when two rhythms fall on one day"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "writes a routine for another home and tests it"
+  }
+ },
+ "errors": {
+  "reads-past-the-case": {
+   "looks": "overlooks a word or a number in the case",
+   "suggests": "may have read fast",
+   "next": "read the case again and put a finger on each number, time and place"
+  },
+  "too-careful": {
+   "looks": "stops or hands over something that is safe and simple",
+   "suggests": "may think that every sign in a house is an emergency",
+   "next": "write down what was seen and what would really go wrong"
+  },
+  "sure-too-soon": {
+   "looks": "calls something proved that is only possible",
+   "suggests": "may take one sign for the whole story",
+   "next": "name one other cause that would leave the same sign"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer that does not fit the case",
+   "suggests": "may not have met this fact yet",
+   "next": "read the reason, then find the word in the case that points to it"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or a bigger size",
+   "suggests": "may think that more always helps",
+   "next": "ask: where does the extra go?"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "old-rule": {
+   "looks": "uses a rule that many people repeat",
+   "suggests": "may have heard it often and never tested it",
+   "next": "ask: what would have to be true for this rule to work here?"
+  },
+  "mixes-the-jobs": {
+   "looks": "gives one part or step the job of another",
+   "suggests": "may know the names but not yet what each one does",
+   "next": "say in one sentence what this thing does; then compare with the group names"
+  },
+  "waits-too-long": {
+   "looks": "puts off something that gets worse by itself",
+   "suggests": "may look at today and not at next month",
+   "next": "ask: what does water, weight or weather do to this in a year?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that belongs to a grown-up or a licensed professional",
+   "suggests": "may want to help or to save money, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained for it?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-missing",
+   "can": "line",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "line",
+    "groups": {
+     "w": "when it is done",
+     "d": "who does it",
+     "s": "what to look for or do",
+     "n": "nothing is missing"
+    },
+    "items": [
+     {
+      "t": "Leo looks under the kitchen sink for drips.",
+      "g": "w",
+      "e": {
+       "d": "reads-past-the-case",
+       "s": "reads-past-the-case",
+       "n": "reads-past-the-case"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Mom presses the test button of the smoke alarm in the hall.",
+      "g": "w",
+      "e": {
+       "d": "reads-past-the-case",
+       "s": "reads-past-the-case",
+       "n": "reads-past-the-case"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Grandpa sweeps the grit off the front mat into the bin.",
+      "g": "w",
+      "e": {
+       "d": "reads-past-the-case",
+       "s": "reads-past-the-case",
+       "n": "reads-past-the-case"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Ana takes a photo of the crack, with a ruler beside it.",
+      "g": "w",
+      "e": {
+       "d": "reads-past-the-case",
+       "s": "reads-past-the-case",
+       "n": "reads-past-the-case"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The furnace company checks burner and exhaust pipe.",
+      "g": "w",
+      "e": {
+       "d": "reads-past-the-case",
+       "s": "reads-past-the-case",
+       "n": "reads-past-the-case"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Dad drains the outdoor faucet and shuts its valve.",
+      "g": "w",
+      "e": {
+       "d": "reads-past-the-case",
+       "s": "reads-past-the-case",
+       "n": "reads-past-the-case"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Omar checks the window screens on the ground floor for holes.",
+      "g": "w",
+      "e": {
+       "d": "reads-past-the-case",
+       "s": "reads-past-the-case",
+       "n": "reads-past-the-case"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A plumber looks at the pipes of the water heater for rust.",
+      "g": "w",
+      "e": {
+       "d": "reads-past-the-case",
+       "s": "reads-past-the-case",
+       "n": "reads-past-the-case"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "First Saturday of the month: read the humidity meter in the basement.",
+      "g": "d",
+      "e": {
+       "w": "reads-past-the-case",
+       "s": "reads-past-the-case",
+       "n": "reads-past-the-case"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Before the first frost: take the hose off the outdoor faucet.",
+      "g": "d",
+      "e": {
+       "w": "reads-past-the-case",
+       "s": "reads-past-the-case",
+       "n": "reads-past-the-case"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "October 15: have the chimney looked at for soot and cracks.",
+      "g": "d",
+      "e": {
+       "w": "reads-past-the-case",
+       "s": "reads-past-the-case",
+       "n": "reads-past-the-case"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Every Sunday evening: look for water around the washing machine.",
+      "g": "d",
+      "e": {
+       "w": "reads-past-the-case",
+       "s": "reads-past-the-case",
+       "n": "reads-past-the-case"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "April: walk around the house and note loose or missing pieces.",
+      "g": "d",
+      "e": {
+       "w": "reads-past-the-case",
+       "s": "reads-past-the-case",
+       "n": "reads-past-the-case"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "On the 1st: press the button of each carbon monoxide alarm.",
+      "g": "d",
+      "e": {
+       "w": "reads-past-the-case",
+       "s": "reads-past-the-case",
+       "n": "reads-past-the-case"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "When the clocks change: look at the date on each smoke alarm.",
+      "g": "d",
+      "e": {
+       "w": "reads-past-the-case",
+       "s": "reads-past-the-case",
+       "n": "reads-past-the-case"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Last school day in June: check the fence for loose boards.",
+      "g": "d",
+      "e": {
+       "w": "reads-past-the-case",
+       "s": "reads-past-the-case",
+       "n": "reads-past-the-case"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "First Monday of the month, Nina: basement.",
+      "g": "s",
+      "e": {
+       "w": "reads-past-the-case",
+       "d": "reads-past-the-case",
+       "n": "reads-past-the-case"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "November, Dad: the heating thing.",
+      "g": "s",
+      "e": {
+       "w": "reads-past-the-case",
+       "d": "reads-past-the-case",
+       "n": "reads-past-the-case"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Each Friday, Sam: go to the laundry room.",
+      "g": "s",
+      "e": {
+       "w": "reads-past-the-case",
+       "d": "reads-past-the-case",
+       "n": "reads-past-the-case"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "May 1, Aunt Rosa and Ben: windows, as always.",
+      "g": "s",
+      "e": {
+       "w": "reads-past-the-case",
+       "d": "reads-past-the-case",
+       "n": "reads-past-the-case"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Every second Sunday, Kim: have a look at everything.",
+      "g": "s",
+      "e": {
+       "w": "reads-past-the-case",
+       "d": "reads-past-the-case",
+       "n": "reads-past-the-case"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Before winter, Mom: outside.",
+      "g": "s",
+      "e": {
+       "w": "reads-past-the-case",
+       "d": "reads-past-the-case",
+       "n": "reads-past-the-case"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "On the 15th, Tariq: bathroom, ten minutes.",
+      "g": "s",
+      "e": {
+       "w": "reads-past-the-case",
+       "d": "reads-past-the-case",
+       "n": "reads-past-the-case"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Spring, the gutter firm: come by as usual.",
+      "g": "s",
+      "e": {
+       "w": "reads-past-the-case",
+       "d": "reads-past-the-case",
+       "n": "reads-past-the-case"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "On the 1st, Dad: press the test button of both alarms.",
+      "g": "n",
+      "e": {
+       "w": "too-careful",
+       "d": "too-careful",
+       "s": "too-careful"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Each Sunday, Jo: look under the sink with a light for drops.",
+      "g": "n",
+      "e": {
+       "w": "too-careful",
+       "d": "too-careful",
+       "s": "too-careful"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "March and September, Dad: look at the roof from the lawn for gaps.",
+      "g": "n",
+      "e": {
+       "w": "too-careful",
+       "d": "too-careful",
+       "s": "too-careful"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Before the first frost, Mom: shut and drain the outdoor faucet.",
+      "g": "n",
+      "e": {
+       "w": "too-careful",
+       "d": "too-careful",
+       "s": "too-careful"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "October, the heating firm, called by Mom: yearly furnace check.",
+      "g": "n",
+      "e": {
+       "w": "too-careful",
+       "d": "too-careful",
+       "s": "too-careful"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "First Saturday, Mom: read the water meter and write it down.",
+      "g": "n",
+      "e": {
+       "w": "too-careful",
+       "d": "too-careful",
+       "s": "too-careful"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "When school starts, Dad: open and shut each bedroom window that is a way out.",
+      "g": "n",
+      "e": {
+       "w": "too-careful",
+       "d": "too-careful",
+       "s": "too-careful"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Every third month, Dad: new furnace filter, system off.",
+      "g": "n",
+      "e": {
+       "w": "too-careful",
+       "d": "too-careful",
+       "s": "too-careful"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-the-routine",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "rou",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Log for “alarms, monthly, Dad”: Jan 1, Feb 1, Mar 2, then nothing until July.",
+      "a": "When the habit broke",
+      "no": {
+       "That the alarms work perfectly well without tests": "sure-too-soon",
+       "That Dad is lazy": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The alarm test is tied to the day on which the rent is paid.",
+      "a": "The rent is never forgotten",
+      "no": {
+       "The alarm is paid for together with the rent": "goes-by-price",
+       "The landlord then tests the alarm": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A list has 43 lines for one Saturday.",
+      "a": "After ten lines nobody goes on",
+      "no": {
+       "All 43 get done, since they are written down": "more-is-better",
+       "It goes faster than a short list": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The filter is changed every 3 months, the drain is cleaned every 4 months. Both were done in January.",
+      "a": "In 12 months",
+      "no": {
+       "In 7 months, because 3 and 4 are 7": "wrong-number",
+       "In 1 month": "wrong-number"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“We checked the furnace in 2019, that will do.”",
+      "a": "Once a year, by a professional",
+      "no": {
+       "Once, when it is bought": "old-rule",
+       "Every ten years, together with the smoke alarms": "mixes-the-jobs"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Smoke alarms: the label says made in 2015. It is 2026.",
+      "a": "A new alarm",
+      "no": {
+       "A new battery, for that is what keeps an alarm young": "old-rule",
+       "A louder test each month": "more-is-better"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A smell of rotten eggs on Tuesday. “Gas check” stands on the list for Saturday.",
+      "a": "Everybody goes out now; call from well outside",
+      "no": {
+       "Move the gas check forward to Wednesday": "waits-too-long",
+       "Open the windows and go on with the day": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "On the round you see water dripping beside the breaker panel.",
+      "a": "It ends: leave the room, fetch a grown-up",
+      "no": {
+       "It goes on, and the drip goes into the notes": "waits-too-long",
+       "It pauses while you put a bucket below": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The routine of a beach house was copied for a home in the mountains.",
+      "a": "Something about frost",
+      "no": {
+       "A line about sand in the doors": "does-not-know-it-yet",
+       "A line about salt air": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A renter says: “Routines are for owners.”",
+      "a": "Test the alarm, look under the sink, write to the landlord",
+      "no": {
+       "Have the roof covered anew": "does-too-much",
+       "None, since the owner sees everything": "old-rule"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Each month 10 minutes, once a year 2 hours.",
+      "a": "4 hours",
+      "no": {
+       "2 hours and 10 minutes": "reads-past-the-case",
+       "12 hours": "wrong-number"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A family of five gives all twelve lines to one person.",
+      "a": "The whole routine stops",
+      "no": {
+       "Nothing, for all twelve lines can wait": "does-not-know-it-yet",
+       "The others grow new habits at once": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Log: “Sink dry. Sink dry. Sink dry. Drop on the valve, March 3.”",
+      "a": "No, they show since when it drips",
+      "no": {
+       "Yes, for nothing was found on those days": "goes-by-the-look",
+       "Yes, once a year is enough": "old-rule"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The same two rooms are always skipped, since they are “never a problem”.",
+      "a": "Trouble there is found late",
+      "no": {
+       "The round takes longer": "does-not-know-it-yet",
+       "The other rooms wear out faster than they would otherwise": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“Dad: gutters, today, alone, with the wobbly ladder.”",
+      "a": "All but “gutters” have to be thought over again",
+      "no": {
+       "Only “today”, because Sunday would be nicer": "reads-past-the-case",
+       "Only “wobbly”, since a sound ladder settles it": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A routine says: “Clean the lint screen of the dryer each season.”",
+      "a": "Lint has to go after every load",
+      "no": {
+       "Once in ten years is enough for a small screen": "waits-too-long",
+       "Lint belongs in the pipe": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The rain comes in October. The gutter date stands in December.",
+      "a": "The leaves and the rain",
+      "no": {
+       "The day of the last cleaning": "does-not-know-it-yet",
+       "The price in the ad": "goes-by-price"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“Every check mark means that the thing is fine.”",
+      "a": "That somebody has looked",
+      "no": {
+       "That it is fine and will stay so for one more year": "sure-too-soon",
+       "That a professional was there": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Two families, the same list. One hangs it in the garage, one on the fridge.",
+      "a": "The one on the fridge",
+      "no": {
+       "The one in the garage, where the tools are kept": "goes-by-the-look",
+       "Both the same": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A filter costs 9 dollars and is changed 4 times a year.",
+      "a": "36 dollars",
+      "no": {
+       "13 dollars": "wrong-number",
+       "9 dollars": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“We follow the internet list exactly.” It says: clean the pool filter. There is no pool.",
+      "a": "Fitted the list to the home",
+      "no": {
+       "Asked how often a pool filter has to be cleaned": "does-not-know-it-yet",
+       "Put a date on it": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A furnace check finds nothing for three years. “So we were cheated.”",
+      "a": "A check can only show if something is wrong that day",
+      "no": {
+       "Yes, a good check has to find something": "old-rule",
+       "Yes, three times is proof": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A line says: “Water heater: a grown-up looks at the date plate and for rust.”",
+      "a": "Water and parts there can burn",
+      "no": {
+       "The date plate is in code that only a firm can read": "does-not-know-it-yet",
+       "The job is too long for a round": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Your round takes 12 minutes instead of 10, each time.",
+      "a": "Drop or move one line",
+      "no": {
+       "Start the whole routine again from zero": "more-is-better",
+       "Run from room to room": "does-too-much"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "March: “Door sticks a bit.” June: “Door sticks a bit.” September: “Door sticks a lot, crack above it.”",
+      "a": "Now, for two signs grow together",
+      "no": {
+       "Next March, to have a full year of notes": "waits-too-long",
+       "In June, which has passed": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A calendar app rings on the 1st at 7 a.m., when all run for the bus.",
+      "a": "The hour",
+      "no": {
+       "The ring tone, to a much louder one": "more-is-better",
+       "The app, since paper never fails": "old-rule"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“Prevent everything!” is written on the first page.",
+      "a": "Make trouble rarer and find it sooner",
+      "no": {
+       "Stop every fault for good": "more-is-better",
+       "Nothing, since things break anyway": "old-rule"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The list was made in 2018. Since then a dog, a baby and a gas stove have come.",
+      "a": "A new walk through the home",
+      "no": {
+       "More dates and check boxes for the old lines": "does-not-know-it-yet",
+       "A copy for each room": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A visitor asks: “Where is the main water valve?” Nobody knows.",
+      "a": "All grown-ups know where it is and how it shuts",
+      "no": {
+       "You try out the valve by yourself tonight": "does-too-much",
+       "A plumber comes each month to look at it": "more-is-better"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You are away for two weeks in July.",
+      "a": "Who, when, what to look for, and whom to call",
+      "no": {
+       "“You know what to do, have fun!”": "goes-by-the-look",
+       "Your full holiday plan": "does-not-know-it-yet"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "when-do-they-meet",
+   "can": "meet",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "gcfLcm",
+   "items": 8,
+   "params": {
+    "forms": [
+     "lcm"
+    ],
+    "max": 12
+   },
+   "note": "read as: one job every so many months, another every so many; after how many months do they fall together?"
+  },
+  {
+   "id": "ten-minute-round",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "home": "a rented apartment on the third floor",
+      "who": "a mother, a son of 13, a grandmother",
+      "key": "alarms, under two sinks, around the washing machine, window that is the second way out, smell in closets, notes for the landlord. No roof, no gutter"
+     },
+     {
+      "home": "a small house with a gas furnace and an outdoor faucet",
+      "who": "two fathers, twins of 11",
+      "key": "smoke and carbon monoxide alarms, sinks, washing machine, basement for damp and smell, a look at roof and gutters from the lawn. Yearly: furnace check by a firm, faucet before frost"
+     },
+     {
+      "home": "a mobile home with propane tanks in a windy place",
+      "who": "a couple, a baby",
+      "key": "alarms, sinks, floor near doors for soft places, from outside: loose panels, screens. Propane parts only by the gas firm"
+     },
+     {
+      "home": "an old farmhouse with a well",
+      "who": "five people, two dogs",
+      "key": "alarms, sinks, basement, doors, dog door for drafts, peeling paint noted from a distance. Yearly: well water test, chimney and furnace by firms"
+     }
+    ]
+   },
+   "materials": "paper and a pencil, a clock",
+   "setup": "the home: {home} | who lives there: {who}",
+   "ask": "choose six lines for a monthly round of ten minutes | each line says: when, who, what to look for | order them so that nobody walks the same way twice | tie the round to something that happens anyway | write on top what is never a list item: gas, smoke, sparks, water near power, a hanging ceiling | compare: {key} | test it: read one line to a partner, or to yourself tomorrow; is it clear without a question?",
+   "watch": [
+    {
+     "see": "If a line has no name",
+     "means": "Then it belongs to nobody.",
+     "next": "Write a name and a second one."
+    },
+    {
+     "see": "If a line says “check the kitchen”",
+     "means": "The next person will not know what counts.",
+     "next": "Name one sign: drop, smell, crack, light."
+    },
+    {
+     "see": "If your own name stands beside a ladder, a furnace or a panel",
+     "means": "That is work for a grown-up or a firm.",
+     "next": "Take the reminder and the note."
+    },
+    {
+     "see": "If the round takes longer than ten minutes on paper",
+     "means": "It will not last.",
+     "next": "Move two lines to the yearly list."
+    }
+   ],
+   "safety": "you look and write | you press a test button only if a grown-up agrees; it must be within reach from the floor: no chair, no ladder | Gas, a smell of rotten eggs or a hiss: Everyone goes out at once. Touch no switch, light no flame, use no phone inside. Call 911 or the gas company from well away outside. Go back only when they say so. | Water at an outlet, a cord or the breaker panel: Nobody steps in. Shout, leave the room and fetch a grown-up. The power company cuts the power. | If a ceiling sags, bulges or drips: do not touch it, keep everybody out from under it, stay away from lights and switches near the water, and call a grown-up, who calls a professional."
+  }
+ ],
+ "lines": {
+  "line": "A good line says when, who, and what to look for or do. What is missing here?",
+  "line.w": "without a time it is only a wish",
+  "line.d": "everybody thinks that somebody else will",
+  "line.s": "the person stands there and does not know what counts",
+  "line.n": "time, person and task are all there",
+  "line.w1": "once? each month? the line does not say",
+  "line.w2": "alarms are tested monthly; the line names no day",
+  "line.w3": "no day, no rhythm",
+  "line.w4": "a second photo needs a date to compare with",
+  "line.w5": "before the cold? in spring? it is left open",
+  "line.w6": "before the first frost, but the line forgets that",
+  "line.w7": "the time of year is missing",
+  "line.w8": "nobody knows if it was last year or five years ago",
+  "line.w9": "the day is clear, and the person is not",
+  "line.w10": "good time, good task, no name",
+  "line.w11": "somebody must make the call",
+  "line.w12": "a clear rhythm without a person",
+  "line.w13": "who walks?",
+  "line.w14": "the day alone does not press it",
+  "line.w15": "a good reminder, and nobody is reminded",
+  "line.w16": "a fine date with no name beside it",
+  "line.w17": "look for what? damp, smell, light?",
+  "line.w18": "a check, a filter, a call?",
+  "line.w19": "and then?",
+  "line.w20": "clean, test or repair?",
+  "line.w21": "everything is too much to look for",
+  "line.w22": "the task has no verb and no thing",
+  "line.w23": "time and person are there, the task is not",
+  "line.w24": "cleaning, repair or a price?",
+  "line.w25": "day, person and task",
+  "line.w26": "rhythm, person and sign",
+  "line.w27": "two dates, a person, a place and a sign",
+  "line.w28": "the weather sets the date",
+  "line.w29": "who calls and who works, both are named",
+  "line.w30": "a number goes into the log",
+  "line.w31": "the ways out are tested",
+  "line.w32": "rhythm, person, task and a safe state",
+  "rou.i1": "What does the log show best?",
+  "rou.i1.why": "a gap has a date; now somebody can ask what changed in March",
+  "rou.i2": "Why does that help?",
+  "rou.i2.why": "a new habit rides along with an old one",
+  "rou.i3": "What will probably happen?",
+  "rou.i3.why": "a small round that is really done beats a long one that is not",
+  "rou.i4": "When do both fall into one month again?",
+  "rou.i4.why": "12 is the first number that both 3 and 4 divide",
+  "rou.i5": "What is the usual rhythm for a furnace check?",
+  "rou.i5.why": "burner and exhaust can fail within a season, and exhaust gas has no smell",
+  "rou.i6": "What goes on the list?",
+  "rou.i6.why": "after 10 years the alarm itself is replaced, also when it still beeps",
+  "rou.i7": "What do you do on Tuesday?",
+  "rou.i7.why": "touch no switch, use no phone inside; call 911 or the gas company from outside",
+  "rou.i8": "What becomes of the round?",
+  "rou.i8.why": "nobody steps into water near power",
+  "rou.i9": "Which line is surely missing?",
+  "rou.i9.why": "the climate writes part of the list",
+  "rou.i10": "Which line fits a renter too?",
+  "rou.i10.why": "who lives there sees things first",
+  "rou.i11": "How much time is that in a year?",
+  "rou.i11.why": "12 × 10 minutes are 2 hours, plus 2",
+  "rou.i12": "What may happen when that person is ill?",
+  "rou.i12.why": "share the lines, and let each line have a second name",
+  "rou.i13": "Were the first three looks a waste?",
+  "rou.i13.why": "the leak is younger than the last dry look",
+  "rou.i14": "What is the risk?",
+  "rou.i14.why": "a round finds things where nobody expects them",
+  "rou.i15": "Which word has to go first?",
+  "rou.i15.why": "low gutters: a grown-up with a sound ladder and a second grown-up; high ones: a trained firm",
+  "rou.i16": "What is wrong with the rhythm?",
+  "rou.i16.why": "lint burns easily, and it collects with each load",
+  "rou.i17": "What should set the date?",
+  "rou.i17.why": "a weather job belongs before the weather",
+  "rou.i18": "What does a check mark really say?",
+  "rou.i18.why": "write what was seen, not only a mark",
+  "rou.i19": "Which list is probably used more?",
+  "rou.i19.why": "people do what they walk past",
+  "rou.i20": "What does the filter line cost a year?",
+  "rou.i20.why": "4 × 9 (invented price)",
+  "rou.i21": "What has nobody done?",
+  "rou.i21.why": "walk through once and strike what is not there",
+  "rou.i22": "Which answer is fair?",
+  "rou.i22.why": "nothing found is a result too",
+  "rou.i23": "Why is the grown-up in this line?",
+  "rou.i23.why": "hot water, gas or strong current are close together there",
+  "rou.i24": "What is the smallest good change?",
+  "rou.i24.why": "a round that fits its time is kept",
+  "rou.i25": "When is it time to call?",
+  "rou.i25.why": "a door and a crack that grow at the same time point to one movement",
+  "rou.i26": "What would you change?",
+  "rou.i26.why": "a reminder has to come when there is time to act",
+  "rou.i27": "What can a routine really do?",
+  "rou.i27.why": "some things break in spite of good care",
+  "rou.i28": "What does the list need?",
+  "rou.i28.why": "new people and machines bring new lines, for example a carbon monoxide alarm",
+  "rou.i29": "Which line is born here?",
+  "rou.i29.why": "in a flood each minute counts; a grown-up tries it once a year",
+  "rou.i30": "What belongs on a list for the helper?",
+  "rou.i30.why": "a helper cannot guess; the phone number of a grown-up or landlord stands on top"
+ },
+ "jobs": "counterexample: read-the-routine (a check mark, prevent everything); find the error: what-is-missing; new place: ten-minute-round",
+ "left_out": {
+  "season, months or sign as the start; money": "in home-maintenance-planning-budgeting-and-scheduling and maintenance-budget-and-planning"
+ },
+ "sources": [
+  "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/ (from SAFETY-FACTS.md: monthly test, new after 10 years)",
+  "practice/SAFETY-FACTS.md: gas, carbon monoxide, flooded room, ladders",
+  "from memory, please check: lint screen after every load, yearly furnace check, yearly well water test",
+  "names, logs and prices are invented"
+ ]
+}

@@ -31,60 +31,79 @@ status: validated
 # Icon and Symbol Design
 
 ## Core Idea
-Icons and symbols condense complex concepts, actions, or objects into minimal visual forms that communicate at a glance. Effective icon design requires balancing recognizability (the icon reads as its referent), distinctiveness (it is not confused with adjacent icons in a set), and consistency (visual style, stroke weight, and level of detail are uniform across a set). Icons operate on three conventions: resemblance (the icon looks like the thing — a magnifying glass for search), reference (the icon suggests the concept — a lightning bolt for power), and arbitrary (the icon has learned meaning through repetition — the floppy disk for save). Iconographic metaphors have cultural and historical dependencies that must be evaluated for the target audience.
+An icon is a small drawing on a screen or a sign that stands for a thing or an action. You should know it at a glance, even when it is small. Some icons show the thing, some only hint at it, and some rest on habit and must be learned. Icons in a set share the same rules, but no two should be mixed up. Put a word beside each, and give it a name for people who listen to the page.
 
 ## How It's Best Learned
-Design a 10-icon set for a single application domain (e.g., a cooking app) at 24×24px on a grid, using consistent stroke weights and corner radii. Test recognizability by showing icons without labels to people outside your field and recording their interpretations.
+1. Choose one thing and draw it large.
+2. Take away lines until only the needed ones are left.
+3. Draw it as small as a fingernail.
+4. Draw a neighbor for it by the same rules: thickness, corners, open or filled.
+5. Check that the two cannot be mixed up.
+6. Show them without words and ask: what do you think this does?
+7. Add the words.
+
+You can ask a partner, or look again tomorrow. If you are stuck, squint at the thing and draw only what you still see.
 
 ## Common Misconceptions
-- Detailed icons communicate better than simple ones — at small sizes, detail becomes noise; the most legible icons are those that reduce a concept to its fewest essential strokes.
-- Universal icons are truly universal — most 'universal' icons (hamburger menu, save icon) are culturally specific conventions unfamiliar to users outside certain technological contexts.
+- “More detail makes it clearer.” At a small size fine lines run together.
+- “Everybody knows this icon.” Few are known nearly everywhere; ask people.
+- “If nobody gets it, make it larger.” Size does not help a sign that gives no clue.
+- “A picture needs no word.” A visible word helps newcomers, and a hidden name helps people who listen.
+- “Each icon should be special.” In a set, a difference looks like a message.
 
 ## Questions
 
 ```yaml
-- question: "A designer is building a productivity app for users in rural communities in a developing country who have no prior computer experience. They choose a floppy disk icon for the 'save' function. What is the core problem with this choice?"
+- question: "Ten people see an icon without its word. Three guess right. What is the best first step?"
   type: multiple-choice
   options:
-    - "The floppy disk icon is too detailed and will not render clearly at small sizes"
-    - "The icon is an arbitrary symbol that requires learned association — users who have never encountered floppy disks have no basis for recognizing its meaning"
-    - "Resemblance icons are always preferred over arbitrary ones in new interfaces"
-    - "The icon will be confused with the 'copy' function in most operating systems"
-  answer: 1
-  explanation: "The floppy disk icon for 'save' is an arbitrary convention — it works through learned repetition, not visual resemblance. Most current computer users have never seen a physical floppy disk. For audiences outside the cultural context where this convention was established, the icon is meaningless without prior exposure. This illustrates why 'universal' icons are rarely truly universal: most assumed-obvious symbols are actually learned conventions that depend on a specific technological and cultural history."
-
-- question: "Why do detailed, highly realistic icons typically perform worse than simplified ones at small screen sizes?"
-  type: multiple-choice
-  options:
-    - "Users expect icons to be abstract, so detail makes them look like photos rather than interface elements"
-    - "Detailed icons require more processing power, which slows down icon rendering on mobile devices"
-    - "At small sizes, fine detail becomes visual noise that obscures the essential shape — the minimal geometry needed for recognition"
-    - "Detailed icons are harder to trademark and protect legally"
+    - "draw more details"
+    - "make it twice as large"
+    - "put the word beside it"
+    - "ask ten other people the same"
   answer: 2
-  explanation: "At 16–24 pixels across, only the most essential geometric structure of an icon survives. Fine lines, shadows, and realistic textures collapse into indistinct blobs. The most legible icons reduce a concept to its fewest essential strokes — the shape that triggers recognition at a glance. This is why professional icon design at small sizes is often an exercise in radical simplification: every element that isn't load-bearing for recognition should be removed."
+  explanation: "The drawing gives too little of a clue. More lines or more size do not change that."
 
-- question: "The floppy disk works as a 'save' icon because it visually resembles a storage device that modern users recognize from everyday life."
-  type: true-false
-  answer: false
-  explanation: "The floppy disk icon is an arbitrary symbol — it has no visual relationship to the concept of 'saving' data, and the physical object it depicts has been obsolete for decades. It works through learned convention: repetition across software interfaces has made it meaningful to users who have encountered it before. Users without that exposure find it meaningless. This is a key reason to evaluate whether your target audience shares the assumed conventions before relying on any 'established' icon."
+- question: "A drawing is 48 pixels wide and has gaps of 2 pixels. At 16 pixels wide, what happens to the gaps?"
+  type: multiple-choice
+  options:
+    - "They are less than 1 pixel wide and vanish."
+    - "They stay 2 pixels wide."
+    - "They grow to 6 pixels."
+    - "They turn into lines that are 16 pixels long."
+  answer: 0
+  explanation: "16 is a third of 48, so each part shrinks to a third: 2 becomes about 0.67."
 
-- question: "Within an icon set, using some filled icons and some outlined icons for items of similar importance creates unintended visual hierarchy."
+- question: "Many people know the disk sign for “save” by habit, not because they have used such a disk."
   type: true-false
   answer: true
-  explanation: "Filled and outlined icons have different visual weights — filled icons appear heavier and more prominent. In a toolbar or navigation set where all items should feel equally important, mixing styles creates accidental emphasis. Set consistency requires that all icons share the same visual treatment (filled or outlined, not mixed), the same stroke weight, corner radius, and level of detail. Any departure from consistency signals a difference in importance, whether or not one was intended."
+  explanation: "It once showed the thing on which files were kept. Today habit carries it."
 
-- question: "A designer claims their icon set is 'universal' because it uses simple, geometric shapes. Why might this claim be problematic, and what would be a better way to evaluate whether the icons actually communicate what they're intended to?"
+- question: "In a row of open icons, a single filled one seems to matter more."
+  type: true-false
+  answer: true
+  explanation: "It is the darkest spot. Use that only if you mean it, for example for “you are here”."
+
+- question: "You drew an icon for “quiet room”. How do you find out whether it works? Name three steps."
   type: short-answer
-  answer: "Simplicity does not guarantee universality — an icon can be visually minimal and still carry culturally specific assumptions. The three-line hamburger menu, the envelope for email, and the magnifying glass for search all seem obvious to users who have learned them through repetition, but feel arbitrary to users outside that context. A better evaluation method is user testing without labels: show the icons to people in the target audience who have not seen your designs, and record their interpretations. If users cannot identify what an icon represents without a label, the design has failed regardless of how simple or geometric it is."
-  explanation: "The designer's own familiarity with their icons makes them a poor judge of first-impression legibility. Testing with real users — specifically users who match the target audience — is the only reliable way to discover whether an icon communicates its intended meaning or only communicates to people who already know what it means."
+  answer: "For example: I show it, small and without its word, to people who have not seen it. I ask: what do you think this means? I write down the first answers and change what misled them."
+  explanation: "Do not explain, and do not ask “Do you like it?”"
 ```
 
 ## Explainer
 
-From your study of shape and form, you know that basic geometric elements — circles, squares, triangles, lines — carry inherent visual associations: circles feel organic and inclusive, squares feel stable and structured, triangles feel dynamic and directional. From Gestalt principles, you know that the human visual system actively organizes stimuli into coherent wholes, seeking closure, continuity, and figure-ground relationships. **Icon design** is the discipline of harnessing both of these foundations to compress a concept into the smallest possible visual form that a user can recognize, distinguish, and remember.
+Try to draw a cat with only three lines. Which three would you keep?
 
-The fundamental challenge of icon design is the tension between **simplicity and specificity**. An icon must be simple enough to read at small sizes (often 16–24 pixels across) and at a glance (users rarely study an icon for more than a fraction of a second). But it must also be specific enough that users correctly identify what it represents and do not confuse it with neighboring icons in a set. A magnifying glass works as a "search" icon because its shape is distinctive, widely recognized, and visually simple. A generic circle would be simple but not specific; a photorealistic illustration of a magnifying glass would be specific but illegible at small sizes. The sweet spot is a form reduced to its **essential geometry** — the fewest strokes needed to trigger recognition.
+An **icon** is a small drawing that stands for a thing or an action. It has to be known at a glance. It has to be told apart from the icons beside it. And it has to belong to its set.
 
-Icons communicate through three distinct mechanisms. **Resemblance icons** look like the thing they represent: a camera icon for a photo feature, a shopping cart for an e-commerce checkout. These are the easiest for new users to interpret but are limited to concrete, depictable objects. **Reference icons** suggest a concept through association: a lightning bolt for performance or speed, a shield for security, a heart for favorites. These require slightly more interpretive work but extend iconography to abstract ideas. **Arbitrary icons** have no visual relationship to their referent — they work purely through learned convention. The three-line "hamburger" menu icon, the floppy disk for save, and the share icon (which differs between iOS and Android) are all arbitrary symbols that users must encounter and learn before they become meaningful. Designers must evaluate which mechanism fits each use case and whether the target audience will share the assumed conventions.
+Icons work in three ways. One **shows** the thing: a camera for taking photos. One **hints** at it: a shield for safety. One rests on **habit**: three lines for “menu”. The habit ones must be learned.
 
-Equally important is **set consistency**. Individual icons rarely appear in isolation — they exist within icon sets, toolbars, and navigation systems where they must work together as a visual family. This means every icon in a set should share the same stroke weight, corner radius, level of detail, visual density, and optical size. An icon drawn with 2px strokes next to one with 1px strokes looks broken; a filled icon next to an outlined icon creates visual hierarchy where none was intended. Consistency extends to the conceptual level as well: if your set uses resemblance icons for most actions, introducing an arbitrary symbol for one action creates confusion. Testing icons with real users — showing them without labels and asking "what does this do?" — is the most reliable way to discover whether your designs communicate what you intend, because the designer's familiarity with their own work makes them a poor judge of first-impression legibility.
+Here is one example from start to end. A swimming pool needs an icon for “lost things”. The first idea is a box with six things in it. At the size of a fingernail it is a gray spot. The second idea is one glove with a question mark. But beside “gloves for sale” the two could be mixed up. So you try an umbrella with a question mark. You show it, without words, to ten people. Seven say “lost and found”, and two say “rain”. You add the words “Lost things”.
+
+Size matters. Shrink a drawing from 48 pixels to 16, and every part becomes a third as large. A gap of 2 pixels becomes about 0.67, and it can vanish. So keep the parts by which the thing is known.
+
+A set shares its rules. The icons have the same line thickness and the same corners. They share one style, open or filled. They fill the same share of the square. A difference looks like a message.
+
+A visible word beside an icon helps newcomers. A name in the program lets a screen reader say what the icon does. Use shape, not color alone. In languages written from right to left, some arrows turn the other way.
+
+The maker is a poor judge. Ask people who have not seen your drawing what they think it does.

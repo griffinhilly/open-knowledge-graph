@@ -1,0 +1,261 @@
+{
+ "title": "Net worth",
+ "intro": "You are learning to list what is owned and what is owed on one evening. Lists from several days show which way things go.",
+ "errors": {
+  "ownedowedornei-as-o": {
+   "means": "You may have counted something that comes in or goes out.",
+   "next": "Is it there tonight, and does it belong to the person?"
+  },
+  "ownedowedornei-as-d": {
+   "means": "You may have taken a cost for a debt.",
+   "next": "Must it be paid for something already received?"
+  },
+  "ownedowedornei-as-n": {
+   "means": "You may have missed that it is owned or owed already.",
+   "next": "Is it there, or has it been received and not paid?"
+  },
+  "forgets-a-debt": {
+   "means": "You may have left one debt out.",
+   "next": "Tick each line as you use it."
+  },
+  "forgets-the-debts": {
+   "means": "You may have given all that is owned.",
+   "next": "Now take off what is owed."
+  },
+  "gives-the-loan": {
+   "means": "You may have given what is owed on it.",
+   "next": "Take the loan away from the value."
+  },
+  "adds-value-and-loan": {
+   "means": "You may have added the value and the loan.",
+   "next": "A loan makes the share smaller."
+  },
+  "one-change-only": {
+   "means": "You may have counted one of the two changes only.",
+   "next": "Both lines of the list have moved."
+  },
+  "adds-the-debt": {
+   "means": "You may have added what is owed to what is owned.",
+   "next": "What is owed comes off."
+  },
+  "forgets-a-thing": {
+   "means": "You may have left out one thing that is owned.",
+   "next": "Add up everything that is owned first."
+  },
+  "loan-ignored": {
+   "means": "You may have counted the full value and forgotten the loan.",
+   "next": "Who still has to get money for it?"
+  },
+  "turns-it-around": {
+   "means": "You may have left out the minus sign.",
+   "next": "Is more owned or more owed?"
+  },
+  "swap-is-loss": {
+   "means": "You may see a loss or gain where one thing took the place of another.",
+   "next": "Look at the other lines too."
+  },
+  "price-paid": {
+   "means": "You may have taken the old price.",
+   "next": "What would somebody pay today?"
+  },
+  "income-counts": {
+   "means": "You may have counted pay as something owned.",
+   "next": "What is there on that evening?"
+  },
+  "one-day-only": {
+   "means": "You may be drawing too much from one day.",
+   "next": "What did the days before show?"
+  },
+  "judges-the-person": {
+   "means": "You may take the number as a grade for the person.",
+   "next": "What else can be behind it?"
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again. What follows from it?"
+  }
+ },
+ "tasks": {
+  "owned-owed-or-neither": {
+   "title": "Owned, owed or neither?",
+   "about": "This checks that you can put each thing on the right side of the list."
+  },
+  "add-up-the-evening": {
+   "title": "Add up the evening",
+   "about": "This checks that you can work out a net worth and how it changes."
+  },
+  "what-moves-the-number": {
+   "title": "What moves the number?",
+   "about": "This checks that you can say what changes a net worth and what it does not tell."
+  },
+  "one-year-in-four-lists": {
+   "title": "Three lists in half a year",
+   "materials": "Paper and pencil.",
+   "setup": "An invented person on January 1:\n{p}",
+   "say": "1. Write the list: owned, owed, net worth.\n2. Now three months pass:\n{a}\n3. Write the list again with the same lines.\n4. Three more months pass:\n{b}\n5. Write it a third time.\n6. Draw the three numbers as dots over a line of time, with room below zero.\n7. Write what moved the line most.",
+   "watch": [
+    {
+     "see": "If your second list has other lines than the first:",
+     "means": "Then the two cannot be compared.",
+     "next": "Use the same lines, also those that did not change."
+    },
+    {
+     "see": "If a thing that was bought makes the number fall:",
+     "means": "Part of the money became a thing.",
+     "next": "Write down what the thing would bring today."
+    },
+    {
+     "see": "If your dots stop at zero:",
+     "means": "Net worth can go below it.",
+     "next": "Draw the line of zero in the middle of the page."
+    },
+    {
+     "see": "If you wrote that the person did well or badly:",
+     "means": "The list does not tell that.",
+     "next": "Name the event, not the person."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home.",
+   "values": {
+    "account 800, bicycle 300, owes a friend 200": "Account 800, bicycle 300, owes a friend 200.",
+    "she earns 600 more than she spends, and the bicycle loses 50": "She earns 600 more than she spends, and the bicycle loses 50.",
+    "she pays the friend back from the account": "She pays the friend back from the account.",
+    "account 1,500, car 5,000, car loan 4,000": "Account 1,500, car 5,000, car loan 4,000.",
+    "the car loses 500, and he pays 600 of the loan from his pay": "The car loses 500, and he pays 600 of the loan from his pay.",
+    "a repair costs 700 from the account": "A repair costs 700 from the account.",
+    "account 300, violin 900, student loan 6,000": "Account 300, violin 900, student loan 6,000.",
+    "400 of the loan are paid from pay": "400 of the loan are paid from pay.",
+    "an aunt gives her 500, and she keeps it": "An aunt gives her 500, and she keeps it.",
+    "account 2,000, tools 1,000, no debt": "Account 2,000, tools 1,000, no debt.",
+    "he borrows 1,500 and buys a trailer worth 1,500": "He borrows 1,500 and buys a trailer worth 1,500.",
+    "the trailer loses 200, and 300 of the loan are paid from pay": "The trailer loses 200, and 300 of the loan are paid from pay."
+   }
+  }
+ },
+ "lines": {
+  "ownedowedornei": "An invented person lists everything on one evening. Which side? Tap one. Then tap the check mark.",
+  "ownedowedornei.o": "It belongs to the person that evening and is worth money.",
+  "ownedowedornei.d": "Somebody has a right to be paid this money.",
+  "ownedowedornei.n": "That evening it is neither owned nor owed.",
+  "adduptheevenin.i1": "What is the net worth? Tap one. Then tap the check mark.",
+  "adduptheevenin.i1.why": "600 plus 1,500 is 2,100. 1,800 plus 3,200 is 5,000. Owned less owed gives -$2,900.",
+  "adduptheevenin.i2": "How much does the car add to the net worth, loan counted? Tap one. Then tap the check mark.",
+  "adduptheevenin.i2.why": "18,500 less 8,000 is 10,500.",
+  "adduptheevenin.i3": "By how much did the net worth rise? Tap one. Then tap the check mark.",
+  "adduptheevenin.i3.why": "Savings grew by 100, the debt shrank by 800. 100 plus 800 is 900.",
+  "adduptheevenin.i4": "What is owned less owed? Tap one. Then tap the check mark.",
+  "adduptheevenin.i4.why": "1,900 plus 2,900 is 4,800. 900 plus 1,600 is 2,500. Owned less owed gives $2,300.",
+  "adduptheevenin.i5": "What would be left after selling it and paying the loan? Tap one. Then tap the check mark.",
+  "adduptheevenin.i5.why": "13,000 less 1,500 is 11,500.",
+  "adduptheevenin.i6": "What is the change in net worth? Tap one. Then tap the check mark.",
+  "adduptheevenin.i6.why": "Savings grew by 600, the debt shrank by 100. 600 plus 100 is 700.",
+  "adduptheevenin.i7": "Which number stands at the bottom? Tap one. Then tap the check mark.",
+  "adduptheevenin.i7.why": "2,300 plus 1,400 is 3,700. 1,400 plus 5,100 is 6,500. Owned less owed gives -$2,800.",
+  "adduptheevenin.i8": "Which part of its value belongs to Zoe? Tap one. Then tap the check mark.",
+  "adduptheevenin.i8.why": "6,500 less 2,500 is 4,000.",
+  "adduptheevenin.i9": "How much higher is the second net worth? Tap one. Then tap the check mark.",
+  "adduptheevenin.i9.why": "What is owned grew by 700, the debt shrank by 200.\n700 plus 200 is 900.",
+  "adduptheevenin.i10": "What is the net worth? Tap one. Then tap the check mark.",
+  "adduptheevenin.i10.why": "2,500 plus 4,000 is 6,500. 1,200 plus 4,900 is 6,100. Owned less owed gives $400.",
+  "adduptheevenin.i11": "How much does the car add to the net worth, loan counted? Tap one. Then tap the check mark.",
+  "adduptheevenin.i11.why": "12,000 less 5,000 is 7,000.",
+  "adduptheevenin.i12": "By how much did the net worth rise? Tap one. Then tap the check mark.",
+  "adduptheevenin.i12.why": "Savings grew by 300, the debt shrank by 700. 300 plus 700 is 1,000.",
+  "adduptheevenin.i13": "What is owned less owed? Tap one. Then tap the check mark.",
+  "adduptheevenin.i13.why": "1,500 plus 5,800 is 7,300. 600 plus 2,300 is 2,900. Owned less owed gives $4,400.",
+  "adduptheevenin.i14": "What would be left after selling it and paying the loan? Tap one. Then tap the check mark.",
+  "adduptheevenin.i14.why": "17,500 less 9,000 is 8,500.",
+  "adduptheevenin.i15": "What is the change in net worth? Tap one. Then tap the check mark.",
+  "adduptheevenin.i15.why": "Savings grew by 400, the debt shrank by 700. 400 plus 700 is 1,100.",
+  "adduptheevenin.i16": "Which number stands at the bottom? Tap one. Then tap the check mark.",
+  "adduptheevenin.i16.why": "2,400 plus 3,900 is 6,300. 900 plus 700 is 1,600. Owned less owed gives $4,700.",
+  "adduptheevenin.i17": "Which part of its value belongs to Jamal? Tap one. Then tap the check mark.",
+  "adduptheevenin.i17.why": "11,000 less 2,500 is 8,500.",
+  "adduptheevenin.i18": "How much higher is the second net worth? Tap one. Then tap the check mark.",
+  "adduptheevenin.i18.why": "What is owned grew by 500, the debt shrank by 800.\n500 plus 800 is 1,300.",
+  "adduptheevenin.i19": "What is the net worth? Tap one. Then tap the check mark.",
+  "adduptheevenin.i19.why": "900 plus 2,000 is 2,900. 1,500 plus 5,200 is 6,700. Owned less owed gives -$3,800.",
+  "adduptheevenin.i20": "How much does the car add to the net worth, loan counted? Tap one. Then tap the check mark.",
+  "adduptheevenin.i20.why": "5,000 less 2,000 is 3,000.",
+  "adduptheevenin.i21": "By how much did the net worth rise? Tap one. Then tap the check mark.",
+  "adduptheevenin.i21.why": "Savings grew by 200, the debt shrank by 500. 200 plus 500 is 700.",
+  "adduptheevenin.i22": "What is owned less owed? Tap one. Then tap the check mark.",
+  "adduptheevenin.i22.why": "1,500 plus 3,100 is 4,600. 1,100 plus 5,100 is 6,200. Owned less owed gives -$1,600.",
+  "adduptheevenin.i23": "What would be left after selling it and paying the loan? Tap one. Then tap the check mark.",
+  "adduptheevenin.i23.why": "13,500 less 3,500 is 10,000.",
+  "adduptheevenin.i24": "What is the change in net worth? Tap one. Then tap the check mark.",
+  "adduptheevenin.i24.why": "Savings grew by 600, the debt shrank by 800. 600 plus 800 is 1,400.",
+  "adduptheevenin.i25": "Which number stands at the bottom? Tap one. Then tap the check mark.",
+  "adduptheevenin.i25.why": "1,800 plus 1,100 is 2,900. 600 plus 900 is 1,500. Owned less owed gives $1,400.",
+  "adduptheevenin.i26": "Which part of its value belongs to Oren? Tap one. Then tap the check mark.",
+  "adduptheevenin.i26.why": "14,000 less 13,000 is 1,000.",
+  "adduptheevenin.i27": "How much higher is the second net worth? Tap one. Then tap the check mark.",
+  "adduptheevenin.i27.why": "What is owned grew by 500, the debt shrank by 200.\n500 plus 200 is 700.",
+  "adduptheevenin.i28": "What is the net worth? Tap one. Then tap the check mark.",
+  "adduptheevenin.i28.why": "2,100 plus 3,600 is 5,700. 1,500 plus 5,200 is 6,700. Owned less owed gives -$1,000.",
+  "adduptheevenin.i29": "How much does the car add to the net worth, loan counted? Tap one. Then tap the check mark.",
+  "adduptheevenin.i29.why": "15,500 less 6,500 is 9,000.",
+  "adduptheevenin.i30": "By how much did the net worth rise? Tap one. Then tap the check mark.",
+  "adduptheevenin.i30.why": "Savings grew by 500, the debt shrank by 100. 500 plus 100 is 600.",
+  "adduptheevenin.i31": "What is owned less owed? Tap one. Then tap the check mark.",
+  "adduptheevenin.i31.why": "2,200 plus 1,000 is 3,200. 1,700 plus 2,600 is 4,300. Owned less owed gives -$1,100.",
+  "adduptheevenin.i32": "What would be left after selling it and paying the loan? Tap one. Then tap the check mark.",
+  "adduptheevenin.i32.why": "16,000 less 11,500 is 4,500.",
+  "adduptheevenin.i33": "What is the change in net worth? Tap one. Then tap the check mark.",
+  "adduptheevenin.i33.why": "Savings grew by 300, the debt shrank by 200. 300 plus 200 is 500.",
+  "adduptheevenin.i34": "Which number stands at the bottom? Tap one. Then tap the check mark.",
+  "adduptheevenin.i34.why": "800 plus 500 is 1,300. 1,000 plus 3,400 is 4,400. Owned less owed gives -$3,100.",
+  "adduptheevenin.i35": "Which part of its value belongs to Ana? Tap one. Then tap the check mark.",
+  "adduptheevenin.i35.why": "8,500 less 4,000 is 4,500.",
+  "adduptheevenin.i36": "How much higher is the second net worth? Tap one. Then tap the check mark.",
+  "adduptheevenin.i36.why": "What is owned grew by 700, the debt shrank by 600.\n700 plus 600 is 1,300.",
+  "whatmovesthenu.i1": "What happens to her net worth? Tap one. Then tap the check mark.",
+  "whatmovesthenu.i1.why": "500 less is owned and 500 less is owed.",
+  "whatmovesthenu.i2": "What happens that day? Tap one. Then tap the check mark.",
+  "whatmovesthenu.i2.why": "Money became a thing of the same value.",
+  "whatmovesthenu.i3": "Which number goes on the list? Tap one. Then tap the check mark.",
+  "whatmovesthenu.i3.why": "The list asks what it is worth today.",
+  "whatmovesthenu.i4": "What do these months show? Tap one. Then tap the check mark.",
+  "whatmovesthenu.i4.why": "One lower month does not turn the direction.",
+  "whatmovesthenu.i5": "What does this tell about her? Tap one. Then tap the check mark.",
+  "whatmovesthenu.i5.why": "Many people borrow for school. The number gives no reason.",
+  "whatmovesthenu.i6": "Does it belong on tonight's list? Tap one. Then tap the check mark.",
+  "whatmovesthenu.i6.why": "The list is about one evening.",
+  "whatmovesthenu.i7": "What did that do to her net worth? Tap one. Then tap the check mark.",
+  "whatmovesthenu.i7.why": "What is left over is the same as before.",
+  "whatmovesthenu.i8": "What is left for the owner on paper? Tap one. Then tap the check mark.",
+  "whatmovesthenu.i8.why": "180,000 less 150,000 is 30,000.",
+  "whatmovesthenu.i9": "Why does June look so good? Tap one. Then tap the check mark.",
+  "whatmovesthenu.i9.why": "Only lists with the same lines can be compared.",
+  "whatmovesthenu.i10": "What goes on the list? Tap one. Then tap the check mark.",
+  "whatmovesthenu.i10.why": "What somebody would pay now.",
+  "whatmovesthenu.i11": "What is not the same? Tap one. Then tap the check mark.",
+  "whatmovesthenu.i11.why": "A house cannot be spent next week.",
+  "whatmovesthenu.i12": "What does the net worth do? Tap one. Then tap the check mark.",
+  "whatmovesthenu.i12.why": "The debt grows by the interest.",
+  "whatmovesthenu.i13": "What happens to her net worth? Tap one. Then tap the check mark.",
+  "whatmovesthenu.i13.why": "A lower number can be a good use of money.",
+  "whatmovesthenu.i14": "What is missing before it is a net worth? Tap one. Then tap the check mark.",
+  "whatmovesthenu.i14.why": "Without them it is only half of the sum.",
+  "whatmovesthenu.i15": "How much did his net worth rise? Tap one. Then tap the check mark.",
+  "whatmovesthenu.i15.why": "300 plus 200 is 500.",
+  "whatmovesthenu.i16": "What may help? Tap one. Then tap the check mark.",
+  "whatmovesthenu.i16.why": "Values of shares jump daily. A few fixed days show the direction.",
+  "whatmovesthenu.i17": "How is it best listed? Tap one. Then tap the check mark.",
+  "whatmovesthenu.i17.why": "It may be loved and still bring no money.",
+  "whatmovesthenu.i18": "What does the equal number hide? Tap one. Then tap the check mark.",
+  "whatmovesthenu.i18.why": "Age, health and pay are not on the list.",
+  "whatmovesthenu.i19": "What changes on Ben's list? Tap one. Then tap the check mark.",
+  "whatmovesthenu.i19.why": "What is owed to him belongs to him.",
+  "whatmovesthenu.i20": "What do you know? Tap one. Then tap the check mark.",
+  "whatmovesthenu.i20.why": "A year with a repair is no rule.",
+  "whatmovesthenu.i21": "What goes on the list? Tap one. Then tap the check mark.",
+  "whatmovesthenu.i21.why": "A limit is only permission to borrow.",
+  "whatmovesthenu.i22": "What does the laptop add? Tap one. Then tap the check mark.",
+  "whatmovesthenu.i22.why": "It brings 500, and 700 are still to be paid.",
+  "whatmovesthenu.i23": "What is a fair thing to say? Tap one. Then tap the check mark.",
+  "whatmovesthenu.i23.why": "The word worth is about money here.",
+  "whatmovesthenu.i24": "What should she do? Tap one. Then tap the check mark.",
+  "whatmovesthenu.i24.why": "Equal lists on several days show the direction."
+ }
+}

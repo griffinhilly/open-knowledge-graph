@@ -1,0 +1,152 @@
+{
+ "title": "Pairs and patterns",
+ "intro": "You are learning to ask what a thing is set against. You find rows of pairs and test how far they go.",
+ "errors": {
+  "thing-by-itself": {
+   "means": "You may be asking what a thing is, not what it is set against.",
+   "next": "Ask: what would it be without its partner?"
+  },
+  "pattern-for-command": {
+   "means": "You may be thinking that the pattern makes people act.",
+   "next": "Ask: who breaks it, and what happens then?"
+  },
+  "any-two-things": {
+   "means": "You may be taking any two things for an opposite pair.",
+   "next": "Ask: does each one get its meaning from the other here?"
+  },
+  "same-pairs-for-all": {
+   "means": "You may be thinking that all peoples have the same pairs.",
+   "next": "Ask: who draws the line elsewhere?"
+  },
+  "my-eye-for-theirs": {
+   "means": "You may be taking a pattern you see for a pattern of the people.",
+   "next": "Ask: would they recognize it?"
+  },
+  "mixes-up-three-questions": {
+   "means": "You may be mixing up pattern, use and past.",
+   "next": "Ask: does it compare, name an effect or tell when it began?"
+  }
+ },
+ "tasks": {
+  "pattern-use-or-past": {
+   "title": "Pattern, use or past?",
+   "about": "This checks that you can tell a claim about pattern from claims about use and past."
+  },
+  "find-the-pairs": {
+   "title": "Find the pairs",
+   "about": "This checks that you can find pairs, rows and go-betweens in a text and test them."
+  },
+  "map-of-a-bus-or-a-kitchen": {
+   "title": "Map of a place",
+   "materials": "pencil and paper",
+   "setup": "Place: {x}",
+   "say": "Draw the place from above. Write where things, people and sounds belong, by habit. Find one contrast that comes back, such as front and back, wet and dry, or loud and quiet. Write a row of at least three pairs that line up. Mark a spot or a person between the two sides. Write one thing that breaks the pattern. Then write: “It orders …, but it does not force anybody to …”.",
+   "watch": [
+    {
+     "see": "If your pairs do not line up.",
+     "means": "They are separate pairs, and that is a result.",
+     "next": "Try another contrast as the first one."
+    },
+    {
+     "see": "If everything fits perfectly.",
+     "means": "You may have left out what did not fit.",
+     "next": "Look for what you did not write down."
+    },
+    {
+     "see": "If you wrote why people do it.",
+     "means": "That is about use, which is another question.",
+     "next": "Say what it is set against."
+    }
+   ]
+  },
+  "two-readers-one-story": {
+   "title": "Two readers, one story",
+   "materials": "pencil and paper",
+   "setup": "A tale to work with:\n{s}",
+   "say": "Read the tale twice. List what is set against what: people, places, things and sounds. Write the longest row of pairs that line up. Who or what goes between the sides? Let a partner do the same without seeing your list. Alone, do it again in three days without looking. Which pairs are in both lists? Write what a simple reading would say, such as “it is a good joke”. Then write what your row explains beyond that.",
+   "watch": [
+    {
+     "see": "If your row has words that are not in the tale.",
+     "means": "You have added your own.",
+     "next": "Underline each word in the text."
+    },
+    {
+     "see": "If the two lists differ a lot.",
+     "means": "The pattern is not as clear as it seemed.",
+     "next": "Keep only what both lists have."
+    },
+    {
+     "see": "If the go-between is missing.",
+     "means": "Not every tale has one.",
+     "next": "Look for someone who moves between the places."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "kind": "About an invented village. What kind of statement is this? Tap one. Then tap the check mark.",
+  "kind.p": "It sets things against each other and compares the contrasts.",
+  "kind.u": "It names an effect: what somebody gets from it.",
+  "kind.o": "It tells of the past: when, by whom, from where.",
+  "row.i1": "Which pair comes back in all three lines? Tap one. Then tap the check mark.",
+  "row.i1.why": "Place, food and greeting all follow the same contrast.",
+  "row.i2": "What completes the row? Tap one. Then tap the check mark.",
+  "row.i2.why": "Raw and forest: as nature left it. Cooked and village: changed by people. Tree and deer belong to the forest.",
+  "row.i3": "What completes the row? Tap one. Then tap the check mark.",
+  "row.i3.why": "Day, drum and yellow stand on one side; night, flute and blue on the other.",
+  "row.i4": "Who is the go-between? Tap one. Then tap the check mark.",
+  "row.i4.why": "It belongs to neither side and passes between them.",
+  "row.i5": "Why does the doorstep get a special rule? Tap one. Then tap the check mark.",
+  "row.i5.why": "What does not fit into the pair often gets special care. That is one reading; ask the people as well.",
+  "row.i6": "What does “raw” mean in this way of thinking? Tap one. Then tap the check mark.",
+  "row.i6.why": "In a pair, each word gets its meaning from the other.",
+  "row.i7": "Which one is a pair of opposites here? Tap one. Then tap the check mark.",
+  "row.i7.why": "Home means what it means only because there is an out.",
+  "row.i8": "What did Lévi-Strauss borrow from the study of language? Tap one. Then tap the check mark.",
+  "row.i8.why": "P means nothing by itself. That it is not B makes the word.",
+  "row.i9": "What does this writer get wrong? Tap one. Then tap the check mark.",
+  "row.i9.why": "People may break it, joke about it, or change it. The pattern tells how things are understood.",
+  "row.i10": "What speaks against “all peoples set nature against culture”? Tap one. Then tap the check mark.",
+  "row.i10.why": "A pair that seems natural to one group need not be there for another.",
+  "row.i11": "What is a sign that the pattern is only yours? Tap one. Then tap the check mark.",
+  "row.i11.why": "It might still be a useful idea, but then say that it is yours.",
+  "row.i12": "What makes the pattern more believable? Tap one. Then tap the check mark.",
+  "row.i12.why": "A pattern that predicts new cases is worth more than one that was cut to fit.",
+  "row.i13": "What did Edmund Leach object to? Tap one. Then tap the check mark.",
+  "row.i13.why": "Without long stays and the language it is hard to know which contrasts matter to people.",
+  "row.i14": "What is left out here? Tap one. Then tap the check mark.",
+  "row.i14.why": "A neat pair can hide power. Critics asked for the history behind it.",
+  "row.i15": "What would a simpler reading be? Tap one. Then tap the check mark.",
+  "row.i15.why": "Critics said this about the coyote and the raven. A deep reading must show what the simple one cannot explain.",
+  "row.i16": "What has changed in the pattern? Tap one. Then tap the check mark.",
+  "row.i16.why": "The contrast between baking and roasting is still there. Its partner in the row has gone.",
+  "row.i17": "Which question is a structural one? Tap one. Then tap the check mark.",
+  "row.i17.why": "It asks for a contrast. The other two ask for the past and for a use.",
+  "row.i18": "What is the row in this bus? Tap one. Then tap the check mark.",
+  "row.i18.why": "Each pair has its first half in the front and its second half in the back.",
+  "row.i19": "Who does not fit into the row? Tap one. Then tap the check mark.",
+  "row.i19.why": "She is a go-between. But she is also a person who may sit elsewhere tomorrow.",
+  "row.i20": "What is wrong with this list of pairs? Tap one. Then tap the check mark.",
+  "row.i20.why": "A pair counts here if each side is defined by not being the other, in this group.",
+  "row.i21": "When would “cat : dog” become a real pair? Tap one. Then tap the check mark.",
+  "row.i21.why": "What matters is the place in the pattern, not the animals themselves.",
+  "row.i22": "How do the two versions belong together? Tap one. Then tap the check mark.",
+  "row.i22.why": "Girl and boy, fire and water, down and up: every pair is flipped. Lévi-Strauss looked for such changes.",
+  "row.i23": "What is a cook, in the row raw and cooked? Tap one. Then tap the check mark.",
+  "row.i23.why": "Cooking turns the one into the other. So the kitchen is a place between the two.",
+  "row.i24": "What does the exception do? Tap one. Then tap the check mark.",
+  "row.i24.why": "To turn the rule around for one day can say: today the border is open. Ask people whether they see it so.",
+  "row.i25": "What would you do first with this story? Tap one. Then tap the check mark.",
+  "row.i25.why": "First the contrasts, line by line. The meaning comes when several of them line up.",
+  "row.i26": "Which claim goes too far? Tap one. Then tap the check mark.",
+  "row.i26.why": "The first turns a pattern into a law. The others say what can be seen in the wedding.",
+  "row.i27": "What did the later critics keep? Tap one. Then tap the check mark.",
+  "row.i27.why": "They kept the first idea and doubted that the pattern stands still.",
+  "row.i28": "Which half is ranked above here? Tap one. Then tap the check mark.",
+  "row.i28.why": "Such rows have been used to put women below men. A pattern in a book is not a fact about people.",
+  "row.i29": "What can a pattern not tell you? Tap one. Then tap the check mark.",
+  "row.i29.why": "People have reasons, moods and quarrels of their own.",
+  "row.i30": "Which test is the fairest? Tap one. Then tap the check mark.",
+  "row.i30.why": "What both find without talking is less likely to be one person’s fancy."
+ }
+}

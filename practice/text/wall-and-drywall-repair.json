@@ -1,0 +1,231 @@
+{
+ "title": "Patching walls",
+ "intro": "You are learning what makes a wall patch hold, fill and disappear. You plan and practice on cardboard, and a grown-up mends the wall.",
+ "errors": {
+  "mixes-the-jobs": {
+   "means": "This gives one part or step the job of another. You may know the names but not each job.",
+   "next": "Say in one sentence what this thing does. Then compare with the group names."
+  },
+  "goes-by-the-look": {
+   "means": "This goes by how it looks. What matters may not be visible.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "more-is-better": {
+   "means": "This takes more force, more product or a bigger size. More does not always help.",
+   "next": "Ask where the extra goes."
+  },
+  "does-not-know-it-yet": {
+   "means": "This answer does not fit the case. This fact may be new to you.",
+   "next": "Read the reason, then find the word in the case that points to it."
+  },
+  "goes-by-price": {
+   "means": "Here the price decided alone. You may be seeing only the number at the bottom.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "reads-past-the-case": {
+   "means": "A word or a number in the case was passed over. You may have read fast.",
+   "next": "Read the case again and put a finger on each number, time and place."
+  },
+  "treats-the-trace": {
+   "means": "This cleans or covers the sign and leaves the cause. What is out of sight is not mended.",
+   "next": "Ask what made this, and whether it is still there."
+  },
+  "wrong-number": {
+   "means": "This number does not fit. You may have used the wrong size, unit or step.",
+   "next": "Write each number with its unit, then do the sum again."
+  },
+  "stays-in-danger": {
+   "means": "This step leaves somebody in danger. It may not be clear yet who could get hurt.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "waits-too-long": {
+   "means": "This puts off something that gets worse by itself. You may be looking at today only.",
+   "next": "Ask what water, weight or weather will do to this in a year."
+  },
+  "does-too-much": {
+   "means": "This job belongs to a grown-up or a licensed professional. You may want to help or to save money.",
+   "next": "Ask what is the worst thing that could happen, and who is trained for it."
+  },
+  "old-rule": {
+   "means": "This follows a rule that many people repeat. You may have heard it often and never tested it.",
+   "next": "Ask what would have to be true for this rule to work here."
+  },
+  "starts-at-the-end": {
+   "means": "You tapped the steps from last to first. You may have started from the result.",
+   "next": "Ask which step needs nothing before it."
+  },
+  "swaps-two-steps": {
+   "means": "Two steps changed places. You may not see yet what the later step needs.",
+   "next": "Ask whether this step could be done if the other one were missing."
+  },
+  "job-as-h": {
+   "means": "It sounds strong or goes on tight. But it carries no weight and joins nothing.",
+   "next": "Ask what would fall or open if this were missing."
+  },
+  "job-as-f": {
+   "means": "Something is added to the wall, so it sounds like filling. But no hollow is brought up to the level of the wall.",
+   "next": "Ask which empty space gets full here."
+  },
+  "job-as-b": {
+   "means": "The wall looks better afterward, so it sounds like the finish. But this does its work before looks matter.",
+   "next": "Ask whether it holds something or fills a gap."
+  }
+ },
+ "tasks": {
+  "three-jobs-of-a-patch": {
+   "title": "Three jobs of a patch",
+   "about": "This checks that you can tell what holds, what fills and what hides."
+  },
+  "why-did-it-fail": {
+   "title": "Why did it fail?",
+   "about": "This checks that you can find which job was missing."
+  },
+  "repair-in-order": {
+   "title": "Repair in order",
+   "about": "This checks that you can put the steps of a repair in order."
+  },
+  "hole-and-backing": {
+   "title": "Hole and backing",
+   "materials": "Three pieces of cardboard. A grown-up cuts a hole as wide as a jar lid in two of them. Tape, a coin and a spoon. Play dough from a shop, or dough from a recipe that cooks it. Never use dough made with raw flour.",
+   "setup": "Both cardboards lean upright against a book.\nToday: {test}.",
+   "say": "Bet first: what will hold?\nBuild it: {build}.\nPress the dough in, as flat as the cardboard.\nWait ten minutes, then tap three times beside the hole with the spoon.\nPress gently on the middle with one finger.\nThen compare:\n{key}\nWhat held the dough, and what only filled?\nWrite one sentence for somebody who wants to close a fist-sized hole with filler only.",
+   "watch": [
+    {
+     "see": "If both sides hold or both fall:",
+     "means": "The dough may be too stiff or too wet.",
+     "next": "Tap a little harder, or change the dough and try again."
+    },
+    {
+     "see": "If you call the dough “the strong part”:",
+     "means": "It only fills.",
+     "next": "Take the backing away and tap again."
+    },
+    {
+     "see": "If your sentence says “use more filler”:",
+     "means": "More weight falls sooner.",
+     "next": "Name what must sit behind it."
+    },
+    {
+     "see": "If you want to try this on a real wall:",
+     "means": "That one is for a grown-up.",
+     "next": "Give them your drawing with sizes and outlets."
+    }
+   ],
+   "safety": "A grown-up cuts the holes in the cardboard. Never use dough made with raw flour, since it can carry germs. The dough is not for eating, and pets stay away from it. Many doughs contain wheat, so check for allergy. No real wall is opened. A wall can hide live cables, pipes and gas lines. Nobody cuts, drills or screws into it before knowing what is behind it.",
+   "values": {
+    "without backing the dough sags or drops out; with it, it stays": "Without backing the dough sags or drops out; with it, it stays.",
+    "in the small hole the dough holds by its edges; in the large one it does not": "In the small hole the dough holds by its edges; in the large one it does not.",
+    "the loose backing swings away when you tap and press, and the dough goes with it; the tight one holds": "The loose backing swings away when you tap and press, and the dough goes with it; the tight one holds.",
+    "the paper bends under your finger and the dough cracks; the stiff cardboard carries it": "The paper bends under your finger and the dough cracks; the stiff cardboard carries it."
+   }
+  }
+ },
+ "lines": {
+  "job": "A grown-up mends a wall. Which job does this do? Tap one. Then tap the check mark.",
+  "job.h": "It carries weight or keeps two parts together.",
+  "job.f": "It brings the hole up to the level of the wall.",
+  "job.b": "It smooths, seals or colors, and carries nothing.",
+  "job.w1": "The new piece is screwed to it.",
+  "job.w2": "It keeps the two edges from opening.",
+  "job.w3": "The stud carries the board.",
+  "job.w4": "Filler gets something to cling to.",
+  "job.w5": "It joins both without a stud.",
+  "job.w6": "Now the new piece rests on wood.",
+  "job.w7": "It takes the knocks.",
+  "job.w8": "The tape ties both sides together.",
+  "job.w9": "It spreads the pull over more board.",
+  "job.w10": "The board is tight at the stud again.",
+  "job.w11": "The tiny hole is full.",
+  "job.w12": "It takes up the missing space.",
+  "job.w13": "It does not shrink much in a deep place.",
+  "job.w14": "The tape then lies on something solid.",
+  "job.w15": "The dip comes up to the level of the wall.",
+  "job.w16": "The second makes up for the shrinking.",
+  "job.w17": "The lost shape comes back.",
+  "job.w18": "The low place is gone.",
+  "job.w19": "The space is taken up again.",
+  "job.w20": "The hollow is full.",
+  "job.w21": "The eye finds no edge.",
+  "job.w22": "Small ridges vanish.",
+  "job.w23": "The patch drinks paint like the rest of the wall.",
+  "job.w24": "The light falls on it in the same way.",
+  "job.w25": "There is no border between old and new color.",
+  "job.w26": "The patch does not flash in side light.",
+  "job.w27": "The brown cannot bleed through.",
+  "job.w28": "The shadow goes away.",
+  "job.w29": "It has to look like the old one.",
+  "job.w30": "The color looks the same all over.",
+  "fail.i1": "What was missing? Tap one. Then tap the check mark.",
+  "fail.i1.why": "Filler has no strength over a wide gap.",
+  "fail.i2": "What is the weak place? Tap one. Then tap the check mark.",
+  "fail.i2.why": "It needs screws into wood on two sides at least.",
+  "fail.i3": "What went wrong? Tap one. Then tap the check mark.",
+  "fail.i3.why": "Thin coats, each one dry before the next.",
+  "fail.i4": "Which step was left out? Tap one. Then tap the check mark.",
+  "fail.i4.why": "Bare filler soaks up paint more than the wall around it.",
+  "fail.i5": "What was too narrow? Tap one. Then tap the check mark.",
+  "fail.i5.why": "A coat that runs out wide has no edge that throws a shadow.",
+  "fail.i6": "What is odd here? Tap one. Then tap the check mark.",
+  "fail.i6.why": "A dab of filler is enough.",
+  "fail.i7": "What was skipped? Tap one. Then tap the check mark.",
+  "fail.i7.why": "The water comes back and softens the patch.",
+  "fail.i8": "What would break the chain? Tap one. Then tap the check mark.",
+  "fail.i8.why": "Filled holes hold less than the board did; a grown-up mounts it on a stud or a strip of wood.",
+  "fail.i9": "What decides? Tap one. Then tap the check mark.",
+  "fail.i9.why": "It has to stick on sound wall all around.",
+  "fail.i10": "How large is the piece? Tap one. Then tap the check mark.",
+  "fail.i10.why": "1 inch is added on both sides.",
+  "fail.i11": "How far is the next stud on the right? Tap one. Then tap the check mark.",
+  "fail.i11.why": "16 less 6.",
+  "fail.i12": "Why the middle? Tap one. Then tap the check mark.",
+  "fail.i12.why": "Both edges need something to be screwed to.",
+  "fail.i13": "When is the second one dry? Tap one. Then tap the check mark.",
+  "fail.i13.why": "2 × 24 hours; damp air makes it longer.",
+  "fail.i14": "Which is better for a deep hole? Tap one. Then tap the check mark.",
+  "fail.i14.why": "It hardens all the way through and shrinks little.",
+  "fail.i15": "What has to be known? Tap one. Then tap the check mark.",
+  "fail.i15.why": "Cables often go straight up from an outlet; an electrician can tell.",
+  "fail.i16": "May the old joint compound be sanded now? Tap one. Then tap the check mark.",
+  "fail.i16.why": "A lead test says nothing about asbestos.",
+  "fail.i17": "What was forgotten? Tap one. Then tap the check mark.",
+  "fail.i17.why": "The cause was still there.",
+  "fail.i18": "What can a grown-up add? Tap one. Then tap the check mark.",
+  "fail.i18.why": "The strips are screwed to the old board, then the new piece to the strips.",
+  "fail.i19": "What will the wall have? Tap one. Then tap the check mark.",
+  "fail.i19.why": "A grown-up measures the old board first: 1/2 inch is common, 5/8 also.",
+  "fail.i20": "What is the trouble with it? Tap one. Then tap the check mark.",
+  "fail.i20.why": "Filler costs little; the lease says who mends.",
+  "fail.i21": "What does the next one cost? Tap one. Then tap the check mark.",
+  "fail.i21.why": "The tools are there already (invented prices).",
+  "fail.i22": "What do makers advise for mesh? Tap one. Then tap the check mark.",
+  "fail.i22.why": "Mesh stretches a little; the hardening mix makes up for it.",
+  "fail.i23": "What does this tell? Tap one. Then tap the check mark.",
+  "fail.i23.why": "It will crack there first.",
+  "fail.i24": "Why does this one matter more? Tap one. Then tap the check mark.",
+  "fail.i24.why": "It is mended with the right thickness, soon and tightly.",
+  "fail.i25": "What is right for the board? Tap one. Then tap the check mark.",
+  "fail.i25.why": "Soaked board loses its strength and can grow mold inside.",
+  "fail.i26": "Which list fits? Tap one. Then tap the check mark.",
+  "fail.i26.why": "A good drawing saves a second trip to the store.",
+  "fail.i27": "What does a careful painter do? Tap one. Then tap the check mark.",
+  "fail.i27.why": "Then spray lightly and let it dry before painting.",
+  "fail.i28": "What would you try to find out? Tap one. Then tap the check mark.",
+  "fail.i28.why": "If it grows or steps, an engineer looks; if it swings with the seasons, tape helps.",
+  "fail.i29": "What can happen to B's patch? Tap one. Then tap the check mark.",
+  "fail.i29.why": "Water has to leave slowly from inside too; and the hot gun can start a fire.",
+  "fail.i30": "What is this wall? Tap one. Then tap the check mark.",
+  "fail.i30.why": "Another kind of repair; old paint may hold lead, so nobody scrapes yet.",
+  "nail": "A grown-up mends a nail hole in a wall that is safe to work on. Put the steps in order. Tap them in order. Then tap the check mark.",
+  "nail.why": "Filler needs a clean hole, primer needs a smooth surface, paint needs primer.",
+  "mesh": "A hole is as wide as a plum. A grown-up mends it. Put the steps in order. Tap them in order. Then tap the check mark.",
+  "mesh.why": "The mesh holds, the coats hide the mesh, and each coat needs a dry one below.",
+  "board": "A hole is as large as a book, and the paint has been tested. A grown-up mends it. Put the steps in order. Tap them in order. Then tap the check mark.",
+  "board.why": "Nobody cuts before knowing what is behind; the backing comes before the piece, the tape after it.",
+  "leak": "There is a stain, soft board and a dripping pipe behind it. A plumber and trained people do the repair. Put the steps in order. Tap them in order. Then tap the check mark.",
+  "leak.why": "As long as water comes or stays, each patch is lost.",
+  "plan": "You help with the plan for a patch. Put your steps in order. Tap them in order. Then tap the check mark.",
+  "plan.why": "Age decides who may work at all; the marks go on the drawing, and the list comes from it.",
+  "shelf": "A shelf has torn out of the wall. Grown-ups mend the wall first and then hang the shelf again. Put the steps in order. Tap them in order. Then tap the check mark.",
+  "shelf.why": "Mend first, then hang it on wood, or it tears out again."
+ }
+}

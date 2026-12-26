@@ -22,60 +22,93 @@ status: validated
 # Advanced Search Operators and Filters
 
 ## Core Idea
-Search engines support special operators like quotes for exact phrases, minus signs to exclude terms, and site: to search specific websites. Mastering these operators lets you find relevant information faster and filter out irrelevant results.
+Some signs in a search do a job. They are called operators. Quotation marks keep words together, a minus throws a word out, and site: stays on one site. A sign must touch what follows it, without a space. Each sign makes the list shorter, and it can also throw out a good page.
 
 ## How It's Best Learned
-Practice searching for information you need using various operators (quotes, minus, site:). Compare results from plain searches versus operator searches to see the difference in quality and relevance.
+1. Search for “crane” in plain words and look at ten results.
+2. Write what is wrong with the list: another meaning, too old, or the wrong site?
+3. Add one sign against just this: “crane -machine”.
+4. Look at what is gone. Was something good among it?
+5. Try quotation marks around a line that you know by heart.
+6. Try site: with the site of a museum that you like.
+7. Look under Tools for the choice of time.
+8. Write your best search on a card.
+
+Search for things, not for people. If you are stuck, take the last sign away again. You can do this alone or with any partner.
 
 ## Common Misconceptions
-- Operators work the same way on all search engines (they vary).
-- Quotes always return exact matches (synonyms and related words may still appear).
+- “site: zoo.example works.” With a space after the colon it does not.
+- “Quotation marks will show me the words on the page at once.” The words can stand where you do not see them. The page may also have changed since the engine’s last visit.
+- “The more signs, the better.” Each one can throw out good pages.
+- “The minus means less of a word.” It throws out every page with that word.
+- “All search engines know the same signs.” Many share these, but look at the help page of yours.
+- “What passes the signs is true.” Signs sort by words, places and dates, not by truth.
 
 ## Questions
 
 ```yaml
-- question: "You want to find academic sources about renewable energy storage specifically from university websites. Which search query best accomplishes this?"
+- question: "You want only pages from the site zoo.example that speak of owls. Which search does it?"
   type: multiple-choice
   options:
-    - "renewable energy storage academic university"
-    - "\"renewable energy storage\" site:edu"
-    - "renewable energy storage -commercial site:gov"
-    - "renewable+energy+storage filetype:edu"
-  answer: 1
-  explanation: "The site:edu operator restricts results to .edu domains, which are university and academic institutional websites. Combining it with quotes around the exact phrase ensures the three words appear together rather than scattered across the page. Option A is a plain search — the engine will expand terms and return results from all domains. Option C looks for .gov sites (government) not .edu. Option D uses an incorrect syntax — filetype: works with file extensions like pdf, not domain types."
+    - "owl site:zoo.example"
+    - "owl site: zoo.example"
+    - "owl -site:zoo.example"
+    - "“owl zoo.example”"
+  answer: 0
+  explanation: "The sign touches the address. With a space it does not work, and with a minus it does the opposite."
 
-- question: "A researcher searches for 'mercury' and gets results mostly about the planet. Which search query would best filter those out to find results about the element?"
+- question: "You search for “jaguar” and get cars. You add -car. Which good page could get lost?"
   type: multiple-choice
   options:
-    - "mercury element NOT planet"
-    - "mercury -planet"
-    - "\"mercury\" -\"solar system\""
-    - "mercury +element"
+    - "One that offers new jaguar cars for sale"
+    - "One that says “heavier than a small car”"
+    - "One about lions and tigers in the city zoo"
+    - "One that does not use the word “car” at all"
   answer: 1
-  explanation: "The minus sign (-) directly before a term excludes it from results. 'mercury -planet' tells the search engine to return pages about mercury that do not contain the word 'planet.' Option A uses a 'NOT' operator that is not standard syntax in major search engines. Option C uses quotes around both terms, which works but is unnecessarily narrow. Option D uses a '+' operator which is not standard modern syntax for most search engines."
+  explanation: "The minus throws out every page with the word, even a good page on the animal. The other pages were not good ones, or they stay."
 
-- question: "Using quotation marks around a search phrase guarantees that no synonyms or related words will appear in the results."
+- question: "The search is “snowy owl” with the quotation marks. A page with only “a snowy wood and an owl” passes."
   type: true-false
   answer: false
-  explanation: "False — this is listed as a common misconception. Quotation marks require the exact phrase to appear verbatim in the page, but search engines may still include some synonym expansion or show results where the phrase appears alongside related terms. Quotes significantly narrow results toward exact matches, but they do not create an absolute guarantee. The behavior also varies between search engines."
+  explanation: "Both words are there, but not side by side in this order."
 
-- question: "The site: operator and the minus (-) operator can be combined in a single search query."
+- question: "You can use site: and the minus in one search."
   type: true-false
   answer: true
-  explanation: "True. Search operators can be combined freely in most search engines. For example, 'climate change -coal site:edu' would search for climate change excluding mentions of coal, only on .edu domains. Building queries incrementally — starting with core terms, then adding operators one at a time — lets you see the effect of each operator and refine results step by step."
+  explanation: "An example is: owl site:zoo.example -ticket. A page must pass both signs."
 
-- question: "Why do search engines expand your query by default (adding synonyms, reordering terms), and when does this behavior become a problem worth overriding with operators?"
+- question: "Why is it wise to start with plain words and add one sign at a time?"
   type: short-answer
-  answer: "Search engines expand queries because most users want broadly relevant results and do not phrase searches with precision. Expansion helps when you are exploring a topic. It becomes a problem when you need a specific phrase, a specific source, or want to exclude a particular meaning — situations where the engine's guesses about your intent produce noise rather than signal."
-  explanation: "The fundamental tension in search is between recall (finding everything relevant) and precision (finding only what you want). Default search optimizes for recall. Operators shift toward precision. Quotes, site:, and minus are precision tools — they reduce the engine's latitude to interpret your query. Knowing when to use them (specific titles, targeted sources, ambiguous terms with unwanted meanings) is the practical skill."
+  answer: "You see first what is wrong with the list, and then what the sign changed. With three signs at once you do not know which one threw out the good page."
+  explanation: "Each sign solves one trouble and can make a new one."
 ```
 
 ## Explainer
 
-Basic web searching works by sending your query to a search engine, which ranks pages based on how well they match your terms and how authoritative they are. The problem is that search engines guess at your intent — they expand synonyms, drop rare words, and optimize for the most common interpretation of your query. Advanced search operators let you override those guesses and tell the search engine precisely what you want.
+Sometimes a plain search brings much that you did not want. **Operators** are signs that tell the search engine what to keep and what to throw out.
 
-The most useful operator is **quotation marks** for exact phrases. Searching `climate change policy` returns pages where those three words appear anywhere and in any order. Searching `"climate change policy"` returns pages where that exact phrase appears — the words must be adjacent and in that sequence. This is invaluable when you are looking for a specific title, a direct quote, or a technical term that must appear verbatim. The **minus sign (-)** excludes terms: searching `mercury -planet` removes results about the planet and focuses on the element or the car brand. You can chain multiple exclusions: `jaguar -car -football -team` to find the animal.
+| Sign | What it does |
+|---|---|
+| “ ” | these words side by side, in this order |
+| - | throws out every page with the word |
+| site: | one site only |
+| filetype:pdf | one kind of file |
+| before: and after: | by the date of the last change |
 
-The **site:** operator restricts results to a specific domain or website. `site:edu artificial intelligence` returns only results from .edu domains, which tends to surface academic and university content. `site:nytimes.com vaccine` searches only the New York Times. This is useful when you know a trusted source covers your topic and you want to search within it rather than using the site's own often-inferior internal search. The related **filetype:** operator finds specific document types: `filetype:pdf annual report 2023` returns PDFs, `filetype:csv climate data` returns spreadsheets.
+A sign touches what follows it. Write “site:zoo.example”, with no space.
 
-Time filtering is available in most search engine interfaces (usually under "Tools" or "Filters") and is underused. Restricting results to the past year or past month cuts through outdated content when you need current information — especially important for fast-moving topics like software documentation, news, and technology. When combining operators, build queries incrementally: start with the core search terms, add quotes around phrases that must appear exactly, then layer in site: or exclusions. Compare the result count and quality at each step. The goal is not to find fewer results — it is to find better ones faster.
+Say you want to know how the snowy owl hunts.
+
+First you try “snowy owl hunting”. Toys come up, and a hotel called Snowy Owl.
+
+Next you try “snowy owl hunting -hotel”. The hotel is gone, but the toys stay.
+
+Then you try “snowy owl hunting -hotel site:zoo.example”. Now you see two pages, and one is from 2009.
+
+You add “after:2020”. Nothing is left. So you go back one step. The old page is good, since owls hunt as they did then.
+
+Each sign costs something, so name the page you could lose. With -hotel, you could lose a good page that says an owl was seen near a hotel. With site:, you lose every other site.
+
+Under **Tools** you may also find choices for the time and for exact words. What is offered there can change.
+
+Engines differ, and the help page of yours has the last word. Also remember that signs only sort pages. They do not check whether a page is true.

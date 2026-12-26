@@ -1,0 +1,165 @@
+{
+ "title": "Print and screen",
+ "intro": "You are learning how paper and screens differ, and what stays the same. You also work out pixels, inches and edges.",
+ "errors": {
+  "wrong-medium": {
+   "means": "The same notice may appear on both, so it is easy to mix them up.",
+   "next": "Ask whether this can happen on paper, and whether it can on a screen."
+  },
+  "forgets-the-reader": {
+   "means": "You may have had only one medium in view.",
+   "next": "Ask whether a reader would want the same on the other one."
+  },
+  "pixels-have-a-size": {
+   "means": "On your own screen pixels always look the same size.",
+   "next": "Ask how many of them share one inch."
+  },
+  "multiplies-the-wrong-way": {
+   "means": "Both numbers are large, so the sum can easily turn around.",
+   "next": "Ask whether finer dots make the picture larger or smaller."
+  },
+  "one-edge-only": {
+   "means": "It is easy to think of just one edge.",
+   "next": "Remember that a sheet has a left and a right edge."
+  },
+  "screen-is-paper": {
+   "means": "A draft has one size, so a screen can seem to have one too.",
+   "next": "Ask what happens at half the width."
+  },
+  "rule-without-reason": {
+   "means": "A rule that is repeated everywhere can sound like a law.",
+   "next": "Ask how near people stand and what it is for."
+  }
+ },
+ "tasks": {
+  "pixels-inches-edges": {
+   "title": "Pixels, inches and edges",
+   "about": "This checks that you can work out print sizes and judge claims about paper and screens."
+  },
+  "paper-screen-or-both": {
+   "title": "Paper, screen or both?",
+   "about": "This checks that you can tell where a question has to be asked."
+  },
+  "one-notice-two-places": {
+   "title": "One notice, two places",
+   "materials": "one large sheet, one slip as small as a phone, pencil",
+   "setup": "Your notice: {n}.",
+   "say": "Write down the four facts that both versions need. Draw it for a wall, where people pass two steps away, on a large sheet. Draw it for a phone, near and narrow, on a small slip. Lay them side by side and list every difference. Give a reason for each: distance, width, tapping, or cannot be changed.\nMake any difference without a reason the same. Now the time changes by an hour. What do you do with each?",
+   "watch": [
+    {
+     "see": "If the phone version is just the wall version made smaller:",
+     "means": "The letters are too small to read.",
+     "next": "Use one column and let it get longer."
+    },
+    {
+     "see": "If your wall version says “tap here”:",
+     "means": "Paper cannot do that.",
+     "next": "Write a short address or a room number."
+    },
+    {
+     "see": "If the facts differ between the two:",
+     "means": "One was forgotten.",
+     "next": "Check both against your four facts."
+    }
+   ]
+  },
+  "cut-beside-the-line": {
+   "title": "Cut beside the line",
+   "materials": "paper, colored pencil, ruler, scissors",
+   "setup": "Draw two cards of {w}, three fingers apart.",
+   "say": "Color card one exactly up to the line. Color card two 3 millimeters past the line on all sides. Cut both, but {o} outside the line on one side, as a machine might. What do you see on each edge?\nHow large is the colored area of card two? Work out width + 3 + 3 and height + 3 + 3. What if the cut were 4 millimeters off?",
+   "watch": [
+    {
+     "see": "If card one shows no white line:",
+     "means": "You cut on the line or inside it.",
+     "next": "Cut a little outside, on purpose."
+    },
+    {
+     "see": "If you added 3 only once:",
+     "means": "The other side was forgotten.",
+     "next": "Count two edges in each direction."
+    },
+    {
+     "see": "If words were cut off:",
+     "means": "That is the same slip in the other direction.",
+     "next": "Keep words some millimeters inside the line."
+    }
+   ],
+   "safety": "Scissors: cut at a table, away from your fingers."
+  }
+ },
+ "lines": {
+  "num.i1": "How wide is the print? Tap one. Then tap the check mark.",
+  "num.i1.why": "1200 ÷ 300 = 4.",
+  "num.i2": "How wide is the print? Tap one. Then tap the check mark.",
+  "num.i2.why": "3000 ÷ 150 = 20.",
+  "num.i3": "How wide is the print? Tap one. Then tap the check mark.",
+  "num.i3.why": "900 ÷ 100 = 9.",
+  "num.i4": "How wide is the print? Tap one. Then tap the check mark.",
+  "num.i4.why": "2400 ÷ 300 = 8.",
+  "num.i5": "How wide is the print? Tap one. Then tap the check mark.",
+  "num.i5.why": "1500 ÷ 250 = 6.",
+  "num.i6": "How wide is the print? Tap one. Then tap the check mark.",
+  "num.i6.why": "4000 ÷ 200 = 20.",
+  "num.i7": "How wide is the print? Tap one. Then tap the check mark.",
+  "num.i7.why": "1800 ÷ 150 = 12.",
+  "num.i8": "How many pixels must the photo have across? Tap one. Then tap the check mark.",
+  "num.i8.why": "4 × 300 = 1200.",
+  "num.i9": "How many pixels must the photo have across? Tap one. Then tap the check mark.",
+  "num.i9.why": "6 × 250 = 1500.",
+  "num.i10": "How many pixels must the photo have across? Tap one. Then tap the check mark.",
+  "num.i10.why": "10 × 150 = 1500.",
+  "num.i11": "How many pixels must the photo have across? Tap one. Then tap the check mark.",
+  "num.i11.why": "24 × 100 = 2400.",
+  "num.i12": "How many pixels must the photo have across? Tap one. Then tap the check mark.",
+  "num.i12.why": "5 × 200 = 1000.",
+  "num.i13": "How many pixels must the photo have across? Tap one. Then tap the check mark.",
+  "num.i13.why": "36 × 50 = 1800.",
+  "num.i14": "How wide must you make the colored area? Tap one. Then tap the check mark.",
+  "num.i14.why": "210 + 3 + 3 = 216.",
+  "num.i15": "How wide must you make the colored area? Tap one. Then tap the check mark.",
+  "num.i15.why": "148 + 3 + 3 = 154.",
+  "num.i16": "How wide must you make the colored area? Tap one. Then tap the check mark.",
+  "num.i16.why": "85 + 3 + 3 = 91.",
+  "num.i17": "How wide must you make the colored area? Tap one. Then tap the check mark.",
+  "num.i17.why": "100 + 5 + 5 = 110.",
+  "num.i18": "How wide must you make the colored area? Tap one. Then tap the check mark.",
+  "num.i18.why": "297 + 3 + 3 = 303.",
+  "num.i19": "How wide must you make the colored area? Tap one. Then tap the check mark.",
+  "num.i19.why": "55 + 2 + 2 = 59.",
+  "num.i20": "How many dots of the screen does the icon cover across? Tap one. Then tap the check mark.",
+  "num.i20.why": "120 × 2 = 240. The icon looks as large as before, only finer.",
+  "num.i21": "How many dots of the screen does the icon cover across? Tap one. Then tap the check mark.",
+  "num.i21.why": "50 × 3 = 150. The icon looks as large as before, only finer.",
+  "num.i22": "How many dots of the screen does the icon cover across? Tap one. Then tap the check mark.",
+  "num.i22.why": "200 × 2 = 400. The icon looks as large as before, only finer.",
+  "num.i23": "How many dots of the screen does the icon cover across? Tap one. Then tap the check mark.",
+  "num.i23.why": "80 × 3 = 240. The icon looks as large as before, only finer.",
+  "num.i24": "How many dots of the screen does the icon cover across? Tap one. Then tap the check mark.",
+  "num.i24.why": "16 × 2 = 32. The icon looks as large as before, only finer.",
+  "num.i25": "How many dots of the screen does the icon cover across? Tap one. Then tap the check mark.",
+  "num.i25.why": "24 × 3 = 72. The icon looks as large as before, only finer.",
+  "num.i26": "What changed? Tap one. Then tap the check mark.",
+  "num.i26.why": "The same 600 are spread over a larger width. So each one can be seen.",
+  "num.i27": "Is this a mistake? Tap one. Then tap the check mark.",
+  "num.i27.why": "From far away the eye cannot part the single dots. For a page in your hand 30 would be coarse.",
+  "num.i28": "Why can this happen? Tap one. Then tap the check mark.",
+  "num.i28.why": "A screen sends out light, ink only takes some away. Make a test print before you order many.",
+  "num.i29": "What was forgotten? Tap one. Then tap the check mark.",
+  "num.i29.why": "The cut was a little off. With color past the line nobody would have noticed.",
+  "num.i30": "What does the phone version need? Tap one. Then tap the check mark.",
+  "num.i30.why": "Paper has one size, screens have many. The parts must be able to move under one another.",
+  "num.i31": "What does a paper reader need instead? Tap one. Then tap the check mark.",
+  "num.i31.why": "Paper cannot be clicked. Give a short address or a code, and the most needed facts as well.",
+  "num.i32": "What is different? Tap one. Then tap the check mark.",
+  "num.i32.why": "For the paper you need a note or a new print. That is why one checks paper so carefully before.",
+  "num.i33": "What is wrong with this sentence? Tap one. Then tap the check mark.",
+  "num.i33.why": "72 comes from early computers. Today many phones have several hundred.",
+  "num.i34": "Which point speaks for paper? Tap one. Then tap the check mark.",
+  "num.i34.why": "Each medium has its strong side. You could also offer both.",
+  "where": "You plan a notice. Where do you have to ask this? Tap one. Then tap the check mark.",
+  "where.p": "It has to do with sheets, ink, folding, cutting or hanging up.",
+  "where.s": "Only a page on a screen can load, change its width, move, follow a user’s settings, be tapped, typed into or read out by a program.",
+  "where.b": "It is about the content and its readers, and those are the same in both places."
+ }
+}

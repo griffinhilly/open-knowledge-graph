@@ -1,0 +1,186 @@
+{
+ "title": "Reading an argument fairly",
+ "intro": "You are learning to find the most sensible reading that the words allow, and to answer that one. You also learn where this stops.",
+ "errors": {
+  "builds-a-straw-man": {
+   "means": "You took the version that is easy to beat. The strong word may have stood out.",
+   "next": "Ask which small word has fallen out."
+  },
+  "puts-in-too-much": {
+   "means": "You added something that was not said. You may know more about the matter and want to help.",
+   "next": "Point at the words where it is said."
+  },
+  "misses-the-stretch": {
+   "means": "You may not see that the answer fights something else. It can sound strong.",
+   "next": "Ask whether the first speaker would say, “Yes, that is what I meant.”"
+  },
+  "takes-a-slip-for-the-point": {
+   "means": "You took a hit on the wording for a hit on the claim. The correction may well be right.",
+   "next": "Mend the slip. Does the claim still stand?"
+  },
+  "finds-every-no-unfair": {
+   "means": "You took a fair objection for a twisted one. A no can feel like an attack.",
+   "next": "Ask which words of the first speaker the answer takes up."
+  },
+  "calls-a-slip-a-stretch": {
+   "means": "The answer picks on words that were said. It can feel unfair, but nothing was twisted.",
+   "next": "Find the words that the answer picks on. Were they said?"
+  }
+ },
+ "tasks": {
+  "the-fairest-reading": {
+   "title": "The fairest reading",
+   "about": "This checks that you can find the fairest reading of a sentence."
+  },
+  "does-it-meet-the-argument": {
+   "title": "Does it meet the argument?",
+   "about": "This checks that you can tell what an answer really strikes."
+  },
+  "build-it-up-then-object": {
+   "title": "Build it up, then object",
+   "materials": "paper and a pencil",
+   "setup": "Somebody says: {s}",
+   "say": "Cross out what is only noise. What is left?\nWrite the view as strongly as you honestly can, in two sentences. Add no facts that you do not know.\nTest it: would the speaker say, “Yes, that is what I mean, and better than I said it”?\nCompare with this one: {v}.\nNow write the best objection to your strong version, not to the first sentence. One possible objection:\n{o}\nWhich of the two convinces you more right now? What would change that?",
+   "watch": [
+    {
+     "see": "If your strong version is a different view:",
+     "means": "Too much has been put in.",
+     "next": "Find which part of it stands in the first sentence."
+    },
+    {
+     "see": "If your objection hits only the first sentence:",
+     "means": "The strong version still stands.",
+     "next": "Cover the first sentence and read on."
+    },
+    {
+     "see": "If it is hard because you dislike the view:",
+     "means": "That is when it is worth the most.",
+     "next": "Think of somebody you like who might hold it, and how they would say it."
+    }
+   ]
+  },
+  "where-charity-ends": {
+   "title": "Where charity ends",
+   "materials": "paper and a pencil",
+   "setup": "A made-up case:\n{c}",
+   "say": "Is there a claim with a reason in it? Underline it.\nIf so, write the fairest reading and answer that.\nIf not, write what you do instead. You do not owe an answer to an insult, a threat or pressure.\nCompare: {g}.\nHow can you see the difference between a rough argument and an attack? Write two signs.\nWrite one sentence that you could say to end such a talk.",
+   "watch": [
+    {
+     "see": "If you look for a kind meaning in an insult:",
+     "means": "It is not your job to excuse it.",
+     "next": "Ask whether it gives a reason that you could check."
+    },
+    {
+     "see": "If you take every rough word as an attack:",
+     "means": "Some people are only in a hurry.",
+     "next": "Ask once: “What do you mean by that?”"
+    },
+    {
+     "see": "If you think that being fair means staying:",
+     "means": "You can be fair to an argument and still leave. Nobody has to stay with somebody who hurts them.",
+     "next": "Think about who can stand beside you."
+    }
+   ],
+   "safety": "A picture, a threat, sexual talk or somebody who wants to meet: it is never your fault, also when you answered, sent something or paid. You may still tell and get help.\nWhat you can do alone: send nothing more, pay nothing, do not go to meet them. Report the account to the site, then block it. Keep your profile and the messages. Do not copy the picture or send it on.\nWith an adult you trust: tell one today. If the first one does not help, tell another.\nIn the US: report.cybertip.org or 1-800-843-5678, day and night. No adult to turn to: gethelp@ncmec.org.\nFree help to take pictures down without uploading them: takeitdown.ncmec.org.\nA person is hurting you, at home or elsewhere: call Childhelp, 1-800-422-4453, or text GO to that number. A shared device can show what was looked at.\nThoughts of dying or of hurting yourself: call or text 988, day or night.\n911 if there is danger now."
+  }
+ },
+ "lines": {
+  "mean.i1": "Which reading is the fairest? Tap one. Then tap the check mark.",
+  "mean.i1.why": "Only the table is meant. Of the brain there is no word.",
+  "mean.i2": "Which reading is the fairest? Tap one. Then tap the check mark.",
+  "mean.i2.why": "It is a doubt, and it asks for a reason.",
+  "mean.i3": "Which reading is the fairest? Tap one. Then tap the check mark.",
+  "mean.i3.why": "Fridays are meant. A study is not mentioned.",
+  "mean.i4": "Which reading is the fairest? Tap one. Then tap the check mark.",
+  "mean.i4.why": "The words “at least” set the limit.",
+  "mean.i5": "Which reading is the fairest? Tap one. Then tap the check mark.",
+  "mean.i5.why": "A joke here means: not to be taken seriously.",
+  "mean.i6": "Which reading is the fairest? Tap one. Then tap the check mark.",
+  "mean.i6.why": "“Never” is said in annoyance. The wish behind it is clear, the sea is not in it.",
+  "mean.i7": "Which reading is the fairest? Tap one. Then tap the check mark.",
+  "mean.i7.why": "“Think twice” is no ban.",
+  "mean.i8": "Which reading is the fairest? Tap one. Then tap the check mark.",
+  "mean.i8.why": "It compares. It does not throw anything away.",
+  "mean.i9": "Which reading is the fairest? Tap one. Then tap the check mark.",
+  "mean.i9.why": "Larger cages are asked for, and that is not the end of zoos.",
+  "mean.i10": "Which reading is the fairest? Tap one. Then tap the check mark.",
+  "mean.i10.why": "Read strictly it is easy to beat. The fair reading is the stronger one.",
+  "mean.i11": "Which reading is the fairest? Tap one. Then tap the check mark.",
+  "mean.i11.why": "“More” is not “everything”.",
+  "mean.i12": "Which reading is the fairest? Tap one. Then tap the check mark.",
+  "mean.i12.why": "“Nobody” stands for “hardly anybody”. What the poet wanted is not said.",
+  "mean.i13": "Which reading is the fairest? Tap one. Then tap the check mark.",
+  "mean.i13.why": "To ask is not yet to let decide.",
+  "mean.i14": "Which reading is the fairest? Tap one. Then tap the check mark.",
+  "mean.i14.why": "A warning for one place and one time.",
+  "mean.i15": "Which reading is the fairest? Tap one. Then tap the check mark.",
+  "mean.i15.why": "“Often” is the version that can be defended.",
+  "mean.i16": "Which reading is the fairest? Tap one. Then tap the check mark.",
+  "mean.i16.why": "It speaks of getting ready in the morning, not of money or of looks.",
+  "mean.i17": "Which reading is the fairest? Tap one. Then tap the check mark.",
+  "mean.i17.why": "One idea is meant.",
+  "mean.i18": "Which reading is the fairest? Tap one. Then tap the check mark.",
+  "mean.i18.why": "Free for the learner. Somebody else can pay the teacher.",
+  "mean.i19": "Which reading is the fairest? Tap one. Then tap the check mark.",
+  "mean.i19.why": "We say “must” when we mean “I would be glad”.",
+  "mean.i20": "Which reading is the fairest? Tap one. Then tap the check mark.",
+  "mean.i20.why": "It says that things look bad, and no more.",
+  "mean.i21": "Which reading is the fairest? Tap one. Then tap the check mark.",
+  "mean.i21.why": "“Real” means “good” here.",
+  "mean.i22": "Which reading is the fairest? Tap one. Then tap the check mark.",
+  "mean.i22.why": "It is a friendly push, not a finding.",
+  "mean.i23": "Which reading is the fairest? Tap one. Then tap the check mark.",
+  "mean.i23.why": "The small groups are the whole point.",
+  "mean.i24": "Which reading is the fairest? Tap one. Then tap the check mark.",
+  "mean.i24.why": "Taken fairly, it is about many people and a feeling.",
+  "mean.i25": "Which reading is the fairest? Tap one. Then tap the check mark.",
+  "mean.i25.why": "It has the form of a question and is a proposal.",
+  "mean.i26": "Which reading is the fairest? Tap one. Then tap the check mark.",
+  "mean.i26.why": "Only that one, and why is not said.",
+  "mean.i27": "Which reading is the fairest? Tap one. Then tap the check mark.",
+  "mean.i27.why": "“Too” puts them beside the others, not above.",
+  "mean.i28": "Which reading is the fairest? Tap one. Then tap the check mark.",
+  "mean.i28.why": "It is a picture for noise.",
+  "mean.i29": "Which reading is the fairest? Tap one. Then tap the check mark.",
+  "mean.i29.why": "First this, then that. It does not say no to the stage.",
+  "mean.i30": "Which reading is the fairest? Tap one. Then tap the check mark.",
+  "mean.i30.why": "“Some” is in the sentence, so it must be in the reading.",
+  "hit": "What does the answer strike? Tap one. Then tap the check mark.",
+  "hit.me": "It goes for the claim or its reason.",
+  "hit.di": "It has been made larger or turned into something else.",
+  "hit.sl": "The slip can be mended, and the point still stands.",
+  "hit.r1": "It goes for just that reason: is it unsafe without lamps?",
+  "hit.r2": "It is about cost, and so was the reason.",
+  "hit.r3": "It strikes the poll on which all rests.",
+  "hit.r4": "Three cases do not settle it, but they bear on what she said.",
+  "hit.r5": "It grants a part and sets a limit to the rest.",
+  "hit.r6": "The very reason, being tired, is turned over.",
+  "hit.r7": "If the dates are right, the claim falls.",
+  "hit.r8": "It takes the reason seriously and asks how it could work.",
+  "hit.r9": "It shows why the test is not enough.",
+  "hit.r10": "It names a cost of the very thing that Jo wants.",
+  "hit.r11": "It takes the rule as it was meant and applies it.",
+  "hit.r12": "A path has become a forest.",
+  "hit.r13": "Of meals only was the talk.",
+  "hit.r14": "Cem said “some”.",
+  "hit.r15": "One book has become the whole writer.",
+  "hit.r16": "Nobody spoke of closing.",
+  "hit.r17": "To ask has turned into to decide.",
+  "hit.r18": "He was not against apps. He spoke of “alone”.",
+  "hit.r19": "Less on one day is not never.",
+  "hit.r20": "“A little more” has become “everything”.",
+  "hit.r21": "It is about the order of things only.",
+  "hit.r22": "To think first is no ban.",
+  "hit.r23": "The grammar is mended and the path as dark as before.",
+  "hit.r24": "It holds on to “never” and says nothing about Sunday.",
+  "hit.r25": "One year more or less changes nothing about the width.",
+  "hit.r26": "The number is a manner of speaking. She wants quiet.",
+  "hit.r27": "True, and the room is still too small.",
+  "hit.r28": "With “most” it would stand just as well. That is what one should answer.",
+  "hit.r29": "It fights a figure of speech.",
+  "hit.r30": "A spelling mistake says nothing about the yard.",
+  "hit.r31": "He has put it right himself. For the bag both are enough.",
+  "hit.r32": "It picks at the way of speaking.",
+  "hit.r33": "Take the bush away, and the point still stands."
+ }
+}

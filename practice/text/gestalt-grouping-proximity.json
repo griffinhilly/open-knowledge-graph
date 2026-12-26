@@ -1,0 +1,191 @@
+{
+ "title": "Grouping by closeness",
+ "intro": "You are learning how gaps make groups. What counts is each gap compared with the others.",
+ "errors": {
+  "takes-the-wrong-direction": {
+   "means": "The number you read first can easily stick, whichever direction it belongs to.",
+   "next": "Ask which neighbor is nearer: the one beside or the one below."
+  },
+  "sees-order-in-equal-gaps": {
+   "means": "You may expect lines, as you do when reading.",
+   "next": "Compare the two numbers."
+  },
+  "looks-at-one-gap": {
+   "means": "It is easy to judge one gap by itself.",
+   "next": "Look at the other gaps and compare."
+  },
+  "always-wins": {
+   "means": "You may have learned that closeness beats everything.",
+   "next": "Ask what happens if the gaps differ a little and the colors a lot."
+  },
+  "adds-before-moving": {
+   "means": "It can seem that a sign must be added to make a group.",
+   "next": "Try what happens if you only move things."
+  }
+ },
+ "tasks": {
+  "rows-columns-or-neither": {
+   "title": "Rows or columns?",
+   "about": "This checks that you can tell from two gaps what will be seen."
+  },
+  "one-gap-is-wrong": {
+   "title": "One wrong gap",
+   "about": "This checks that you can find a misleading gap and judge claims about closeness."
+  },
+  "when-does-it-turn": {
+   "title": "When does it turn?",
+   "materials": "sixteen {t}, ruler, paper, pencil",
+   "setup": "You have sixteen {t}. Lay a field of four by four, with all gaps 2 centimeters.",
+   "say": "Do you see rows, columns or neither? Leave the gaps up and down as they are. Widen the gaps side by side by half a centimeter each time. After each step, look away, look back and write what you see first. When do you see columns? Divide the side gap by the other gap.\nThen color or turn over every second row, so that rows look alike. How much wider must the side gaps be now? Compare with somebody else, or try again tomorrow.",
+   "watch": [
+    {
+     "see": "If you see columns at the first step:",
+     "means": "You know what is coming.",
+     "next": "Let somebody who does not know the plan look."
+    },
+    {
+     "see": "If colored rows make the turn come later:",
+     "means": "Likeness pulls the other way.",
+     "next": "Finish this sentence: “Here color holds against closeness until …”"
+    },
+    {
+     "see": "If the picture jumps back and forth:",
+     "means": "That is the zone where neither wins.",
+     "next": "Write down where it starts and where it ends."
+    }
+   ],
+   "safety": "Keep coins and beans away from children under 3, anyone who mouths things, and pets."
+  },
+  "mend-it-by-moving": {
+   "title": "Mend it by moving",
+   "materials": "six slips of paper, pencil, ruler",
+   "setup": "Your six things:\n{l}",
+   "say": "Write each on a slip. Decide on the groups and write them down secretly. Lay the slips in any order with equal gaps, then move them. Use no lines and no colors. Turn them face down without shifting them. Do the backs still show groups?\nLet somebody count the groups, or look again after ten minutes. Is the smallest gap between groups larger than the largest gap inside one? How many times? One slip fits two groups: where did you put it, and why?",
+   "watch": [
+    {
+     "see": "If somebody counts more groups than you meant:",
+     "means": "A gap inside a group is too large.",
+     "next": "Compare it with the gap between the groups."
+    },
+    {
+     "see": "If the slips stand in one long line:",
+     "means": "That works, but you have two directions to use.",
+     "next": "Try rows with a wider gap below."
+    },
+    {
+     "see": "If the groups were seen but not what they mean:",
+     "means": "Gaps join, and words explain.",
+     "next": "Add one word above each group."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "field": "All things in the field look alike. What will most people see? Tap one. Then tap the check mark.",
+  "field.r": "The gap to the side is the smaller one.",
+  "field.c": "The gap up and down is the smaller one.",
+  "field.n": "The two gaps are equal.",
+  "field.w1": "Beside: 3 mm. Above and below: 9 mm. The neighbor beside is nearer, so the eye joins rows.",
+  "field.w2": "Beside: 4 cm. Above and below: 7 cm. The neighbor beside is nearer, so the eye joins rows.",
+  "field.w3": "Beside: 20 cm. Above and below: 60 cm. The neighbor beside is nearer, so the eye joins rows.",
+  "field.w4": "Beside: 20 px. Above and below: 48 px. The neighbor beside is nearer, so the eye joins rows.",
+  "field.w5": "Beside: 6 mm. Above and below: 10 mm. The neighbor beside is nearer, so the eye joins rows.",
+  "field.w6": "Beside: 3 mm. Above and below: 5 mm. The neighbor beside is nearer, so the eye joins rows.",
+  "field.w7": "Beside: 40 cm. Above and below: 70 cm. The neighbor beside is nearer, so the eye joins rows.",
+  "field.w8": "Beside: 2 mm. Above and below: 4 mm. The neighbor beside is nearer, so the eye joins rows.",
+  "field.w9": "Beside: 7 mm. Above and below: 12 mm. The neighbor beside is nearer, so the eye joins rows.",
+  "field.w10": "Beside: 3 cm. Above and below: 9 cm. The neighbor beside is nearer, so the eye joins rows.",
+  "field.w11": "Beside: 40 cm. Above and below: 70 cm. The neighbor beside is nearer, so the eye joins rows.",
+  "field.w12": "Beside: 8 px. Above and below: 24 px. The neighbor beside is nearer, so the eye joins rows.",
+  "field.w13": "Beside: 5 mm. Above and below: 12 mm. The neighbor beside is nearer, so the eye joins rows.",
+  "field.w14": "Beside: 6 mm. Above and below: 10 mm. The neighbor beside is nearer, so the eye joins rows.",
+  "field.w15": "Beside: 36 px. Above and below: 12 px. The neighbor above or below is nearer, so the eye joins columns.",
+  "field.w16": "Beside: 7 mm. Above and below: 4 mm. The neighbor above or below is nearer, so the eye joins columns.",
+  "field.w17": "Beside: 6 mm. Above and below: 2 mm. The neighbor above or below is nearer, so the eye joins columns.",
+  "field.w18": "Beside: 60 cm. Above and below: 25 cm. The neighbor above or below is nearer, so the eye joins columns.",
+  "field.w19": "Beside: 10 mm. Above and below: 6 mm. The neighbor above or below is nearer, so the eye joins columns.",
+  "field.w20": "Beside: 5 mm. Above and below: 3 mm. The neighbor above or below is nearer, so the eye joins columns.",
+  "field.w21": "Beside: 14 cm. Above and below: 8 cm. The neighbor above or below is nearer, so the eye joins columns.",
+  "field.w22": "Beside: 40 cm. Above and below: 20 cm. The neighbor above or below is nearer, so the eye joins columns.",
+  "field.w23": "Beside: 48 px. Above and below: 28 px. The neighbor above or below is nearer, so the eye joins columns.",
+  "field.w24": "Beside: 9 mm. Above and below: 3 mm. The neighbor above or below is nearer, so the eye joins columns.",
+  "field.w25": "Beside: 7 mm. Above and below: 4 mm. The neighbor above or below is nearer, so the eye joins columns.",
+  "field.w26": "Beside: 30 cm. Above and below: 10 cm. The neighbor above or below is nearer, so the eye joins columns.",
+  "field.w27": "Beside: 12 mm. Above and below: 5 mm. The neighbor above or below is nearer, so the eye joins columns.",
+  "field.w28": "Beside: 15 cm. Above and below: 15 cm. Both are equally near, so neither rows nor columns stand out.",
+  "field.w29": "Beside: 4 mm. Above and below: 4 mm. Both are equally near, so neither rows nor columns stand out.",
+  "field.w30": "Beside: 6 mm. Above and below: 6 mm. Both are equally near, so neither rows nor columns stand out.",
+  "field.w31": "Beside: 5 cm. Above and below: 5 cm. Both are equally near, so neither rows nor columns stand out.",
+  "field.w32": "Beside: 80 cm. Above and below: 80 cm. Both are equally near, so neither rows nor columns stand out.",
+  "field.w33": "Beside: 28 px. Above and below: 28 px. Both are equally near, so neither rows nor columns stand out.",
+  "field.w34": "Beside: 9 mm. Above and below: 9 mm. Both are equally near, so neither rows nor columns stand out.",
+  "field.w35": "Beside: 10 mm. Above and below: 10 mm. Both are equally near, so neither rows nor columns stand out.",
+  "field.w36": "Beside: 60 cm. Above and below: 60 cm. Both are equally near, so neither rows nor columns stand out.",
+  "field.w37": "Beside: 3 mm. Above and below: 3 mm. Both are equally near, so neither rows nor columns stand out.",
+  "field.w38": "Beside: 4 mm. Above and below: 4 mm. Both are equally near, so neither rows nor columns stand out.",
+  "field.w39": "Beside: 6 cm. Above and below: 6 cm. Both are equally near, so neither rows nor columns stand out.",
+  "field.w40": "Beside: 50 cm. Above and below: 50 cm. Both are equally near, so neither rows nor columns stand out.",
+  "gap.i1": "Which gap must change? Tap one. Then tap the check mark.",
+  "gap.i1.why": "These two belong together, but the gap is 6. Inside a group it should be 2.",
+  "gap.i2": "One gap tells the wrong story. Which? Tap one. Then tap the check mark.",
+  "gap.i2.why": "Here a new group begins, but the gap is only 3. It should be as wide as a gap between groups.",
+  "gap.i3": "Where does the draft join or part the wrong things? Tap one. Then tap the check mark.",
+  "gap.i3.why": "These two belong together, but the gap is 12. Inside a group it should be 4.",
+  "gap.i4": "Which gap must change? Tap one. Then tap the check mark.",
+  "gap.i4.why": "Here a new group begins, but the gap is only 5. It should be as wide as a gap between groups.",
+  "gap.i5": "One gap tells the wrong story. Which? Tap one. Then tap the check mark.",
+  "gap.i5.why": "These two belong together, but the gap is 18. Inside a group it should be 6.",
+  "gap.i6": "Where does the draft join or part the wrong things? Tap one. Then tap the check mark.",
+  "gap.i6.why": "These two belong together, but the gap is 6. Inside a group it should be 2.",
+  "gap.i7": "Which gap must change? Tap one. Then tap the check mark.",
+  "gap.i7.why": "Here a new group begins, but the gap is only 3. It should be as wide as a gap between groups.",
+  "gap.i8": "One gap tells the wrong story. Which? Tap one. Then tap the check mark.",
+  "gap.i8.why": "These two belong together, but the gap is 12. Inside a group it should be 4.",
+  "gap.i9": "Where does the draft join or part the wrong things? Tap one. Then tap the check mark.",
+  "gap.i9.why": "Here a new group begins, but the gap is only 5. It should be as wide as a gap between groups.",
+  "gap.i10": "Which gap must change? Tap one. Then tap the check mark.",
+  "gap.i10.why": "These two belong together, but the gap is 18. Inside a group it should be 6.",
+  "gap.i11": "One gap tells the wrong story. Which? Tap one. Then tap the check mark.",
+  "gap.i11.why": "These two belong together, but the gap is 6. Inside a group it should be 2.",
+  "gap.i12": "Where does the draft join or part the wrong things? Tap one. Then tap the check mark.",
+  "gap.i12.why": "These two belong together, but the gap is 9. Inside a group it should be 3.",
+  "gap.i13": "Which gap must change? Tap one. Then tap the check mark.",
+  "gap.i13.why": "These two belong together, but the gap is 12. Inside a group it should be 4.",
+  "gap.i14": "One gap tells the wrong story. Which? Tap one. Then tap the check mark.",
+  "gap.i14.why": "Here a new group begins, but the gap is only 5. It should be as wide as a gap between groups.",
+  "gap.i15": "What do most people join first? Tap one. Then tap the check mark.",
+  "gap.i15.why": "The gaps differ very much, 3 against 40. Here closeness has the upper hand.",
+  "gap.i16": "What will probably be seen? Tap one. Then tap the check mark.",
+  "gap.i16.why": "The gaps hardly differ, but the colors do. Then likeness can win.",
+  "gap.i17": "What would break this rule? Tap one. Then tap the check mark.",
+  "gap.i17.why": "Against “always” a single counterexample is enough. Try gaps that are nearly equal.",
+  "gap.i18": "Which single move prevents the worst slip? Tap one. Then tap the check mark.",
+  "gap.i18.why": "Neighbors are hit by mistake, and Delete does the most harm. Distance is one help, a question before deleting another.",
+  "gap.i19": "Why are the groups hard to see? Tap one. Then tap the check mark.",
+  "gap.i19.why": "Gaps are compared with each other. Three times as much would be clear at once.",
+  "gap.i20": "What happens to the groups? Tap one. Then tap the check mark.",
+  "gap.i20.why": "The larger gap is still three times the smaller one. The comparison counts.",
+  "gap.i21": "Two groups of six were meant. What is the simplest repair? Tap one. Then tap the check mark.",
+  "gap.i21.why": "Frames around single words say nothing about groups. A gap does it without adding a thing.",
+  "gap.i22": "What do readers ask? Tap one. Then tap the check mark.",
+  "gap.i22.why": "Both captions are equally near. Move one of them away.",
+  "gap.i23": "What can you see, and what can you not know? Tap one. Then tap the check mark.",
+  "gap.i23.why": "Closeness makes us see a group. Whether they belong together must be found out in another way.",
+  "gap.i24": "What does a listener need? Tap one. Then tap the check mark.",
+  "gap.i24.why": "A gap cannot be heard. “Food: ... Cleaning: ...” says it.",
+  "gap.i25": "What gets lost? Tap one. Then tap the check mark.",
+  "gap.i25.why": "Words are groups made by gaps. With equal gaps you must spell your way through.",
+  "gap.i26": "What does this mean for a page? Tap one. Then tap the check mark.",
+  "gap.i26.why": "If two signs agree, the group gets clearer. If they disagree, one weakens the other.",
+  "gap.i27": "What does the box add? Tap one. Then tap the check mark.",
+  "gap.i27.why": "2 against 20 is clear. A box may be wanted for looks, but the group is there without it.",
+  "gap.i28": "From above, the tables are not drawn. Will the groups be clear? Tap one. Then tap the check mark.",
+  "gap.i28.why": "The difference is there but small. With 200 cm between the tables you would see the groups at once.",
+  "gap.i29": "You may move, but not draw. What do you do? Tap one. Then tap the check mark.",
+  "gap.i29.why": "Only the gap where the groups meet has to grow. If all grow, nothing changes in the comparison.",
+  "gap.i30": "What happens in the second photo? Tap one. Then tap the check mark.",
+  "gap.i30.why": "The price is joined to the nearer toy, and that is the one below.",
+  "gap.i31": "What does their closeness in the sky prove about their distance in space? Tap one. Then tap the check mark.",
+  "gap.i31.why": "We see them side by side, but one may be far behind another. Seeing a group is not knowing one."
+ }
+}

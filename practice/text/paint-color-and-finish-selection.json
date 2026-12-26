@@ -1,0 +1,210 @@
+{
+ "title": "Choosing paint color and finish",
+ "intro": "You are learning how light and neighbors change a color. You plan and test with samples, and a grown-up paints.",
+ "errors": {
+  "mixes-the-jobs": {
+   "means": "This gives one part or step the job of another. You may know the names but not each job.",
+   "next": "Say in one sentence what this thing does. Then compare with the group names."
+  },
+  "sure-too-soon": {
+   "means": "This calls something proved that is only possible. One sign may look like the whole story.",
+   "next": "Name one other cause that would leave the same sign."
+  },
+  "more-is-better": {
+   "means": "This takes more force, more product or a bigger size. More does not always help.",
+   "next": "Ask where the extra goes."
+  },
+  "goes-by-the-look": {
+   "means": "This goes by how it looks. What matters may not be visible.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "old-rule": {
+   "means": "This follows a rule that many people repeat. You may have heard it often and never tested it.",
+   "next": "Ask what would have to be true for this rule to work here."
+  },
+  "reads-past-the-case": {
+   "means": "A word or a number in the case was passed over. You may have read fast.",
+   "next": "Read the case again and put a finger on each number, time and place."
+  },
+  "does-not-know-it-yet": {
+   "means": "This answer does not fit the case. This fact may be new to you.",
+   "next": "Read the reason, then find the word in the case that points to it."
+  },
+  "wrong-number": {
+   "means": "This number does not fit. You may have used the wrong size, unit or step.",
+   "next": "Write each number with its unit, then do the sum again."
+  },
+  "goes-by-price": {
+   "means": "Here the price decided alone. You may be seeing only the number at the bottom.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "acts-too-early": {
+   "means": "This starts before one important thing is known. You may want to see progress.",
+   "next": "Ask which single fact could change the plan, and get that first."
+  },
+  "treats-the-trace": {
+   "means": "This cleans or covers the sign and leaves the cause. What is out of sight is not mended.",
+   "next": "Ask what made this, and whether it is still there."
+  },
+  "look-as-l": {
+   "means": "Light plays a part in every color that you see. But the light is not what differs here.",
+   "next": "Ask what is not the same in the two looks."
+  },
+  "look-as-n": {
+   "means": "Other colors are nearly always close by. But they are not what changed the look here.",
+   "next": "Cover the neighbors in your mind: would it still look different?"
+  },
+  "look-as-s": {
+   "means": "Paint that looks different may seem shinier or duller. But the finish is not what differs here.",
+   "next": "Ask whether you would see a mirrored light."
+  }
+ },
+ "tasks": {
+  "what-changed-it": {
+   "title": "What changed it?",
+   "about": "This checks that you can say why one paint looks different."
+  },
+  "choose-and-test": {
+   "title": "Choose and test",
+   "about": "This checks that you can plan a fair test of a color and pick a finish."
+  },
+  "share-the-mix": {
+   "title": "Share the mix",
+   "about": "This checks that you can work with parts of a mix."
+  },
+  "one-color-three-lights": {
+   "title": "One color, many looks",
+   "materials": "Two equal squares from one sheet of colored paper, white paper and a sheet in a strong color. A pencil, and a flashlight or a desk lamp that is already in place.",
+   "setup": "The question of today: {q}.",
+   "say": "Write what you expect.\nSet it up: {do}.\nLook from 6 feet away, then write one sentence: lighter, darker, warmer, cooler?\nSwap the two squares, to be sure that the paper is the same.\nThen compare:\n{key}\nNow the room: name one wall at home where this would matter, and say what you would test there.",
+   "watch": [
+    {
+     "see": "If you see no difference:",
+     "means": "Eyes, lamps and papers differ.",
+     "next": "Try a stronger color around it or a darker room."
+    },
+    {
+     "see": "If you are sure that the squares are two papers:",
+     "means": "That is how strong the effect is.",
+     "next": "Lay them edge to edge on white."
+    },
+    {
+     "see": "If your sentence says only “nicer”:",
+     "means": "Nice is a taste and no observation.",
+     "next": "Use lighter, darker, warmer or cooler."
+    },
+    {
+     "see": "If you have named a wall at home:",
+     "means": "Now you can plan a real test.",
+     "next": "Ask a grown-up for a large piece of cardboard and a sample."
+    }
+   ],
+   "safety": "Paper and light only; no paint, no wall. The lamp stays where it is; nothing lies on or against a bulb. No flashlight into eyes. Clear plastic: a small sheet, never a bag, away from small children. Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up.",
+   "values": {
+    "the two look different, although they come from one sheet. On white it often seems darker; on a strong color it leans the other way": "The two look different, although they come from one sheet. On white it often seems darker; on a strong color it leans the other way.",
+    "many lamps make it yellower. If you see no change, your lamp is close to daylight": "Many lamps make it yellower. If you see no change, your lamp is close to daylight.",
+    "from the front they are close, from the side the plastic gleams and hides the color. That is sheen": "From the front they are close, from the side the plastic gleams and hides the color. That is sheen.",
+    "most people see the large one as stronger. If you do not, write that down; eyes differ": "Most people see the large one as stronger. If you do not, write that down; eyes differ."
+   }
+  }
+ },
+ "lines": {
+  "chg": "The paint in the can is the same. What makes it look different here? Tap one. Then tap the check mark.",
+  "chg.l": "Another light sends other colors back to the eye.",
+  "chg.n": "The eye compares a color with its neighbors.",
+  "chg.s": "Shine throws light back like a weak mirror.",
+  "chg.c": "Too thin, still wet, or something shows through.",
+  "chg.w1": "Daylight under clouds is bluish.",
+  "chg.w2": "Warm bulbs add yellow and orange.",
+  "chg.w3": "The store and the home have different lamps.",
+  "chg.w4": "Low sun sends mostly warm colors.",
+  "chg.w5": "A higher K number means bluer light.",
+  "chg.w6": "Less light reaches the far end.",
+  "chg.w7": "A north room in the US gets no direct sun for most of the year.",
+  "chg.w8": "Little light leaves little color to see.",
+  "chg.w9": "Next to pure white, any tint stands out.",
+  "chg.w10": "The eye adds the opposite of a strong color.",
+  "chg.w11": "A large field with nothing beside it seems stronger.",
+  "chg.w12": "Next to dark, a middle tone looks lighter.",
+  "chg.w13": "Contrast with black lifts it.",
+  "chg.w14": "Cream and pure white side by side show each other's tint.",
+  "chg.w15": "A strong orange pushes its neighbor toward blue.",
+  "chg.w16": "The old color around the sample pulls the eye.",
+  "chg.w17": "At a flat angle a satin wall mirrors the light.",
+  "chg.w18": "A smooth, shiny film shows color deeper and mirrors more.",
+  "chg.w19": "Gloss draws a bright line along each bump.",
+  "chg.w20": "The film mirrors the lamp.",
+  "chg.w21": "One color, two finishes, two looks.",
+  "chg.w22": "The mirror effect changes with the angle.",
+  "chg.w23": "Rubbing polishes a flat finish.",
+  "chg.w24": "They send back light in different ways.",
+  "chg.w25": "One coat did not cover.",
+  "chg.w26": "Most paint changes as it dries.",
+  "chg.w27": "Filler drinks paint; primer was missing.",
+  "chg.w28": "The ground shows through a thin coat.",
+  "chg.w29": "A pale paint gets fuller with each coat.",
+  "chg.w30": "The stain bleeds through; the leak is found first, then a stain blocker.",
+  "chg.w31": "The pigment had sunk to the bottom.",
+  "chg.w32": "Black shows through; a primer comes first.",
+  "pick.i1": "What is a better test? Tap one. Then tap the check mark.",
+  "pick.i1.why": "A big field shows the color as strongly as the wall will.",
+  "pick.i2": "When else do you look? Tap one. Then tap the check mark.",
+  "pick.i2.why": "The room is used at other hours, in other light.",
+  "pick.i3": "What disturbs the eye? Tap one. Then tap the check mark.",
+  "pick.i3.why": "A white border around the sample stops the yellow from pulling.",
+  "pick.i4": "Why is this no fair test? Tap one. Then tap the check mark.",
+  "pick.i4.why": "Hang them side by side, then move them together.",
+  "pick.i5": "Where will white look more yellow? Tap one. Then tap the check mark.",
+  "pick.i5.why": "The lower the K number, the warmer the light.",
+  "pick.i6": "Which one makes a dim room lighter? Tap one. Then tap the check mark.",
+  "pick.i6.why": "A sends back almost three times as much light.",
+  "pick.i7": "How many units come back? Tap one. Then tap the check mark.",
+  "pick.i7.why": "60 percent of 200 is 120.",
+  "pick.i8": "What does the name tell you? Tap one. Then tap the check mark.",
+  "pick.i8.why": "Names sell; the number and the sample tell.",
+  "pick.i9": "Which sheen fits? Tap one. Then tap the check mark.",
+  "pick.i9.why": "A busy hall needs wiping, and satin stands it.",
+  "pick.i10": "Which sheen hides most? Tap one. Then tap the check mark.",
+  "pick.i10.why": "A flat finish throws no bright lines along the bumps.",
+  "pick.i11": "What do paint makers suggest? Tap one. Then tap the check mark.",
+  "pick.i11.why": "These finishes are easier to wipe; the fan still carries the damp out.",
+  "pick.i12": "Will the paint alone keep mold away? Tap one. Then tap the check mark.",
+  "pick.i12.why": "Damp has to leave; paint cannot carry it out.",
+  "pick.i13": "What is an honest answer? Tap one. Then tap the check mark.",
+  "pick.i13.why": "Taste is theirs, and the sample shows what they will get.",
+  "pick.i14": "What counts more? Tap one. Then tap the check mark.",
+  "pick.i14.why": "A color is chosen for the hours in which people see it.",
+  "pick.i15": "What did the table hide? Tap one. Then tap the check mark.",
+  "pick.i15.why": "Two paints can match in one light and part in another.",
+  "pick.i16": "Will the patch be seen? Tap one. Then tap the check mark.",
+  "pick.i16.why": "Shine must match too.",
+  "pick.i17": "Why does the maker suggest a gray primer? Tap one. Then tap the check mark.",
+  "pick.i17.why": "Some reds are see-through, and a tinted ground helps them cover.",
+  "pick.i18": "What comes before the color? Tap one. Then tap the check mark.",
+  "pick.i18.why": "Chalky paint gives off dust; before 1978 it may hold lead.",
+  "pick.i19": "How much would a wrong gallon cost beyond a jar? Tap one. Then tap the check mark.",
+  "pick.i19.why": "48 less 6 is 42 (prices are invented).",
+  "pick.i20": "Is that so? Tap one. Then tap the check mark.",
+  "pick.i20.why": "Compare the makers' cards and stay with one maker in one room.",
+  "pick.i21": "What will it do? Tap one. Then tap the check mark.",
+  "pick.i21.why": "One color, two finishes: the edge shows by its shine.",
+  "pick.i22": "Why can it fool you? Tap one. Then tap the check mark.",
+  "pick.i22.why": "No two screens show the same blue.",
+  "pick.i23": "Where do you test the wall color? Tap one. Then tap the check mark.",
+  "pick.i23.why": "Carpet and wall will be seen together every day.",
+  "pick.i24": "What comes first? Tap one. Then tap the check mark.",
+  "pick.i24.why": "Many leases ask for the old color back.",
+  "pick.i25": "What is different at your place? Tap one. Then tap the check mark.",
+  "pick.i25.why": "The number is the same, the look is not.",
+  "pick.i26": "What is a clever plan? Tap one. Then tap the check mark.",
+  "pick.i26.why": "Each part gets what its use asks for.",
+  "pick.i27": "When do you judge it? Tap one. Then tap the check mark.",
+  "pick.i27.why": "Paint often dries to another shade.",
+  "pick.i28": "Which sheen makes trouble there? Tap one. Then tap the check mark.",
+  "pick.i28.why": "Light that grazes a shiny wall shows each wave.",
+  "pick.i29": "What is a good way to decide? Tap one. Then tap the check mark.",
+  "pick.i29.why": "Notes from different hours turn taste into something to talk about.",
+  "pick.i30": "Is a new color by itself still a topic for the test? Tap one. Then tap the check mark.",
+  "pick.i30.why": "Work before the first coat nearly always rubs or scrapes the old paint."
+ }
+}

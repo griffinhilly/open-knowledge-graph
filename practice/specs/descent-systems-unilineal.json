@@ -1,0 +1,824 @@
+{
+ "topic": "descent-systems-unilineal",
+ "learner": "self",
+ "understand": {
+  "idea": "descent is a rule that says to which group of kin a person belongs through parents; it chooses among many ancestors",
+  "forms": "patrilineal: through the father; matrilineal: through the mother; both are unilineal, one line. Bilateral: both sides count, and there is no sharp group. Ambilineal: one may choose, or a tie on either side will do. Double descent: one group through the father and another through the mother, for different things",
+  "count": "three generations back everyone has 8 great-grandparents; a unilineal rule picks 1 of these 8 lines; the other 7 are still relatives",
+  "group": "lineage: members can name each link to a shared ancestor; clan: they say that they share an ancestor, but cannot name every link; moiety: one of two halves of a society",
+  "use": "such groups may hold land, choose a head, share duties and rule out marriage within",
+  "people": "Akan of Ghana and Ivory Coast and Khasi of northeast India: through the mother; many peoples, such as the Nuer of South Sudan: through the father; Samoans: a tie on either side; most families in the United States: both sides; Afikpo of Nigeria: double descent",
+  "power": "matrilineal does not mean that women rule: often mothers’ brothers hold offices; who decides must be looked at case by case",
+  "bend": "people bend the rule: adoption, choice, quarrels, new laws; an “ancestor” may be a claim and not a record"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "tells from a case which descent rule is at work"
+  },
+  "trace": {
+   "claim": "explain",
+   "does": "follows a rule through generations and says what it does and does not tell"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "builds a tree and applies several rules to it"
+  },
+  "dispute": {
+   "claim": "transfer",
+   "does": "settles an invented dispute under two rules"
+  }
+ },
+ "errors": {
+  "other-side-vanishes": {
+   "looks": "thinks that the other parent’s kin are no relatives",
+   "suggests": "the group has only one side",
+   "next": "who brings gifts, tells stories, helps?"
+  },
+  "line-is-power": {
+   "looks": "takes descent through mothers for rule by women",
+   "suggests": "both sound like the same thing",
+   "next": "who in fact holds the office?"
+  },
+  "mixes-up-the-rules": {
+   "looks": "mixes up the rules",
+   "suggests": "the names sound alike",
+   "next": "through whom does the child belong?"
+  },
+  "lineage-is-clan": {
+   "looks": "mixes up lineage and clan",
+   "suggests": "both have an ancestor",
+   "next": "can they name every link?"
+  },
+  "rule-without-exception": {
+   "looks": "thinks the rule never bends",
+   "suggests": "a rule sounds firm",
+   "next": "what about adoption, choice, a new law?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-rule-is-at-work",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "which",
+    "groups": {
+     "f": "through the father (patrilineal)",
+     "m": "through the mother (matrilineal)",
+     "a": "one side or the other, by choice",
+     "b": "both sides count alike (bilateral)"
+    },
+    "items": [
+     {
+      "t": "Ada’s children belong to her husband’s group, not to hers.",
+      "g": "f",
+      "e": {
+       "m": "mixes-up-the-rules",
+       "a": "mixes-up-the-rules",
+       "b": "mixes-up-the-rules"
+      }
+     },
+     {
+      "t": "The land goes from a man to his sons.",
+      "g": "f",
+      "e": {
+       "m": "mixes-up-the-rules",
+       "a": "mixes-up-the-rules",
+       "b": "mixes-up-the-rules"
+      }
+     },
+     {
+      "t": "He and his father’s brother’s son are of one group.",
+      "g": "f",
+      "e": {
+       "m": "mixes-up-the-rules",
+       "a": "mixes-up-the-rules",
+       "b": "mixes-up-the-rules"
+      }
+     },
+     {
+      "t": "A daughter is born into her father’s line and stays in it when she marries.",
+      "g": "f",
+      "e": {
+       "m": "mixes-up-the-rules",
+       "a": "mixes-up-the-rules",
+       "b": "mixes-up-the-rules"
+      }
+     },
+     {
+      "t": "To say who he is, he names his father, his father’s father, and so on.",
+      "g": "f",
+      "e": {
+       "m": "mixes-up-the-rules",
+       "a": "mixes-up-the-rules",
+       "b": "mixes-up-the-rules"
+      }
+     },
+     {
+      "t": "Two brothers’ children share a group; a sister’s children do not.",
+      "g": "f",
+      "e": {
+       "m": "mixes-up-the-rules",
+       "a": "mixes-up-the-rules",
+       "b": "mixes-up-the-rules"
+      }
+     },
+     {
+      "t": "My father’s sister is of my group, her son is not.",
+      "g": "f",
+      "e": {
+       "m": "mixes-up-the-rules",
+       "a": "mixes-up-the-rules",
+       "b": "mixes-up-the-rules"
+      }
+     },
+     {
+      "t": "The old gate is kept by those who descend from one man through men only.",
+      "g": "f",
+      "e": {
+       "m": "mixes-up-the-rules",
+       "a": "mixes-up-the-rules",
+       "b": "mixes-up-the-rules"
+      }
+     },
+     {
+      "t": "Kofi’s heir is his sister’s son.",
+      "g": "m",
+      "e": {
+       "f": "mixes-up-the-rules",
+       "a": "mixes-up-the-rules",
+       "b": "mixes-up-the-rules"
+      }
+     },
+     {
+      "t": "Among the Khasi the youngest daughter gets the family house.",
+      "g": "m",
+      "e": {
+       "f": "mixes-up-the-rules",
+       "a": "mixes-up-the-rules",
+       "b": "mixes-up-the-rules"
+      }
+     },
+     {
+      "t": "Two sisters’ children share a group; a brother’s children do not.",
+      "g": "m",
+      "e": {
+       "f": "mixes-up-the-rules",
+       "a": "mixes-up-the-rules",
+       "b": "mixes-up-the-rules"
+      }
+     },
+     {
+      "t": "A man’s own children belong to his wife’s group.",
+      "g": "m",
+      "e": {
+       "f": "mixes-up-the-rules",
+       "a": "mixes-up-the-rules",
+       "b": "mixes-up-the-rules"
+      }
+     },
+     {
+      "t": "She names her mother, her mother’s mother, and so on.",
+      "g": "m",
+      "e": {
+       "f": "mixes-up-the-rules",
+       "a": "mixes-up-the-rules",
+       "b": "mixes-up-the-rules"
+      }
+     },
+     {
+      "t": "The head of the house is an old man; the heir will be his sister’s child.",
+      "g": "m",
+      "e": {
+       "f": "mixes-up-the-rules",
+       "a": "mixes-up-the-rules",
+       "b": "mixes-up-the-rules"
+      }
+     },
+     {
+      "t": "My mother’s brother is of my group, his son is not.",
+      "g": "m",
+      "e": {
+       "f": "mixes-up-the-rules",
+       "a": "mixes-up-the-rules",
+       "b": "mixes-up-the-rules"
+      }
+     },
+     {
+      "t": "The rice land belongs to a grandmother, her daughters and their children.",
+      "g": "m",
+      "e": {
+       "f": "mixes-up-the-rules",
+       "a": "mixes-up-the-rules",
+       "b": "mixes-up-the-rules"
+      }
+     },
+     {
+      "t": "At eighteen Tui settles in the group of his mother’s father; his brother stays in the father’s.",
+      "g": "a",
+      "e": {
+       "f": "mixes-up-the-rules",
+       "m": "mixes-up-the-rules",
+       "b": "mixes-up-the-rules"
+      }
+     },
+     {
+      "t": "One may join any house to which one has a tie, through man or woman.",
+      "g": "a",
+      "e": {
+       "f": "mixes-up-the-rules",
+       "m": "mixes-up-the-rules",
+       "b": "mixes-up-the-rules"
+      }
+     },
+     {
+      "t": "She changes to her grandmother’s group because there is land there.",
+      "g": "a",
+      "e": {
+       "f": "mixes-up-the-rules",
+       "m": "mixes-up-the-rules",
+       "b": "mixes-up-the-rules"
+      }
+     },
+     {
+      "t": "Whoever helps and lives there counts, on whichever side the tie lies.",
+      "g": "a",
+      "e": {
+       "f": "mixes-up-the-rules",
+       "m": "mixes-up-the-rules",
+       "b": "mixes-up-the-rules"
+      }
+     },
+     {
+      "t": "The couple decides for each child in which of the two groups it will grow up.",
+      "g": "a",
+      "e": {
+       "f": "mixes-up-the-rules",
+       "m": "mixes-up-the-rules",
+       "b": "mixes-up-the-rules"
+      }
+     },
+     {
+      "t": "He could claim four houses; he serves in one.",
+      "g": "a",
+      "e": {
+       "f": "mixes-up-the-rules",
+       "m": "mixes-up-the-rules",
+       "b": "mixes-up-the-rules"
+      }
+     },
+     {
+      "t": "The meeting asks: “Through whom do you come to us?” Either parent will do.",
+      "g": "a",
+      "e": {
+       "f": "mixes-up-the-rules",
+       "m": "mixes-up-the-rules",
+       "b": "mixes-up-the-rules"
+      }
+     },
+     {
+      "t": "Three sisters belong to three groups, each by her own decision.",
+      "g": "a",
+      "e": {
+       "f": "mixes-up-the-rules",
+       "m": "mixes-up-the-rules",
+       "b": "mixes-up-the-rules"
+      }
+     },
+     {
+      "t": "Aunts from both sides come to the birthday, and nobody asks which is which.",
+      "g": "b",
+      "e": {
+       "f": "mixes-up-the-rules",
+       "m": "mixes-up-the-rules",
+       "a": "mixes-up-the-rules"
+      }
+     },
+     {
+      "t": "“Cousin” is used for the children of all uncles and aunts.",
+      "g": "b",
+      "e": {
+       "f": "mixes-up-the-rules",
+       "m": "mixes-up-the-rules",
+       "a": "mixes-up-the-rules"
+      }
+     },
+     {
+      "t": "Both grandmothers leave her something, with no difference.",
+      "g": "b",
+      "e": {
+       "f": "mixes-up-the-rules",
+       "m": "mixes-up-the-rules",
+       "a": "mixes-up-the-rules"
+      }
+     },
+     {
+      "t": "Only full brothers and sisters have exactly the same circle of kin.",
+      "g": "b",
+      "e": {
+       "f": "mixes-up-the-rules",
+       "m": "mixes-up-the-rules",
+       "a": "mixes-up-the-rules"
+      }
+     },
+     {
+      "t": "The circle of kin has no name; it is drawn afresh around each person.",
+      "g": "b",
+      "e": {
+       "f": "mixes-up-the-rules",
+       "m": "mixes-up-the-rules",
+       "a": "mixes-up-the-rules"
+      }
+     },
+     {
+      "t": "He calls four people grandparent, and all four are equally close by rule.",
+      "g": "b",
+      "e": {
+       "f": "mixes-up-the-rules",
+       "m": "mixes-up-the-rules",
+       "a": "mixes-up-the-rules"
+      }
+     },
+     {
+      "t": "By law a child inherits from mother and father in the same way.",
+      "g": "b",
+      "e": {
+       "f": "mixes-up-the-rules",
+       "m": "mixes-up-the-rules",
+       "a": "mixes-up-the-rules"
+      }
+     },
+     {
+      "t": "For the feast she counts up kin through all sides until the hall is full.",
+      "g": "b",
+      "e": {
+       "f": "mixes-up-the-rules",
+       "m": "mixes-up-the-rules",
+       "a": "mixes-up-the-rules"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "follow-the-line",
+   "can": "trace",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "trace",
+    "items": [
+     {
+      "id": "i1",
+      "show": "2 parents, 4 grandparents, ...",
+      "a": "8",
+      "no": {
+       "6": "mixes-up-the-rules",
+       "16": "mixes-up-the-rules"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The rule: my mother, her mother, her mother.",
+      "a": "1",
+      "no": {
+       "4": "mixes-up-the-rules",
+       "8": "mixes-up-the-rules"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A rule picks 1 of 8 great-grandparents for the line.",
+      "a": "relatives as well, only not of this line",
+      "no": {
+       "strangers, since the line leaves them out": "other-side-vanishes",
+       "members of the same line, further off": "mixes-up-the-rules"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Rule: through the mother. Efua’s mother is of the Leopard clan, her father of the Crow clan.",
+      "a": "Leopard",
+      "no": {
+       "Crow": "mixes-up-the-rules",
+       "both of them": "mixes-up-the-rules"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Rule: through the mother. Kwame is of the Leopard clan. His wife is of the Crow clan.",
+      "a": "Crow",
+      "no": {
+       "Leopard": "mixes-up-the-rules",
+       "neither of them": "other-side-vanishes"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Rule: through the mother. Kwame is of the Leopard clan.",
+      "a": "his sister’s children",
+      "no": {
+       "his own children": "mixes-up-the-rules",
+       "his brother’s children": "mixes-up-the-rules"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Rule: through the father. Kwame is of the Leopard clan.",
+      "a": "his brother’s children",
+      "no": {
+       "his sister’s children": "mixes-up-the-rules",
+       "his wife’s children by her first husband": "mixes-up-the-rules"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Among the Akan of Ghana, belonging goes through the mother. The head of the lineage is often a man, chosen by its members.",
+      "a": "the line is one thing, the office another",
+      "no": {
+       "the rule there really goes through the father": "mixes-up-the-rules",
+       "that women there decide about everything": "line-is-power"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“They count through the mother, so women rule.”",
+      "a": "who decides on land, money and offices",
+      "no": {
+       "whether the clans have animal names": "lineage-is-clan",
+       "how many daughters each family has": "line-is-power"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "All 60 members can name each step up to Old Anna, born in 1850.",
+      "a": "a lineage",
+      "no": {
+       "a clan": "lineage-is-clan",
+       "a moiety": "lineage-is-clan"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "3,000 people say that they descend from a woman who came out of the lake. No one can name the steps.",
+      "a": "a clan",
+      "no": {
+       "a lineage": "lineage-is-clan",
+       "a household": "lineage-is-clan"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A town has only two groups, Summer and Winter. Everyone is born into one of them.",
+      "a": "one of two halves",
+      "no": {
+       "a very small clan": "lineage-is-clan",
+       "a rule about homes": "mixes-up-the-rules"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A village wants each field to belong to one group, and each person to one group.",
+      "a": "through one parent only",
+      "no": {
+       "through both sides alike": "mixes-up-the-rules",
+       "through friends and neighbors": "other-side-vanishes"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "In a bilateral family Ana counts cousins on both sides. Her cousin Leo counts his, and they are partly others.",
+      "a": "each person has a circle of their own",
+      "no": {
+       "Ana and Leo are not really cousins": "other-side-vanishes",
+       "Leo has miscounted his cousins": "mixes-up-the-rules"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Everyone there has belonged to one group through the father, for example for a place to live, and to another through the mother, for example for farm land.",
+      "a": "two lines side by side, for different things",
+      "no": {
+       "a free choice between one line and the other": "mixes-up-the-rules",
+       "a mistake, for no one can belong to two groups": "rule-without-exception"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A person may have a claim in several family groups, through father or mother. Living there and serving counts.",
+      "a": "belonging can be partly a choice",
+      "no": {
+       "belonging has nothing to do with kin": "other-side-vanishes",
+       "belonging always runs through the father": "mixes-up-the-rules"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Rule: through the father. A man has three daughters and no son.",
+      "a": "a brother’s son or an adopted son may carry it on",
+      "no": {
+       "the daughters are no longer his children": "other-side-vanishes",
+       "the whole clan has to break up at once": "rule-without-exception"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Rule: through the mother. A girl from far away is taken in and named at a feast. From now on she is of the Leopard clan.",
+      "a": "belonging is made, not only born",
+      "no": {
+       "the rule goes through the father after all": "mixes-up-the-rules",
+       "the clan has no rule at all": "rule-without-exception"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A clan says: “We all come from a brother of the first king.” The oldest record is much younger.",
+      "a": "whether he lived and was the king’s brother",
+      "no": {
+       "whether the clan exists at all today": "lineage-is-clan",
+       "whether the clan has any members": "lineage-is-clan"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Notes on a people who count through the father.",
+      "a": "“The mother’s family means nothing to them.”",
+      "no": {
+       "“Children belong to the father’s group.”": "mixes-up-the-rules",
+       "“Many men live near their brothers.”": "rule-without-exception"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "In many countries sons and daughters now inherit in the same way by law. In some villages land still goes to sons.",
+      "a": "the rule on paper, not at once the practice",
+      "no": {
+       "nothing at all, for customs never change": "rule-without-exception",
+       "the number of ancestors that each person has": "mixes-up-the-rules"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Old Mensah has died. His son Yaw and his sister’s son Kojo both ask for the land that belongs to the line.",
+      "a": "Kojo through the mother, Yaw through the father",
+      "no": {
+       "Yaw through the mother, Kojo through the father": "mixes-up-the-rules",
+       "Yaw in both cases, since he is the son": "rule-without-exception"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "For a long time children in much of Europe got only the father’s name, though both sides counted as kin.",
+      "a": "a father’s rule for names in a two-sided system",
+      "no": {
+       "proof of clans in all the cities of Europe": "lineage-is-clan",
+       "that no one there knew their mothers": "other-side-vanishes"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "2, 4, 8, 16, ...",
+      "a": "32",
+      "no": {
+       "10": "mixes-up-the-rules",
+       "20": "mixes-up-the-rules"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Some farmers count through the father, some through the mother; and so do some herders.",
+      "a": "the same work goes with different rules",
+      "no": {
+       "farmers and herders do not have any kin": "other-side-vanishes",
+       "people do not know their own rules": "rule-without-exception"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Three sentences from one book.",
+      "a": "“Lines through the father are found more often.”",
+      "no": {
+       "“Herders always count through the father.”": "rule-without-exception",
+       "“No people has ever changed its rule.”": "rule-without-exception"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Rule: through the mother. Aba’s uncle Kobina is her mother’s brother. Her father Ato is of another clan.",
+      "a": "an older man of her own group",
+      "no": {
+       "a man who is no relative of hers": "other-side-vanishes",
+       "the head of her father’s group": "mixes-up-the-rules"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Uni as in unicycle, line as in line.",
+      "a": "one line counts for belonging",
+      "no": {
+       "one person counts in the family": "other-side-vanishes",
+       "one clan lives in the whole land": "lineage-is-clan"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You want to write about a people that you know only from one book of 1935.",
+      "a": "is it so today, and who says so?",
+      "no": {
+       "which color fits the clans best?": "lineage-is-clan",
+       "who had the longest line of all?": "rule-without-exception"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The same family is sorted once through mothers, once through fathers, once through both.",
+      "a": "who was born to whom",
+      "no": {
+       "who belongs to which group": "mixes-up-the-rules",
+       "who may have the field": "mixes-up-the-rules"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-tree-four-rules",
+   "can": "plan",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "Ama and Bo have Cleo and Dan. Eve and Finn have Gita and Hugo. Cleo and Hugo have Ida and Jo."
+     },
+     {
+      "f": "Rosa and Sam have Tess, Uma and Vic. Wen and Xavi have Yara. Vic and Yara have Zoe and Abel."
+     },
+     {
+      "f": "Kai and Lou have Mina and Nils. Olga and Pete have Quin and Ruth. Nils and Ruth have Sol, Tara and Udo. They have taken in Vera."
+     }
+    ]
+   },
+   "materials": "paper, pencil, four colors or four signs",
+   "setup": "invented family:\n{f}",
+   "ask": "draw the tree: a line down for each birth, a double line for each couple | give each of the two oldest couples’ four people a clan of their own: Sun, Rain, Stone, Reed | color all by the rule through the mother; write the clan beside each name | new sheet: through the father | third sheet: both sides; draw the circle of the youngest person | fourth: each person chooses; invent a reason for two of them | who changes group most often from sheet to sheet? | write what each rule makes easy, and what it makes hard",
+   "watch": [
+    {
+     "see": "a child has another clan than its mother on the first sheet",
+     "means": "go back one step: whose clan does the mother hand on?",
+     "next": "Her own, or that of her husband?"
+    },
+    {
+     "see": "the mother of a child has changed her clan by marrying",
+     "means": "in many places one keeps it for life",
+     "next": "Write her own clan beside her name."
+    },
+    {
+     "see": "you do not know what to do with someone",
+     "means": "adoption and choice are open points",
+     "next": "Decide, and write down your rule."
+    }
+   ],
+   "safety": "Use the invented family only. Nobody needs to draw or tell about their own."
+  },
+  {
+   "id": "the-field-by-the-river",
+   "can": "dispute",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "Old Berko leaves a field. His daughter Esi worked on it for ten years. His sister’s son Yaw lives in town."
+     },
+     {
+      "c": "Old Nana leaves a house. Her son Ebo lives in it. Her daughter Afi wants to come back with three children."
+     },
+     {
+      "c": "Old Tano leaves a boat. He has no children. His brother’s son and his sister’s daughter both fish with it."
+     }
+    ]
+   },
+   "materials": "pencil and paper",
+   "setup": "the case: {c}",
+   "ask": "draw the people involved | take the rule through the mother: who belongs with the one who died? | take the rule through the father: who then? | what would each side say for itself, in two sentences? | who is hurt by each answer? | the village now has a law under which all children inherit alike: what changes? | find a way that all could live with, and write it down as the council would say it",
+   "watch": [
+    {
+     "see": "you chose at once by feeling",
+     "means": "a good start; now by the rule",
+     "next": "What does the rule look at?"
+    },
+    {
+     "see": "both rules give the same answer",
+     "means": "that can happen",
+     "next": "Swap a sister for a brother in the case."
+    },
+    {
+     "see": "the council helps only one side",
+     "means": "rules often do",
+     "next": "What could the other side get instead?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "finding clans and heirs for one people": "kinship-and-descent",
+  "whom one marries, and where a couple lives": "marriage-and-family-systems"
+ },
+ "sources": [
+  "https://openstax.org/books/introduction-anthropology/pages/11-3-reckoning-kinship-across-cultures",
+  "https://en.wikipedia.org/wiki/Matrilineality",
+  "https://en.wikipedia.org/wiki/Ambilineality",
+  "https://en.wikipedia.org/wiki/Kinship",
+  "https://en.wikipedia.org/wiki/Akan_people",
+  "https://en.wikipedia.org/wiki/Khasi_people"
+ ],
+ "lines": {
+  "which": "Which descent rule fits this case best?",
+  "which.f": "Belonging, name or land follows the line of fathers.",
+  "which.m": "Belonging, name or land follows the line of mothers.",
+  "which.a": "A tie through either parent is enough, and people pick or shift.",
+  "which.b": "Relatives on both sides count in the same way, and there is no group with a sharp edge.",
+  "trace.i1": "How many great-grandparents does each person have, if none is counted twice?",
+  "trace.i1.why": "It doubles with each step back: 2, 4, 8.",
+  "trace.i2": "How many of the 8 great-grandparents stand on the line through mothers only?",
+  "trace.i2.why": "Each step picks one of two parents. One path of three steps leads to one person.",
+  "trace.i3": "What are the other seven?",
+  "trace.i3.why": "The rule sorts who belongs to a group. It does not cut the ties of blood, love or duty.",
+  "trace.i4": "To which group does Efua belong?",
+  "trace.i4.why": "The rule looks at the mother only. The Crow people are still her father’s kin.",
+  "trace.i5": "To which group do Kwame’s children belong?",
+  "trace.i5.why": "They follow their mother, his wife. A man does not hand on his group under this rule.",
+  "trace.i6": "Who is of the same group as Kwame?",
+  "trace.i6.why": "His sister has the same mother, and she hands it on. He and his brother do not.",
+  "trace.i7": "And who, if the rule goes through the father?",
+  "trace.i7.why": "He and his brother hand on their father’s group. His sister belongs to it but does not hand it on.",
+  "trace.i8": "What does this case show?",
+  "trace.i8.why": "Matrilineal says who belongs. Who leads must be looked up in each case. Queen mothers have a say there too.",
+  "trace.i9": "What would you have to look at to know who has the say?",
+  "trace.i9.why": "The line answers another question.",
+  "trace.i10": "Is this group a lineage or a clan?",
+  "trace.i10.why": "The links are known, one by one. In a clan they are said to exist but cannot all be named.",
+  "trace.i11": "And this one?",
+  "trace.i11.why": "The shared ancestor is told, not traced. The tie can be strong all the same.",
+  "trace.i12": "What is a moiety?",
+  "trace.i12.why": "The word comes from the French for half.",
+  "trace.i13": "Which rule can give sharp groups for land?",
+  "trace.i13.why": "If both sides count, each person stands in many circles that overlap. One line gives each a single place.",
+  "trace.i14": "Why does the circle have no sharp edge?",
+  "trace.i14.why": "Leo’s other parent brings in people who are no kin of Ana.",
+  "trace.i15": "What holds for the Afikpo of Nigeria?",
+  "trace.i15.why": "This is called double descent. So “father or mother” is not the only question.",
+  "trace.i16": "What do Samoan families show?",
+  "trace.i16.why": "One needs a tie, on whichever side, and then one takes part. The term is ambilineal.",
+  "trace.i17": "What happens to the line?",
+  "trace.i17.why": "People have ways to keep a line going. Some have also let a daughter carry it on.",
+  "trace.i18": "What does the adoption show?",
+  "trace.i18.why": "People decide what counts as birth into a group. She now hands the clan on like her sisters.",
+  "trace.i19": "What is unsure about this ancestor?",
+  "trace.i19.why": "Such stories also say: we have a claim. That is worth knowing, but it is not proof of birth.",
+  "trace.i20": "Which statement goes too far?",
+  "trace.i20.why": "A mother’s brother is often a dear helper there, just because he is of another group.",
+  "trace.i21": "What did the new law change?",
+  "trace.i21.why": "Ask for the law, for the custom, and for what families do in fact.",
+  "trace.i22": "Whose claim is stronger under which rule?",
+  "trace.i22.why": "Through the mother, Mensah and Kojo are of one group. Through the father, Mensah and Yaw are.",
+  "trace.i23": "What is a family name in many countries a trace of?",
+  "trace.i23.why": "One thing may follow one line, while another follows both sides. Today many parents choose.",
+  "trace.i24": "How many ancestors lie five steps back, if none is counted twice?",
+  "trace.i24.why": "2 × 2 × 2 × 2 × 2 = 32. A line rule names one of them.",
+  "trace.i25": "Why is it hard to say that one rule belongs to one way of life?",
+  "trace.i25.why": "There are tendencies: herders are more often patrilineal. But a tendency is no law.",
+  "trace.i26": "Which one is a tendency and not a law?",
+  "trace.i26.why": "“More often” can be counted. “Always” and “ever” break on one case.",
+  "trace.i27": "What is the mother’s brother here?",
+  "trace.i27.why": "So he may have a say in her schooling or her inheritance. Her father loves and helps her as father.",
+  "trace.i28": "What does the word “unilineal” tell you?",
+  "trace.i28.why": "Either the one through fathers or the one through mothers.",
+  "trace.i29": "What should you ask before you draw the tree?",
+  "trace.i29.why": "Rules shift with laws, towns and faith. Write “in the 1930s” or find a newer source.",
+  "trace.i30": "What stays the same under all the rules?",
+  "trace.i30.why": "The births are the same. The rule decides what people make of them."
+ }
+}

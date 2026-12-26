@@ -21,52 +21,73 @@ status: draft
 # Articulation: Legato and Staccato
 
 ## Core Idea
-Articulation is how notes are connected or separated in performance. Legato means notes flow smoothly into each other with no gaps, like a singer connecting syllables. Staccato means notes are short and detached, like bouncing a ball. Articulation gives music character and affects how a phrase feels, even when the notes and rhythm stay the same.
+Articulation is how a note starts, how long you keep it and how you join it to the next. In legato you join the notes without a gap. In staccato you cut each note short and leave silence after it. The next note still comes on its beat. Articulation says nothing about loud or soft, fast or slow.
 
 ## How It's Best Learned
-Sing or play a phrase legato, then play the same phrase staccato, and discuss how the feeling changes. Practice drawing legato (slur lines) and staccato (dots) markings on a staff. Listen to recordings and identify which passages are legato and which are staccato.
+You can work alone or with any partner.
+
+1. Tap a steady foot and sing five notes on “ma”, joined.
+2. Sing them again, each as short as you can. Your foot does not change.
+3. Sing them loud and short, then soft and short, then soft and joined.
+4. Draw each version: long blocks that touch, or short blocks with white gaps.
+5. Film yourself and check whether your foot stayed steady.
+6. Look at a free score. Find dots over notes, dots beside notes, and curves.
+
+If you do not use hearing, tap with your fingers, or draw strokes with and without lifting the pencil. If you are stuck, say “rest” silently in each gap. Stop if your throat scratches.
+
+Keep the volume so low that you can talk over it; headphones low, or none; sing, do not shout.
 
 ## Common Misconceptions
-- Confusing staccato with quiet; staccato notes can be played at any dynamic level.
-- Thinking legato means slow; legato passages can be fast while remaining smooth.
-- Believing articulation only matters for instruments; singers use legato and staccato technique too.
+- “Staccato is soft.” Short and soft are two separate things.
+- A common idea is “staccato is faster.” The gap belongs to the note, and the beat stays.
+- “A dot is a dot.” Over or under the note head it means short. Beside the head it makes the note longer by half.
+- Not true: “every curve is a slur.” Between two notes of the same pitch it is a tie, one long note.
+- “Legato is slow.” A fast run can be joined too.
 
 ## Questions
 
 ```yaml
-- question: "What is the primary difference between legato and staccato articulation?"
+- question: "A line is played staccato in place of legato, at the same tempo. What changes?"
   type: multiple-choice
-  options: ["Legato is loud and staccato is quiet", "Legato means notes flow smoothly together, while staccato means notes are short and detached", "Legato is only for singers and staccato is only for instruments", "Legato is fast and staccato is slow"]
+  options: ["The pitch of the notes", "The gaps between them", "The number of beats", "The time for the line"]
   answer: 1
-  explanation: "Legato (smooth, connected) and staccato (short, separated) describe the articulation or how notes are connected. They are independent of volume, speed, or instrument type."
+  explanation: "Each note sounds shorter and silence follows. The next note still comes on its beat."
 
 - question: "A staccato note is always played quietly."
   type: true-false
   answer: false
   explanation: "Staccato notes can be played at any dynamic level—soft, medium, or loud. Staccato refers only to the length and separation of notes, not their volume."
 
-- question: "Which marking on sheet music indicates legato articulation?"
+- question: "A curve joins two notes of the same pitch. What does it ask for?"
   type: multiple-choice
-  options: ["A dot above the note", "A curved line (slur) above the notes", "The letter 'L'", "A sharp symbol"]
-  answer: 1
-  explanation: "A curved line or slur above notes indicates legato, meaning to play them smoothly and connected. A dot indicates staccato."
+  options: ["Two short notes", "A softer second note", "One long note", "Two notes in one bow"]
+  answer: 2
+  explanation: "This is a tie: the lengths are added and the note is struck once. Between different pitches the curve would be a slur."
 
-- question: "Legato performance requires the music to be played slowly."
+- question: "A dot beside a note makes it shorter."
   type: true-false
   answer: false
-  explanation: "Legato passages can be performed at any tempo. A legato passage can be fast while maintaining smooth, connected phrasing."
+  explanation: "Beside the note it makes it longer by half. A dot over or under the head means staccato."
 
-- question: "Explain how you would demonstrate the difference between legato and staccato using your voice."
+- question: "A quarter note lasts one second and is played staccato, at half its length. What happens in that second, and when does the next note come?"
   type: short-answer
-  answer: "Sing a phrase with smooth, flowing sounds where syllables blend together (legato), then sing the same phrase with each syllable short and separated (staccato). The legato version sounds connected and flowing, while the staccato version sounds bouncy and detached."
-  explanation: "A good answer recognizes that both versions use the same notes/pitch but changes how they are connected, and shows understanding that the feeling of the phrase changes based on articulation choice."
+  answer: "It sounds for about half a second and is silent for the other half. The next note comes one second after the start. Half is a rule of thumb, and players choose how short, so other lengths can be right in playing."
+  explanation: "A good answer divides the second and leaves the beat alone."
 
 ```
 
 ## Explainer
 
-Articulation is a fundamental musical skill that shapes how notes sound and feel, even when the notes themselves stay the same. **Legato** means to play or sing notes smoothly and connectedly, as if they flow into each other with no gaps. Imagine a singer connecting syllables in a word—there's no pause between sounds. In written music, legato is marked with a curved line or slur above the notes. **Staccato** is the opposite: each note is short and separated from the next, like drops of water bouncing off a surface. In notation, staccato is marked with a small dot above each note.
+Articulation is how a note starts, how long you keep it and how you join it to the next one.
 
-Both articulation styles can be performed at any speed or volume. A fast legato passage is still smooth and connected, while a loud staccato passage is still bouncy and separated. Singers use both articulations as part of their technique, and every instrument can perform both. The key difference is not about how fast or slow you play, but about how the notes relate to each other in time.
+In **legato** you leave no gap between notes. In **staccato** you cut each note short. How short depends on the style, the speed, the room and the player. For the sums on this page, we take half of the written length.
 
-Why does articulation matter? Different articulations give music completely different characters. A phrase played legato might feel lyrical, singing, and romantic. The same phrase played staccato might feel energetic, playful, or mechanical. Composers and performers use articulation markings to tell the story they want to tell. Learning to hear the difference and apply it with intention is a core skill in musical expression.
+**A worked example.** The beat goes 60 times a minute, so one beat takes 1 second. A half note has 2 beats, so it lasts 2 seconds. Played staccato, it gives 1 second of sound and 1 second of silence. The next note still comes after 2 seconds. A line of 8 quarter notes takes 8 seconds, legato or staccato.
+
+At 120 beats a minute, a quarter note has half a second. Staccato at half length sounds for a quarter of a second.
+
+**Signs.** A dot over or under the note head means staccato. A dot beside the head makes the note longer by half, so a dotted half note has 3 beats. A curve over different pitches is a slur: join them. A curve between two notes of one pitch is a tie. A half note tied to a quarter note gives 2 + 1 = 3 beats.
+
+**How players do it.** A string player uses one bow to join and new bows to separate. A wind player’s tongue starts each note, or only the first. A singer keeps one syllable on several notes. A pianist lets go early or late, and the right pedal joins. On a guitar, a hammer-on joins and a palm on the strings cuts. A tabla player uses ringing and damped strokes.
+
+Some things leave the joining as it was. You can play louder or higher. You can speed up everything in step. You can change instruments and keep the same bowing. Short is not the same as soft, and joined is not the same as slow.

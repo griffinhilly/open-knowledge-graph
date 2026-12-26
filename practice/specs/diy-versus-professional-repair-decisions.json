@@ -1,0 +1,906 @@
+{
+ "topic": "diy-versus-professional-repair-decisions",
+ "learner": "self",
+ "understand": {
+  "split": "a repair is rarely all or nothing: it can be split into parts, and each part gets the right person",
+  "stop": "the decision is made again during the work: new facts can turn a small job into one for a professional",
+  "first": "three facts come before any tool: age of the home, who owns it, what is behind or below",
+  "fail": "the useful question is what happens when the first try fails: can it be undone, and what does that cost?",
+  "who": "you look up, write, measure and ask; a grown-up decides and does the simple work; licensed people do wires, gas, structure, roofs"
+ },
+ "can": {
+  "next": {
+   "claim": "recognize",
+   "does": "chooses between carrying on, finding out and stopping during a job"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "finds the weak step in a plan or a sum"
+  },
+  "line": {
+   "claim": "produce",
+   "does": "puts the steps of a decision in order"
+  },
+  "split": {
+   "claim": "transfer",
+   "does": "splits a new job into parts and names who does each"
+  }
+ },
+ "errors": {
+  "too-careful": {
+   "looks": "stops or hands over something that is safe and simple",
+   "suggests": "may think that every sign in a house is an emergency",
+   "next": "write down what was seen and what would really go wrong"
+  },
+  "acts-too-early": {
+   "looks": "starts before one important thing is known",
+   "suggests": "may want to see progress",
+   "next": "ask: which single fact could change the plan? get that first"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "waits-too-long": {
+   "looks": "puts off something that gets worse by itself",
+   "suggests": "may look at today and not at next month",
+   "next": "ask: what does water, weight or weather do to this in a year?"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  },
+  "old-rule": {
+   "looks": "uses a rule that many people repeat",
+   "suggests": "may have heard it often and never tested it",
+   "next": "ask: what would have to be true for this rule to work here?"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "reads-past-the-case": {
+   "looks": "overlooks a word or a number in the case",
+   "suggests": "may have read fast",
+   "next": "read the case again and put a finger on each number, time and place"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or a bigger size",
+   "suggests": "may think that more always helps",
+   "next": "ask: where does the extra go?"
+  },
+  "sure-too-soon": {
+   "looks": "calls something proved that is only possible",
+   "suggests": "may take one sign for the whole story",
+   "next": "name one other cause that would leave the same sign"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer that does not fit the case",
+   "suggests": "may not have met this fact yet",
+   "next": "read the reason, then find the word in the case that points to it"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that belongs to a grown-up or a licensed professional",
+   "suggests": "may want to help or to save money, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained for it?"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in reverse",
+   "suggests": "may have started from the result",
+   "next": "ask: which step needs nothing before it?"
+  },
+  "swaps-two-steps": {
+   "looks": "changes the places of two steps",
+   "suggests": "may not see yet what the later step needs",
+   "next": "ask: could this step be done if the other one were missing?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-now",
+   "can": "next",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "now",
+    "groups": {
+     "go": "carry on with the plan",
+     "find": "find out one thing first",
+     "stop": "stop, a professional takes over"
+    },
+    "items": [
+     {
+      "t": "A shelf screw went in crooked. It comes out easily.",
+      "g": "go",
+      "e": {
+       "find": "too-careful",
+       "stop": "too-careful"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The first coat of paint looks streaky. The can says two coats.",
+      "g": "go",
+      "e": {
+       "find": "too-careful",
+       "stop": "too-careful"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Dad's line of fresh sealant is wavy, and it is still soft.",
+      "g": "go",
+      "e": {
+       "find": "too-careful",
+       "stop": "too-careful"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The new shower head drips at the thread. The sheet names thread tape for that.",
+      "g": "go",
+      "e": {
+       "find": "too-careful",
+       "stop": "too-careful"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "One drawer handle sits a little higher than the rest.",
+      "g": "go",
+      "e": {
+       "find": "too-careful",
+       "stop": "too-careful"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Filler in a nail hole sank overnight. The tube says that a second layer is normal.",
+      "g": "go",
+      "e": {
+       "find": "too-careful",
+       "stop": "too-careful"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Laying out the parts took an hour longer than planned.",
+      "g": "go",
+      "e": {
+       "find": "too-careful",
+       "stop": "too-careful"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The brush has dried hard, and a new one costs 6 dollars.",
+      "g": "go",
+      "e": {
+       "find": "too-careful",
+       "stop": "too-careful"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Two pegs are left over, and the parts list says: 2 spare pegs.",
+      "g": "go",
+      "e": {
+       "find": "too-careful",
+       "stop": "too-careful"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "One hinge is quiet after a drop of oil. The second still squeaks.",
+      "g": "go",
+      "e": {
+       "find": "too-careful",
+       "stop": "too-careful"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The next step is sanding, and the year the house was built is unknown.",
+      "g": "find",
+      "e": {
+       "go": "acts-too-early",
+       "stop": "too-careful"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The family rents, and the landlord has not heard about the new shelf.",
+      "g": "find",
+      "e": {
+       "go": "acts-too-early",
+       "stop": "too-careful"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A fence is planned. The town asks for a permit above 6 feet, and the plan gives no height.",
+      "g": "find",
+      "e": {
+       "go": "acts-too-early",
+       "stop": "too-careful"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The new hinge has four holes, the old one three.",
+      "g": "find",
+      "e": {
+       "go": "acts-too-early",
+       "stop": "too-careful"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Two videos show opposite steps for the same sealant.",
+      "g": "find",
+      "e": {
+       "go": "acts-too-early",
+       "stop": "too-careful"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The dishwasher is 11 months old, and the card promises one year of warranty.",
+      "g": "find",
+      "e": {
+       "go": "acts-too-early",
+       "stop": "too-careful"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A long screw is to go into the wall right above an outlet.",
+      "g": "find",
+      "e": {
+       "go": "acts-too-early",
+       "stop": "too-careful"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A tin of filler stands ready, and its label has come off.",
+      "g": "find",
+      "e": {
+       "go": "acts-too-early",
+       "stop": "too-careful"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The paint is chosen, and the store asks how many square feet.",
+      "g": "find",
+      "e": {
+       "go": "acts-too-early",
+       "stop": "too-careful"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A part costs 40 dollars online. The model number was never written down.",
+      "g": "find",
+      "e": {
+       "go": "acts-too-early",
+       "stop": "too-careful"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The valve under the sink is shut, and water still runs from the pipe.",
+      "g": "stop",
+      "e": {
+       "go": "stays-in-danger",
+       "find": "waits-too-long"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The plastic of an outlet has turned brown.",
+      "g": "stop",
+      "e": {
+       "go": "stays-in-danger",
+       "find": "waits-too-long"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A loose board comes off, and the beam behind it is soft and dark.",
+      "g": "stop",
+      "e": {
+       "go": "stays-in-danger",
+       "find": "waits-too-long"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The wall that was to be shortened carries the floor above.",
+      "g": "stop",
+      "e": {
+       "go": "stays-in-danger",
+       "find": "waits-too-long"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Gray fluffy wrap shows on an old pipe in the open wall.",
+      "g": "stop",
+      "e": {
+       "go": "stays-in-danger",
+       "find": "waits-too-long"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The home is from 1950, and the lab found lead in the old paint.",
+      "g": "stop",
+      "e": {
+       "go": "stays-in-danger",
+       "find": "waits-too-long"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The new stove is in place, and only the gas hose is left to connect.",
+      "g": "stop",
+      "e": {
+       "go": "stays-in-danger",
+       "find": "waits-too-long"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "For the last strip of trim the ladder would have to stand on the stairs.",
+      "g": "stop",
+      "e": {
+       "go": "stays-in-danger",
+       "find": "waits-too-long"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Half the wiring is done when the permit office says: licensed trades only.",
+      "g": "stop",
+      "e": {
+       "go": "stays-in-danger",
+       "find": "waits-too-long"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A drill is pulled out of the wall, and the bit is wet.",
+      "g": "stop",
+      "e": {
+       "go": "stays-in-danger",
+       "find": "waits-too-long"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "judge-the-plan",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "plan",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Tiling a wall: “Either we do it all, or we pay for it all.”",
+      "a": "The parts can go to different people",
+      "no": {
+       "A bigger budget": "goes-by-price",
+       "A second video about tiles": "old-rule"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A painter wants 500 dollars. For 380 he comes if the room is empty and the floor covered.",
+      "a": "120 dollars",
+      "no": {
+       "380 dollars": "wrong-number",
+       "880 dollars": "wrong-number"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Doing it alone costs 90 dollars. If it goes wrong, a professional has to repair it for 400 more.",
+      "a": "490 dollars",
+      "no": {
+       "310 dollars": "wrong-number",
+       "400 dollars": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Ten families tried a repair for 60 dollars each. Three of them then paid 200 more.",
+      "a": "120 dollars",
+      "no": {
+       "260 dollars": "wrong-number",
+       "60 dollars": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“I could do that,” says an uncle about moving an outlet.",
+      "a": "“What happens if it goes wrong?”",
+      "no": {
+       "“How long would it take?”": "goes-by-price",
+       "“Did you like the video?”": "old-rule"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A house was built in 1962. Dad wants to sand a door before painting.",
+      "a": "A lead test of the paint",
+      "no": {
+       "A finer sandpaper": "more-is-better",
+       "An open window and a fan that blows the dust into the garden": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The lead test of an old wall came back clean. Its filler is from the same year.",
+      "a": "Nothing at all",
+      "no": {
+       "That there is none, since the wall has been tested": "old-rule",
+       "That there is some": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A water heater is 2 years old and fails. The warranty runs 6 years.",
+      "a": "The company on the warranty card",
+      "no": {
+       "A cousin with tools": "goes-by-price",
+       "The cheapest repair service": "goes-by-price"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Someone paints a rented room dark blue without asking.",
+      "a": "Paying to have it painted back",
+      "no": {
+       "Nothing, paint is no repair": "old-rule",
+       "A lower rent": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Two jobs are waiting: a loose cabinet knob and a buzzing breaker panel.",
+      "a": "The knob, with a grown-up",
+      "no": {
+       "Both, one after the other, starting with the more useful one": "stays-in-danger",
+       "The panel, since nothing is wet there": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“The town never checks, so we skip the permit for the new bathroom.”",
+      "a": "A second pair of eyes on pipes and wires",
+      "no": {
+       "Only a stamp and a fee": "old-rule",
+       "Its right to paint the room": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A plumber's price is 180 dollars. The part costs 25, a special wrench 70, and it would be used once.",
+      "a": "85 dollars",
+      "no": {
+       "155 dollars": "reads-past-the-case",
+       "95 dollars": "wrong-number"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The tool library lends the 70 dollar wrench for free.",
+      "a": "Buying no longer counts in the sum",
+      "no": {
+       "Nothing at all": "reads-past-the-case",
+       "The danger of the job": "goes-by-price"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“It worked in the video in 8 minutes.”",
+      "a": "Stuck screws and trips to the store",
+      "no": {
+       "The name of the tool": "does-not-know-it-yet",
+       "The order of the steps": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Mom changes a faucet. The shutoff valve will not turn.",
+      "a": "Leave the valve and call a plumber",
+      "no": {
+       "Turn it with a longer wrench until it gives way": "more-is-better",
+       "Take off the faucet quickly, before much water comes": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The quote says “electrical work as needed”.",
+      "a": "What work, at what price?",
+      "no": {
+       "Whether it can start a week earlier": "does-not-know-it-yet",
+       "If it can be done on Sunday, when everybody is at home and has time": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A friend repairs a roof for free and has no insurance.",
+      "a": "A fall",
+      "no": {
+       "The nails": "goes-by-price",
+       "The coffee and lunch that the friend gets for the day's work": "goes-by-price"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A deck board is loose. Under it, the beam crumbles at a touch.",
+      "a": "From one board to a question about the whole deck",
+      "no": {
+       "From one screw to a longer screw": "more-is-better",
+       "Not at all": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A family wants to learn. It lists: paint a closet, patch a nail hole, rewire a lamp, change the gas valve.",
+      "a": "After the nail hole",
+      "no": {
+       "After the lamp": "does-too-much",
+       "It does not end, if they go slowly and watch enough videos": "old-rule"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Estimate A: 1,200 dollars, done in 2 days. Estimate B: 1,050 dollars, done in 9 days, with one bathroom in the home.",
+      "a": "Seven more days without a bathroom",
+      "no": {
+       "That B is always the better choice, since it saves 150 dollars": "goes-by-price",
+       "That firm A works too fast": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A repair can be done now for 150 dollars. “Let us wait, it is only a drip.”",
+      "a": "What does the water do meanwhile?",
+      "no": {
+       "Does the drip bother anybody at night?": "goes-by-the-look",
+       "Will the plumber have a nicer price after the holidays are over?": "goes-by-price"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The license number on the van is painted over.",
+      "a": "Check with the state or town office",
+      "no": {
+       "Ask the man if he is honest": "goes-by-the-look",
+       "Take a photo and hire him": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "After two failed tries, the toilet still runs.",
+      "a": "The guess about the cause may be wrong",
+      "no": {
+       "That the third try will work": "more-is-better",
+       "That the toilet must be thrown out": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Your part, as someone of 13: the washing machine leaks.",
+      "a": "A note of when it leaks and the model number",
+      "no": {
+       "The back cover, taken off and ready": "does-too-much",
+       "Your guess about the pump": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A handy neighbor offers to move the thermostat wires. “They are only thin wires.”",
+      "a": "What voltage they carry",
+      "no": {
+       "Whether the new place is easier to reach": "goes-by-the-look",
+       "Whether thin wires can hurt; everybody knows that they cannot": "old-rule"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A job was split: a carpenter moved the door, the family painted it in 5 hours. They saved 200 dollars.",
+      "a": "40 dollars",
+      "no": {
+       "200 dollars": "reads-past-the-case",
+       "1,000 dollars": "wrong-number"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“Professionals always do it better.”",
+      "a": "A careful family repaints its own hall",
+      "no": {
+       "An electrician finds a burned wire that the family had not seen": "reads-past-the-case",
+       "A roofer brings a harness": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“If you can watch it, you can do it.”",
+      "a": "A trench that caved in on its digger",
+      "no": {
+       "A nail hole filled well on the first try": "reads-past-the-case",
+       "A cousin who learned to paint from a film and now does it for friends": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A contractor asks the family to get the permit in its own name.",
+      "a": "As a warning sign",
+      "no": {
+       "As a friendly way to save the family some time and money": "old-rule",
+       "As the law in each state": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The job is finished. The last payment is due, and one tile is loose.",
+      "a": "When the tile is fixed",
+      "no": {
+       "Today, because the work is almost done and the crew is kind": "old-rule",
+       "Never, since the tile proves that the work is bad": "more-is-better"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "decide-in-order",
+   "can": "line",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 6,
+   "params": {
+    "lines": [
+     {
+      "id": "order1",
+      "steps": [
+       "The family says what the shelf must hold.",
+       "They ask who owns the wall and how old it is.",
+       "A grown-up finds out what runs behind the wall.",
+       "They choose a place without cables or pipes.",
+       "A grown-up drills and screws.",
+       "They load the shelf, light things first."
+      ]
+     },
+     {
+      "id": "order2",
+      "steps": [
+       "The grown-up sees soft wood behind the trim.",
+       "Work stops, and everybody steps back.",
+       "You write down place, size and date.",
+       "A professional looks at it.",
+       "A new price is given in writing.",
+       "The family decides."
+      ]
+     },
+     {
+      "id": "order3",
+      "steps": [
+       "The job is written in one sentence.",
+       "Three firms give written estimates.",
+       "A grown-up checks license and insurance.",
+       "The contract is signed.",
+       "The work is done.",
+       "The family looks at the result.",
+       "The last payment is made."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "split-the-job",
+   "can": "split",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "a bathroom gets a new floor and new paint",
+      "home": "built in 1969, owned",
+      "key": "You: measure, list, compare prices. First fact: may the old floor and its glue hold asbestos, and the paint lead? A professional takes the samples and does the old floor. Stop sign: soft wood under the floor"
+     },
+     {
+      "job": "a ceiling lamp is replaced and the ceiling painted",
+      "home": "built in 2012, owned",
+      "key": "You: choose colors, measure, cover furniture. Electrician: the lamp. Grown-up: the paint, from a ladder. First fact: can the ceiling box hold the weight? Stop sign: brown or cracked wires"
+     },
+     {
+      "job": "a drafty front door closes badly",
+      "home": "rented",
+      "key": "First fact: the landlord decides. You: photo, date, a drawing of the gap, the letter. The landlord sends somebody. Stop sign: any work without a written yes"
+     },
+     {
+      "job": "a wooden step on the front stairs has cracked",
+      "home": "built in 1998, owned",
+      "key": "You: mark the step, keep people away from it, take a photo. Grown-up: judge from the side. Carpenter: the step, if the side beam is touched. First fact: is the wood below sound? Stop sign: more than one soft step"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the job: {job} | the home: {home}",
+   "ask": "write the job as six small parts, each with a verb | behind each part write one of three: you, a grown-up, a professional | mark the first fact that must be known before anybody starts | write one stop sign: “If we find ..., we stop.” | ask of each grown-up part: what if the first try fails? | compare: {key}",
+   "watch": [
+    {
+     "see": "If one person does all six parts",
+     "means": "The job has not been split yet.",
+     "next": "Look for a part that is only looking, measuring or asking."
+    },
+    {
+     "see": "If your stop sign is “when we are tired”",
+     "means": "That is wise, but it says nothing about the job.",
+     "next": "Name something that could come to light behind or below."
+    },
+    {
+     "see": "If your key differs from ours but nobody is in danger",
+     "means": "There is more than one good split.",
+     "next": "Write the reason for the part that differs."
+    },
+    {
+     "see": "If you gave yourself a tool",
+     "means": "Your parts are looking, writing, measuring and asking.",
+     "next": "Hand that part to a grown-up and take the note about it."
+    }
+   ],
+   "safety": "paper only: no tool, no blade, no chemical, no ladder | a grown-up decides, signs and does the work | Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up."
+  }
+ ],
+ "lines": {
+  "now": "The home was built in 2005 and the family owns it, unless the case says otherwise. A grown-up is at work. What comes next?",
+  "now.go": "a small slip that can be put right",
+  "now.find": "one missing fact could change the plan",
+  "now.stop": "somebody could get hurt or the damage grows",
+  "now.w1": "a small hole can be filled, and the screw goes in again",
+  "now.w2": "the second coat is already part of the plan",
+  "now.w3": "it can be smoothed or wiped off while it is soft",
+  "now.w4": "the maker's sheet names the cure, and nothing is damaged",
+  "now.w5": "it is a matter of looks, and two screws put it right",
+  "now.w6": "filler shrinks, and the label has planned for it",
+  "now.w7": "time is lost, but nothing has gone wrong",
+  "now.w8": "a small cost that a budget with some reserve can take",
+  "now.w9": "the list explains them",
+  "now.w10": "the method works; the second hinge gets the same",
+  "now.w11": "before 1978 the paint may hold lead, so age and test come first",
+  "now.w12": "the wall belongs to somebody else, so the owner is asked first",
+  "now.w13": "one measurement decides whether a permit is needed",
+  "now.w14": "the right part has to be found before the old one comes off",
+  "now.w15": "the maker's sheet settles it",
+  "now.w16": "opening it could end a warranty that still pays",
+  "now.w17": "a cable may run there; what is behind the wall must be known first",
+  "now.w18": "without a label nobody knows what it holds or how to use it",
+  "now.w19": "the area has to be measured before anything is bought",
+  "now.w20": "a part for another model does not fit",
+  "now.w21": "the leak cannot be held, so a plumber is needed at once",
+  "now.w22": "it has been too hot inside; that is work for an electrician",
+  "now.w23": "rot in a beam concerns what holds the house up",
+  "now.w24": "taking away support can bring the floor down",
+  "now.w25": "it may hold asbestos; it is left alone and a trained person samples it",
+  "now.w26": "lead dust harms, so a lead-safe certified contractor does it",
+  "now.w27": "gas work is for licensed people, also when it is one hose",
+  "now.w28": "a ladder needs level ground; a trained person has other equipment",
+  "now.w29": "the rule counts for the second half too",
+  "now.w30": "a pipe has been hit; a grown-up shuts the main water valve and calls a plumber",
+  "plan.i1": "What is missing here?",
+  "plan.i1.why": "a grown-up can clear the room and paint, while a tiler sets the tiles",
+  "plan.i2": "What does the family's share save?",
+  "plan.i2.why": "500 less 380 is 120",
+  "plan.i3": "What does the job cost if it goes wrong?",
+  "plan.i3.why": "the 90 dollars are already spent when the 400 come",
+  "plan.i4": "What did it cost per family on average?",
+  "plan.i4.why": "10 × 60 is 600, 3 × 200 is 600; 1,200 for ten families",
+  "plan.i5": "Which question is better than “could you”?",
+  "plan.i5.why": "a mistake in a wire can start a fire years later; that decides, not the wish",
+  "plan.i6": "What comes before the sandpaper?",
+  "plan.i6.why": "before 1978 paint often held lead; dust harms wherever it goes",
+  "plan.i7": "What does the test say about asbestos in the filler?",
+  "plan.i7.why": "a lead test looks for lead only; filler needs its own sample",
+  "plan.i8": "Who is called first?",
+  "plan.i8.why": "a repair by somebody else could end the warranty",
+  "plan.i9": "What may follow?",
+  "plan.i9.why": "the walls belong to the owner, and the lease may say how they must look",
+  "plan.i10": "Which can a beginner learn on?",
+  "plan.i10.why": "a knob can be tried ten times; a buzzing panel needs an electrician today, and nobody else touches it",
+  "plan.i11": "What does the family give up?",
+  "plan.i11.why": "an inspector looks for mistakes that a finished wall would hide",
+  "plan.i12": "How much less does doing it alone cost?",
+  "plan.i12.why": "25 plus 70 is 95; 180 less 95 is 85",
+  "plan.i13": "What changes?",
+  "plan.i13.why": "a borrowed tool lowers the cost and leaves the risk as it was",
+  "plan.i14": "What did the video probably leave out?",
+  "plan.i14.why": "films are cut, and old houses are never as clean as the example",
+  "plan.i15": "What is the wise next step?",
+  "plan.i15.why": "a valve that breaks lets the water run with nothing to stop it",
+  "plan.i16": "What does the family ask before signing?",
+  "plan.i16.why": "“as needed” has no end; the FTC says that work, material, date and price belong in writing",
+  "plan.i17": "What could still cost a lot?",
+  "plan.i17.why": "a roof is for trained, insured people; free work does not pay a hospital",
+  "plan.i18": "How does the job change?",
+  "plan.i18.why": "everybody stays off until somebody trained has looked at the beam",
+  "plan.i19": "Where does the list end for them?",
+  "plan.i19.why": "wires and gas do not forgive a first try; closet and nail hole do",
+  "plan.i20": "What does the lower price not show?",
+  "plan.i20.why": "time without the room is a cost too, and only the family can weigh it",
+  "plan.i21": "Which question tests this?",
+  "plan.i21.why": "water keeps working on wood, day and night",
+  "plan.i22": "What does a grown-up do?",
+  "plan.i22.why": "an office knows whether a license is real and still valid",
+  "plan.i23": "What do two failed tries tell you?",
+  "plan.i23.why": "the same cure a third time costs the same and teaches nothing",
+  "plan.i24": "What helps the repair person most?",
+  "plan.i24.why": "time, place and model shorten the search; covers hide moving parts and wires",
+  "plan.i25": "What is still unknown?",
+  "plan.i25.why": "some thermostats, often for electric heaters, carry full house voltage",
+  "plan.i26": "What did one hour of painting save?",
+  "plan.i26.why": "200 divided by 5 is 40",
+  "plan.i27": "Which case speaks against this?",
+  "plan.i27.why": "for simple work that can be repeated, care counts more than a trade",
+  "plan.i28": "Which case speaks against this?",
+  "plan.i28.why": "a film shows the hands and not the danger around them",
+  "plan.i29": "How does the FTC see this?",
+  "plan.i29.why": "whoever holds the permit answers for the work; honest firms get it themselves",
+  "plan.i30": "When does the family pay the rest?",
+  "plan.i30.why": "the last payment is the best reminder that a family has",
+  "order1": "A shelf is to go on the wall. Put the steps in order.",
+  "order1.why": "owner, age and what is behind the wall come before the first hole",
+  "order2": "A job turns out bigger than planned. Put the steps in order.",
+  "order2.why": "everybody safe, then the facts, then a professional who can be told something",
+  "order3": "A family hires somebody. Put the steps in order.",
+  "order3.why": "the license is checked before signing, the last money goes out after the work"
+ },
+ "jobs": "counterexample: judge-the-plan (two “always” rules); find the error: judge-the-plan; new place: split-the-job",
+ "left_out": {
+  "which trade does which job, and comparing two offers": "in diy-vs-hire-professional",
+  "the single repairs": "on their own pages"
+ },
+ "sources": [
+  "https://consumer.ftc.gov/articles/how-avoid-home-improvement-scam (opened: license, insurance, several written estimates, not the lowest by itself, last payment after the work, permits as a warning sign)",
+  "practice/SAFETY-FACTS.md: old paint, possible asbestos, ladders",
+  "from memory: some thermostats carry full line voltage",
+  "all prices are invented and serve the sums"
+ ]
+}

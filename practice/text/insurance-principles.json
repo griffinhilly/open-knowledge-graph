@@ -1,0 +1,284 @@
+{
+ "title": "How insurance works",
+ "intro": "You are learning how many small payments carry a few large losses. You work out what a price has to cover.",
+ "errors": {
+  "whatmovesthepr-as-u": {
+   "means": "You may have looked at the person and not at the risk.",
+   "next": "Is a loss now more likely, or more expensive?"
+  },
+  "whatmovesthepr-as-d": {
+   "means": "You may have missed that a loss is now more likely, or that more is covered.",
+   "next": "Does the insurer have to expect to pay more?"
+  },
+  "whatmovesthepr-as-n": {
+   "means": "You may have missed that this changes the risk.",
+   "next": "Does it change how often or how much is paid?"
+  },
+  "whole-loss-each": {
+   "means": "You may have let each one pay a whole loss.",
+   "next": "All of them carry it together."
+  },
+  "costs-twice": {
+   "means": "You may have added the costs of the work twice.",
+   "next": "Add the cost once for each person."
+  },
+  "one-off": {
+   "means": "You may be off by one year.",
+   "next": "Check by multiplying the years by the saving."
+  },
+  "chance-only": {
+   "means": "You may have given the chance alone.",
+   "next": "Multiply by the size of the loss."
+  },
+  "per-hundred": {
+   "means": "You may have lost or gained a zero.",
+   "next": "Work out 1% first."
+  },
+  "forgets-the-costs": {
+   "means": "You may have counted the losses only.",
+   "next": "Who pays for the work?"
+  },
+  "cost-not-shared": {
+   "means": "You may have given the sum, not what each one pays.",
+   "next": "How many pay in?"
+  },
+  "premium-alone": {
+   "means": "You may have used one premium, not the difference.",
+   "next": "How much is saved in a year?"
+  },
+  "loss-less-part": {
+   "means": "You may have taken the part off the loss.",
+   "next": "Only the part is asked for."
+  },
+  "one-loss-only": {
+   "means": "You may have counted one loss only.",
+   "next": "How many of them?"
+  },
+  "half-the-saving": {
+   "means": "You may have counted twice as many years.",
+   "next": "What is saved in one year?"
+  },
+  "loss-whole": {
+   "means": "You may have given the whole loss.",
+   "next": "How often does it happen?"
+  },
+  "deductible-alone": {
+   "means": "You may have used one deductible, not the difference.",
+   "next": "How much more is at risk?"
+  },
+  "unused-is-lost": {
+   "means": "You may think the money was wasted because nothing happened.",
+   "next": "What would have happened with a loss?"
+  },
+  "free-money": {
+   "means": "You may think that the money comes from nowhere.",
+   "next": "Who has paid in?"
+  },
+  "needs-nothing": {
+   "means": "You may think that none is needed.",
+   "next": "What would the worst case cost?"
+  },
+  "fair-is-equal": {
+   "means": "You may think that all should pay the same, or that a price is a judgment.",
+   "next": "What does the price follow?"
+  },
+  "insure-everything": {
+   "means": "You may want to insure everything.",
+   "next": "Could the person pay this loss?"
+  },
+  "pays-for-all": {
+   "means": "You may think that insurance pays everything.",
+   "next": "What about the deductible, the limit and what is left out?"
+  },
+  "does-not-fit-the-scene": {
+   "means": "This may sound right, but it does not fit the scene.",
+   "next": "Read the scene again. What follows from it?"
+  }
+ },
+ "tasks": {
+  "what-moves-the-premium": {
+   "title": "Up, down or the same?",
+   "about": "This checks that you can tell what changes the price of car insurance."
+  },
+  "what-must-the-pool-take": {
+   "title": "What must the pool take?",
+   "about": "This checks that you can work out a premium, an expected loss or years to break even."
+  },
+  "what-does-the-sentence-miss": {
+   "title": "What does the sentence miss?",
+   "about": "This checks that you can find what a claim about insurance leaves out."
+  },
+  "play-the-pool": {
+   "title": "Play the pool",
+   "materials": "Paper, a pencil, 20 slips in a bowl and play money or beans.",
+   "setup": "A village with 20:\n{p}\nA loss costs this many beans:\n{x}\nSlips with a cross:\n{h}",
+   "say": "1. Draw a slip for each house. A house with a cross pays alone. What does that mean?\n2. Make a pool. How much must each pay on average?\n3. Add one bean each for the office.\n4. Play five years. Draw 20 times each year, putting each slip back.\n5. Write what is in the bowl after each year.\n6. Then this happens:\n{e}\n7. Change premium, deductible or rules. Who gains and who loses?\n8. All pay in more than they get out. What is the pool good for?",
+   "watch": [
+    {
+     "see": "If the pool is empty after two years:",
+     "means": "It was bad luck, or the premium is too low.",
+     "next": "Count the crosses, then decide on a reserve."
+    },
+    {
+     "see": "If somebody wants the money back because nothing happened:",
+     "means": "That is the best-known thought about it.",
+     "next": "Ask what would have happened with a cross."
+    },
+    {
+     "see": "If everybody wants a deductible of zero:",
+     "means": "It feels safest.",
+     "next": "Work out what it does to the premium."
+    },
+    {
+     "see": "If someone tells of a real loss at home:",
+     "means": "It may still hurt.",
+     "next": "Listen, and let them choose whether to go on."
+    }
+   ],
+   "safety": "Play money or beans only. Nobody has to tell how anybody at home is insured.",
+   "values": {
+    "barns": "Barns.",
+    "40": "40",
+    "two": "Two.",
+    "three families want to join after their barn has burned": "Three families want to join after their barn has burned.",
+    "boats": "Boats.",
+    "60": "60",
+    "one": "One.",
+    "a storm hits all boats at the pier": "A storm hits all boats at the pier.",
+    "bikes": "Bikes.",
+    "20": "20",
+    "four": "Four.",
+    "five people stop locking their bikes": "Five people stop locking their bikes.",
+    "beehives": "Beehives.",
+    "30": "30",
+    "the ten safest leave, since the price seems too high to them": "The ten safest leave, since the price seems too high to them."
+   }
+  }
+ },
+ "lines": {
+  "whatmovesthepr": "Same car insurance, one thing changes. What mostly happens to the yearly price (US)? Tap one. Then tap the check mark.",
+  "whatmovesthepr.u": "A loss becomes more likely or larger, or more is covered.",
+  "whatmovesthepr.d": "A loss becomes less likely or smaller, or the driver carries more.",
+  "whatmovesthepr.n": "It has nothing to do with the risk.",
+  "whatmustthepoo.i1": "What must each one pay, without a profit? Tap one. Then tap the check mark.",
+  "whatmustthepoo.i1.why": "5 times 2,000 is 10,000.\n10,000 shared by 1,000 is 10.\n10 plus 10 is 20.",
+  "whatmustthepoo.i2": "After how many years without a loss has B saved the difference in the deductible? Tap one. Then tap the check mark.",
+  "whatmustthepoo.i2.why": "1,700 less 500 is 1,200.\n1,350 less 1,200 is 150.\n1,200 shared by 150 is 8.",
+  "whatmustthepoo.i3": "How large is the expected loss for a year? Tap one. Then tap the check mark.",
+  "whatmustthepoo.i3.why": "10% of 3,900 is 390.",
+  "whatmustthepoo.i4": "How much a member? Tap one. Then tap the check mark.",
+  "whatmustthepoo.i4.why": "4 times 17,000 is 68,000.\n68,000 shared by 100 is 680.\n680 plus 30 is 710.",
+  "whatmustthepoo.i5": "How many years without a loss make up for it? Tap one. Then tap the check mark.",
+  "whatmustthepoo.i5.why": "1,600 less 200 is 1,400.\n1,400 less 1,200 is 200.\n1,400 shared by 200 is 7.",
+  "whatmustthepoo.i6": "What is the expected loss for each bike in a year? Tap one. Then tap the check mark.",
+  "whatmustthepoo.i6.why": "4% of 2,700 is 108.",
+  "whatmustthepoo.i7": "What is the lowest premium that works? Tap one. Then tap the check mark.",
+  "whatmustthepoo.i7.why": "5 times 6,000 is 30,000.\n30,000 shared by 500 is 60.\n60 plus 30 is 90.",
+  "whatmustthepoo.i8": "In how many years does the lower premium save the difference? Tap one. Then tap the check mark.",
+  "whatmustthepoo.i8.why": "950 less 200 is 750.\n1,450 less 1,300 is 150.\n750 shared by 150 is 5.",
+  "whatmustthepoo.i9": "What does it come to a year, on average? Tap one. Then tap the check mark.",
+  "whatmustthepoo.i9.why": "3% of 200 is 6.",
+  "whatmustthepoo.i10": "What must each one pay, without a profit? Tap one. Then tap the check mark.",
+  "whatmustthepoo.i10.why": "5 times 16,000 is 80,000.\n80,000 shared by 200 is 400.\n400 plus 10 is 410.",
+  "whatmustthepoo.i11": "After how many years without a loss has B saved the difference in the deductible? Tap one. Then tap the check mark.",
+  "whatmustthepoo.i11.why": "1,200 less 200 is 1,000.\n1,050 less 800 is 250.\n1,000 shared by 250 is 4.",
+  "whatmustthepoo.i12": "How large is the expected loss for a year? Tap one. Then tap the check mark.",
+  "whatmustthepoo.i12.why": "1% of 700 is 7.",
+  "whatmustthepoo.i13": "How much a member? Tap one. Then tap the check mark.",
+  "whatmustthepoo.i13.why": "5 times 17,000 is 85,000.\n85,000 shared by 1,000 is 85.\n85 plus 10 is 95.",
+  "whatmustthepoo.i14": "How many years without a loss make up for it? Tap one. Then tap the check mark.",
+  "whatmustthepoo.i14.why": "1,700 less 100 is 1,600.\n1,400 less 1,200 is 200.\n1,600 shared by 200 is 8.",
+  "whatmustthepoo.i15": "What is the expected loss for each bike in a year? Tap one. Then tap the check mark.",
+  "whatmustthepoo.i15.why": "4% of 2,300 is 92.",
+  "whatmustthepoo.i16": "What is the lowest premium that works? Tap one. Then tap the check mark.",
+  "whatmustthepoo.i16.why": "4 times 2,000 is 8,000.\n8,000 shared by 100 is 80.\n80 plus 10 is 90.",
+  "whatmustthepoo.i17": "In how many years does the lower premium save the difference? Tap one. Then tap the check mark.",
+  "whatmustthepoo.i17.why": "1,300 less 250 is 1,050.\n800 less 650 is 150.\n1,050 shared by 150 is 7.",
+  "whatmustthepoo.i18": "What does it come to a year, on average? Tap one. Then tap the check mark.",
+  "whatmustthepoo.i18.why": "2% of 500 is 10.",
+  "whatmustthepoo.i19": "What must each one pay, without a profit? Tap one. Then tap the check mark.",
+  "whatmustthepoo.i19.why": "5 times 16,000 is 80,000.\n80,000 shared by 1,000 is 80.\n80 plus 30 is 110.",
+  "whatmustthepoo.i20": "After how many years without a loss has B saved the difference in the deductible? Tap one. Then tap the check mark.",
+  "whatmustthepoo.i20.why": "1,700 less 200 is 1,500.\n700 less 450 is 250.\n1,500 shared by 250 is 6.",
+  "whatmustthepoo.i21": "How large is the expected loss for a year? Tap one. Then tap the check mark.",
+  "whatmustthepoo.i21.why": "4% of 1,800 is 72.",
+  "whatmustthepoo.i22": "How much a member? Tap one. Then tap the check mark.",
+  "whatmustthepoo.i22.why": "2 times 18,000 is 36,000.\n36,000 shared by 200 is 180.\n180 plus 20 is 200.",
+  "whatmustthepoo.i23": "How many years without a loss make up for it? Tap one. Then tap the check mark.",
+  "whatmustthepoo.i23.why": "600 less 100 is 500.\n1,200 less 950 is 250.\n500 shared by 250 is 2.",
+  "whatmustthepoo.i24": "What is the expected loss for each bike in a year? Tap one. Then tap the check mark.",
+  "whatmustthepoo.i24.why": "5% of 1,200 is 60.",
+  "whatmustthepoo.i25": "What is the lowest premium that works? Tap one. Then tap the check mark.",
+  "whatmustthepoo.i25.why": "3 times 6,000 is 18,000.\n18,000 shared by 500 is 36.\n36 plus 10 is 46.",
+  "whatmustthepoo.i26": "In how many years does the lower premium save the difference? Tap one. Then tap the check mark.",
+  "whatmustthepoo.i26.why": "1,450 less 250 is 1,200.\n1,150 less 1,000 is 150.\n1,200 shared by 150 is 8.",
+  "whatmustthepoo.i27": "What does it come to a year, on average? Tap one. Then tap the check mark.",
+  "whatmustthepoo.i27.why": "1% of 2,800 is 28.",
+  "whatmustthepoo.i28": "What must each one pay, without a profit? Tap one. Then tap the check mark.",
+  "whatmustthepoo.i28.why": "2 times 14,000 is 28,000.\n28,000 shared by 200 is 140.\n140 plus 30 is 170.",
+  "whatmustthepoo.i29": "After how many years without a loss has B saved the difference in the deductible? Tap one. Then tap the check mark.",
+  "whatmustthepoo.i29.why": "1,950 less 200 is 1,750.\n1,700 less 1,450 is 250.\n1,750 shared by 250 is 7.",
+  "whatmustthepoo.i30": "How large is the expected loss for a year? Tap one. Then tap the check mark.",
+  "whatmustthepoo.i30.why": "10% of 3,400 is 340.",
+  "whatmustthepoo.i31": "How much a member? Tap one. Then tap the check mark.",
+  "whatmustthepoo.i31.why": "3 times 3,000 is 9,000.\n9,000 shared by 200 is 45.\n45 plus 10 is 55.",
+  "whatmustthepoo.i32": "How many years without a loss make up for it? Tap one. Then tap the check mark.",
+  "whatmustthepoo.i32.why": "1,100 less 200 is 900.\n900 less 750 is 150.\n900 shared by 150 is 6.",
+  "whatmustthepoo.i33": "What is the expected loss for each bike in a year? Tap one. Then tap the check mark.",
+  "whatmustthepoo.i33.why": "3% of 3,300 is 99.",
+  "whatmustthepoo.i34": "What is the lowest premium that works? Tap one. Then tap the check mark.",
+  "whatmustthepoo.i34.why": "4 times 5,000 is 20,000.\n20,000 shared by 100 is 200.\n200 plus 30 is 230.",
+  "whatmustthepoo.i35": "In how many years does the lower premium save the difference? Tap one. Then tap the check mark.",
+  "whatmustthepoo.i35.why": "300 less 100 is 200.\n1,350 less 1,250 is 100.\n200 shared by 100 is 2.",
+  "whatmustthepoo.i36": "What does it come to a year, on average? Tap one. Then tap the check mark.",
+  "whatmustthepoo.i36.why": "1% of 2,400 is 24.",
+  "whatdoesthesen.i1": "What did they have in these years? Tap one. Then tap the check mark.",
+  "whatdoesthesen.i1.why": "The money helped those who were hit.",
+  "whatdoesthesen.i2": "Why is a pool of 5 weak? Tap one. Then tap the check mark.",
+  "whatdoesthesen.i2.why": "With many members bad and good luck even out.",
+  "whatdoesthesen.i3": "What speaks against it? Tap one. Then tap the check mark.",
+  "whatdoesthesen.i3.why": "Insurance is worth most where the loss could not be carried.",
+  "whatdoesthesen.i4": "What was left out? Tap one. Then tap the check mark.",
+  "whatdoesthesen.i4.why": "Nearly all US states ask for it, since the other person must be paid.",
+  "whatdoesthesen.i5": "What will it ask? Tap one. Then tap the check mark.",
+  "whatdoesthesen.i5.why": "Insurance needs that nobody knows whom it will hit.",
+  "whatdoesthesen.i6": "Is the price a judgment about him? Tap one. Then tap the check mark.",
+  "whatdoesthesen.i6.why": "He may still find it hard, and that is a question for politics, too.",
+  "whatdoesthesen.i7": "What is the weak place? Tap one. Then tap the check mark.",
+  "whatdoesthesen.i7.why": "A high deductible fits only who can pay it.",
+  "whatdoesthesen.i8": "Where did it come from? Tap one. Then tap the check mark.",
+  "whatdoesthesen.i8.why": "That is why each premium holds a part of all roofs.",
+  "whatdoesthesen.i9": "What can happen at a loss? Tap one. Then tap the check mark.",
+  "whatdoesthesen.i9.why": "The price was made for another risk.",
+  "whatdoesthesen.i10": "Where do the other 15 go? Tap one. Then tap the check mark.",
+  "whatdoesthesen.i10.why": "55 less 40 is 15. It is the price for not being alone with it.",
+  "whatdoesthesen.i11": "What will be missing? Tap one. Then tap the check mark.",
+  "whatdoesthesen.i11.why": "700 less 400 is 300, and a deductible may come on top.",
+  "whatdoesthesen.i12": "Could it exist? Tap one. Then tap the check mark.",
+  "whatdoesthesen.i12.why": "Festivals really buy something like it.",
+  "whatdoesthesen.i13": "Why is there no good insurance for it? Tap one. Then tap the check mark.",
+  "whatdoesthesen.i13.why": "The pool would pay out what each one paid in, less the costs.",
+  "whatdoesthesen.i14": "What happens to the pool? Tap one. Then tap the check mark.",
+  "whatdoesthesen.i14.why": "That is why one must join before it happens.",
+  "whatdoesthesen.i15": "What does it not ask? Tap one. Then tap the check mark.",
+  "whatdoesthesen.i15.why": "The lower price has another side.",
+  "whatdoesthesen.i16": "What does this do to the pool? Tap one. Then tap the check mark.",
+  "whatdoesthesen.i16.why": "Many contracts ask for a lock.",
+  "whatdoesthesen.i17": "What could be the reason? Tap one. Then tap the check mark.",
+  "whatdoesthesen.i17.why": "The price follows the losses of the whole pool. One may ask and compare.",
+  "whatdoesthesen.i18": "What would be fairer? Tap one. Then tap the check mark.",
+  "whatdoesthesen.i18.why": "Some help comes from the state. A free counselor may know more.",
+  "whatdoesthesen.i19": "What is the slip? Tap one. Then tap the check mark.",
+  "whatdoesthesen.i19.why": "A chance does not remember.",
+  "whatdoesthesen.i20": "What must be alike before one compares the prices? Tap one. Then tap the check mark.",
+  "whatdoesthesen.i20.why": "A lower price may cover less.",
+  "whatdoesthesen.i21": "What could be asked of each one? Tap one. Then tap the check mark.",
+  "whatdoesthesen.i21.why": "For small things a little in savings may do.",
+  "whatdoesthesen.i22": "Is that unfair to the others? Tap one. Then tap the check mark.",
+  "whatdoesthesen.i22.why": "Next time it may be one of them.",
+  "whatdoesthesen.i23": "What was the low premium worth in the end? Tap one. Then tap the check mark.",
+  "whatdoesthesen.i23.why": "Nobody knew it before. A choice can be good and still turn out badly.",
+  "whatdoesthesen.i24": "Why is that hard for it? Tap one. Then tap the check mark.",
+  "whatdoesthesen.i24.why": "A pool works when not all are hit on the same day."
+ }
+}

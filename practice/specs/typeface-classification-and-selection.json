@@ -1,0 +1,865 @@
+{
+ "topic": "typeface-classification-and-selection",
+ "learner": "self",
+ "understand": {
+  "four": "four kinds that can be seen: serif, small strokes at the ends; sans-serif, plain ends; script, like handwriting; monospaced, every character takes the same width",
+  "both": "width is a separate question: a monospaced type can have serifs or none",
+  "display": "display type is named after its job, large sizes, and not after a form",
+  "choose": "choose by checks: who reads it, how large, which characters it needs, whether 1, l and I or 0 and O can be told apart, whether it has the accents of the language",
+  "feel": "a type can feel old or friendly; that is habit and context, and people differ; ask them",
+  "study": "two studies in which only the serifs differed found no difference in reading speed; the letter shapes differ in many other ways too",
+  "word": "typeface is the design of the letters; font once meant one size of it and now the file; many people use both words alike"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "names the kind of a typeface from what can be seen"
+  },
+  "choose": {
+   "claim": "explain",
+   "does": "checks a typeface against a job and weighs claims about kinds"
+  },
+  "hunt": {
+   "claim": "transfer",
+   "does": "sorts real letters by form and by width"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "draws one word in four kinds and tests a claim about them"
+  }
+ },
+ "errors": {
+  "goes-by-the-feeling": {
+   "looks": "names the kind by mood instead of by form",
+   "suggests": "old means serif, new means sans-serif",
+   "next": "what do you see at the end of a stroke?"
+  },
+  "mixes-form-and-width": {
+   "looks": "mixes serifs, joined letters and equal widths",
+   "suggests": "several things are said about one type",
+   "next": "is it about ends, joins or widths?"
+  },
+  "skips-the-check": {
+   "looks": "chooses without checking the letters that are needed",
+   "suggests": "takes a nice sample for enough",
+   "next": "set the real words in the real size"
+  },
+  "category-as-rule": {
+   "looks": "turns a habit into a law for a whole kind",
+   "suggests": "has read a rule of thumb",
+   "next": "can you find one case that breaks it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "look-at-the-ends",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "s": "serif",
+     "n": "sans-serif",
+     "c": "script",
+     "o": "monospaced"
+    },
+    "items": [
+     {
+      "t": "The foot of each h ends in two small sideways strokes.",
+      "g": "s",
+      "e": {
+       "n": "goes-by-the-feeling",
+       "c": "mixes-form-and-width",
+       "o": "mixes-form-and-width"
+      }
+     },
+     {
+      "t": "Every upright of the m stands on a little ledge.",
+      "g": "s",
+      "e": {
+       "n": "goes-by-the-feeling",
+       "c": "mixes-form-and-width",
+       "o": "mixes-form-and-width"
+      }
+     },
+     {
+      "t": "Blocks as thick as the strokes sit at the ends of H and T.",
+      "g": "s",
+      "e": {
+       "n": "goes-by-the-feeling",
+       "c": "mixes-form-and-width",
+       "o": "mixes-form-and-width"
+      }
+     },
+     {
+      "t": "Hairlines, thin as a thread, close off the thick uprights.",
+      "g": "s",
+      "e": {
+       "n": "goes-by-the-feeling",
+       "c": "mixes-form-and-width",
+       "o": "mixes-form-and-width"
+      }
+     },
+     {
+      "t": "The stems widen into short feet, as if they stood on a floor.",
+      "g": "s",
+      "e": {
+       "n": "goes-by-the-feeling",
+       "c": "mixes-form-and-width",
+       "o": "mixes-form-and-width"
+      }
+     },
+     {
+      "t": "The arms of the T end in two small beaks that point down.",
+      "g": "s",
+      "e": {
+       "n": "goes-by-the-feeling",
+       "c": "mixes-form-and-width",
+       "o": "mixes-form-and-width"
+      }
+     },
+     {
+      "t": "Under a lens, the x has four tiny bars at its tips.",
+      "g": "s",
+      "e": {
+       "n": "goes-by-the-feeling",
+       "c": "mixes-form-and-width",
+       "o": "mixes-form-and-width"
+      }
+     },
+     {
+      "t": "You could cut a small strip off each end and keep the letter.",
+      "g": "s",
+      "e": {
+       "n": "goes-by-the-feeling",
+       "c": "mixes-form-and-width",
+       "o": "mixes-form-and-width"
+      }
+     },
+     {
+      "t": "In the word “hill”, the feet of the two l nearly touch.",
+      "g": "s",
+      "e": {
+       "n": "goes-by-the-feeling",
+       "c": "mixes-form-and-width",
+       "o": "mixes-form-and-width"
+      }
+     },
+     {
+      "t": "The T is two plain bars, with nothing at their tips.",
+      "g": "n",
+      "e": {
+       "s": "goes-by-the-feeling",
+       "c": "mixes-form-and-width",
+       "o": "mixes-form-and-width"
+      }
+     },
+     {
+      "t": "The o is close to a circle and the l is a bare stroke.",
+      "g": "n",
+      "e": {
+       "s": "goes-by-the-feeling",
+       "c": "mixes-form-and-width",
+       "o": "mixes-form-and-width"
+      }
+     },
+     {
+      "t": "Under a lens, the arms of the E are cut straight across.",
+      "g": "n",
+      "e": {
+       "s": "goes-by-the-feeling",
+       "c": "mixes-form-and-width",
+       "o": "mixes-form-and-width"
+      }
+     },
+     {
+      "t": "The strokes swell a little, as from a broad pen, yet no end has a foot.",
+      "g": "n",
+      "e": {
+       "s": "goes-by-the-feeling",
+       "c": "mixes-form-and-width",
+       "o": "mixes-form-and-width"
+      }
+     },
+     {
+      "t": "The i is a dot over a bare upright, and the w is much wider.",
+      "g": "n",
+      "e": {
+       "s": "goes-by-the-feeling",
+       "c": "mixes-form-and-width",
+       "o": "mixes-form-and-width"
+      }
+     },
+     {
+      "t": "It looks like an old book type whose feet were sliced off.",
+      "g": "n",
+      "e": {
+       "s": "goes-by-the-feeling",
+       "c": "mixes-form-and-width",
+       "o": "mixes-form-and-width"
+      }
+     },
+     {
+      "t": "The N is three bars with bare corners.",
+      "g": "n",
+      "e": {
+       "s": "goes-by-the-feeling",
+       "c": "mixes-form-and-width",
+       "o": "mixes-form-and-width"
+      }
+     },
+     {
+      "t": "Poster letters, very thick, and each stroke stops dead.",
+      "g": "n",
+      "e": {
+       "s": "goes-by-the-feeling",
+       "c": "mixes-form-and-width",
+       "o": "mixes-form-and-width"
+      }
+     },
+     {
+      "t": "The M is wide, the l narrow, and no stroke carries a crossbar at its end.",
+      "g": "n",
+      "e": {
+       "s": "goes-by-the-feeling",
+       "c": "mixes-form-and-width",
+       "o": "mixes-form-and-width"
+      }
+     },
+     {
+      "t": "The pen seems never to leave the paper from a to e.",
+      "g": "c",
+      "e": {
+       "s": "mixes-form-and-width",
+       "n": "goes-by-the-feeling",
+       "o": "mixes-form-and-width"
+      }
+     },
+     {
+      "t": "Capitals swing out in loops over the small letters.",
+      "g": "c",
+      "e": {
+       "s": "mixes-form-and-width",
+       "n": "goes-by-the-feeling",
+       "o": "mixes-form-and-width"
+      }
+     },
+     {
+      "t": "Set in capitals only, a word becomes a tangle of loops.",
+      "g": "c",
+      "e": {
+       "s": "mixes-form-and-width",
+       "n": "goes-by-the-feeling",
+       "o": "mixes-form-and-width"
+      }
+     },
+     {
+      "t": "The letters lean and hook into the next one.",
+      "g": "c",
+      "e": {
+       "s": "mixes-form-and-width",
+       "n": "goes-by-the-feeling",
+       "o": "mixes-form-and-width"
+      }
+     },
+     {
+      "t": "Strokes fade out as if a brush had run dry.",
+      "g": "c",
+      "e": {
+       "s": "mixes-form-and-width",
+       "n": "goes-by-the-feeling",
+       "o": "mixes-form-and-width"
+      }
+     },
+     {
+      "t": "The tail of each letter runs on to where the next begins.",
+      "g": "c",
+      "e": {
+       "s": "mixes-form-and-width",
+       "n": "goes-by-the-feeling",
+       "o": "mixes-form-and-width"
+      }
+     },
+     {
+      "t": "Each n ends in a small upswing that waits for its neighbor.",
+      "g": "c",
+      "e": {
+       "s": "mixes-form-and-width",
+       "n": "goes-by-the-feeling",
+       "o": "mixes-form-and-width"
+      }
+     },
+     {
+      "t": "Joined letters, thick where a nib would have been pressed.",
+      "g": "c",
+      "e": {
+       "s": "mixes-form-and-width",
+       "n": "goes-by-the-feeling",
+       "o": "mixes-form-and-width"
+      }
+     },
+     {
+      "t": "A signature could look like this, only less even.",
+      "g": "c",
+      "e": {
+       "s": "mixes-form-and-width",
+       "n": "goes-by-the-feeling",
+       "o": "mixes-form-and-width"
+      }
+     },
+     {
+      "t": "Ten i take as much room as ten w.",
+      "g": "o",
+      "e": {
+       "s": "mixes-form-and-width",
+       "n": "goes-by-the-feeling",
+       "c": "mixes-form-and-width"
+      }
+     },
+     {
+      "t": "Every line of 40 characters ends at exactly the same place.",
+      "g": "o",
+      "e": {
+       "s": "mixes-form-and-width",
+       "n": "goes-by-the-feeling",
+       "c": "mixes-form-and-width"
+      }
+     },
+     {
+      "t": "The period has as wide a place as the M.",
+      "g": "o",
+      "e": {
+       "s": "mixes-form-and-width",
+       "n": "goes-by-the-feeling",
+       "c": "mixes-form-and-width"
+      }
+     },
+     {
+      "t": "Each letter stands exactly under the letter of the line above.",
+      "g": "o",
+      "e": {
+       "s": "mixes-form-and-width",
+       "n": "goes-by-the-feeling",
+       "c": "mixes-form-and-width"
+      }
+     },
+     {
+      "t": "The m looks squeezed and the i stretched, to fill their places.",
+      "g": "o",
+      "e": {
+       "s": "mixes-form-and-width",
+       "n": "goes-by-the-feeling",
+       "c": "mixes-form-and-width"
+      }
+     },
+     {
+      "t": "On a typewriter the carriage moved one fixed step for each letter.",
+      "g": "o",
+      "e": {
+       "s": "mixes-form-and-width",
+       "n": "goes-by-the-feeling",
+       "c": "mixes-form-and-width"
+      }
+     },
+     {
+      "t": "To find character 25 of a line, you multiply 24 steps by one width.",
+      "g": "o",
+      "e": {
+       "s": "mixes-form-and-width",
+       "n": "goes-by-the-feeling",
+       "c": "mixes-form-and-width"
+      }
+     },
+     {
+      "t": "“ill” and “mow” have the same length on paper.",
+      "g": "o",
+      "e": {
+       "s": "mixes-form-and-width",
+       "n": "goes-by-the-feeling",
+       "c": "mixes-form-and-width"
+      }
+     },
+     {
+      "t": "A table made only with spaces stays straight.",
+      "g": "o",
+      "e": {
+       "s": "mixes-form-and-width",
+       "n": "goes-by-the-feeling",
+       "c": "mixes-form-and-width"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-it-do-the-job",
+   "can": "choose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "choose",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A monospaced type: “moon” is 12 mm wide.",
+      "a": "12 mm",
+      "no": {
+       "14.4 mm": "mixes-form-and-width",
+       "19.2 mm": "skips-the-check"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A monospaced type: “wing” is 10 mm wide.",
+      "a": "17.5 mm",
+      "no": {
+       "14 mm": "goes-by-the-feeling",
+       "21 mm": "mixes-form-and-width"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A monospaced type: “summer” is 15 mm wide.",
+      "a": "7.5 mm",
+      "no": {
+       "6 mm": "goes-by-the-feeling",
+       "3.75 mm": "skips-the-check"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A monospaced type: “tilt” is 14 mm wide.",
+      "a": "21 mm",
+      "no": {
+       "25.2 mm": "mixes-form-and-width",
+       "33.6 mm": "skips-the-check"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A monospaced type: “mm” is 5 mm wide.",
+      "a": "15 mm",
+      "no": {
+       "12 mm": "goes-by-the-feeling",
+       "18 mm": "mixes-form-and-width"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A code to type in: O0Il1S5.",
+      "a": "show each character apart",
+      "no": {
+       "look modern and technical": "goes-by-the-feeling",
+       "have no serifs at all": "category-as-rule"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A leaflet in Polish needs the letters ł, ą and ś.",
+      "a": "whether the font has these letters",
+      "no": {
+       "whether the font comes from Poland": "goes-by-the-feeling",
+       "whether the font has thin serifs": "category-as-rule"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Prices stand under one another: 111.11 and 888.88.",
+      "a": "digits of one width",
+      "no": {
+       "digits that lean": "goes-by-the-feeling",
+       "digits in script": "mixes-form-and-width"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Serif types are for old things, sans-serif types for new things.”",
+      "a": "a sans-serif from 1816",
+      "no": {
+       "a new book about old ships": "category-as-rule",
+       "an old sign that is hard to read": "goes-by-the-feeling"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A study compared types that differed only in their serifs. Reading speed was the same.",
+      "a": "These serifs did not change the speed.",
+      "no": {
+       "All typefaces are read equally fast.": "category-as-rule",
+       "Serifs are only there to look old.": "goes-by-the-feeling"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A shop tests its page with 246 people. Half see a serif type, half its twin without serifs. Speed is the same.",
+      "a": "For speed, either will do here.",
+      "no": {
+       "Its buyers cannot see serifs.": "goes-by-the-feeling",
+       "Serif pages sell more goods.": "category-as-rule"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A long story is to be printed in a script type with loops.",
+      "a": "Many pages of it are hard to read.",
+      "no": {
+       "Script may only be used by hand.": "category-as-rule",
+       "The loops make the story sound sad.": "goes-by-the-feeling"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“Display” type.",
+      "a": "It is made for large sizes.",
+      "no": {
+       "It has strokes at its ends.": "mixes-form-and-width",
+       "It is only for computer displays.": "goes-by-the-feeling"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Someone says: “I use a font called X, in two fonts: regular and bold.”",
+      "a": "One word is used in two senses.",
+      "no": {
+       "Bold letters are not a font at all.": "category-as-rule",
+       "X must be a monospaced typeface.": "mixes-form-and-width"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Under a lens you see feet on all letters. You also find that i and w are equally wide.",
+      "a": "It is monospaced and has serifs.",
+      "no": {
+       "It is a script with equal letters.": "mixes-form-and-width",
+       "It cannot exist; one must be wrong.": "category-as-rule"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A children’s clinic picks a type because “it feels kind”.",
+      "a": "show it to families and ask",
+      "no": {
+       "look up which kind it belongs to": "category-as-rule",
+       "ask the person who chose it": "goes-by-the-feeling"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A label for a jar will be printed 2 millimeters high.",
+      "a": "the label’s words, 2 millimeters high",
+      "no": {
+       "the whole alphabet, 5 centimeters high": "skips-the-check",
+       "a famous poster in the same typeface": "goes-by-the-feeling"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Two typefaces look alike in the word “home”. The text has many numbers.",
+      "a": "the numbers",
+      "no": {
+       "the word “home” once more": "skips-the-check",
+       "their prices": "goes-by-the-feeling"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“This type has serifs, so it is good for long texts.”",
+      "a": "a test with a long text",
+      "no": {
+       "the name of its maker": "goes-by-the-feeling",
+       "the number of its letters": "skips-the-check"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Bodoni: thick uprights and hairline cross strokes. You print it tiny on rough paper.",
+      "a": "The hairlines break up.",
+      "no": {
+       "The letters become equally wide.": "mixes-form-and-width",
+       "It turns into a sans-serif type.": "category-as-rule"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Letters built from near circles and straight bars, without feet.",
+      "a": "geometric",
+      "no": {
+       "humanist": "goes-by-the-feeling",
+       "monospaced": "mixes-form-and-width"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Thick blocks at the ends, about as thick as the strokes.",
+      "a": "slab serif",
+      "no": {
+       "hairline": "mixes-form-and-width",
+       "script": "mixes-form-and-width"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Class 7 picks the type for its paper by a vote after seeing one letter each.",
+      "a": "the same short text in each type",
+      "no": {
+       "only types with a known name": "category-as-rule",
+       "more votes for the best drawers": "goes-by-the-feeling"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A museum uses one typeface on all its signs. A visitor cannot tell “Ill” from “lll”.",
+      "a": "I and l look alike in this typeface.",
+      "no": {
+       "Signs need two typefaces at least.": "category-as-rule",
+       "The visitor does not know the style.": "goes-by-the-feeling"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Sam: “I chose it since I like it.”",
+      "a": "It has all accents and stays clear when small.",
+      "no": {
+       "It is the one that serious people use.": "category-as-rule",
+       "I have liked it for years and so has my aunt.": "goes-by-the-feeling"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A newspaper sets its headlines in a serif and its tables in a sans-serif. Another does it the other way round.",
+      "a": "Both ways are in use.",
+      "no": {
+       "One of them breaks a rule.": "category-as-rule",
+       "One is older than the other.": "goes-by-the-feeling"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The words “modern” and “clinic” are set in a sample. In small print “rn” looks like m, and “cl” like d.",
+      "a": "Letters may be misread.",
+      "no": {
+       "The word is old-fashioned.": "goes-by-the-feeling",
+       "The type is monospaced.": "mixes-form-and-width"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "For a program’s code, people often choose a monospaced type.",
+      "a": "Characters stand in columns.",
+      "no": {
+       "The code takes less room.": "mixes-form-and-width",
+       "The program runs faster.": "goes-by-the-feeling"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "An old sans-serif was once called “grotesque”.",
+      "a": "that names can mislead",
+      "no": {
+       "that people hate it": "goes-by-the-feeling",
+       "that it has serifs": "mixes-form-and-width"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A text has the words “naïve” and “café”. In a new typeface they appear as “na□ve” and “caf□”.",
+      "a": "The font lacks these letters.",
+      "no": {
+       "The font has no serifs.": "category-as-rule",
+       "The words look too modern.": "goes-by-the-feeling"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "A bus sign is read from ten steps away. Two typefaces remain.",
+      "a": "print both and test at that distance",
+      "no": {
+       "take the one with more serifs": "category-as-rule",
+       "take the one that feels faster": "goes-by-the-feeling"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "letters-from-the-kitchen",
+   "can": "hunt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "five packages or tins from the kitchen"
+     },
+     {
+      "w": "five book covers"
+     },
+     {
+      "w": "five letters, leaflets or tickets"
+     }
+    ]
+   },
+   "materials": "paper, pencil, things with print on them",
+   "setup": "look at: {w}",
+   "ask": "copy one capital and one small letter from each, as large as your thumb | look at the ends first: feet, plain, or like handwriting? | then widths: are i and m equally wide? | make a table with a line for each find: ends, joins, widths | find two that make a feeling in you, and write the feeling in a separate column | cover the feelings: does the table still tell the types apart?",
+   "watch": [
+    {
+     "see": "a type fits no column",
+     "means": "many have a little of two kinds, or are drawn for one name only",
+     "next": "write what you see, and leave the class open"
+    },
+    {
+     "see": "feet are found on the capital I only",
+     "means": "some plain types give I a crossbar so that it is not taken for l",
+     "next": "check h, n and T too"
+    },
+    {
+     "see": "old things are all called serif",
+     "means": "you may have gone by age",
+     "next": "look at the ends once more"
+    }
+   ],
+   "safety": "leave cans and jars shut"
+  },
+  {
+   "id": "one-word-four-hands",
+   "can": "draw",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "mill"
+     },
+     {
+      "w": "wild"
+     },
+     {
+      "w": "melon"
+     }
+    ]
+   },
+   "materials": "squared paper, pencil",
+   "setup": "word: {w}",
+   "ask": "write the word four times, letters three squares high or more: with small feet at the ends; with plain ends; in joined handwriting; with every letter in a box of the same width | which letter was hardest to fit into its box? | ask someone which one feels most serious, then turn the sheet and ask someone else | write one sentence that your four words prove, and one that they do not prove",
+   "watch": [
+    {
+     "see": "the feet are drawn on the round o",
+     "means": "round letters have no ends to carry them",
+     "next": "give feet to uprights only"
+    },
+    {
+     "see": "all letters come out equally wide in every version",
+     "means": "the squares pulled you along",
+     "next": "let i take one square and m five, except in the last version"
+    },
+    {
+     "see": "two people feel differently",
+     "means": "a feeling is not fixed in the form",
+     "next": "write both down"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "letter parts and contrast": "typography-fundamentals",
+  "two typefaces together": "type-pairing-and-hierarchy",
+  "which one is more beautiful": "taste, not scored"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Typeface",
+  "https://en.wikipedia.org/wiki/Serif",
+  "https://en.wikipedia.org/wiki/Sans-serif",
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC4612630&resultType=core (abstract: Arditi and Cho 2005)",
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC9680897&resultType=core (abstract: 246 volunteers, 2022)"
+ ],
+ "lines": {
+  "kind": "Which kind of typeface is described?",
+  "kind.s": "Small strokes at the ends of the letters are called serifs.",
+  "kind.n": "The strokes simply stop. “Sans” is French for “without”.",
+  "kind.c": "It follows handwriting: the letters lean, loop or join.",
+  "kind.o": "Every character gets the same width, from the period to the M.",
+  "choose.i1": "How wide is “lily”?",
+  "choose.i1.why": "Each character takes 12 ÷ 4 = 3 mm. “lily” has 4 characters.",
+  "choose.i2": "How wide is “mammoth”?",
+  "choose.i2.why": "Each character takes 10 ÷ 4 = 2.5 mm. “mammoth” has 7 characters.",
+  "choose.i3": "How wide is “ill”?",
+  "choose.i3.why": "Each character takes 15 ÷ 6 = 2.5 mm. “ill” has 3 characters.",
+  "choose.i4": "How wide is “window”?",
+  "choose.i4.why": "Each character takes 14 ÷ 4 = 3.5 mm. “window” has 6 characters.",
+  "choose.i5": "How wide is “little”?",
+  "choose.i5.why": "Each character takes 5 ÷ 2 = 2.5 mm. “little” has 6 characters.",
+  "choose.i6": "What must the typeface do here?",
+  "choose.i6.why": "If 0 and O look alike, people type the wrong code. Serifs can help with I and l, or not; check the letters.",
+  "choose.i7": "What do you check before you choose?",
+  "choose.i7.why": "Many fonts lack some letters. Then the computer puts in a strange one, or an empty box.",
+  "choose.i8": "What helps to compare them?",
+  "choose.i8.why": "With equal widths, tens stand under tens. Many typefaces offer such digits even if their letters differ in width.",
+  "choose.i9": "Which find breaks this rule?",
+  "choose.i9.why": "Printed sans-serif types are more than 200 years old. One case is enough against “always”.",
+  "choose.i10": "What does that show?",
+  "choose.i10.why": "Only one feature was tested. Typefaces also differ in width, height and thickness.",
+  "choose.i11": "What may the shop conclude?",
+  "choose.i11.why": "Speed was measured, and no difference was found. Sales were not part of this sentence.",
+  "choose.i12": "What is the likely trouble?",
+  "choose.i12.why": "Script types are mostly kept for a few words, such as an invitation or a name.",
+  "choose.i13": "What does this word tell you?",
+  "choose.i13.why": "The word names the job. A display type can have serifs, none, or look like script.",
+  "choose.i14": "What is going on?",
+  "choose.i14.why": "Font can mean the design or one file of it. Many people mix the words, and you ask what is meant.",
+  "choose.i15": "Which is true?",
+  "choose.i15.why": "Ends and widths are two questions. Old typewriters often had both.",
+  "choose.i16": "How could it find out if others feel that?",
+  "choose.i16.why": "What a type feels like differs from person to person. A class name does not settle it.",
+  "choose.i17": "Which sample tells you most?",
+  "choose.i17.why": "Thin strokes and small holes can vanish in small print. Test at the real size.",
+  "choose.i18": "What should you compare next?",
+  "choose.i18.why": "A sample shows only its own letters. Compare what your text really uses.",
+  "choose.i19": "What is missing in this argument?",
+  "choose.i19.why": "Serifs alone decide little. Size, line length and spacing count too, and readers can be asked.",
+  "choose.i20": "What may happen?",
+  "choose.i20.why": "Very thin lines need enough size and smooth paper.",
+  "choose.i21": "What is this group of sans-serif types called?",
+  "choose.i21.why": "Its O is almost a circle. Humanist types are closer to letters written with a broad pen.",
+  "choose.i22": "What is this group of serif types called?",
+  "choose.i22.why": "A slab is a thick, flat piece. Hairlines would be as thin as a hair.",
+  "choose.i23": "What would make the vote fairer?",
+  "choose.i23.why": "With the same words in the same size, the typeface is the only difference.",
+  "choose.i24": "Where is the fault?",
+  "choose.i24.why": "If a sign has names with these letters, choose a type in which they differ.",
+  "choose.i25": "Which answer gives a better reason?",
+  "choose.i25.why": "Reasons that others can check beat reasons of taste. Liking it is a bonus.",
+  "choose.i26": "What does that tell you?",
+  "choose.i26.why": "There is no law about which kind goes where. Look at what each table and headline needs.",
+  "choose.i27": "What does the sample warn you of?",
+  "choose.i27.why": "If “rn” reads as m, “modern” turns into “modem”. Choose more open letters, or give them more room.",
+  "choose.i28": "What do they gain?",
+  "choose.i28.why": "Equal widths let you compare lines character by character. They often take more room, not less.",
+  "choose.i29": "What does the name prove about its looks?",
+  "choose.i29.why": "It is still the name of a whole group of plain, common types. Look at the letters, not at the label.",
+  "choose.i30": "What is the cause?",
+  "choose.i30.why": "The box stands for a letter that the font file does not have. Check all signs you need before you choose.",
+  "choose.i31": "How do you decide?",
+  "choose.i31.why": "Test at the distance at which it will be read."
+ }
+}

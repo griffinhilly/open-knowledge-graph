@@ -1,0 +1,1158 @@
+{
+ "topic": "wills-and-probate-basics",
+ "learner": "self",
+ "understand": {
+  "will": "a will says who shall get what, who shall see to it (executor) and, for parents, who shall look after the children",
+  "probate": "probate: the legal process of passing on what a person leaves; often a court watches over it: the will is handed in, a person is named, things are gathered, debts paid, the rest given out",
+  "without": "without a will the law of the state says who inherits; mostly spouse and children first; friends and partners without marriage mostly get nothing",
+  "outside": "some things go another way: a named person on a form, a joint owner, a trust; the will does not change that. In many US job retirement plans the law puts the spouse first",
+  "valid": "a will counts only if it is signed as the state asks, mostly in front of two witnesses",
+  "new": "look at it again after a wedding, a birth, a separation",
+  "gentle": "people write it so that others have less to worry about; to talk about it brings nothing bad"
+ },
+ "can": {
+  "way": {
+   "claim": "recognize",
+   "does": "tells which rule decides who gets something"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "works out what a will rules, what is left after debts, and who gets how much"
+  },
+  "gap": {
+   "claim": "explain",
+   "does": "finds what a plan or a sentence about a will overlooks"
+  },
+  "list": {
+   "claim": "transfer",
+   "does": "sorts what an invented person leaves and finds the open questions"
+  }
+ },
+ "errors": {
+  "whichwaydoesit-as-w": {
+   "looks": "puts something else under \"the will\"",
+   "suggests": "may think that the will rules everything, or that a wish counts as a will",
+   "next": "is there a signed will, and has this thing no way of its own?"
+  },
+  "whichwaydoesit-as-f": {
+   "looks": "puts something else under \"a form, a trust or joint owners\"",
+   "suggests": "may look for a form where there is none",
+   "next": "is a name on a form, or a second owner on the paper?"
+  },
+  "whichwaydoesit-as-l": {
+   "looks": "puts something else under \"the law of the state\"",
+   "suggests": "may have missed a paper that counts",
+   "next": "is there a signed will, a form or a second owner?"
+  },
+  "whole-estate": {
+   "looks": "counts everything",
+   "suggests": "it all belonged to the person",
+   "next": "which things have their own way?"
+  },
+  "one-only": {
+   "looks": "takes only one thing off",
+   "suggests": "may have missed a line",
+   "next": "go through the list once more"
+  },
+  "debts-forgotten": {
+   "looks": "shares before the debts are paid",
+   "suggests": "may have missed a line",
+   "next": "debts come off first"
+  },
+  "one-too-many": {
+   "looks": "counts one person too many",
+   "suggests": "the executor is named, too",
+   "next": "who inherits?"
+  },
+  "will-rules-all": {
+   "looks": "thinks that the will rules everything",
+   "suggests": "it is the best-known paper",
+   "next": "does this thing have a form or a joint owner?"
+  },
+  "other-way": {
+   "looks": "gives what goes another way",
+   "suggests": "may have answered another question",
+   "next": "the other pile"
+  },
+  "form-only": {
+   "looks": "takes only the form into account",
+   "suggests": "may have missed a line",
+   "next": "is there a joint owner, too?"
+  },
+  "shared-too-soon": {
+   "looks": "shares although nobody asked",
+   "suggests": "sharing is so usual here",
+   "next": "what was the question?"
+  },
+  "not-shared": {
+   "looks": "gives the sum before it is shared",
+   "suggests": "may have stopped early",
+   "next": "how many are there?"
+  },
+  "forgets-the-form": {
+   "looks": "counts the will only",
+   "suggests": "may have missed the form",
+   "next": "what else does this child receive?"
+  },
+  "adds-debts": {
+   "looks": "adds the debts",
+   "suggests": "may have lost the direction",
+   "next": "debts make it less"
+  },
+  "spoken-is-enough": {
+   "looks": "takes a spoken wish for a will",
+   "suggests": "all of them heard it",
+   "next": "what does the law ask for?"
+  },
+  "no-will-no-rule": {
+   "looks": "thinks that without a will there is no rule, or the state takes it all",
+   "suggests": "it sounds like a gap",
+   "next": "what does the law do then?"
+  },
+  "executor-gets-it": {
+   "looks": "takes the executor for the heir",
+   "suggests": "the executor has it all in hand",
+   "next": "for whom?"
+  },
+  "too-early": {
+   "looks": "thinks it is only for the old or the rich",
+   "suggests": "it is sad to think of it",
+   "next": "who would have to decide otherwise?"
+  },
+  "once-is-enough": {
+   "looks": "thinks that a will never needs a second look",
+   "suggests": "it is signed",
+   "next": "what has changed since?"
+  },
+  "does-not-fit-the-scene": {
+   "looks": "picks something that sounds possible",
+   "suggests": "may have gone by what sounds right",
+   "next": "read the scene again: what follows from it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-way-does-it-go",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whichwaydoesit",
+    "groups": {
+     "w": "the will",
+     "f": "a form, a trust or joint owners",
+     "l": "the law of the state"
+    },
+    "items": [
+     {
+      "t": "The boat was hers alone; her signed will gives it to Jo",
+      "g": "w",
+      "e": {
+       "f": "whichwaydoesit-as-f",
+       "l": "whichwaydoesit-as-l"
+      }
+     },
+     {
+      "t": "His will leaves the piano to a niece",
+      "g": "w",
+      "e": {
+       "f": "whichwaydoesit-as-f",
+       "l": "whichwaydoesit-as-l"
+      }
+     },
+     {
+      "t": "Books, his alone; the will names the library",
+      "g": "w",
+      "e": {
+       "f": "whichwaydoesit-as-f",
+       "l": "whichwaydoesit-as-l"
+      }
+     },
+     {
+      "t": "A bank account in one name, with no form; the will names two sons",
+      "g": "w",
+      "e": {
+       "f": "whichwaydoesit-as-f",
+       "l": "whichwaydoesit-as-l"
+      }
+     },
+     {
+      "t": "The will gives the tools to a neighbor",
+      "g": "w",
+      "e": {
+       "f": "whichwaydoesit-as-f",
+       "l": "whichwaydoesit-as-l"
+      }
+     },
+     {
+      "t": "Land that was hers alone, named in her will",
+      "g": "w",
+      "e": {
+       "f": "whichwaydoesit-as-f",
+       "l": "whichwaydoesit-as-l"
+      }
+     },
+     {
+      "t": "“My stamps go to Emil” in a will with two witnesses",
+      "g": "w",
+      "e": {
+       "f": "whichwaydoesit-as-f",
+       "l": "whichwaydoesit-as-l"
+      }
+     },
+     {
+      "t": "Everything that has no way of its own; the will gives it to his wife",
+      "g": "w",
+      "e": {
+       "f": "whichwaydoesit-as-f",
+       "l": "whichwaydoesit-as-l"
+      }
+     },
+     {
+      "t": "A car, his alone; the signed will names his daughter",
+      "g": "w",
+      "e": {
+       "f": "whichwaydoesit-as-f",
+       "l": "whichwaydoesit-as-l"
+      }
+     },
+     {
+      "t": "The will says who gets the dog",
+      "g": "w",
+      "e": {
+       "f": "whichwaydoesit-as-f",
+       "l": "whichwaydoesit-as-l"
+      }
+     },
+     {
+      "t": "Life insurance with the brother's name on the form",
+      "g": "f",
+      "e": {
+       "w": "whichwaydoesit-as-w",
+       "l": "whichwaydoesit-as-l"
+      }
+     },
+     {
+      "t": "A house that passes to the other owner by its papers",
+      "g": "f",
+      "e": {
+       "w": "whichwaydoesit-as-w",
+       "l": "whichwaydoesit-as-l"
+      }
+     },
+     {
+      "t": "An account “payable on death” to Nina",
+      "g": "f",
+      "e": {
+       "w": "whichwaydoesit-as-w",
+       "l": "whichwaydoesit-as-l"
+      }
+     },
+     {
+      "t": "Money inside a trust, for a grandchild",
+      "g": "f",
+      "e": {
+       "w": "whichwaydoesit-as-w",
+       "l": "whichwaydoesit-as-l"
+      }
+     },
+     {
+      "t": "A life insurance form names a friend, the will names a cousin",
+      "g": "f",
+      "e": {
+       "w": "whichwaydoesit-as-w",
+       "l": "whichwaydoesit-as-l"
+      }
+     },
+     {
+      "t": "A joint account that belongs to the one who is left",
+      "g": "f",
+      "e": {
+       "w": "whichwaydoesit-as-w",
+       "l": "whichwaydoesit-as-l"
+      }
+     },
+     {
+      "t": "A savings account with a named person on the bank's form",
+      "g": "f",
+      "e": {
+       "w": "whichwaydoesit-as-w",
+       "l": "whichwaydoesit-as-l"
+      }
+     },
+     {
+      "t": "A cabin that was put into the name of a trust",
+      "g": "f",
+      "e": {
+       "w": "whichwaydoesit-as-w",
+       "l": "whichwaydoesit-as-l"
+      }
+     },
+     {
+      "t": "A retirement account with a named person, no spouse",
+      "g": "f",
+      "e": {
+       "w": "whichwaydoesit-as-w",
+       "l": "whichwaydoesit-as-l"
+      }
+     },
+     {
+      "t": "A house with two owners, “with right of survivorship”",
+      "g": "f",
+      "e": {
+       "w": "whichwaydoesit-as-w",
+       "l": "whichwaydoesit-as-l"
+      }
+     },
+     {
+      "t": "No will; a bank account in his name alone",
+      "g": "l",
+      "e": {
+       "w": "whichwaydoesit-as-w",
+       "f": "whichwaydoesit-as-f"
+      }
+     },
+     {
+      "t": "A will that nobody signed",
+      "g": "l",
+      "e": {
+       "w": "whichwaydoesit-as-w",
+       "f": "whichwaydoesit-as-f"
+      }
+     },
+     {
+      "t": "She only told her friends who should get the car",
+      "g": "l",
+      "e": {
+       "w": "whichwaydoesit-as-w",
+       "f": "whichwaydoesit-as-f"
+      }
+     },
+     {
+      "t": "No will; a boat that was his alone",
+      "g": "l",
+      "e": {
+       "w": "whichwaydoesit-as-w",
+       "f": "whichwaydoesit-as-f"
+      }
+     },
+     {
+      "t": "A note on the fridge, unsigned: “All to Kim”",
+      "g": "l",
+      "e": {
+       "w": "whichwaydoesit-as-w",
+       "f": "whichwaydoesit-as-f"
+      }
+     },
+     {
+      "t": "A will that a judge found not valid, and no older one",
+      "g": "l",
+      "e": {
+       "w": "whichwaydoesit-as-w",
+       "f": "whichwaydoesit-as-f"
+      }
+     },
+     {
+      "t": "No will; furniture and books",
+      "g": "l",
+      "e": {
+       "w": "whichwaydoesit-as-w",
+       "f": "whichwaydoesit-as-f"
+      }
+     },
+     {
+      "t": "He meant to write a will in spring",
+      "g": "l",
+      "e": {
+       "w": "whichwaydoesit-as-w",
+       "f": "whichwaydoesit-as-f"
+      }
+     },
+     {
+      "t": "No will and no form; 900 dollars at the bank",
+      "g": "l",
+      "e": {
+       "w": "whichwaydoesit-as-w",
+       "f": "whichwaydoesit-as-f"
+      }
+     },
+     {
+      "t": "A typed page without name, date or signature",
+      "g": "l",
+      "e": {
+       "w": "whichwaydoesit-as-w",
+       "f": "whichwaydoesit-as-f"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-will-decide",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatdoesthewil",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Rosa left $44,000. Of this $27,500 is life insurance with a named person, and $7,000 is in a joint account that goes to the other owner.",
+      "a": "$9,500",
+      "no": {
+       "$44,000": "whole-estate",
+       "$37,000": "one-only"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A will: “in equal parts to my 3 children.” It rules $6,540. Bills and debts: $540. A friend is the executor.",
+      "a": "$2,000",
+      "no": {
+       "$2,180": "debts-forgotten",
+       "$1,500": "one-too-many"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The will shares $16,000 equally between Ada and Ben. A life insurance policy of $8,500 names Ada alone.",
+      "a": "$16,500",
+      "no": {
+       "$12,250": "will-rules-all",
+       "$8,500": "other-way"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "All together $50,500. By forms: $27,500. In a trust: $13,000.",
+      "a": "$10,000",
+      "no": {
+       "$23,000": "form-only",
+       "$5,000": "shared-too-soon"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "$14,340 in the estate, $540 still owed, 3 heirs with equal parts.",
+      "a": "$4,600",
+      "no": {
+       "$4,780": "debts-forgotten",
+       "$13,800": "not-shared"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Two brothers share $3,000 by will. A form at the bank gives $7,500 to the older one.",
+      "a": "$9,000",
+      "no": {
+       "$1,500": "forgets-the-form",
+       "$10,500": "not-shared"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Of $22,500, two things have their own way: $2,500 and $3,000.",
+      "a": "$17,000",
+      "no": {
+       "$5,500": "other-way",
+       "$8,500": "shared-too-soon"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The executor pays $720 of debts out of $15,120 and shares the rest among 3.",
+      "a": "$4,800",
+      "no": {
+       "$5,040": "debts-forgotten",
+       "$5,280": "adds-debts"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "By will: $19,000, half for Priya, half for a friend. By a form: $11,000 for Priya alone.",
+      "a": "$20,500",
+      "no": {
+       "$30,000": "not-shared",
+       "$15,000": "will-rules-all"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Goran left $51,500. Of this $12,500 is life insurance with a named person, and $24,000 is in a joint account that goes to the other owner.",
+      "a": "$15,000",
+      "no": {
+       "$39,000": "form-only",
+       "$7,500": "shared-too-soon"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A will: “in equal parts to my 3 children.” It rules $5,340. Bills and debts: $540. A friend is the executor.",
+      "a": "$1,600",
+      "no": {
+       "$1,780": "debts-forgotten",
+       "$4,800": "not-shared"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The will shares $8,000 equally between Ada and Ben. A life insurance policy of $2,000 names Ada alone.",
+      "a": "$6,000",
+      "no": {
+       "$4,000": "forgets-the-form",
+       "$10,000": "not-shared"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "All together $31,500. By forms: $4,500. In a trust: $11,000.",
+      "a": "$16,000",
+      "no": {
+       "$15,500": "other-way",
+       "$8,000": "shared-too-soon"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "$2,560 in the estate, $960 still owed, 2 heirs with equal parts.",
+      "a": "$800",
+      "no": {
+       "$1,280": "debts-forgotten",
+       "$1,600": "not-shared"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Two brothers share $12,500 by will. A form at the bank gives $7,000 to the older one.",
+      "a": "$13,250",
+      "no": {
+       "$6,250": "forgets-the-form",
+       "$19,500": "not-shared"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Of $57,000, two things have their own way: $10,000 and $28,500.",
+      "a": "$18,500",
+      "no": {
+       "$47,000": "form-only",
+       "$28,500": "one-only"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The executor pays $1,800 of debts out of $15,800 and shares the rest among 5.",
+      "a": "$2,800",
+      "no": {
+       "$14,000": "not-shared",
+       "$2,333": "one-too-many"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "By will: $8,500, half for Priya, half for a friend. By a form: $7,000 for Priya alone.",
+      "a": "$11,250",
+      "no": {
+       "$4,250": "forgets-the-form",
+       "$7,000": "other-way"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Ana left $19,000. Of this $2,000 is life insurance with a named person, and $6,000 is in a joint account that goes to the other owner.",
+      "a": "$11,000",
+      "no": {
+       "$8,000": "other-way",
+       "$5,500": "shared-too-soon"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A will: “in equal parts to my 5 children.” It rules $8,200. Bills and debts: $1,200. A friend is the executor.",
+      "a": "$1,400",
+      "no": {
+       "$1,640": "debts-forgotten",
+       "$1,880": "adds-debts"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The will shares $17,000 equally between Ada and Ben. A life insurance policy of $6,000 names Ada alone.",
+      "a": "$14,500",
+      "no": {
+       "$23,000": "not-shared",
+       "$11,500": "will-rules-all"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "All together $31,500. By forms: $10,500. In a trust: $15,500.",
+      "a": "$5,500",
+      "no": {
+       "$31,500": "whole-estate",
+       "$26,000": "other-way"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "$31,100 in the estate, $2,100 still owed, 5 heirs with equal parts.",
+      "a": "$5,800",
+      "no": {
+       "$29,000": "not-shared",
+       "$4,833": "one-too-many"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Two brothers share $13,000 by will. A form at the bank gives $5,500 to the older one.",
+      "a": "$12,000",
+      "no": {
+       "$6,500": "forgets-the-form",
+       "$5,500": "other-way"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Of $40,500, two things have their own way: $16,000 and $15,000.",
+      "a": "$9,500",
+      "no": {
+       "$31,000": "other-way",
+       "$4,750": "shared-too-soon"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The executor pays $720 of debts out of $17,520 and shares the rest among 4.",
+      "a": "$4,200",
+      "no": {
+       "$4,380": "debts-forgotten",
+       "$16,800": "not-shared"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "By will: $6,000, half for Mateo, half for a friend. By a form: $18,500 for Mateo alone.",
+      "a": "$21,500",
+      "no": {
+       "$3,000": "forgets-the-form",
+       "$24,500": "not-shared"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Nia left $26,500. Of this $9,500 is life insurance with a named person, and $14,000 is in a joint account that goes to the other owner.",
+      "a": "$3,000",
+      "no": {
+       "$26,500": "whole-estate",
+       "$23,500": "other-way"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A will: “in equal parts to my 3 children.” It rules $11,280. Bills and debts: $1,080. A friend is the executor.",
+      "a": "$3,400",
+      "no": {
+       "$10,200": "not-shared",
+       "$2,550": "one-too-many"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The will shares $2,000 equally between Ada and Ben. A life insurance policy of $17,000 names Ada alone.",
+      "a": "$18,000",
+      "no": {
+       "$1,000": "forgets-the-form",
+       "$17,000": "other-way"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "All together $48,500. By forms: $23,000. In a trust: $10,000.",
+      "a": "$15,500",
+      "no": {
+       "$48,500": "whole-estate",
+       "$7,750": "shared-too-soon"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "$5,440 in the estate, $1,440 still owed, 4 heirs with equal parts.",
+      "a": "$1,000",
+      "no": {
+       "$1,360": "debts-forgotten",
+       "$4,000": "not-shared"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Two brothers share $16,000 by will. A form at the bank gives $8,000 to the older one.",
+      "a": "$16,000",
+      "no": {
+       "$8,000": "forgets-the-form",
+       "$24,000": "not-shared"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Of $15,500, two things have their own way: $2,000 and $5,500.",
+      "a": "$8,000",
+      "no": {
+       "$7,500": "other-way",
+       "$4,000": "shared-too-soon"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "The executor pays $360 of debts out of $8,760 and shares the rest among 3.",
+      "a": "$2,800",
+      "no": {
+       "$2,920": "debts-forgotten",
+       "$3,040": "adds-debts"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "By will: $5,500, half for Farah, half for a friend. By a form: $10,000 for Farah alone.",
+      "a": "$12,750",
+      "no": {
+       "$15,500": "not-shared",
+       "$7,750": "will-rules-all"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-was-overlooked",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatwasoverloo",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“I told everybody that my guitar goes to Sol.” There is no will.",
+      "a": "a signed paper that counts",
+      "no": {
+       "a louder promise": "spoken-is-enough",
+       "nothing, since all of them heard it": "spoken-is-enough"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Marta's will gives all to her sister. Her life insurance names an old friend.",
+      "a": "the friend",
+      "no": {
+       "the sister": "will-rules-all",
+       "both of them, by half": "will-rules-all"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“With a will there is no court case.”",
+      "a": "A will mostly goes through probate.",
+      "no": {
+       "Courts have nothing at all to do with a will.": "will-rules-all",
+       "A will forbids a court case.": "will-rules-all"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Jon has no will. “Then the state gets it all.”",
+      "a": "The law looks for relatives first.",
+      "no": {
+       "That is so in each case.": "no-will-no-rule",
+       "Then whoever comes first may take it.": "no-will-no-rule"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Lia and Tim have lived together for ten years without being married. There is no will.",
+      "a": "She may get nothing by law.",
+      "no": {
+       "She gets all of it, like a wife.": "does-not-fit-the-scene",
+       "She has to leave the country.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The executor is the neighbor, Mr. Bell. “So he gets the house!”",
+      "a": "the one who does the work and the one who inherits",
+      "no": {
+       "the house with the garden": "does-not-fit-the-scene",
+       "nothing, that is his pay": "executor-gets-it"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Parents of two small children say: “We are 30, that can wait.”",
+      "a": "Who would look after the children?",
+      "no": {
+       "Which school will be the best one?": "does-not-fit-the-scene",
+       "Which bank is the best?": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A will from 2009 names a wife. They divorced, and he married again.",
+      "a": "to look at the will and all forms again",
+      "no": {
+       "to do nothing, it is signed": "once-is-enough",
+       "to tell the new wife about it, and leave it there": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“My estate is small, so nobody has to do anything.”",
+      "a": "There is a shorter way for small ones.",
+      "no": {
+       "Small ones belong to the bank.": "does-not-fit-the-scene",
+       "Small ones are always lost to the state.": "no-will-no-rule"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Rose wants to write her will alone on a tablet, without signing.",
+      "a": "It may not count.",
+      "no": {
+       "It costs too much.": "does-not-fit-the-scene",
+       "It counts double.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The estate has 5,000 dollars, the debts are 7,000. “Now the son has to pay 2,000.”",
+      "a": "Heirs mostly do not owe such debts.",
+      "no": {
+       "He pays it out of his own savings.": "does-not-fit-the-scene",
+       "The debts double.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Probate takes nine months. The grandson says: “They are hiding something.”",
+      "a": "Time for bills and debts to come in.",
+      "no": {
+       "The judge keeps the money as long as possible.": "does-not-fit-the-scene",
+       "The will was too short.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A will gives the red car to Ina. The car was sold two years ago.",
+      "a": "most likely no car",
+      "no": {
+       "a red car from a shop": "will-rules-all",
+       "the car of the new owner": "will-rules-all"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Uncle Ed names his sister as executor and has not asked her.",
+      "a": "to ask her first",
+      "no": {
+       "to tell her in the will": "does-not-fit-the-scene",
+       "to name five people at once": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“To talk about a will brings bad luck.”",
+      "a": "It helps those who stay.",
+      "no": {
+       "Then never speak of it.": "does-not-fit-the-scene",
+       "Only fools believe that.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The will says: “All to my children, in equal parts.” Later a third child is born.",
+      "a": "look at the will again",
+      "no": {
+       "cross out one name": "does-not-fit-the-scene",
+       "nothing, two is two, as it says": "once-is-enough"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A house belongs to Pat and Sam. The papers say that the one who is left gets it. Pat's will gives “my half” to Lou.",
+      "a": "Sam",
+      "no": {
+       "Lou": "will-rules-all",
+       "the state": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The original will cannot be found. There is only a photo on a phone.",
+      "a": "It may be hard to prove.",
+      "no": {
+       "Photos are not allowed at court.": "does-not-fit-the-scene",
+       "None, a photo is as good.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "In many job retirement plans in the US the husband or wife comes first. Al, married, wrote his brother on the form.",
+      "a": "his wife",
+      "no": {
+       "his boss": "does-not-fit-the-scene",
+       "the brother for sure": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "An heir says: “I take the silver now, before the list is made.”",
+      "a": "First the list and the debts, then the gifts.",
+      "no": {
+       "Silver belongs to the executor.": "executor-gets-it",
+       "Nothing, he will get it anyway.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The court file of a will can be read by others. Dan does not like this.",
+      "a": "Probate files are mostly public.",
+      "no": {
+       "Wills are kept secret for good.": "does-not-fit-the-scene",
+       "Only the police are allowed to see them.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Grandma writes a letter: why Eva gets the ring, and Max the clock.",
+      "a": "It explains, so that nobody has to guess.",
+      "no": {
+       "It takes the place of a will.": "spoken-is-enough",
+       "It changes the law.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“All I have is a cat and 300 dollars.”",
+      "a": "who takes the cat",
+      "no": {
+       "nothing, it is too little": "too-early",
+       "how much a cat costs": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Two wills turn up: one from 2015, one from 2024, both signed as they should be.",
+      "a": "the later one",
+      "no": {
+       "the longer one": "does-not-fit-the-scene",
+       "the first one, it was there before": "does-not-fit-the-scene"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-lists-of-an-executor",
+   "can": "list",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper and pencil",
+   "setup": "an invented person, who lived to be old, leaves: {p}",
+   "ask": "write each thing on a line | write beside it what decides: the will, a form or joint owner, the law | write what has to be paid before anybody gets something | work out what is left for the will | now a paper turns up: {e} | what does it change, and what not? | write one question for a lawyer or the court | write one sentence that this person could have left to make it easier for the others",
+   "watch": [
+    {
+     "see": "the will rules everything in your list",
+     "means": "that is the most common slip",
+     "next": "look for forms and second owners"
+    },
+    {
+     "see": "you gave things out before the debts",
+     "means": "first list, then debts, then gifts",
+     "next": "move that line down"
+    },
+    {
+     "see": "a spoken wish decides in your list",
+     "means": "it is understandable",
+     "next": "write beside it: does it count?"
+    },
+    {
+     "see": "someone gets quiet or sad",
+     "means": "this can touch on something real",
+     "next": "stop, and ask if they want to talk or do something else"
+    }
+   ],
+   "safety": "invented people only | nobody has to talk about a death in the family | who would rather not do this topic today may leave it; an adult or a school counselor has time to talk",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a boat 4,000; an account 3,000 with a name on the form; bills 600; a will for two nieces",
+      "e": "a note without signature: “The boat to Jim”"
+     },
+     {
+      "p": "a house with a joint owner; books; 2,000 in an account of her own; bills 300; a will for the library",
+      "e": "a newer will, signed, for a friend"
+     },
+     {
+      "p": "a van 5,000; tools 1,000; debts 1,500; no will; a daughter and a son",
+      "e": "a letter: “Tools to my neighbor, please”"
+     },
+     {
+      "p": "life insurance 10,000 for a brother; furniture 800; savings 2,200; bills 1,000; a will for a school",
+      "e": "a form from last year with another name on it"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "which paper for which purpose, shares": "estate-planning-basics",
+  "trusts": "trusts-revocable-irrevocable",
+  "rules of one state": "they differ; no state is taught"
+ },
+ "sources": [
+  "https://selfhelp.courts.ca.gov/probate"
+ ],
+ "lines": {
+  "whichwaydoesit": "someone in the US has died; what decides who gets this?",
+  "whichwaydoesit.w": "it was theirs alone, and the will names someone",
+  "whichwaydoesit.f": "it has its own way, and the will does not change that",
+  "whichwaydoesit.l": "there is nothing valid in writing for it",
+  "whatdoesthewil.i1": "How much goes by the will?",
+  "whatdoesthewil.i1.why": "27,500 plus 7,000 is 34,500; 44,000 less 34,500 is 9,500",
+  "whatdoesthewil.i2": "What does each child get?",
+  "whatdoesthewil.i2.why": "6,540 less 540 is 6,000; 6,000 shared by 3 is 2,000",
+  "whatdoesthewil.i3": "How much does Ada get in all?",
+  "whatdoesthewil.i3.why": "half of 16,000 is 8,000; 8,000 plus 8,500 is 16,500; the form goes its own way",
+  "whatdoesthewil.i4": "What part does the will rule?",
+  "whatdoesthewil.i4.why": "27,500 plus 13,000 is 40,500; 50,500 less 40,500 is 10,000",
+  "whatdoesthewil.i5": "How large is one part?",
+  "whatdoesthewil.i5.why": "14,340 less 540 is 13,800; 13,800 shared by 3 is 4,600",
+  "whatdoesthewil.i6": "What does the older one receive in all?",
+  "whatdoesthewil.i6.why": "half of 3,000 is 1,500; 1,500 plus 7,500 is 9,000; the form goes its own way",
+  "whatdoesthewil.i7": "How much is left for the will?",
+  "whatdoesthewil.i7.why": "2,500 plus 3,000 is 5,500; 22,500 less 5,500 is 17,000",
+  "whatdoesthewil.i8": "How much is a part?",
+  "whatdoesthewil.i8.why": "15,120 less 720 is 14,400; 14,400 shared by 3 is 4,800",
+  "whatdoesthewil.i9": "What does Priya receive in all?",
+  "whatdoesthewil.i9.why": "half of 19,000 is 9,500; 9,500 plus 11,000 is 20,500; the form goes its own way",
+  "whatdoesthewil.i10": "How much goes by the will?",
+  "whatdoesthewil.i10.why": "12,500 plus 24,000 is 36,500; 51,500 less 36,500 is 15,000",
+  "whatdoesthewil.i11": "What does each child get?",
+  "whatdoesthewil.i11.why": "5,340 less 540 is 4,800; 4,800 shared by 3 is 1,600",
+  "whatdoesthewil.i12": "How much does Ada get in all?",
+  "whatdoesthewil.i12.why": "half of 8,000 is 4,000; 4,000 plus 2,000 is 6,000; the form goes its own way",
+  "whatdoesthewil.i13": "What part does the will rule?",
+  "whatdoesthewil.i13.why": "4,500 plus 11,000 is 15,500; 31,500 less 15,500 is 16,000",
+  "whatdoesthewil.i14": "How large is one part?",
+  "whatdoesthewil.i14.why": "2,560 less 960 is 1,600; 1,600 shared by 2 is 800",
+  "whatdoesthewil.i15": "What does the older one receive in all?",
+  "whatdoesthewil.i15.why": "half of 12,500 is 6,250; 6,250 plus 7,000 is 13,250; the form goes its own way",
+  "whatdoesthewil.i16": "How much is left for the will?",
+  "whatdoesthewil.i16.why": "10,000 plus 28,500 is 38,500; 57,000 less 38,500 is 18,500",
+  "whatdoesthewil.i17": "How much is a part?",
+  "whatdoesthewil.i17.why": "15,800 less 1,800 is 14,000; 14,000 shared by 5 is 2,800",
+  "whatdoesthewil.i18": "What does Priya receive in all?",
+  "whatdoesthewil.i18.why": "half of 8,500 is 4,250; 4,250 plus 7,000 is 11,250; the form goes its own way",
+  "whatdoesthewil.i19": "How much goes by the will?",
+  "whatdoesthewil.i19.why": "2,000 plus 6,000 is 8,000; 19,000 less 8,000 is 11,000",
+  "whatdoesthewil.i20": "What does each child get?",
+  "whatdoesthewil.i20.why": "8,200 less 1,200 is 7,000; 7,000 shared by 5 is 1,400",
+  "whatdoesthewil.i21": "How much does Ada get in all?",
+  "whatdoesthewil.i21.why": "half of 17,000 is 8,500; 8,500 plus 6,000 is 14,500; the form goes its own way",
+  "whatdoesthewil.i22": "What part does the will rule?",
+  "whatdoesthewil.i22.why": "10,500 plus 15,500 is 26,000; 31,500 less 26,000 is 5,500",
+  "whatdoesthewil.i23": "How large is one part?",
+  "whatdoesthewil.i23.why": "31,100 less 2,100 is 29,000; 29,000 shared by 5 is 5,800",
+  "whatdoesthewil.i24": "What does the older one receive in all?",
+  "whatdoesthewil.i24.why": "half of 13,000 is 6,500; 6,500 plus 5,500 is 12,000; the form goes its own way",
+  "whatdoesthewil.i25": "How much is left for the will?",
+  "whatdoesthewil.i25.why": "16,000 plus 15,000 is 31,000; 40,500 less 31,000 is 9,500",
+  "whatdoesthewil.i26": "How much is a part?",
+  "whatdoesthewil.i26.why": "17,520 less 720 is 16,800; 16,800 shared by 4 is 4,200",
+  "whatdoesthewil.i27": "What does Mateo receive in all?",
+  "whatdoesthewil.i27.why": "half of 6,000 is 3,000; 3,000 plus 18,500 is 21,500; the form goes its own way",
+  "whatdoesthewil.i28": "How much goes by the will?",
+  "whatdoesthewil.i28.why": "9,500 plus 14,000 is 23,500; 26,500 less 23,500 is 3,000",
+  "whatdoesthewil.i29": "What does each child get?",
+  "whatdoesthewil.i29.why": "11,280 less 1,080 is 10,200; 10,200 shared by 3 is 3,400",
+  "whatdoesthewil.i30": "How much does Ada get in all?",
+  "whatdoesthewil.i30.why": "half of 2,000 is 1,000; 1,000 plus 17,000 is 18,000; the form goes its own way",
+  "whatdoesthewil.i31": "What part does the will rule?",
+  "whatdoesthewil.i31.why": "23,000 plus 10,000 is 33,000; 48,500 less 33,000 is 15,500",
+  "whatdoesthewil.i32": "How large is one part?",
+  "whatdoesthewil.i32.why": "5,440 less 1,440 is 4,000; 4,000 shared by 4 is 1,000",
+  "whatdoesthewil.i33": "What does the older one receive in all?",
+  "whatdoesthewil.i33.why": "half of 16,000 is 8,000; 8,000 plus 8,000 is 16,000; the form goes its own way",
+  "whatdoesthewil.i34": "How much is left for the will?",
+  "whatdoesthewil.i34.why": "2,000 plus 5,500 is 7,500; 15,500 less 7,500 is 8,000",
+  "whatdoesthewil.i35": "How much is a part?",
+  "whatdoesthewil.i35.why": "8,760 less 360 is 8,400; 8,400 shared by 3 is 2,800",
+  "whatdoesthewil.i36": "What does Farah receive in all?",
+  "whatdoesthewil.i36.why": "half of 5,500 is 2,750; 2,750 plus 10,000 is 12,750; the form goes its own way",
+  "whatwasoverloo.i1": "What is missing?",
+  "whatwasoverloo.i1.why": "a spoken wish mostly does not count",
+  "whatwasoverloo.i2": "Who gets the insurance?",
+  "whatwasoverloo.i2.why": "the form decides, not the will",
+  "whatwasoverloo.i3": "What is right?",
+  "whatwasoverloo.i3.why": "the will tells the court what the person wanted",
+  "whatwasoverloo.i4": "What is more exact?",
+  "whatwasoverloo.i4.why": "the state takes it only if no relative can be found",
+  "whatwasoverloo.i5": "What may happen to Lia?",
+  "whatwasoverloo.i5.why": "in most states the law looks at marriage and family",
+  "whatwasoverloo.i6": "What was mixed up?",
+  "whatwasoverloo.i6.why": "an executor carries out the will; some get a fee for the work",
+  "whatwasoverloo.i7": "Which question would stay open?",
+  "whatwasoverloo.i7.why": "a will can name somebody; a judge has the last word",
+  "whatwasoverloo.i8": "What is the next step?",
+  "whatwasoverloo.i8.why": "the rules after a divorce differ by state and by paper",
+  "whatwasoverloo.i9": "What is often true in the US?",
+  "whatwasoverloo.i9.why": "many states have a simple form for it",
+  "whatwasoverloo.i10": "What is the trouble?",
+  "whatwasoverloo.i10.why": "states ask for a signature, mostly with two witnesses",
+  "whatwasoverloo.i11": "What is mostly right in the US?",
+  "whatwasoverloo.i11.why": "debts are paid out of what is there; there are exceptions, such as a loan signed together",
+  "whatwasoverloo.i12": "What else may be the reason?",
+  "whatwasoverloo.i12.why": "the law gives creditors time, and somebody has to make lists",
+  "whatwasoverloo.i13": "What does Ina get?",
+  "whatwasoverloo.i13.why": "a will can only give what is still there",
+  "whatwasoverloo.i14": "What would be kind?",
+  "whatwasoverloo.i14.why": "it is a lot of work, and she may say no",
+  "whatwasoverloo.i15": "What can one say to this kindly?",
+  "whatwasoverloo.i15.why": "talking does not make anything happen; whoever is afraid may wait for another day",
+  "whatwasoverloo.i16": "What should be done?",
+  "whatwasoverloo.i16.why": "some states protect a child born later, but clear words are better",
+  "whatwasoverloo.i17": "Who gets it?",
+  "whatwasoverloo.i17.why": "the papers of the house decide",
+  "whatwasoverloo.i18": "What is the risk?",
+  "whatwasoverloo.i18.why": "somebody should know where the original lies",
+  "whatwasoverloo.i19": "Who may get it all the same?",
+  "whatwasoverloo.i19.why": "in many such plans the husband or wife must agree in writing if somebody else is to get it; the plan can tell what holds",
+  "whatwasoverloo.i20": "What is wrong?",
+  "whatwasoverloo.i20.why": "otherwise nobody knows what was there",
+  "whatwasoverloo.i21": "What is true?",
+  "whatwasoverloo.i21.why": "some people choose other ways because of it",
+  "whatwasoverloo.i22": "What is the letter good for?",
+  "whatwasoverloo.i22.why": "it can spare hurt feelings; the will makes it count",
+  "whatwasoverloo.i23": "What could still be worth writing down?",
+  "whatwasoverloo.i23.why": "what matters to a person is not always worth money",
+  "whatwasoverloo.i24": "Which one mostly counts?",
+  "whatwasoverloo.i24.why": "a new will mostly takes the place of the old one"
+ }
+}

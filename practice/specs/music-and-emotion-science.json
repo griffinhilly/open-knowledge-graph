@@ -1,0 +1,1155 @@
+{
+ "topic": "music-and-emotion-science",
+ "learner": "self",
+ "understand": {
+  "terms": "school terms: expectation, association, arousal (how awake the body is), consonance, sample, comparison group",
+  "ways": "music may move people by several routes at once: what they expect, what they remember, sounds like a voice, a beat that the body follows",
+  "body": "in small studies faster music raised breathing and heart rate on average, and pauses lowered them",
+  "recog": "listeners who had hardly met Western music could tell happy, sad and fearful piano pieces apart better than by guessing, though not perfectly",
+  "culture": "liking blending (consonant) chords better than clashing (dissonant) ones was strong in the United States, weaker in Bolivian towns, and absent among Tsimane villagers in Bolivia",
+  "person": "people differ: by one estimate about one in ten gets little pleasure from music, with normal hearing and joy in other things",
+  "limits": "an average says nothing sure about you; a study of 24 people is a beginning, not a law",
+  "notcure": "music can comfort; it does not replace help from a doctor or another person you trust"
+ },
+ "can": {
+  "study": {
+   "claim": "recognize",
+   "does": "says what a study found"
+  },
+  "flaw": {
+   "claim": "explain",
+   "does": "finds the weak spot of a small experiment"
+  },
+  "route": {
+   "claim": "produce",
+   "does": "links an example with a route from music to feeling"
+  },
+  "mini": {
+   "claim": "transfer",
+   "does": "plans a small fair test"
+  }
+ },
+ "errors": {
+  "says-more-than-the-study": {
+   "looks": "stretches a finding to everybody, or to a cause",
+   "suggests": "findings are often told that way",
+   "next": "ask: who took part, and what was measured?"
+  },
+  "says-the-opposite": {
+   "looks": "turns the finding round",
+   "suggests": "may have read too fast",
+   "next": "read the last sentence of the text once more"
+  },
+  "not-in-the-text": {
+   "looks": "adds something the text does not say",
+   "suggests": "it may sound likely",
+   "next": "put a finger on the words that say it"
+  },
+  "misreads-the-numbers": {
+   "looks": "takes the wrong number",
+   "suggests": "two groups were compared",
+   "next": "write the two numbers side by side"
+  },
+  "misses-the-second-change": {
+   "looks": "overlooks that two things differ",
+   "suggests": "one of them looks more interesting",
+   "next": "list all that differs between the two rounds"
+  },
+  "misses-who-took-part": {
+   "looks": "overlooks that only one kind of person took part",
+   "suggests": "the group looks normal from the inside",
+   "next": "who could have answered differently?"
+  },
+  "misses-the-comparison": {
+   "looks": "overlooks that there is nothing to compare with",
+   "suggests": "a rise alone may have other reasons",
+   "next": "what would have happened without music?"
+  },
+  "doubts-a-fair-test": {
+   "looks": "finds fault with a fair test",
+   "suggests": "may expect a flaw each time",
+   "next": "were the rounds alike in all but one thing?"
+  },
+  "mixes-up-the-routes": {
+   "looks": "names another route",
+   "suggests": "routes work together in real life",
+   "next": "what is the example mainly about: next note, memory, voice or beat?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-did-the-study-find",
+   "can": "study",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "study",
+    "items": [
+     {
+      "id": "i1",
+      "a": "to beat chance with three feelings",
+      "no": {
+       "to name three feelings without any mistake": "says-more-than-the-study",
+       "to sing the Western pieces after one hearing": "not-in-the-text"
+      },
+      "show": "In 2009, 21 Mafa people from the mountains of northern Cameroon, who had not heard Western music before, listened to short Western pieces. Some pieces were meant to be happy, some sad, some fearful. As a group the Mafa could tell which was which better than by guessing; two of the 21 could not."
+     },
+     {
+      "id": "i2",
+      "a": "so that habit could not explain the result",
+      "no": {
+       "so that they would enjoy the pieces more": "not-in-the-text",
+       "so that the pieces could be played louder": "not-in-the-text"
+      },
+      "show": "In 2009, 21 Mafa people from the mountains of northern Cameroon, who had not heard Western music before, listened to short Western pieces. Some pieces were meant to be happy, some sad, some fearful. As a group the Mafa could tell which was which better than by guessing; two of the 21 could not."
+     },
+     {
+      "id": "i3",
+      "a": "All people understand all music.",
+      "no": {
+       "Some cues of feeling can cross cultures.": "doubts-a-fair-test",
+       "Two people did no better than guessing.": "doubts-a-fair-test"
+      },
+      "show": "In 2009, 21 Mafa people from the mountains of northern Cameroon, who had not heard Western music before, listened to short Western pieces. Some pieces were meant to be happy, some sad, some fearful. As a group the Mafa could tell which was which better than by guessing; two of the 21 could not."
+     },
+     {
+      "id": "i4",
+      "a": "19 of 21",
+      "no": {
+       "all 21": "misreads-the-numbers",
+       "2 of 21": "misreads-the-numbers"
+      },
+      "show": "In 2009, 21 Mafa people from the mountains of northern Cameroon, who had not heard Western music before, listened to short Western pieces. Some pieces were meant to be happy, some sad, some fearful. As a group the Mafa could tell which was which better than by guessing; two of the 21 could not."
+     },
+     {
+      "id": "i5",
+      "a": "the Tsimane villagers",
+      "no": {
+       "the listeners in the United States": "says-the-opposite",
+       "the people in Bolivian towns": "misreads-the-numbers"
+      },
+      "show": "In a study published in 2016, people in three places rated chords. Listeners in the United States clearly liked blending chords better than clashing ones. People in Bolivian towns did so a little. Tsimane villagers in the Bolivian forest liked both the same, though they could tell them apart."
+     },
+     {
+      "id": "i6",
+      "a": "they could tell them apart",
+      "no": {
+       "they had taken music lessons": "not-in-the-text",
+       "they liked the clashing chords better": "says-the-opposite"
+      },
+      "show": "In a study published in 2016, people in three places rated chords. Listeners in the United States clearly liked blending chords better than clashing ones. People in Bolivian towns did so a little. Tsimane villagers in the Bolivian forest liked both the same, though they could tell them apart."
+     },
+     {
+      "id": "i7",
+      "a": "liking blending chords is at least partly learned",
+      "no": {
+       "people in cities have better ears": "says-more-than-the-study",
+       "everyone is born liking blending chords": "says-the-opposite"
+      },
+      "show": "In a study published in 2016, people in three places rated chords. Listeners in the United States clearly liked blending chords better than clashing ones. People in Bolivian towns did so a little. Tsimane villagers in the Bolivian forest liked both the same, though they could tell them apart."
+     },
+     {
+      "id": "i8",
+      "a": "ask other peoples far from this music",
+      "no": {
+       "ask the very same people once more in the same week": "not-in-the-text",
+       "play only blending chords": "not-in-the-text"
+      },
+      "show": "In a study published in 2016, people in three places rated chords. Listeners in the United States clearly liked blending chords better than clashing ones. People in Bolivian towns did so a little. Tsimane villagers in the Bolivian forest liked both the same, though they could tell them apart."
+     },
+     {
+      "id": "i9",
+      "a": "on which feelings come up",
+      "no": {
+       "on whether a feeling is pleasant": "says-the-opposite",
+       "on which piece is the best": "not-in-the-text"
+      },
+      "show": "In 2020, more than 2,500 people in the United States and China said what pieces of music made them feel. Both groups named similar feelings, thirteen in all. They agreed less on whether a feeling was pleasant."
+     },
+     {
+      "id": "i10",
+      "a": "Two countries, similar feelings.",
+      "no": {
+       "All humans feel the same with music.": "says-more-than-the-study",
+       "Chinese listeners feel less than Americans.": "not-in-the-text"
+      },
+      "show": "In 2020, more than 2,500 people in the United States and China said what pieces of music made them feel. Both groups named similar feelings, thirteen in all. They agreed less on whether a feeling was pleasant."
+     },
+     {
+      "id": "i11",
+      "a": "thirteen is the number found with this method",
+      "no": {
+       "the study found only three": "says-the-opposite",
+       "feelings can never be counted in studies": "says-more-than-the-study"
+      },
+      "show": "In 2020, more than 2,500 people in the United States and China said what pieces of music made them feel. Both groups named similar feelings, thirteen in all. They agreed less on whether a feeling was pleasant."
+     },
+     {
+      "id": "i12",
+      "a": "their own feelings",
+      "no": {
+       "their heart rate": "not-in-the-text",
+       "the composer’s feelings": "not-in-the-text"
+      },
+      "show": "In 2020, more than 2,500 people in the United States and China said what pieces of music made them feel. Both groups named similar feelings, thirteen in all. They agreed less on whether a feeling was pleasant."
+     },
+     {
+      "id": "i13",
+      "a": "getting pleasure from music",
+      "no": {
+       "hearing the notes": "says-the-opposite",
+       "enjoying anything at all": "says-the-opposite"
+      },
+      "show": "By one estimate, about one in ten people gets little pleasure from music. Their hearing is normal, and they enjoy other things, such as winning money."
+     },
+     {
+      "id": "i14",
+      "a": "a few may care little for music",
+      "no": {
+       "exactly 3 dislike it": "says-more-than-the-study",
+       "nobody in it dislikes it": "says-the-opposite"
+      },
+      "show": "By one estimate, about one in ten people gets little pleasure from music. Their hearing is normal, and they enjoy other things, such as winning money."
+     },
+     {
+      "id": "i15",
+      "a": "that some people are like this",
+      "no": {
+       "that the person’s hearing should be tested": "says-the-opposite",
+       "that the person has not heard good music yet": "not-in-the-text"
+      },
+      "show": "By one estimate, about one in ten people gets little pleasure from music. Their hearing is normal, and they enjoy other things, such as winning money."
+     },
+     {
+      "id": "i16",
+      "a": "the measured values fell",
+      "no": {
+       "heart rate went up again": "says-the-opposite",
+       "nothing at all could be measured": "not-in-the-text"
+      },
+      "show": "In 2009, 24 healthy people in their twenties heard classical pieces and two minutes of silence. As the music swelled, heart rate and blood pressure tended to rise. In the silence they fell."
+     },
+     {
+      "id": "i17",
+      "a": "it was a small group, all of one age",
+      "no": {
+       "classical music cannot be measured": "not-in-the-text",
+       "the pieces were too old for a test": "not-in-the-text"
+      },
+      "show": "In 2009, 24 healthy people in their twenties heard classical pieces and two minutes of silence. As the music swelled, heart rate and blood pressure tended to rise. In the silence they fell."
+     },
+     {
+      "id": "i18",
+      "a": "The body tended to follow the music.",
+      "no": {
+       "Loud music makes people healthy.": "says-more-than-the-study",
+       "Each listener felt joy as it got louder.": "not-in-the-text"
+      },
+      "show": "In 2009, 24 healthy people in their twenties heard classical pieces and two minutes of silence. As the music swelled, heart rate and blood pressure tended to rise. In the silence they fell."
+     },
+     {
+      "id": "i19",
+      "a": "those in the middle",
+      "no": {
+       "the plainest ones": "says-the-opposite",
+       "the most tangled ones": "says-the-opposite"
+      },
+      "show": "In 2014, more than 60 people rated funk drum patterns over the internet. Patterns with a middle amount of syncopation made them want to move most; very plain and very tangled ones did so less."
+     },
+     {
+      "id": "i20",
+      "a": "we like a mix of order and surprise",
+      "no": {
+       "the plain patterns were played too softly": "not-in-the-text",
+       "people over the internet cannot hear rhythm": "not-in-the-text"
+      },
+      "show": "In 2014, more than 60 people rated funk drum patterns over the internet. Patterns with a middle amount of syncopation made them want to move most; very plain and very tangled ones did so less."
+     },
+     {
+      "id": "i21",
+      "a": "whether other music works in the same way",
+      "no": {
+       "which patterns were rated highest": "says-the-opposite",
+       "that people took part over the internet": "says-the-opposite"
+      },
+      "show": "In 2014, more than 60 people rated funk drum patterns over the internet. Patterns with a middle amount of syncopation made them want to move most; very plain and very tangled ones did so less."
+     },
+     {
+      "id": "i22",
+      "a": "it rose in two of three",
+      "no": {
+       "it rose in all three": "misreads-the-numbers",
+       "it rose in none of them": "misreads-the-numbers"
+      },
+      "show": "Made-up numbers. Heart beats a minute before and after a song: Ali 70 and 78, Bo 66 and 74, Cem 72 and 70."
+     },
+     {
+      "id": "i23",
+      "a": "more than half call it calm",
+      "no": {
+       "most call it sad": "misreads-the-numbers",
+       "everyone finds it calm": "says-more-than-the-study"
+      },
+      "show": "Invented figures. 40 people hear a piece: 22 call it calm, 10 sad, 8 boring."
+     },
+     {
+      "id": "i24",
+      "a": "knowing and loving a song matters",
+      "no": {
+       "strangers have bad taste in music": "not-in-the-text",
+       "favorite songs give everybody goose bumps": "says-more-than-the-study"
+      },
+      "show": "Invented figures. Of 50 listeners 30 got goose bumps with their own favorite song, 9 with a stranger’s favorite."
+     },
+     {
+      "id": "i25",
+      "a": "only Joao",
+      "no": {
+       "both of them": "misreads-the-numbers",
+       "only Mira": "misreads-the-numbers"
+      },
+      "show": "Made-up numbers. Guessing one face out of three gives about 10 right in 30 tries. Mira gets 11, Joao 21."
+     },
+     {
+      "id": "i26",
+      "a": "some feel sad and like it",
+      "no": {
+       "nobody likes to feel sad": "says-the-opposite",
+       "all who like it feel sad": "misreads-the-numbers"
+      },
+      "show": "Made-up numbers. A sad song: 12 of 20 people say “I feel sad”, and 15 of the 20 say “I like hearing it”."
+     },
+     {
+      "id": "i27",
+      "a": "nothing for certain",
+      "no": {
+       "her mood rose by one point": "says-more-than-the-study",
+       "her mood was 6 after it": "says-more-than-the-study"
+      },
+      "show": "Pretend results. Before the concert the mood of a group is 5 out of 10 on average, after it 6."
+     },
+     {
+      "id": "i28",
+      "a": "both numbers went up",
+      "no": {
+       "music lifted their mood": "says-more-than-the-study",
+       "spring lifted their mood": "says-more-than-the-study"
+      },
+      "show": "Made-up plot. In March people hear 2 hours of music a day, in April 3 hours. In April they also feel better."
+     },
+     {
+      "id": "i29",
+      "a": "the towns agree only in part",
+      "no": {
+       "both towns hear it the same way": "misreads-the-numbers",
+       "the second town hears it as sad": "not-in-the-text"
+      },
+      "show": "Pretend results. A lively tune is rated “happy” by 45 of 50 people in one town and by 28 of 50 in another."
+     },
+     {
+      "id": "i30",
+      "a": "by 4 breaths a minute",
+      "no": {
+       "by 12 breaths a minute": "misreads-the-numbers",
+       "by 10 breaths a minute": "misreads-the-numbers"
+      },
+      "show": "Made-up numbers. 10 people hum along with slow songs; their breathing drops from 16 to 12 breaths a minute."
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-the-weak-spot",
+   "can": "flaw",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "flaw",
+    "groups": {
+     "t": "two things change at once",
+     "w": "only one kind of person is asked",
+     "n": "there is nothing to compare with",
+     "f": "no weak spot in what is told"
+    },
+    "items": [
+     {
+      "t": "Round 1: a slow song in the morning. Round 2: a fast song after lunch.",
+      "g": "t",
+      "e": {
+       "w": "misses-the-second-change",
+       "n": "misses-the-second-change",
+       "f": "misses-the-second-change"
+      }
+     },
+     {
+      "t": "Group 1 hears a sad song in a dark room, group 2 a merry one in the sun.",
+      "g": "t",
+      "e": {
+       "w": "misses-the-second-change",
+       "n": "misses-the-second-change",
+       "f": "misses-the-second-change"
+      }
+     },
+     {
+      "t": "“Does major sound happier?” The major tune is also twice as fast.",
+      "g": "t",
+      "e": {
+       "w": "misses-the-second-change",
+       "n": "misses-the-second-change",
+       "f": "misses-the-second-change"
+      }
+     },
+     {
+      "t": "Quiet harp for the first round, loud drums for the second; the question is about speed.",
+      "g": "t",
+      "e": {
+       "w": "misses-the-second-change",
+       "n": "misses-the-second-change",
+       "f": "misses-the-second-change"
+      }
+     },
+     {
+      "t": "One half hears music and gets cookies, the other half gets neither.",
+      "g": "t",
+      "e": {
+       "w": "misses-the-second-change",
+       "n": "misses-the-second-change",
+       "f": "misses-the-second-change"
+      }
+     },
+     {
+      "t": "The first clip has a singer and a sad text, the second is a cheerful tune without words; they ask about the tune.",
+      "g": "t",
+      "e": {
+       "w": "misses-the-second-change",
+       "n": "misses-the-second-change",
+       "f": "misses-the-second-change"
+      }
+     },
+     {
+      "t": "With music they sit on sofas, without music they stand in the yard.",
+      "g": "t",
+      "e": {
+       "w": "misses-the-second-change",
+       "n": "misses-the-second-change",
+       "f": "misses-the-second-change"
+      }
+     },
+     {
+      "t": "In week 1 there is calm music and no homework; in week 2 no music and three tests.",
+      "g": "t",
+      "e": {
+       "w": "misses-the-second-change",
+       "n": "misses-the-second-change",
+       "f": "misses-the-second-change"
+      }
+     },
+     {
+      "t": "Do people like loud music? They ask forty fans at a rock concert, with and without earplugs.",
+      "g": "w",
+      "e": {
+       "t": "misses-who-took-part",
+       "n": "misses-who-took-part",
+       "f": "misses-who-took-part"
+      }
+     },
+     {
+      "t": "“Everybody finds this scale strange,” they conclude, having asked ten friends from one music school about two scales.",
+      "g": "w",
+      "e": {
+       "t": "misses-who-took-part",
+       "n": "misses-who-took-part",
+       "f": "misses-who-took-part"
+      }
+     },
+     {
+      "t": "They compare two lullabies; all who answer are fathers of new babies.",
+      "g": "w",
+      "e": {
+       "t": "misses-who-took-part",
+       "n": "misses-who-took-part",
+       "f": "misses-who-took-part"
+      }
+     },
+     {
+      "t": "Which of two marches is more stirring? Only members of the marching band vote.",
+      "g": "w",
+      "e": {
+       "t": "misses-who-took-part",
+       "n": "misses-who-took-part",
+       "f": "misses-who-took-part"
+      }
+     },
+     {
+      "t": "To learn how “people” hear a raga and a waltz, they ask one family in Vienna.",
+      "g": "w",
+      "e": {
+       "t": "misses-who-took-part",
+       "n": "misses-who-took-part",
+       "f": "misses-who-took-part"
+      }
+     },
+     {
+      "t": "Two versions of a folk song, judged only by the grandparents of one village.",
+      "g": "w",
+      "e": {
+       "t": "misses-who-took-part",
+       "n": "misses-who-took-part",
+       "f": "misses-who-took-part"
+      }
+     },
+     {
+      "t": "Fast or slow? All twenty who take part are professional dancers.",
+      "g": "w",
+      "e": {
+       "t": "misses-who-took-part",
+       "n": "misses-who-took-part",
+       "f": "misses-who-took-part"
+      }
+     },
+     {
+      "t": "They test two film tunes on boys of twelve and write: “Humans prefer the second.”",
+      "g": "w",
+      "e": {
+       "t": "misses-who-took-part",
+       "n": "misses-who-took-part",
+       "f": "misses-who-took-part"
+      }
+     },
+     {
+      "t": "They play a calm song and note that everybody is calm afterward.",
+      "g": "n",
+      "e": {
+       "t": "misses-the-comparison",
+       "w": "misses-the-comparison",
+       "f": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "After a week with music in the lunchroom, 70 of 100 say they feel fine.",
+      "g": "n",
+      "e": {
+       "t": "misses-the-comparison",
+       "w": "misses-the-comparison",
+       "f": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "Runners of all ages hear drums on their way round the lake and report that they ran well.",
+      "g": "n",
+      "e": {
+       "t": "misses-the-comparison",
+       "w": "misses-the-comparison",
+       "f": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "They measure the pulse of thirty people once, in the middle of the song.",
+      "g": "n",
+      "e": {
+       "t": "misses-the-comparison",
+       "w": "misses-the-comparison",
+       "f": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "Ninety people of all ages hear one piece and tell how sad they are; nobody was asked before.",
+      "g": "n",
+      "e": {
+       "t": "misses-the-comparison",
+       "w": "misses-the-comparison",
+       "f": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "A store plays jazz from January to December and sells a great many shoes.",
+      "g": "n",
+      "e": {
+       "t": "misses-the-comparison",
+       "w": "misses-the-comparison",
+       "f": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "Plants stand beside a radio and grow. “So music helps plants.”",
+      "g": "n",
+      "e": {
+       "t": "misses-the-comparison",
+       "w": "misses-the-comparison",
+       "f": "misses-the-comparison"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Everyone hears the new song, and half of them smile.",
+      "g": "n",
+      "e": {
+       "t": "misses-the-comparison",
+       "w": "misses-the-comparison",
+       "f": "misses-the-comparison"
+      }
+     },
+     {
+      "t": "One tune at two speeds, order drawn by lot, people of many ages.",
+      "g": "f",
+      "e": {
+       "t": "doubts-a-fair-test",
+       "w": "doubts-a-fair-test",
+       "n": "doubts-a-fair-test"
+      }
+     },
+     {
+      "t": "One singer, one song, with words and hummed. A mixed group votes, and each half hears another version first.",
+      "g": "f",
+      "e": {
+       "t": "doubts-a-fair-test",
+       "w": "doubts-a-fair-test",
+       "n": "doubts-a-fair-test"
+      }
+     },
+     {
+      "t": "A coin toss decides which visitors hear music while waiting; all rate their mood.",
+      "g": "f",
+      "e": {
+       "t": "doubts-a-fair-test",
+       "w": "doubts-a-fair-test",
+       "n": "doubts-a-fair-test"
+      }
+     },
+     {
+      "t": "Sixty people from three countries rate one melody in major and minor, same speed.",
+      "g": "f",
+      "e": {
+       "t": "doubts-a-fair-test",
+       "w": "doubts-a-fair-test",
+       "n": "doubts-a-fair-test"
+      }
+     },
+     {
+      "t": "Pulse after five minutes of music and after five of silence; half of a mixed group begins with the silence.",
+      "g": "f",
+      "e": {
+       "t": "doubts-a-fair-test",
+       "w": "doubts-a-fair-test",
+       "n": "doubts-a-fair-test"
+      }
+     },
+     {
+      "t": "Two clips, equally loud, names hidden; people of all sorts vote at the market.",
+      "g": "f",
+      "e": {
+       "t": "doubts-a-fair-test",
+       "w": "doubts-a-fair-test",
+       "n": "doubts-a-fair-test"
+      }
+     },
+     {
+      "t": "One recording, softly for one half, louder for the other; a lottery makes the halves.",
+      "g": "f",
+      "e": {
+       "t": "doubts-a-fair-test",
+       "w": "doubts-a-fair-test",
+       "n": "doubts-a-fair-test"
+      }
+     },
+     {
+      "t": "One line, sung legato and staccato; old and young listeners choose a word for each.",
+      "g": "f",
+      "e": {
+       "t": "doubts-a-fair-test",
+       "w": "doubts-a-fair-test",
+       "n": "doubts-a-fair-test"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-route",
+   "can": "route",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "route",
+    "groups": {
+     "e": "expectation: what comes next",
+     "m": "memory: what it is tied to",
+     "v": "voice: it sounds like a person feeling something",
+     "b": "beat: the body falls in with it"
+    },
+    "items": [
+     {
+      "t": "The chord before the end is held and held; you want it to resolve.",
+      "g": "e",
+      "e": {
+       "m": "mixes-up-the-routes",
+       "v": "mixes-up-the-routes",
+       "b": "mixes-up-the-routes"
+      }
+     },
+     {
+      "t": "The song stops dead for a second. You lean forward.",
+      "g": "e",
+      "e": {
+       "m": "mixes-up-the-routes",
+       "v": "mixes-up-the-routes",
+       "b": "mixes-up-the-routes"
+      }
+     },
+     {
+      "t": "You have heard three knocks each time, and now the third one is missing.",
+      "g": "e",
+      "e": {
+       "m": "mixes-up-the-routes",
+       "v": "mixes-up-the-routes",
+       "b": "mixes-up-the-routes"
+      }
+     },
+     {
+      "t": "A long build-up in a dance track, and at last the bass comes in.",
+      "g": "e",
+      "e": {
+       "m": "mixes-up-the-routes",
+       "v": "mixes-up-the-routes",
+       "b": "mixes-up-the-routes"
+      }
+     },
+     {
+      "t": "The tune turns to a chord that nobody saw coming, and you get goose bumps.",
+      "g": "e",
+      "e": {
+       "m": "mixes-up-the-routes",
+       "v": "mixes-up-the-routes",
+       "b": "mixes-up-the-routes"
+      }
+     },
+     {
+      "t": "In a horror film a figure repeats, each time shorter; something is about to happen.",
+      "g": "e",
+      "e": {
+       "m": "mixes-up-the-routes",
+       "v": "mixes-up-the-routes",
+       "b": "mixes-up-the-routes"
+      }
+     },
+     {
+      "t": "A drummer delays the last stroke of the cycle, and the audience laughs with relief.",
+      "g": "e",
+      "e": {
+       "m": "mixes-up-the-routes",
+       "v": "mixes-up-the-routes",
+       "b": "mixes-up-the-routes"
+      }
+     },
+     {
+      "t": "After four lines that all end alike, the fifth ends elsewhere.",
+      "g": "e",
+      "e": {
+       "m": "mixes-up-the-routes",
+       "v": "mixes-up-the-routes",
+       "b": "mixes-up-the-routes"
+      }
+     },
+     {
+      "t": "You know the joke in this piece by heart, and still you wait for the wrong note.",
+      "g": "e",
+      "e": {
+       "m": "mixes-up-the-routes",
+       "v": "mixes-up-the-routes",
+       "b": "mixes-up-the-routes"
+      }
+     },
+     {
+      "t": "It was played at your aunt’s wedding, and there you are again.",
+      "g": "m",
+      "e": {
+       "e": "mixes-up-the-routes",
+       "v": "mixes-up-the-routes",
+       "b": "mixes-up-the-routes"
+      }
+     },
+     {
+      "t": "A grandfather hears the tune of the ice-cream van and smiles.",
+      "g": "m",
+      "e": {
+       "e": "mixes-up-the-routes",
+       "v": "mixes-up-the-routes",
+       "b": "mixes-up-the-routes"
+      }
+     },
+     {
+      "t": "The same march makes one person proud and another afraid, for they met it in different years.",
+      "g": "m",
+      "e": {
+       "e": "mixes-up-the-routes",
+       "v": "mixes-up-the-routes",
+       "b": "mixes-up-the-routes"
+      }
+     },
+     {
+      "t": "A jingle reminds you of the summer when it was on each day.",
+      "g": "m",
+      "e": {
+       "e": "mixes-up-the-routes",
+       "v": "mixes-up-the-routes",
+       "b": "mixes-up-the-routes"
+      }
+     },
+     {
+      "t": "You learned this lullaby from someone you miss.",
+      "g": "m",
+      "e": {
+       "e": "mixes-up-the-routes",
+       "v": "mixes-up-the-routes",
+       "b": "mixes-up-the-routes"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The team’s song makes the fans cheer; visitors shrug.",
+      "g": "m",
+      "e": {
+       "e": "mixes-up-the-routes",
+       "v": "mixes-up-the-routes",
+       "b": "mixes-up-the-routes"
+      }
+     },
+     {
+      "t": "A film used the waltz for its villain, and since then you cannot hear it calmly.",
+      "g": "m",
+      "e": {
+       "e": "mixes-up-the-routes",
+       "v": "mixes-up-the-routes",
+       "b": "mixes-up-the-routes"
+      }
+     },
+     {
+      "t": "Two sisters start to giggle at a song that means nothing to anyone else.",
+      "g": "m",
+      "e": {
+       "e": "mixes-up-the-routes",
+       "v": "mixes-up-the-routes",
+       "b": "mixes-up-the-routes"
+      }
+     },
+     {
+      "t": "Minor sounds sad to many who have met it in sad scenes again and again.",
+      "g": "m",
+      "e": {
+       "e": "mixes-up-the-routes",
+       "v": "mixes-up-the-routes",
+       "b": "mixes-up-the-routes"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The cello slides down in short, soft, falling sighs.",
+      "g": "v",
+      "e": {
+       "e": "mixes-up-the-routes",
+       "m": "mixes-up-the-routes",
+       "b": "mixes-up-the-routes"
+      }
+     },
+     {
+      "t": "The clarinet seems to laugh, with quick rising bubbles.",
+      "g": "v",
+      "e": {
+       "e": "mixes-up-the-routes",
+       "m": "mixes-up-the-routes",
+       "b": "mixes-up-the-routes"
+      }
+     },
+     {
+      "t": "A trumpet cuts in, sharp and high like someone shouting in anger.",
+      "g": "v",
+      "e": {
+       "e": "mixes-up-the-routes",
+       "m": "mixes-up-the-routes",
+       "b": "mixes-up-the-routes"
+      }
+     },
+     {
+      "t": "The singer’s tone breaks a little on the high word.",
+      "g": "v",
+      "e": {
+       "e": "mixes-up-the-routes",
+       "m": "mixes-up-the-routes",
+       "b": "mixes-up-the-routes"
+      }
+     },
+     {
+      "t": "A violin trembles and halts, like a person close to tears.",
+      "g": "v",
+      "e": {
+       "e": "mixes-up-the-routes",
+       "m": "mixes-up-the-routes",
+       "b": "mixes-up-the-routes"
+      }
+     },
+     {
+      "t": "The flute speaks as gently as one speaks to a baby.",
+      "g": "v",
+      "e": {
+       "e": "mixes-up-the-routes",
+       "m": "mixes-up-the-routes",
+       "b": "mixes-up-the-routes"
+      }
+     },
+     {
+      "t": "Low, slow, with a dark tone: the bassoon seems tired.",
+      "g": "v",
+      "e": {
+       "e": "mixes-up-the-routes",
+       "m": "mixes-up-the-routes",
+       "b": "mixes-up-the-routes"
+      }
+     },
+     {
+      "t": "You do not know the language, yet you hear that the singer pleads.",
+      "g": "v",
+      "e": {
+       "e": "mixes-up-the-routes",
+       "m": "mixes-up-the-routes",
+       "b": "mixes-up-the-routes"
+      }
+     },
+     {
+      "t": "Your foot is tapping before you have noticed the song.",
+      "g": "b",
+      "e": {
+       "e": "mixes-up-the-routes",
+       "m": "mixes-up-the-routes",
+       "v": "mixes-up-the-routes"
+      }
+     },
+     {
+      "t": "Rowers pull together as the drum goes.",
+      "g": "b",
+      "e": {
+       "e": "mixes-up-the-routes",
+       "m": "mixes-up-the-routes",
+       "v": "mixes-up-the-routes"
+      }
+     },
+     {
+      "t": "A sleepy runner finds a new pace when the drums change.",
+      "g": "b",
+      "e": {
+       "e": "mixes-up-the-routes",
+       "m": "mixes-up-the-routes",
+       "v": "mixes-up-the-routes"
+      }
+     },
+     {
+      "t": "In the crowd everyone sways left and right at once.",
+      "g": "b",
+      "e": {
+       "e": "mixes-up-the-routes",
+       "m": "mixes-up-the-routes",
+       "v": "mixes-up-the-routes"
+      }
+     },
+     {
+      "t": "A baby bounces to a dance tune.",
+      "g": "b",
+      "e": {
+       "e": "mixes-up-the-routes",
+       "m": "mixes-up-the-routes",
+       "v": "mixes-up-the-routes"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "You hum along, slower and slower, and your breathing slows with it.",
+      "g": "b",
+      "e": {
+       "e": "mixes-up-the-routes",
+       "m": "mixes-up-the-routes",
+       "v": "mixes-up-the-routes"
+      }
+     },
+     {
+      "t": "Workers haul a net to a song with a heavy stroke on every pull.",
+      "g": "b",
+      "e": {
+       "e": "mixes-up-the-routes",
+       "m": "mixes-up-the-routes",
+       "v": "mixes-up-the-routes"
+      }
+     },
+     {
+      "t": "A marching band goes by, and your steps are suddenly in time.",
+      "g": "b",
+      "e": {
+       "e": "mixes-up-the-routes",
+       "m": "mixes-up-the-routes",
+       "v": "mixes-up-the-routes"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-small-fair-test",
+   "can": "mini",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "Does speed change the word people choose for a tune?",
+      "c": "the speed"
+     },
+     {
+      "q": "Does loudness change how near a sound seems?",
+      "c": "the loudness, both times soft enough to talk over"
+     },
+     {
+      "q": "Does cutting the notes short change the word people choose?",
+      "c": "the length of the notes"
+     },
+     {
+      "q": "Does playing it lower change the word people choose?",
+      "c": "the height"
+     }
+    ]
+   },
+   "materials": "paper, pencil, one short tune or tapped rhythm; two or more people, or only the plan",
+   "setup": "your question: {q}",
+   "ask": "write what you expect, before you begin | make two versions that differ only in this: {c} | write down everything that stays the same | toss a coin for each person: which version comes first? | ask each person alone for one word, or let them point to one of four words; do not ask how they feel themselves, ask what the sound is like | those who do not hear can feel the rhythm on a table or watch the hands; does the result change? | count the answers and write one sentence that says no more than your numbers | alone: write the whole plan, make up ten answers and mark them as made up",
+   "watch": [
+    {
+     "see": "all people heard the slow version first",
+     "means": "then the order may have made the difference",
+     "next": "toss the coin again and ask more people"
+    },
+    {
+     "see": "someone says a word you did not expect",
+     "means": "that is a result, not a mistake",
+     "next": "write it down as it was said"
+    },
+    {
+     "see": "two of three people agree",
+     "means": "that is too few for a rule",
+     "next": "write “two of three people I asked”"
+    },
+    {
+     "see": "someone looks upset or does not want to go on",
+     "means": "no test is worth that",
+     "next": "stop, and be kind; if it is serious, tell a grown-up you trust"
+    }
+   ],
+   "safety": "nobody has to take part or say why; choose neutral tunes; sing, do not shout; nothing loud close to an ear; music at a volume you can talk over; headphones low, or none"
+  }
+ ],
+ "left_out": {
+  "your own feelings as an answer": "nobody can mark them",
+  "which piece is sad": "listeners differ",
+  "brain regions by name": "one line in the lesson is enough",
+  "the same melodies in Papua New Guinea": "musical cultures around the world covers that study"
+ },
+ "sources": [
+  "https://www.sciencedaily.com/releases/2009/03/090319132909.htm",
+  "https://news.mit.edu/2016/music-tastes-cultural-not-hardwired-brain-0713",
+  "https://news.berkeley.edu/?p=76585",
+  "https://www.neurociencies.ub.edu/understanding-why-music-is-not-rewarding-for-everyone/",
+  "https://www.eurekalert.org/news-releases/772896",
+  "https://www.eurekalert.org/news-releases/836173"
+ ],
+ "lines": {
+  "study.i1": "what did the group manage?",
+  "study.i1.why": "better than guessing is not the same as always right",
+  "study.i2": "why was it important that they had not heard such music before?",
+  "study.i2.why": "whoever grew up with this music may just have learned what a sad piece is",
+  "study.i3": "which sentence goes too far?",
+  "study.i3.why": "three feelings in one kind of piece are far from a whole language",
+  "study.i4": "how many did better than guessing, at most?",
+  "study.i4.why": "two did not; 21 − 2 = 19",
+  "study.i5": "who liked both kinds of chords the same?",
+  "study.i5.why": "the preference was absent in the villages, small in the towns, large in the United States",
+  "study.i6": "what speaks against “they just could not hear the difference”?",
+  "study.i6.why": "hearing a difference and preferring one side are two things",
+  "study.i7": "what does the result suggest?",
+  "study.i7.why": "the less contact with Western music, the smaller the preference",
+  "study.i8": "what would test the idea further?",
+  "study.i8.why": "one village can be a special case; others would show whether it holds",
+  "study.i9": "on what did the two groups agree more?",
+  "study.i9.why": "naming the feeling was more alike than judging it",
+  "study.i10": "which report is fair?",
+  "study.i10.why": "two countries are more than one, and less than the whole world",
+  "study.i11": "a friend says: “So there are exactly thirteen feelings in music.” What is wrong?",
+  "study.i11.why": "with other pieces, words or people the number could come out differently",
+  "study.i12": "what did the people in this study report?",
+  "study.i12.why": "they said what the music made them feel",
+  "study.i13": "what do these people have trouble with?",
+  "study.i13.why": "the text says that hearing and other pleasures are normal",
+  "study.i14": "a class has 30 students. What follows for this class?",
+  "study.i14.why": "one in ten is an average over many; a single class can differ",
+  "study.i15": "someone does not like music. What does the text let you say?",
+  "study.i15.why": "normal hearing, other joys: people just differ",
+  "study.i16": "what happened in the silence?",
+  "study.i16.why": "the pause seemed to calm the body",
+  "study.i17": "why is it too early to say “this holds for everybody”?",
+  "study.i17.why": "children, old people and fans of other music were not asked",
+  "study.i18": "which sentence fits the study?",
+  "study.i18.why": "it measured heart and blood pressure, not health or joy",
+  "study.i19": "which patterns made people want to move most?",
+  "study.i19.why": "some surprise, but with a beat to hold on to",
+  "study.i20": "what may explain the result?",
+  "study.i20.why": "the authors think of a balance between what we can predict and what we cannot",
+  "study.i21": "what does the study not tell us?",
+  "study.i21.why": "only funk drum patterns were tested",
+  "study.i22": "what is true?",
+  "study.i22.why": "Ali +8, Bo +8, Cem −2",
+  "study.i23": "which report is right?",
+  "study.i23.why": "22 of 40 is a little over half; 18 people said something else",
+  "study.i24": "what does this suggest?",
+  "study.i24.why": "30 against 9, but 20 people felt none even with their own song",
+  "study.i25": "who did clearly better than guessing?",
+  "study.i25.why": "11 is close to what luck gives; 21 is far above it",
+  "study.i26": "what must be true?",
+  "study.i26.why": "12 + 15 = 27, more than 20, so at least 7 people said both",
+  "study.i27": "what do we know about Lea, who was there?",
+  "study.i27.why": "an average can rise even if one person’s mood falls",
+  "study.i28": "what can we say for sure?",
+  "study.i28.why": "sun, holidays or music: the numbers cannot tell which",
+  "study.i29": "which report is right?",
+  "study.i29.why": "45 against 28; what the other 22 said is not told",
+  "study.i30": "by how much did it change?",
+  "study.i30.why": "16 − 12 = 4; 10 is the number of people",
+  "flaw": "a class plans a test about music and feelings: what is the weak spot, if any?",
+  "flaw.t": "if both change, nobody knows which one worked",
+  "flaw.w": "the result may not hold for others",
+  "flaw.n": "without a second round or group we cannot tell what the music did",
+  "flaw.f": "the rounds differ only in the thing that is tested, and the people are mixed",
+  "flaw.w1": "did plants without a radio grow less? nobody looked",
+  "route": "by which route does the music work here above all?",
+  "route.e": "the ear guesses the next moment; delay, surprise and arrival do the rest",
+  "route.m": "the feeling comes from an event, a place or a person tied to the music",
+  "route.v": "sighs, sobs, shouts and tender tones are known from speech",
+  "route.b": "foot, breath or pulse adjust to a regular beat",
+  "route.w1": "such a feeling is real, and nobody has to talk about it",
+  "route.w2": "learned ties are one reason; there may be others",
+  "route.w3": "babies move to rhythm long before they can dance"
+ }
+}

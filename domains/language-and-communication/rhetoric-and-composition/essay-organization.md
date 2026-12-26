@@ -27,41 +27,75 @@ status: validated
 # Essay Organization: Introduction, Body, Conclusion
 
 ## Core Idea
-An essay's macrostructure consists of an introduction (context, hook, and thesis), body paragraphs (each developing one supporting point), and a conclusion (synthesis and significance, not mere summary). The introduction earns the reader's attention and orients them; the conclusion answers the implicit question 'so what?' by connecting the specific argument to a larger significance. The order of body paragraphs should reflect a logical or rhetorical sequence — least-to-most important, chronological, or problem-before-solution — not the order in which ideas occurred to the writer.
+An essay leads a reader from a question to an answer. The introduction brings the question and your claim. Each part of the body gives one point with its support, and the conclusion says what follows. Choose the order of the points for the reader, not the order in which they came to you. To test it, write each paragraph in one line and read only these lines.
 
 ## How It's Best Learned
-Reverse-outline a completed essay (extract the claim of each paragraph in order) to audit whether the organizational logic is actually present in the draft. Drafting the conclusion before the body forces clarity about where the argument is supposed to land.
+1. Write your claim in one sentence.
+2. Write each point on a slip.
+3. Ask of each slip: does it help the reader to believe the claim? If not, put it aside.
+4. Which question will the reader ask first? Lay that slip first.
+5. Write the paragraphs.
+6. When you are done, write one line for each paragraph and read only the lines.
+7. Look for points said twice, beside the point, out of order, or promised and missing.
+
+If you are stuck with the end, finish the sentence “If all this is right, then …” A partner can put your slips in order without knowing yours. Then compare the two orders.
 
 ## Common Misconceptions
-- The conclusion should summarize the essay; a competent reader does not need a restatement of what they just read — they need a sense of why it matters.
-- The introduction must begin with a definition or a question; these openers are among the weakest hooks available.
+- “An essay has five paragraphs.” That is one school form. The number depends on the points.
+- “The conclusion must never look back.” A short look back helps in a long text. Then say what follows.
+- On saving a new proof for a strong end: it comes too late. Put it in the body.
+- “The order in which I thought of it is fine.” You know the end, but your reader does not.
+- “The introduction has to say everything.” It needs the question, what one must know to follow it, and the claim.
 
 ## Questions
 
 ```yaml
-- question: "Which of the following conclusions best fulfills the function of a conclusion in an argumentative essay?"
+- question: "Claim: The river path needs lamps. Which point does not serve it?"
   type: multiple-choice
-  options: ["Restating the thesis word-for-word to remind the reader of the main claim", "Summarizing each body paragraph in the order they appeared", "Synthesizing the argument and connecting it to a larger significance or implication", "Introducing a new counterargument that was not addressed in the body"]
+  options:
+    - "People fell there last winter."
+    - "Lamps cost less than repairs."
+    - "The river is rich in fish."
+    - "The path is the only way to the station."
   answer: 2
-  explanation: "A conclusion's job is not to summarize what the reader just read — they read it — but to answer the question 'so what?' by showing why the argument matters in a broader context. Restating the thesis is a weak move; summary is a wasted opportunity. Introducing unaddressed counterarguments is a structural error. Synthesis plus significance is the mark of a conclusion that earns its place."
+  explanation: "The fish give no reason for lamps. The falls show the need, and cost and use count as well."
 
-- question: "A strong conclusion should restate the thesis and summarize each body paragraph to help the reader remember the essay's main points."
+- question: "New evidence that you have not shown before belongs in the conclusion."
   type: true-false
   answer: false
-  explanation: "Summarizing what the reader just finished reading treats them as unable to remember the essay. A strong conclusion synthesizes — drawing together the implications of the argument — and adds significance by connecting the specific claim to something broader. Restatement and summary are among the most commonly critiqued conclusion failures in academic writing."
+  explanation: "The reader can no longer weigh it. Bring it in the body, and let the end say what follows."
 
-- question: "Why should the order of body paragraphs reflect a logical or rhetorical sequence rather than the order in which the writer's ideas occurred to them?"
+- question: "Outline: 1 A new pump costs 300 dollars. 2 The money could come from the fair. 3 The old pump has failed nine times. Put it in a better order and say why."
   type: short-answer
-  answer: "Because essay organization should serve the reader's understanding and the argument's persuasive force, not document the writer's thought process. A deliberate sequence — such as building from weakest to strongest support, or establishing a problem before offering a solution — makes the argument more coherent and convincing."
-  explanation: "Writers often draft ideas in the order they arise during brainstorming, but this order rarely corresponds to the most effective argumentative sequence. Reorganizing body paragraphs based on logical progression, rhetorical impact, or causal structure serves the reader rather than the writer — which is the central obligation of expository and persuasive writing."
+  answer: "3, 1, 2: first what is wrong, then what helps, then how to pay for it."
+  explanation: "A reader wants to know the problem before the solution."
 ```
 
 ## Explainer
 
-An essay has three structural regions — introduction, body, conclusion — but labeling them does not specify what each one is actually supposed to do. The confusion about function, especially for the conclusion, is one of the most consistent sources of weak academic writing. Getting the purpose right matters more than mechanically placing parts in order.
+An essay leads a reader from a question to an answer. The introduction brings the question and your claim. The body gives the points. The conclusion says what follows. The order of the points should suit the reader.
 
-The introduction does two things: it orients the reader (providing enough context to understand why the question matters) and it commits to a thesis (the specific claim the essay will argue). It is not the place to establish everything you know about the topic. The most common weak openers — the dictionary definition, the sweeping generalization about all of human history, the rhetorical question — share a problem: they delay the actual argument rather than launching it. A strong introduction gets to the thesis as quickly as the necessary orienting context allows. If you have already learned to develop a thesis statement, the introduction is essentially the frame that earns the right to state it.
+Try it with this claim: “The library should open on Sundays.”
 
-Each body paragraph should do one argumentative job: develop a single claim, support it with evidence, and explain how that evidence connects to the thesis. You have already studied topic sentences and paragraph unity; the organizational question at the macro level is how to sequence these paragraphs. The order should be deliberate — not the order ideas occurred to you during brainstorming, but the order that best serves the reader's understanding and the argument's persuasive force. Common effective sequences include building from the weakest to the strongest support (so the argument gathers momentum), establishing a problem before offering a solution, or proceeding chronologically when the argument depends on demonstrating change over time. A reverse outline — writing down the central claim of each paragraph after drafting — is a reliable tool for auditing whether your actual sequence matches your intended one.
+You have four slips:
+- The building is heated anyway.
+- Many people work all week.
+- Two helpers have offered.
+- The parking lot is new.
 
-The conclusion is where the most damage is done by following bad advice. The instruction to "restate your thesis and summarize your body paragraphs" produces a conclusion that competent readers experience as redundant — they just read the essay. A strong conclusion does not summarize; it synthesizes. It draws together what the argument has established and uses it to say something about larger stakes: what follows from having shown this, what problem it helps solve, what assumption it challenges, what question it opens. One useful test: could the reader have known the final paragraph's content before reading the essay? If yes, the conclusion is probably doing summary work. If no — if it depends on having read the argument to make sense — it is doing synthesis work. That is where you want to be.
+1. Test each slip. The parking lot gives no reason to open, so put it aside.
+2. Ask what the reader wants to know first: who needs it? So “many people work all week” comes first.
+3. Next: who will do it? Two helpers have offered.
+4. Then: what will it cost? The building is heated anyway.
+5. Write an introduction: “On Sunday the library is warm, bright and locked. It should be open.”
+6. Write a conclusion: “So the building is ready, and so are the helpers. A trial until summer would show who comes.”
+
+Now test the body with an outline. It has three lines, and each does its own work. One line says who needs the Sunday opening. One says who will do it. One says what it will cost. If two lines said the same thing, you would join them.
+
+Other common orders are problem and solution, time, known to new, point against point, and strongest last.
+
+An outline can show four faults. Two paragraphs make one point. A point does not serve the claim. A step rests on one that comes later. Or part of the claim is never supported.
+
+A short look back at the end is fine, but what counts is what follows. New evidence belongs in the body.
+
+You may hear of five paragraphs. That is one school form, not a law, so ask what your teacher wants.

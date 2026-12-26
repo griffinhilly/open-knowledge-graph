@@ -1,0 +1,863 @@
+{
+ "topic": "insulation-and-air-sealing",
+ "learner": "self",
+ "understand": {
+  "ways": "heat leaves in three ways: through solid stuff, with moving air, and as rays",
+  "r": "an insulation number R counts how well a layer slows the first way; it says nothing about a gap beside it",
+  "weak": "the weakest part decides more than you expect: a quarter of a wall made of wood can lose as much as the rest",
+  "order": "close the gaps first, then add insulation; and a tight home needs planned fresh air",
+  "never": "air openings and vents of furnace, water heater and fireplace are never closed; they carry poison gas out",
+  "who": "you find, count and compare; caulk, foam, attic and walls are for grown-ups and trained contractors"
+ },
+ "can": {
+  "way": {
+   "claim": "recognize",
+   "does": "names how the heat travels"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "finds the weak step in a plan or a claim"
+  },
+  "amount": {
+   "claim": "produce",
+   "does": "works out the volume that has to be filled"
+  },
+  "wall": {
+   "claim": "transfer",
+   "does": "adds up the loss of a wall made of two materials"
+  }
+ },
+ "errors": {
+  "more-is-better": {
+   "looks": "chooses more force, more product or a bigger size",
+   "suggests": "may think that more always helps",
+   "next": "ask: where does the extra go?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer that does not fit the case",
+   "suggests": "may not have met this fact yet",
+   "next": "read the reason, then find the word in the case that points to it"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  },
+  "reads-past-the-case": {
+   "looks": "overlooks a word or a number in the case",
+   "suggests": "may have read fast",
+   "next": "read the case again and put a finger on each number, time and place"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "old-rule": {
+   "looks": "uses a rule that many people repeat",
+   "suggests": "may have heard it often and never tested it",
+   "next": "ask: what would have to be true for this rule to work here?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "sure-too-soon": {
+   "looks": "calls something proved that is only possible",
+   "suggests": "may take one sign for the whole story",
+   "next": "name one other cause that would leave the same sign"
+  },
+  "treats-the-trace": {
+   "looks": "cleans, covers or paints the sign and leaves the cause",
+   "suggests": "may think that what is out of sight is mended",
+   "next": "ask: what made this, and is it still there?"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that belongs to a grown-up or a licensed professional",
+   "suggests": "may want to help or to save money, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained for it?"
+  },
+  "heat-as-c": {
+   "looks": "chooses this group by mistake",
+   "suggests": "A solid thing is part of this case. But the heat does not pass through it from piece to piece.",
+   "next": "Ask what carries the heat over the last bit of the way."
+  },
+  "heat-as-a": {
+   "looks": "chooses this group by mistake",
+   "suggests": "There is air around, as nearly everywhere. But here the air is not what carries the heat.",
+   "next": "Ask whether it would still happen if the air stood still."
+  },
+  "heat-as-r": {
+   "looks": "chooses this group by mistake",
+   "suggests": "Warmth or cold that you feel can seem to shine at you. But here things touch, or air moves.",
+   "next": "Ask whether the heat could cross an empty space."
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-does-heat-travel",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "heat",
+    "groups": {
+     "c": "through something solid",
+     "a": "carried by moving air",
+     "r": "as rays, across a space"
+    },
+    "items": [
+     {
+      "t": "The handle of a metal spoon gets warm in a cup of soup.",
+      "g": "c",
+      "e": {
+       "a": "heat-as-a",
+       "r": "heat-as-r"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Bare feet feel cold on tile and not on the rug.",
+      "g": "c",
+      "e": {
+       "a": "heat-as-a",
+       "r": "heat-as-r"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "In frost, the wall shows a cool stripe at each wooden stud.",
+      "g": "c",
+      "e": {
+       "a": "heat-as-a",
+       "r": "heat-as-r"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The heads of steel nails stand out as frosty dots.",
+      "g": "c",
+      "e": {
+       "a": "heat-as-a",
+       "r": "heat-as-r"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The aluminum window frame is icy, and nothing flutters.",
+      "g": "c",
+      "e": {
+       "a": "heat-as-a",
+       "r": "heat-as-r"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A concrete balcony cools the bedroom floor it belongs to.",
+      "g": "c",
+      "e": {
+       "a": "heat-as-a",
+       "r": "heat-as-r"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Your palm lies on the cold pane, and a warm print stays.",
+      "g": "c",
+      "e": {
+       "a": "heat-as-a",
+       "r": "heat-as-r"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "An ice cube melts faster on a metal tray than on a wooden board.",
+      "g": "c",
+      "e": {
+       "a": "heat-as-a",
+       "r": "heat-as-r"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A folded towel keeps a pan's heat from the table top.",
+      "g": "c",
+      "e": {
+       "a": "heat-as-a",
+       "r": "heat-as-r"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Pressed flat, the fluffy mat keeps less warmth in.",
+      "g": "c",
+      "e": {
+       "a": "heat-as-a",
+       "r": "heat-as-r"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A tissue dances at the lower edge of the back door.",
+      "g": "a",
+      "e": {
+       "c": "heat-as-c",
+       "r": "heat-as-r"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Warmth slips up through the unsealed hatch to the attic.",
+      "g": "a",
+      "e": {
+       "c": "heat-as-c",
+       "r": "heat-as-r"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Wind blows right through a loosely knit sweater.",
+      "g": "a",
+      "e": {
+       "c": "heat-as-c",
+       "r": "heat-as-r"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A hair dryer warms your hand from a foot away.",
+      "g": "a",
+      "e": {
+       "c": "heat-as-c",
+       "r": "heat-as-r"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Dirty streaks run through old attic insulation.",
+      "g": "a",
+      "e": {
+       "c": "heat-as-c",
+       "r": "heat-as-r"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Cold rolls out over your toes when the freezer opens.",
+      "g": "a",
+      "e": {
+       "c": "heat-as-c",
+       "r": "heat-as-r"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A paper spiral turns on its thread above the radiator.",
+      "g": "a",
+      "e": {
+       "c": "heat-as-c",
+       "r": "heat-as-r"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The curtain leans into the room though the window is shut.",
+      "g": "a",
+      "e": {
+       "c": "heat-as-c",
+       "r": "heat-as-r"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "An open door empties the hall of warmth in one minute.",
+      "g": "a",
+      "e": {
+       "c": "heat-as-c",
+       "r": "heat-as-r"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A fan pushes the warm air under the ceiling back down to the couch.",
+      "g": "a",
+      "e": {
+       "c": "heat-as-c",
+       "r": "heat-as-r"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Sun through a shut window warms your cheek.",
+      "g": "r",
+      "e": {
+       "c": "heat-as-c",
+       "a": "heat-as-a"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A campfire heats your face while your back freezes.",
+      "g": "r",
+      "e": {
+       "c": "heat-as-c",
+       "a": "heat-as-a"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A shiny foil blanket turns body warmth back.",
+      "g": "r",
+      "e": {
+       "c": "heat-as-c",
+       "a": "heat-as-a"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A dark car seat burns in July, and the light one next to it does not.",
+      "g": "r",
+      "e": {
+       "c": "heat-as-c",
+       "a": "heat-as-a"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A heat lamp warms the chicks from three feet above.",
+      "g": "r",
+      "e": {
+       "c": "heat-as-c",
+       "a": "heat-as-a"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The red wires of a toaster brown the bread without touching it.",
+      "g": "r",
+      "e": {
+       "c": "heat-as-c",
+       "a": "heat-as-a"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "You sit near a cold pane, no draft at all, and your arm feels cool.",
+      "g": "r",
+      "e": {
+       "c": "heat-as-c",
+       "a": "heat-as-a"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A white roof stays cooler at noon than the black one next door.",
+      "g": "r",
+      "e": {
+       "c": "heat-as-c",
+       "a": "heat-as-a"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A thin metal film on the glass keeps July out.",
+      "g": "r",
+      "e": {
+       "c": "heat-as-c",
+       "a": "heat-as-a"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "In the shade of a tree the same air feels cooler.",
+      "g": "r",
+      "e": {
+       "c": "heat-as-c",
+       "a": "heat-as-a"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "seal-or-stuff",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "wall",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A jacket is an inch thick, and its zipper is open. It is windy.",
+      "a": "Closing the zipper",
+      "no": {
+       "A second jacket of the same kind, also open": "more-is-better",
+       "A jacket in a brighter color": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The attic insulation is doubled. The bill hardly falls.",
+      "a": "The gaps where air goes up",
+      "no": {
+       "A third layer of insulation": "more-is-better",
+       "A new roof": "goes-by-price"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“Seal, then insulate.”",
+      "a": "Later the gaps lie hidden under the insulation",
+      "no": {
+       "Because foam is sold out in the fall": "does-not-know-it-yet",
+       "Since sealing is the easier job": "goes-by-price"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A strip of wood in the wall has R5, the filling beside it R15.",
+      "a": "The wood",
+      "no": {
+       "The filling, because its number is larger": "reads-past-the-case",
+       "Neither, for a wall is a wall": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A wall of 100 square feet. 75 are filling with R15, 25 are wood with R5. Loss counts as area divided by R.",
+      "a": "5 and 5, the same",
+      "no": {
+       "15 and 5, the filling three times as much": "wrong-number",
+       "60 and 20": "wrong-number"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Somebody adds a layer of foam board over the whole outside of that wall.",
+      "a": "It covers the wood as well",
+      "no": {
+       "It makes the studs thinner and lighter": "does-not-know-it-yet",
+       "It lets the wall breathe in": "old-rule"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Fiberglass has about R3 for each inch. A space is 5 inches deep.",
+      "a": "About R15",
+      "no": {
+       "About R8": "wrong-number",
+       "About R53": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A mat made for 6 inches is pressed into 3 inches.",
+      "a": "It falls",
+      "no": {
+       "It doubles, because it is packed twice as tightly": "old-rule",
+       "It stays, since nothing was taken away": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Fluffy paper flakes and stiff mats. The old wall is full of odd corners and wires.",
+      "a": "They fill odd shapes",
+      "no": {
+       "They are heavier, and heavy things always insulate better": "old-rule",
+       "They have no R at all": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Closed-cell foam costs far more than mats.",
+      "a": "High R and an air seal in one",
+      "no": {
+       "A layer that may stay bare in any room": "does-not-know-it-yet",
+       "A lower price next year": "goes-by-price"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“After the foam job the house is tight, so we need no fan.”",
+      "a": "Damp and stale air now stay in",
+      "no": {
+       "Nothing, for tight means healthy": "old-rule",
+       "A tight house needs a second furnace": "more-is-better"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A water heater burns gas and draws its air from the closet. Someone wants to tape the closet's grille shut, to stop a draft.",
+      "a": "Stop: that opening must stay open",
+      "no": {
+       "Good, but use the strong silver tape for it": "stays-in-danger",
+       "Good, but only during the winter months": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Before a big sealing job, a trained person checks furnace and water heater.",
+      "a": "Exhaust gas that turns back into the home",
+      "no": {
+       "Dust on top of the machines": "goes-by-the-look",
+       "A way to make the flame larger": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "You look for drafts. A website says: use a candle.",
+      "a": "A strip of tissue",
+      "no": {
+       "A candle, held low and moved very slowly": "stays-in-danger",
+       "An incense stick, since it has no flame": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You test on a mild day without wind. The tissue hangs still.",
+      "a": "Little; test on a cold or windy day",
+      "no": {
+       "That the home has no leaks": "sure-too-soon",
+       "That tissue does not work": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Pebbly, gold-brown grains lie between the beams of an old attic.",
+      "a": "Shut the hatch and stay out",
+      "no": {
+       "Sweep them into bags for the trash": "stays-in-danger",
+       "Blow new insulation on top": "treats-the-trace"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The gap runs around a hot chimney pipe.",
+      "a": "A trained person, with metal and heat-proof sealant",
+      "no": {
+       "A handy uncle, with foam from a can": "stays-in-danger",
+       "The family, with a rolled-up blanket": "does-too-much"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "An offer says: “R60, wow!” It does not say one word about gaps.",
+      "a": "“Do you seal before you insulate?”",
+      "no": {
+       "“Can you make it R90?”": "more-is-better",
+       "“Which brand do you use?”": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Room A is over the garage and always cold. Room B is over the kitchen.",
+      "a": "At the floor",
+      "no": {
+       "At the lamp, because light brings warmth": "does-not-know-it-yet",
+       "At room B, since it steals the heat": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A family rents and may not touch the walls.",
+      "a": "A cloth roll at the foot of the door",
+      "no": {
+       "Foam behind the outlet covers": "stays-in-danger",
+       "New studs": "does-too-much"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Attic floor: 20 by 30 feet. The flakes should lie 1 foot deep.",
+      "a": "600",
+      "no": {
+       "50": "wrong-number",
+       "60": "wrong-number"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The same attic, but only half a foot deep.",
+      "a": "300",
+      "no": {
+       "150": "does-not-know-it-yet",
+       "1,200": "wrong-number"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "One bag fills 40 cubic feet. The job needs 300.",
+      "a": "8",
+      "no": {
+       "7, for 7 times 40 is nearly 300": "wrong-number",
+       "12,000": "wrong-number"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A bill for sealing is 300 dollars, and it saves about 60 a year.",
+      "a": "5",
+      "no": {
+       "240": "wrong-number",
+       "18,000": "wrong-number"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Two homes of the same size. In A the bathroom mirror is wet all day, in B it dries in ten minutes.",
+      "a": "Home A",
+      "no": {
+       "Home B, since its air is so dry": "reads-past-the-case",
+       "Neither: mirrors are only glass": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“Heat rises, so only the attic matters.”",
+      "a": "Heat also leaves sideways and down",
+      "no": {
+       "Heat also rises in summer": "reads-past-the-case",
+       "Heat leaves only where wind blows": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A can of foam says: “Keep away from flame.” The pilot light of a heater burns in the next corner.",
+      "a": "No foam there; a professional decides",
+      "no": {
+       "Work fast, before the gas spreads": "stays-in-danger",
+       "Foam there, but with a window open": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The new windows are tight and the wall is cold and wet in one corner.",
+      "a": "The coldest place where damp air meets a surface",
+      "no": {
+       "The place where the glass leaks": "sure-too-soon",
+       "A part of the window": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A salesman: “Foil alone gives R20, on any wall.” It lies flat between two boards.",
+      "a": "It touches on both sides",
+      "no": {
+       "It is the wrong color for a wall that faces north": "goes-by-the-look",
+       "Foil is too thin to do anything": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The carbon monoxide alarm beeps loudly while the windows are being sealed.",
+      "a": "Everybody out, then 911 from outside",
+      "no": {
+       "Finish the last window, then look": "stays-in-danger",
+       "Take out the battery, for it is only the dust": "stays-in-danger"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-much-to-fill",
+   "can": "amount",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "solid",
+   "items": 8,
+   "params": {
+    "forms": [
+     "box"
+    ]
+   },
+   "note": "read as: a flat space of insulation with length, width and depth; how many cubic units fill it?"
+  },
+  {
+   "id": "wall-of-100-squares",
+   "can": "wall",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "wall": "75 squares of filling with R15, 25 of wood with R5",
+      "key": "5 + 5 = 10, so the whole wall is only R10. A quarter of the wall loses half of the heat"
+     },
+     {
+      "wall": "80 squares of filling with R20, 20 of wood with R5",
+      "key": "4 + 4 = 8, so the whole wall is R12.5. A fifth of the wall loses half of the heat"
+     },
+     {
+      "wall": "75 squares with R20 and 25 with R10: a wall like the others, with a layer of foam board, R5, over all of it",
+      "key": "3.75 + 2.5 = 6.25, so the whole wall is R16. The board helps the wood most"
+     },
+     {
+      "wall": "75 squares of filling with R15, 20 of wood with R5, 5 left empty with R1",
+      "key": "5 + 4 + 5 = 14, so the whole wall is about R7. Five bare squares lose as much as 75 filled ones"
+     }
+    ]
+   },
+   "materials": "squared paper, two colored pencils, a calculator if you like",
+   "setup": "the wall has 100 squares | {wall}",
+   "ask": "draw 10 by 10 squares and color the parts | for each part: squares divided by R; that is its loss | which part loses most? how much of the wall is it? | add up the losses; 100 divided by the sum is the R of the whole wall | compare: {key} | write one sentence for somebody who says: “The number on the package is the R of my wall.” | last: which part would you change first, and who does it?",
+   "watch": [
+    {
+     "see": "If you took the average of the two R numbers",
+     "means": "That looks fair and comes out too high.",
+     "next": "Divide each area by its own R first."
+    },
+    {
+     "see": "If the small part loses as much as the large one",
+     "means": "That is the point of this card.",
+     "next": "Say it in one sentence with “although”."
+    },
+    {
+     "see": "If you wrote “more filling” as the first change",
+     "means": "It cannot cover the wood.",
+     "next": "Look for a layer without breaks."
+    },
+    {
+     "see": "If a real gap with moving air came to your mind",
+     "means": "This sum does not count air.",
+     "next": "Write below it: gaps first."
+    }
+   ],
+   "safety": "paper only: no tool, no blade, no chemical, no ladder | Never seal a vent or an air opening of a furnace, water heater or fireplace. Working CO alarms on every floor."
+  }
+ ],
+ "lines": {
+  "heat": "How does most of the heat travel here?",
+  "heat.c": "it passes from piece to piece where things touch",
+  "heat.a": "the air moves and takes the heat along",
+  "heat.r": "rays need no touch and no wind",
+  "heat.w1": "metal passes heat from the bowl to the handle",
+  "heat.w2": "tile takes heat from skin faster than wool",
+  "heat.w3": "wood lets heat through faster than the insulation beside it",
+  "heat.w4": "steel leads heat out through the wall",
+  "heat.w5": "metal joins inside and outside",
+  "heat.w6": "one slab reaches from the warm room into the cold",
+  "heat.w7": "hand and glass touch",
+  "heat.w8": "metal brings heat to the ice quickly",
+  "heat.w9": "the towel is a poor path between pan and wood",
+  "heat.w10": "the still air that slowed the heat has been squeezed out",
+  "heat.w11": "outdoor air streams in",
+  "heat.w12": "warm air is lighter and rises through the hole",
+  "heat.w13": "moving air takes the warm layer away",
+  "heat.w14": "a fan pushes hot air at you",
+  "heat.w15": "air has passed there for years and left its dust",
+  "heat.w16": "cold, heavy air flows out and down",
+  "heat.w17": "air rises from the radiator and turns it",
+  "heat.w18": "wind pushes in at the edges",
+  "heat.w19": "warm air leaves and cold air takes its place",
+  "heat.w20": "The fan moves the warm air itself.",
+  "heat.w21": "light passes the glass and turns to heat on your skin",
+  "heat.w22": "only the side that sees the fire gets it",
+  "heat.w23": "foil mirrors heat rays",
+  "heat.w24": "dark cloth takes up more of the sunlight",
+  "heat.w25": "its rays go down, while warm air would go up",
+  "heat.w26": "glowing wires send out heat rays",
+  "heat.w27": "the arm sends out more than the pane sends back",
+  "heat.w28": "white sends more sunlight back",
+  "heat.w29": "the film turns back part of the heat rays",
+  "heat.w30": "the leaves stop the sun's rays",
+  "wall.i1": "What helps most?",
+  "wall.i1.why": "wind goes past the insulation; so it is with a leaky home",
+  "wall.i2": "What was probably forgotten?",
+  "wall.i2.why": "air passes beside the layer, however thick it is",
+  "wall.i3": "Why in this order?",
+  "wall.i3.why": "a worker can close only what can be seen and reached",
+  "wall.i4": "Through which does heat pass faster?",
+  "wall.i4.why": "a small R means a fast path",
+  "wall.i5": "What do filling and wood lose?",
+  "wall.i5.why": "75 ÷ 15 is 5, and 25 ÷ 5 is 5",
+  "wall.i6": "What does it do that more filling cannot?",
+  "wall.i6.why": "a layer without breaks covers the weak stripes",
+  "wall.i7": "What is the most this filling can reach?",
+  "wall.i7.why": "5 times 3 is 15",
+  "wall.i8": "What happens to its R?",
+  "wall.i8.why": "the still air in the fluff does the work, and half of its depth is gone",
+  "wall.i9": "Why may flakes fit better?",
+  "wall.i9.why": "a mat leaves gaps at each corner; blown flakes flow around them",
+  "wall.i10": "What do you get for it?",
+  "wall.i10.why": "trained people spray it; people and pets stay out for at least 24 hours",
+  "wall.i11": "What is wrong?",
+  "wall.i11.why": "a tight home needs planned fresh air, for example fans or a machine that saves the heat",
+  "wall.i12": "What do you say?",
+  "wall.i12.why": "without air the flame makes carbon monoxide, and it has no smell",
+  "wall.i13": "What is the check looking for?",
+  "wall.i13.why": "in a tighter home a fan can pull exhaust back down; Energy Star asks for this check",
+  "wall.i14": "What do you use?",
+  "wall.i14.why": "flames and embers near curtains and foam start fires",
+  "wall.i15": "What do you know now?",
+  "wall.i15.why": "without a push from wind or cold, air hardly moves",
+  "wall.i16": "What does the family do?",
+  "wall.i16.why": "it may be vermiculite with asbestos; EPA says leave it, store nothing there, keep children out",
+  "wall.i17": "Who closes it, and with what?",
+  "wall.i17.why": "foam and cloth can burn there",
+  "wall.i18": "What do you ask?",
+  "wall.i18.why": "R counts the layer; the gaps decide what it is worth",
+  "wall.i19": "Where do you look first in A?",
+  "wall.i19.why": "below it lies a cold space, so the floor is part of the shell",
+  "wall.i20": "Which of these can still help?",
+  "wall.i20.why": "it can be taken away again; it stays off heaters and is no barrier at a room's only air opening for a gas appliance",
+  "wall.i21": "How many cubic feet of flakes?",
+  "wall.i21.why": "20 × 30 × 1",
+  "wall.i22": "How many cubic feet?",
+  "wall.i22.why": "half the depth, half the amount",
+  "wall.i23": "How many bags are bought?",
+  "wall.i23.why": "300 ÷ 40 is 7.5, so 8 whole bags",
+  "wall.i24": "After how many years has it paid?",
+  "wall.i24.why": "300 divided by 60 (invented prices)",
+  "wall.i25": "Which home may be tight and short of fresh air?",
+  "wall.i25.why": "damp that cannot leave shows on cold surfaces first",
+  "wall.i26": "Which path does the saying forget?",
+  "wall.i26.why": "warm air rises, but heat goes to every colder side",
+  "wall.i27": "What follows?",
+  "wall.i27.why": "the gas from the can burns; children are out of the room in any case",
+  "wall.i28": "What has the wall become?",
+  "wall.i28.why": "water settles on the coldest spot; more fresh air and a warmer corner help",
+  "wall.i29": "Why does it hardly work there?",
+  "wall.i29.why": "foil turns back rays and needs an air space in front of it",
+  "wall.i30": "What comes first?",
+  "wall.i30.why": "the gas has no smell; go back only when the responders say so"
+ },
+ "jobs": "counterexample: seal-or-stuff (heat rises, foil anywhere); find the error: seal-or-stuff; new place: wall-of-100-squares",
+ "left_out": {
+  "attic vents, ice at the eaves, adding layers": "in attic-ventilation-insulation",
+  "strips and film at windows": "in window-weatherization"
+ },
+ "sources": [
+  "https://www.energystar.gov/saveathome/seal_insulate/identify-problems-you-want-fix/diy-checks-inspections/insulation-r-values (opened for the sister topic)",
+  "https://energystar.gov/campaign/seal_insulate/identify_problems_you_want_fix (summary only: test combustion appliances before air sealing; a tight home may need ventilation)",
+  "https://19january2025snapshot.epa.gov/indoor-air-quality-iaq/energy-weatherization-and-indoor-air-quality (summary only)",
+  "https://www.epa.gov/asbestos/protect-your-family-asbestos-contaminated-vermiculite-insulation (opened)",
+  "https://extension.umn.edu/protecting-home-rain-and-ice/dealing-and-preventing-ice-dams (opened for the sister topic: seal first)",
+  "the page itself: foam cans not around children, 24 hours after spraying (CPSC)",
+  "own sums: loss as area divided by R; prices are invented"
+ ]
+}

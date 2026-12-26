@@ -1,0 +1,210 @@
+{
+ "title": "How a roof keeps water out",
+ "intro": "You are learning the parts of a roof and how water finds a way in. You look from the ground, read and draw.",
+ "errors": {
+  "sure-too-soon": {
+   "means": "This calls something proved that is only possible. One sign may look like the whole story.",
+   "next": "Name one other cause that would leave the same sign."
+  },
+  "does-not-know-it-yet": {
+   "means": "This answer does not fit the case. This fact may be new to you.",
+   "next": "Read the reason, then find the word in the case that points to it."
+  },
+  "goes-by-the-look": {
+   "means": "This goes by how it looks. What matters may not be visible.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "old-rule": {
+   "means": "This follows a rule that many people repeat. You may have heard it often and never tested it.",
+   "next": "Ask what would have to be true for this rule to work here."
+  },
+  "wrong-number": {
+   "means": "This number does not fit. You may have used the wrong size, unit or step.",
+   "next": "Write each number with its unit, then do the sum again."
+  },
+  "reads-past-the-case": {
+   "means": "A word or a number in the case was passed over. You may have read fast.",
+   "next": "Read the case again and put a finger on each number, time and place."
+  },
+  "goes-by-price": {
+   "means": "Here the price decided alone. You may be seeing only the number at the bottom.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "acts-too-early": {
+   "means": "This starts before one important thing is known. You may want to see progress.",
+   "next": "Ask which single fact could change the plan, and get that first."
+  },
+  "stays-in-danger": {
+   "means": "This step leaves somebody in danger. It may not be clear yet who could get hurt.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "waits-too-long": {
+   "means": "This puts off something that gets worse by itself. You may be looking at today only.",
+   "next": "Ask what water, weight or weather will do to this in a year."
+  },
+  "part-as-c": {
+   "means": "The covering is what you see first. But this belongs to a part below it, at a joint or at the edge.",
+   "next": "Ask whether shingles or tiles could do this."
+  },
+  "part-as-f": {
+   "means": "Metal and joints turn up all over a roof. But the roof does not meet a wall, pipe or other slope here.",
+   "next": "Ask which two things meet at this place."
+  },
+  "part-as-d": {
+   "means": "The boards below are easy to blame. But this part lies outside, where the rain hits it.",
+   "next": "Ask whether you could see it from the lawn."
+  },
+  "part-as-g": {
+   "means": "Water runs nearly everywhere on a roof. But this part does not catch it at the edge and lead it away.",
+   "next": "Ask whether it hangs at the edge or runs down the wall."
+  }
+ },
+ "tasks": {
+  "who-does-this-job": {
+   "title": "Which part does this job?",
+   "about": "This checks that you can tell the four parts of a roof apart."
+  },
+  "follow-the-water": {
+   "title": "Follow the water",
+   "about": "This checks that you can trace a sign back to a likely cause."
+  },
+  "how-long-is-the-slope": {
+   "title": "How long is the slope?",
+   "about": "This checks that you can work out the longest side of a right triangle."
+  },
+  "path-of-a-drop": {
+   "title": "The path of a drop",
+   "materials": "Paper, a pencil, a blue and a red pencil, a ruler.",
+   "setup": "The roof: {roof}.\nThe sign: {sign}.",
+   "say": "Draw the house from the side, with slope, attic, ceiling and wall.\nAdd covering, second layer, boards, metal at joints, gutter.\nIn blue: the path of a drop when all is well, from roof to lawn.\nIn red: the path that leads to the sign.\nMark where red leaves blue.\nThen compare:\n{key}\nWrite what a roofer should look at first, and what you could see from the lawn.",
+   "watch": [
+    {
+     "see": "If red falls straight down:",
+     "means": "Water likes to follow wood.",
+     "next": "Let it run along a board first."
+    },
+    {
+     "see": "If your roof has only a covering:",
+     "means": "Three of the four parts are missing.",
+     "next": "Add metal, boards with second layer, and gutter."
+    },
+    {
+     "see": "If red begins in the middle of a whole slope:",
+     "means": "That is rare.",
+     "next": "Look for the nearest joint above the sign."
+    },
+    {
+     "see": "If you want to climb to check it:",
+     "means": "The drawing is your part.",
+     "next": "Show it to a grown-up, who calls a roofer."
+    }
+   ],
+   "safety": "Paper only: no tool, no blade, no chemical, no ladder. Look from the ground only. Ladders are for grown-ups, with no child on them or under them; the roof is for trained people. Never look toward the sun with binoculars. If a ceiling sags, bulges or drips: do not touch it, keep everybody out from under it, stay away from lights and switches near the water, and call a grown-up, who calls a professional. A fallen wire: stay at least 35 feet away from it and from all it touches, and call 911. If the wire is on the house and you are inside: stay inside, touch no metal, call 911.",
+   "values": {
+    "red leaves blue at the metal beside the chimney, runs down along a board and drips far below": "Red leaves blue at the metal beside the chimney, runs down along a board and drips far below.",
+    "red leaves blue in the valley, where the water of two slopes is too much for the worn metal": "Red leaves blue in the valley, where the water of two slopes is too much for the worn metal.",
+    "red leaves blue at the gutter: over its edge, down the wall, into the ground": "Red leaves blue at the gutter: over its edge, down the wall, into the ground.",
+    "snow melts over the warm part, freezes at the cold edge, and red creeps up under the covering behind the ice": "Snow melts over the warm part and freezes at the cold edge. Red creeps up under the covering, behind the ice."
+   }
+  }
+ },
+ "lines": {
+  "rof": "Which part of the roof team does this, or has failed to? Tap one. Then tap the check mark.",
+  "rof.c": "The outer skin sheds rain and takes the sun.",
+  "rof.f": "It closes the place where the roof meets something else.",
+  "rof.d": "They carry the covering and are the reserve.",
+  "rof.g": "They collect the water and lead it away.",
+  "rof.w1": "The outermost skin.",
+  "rof.w2": "Shingles are coated with grit.",
+  "rof.w3": "Each row sheds on to the next.",
+  "rof.w4": "The wind has torn off some of the skin.",
+  "rof.w5": "Sun has dried the asphalt out.",
+  "rof.w6": "Moss holds water on the skin.",
+  "rof.w7": "The material that everybody sees.",
+  "rof.w8": "Without grit it ages faster.",
+  "rof.w9": "A joint between roof and brick.",
+  "rof.w10": "The water of two slopes passes here.",
+  "rof.w11": "The ring at the pipe closes the hole.",
+  "rof.w12": "Roof and wall meet here.",
+  "rof.w13": "The window sticks through the roof.",
+  "rof.w14": "The joint needs new metal and no tar.",
+  "rof.w15": "The joint at the little roof window.",
+  "rof.w16": "A hole for a pipe needs a collar.",
+  "rof.w17": "The boards hold the covering.",
+  "rof.w18": "The boards sag.",
+  "rof.w19": "The second line against water.",
+  "rof.w20": "Damp has reached the wood.",
+  "rof.w21": "The boards join the frame.",
+  "rof.w22": "Wood drinks water from the air too.",
+  "rof.w23": "It keeps water out that backs up behind ice.",
+  "rof.w24": "The boards are only seen then.",
+  "rof.w25": "The channel is blocked.",
+  "rof.w26": "The lower end of the downspout.",
+  "rof.w27": "The tilt lets water run to the pipe.",
+  "rof.w28": "The water is no longer led away.",
+  "rof.w29": "Collecting is its job.",
+  "rof.w30": "Rain washes it down there.",
+  "rof.w31": "The seam leaks.",
+  "rof.w32": "It catches what runs off the edge.",
+  "fol.i1": "Where may the hole be? Tap one. Then tap the check mark.",
+  "fol.i1.why": "Water runs down along boards before it drips.",
+  "fol.i2": "Which places? Tap one. Then tap the check mark.",
+  "fol.i2.why": "Joints and holes are the weak places.",
+  "fol.i3": "What has not been looked at? Tap one. Then tap the check mark.",
+  "fol.i3.why": "The skin is one part of four.",
+  "fol.i4": "How are the two linked? Tap one. Then tap the check mark.",
+  "fol.i4.why": "The gutter's job is to lead water away from the house.",
+  "fol.i5": "Is the roof leaking? Tap one. Then tap the check mark.",
+  "fol.i5.why": "Damp air turns to water on cold wood; the duct has to go outdoors.",
+  "fol.i6": "What makes the snow melt higher up? Tap one. Then tap the check mark.",
+  "fol.i6.why": "So gaps in the attic floor are sealed first, then insulation is added.",
+  "fol.i7": "What is the trouble? Tap one. Then tap the check mark.",
+  "fol.i7.why": "Low roofs need a skin without gaps; makers name the lowest slope for shingles.",
+  "fol.i8": "About how much water comes down? (1,000 square feet and 1 inch make about 620 gallons.) Tap one. Then tap the check mark.",
+  "fol.i8.why": "1,200 square feet; 1.2 times 620 is 744.",
+  "fol.i9": "What is a fair plan? Tap one. Then tap the check mark.",
+  "fol.i9.why": "The list gives an average, not an end date.",
+  "fol.i10": "What can explain it? Tap one. Then tap the check mark.",
+  "fol.i10.why": "The same shingle ages faster on a hot south side.",
+  "fol.i11": "What does nobody get to see then? Tap one. Then tap the check mark.",
+  "fol.i11.why": "Soft boards stay hidden; weight and local rules count too.",
+  "fol.i12": "What is missing in A? Tap one. Then tap the check mark.",
+  "fol.i12.why": "Compare what is in the offers, then the prices.",
+  "fol.i13": "What does the family do? Tap one. Then tap the check mark.",
+  "fol.i13.why": "Pressure is a warning sign, says the FTC.",
+  "fol.i14": "What does it mean? Tap one. Then tap the check mark.",
+  "fol.i14.why": "If it goes on for years on an old roof, it is a sign of wear.",
+  "fol.i15": "What do you use? Tap one. Then tap the check mark.",
+  "fol.i15.why": "They show joints and loose pieces from the ground. Never point them toward the sun.",
+  "fol.i16": "How soon is the roofer called? Tap one. Then tap the check mark.",
+  "fol.i16.why": "The second layer below is only a reserve.",
+  "fol.i17": "How do you look at the roof now? Tap one. Then tap the check mark.",
+  "fol.i17.why": "A fallen wire can be live, and wet ground carries current.",
+  "fol.i18": "Why is that a sign? Tap one. Then tap the check mark.",
+  "fol.i18.why": "Roofers often say it should be gone after about two days.",
+  "fol.i19": "What is happening? Tap one. Then tap the check mark.",
+  "fol.i19.why": "Metal moves with heat; its fasteners are made for that.",
+  "fol.i20": "Why does not everybody take slate? Tap one. Then tap the check mark.",
+  "fol.i20.why": "The frame must carry it, and few people can lay it.",
+  "fol.i21": "What does the white one do better? Tap one. Then tap the check mark.",
+  "fol.i21.why": "The rooms below stay cooler.",
+  "fol.i22": "What should be thought of first? Tap one. Then tap the check mark.",
+  "fol.i22.why": "Taking panels off for a new roof costs extra.",
+  "fol.i23": "What may be wrong? Tap one. Then tap the check mark.",
+  "fol.i23.why": "The pipe has to carry all the water of its slope.",
+  "fol.i24": "What do you tell a grown-up? Tap one. Then tap the check mark.",
+  "fol.i24.why": "Some roof pipes carry exhaust gas; none is ever covered.",
+  "fol.i25": "What does the law say? Tap one. Then tap the check mark.",
+  "fol.i25.why": "US rules bar nearly all paid roofing work under 18. Only some training programs are an exception, from 16 on.",
+  "fol.i26": "What fits best? Tap one. Then tap the check mark.",
+  "fol.i26.why": "It is the season and the place where ice stands.",
+  "fol.i27": "What else is up there? Tap one. Then tap the check mark.",
+  "fol.i27.why": "Not all water from above comes through the roof.",
+  "fol.i28": "What does it do to the shingles? Tap one. Then tap the check mark.",
+  "fol.i28.why": "A tree worker cuts it back.",
+  "fol.i29": "Is it their business? Tap one. Then tap the check mark.",
+  "fol.i29.why": "The owner learns of it before the rain gets in.",
+  "fol.i30": "Which age goes into the plan? Tap one. Then tap the check mark.",
+  "fol.i30.why": "The old side comes due long before the other."
+ }
+}

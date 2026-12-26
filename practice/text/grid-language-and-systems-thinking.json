@@ -1,0 +1,154 @@
+{
+ "title": "Grids as a system",
+ "intro": "You are learning how a short list of rules can hold many pages together. You also learn to tell a reasoned exception from a slip.",
+ "errors": {
+  "misses-the-break": {
+   "means": "The page can look fine at first sight.",
+   "next": "Lay the rule beside it and compare number, place and look."
+  },
+  "not-a-multiple": {
+   "means": "Multiples are hard to spot at a glance.",
+   "next": "Divide. Is there a remainder, and how many times does it fit?"
+  },
+  "sum-does-not-close": {
+   "means": "One part may have slipped out of your sum.",
+   "next": "Add all the parts again."
+  },
+  "changes-one-place": {
+   "means": "It is easy to see one page and forget the rule behind it.",
+   "next": "Ask where else this number occurs."
+  },
+  "every-break-is-bold": {
+   "means": "You may have read that breaking rules is creative.",
+   "next": "Ask for the reason, and see if the rest keeps to the rule."
+  },
+  "rules-are-all": {
+   "means": "Order can feel safe, so every exception looks wrong.",
+   "next": "Ask what the reader gains."
+  }
+ },
+ "tasks": {
+  "work-out-the-system": {
+   "title": "Work out the system",
+   "about": "This checks that you can apply a set of rules and judge claims about grids."
+  },
+  "rule-reason-or-slip": {
+   "title": "Rule, reason or slip?",
+   "about": "This checks that you can tell a kept rule from a meant exception and a slip."
+  },
+  "one-grid-three-sizes": {
+   "title": "One grid, three sizes",
+   "materials": "paper in three sizes, ruler, pencil",
+   "setup": "Your family: {f}.",
+   "say": "Take paper in three sizes. Write three rules for all three: a unit in millimeters, a number of columns, and one fixed place for the name. Draw the empty grid on each sheet and fill in the contents as boxes. Lay them side by side. What shows that they belong together?\nBreak one rule on one sheet for a reason, and write the reason beside it. Then change the unit. What would you draw again?",
+   "watch": [
+    {
+     "see": "If the smallest sheet is too small for the columns:",
+     "means": "One number of columns does not fit every size.",
+     "next": "Let the small one use two columns, or give it a rule of its own."
+    },
+    {
+     "see": "If the three look related only by color:",
+     "means": "Color is a rule too.",
+     "next": "Add it to the list, and test the set in pencil."
+    },
+    {
+     "see": "If every sheet breaks a rule:",
+     "means": "Then the rule does not fit.",
+     "next": "Change the rule, not the sheets."
+    }
+   ]
+  },
+  "build-it-from-the-rules": {
+   "title": "Build it from the rules",
+   "materials": "squared paper, pencil",
+   "setup": "Your page: {p}.",
+   "say": "Draw it on squared paper with boxes. Write rules for it: page size in squares, margins, columns, what spans how much, and gaps. Put the drawing away. Build the page again from the rules alone, or let somebody do it who has not seen it. Do only what is written.\nHold both against the light. Each difference shows a missing or loose rule. Mend that rule. Can two rules become one?",
+   "watch": [
+    {
+     "see": "If a rule says “a bit” or “nicely”:",
+     "means": "Nobody can build from it.",
+     "next": "Write a number, or name the line it meets."
+    },
+    {
+     "see": "If the rebuilt page differs and is better:",
+     "means": "That happens.",
+     "next": "Keep it and change the rules."
+    },
+    {
+     "see": "If you wrote ten rules for five boxes:",
+     "means": "You listed places instead of rules.",
+     "next": "Look for what the boxes have in common."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "rule.i1": "Which gap breaks the rule? Tap one. Then tap the check mark.",
+  "rule.i1.why": "28 ÷ 8 leaves a remainder of 4. The others divide evenly.",
+  "rule.i2": "Which one was not made by the rule? Tap one. Then tap the check mark.",
+  "rule.i2.why": "50 ÷ 8 leaves a remainder of 2. The others divide evenly.",
+  "rule.i3": "Which gap breaks the rule? Tap one. Then tap the check mark.",
+  "rule.i3.why": "42 ÷ 5 leaves a remainder of 2. The others divide evenly.",
+  "rule.i4": "Which one was not made by the rule? Tap one. Then tap the check mark.",
+  "rule.i4.why": "32 ÷ 6 leaves a remainder of 2. The others divide evenly.",
+  "rule.i5": "Which gap breaks the rule? Tap one. Then tap the check mark.",
+  "rule.i5.why": "22 ÷ 4 leaves a remainder of 2. The others divide evenly.",
+  "rule.i6": "Which one was not made by the rule? Tap one. Then tap the check mark.",
+  "rule.i6.why": "54 ÷ 7 leaves a remainder of 5. The others divide evenly.",
+  "rule.i7": "Which gap breaks the rule? Tap one. Then tap the check mark.",
+  "rule.i7.why": "36 ÷ 8 leaves a remainder of 4. The others divide evenly.",
+  "rule.i8": "Which one was not made by the rule? Tap one. Then tap the check mark.",
+  "rule.i8.why": "30 ÷ 12 leaves a remainder of 6. The others divide evenly.",
+  "rule.i9": "How many columns does the caption get? Tap one. Then tap the check mark.",
+  "rule.i9.why": "5 + 4 = 9, and 12 − 9 = 3.",
+  "rule.i10": "How many columns does the legend get? Tap one. Then tap the check mark.",
+  "rule.i10.why": "7 + 3 = 10, and 12 − 10 = 2.",
+  "rule.i11": "How many columns do the notes get? Tap one. Then tap the check mark.",
+  "rule.i11.why": "6 + 2 = 8, and 12 − 8 = 4.",
+  "rule.i12": "How many columns does the text get? Tap one. Then tap the check mark.",
+  "rule.i12.why": "3 + 1 = 4, and 8 − 4 = 4.",
+  "rule.i13": "How many columns do the facts get? Tap one. Then tap the check mark.",
+  "rule.i13.why": "4 + 3 = 7, and 10 − 7 = 3.",
+  "rule.i14": "How many columns does the photo get? Tap one. Then tap the check mark.",
+  "rule.i14.why": "2 + 1 = 3, and 6 − 3 = 3.",
+  "rule.i15": "Which number of blocks does not work? Tap one. Then tap the check mark.",
+  "rule.i15.why": "12 ÷ 5 is not a whole number of columns. 4 and 6 go into 12 evenly.",
+  "rule.i16": "Which number of blocks does not work? Tap one. Then tap the check mark.",
+  "rule.i16.why": "18 ÷ 8 is not a whole number of columns. 6 and 9 go into 18 evenly.",
+  "rule.i17": "Which number of blocks does not work? Tap one. Then tap the check mark.",
+  "rule.i17.why": "8 ÷ 3 is not a whole number of columns. 2 and 4 go into 8 evenly.",
+  "rule.i18": "Which number of blocks does not work? Tap one. Then tap the check mark.",
+  "rule.i18.why": "6 ÷ 4 is not a whole number of columns. 2 and 3 go into 6 evenly.",
+  "rule.i19": "Which number of blocks does not work? Tap one. Then tap the check mark.",
+  "rule.i19.why": "10 ÷ 4 is not a whole number of columns. 2 and 5 go into 10 evenly.",
+  "rule.i20": "How large is that gap now? Tap one. Then tap the check mark.",
+  "rule.i20.why": "The gap was 3 units: 24 ÷ 8 = 3. Now 3 × 10 = 30.",
+  "rule.i21": "How large is that gap now? Tap one. Then tap the check mark.",
+  "rule.i21.why": "The gap was 5 units: 30 ÷ 6 = 5. Now 5 × 9 = 45.",
+  "rule.i22": "How large is that gap now? Tap one. Then tap the check mark.",
+  "rule.i22.why": "The gap was 9 units: 36 ÷ 4 = 9. Now 9 × 5 = 45.",
+  "rule.i23": "How large is that gap now? Tap one. Then tap the check mark.",
+  "rule.i23.why": "The gap was 5 units: 50 ÷ 10 = 5. Now 5 × 8 = 40.",
+  "rule.i24": "How large is that gap now? Tap one. Then tap the check mark.",
+  "rule.i24.why": "The gap was 5 units: 40 ÷ 8 = 5. Now 5 × 12 = 60.",
+  "rule.i25": "How large is that gap now? Tap one. Then tap the check mark.",
+  "rule.i25.why": "The gap was 9 units: 45 ÷ 5 = 9. Now 9 × 6 = 54.",
+  "rule.i26": "What will happen when the rule changes later? Tap one. Then tap the check mark.",
+  "rule.i26.why": "What was set by hand no longer listens to the rule. Change the rule, or write the exception down.",
+  "rule.i27": "What did the grid not do? Tap one. Then tap the check mark.",
+  "rule.i27.why": "A grid tells where things can stand. What matters to readers is up to the makers.",
+  "rule.i28": "Why does page 10 surprise? Tap one. Then tap the check mark.",
+  "rule.i28.why": "An exception needs a rule around it. If each page did as it liked, nobody would notice.",
+  "rule.i29": "What is a sensible rule for the phone? Tap one. Then tap the check mark.",
+  "rule.i29.why": "Twelve columns of 25 px hold no words. The order of the parts stays, their places change.",
+  "rule.i30": "What does this show about the rules? Tap one. Then tap the check mark.",
+  "rule.i30.why": "A system lets people work alike without asking each time. Whether readers like the pages is another test.",
+  "rule.i31": "What would you try? Tap one. Then tap the check mark.",
+  "rule.i31.why": "A rule that nobody uses does not order anything. Look for one rule that replaces several.",
+  "sort": "All other pages follow the rules. What is this? Tap one. Then tap the check mark.",
+  "sort.r": "It does what the rule says, though it may look unusual.",
+  "sort.b": "It leaves the rule clearly, and it helps the reader to see why.",
+  "sort.s": "It leaves the rule a little or by chance, and nobody gains."
+ }
+}

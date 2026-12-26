@@ -1,0 +1,1154 @@
+{
+ "topic": "saving-versus-investing-fundamental-distinction",
+ "learner": "self",
+ "understand": {
+  "save": "saving: keeping money so that it is there; in an insured account it does not fall in number",
+  "invest": "investing: buying something that may gain or lose, such as a share of a company; it is not insured against loss",
+  "time": "the sooner and the more surely the money is needed, the less a loss can be borne",
+  "prices": "saved money can lose buying power when prices rise more than the interest",
+  "no-promise": "nobody can promise a gain; what happened in the past is no promise",
+  "first": "which one, and how much, is a decision of grown-ups with their own numbers; this page gives no advice"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells saving, investing and neither apart"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "works out a fall, a fall and a rise, and interest against prices"
+  },
+  "fit": {
+   "claim": "explain",
+   "does": "says what a time, a risk or a promise means for money"
+  },
+  "job": {
+   "claim": "transfer",
+   "does": "gives sums of money a job, a date and a risk they can bear"
+  }
+ },
+ "errors": {
+  "savinginvestin-as-s": {
+   "looks": "puts something else under \"saving\"",
+   "suggests": "may have thought only of putting money away",
+   "next": "could the number itself fall?"
+  },
+  "savinginvestin-as-i": {
+   "looks": "puts something else under \"investing\"",
+   "suggests": "may think that every good use of money is an investment",
+   "next": "can it be worth less next year?"
+  },
+  "savinginvestin-as-n": {
+   "looks": "puts something else under \"neither\"",
+   "suggests": "may have missed that something is left that can be turned back into money",
+   "next": "is there something left to turn back into money?"
+  },
+  "goes-up-not-down": {
+   "looks": "adds the fall",
+   "suggests": "may have lost the direction",
+   "next": "a fall makes less"
+  },
+  "percent-as-dollars": {
+   "looks": "takes the percent off or on as dollars",
+   "suggests": "both are numbers",
+   "next": "work out the percent of the amount first"
+  },
+  "adds-both": {
+   "looks": "adds interest and rise in prices",
+   "suggests": "may have lost the direction",
+   "next": "one helps, one eats it"
+  },
+  "stops-after-one": {
+   "looks": "gives the value after the first year",
+   "suggests": "may have stopped early",
+   "next": "one more year to go"
+  },
+  "two-falls": {
+   "looks": "takes the second percent off as well",
+   "suggests": "may have lost the direction",
+   "next": "the second year went up"
+  },
+  "gives-the-loss": {
+   "looks": "gives what was lost",
+   "suggests": "may have stopped one step early",
+   "next": "what is still there?"
+  },
+  "ignores-interest": {
+   "looks": "looks at the prices only",
+   "suggests": "they are felt each day",
+   "next": "the savings grew as well"
+  },
+  "adds-the-percents": {
+   "looks": "adds the two percents and calls it even",
+   "suggests": "up and down look alike",
+   "next": "the second percent is worked out from another number"
+  },
+  "forgets-the-fall": {
+   "looks": "counts the gain only",
+   "suggests": "the last year is remembered best",
+   "next": "what happened in the first year?"
+  },
+  "ignores-prices": {
+   "looks": "looks at the interest only",
+   "suggests": "the account shows it, the prices do not",
+   "next": "what does the same thing cost now?"
+  },
+  "gain-is-promised": {
+   "looks": "reads a promise of gain",
+   "suggests": "the past looked good",
+   "next": "who pays if it falls?"
+  },
+  "time-is-no-matter": {
+   "looks": "leaves the date out",
+   "suggests": "the amount is what one thinks of",
+   "next": "when is the money needed?"
+  },
+  "saving-never-loses": {
+   "looks": "thinks that saved money keeps its full worth",
+   "suggests": "the number stays",
+   "next": "what does it buy after ten years?"
+  },
+  "one-is-better": {
+   "looks": "takes one of the two as always better",
+   "suggests": "a clear rule is pleasant",
+   "next": "what is this money for?"
+  },
+  "blames-the-person": {
+   "looks": "takes the choice for a sign of character",
+   "suggests": "careful and bold sound like praise or blame",
+   "next": "what does this life allow?"
+  },
+  "does-not-fit-the-scene": {
+   "looks": "picks something that sounds possible",
+   "suggests": "may have gone by what sounds right",
+   "next": "read the scene again: what follows from it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "saving-investing-or-neither",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "savinginvestin",
+    "groups": {
+     "s": "saving",
+     "i": "investing",
+     "n": "neither"
+    },
+    "items": [
+     {
+      "t": "Putting 20 dollars a month into an insured savings account",
+      "g": "s",
+      "e": {
+       "i": "savinginvestin-as-i",
+       "n": "savinginvestin-as-n"
+      }
+     },
+     {
+      "t": "Coins in a jar for the fair in May",
+      "g": "s",
+      "e": {
+       "i": "savinginvestin-as-i",
+       "n": "savinginvestin-as-n"
+      }
+     },
+     {
+      "t": "A year-long certificate at the bank, insured, with a set rate",
+      "g": "s",
+      "e": {
+       "i": "savinginvestin-as-i",
+       "n": "savinginvestin-as-n"
+      }
+     },
+     {
+      "t": "Keeping two months of rent in an account",
+      "g": "s",
+      "e": {
+       "i": "savinginvestin-as-i",
+       "n": "savinginvestin-as-n"
+      }
+     },
+     {
+      "t": "Leaving birthday money in the bank until summer",
+      "g": "s",
+      "e": {
+       "i": "savinginvestin-as-i",
+       "n": "savinginvestin-as-n"
+      }
+     },
+     {
+      "t": "An envelope with 60 dollars for the vet",
+      "g": "s",
+      "e": {
+       "i": "savinginvestin-as-i",
+       "n": "savinginvestin-as-n"
+      }
+     },
+     {
+      "t": "Moving 15 dollars to savings on each payday",
+      "g": "s",
+      "e": {
+       "i": "savinginvestin-as-i",
+       "n": "savinginvestin-as-n"
+      }
+     },
+     {
+      "t": "A holiday account at the credit union, insured",
+      "g": "s",
+      "e": {
+       "i": "savinginvestin-as-i",
+       "n": "savinginvestin-as-n"
+      }
+     },
+     {
+      "t": "Not spending a prize, and keeping it at the bank",
+      "g": "s",
+      "e": {
+       "i": "savinginvestin-as-i",
+       "n": "savinginvestin-as-n"
+      }
+     },
+     {
+      "t": "Setting money aside for a school trip in eight weeks",
+      "g": "s",
+      "e": {
+       "i": "savinginvestin-as-i",
+       "n": "savinginvestin-as-n"
+      }
+     },
+     {
+      "t": "Buying a small part of a company",
+      "g": "i",
+      "e": {
+       "s": "savinginvestin-as-s",
+       "n": "savinginvestin-as-n"
+      }
+     },
+     {
+      "t": "Buying a fund that holds shares of 500 companies",
+      "g": "i",
+      "e": {
+       "s": "savinginvestin-as-s",
+       "n": "savinginvestin-as-n"
+      }
+     },
+     {
+      "t": "Buying a house to rent it out",
+      "g": "i",
+      "e": {
+       "s": "savinginvestin-as-s",
+       "n": "savinginvestin-as-n"
+      }
+     },
+     {
+      "t": "Putting 500 dollars into a friend's food truck for a share of the profit",
+      "g": "i",
+      "e": {
+       "s": "savinginvestin-as-s",
+       "n": "savinginvestin-as-n"
+      }
+     },
+     {
+      "t": "Buying land in the hope that it will be worth more",
+      "g": "i",
+      "e": {
+       "s": "savinginvestin-as-s",
+       "n": "savinginvestin-as-n"
+      }
+     },
+     {
+      "t": "Lending money to a company by buying its bond",
+      "g": "i",
+      "e": {
+       "s": "savinginvestin-as-s",
+       "n": "savinginvestin-as-n"
+      }
+     },
+     {
+      "t": "Buying gold bars to sell them later",
+      "g": "i",
+      "e": {
+       "s": "savinginvestin-as-s",
+       "n": "savinginvestin-as-n"
+      }
+     },
+     {
+      "t": "Buying an old painting because its price may rise",
+      "g": "i",
+      "e": {
+       "s": "savinginvestin-as-s",
+       "n": "savinginvestin-as-n"
+      }
+     },
+     {
+      "t": "Putting money into a fund of apartments",
+      "g": "i",
+      "e": {
+       "s": "savinginvestin-as-s",
+       "n": "savinginvestin-as-n"
+      }
+     },
+     {
+      "t": "Paying into a fund for old age that holds shares",
+      "g": "i",
+      "e": {
+       "s": "savinginvestin-as-s",
+       "n": "savinginvestin-as-n"
+      }
+     },
+     {
+      "t": "Buying a movie ticket",
+      "g": "n",
+      "e": {
+       "s": "savinginvestin-as-s",
+       "i": "savinginvestin-as-i"
+      }
+     },
+     {
+      "t": "Paying the electric bill",
+      "g": "n",
+      "e": {
+       "s": "savinginvestin-as-s",
+       "i": "savinginvestin-as-i"
+      }
+     },
+     {
+      "t": "Buying lunch",
+      "g": "n",
+      "e": {
+       "s": "savinginvestin-as-s",
+       "i": "savinginvestin-as-i"
+      }
+     },
+     {
+      "t": "Buying a lottery ticket",
+      "g": "n",
+      "e": {
+       "s": "savinginvestin-as-s",
+       "i": "savinginvestin-as-i"
+      }
+     },
+     {
+      "t": "Paying back a loan",
+      "g": "n",
+      "e": {
+       "s": "savinginvestin-as-s",
+       "i": "savinginvestin-as-i"
+      }
+     },
+     {
+      "t": "Giving to a shelter",
+      "g": "n",
+      "e": {
+       "s": "savinginvestin-as-s",
+       "i": "savinginvestin-as-i"
+      }
+     },
+     {
+      "t": "Buying a game and playing it",
+      "g": "n",
+      "e": {
+       "s": "savinginvestin-as-s",
+       "i": "savinginvestin-as-i"
+      }
+     },
+     {
+      "t": "Paying a fine for a late book",
+      "g": "n",
+      "e": {
+       "s": "savinginvestin-as-s",
+       "i": "savinginvestin-as-i"
+      }
+     },
+     {
+      "t": "Renting skis for a day",
+      "g": "n",
+      "e": {
+       "s": "savinginvestin-as-s",
+       "i": "savinginvestin-as-i"
+      }
+     },
+     {
+      "t": "Buying a bus pass",
+      "g": "n",
+      "e": {
+       "s": "savinginvestin-as-s",
+       "i": "savinginvestin-as-i"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-there-on-the-day",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatisthereont",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Ben put $1,750 into shares. On the day the money is needed they are down 30%.",
+      "a": "$1,225",
+      "no": {
+       "$2,275": "goes-up-not-down",
+       "$1,720": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Savings $1,000, interest 4% in a year. What Wen wants to buy cost $1,000 and is 2% more expensive now.",
+      "a": "$20",
+      "no": {
+       "$60": "adds-both",
+       "$2": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Shares for $2,400 fall by 50% in the first year and rise by 50% in the second.",
+      "a": "$1,800",
+      "no": {
+       "$1,200": "stops-after-one",
+       "$600": "two-falls"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Shares for $2,800 have lost 30% of their value.",
+      "a": "$1,960",
+      "no": {
+       "$840": "gives-the-loss",
+       "$3,640": "goes-up-not-down"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Nia has $800 for a boat at $800. A year later: interest 6%, price of the boat up 2%.",
+      "a": "$32",
+      "no": {
+       "$16": "ignores-interest",
+       "$4": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Ben puts in $1,200. Year one: down 20%. Year two: up 10%.",
+      "a": "$1,056",
+      "no": {
+       "$1,080": "adds-the-percents",
+       "$1,320": "forgets-the-fall"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The fund of Emre stood at $1,450 and fell by 10%.",
+      "a": "$1,305",
+      "no": {
+       "$145": "gives-the-loss",
+       "$1,595": "goes-up-not-down"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "One year: the $1,600 in savings bring 3%, the same basket for $1,600 costs 1% more.",
+      "a": "$32",
+      "no": {
+       "$48": "ignores-prices",
+       "$64": "adds-both"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "First 20% down, then 50% up, on $1,200.",
+      "a": "$1,440",
+      "no": {
+       "$1,800": "forgets-the-fall",
+       "$480": "two-falls"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Ivo put $2,900 into shares. On the day the money is needed they are down 25%.",
+      "a": "$2,175",
+      "no": {
+       "$725": "gives-the-loss",
+       "$2,875": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Savings $400, interest 6% in a year. What Ivo wants to buy cost $400 and is 1% more expensive now.",
+      "a": "$20",
+      "no": {
+       "$4": "ignores-interest",
+       "$5": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Shares for $1,500 fall by 20% in the first year and rise by 20% in the second.",
+      "a": "$1,440",
+      "no": {
+       "$1,500": "adds-the-percents",
+       "$1,800": "forgets-the-fall"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Shares for $2,350 have lost 50% of their value.",
+      "a": "$1,175",
+      "no": {
+       "$3,525": "goes-up-not-down",
+       "$2,300": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Farah has $2,500 for a boat at $2,500. A year later: interest 3%, price of the boat up 1%.",
+      "a": "$50",
+      "no": {
+       "$75": "ignores-prices",
+       "$100": "adds-both"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Priya puts in $600. Year one: down 40%. Year two: up 50%.",
+      "a": "$540",
+      "no": {
+       "$360": "stops-after-one",
+       "$900": "forgets-the-fall"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The fund of Wen stood at $2,850 and fell by 20%.",
+      "a": "$2,280",
+      "no": {
+       "$3,420": "goes-up-not-down",
+       "$2,830": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "One year: the $2,000 in savings bring 6%, the same basket for $2,000 costs 3% more.",
+      "a": "$60",
+      "no": {
+       "$120": "ignores-prices",
+       "$3": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "First 50% down, then 50% up, on $1,500.",
+      "a": "$1,125",
+      "no": {
+       "$750": "stops-after-one",
+       "$375": "two-falls"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Mateo put $1,950 into shares. On the day the money is needed they are down 50%.",
+      "a": "$975",
+      "no": {
+       "$2,925": "goes-up-not-down",
+       "$1,900": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Savings $2,200, interest 3% in a year. What Tia wants to buy cost $2,200 and is 1% more expensive now.",
+      "a": "$44",
+      "no": {
+       "$66": "ignores-prices",
+       "$88": "adds-both"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Shares for $300 fall by 20% in the first year and rise by 20% in the second.",
+      "a": "$288",
+      "no": {
+       "$300": "adds-the-percents",
+       "$192": "two-falls"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Shares for $2,400 have lost 30% of their value.",
+      "a": "$1,680",
+      "no": {
+       "$3,120": "goes-up-not-down",
+       "$2,370": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Uma has $1,600 for a boat at $1,600. A year later: interest 5%, price of the boat up 4%.",
+      "a": "$16",
+      "no": {
+       "$80": "ignores-prices",
+       "$1": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Leo puts in $1,600. Year one: down 20%. Year two: up 50%.",
+      "a": "$1,920",
+      "no": {
+       "$1,280": "stops-after-one",
+       "$640": "two-falls"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The fund of Leo stood at $2,250 and fell by 10%.",
+      "a": "$2,025",
+      "no": {
+       "$225": "gives-the-loss",
+       "$2,240": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "One year: the $400 in savings bring 6%, the same basket for $400 costs 2% more.",
+      "a": "$16",
+      "no": {
+       "$8": "ignores-interest",
+       "$4": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "First 20% down, then 50% up, on $2,800.",
+      "a": "$3,360",
+      "no": {
+       "$3,640": "adds-the-percents",
+       "$4,200": "forgets-the-fall"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Mateo put $2,750 into shares. On the day the money is needed they are down 10%.",
+      "a": "$2,475",
+      "no": {
+       "$3,025": "goes-up-not-down",
+       "$2,740": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Savings $200, interest 5% in a year. What Chloe wants to buy cost $200 and is 4% more expensive now.",
+      "a": "$2",
+      "no": {
+       "$8": "ignores-interest",
+       "$1": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Shares for $1,300 fall by 20% in the first year and rise by 10% in the second.",
+      "a": "$1,144",
+      "no": {
+       "$1,040": "stops-after-one",
+       "$936": "two-falls"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Shares for $900 have lost 20% of their value.",
+      "a": "$720",
+      "no": {
+       "$180": "gives-the-loss",
+       "$880": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Ana has $2,000 for a boat at $2,000. A year later: interest 6%, price of the boat up 1%.",
+      "a": "$100",
+      "no": {
+       "$20": "ignores-interest",
+       "$5": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Chloe puts in $2,900. Year one: down 40%. Year two: up 50%.",
+      "a": "$2,610",
+      "no": {
+       "$3,190": "adds-the-percents",
+       "$4,350": "forgets-the-fall"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "The fund of Ivo stood at $350 and fell by 50%.",
+      "a": "$175",
+      "no": {
+       "$525": "goes-up-not-down",
+       "$300": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "One year: the $200 in savings bring 4%, the same basket for $200 costs 1% more.",
+      "a": "$6",
+      "no": {
+       "$8": "ignores-prices",
+       "$10": "adds-both"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "First 50% down, then 20% up, on $1,700.",
+      "a": "$1,020",
+      "no": {
+       "$850": "stops-after-one",
+       "$2,040": "forgets-the-fall"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-money-have-to-do",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatdoesthemon",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Ida needs 900 dollars for a course in four months. A friend says: put it into shares.",
+      "a": "It may be down on that day.",
+      "no": {
+       "It may grow too fast in this time.": "gain-is-promised",
+       "Shares cannot be sold.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“This fund went up for six years, so it will go up next year.”",
+      "a": "The past is no promise.",
+      "no": {
+       "Six years are too few; ten would prove it.": "gain-is-promised",
+       "Funds go down every seventh year.": "gain-is-promised"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Money lies in a jar for 20 years. A loaf cost 2 dollars then and costs 4 now.",
+      "a": "They buy half as many loaves.",
+      "no": {
+       "They buy as many loaves as before.": "saving-never-loses",
+       "They became 200.": "gain-is-promised"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "An insured bank fails with 3,000 dollars of Gus in savings.",
+      "a": "It is covered.",
+      "no": {
+       "It is lost.": "does-not-fit-the-scene",
+       "Half of it is lost.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A company whose shares Ana holds goes broke.",
+      "a": "nobody has to",
+      "no": {
+       "the deposit insurance": "saving-never-loses",
+       "the store that sold them": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“People who save are cowards.”",
+      "a": "what the money is for",
+      "no": {
+       "nothing, it takes courage": "blames-the-person",
+       "how much they earn in a day": "blames-the-person"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“Whoever invests is a gambler.”",
+      "a": "It can lose, but a share is part of a firm.",
+      "no": {
+       "Right, both are the same thing.": "blames-the-person",
+       "No, investing never loses.": "gain-is-promised"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Rita, 25, keeps money for old age. Tom, 63, needs his money next year.",
+      "a": "the time until the money is needed",
+      "no": {
+       "which of the two is the braver person": "blames-the-person",
+       "which of them earns more": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Savings bring 1% a year, prices rise by 4%.",
+      "a": "The number grows, they buy less.",
+      "no": {
+       "They buy more each year.": "saving-never-loses",
+       "The number falls each year.": "ignores-prices"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Two offers: 3% a year, insured; “9% a year, no risk at all.”",
+      "a": "the second",
+      "no": {
+       "the first": "gain-is-promised",
+       "neither, 9 is more than 3": "gain-is-promised"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Lu has 400 dollars saved and no other money. The heater is old.",
+      "a": "He may need it on any day.",
+      "no": {
+       "Heaters are a bad investment.": "does-not-fit-the-scene",
+       "400 is too little to be allowed to invest.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "100 falls by 50% and then rises by 50%. “Back where I began.”",
+      "a": "75",
+      "no": {
+       "100": "adds-the-percents",
+       "125": "adds-the-percents"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Eve puts all her money into one company, Kai into two hundred. One firm fails.",
+      "a": "Eve",
+      "no": {
+       "Kai": "does-not-fit-the-scene",
+       "both the same": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A page says: “Do not save, invest!”",
+      "a": "when the money is needed",
+      "no": {
+       "how to spell invest": "one-is-better",
+       "nothing, that is the rule": "one-is-better"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Shares are down 30%. Nina does not need the money for 25 years.",
+      "a": "nothing until she sells, but it may not come back",
+      "no": {
+       "30%, for good": "time-is-no-matter",
+       "nothing, it always comes back": "gain-is-promised"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Shares are down 30%. Omar needs the money on Friday.",
+      "a": "He gets 30% less.",
+      "no": {
+       "Nothing, he can wait.": "time-is-no-matter",
+       "The bank fills up the rest.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“My uncle got rich with one share, so it works.”",
+      "a": "those who lost with one share",
+      "no": {
+       "those who saved in a jar": "does-not-fit-the-scene",
+       "nobody, one case is a proof": "gain-is-promised"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A set-rate account for a year: 200 dollars at 3%.",
+      "a": "206",
+      "no": {
+       "203": "percent-as-dollars",
+       "260": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A family has nothing left over at the end of the month. A page asks: “Save or invest?”",
+      "a": "Neither is possible now.",
+      "no": {
+       "Invest, the poor need it more.": "gain-is-promised",
+       "Save more strictly.": "blames-the-person"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "An app shows shares in green and red every minute.",
+      "a": "to buy and sell often",
+      "no": {
+       "to wait ten years": "does-not-fit-the-scene",
+       "to put money in a jar": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Mo keeps his money for next year in savings, and some for later in a fund.",
+      "a": "both, for two jobs",
+      "no": {
+       "a mistake, one must choose": "one-is-better",
+       "saving twice": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A fund takes a fee of 2% each year. It grew by 5%.",
+      "a": "about 3%",
+      "no": {
+       "about 7%": "adds-both",
+       "5%": "ignores-prices"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“Certificate: money tied for 12 months, a penalty for taking it early.”",
+      "a": "Will I need it before then?",
+      "no": {
+       "Will the company go broke this year?": "does-not-fit-the-scene",
+       "Is a year a long time?": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Pia, 14, wants to put her 50 dollars into shares.",
+      "a": "An account for it needs an adult.",
+      "no": {
+       "She may lie about her age.": "does-not-fit-the-scene",
+       "Shares cost at least 1,000.": "does-not-fit-the-scene"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "jobs-for-money",
+   "can": "job",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper, pencil, a coin",
+   "setup": "an invented person with three sums: {p}",
+   "ask": "write on each sum: when is it needed, how sure is that date, how bad would a loss of one third be | sort the sums from “must be there” to “can wait” | play five years with a coin for the sum that can wait longest: heads up 20%, tails down 20%; write the value after each toss | play it again and compare | now this happens in year two: {e} | which sum pays for it, and what would a fall have meant? | write one sentence about each sum that begins with “This money has to ...”",
+   "watch": [
+    {
+     "see": "all three sums got the same job",
+     "means": "look at the dates again",
+     "next": "which one is needed first?"
+    },
+    {
+     "see": "heads and tails came equally often, and you have less than at the start",
+     "means": "20% of a smaller number is smaller",
+     "next": "work out one up and one down on 100"
+    },
+    {
+     "see": "your two games end far apart",
+     "means": "that is what risk means",
+     "next": "no coin remembers the last toss"
+    },
+    {
+     "see": "you wrote which one a real person should buy",
+     "means": "that is advice nobody can give here",
+     "next": "write only what the money has to do"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home | nobody buys or sells anything for this, and nobody gets advice from it",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "300 for a trip in June; 1,200 for rent, always kept; 1,000 for something in fifteen years",
+      "e": "the trip is moved forward"
+     },
+     {
+      "p": "80 for a gift next week; 900 for a used car in a year; 500 for old age",
+      "e": "the old car breaks down"
+     },
+     {
+      "p": "2,000 for school fees in fall; 400 for repairs; 700 for a far dream",
+      "e": "the roof leaks, and the repair costs 600"
+     },
+     {
+      "p": "150 for a dentist; 600 for a sewing machine in ten months; 1,500 for a child who is now one year old",
+      "e": "the machine is on sale, today only"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "how much up and down a person can stand": "risk-tolerance-personal-assessment",
+  "accounts and deposit insurance": "banking-fundamentals",
+  "average gains of the past": "left out: numbers on the old page were wrong or without a source",
+  "what to buy": "no advice"
+ },
+ "sources": [
+  "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance",
+  "https://files.consumerfinance.gov/f/documents/cfpb_building_block_activities_comparing-saving-investing_guide.pdf"
+ ],
+ "lines": {
+  "savinginvestin": "what is an invented person doing with money here?",
+  "savinginvestin.s": "the money is kept so that it is there, and its number does not fall",
+  "savinginvestin.i": "something is bought that may be worth more or less later",
+  "savinginvestin.n": "the money is used up, given away or owed",
+  "whatisthereont.i1": "How much is there?",
+  "whatisthereont.i1.why": "30% of 1,750 is 525; 1,750 less 525 is 1,225",
+  "whatisthereont.i2": "How many dollars are left after buying it?",
+  "whatisthereont.i2.why": "4% of 1,000 is 40; 2% of 1,000 is 20; 40 less 20 is 20",
+  "whatisthereont.i3": "What are they worth then?",
+  "whatisthereont.i3.why": "50% less than 2,400 leaves 1,200; 50% of 1,200 is 600; 1,200 plus 600 is 1,800",
+  "whatisthereont.i4": "What are they worth now?",
+  "whatisthereont.i4.why": "30% of 2,800 is 840; 2,800 less 840 is 1,960",
+  "whatisthereont.i5": "What stays over?",
+  "whatisthereont.i5.why": "6% of 800 is 48; 2% of 800 is 16; 48 less 16 is 32",
+  "whatisthereont.i6": "How much is there after two years?",
+  "whatisthereont.i6.why": "20% less than 1,200 leaves 960; 10% of 960 is 96; 960 plus 96 is 1,056",
+  "whatisthereont.i7": "What would selling bring today?",
+  "whatisthereont.i7.why": "10% of 1,450 is 145; 1,450 less 145 is 1,305",
+  "whatisthereont.i8": "How much more can be bought, in dollars?",
+  "whatisthereont.i8.why": "3% of 1,600 is 48; 1% of 1,600 is 16; 48 less 16 is 32",
+  "whatisthereont.i9": "Where does the value stand?",
+  "whatisthereont.i9.why": "20% less than 1,200 leaves 960; 50% of 960 is 480; 960 plus 480 is 1,440",
+  "whatisthereont.i10": "How much is there?",
+  "whatisthereont.i10.why": "25% of 2,900 is 725; 2,900 less 725 is 2,175",
+  "whatisthereont.i11": "How many dollars are left after buying it?",
+  "whatisthereont.i11.why": "6% of 400 is 24; 1% of 400 is 4; 24 less 4 is 20",
+  "whatisthereont.i12": "What are they worth then?",
+  "whatisthereont.i12.why": "20% less than 1,500 leaves 1,200; 20% of 1,200 is 240; 1,200 plus 240 is 1,440",
+  "whatisthereont.i13": "What are they worth now?",
+  "whatisthereont.i13.why": "50% of 2,350 is 1,175; 2,350 less 1,175 is 1,175",
+  "whatisthereont.i14": "What stays over?",
+  "whatisthereont.i14.why": "3% of 2,500 is 75; 1% of 2,500 is 25; 75 less 25 is 50",
+  "whatisthereont.i15": "How much is there after two years?",
+  "whatisthereont.i15.why": "40% less than 600 leaves 360; 50% of 360 is 180; 360 plus 180 is 540",
+  "whatisthereont.i16": "What would selling bring today?",
+  "whatisthereont.i16.why": "20% of 2,850 is 570; 2,850 less 570 is 2,280",
+  "whatisthereont.i17": "How much more can be bought, in dollars?",
+  "whatisthereont.i17.why": "6% of 2,000 is 120; 3% of 2,000 is 60; 120 less 60 is 60",
+  "whatisthereont.i18": "Where does the value stand?",
+  "whatisthereont.i18.why": "50% less than 1,500 leaves 750; 50% of 750 is 375; 750 plus 375 is 1,125",
+  "whatisthereont.i19": "How much is there?",
+  "whatisthereont.i19.why": "50% of 1,950 is 975; 1,950 less 975 is 975",
+  "whatisthereont.i20": "How many dollars are left after buying it?",
+  "whatisthereont.i20.why": "3% of 2,200 is 66; 1% of 2,200 is 22; 66 less 22 is 44",
+  "whatisthereont.i21": "What are they worth then?",
+  "whatisthereont.i21.why": "20% less than 300 leaves 240; 20% of 240 is 48; 240 plus 48 is 288",
+  "whatisthereont.i22": "What are they worth now?",
+  "whatisthereont.i22.why": "30% of 2,400 is 720; 2,400 less 720 is 1,680",
+  "whatisthereont.i23": "What stays over?",
+  "whatisthereont.i23.why": "5% of 1,600 is 80; 4% of 1,600 is 64; 80 less 64 is 16",
+  "whatisthereont.i24": "How much is there after two years?",
+  "whatisthereont.i24.why": "20% less than 1,600 leaves 1,280; 50% of 1,280 is 640; 1,280 plus 640 is 1,920",
+  "whatisthereont.i25": "What would selling bring today?",
+  "whatisthereont.i25.why": "10% of 2,250 is 225; 2,250 less 225 is 2,025",
+  "whatisthereont.i26": "How much more can be bought, in dollars?",
+  "whatisthereont.i26.why": "6% of 400 is 24; 2% of 400 is 8; 24 less 8 is 16",
+  "whatisthereont.i27": "Where does the value stand?",
+  "whatisthereont.i27.why": "20% less than 2,800 leaves 2,240; 50% of 2,240 is 1,120; 2,240 plus 1,120 is 3,360",
+  "whatisthereont.i28": "How much is there?",
+  "whatisthereont.i28.why": "10% of 2,750 is 275; 2,750 less 275 is 2,475",
+  "whatisthereont.i29": "How many dollars are left after buying it?",
+  "whatisthereont.i29.why": "5% of 200 is 10; 4% of 200 is 8; 10 less 8 is 2",
+  "whatisthereont.i30": "What are they worth then?",
+  "whatisthereont.i30.why": "20% less than 1,300 leaves 1,040; 10% of 1,040 is 104; 1,040 plus 104 is 1,144",
+  "whatisthereont.i31": "What are they worth now?",
+  "whatisthereont.i31.why": "20% of 900 is 180; 900 less 180 is 720",
+  "whatisthereont.i32": "What stays over?",
+  "whatisthereont.i32.why": "6% of 2,000 is 120; 1% of 2,000 is 20; 120 less 20 is 100",
+  "whatisthereont.i33": "How much is there after two years?",
+  "whatisthereont.i33.why": "40% less than 2,900 leaves 1,740; 50% of 1,740 is 870; 1,740 plus 870 is 2,610",
+  "whatisthereont.i34": "What would selling bring today?",
+  "whatisthereont.i34.why": "50% of 350 is 175; 350 less 175 is 175",
+  "whatisthereont.i35": "How much more can be bought, in dollars?",
+  "whatisthereont.i35.why": "4% of 200 is 8; 1% of 200 is 2; 8 less 2 is 6",
+  "whatisthereont.i36": "Where does the value stand?",
+  "whatisthereont.i36.why": "50% less than 1,700 leaves 850; 20% of 850 is 170; 850 plus 170 is 1,020",
+  "whatdoesthemon.i1": "What is the danger?",
+  "whatdoesthemon.i1.why": "four months may be too short to wait for a rise",
+  "whatdoesthemon.i2": "What is the slip?",
+  "whatdoesthemon.i2.why": "nobody knows next year",
+  "whatdoesthemon.i3": "What happened to the 100 dollars in the jar?",
+  "whatdoesthemon.i3.why": "100 shared by 2 is 50; 100 shared by 4 is 25",
+  "whatdoesthemon.i4": "What happens to his money?",
+  "whatdoesthemon.i4.why": "the US deposit insurance covers up to 250,000 dollars a person at each bank, for each kind of ownership",
+  "whatdoesthemon.i5": "Who pays her back?",
+  "whatdoesthemon.i5.why": "shares are not insured against loss",
+  "whatdoesthemon.i6": "What is missing?",
+  "whatdoesthemon.i6.why": "rent for next month has to be there, whoever one is",
+  "whatdoesthemon.i7": "What is a fair answer?",
+  "whatdoesthemon.i7.why": "a lottery ticket is worth nothing after the draw; a share goes on being a part of a company",
+  "whatdoesthemon.i8": "What is the main difference?",
+  "whatdoesthemon.i8.why": "time decides if one can wait after a fall",
+  "whatdoesthemon.i9": "What happens to the savings?",
+  "whatdoesthemon.i9.why": "101 dollars where 104 would be needed",
+  "whatdoesthemon.i10": "Which one needs a second look?",
+  "whatdoesthemon.i10.why": "a high gain without risk is a sign of fraud",
+  "whatdoesthemon.i11": "Why might he keep it in savings?",
+  "whatdoesthemon.i11.why": "what may be needed tomorrow has to be there tomorrow",
+  "whatdoesthemon.i12": "What is it in truth?",
+  "whatdoesthemon.i12.why": "50% of 100 is 50, that leaves 50; 50% of 50 is 25; 50 plus 25 is 75",
+  "whatdoesthemon.i13": "Who is hit harder?",
+  "whatdoesthemon.i13.why": "Kai loses a small part; Eve loses all",
+  "whatdoesthemon.i14": "What does it leave out?",
+  "whatdoesthemon.i14.why": "money for next month and for old age have different jobs",
+  "whatdoesthemon.i15": "What has she lost for certain so far?",
+  "whatdoesthemon.i15.why": "the value has fallen; what it will be in 25 years nobody knows",
+  "whatdoesthemon.i16": "What does the fall mean for him?",
+  "whatdoesthemon.i16.why": "whoever has to sell today takes the price of today",
+  "whatdoesthemon.i17": "Who is missing from this story?",
+  "whatdoesthemon.i17.why": "one hears more of those who won",
+  "whatdoesthemon.i18": "What is there after the year?",
+  "whatdoesthemon.i18.why": "3% of 200 is 6; 200 plus 6 is 206",
+  "whatdoesthemon.i19": "What is the honest answer?",
+  "whatdoesthemon.i19.why": "first there has to be something left over; that is no fault",
+  "whatdoesthemon.i20": "What does it push people to do?",
+  "whatdoesthemon.i20.why": "what is needed in twenty years does not change by the minute",
+  "whatdoesthemon.i21": "What is he doing?",
+  "whatdoesthemon.i21.why": "saving and investing do not shut each other out",
+  "whatdoesthemon.i22": "About what is left of the growth?",
+  "whatdoesthemon.i22.why": "5 less 2 is 3; the fee is taken in bad years, too",
+  "whatdoesthemon.i23": "Which question matters?",
+  "whatdoesthemon.i23.why": "it is saving, but it is not there on every day",
+  "whatdoesthemon.i24": "What is true in the US?",
+  "whatdoesthemon.i24.why": "until 18 an adult has to open and watch it; talk it over at home"
+ }
+}

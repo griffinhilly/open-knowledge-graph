@@ -1,0 +1,862 @@
+{
+ "topic": "subject-auxiliary-inversion",
+ "learner": "self",
+ "understand": {
+  "what": "inversion: the helping verb, or a form of “be,” steps in front of the subject: Has she; Were they; Did we",
+  "four": "four places where school English does it: in most questions; after a negative or limiting opening (Never have I); in place of “if” (Had I known); in short answers with so, neither and nor (So do I)",
+  "do": "no helper there? “do,” “does” or “did” comes in: Rarely does he call",
+  "whole": "only the first helper moves: Never have they been told",
+  "not_": "the opening must limit the verb: Not long ago we met: no inversion, since the meeting did take place",
+  "style": "Had I known and Seldom have I are formal; if I had known says the same"
+ },
+ "can": {
+  "why": {
+   "claim": "explain",
+   "does": "gives the reason why the helper stands before the subject"
+  },
+  "turn": {
+   "claim": "produce",
+   "does": "chooses the turned version in school English"
+  },
+  "style": {
+   "claim": "explain",
+   "does": "compares a turned sentence with its plain twin in two places"
+  },
+  "echo": {
+   "claim": "produce",
+   "does": "answers with so or neither and the right helper, at speed"
+  }
+ },
+ "errors": {
+  "takes-it-for-a-question": {
+   "looks": "takes it for a question",
+   "suggests": "the order is known best from questions",
+   "next": "is there a question mark? does it want an answer?"
+  },
+  "overlooks-the-opening": {
+   "looks": "does not see the limiting word at the front",
+   "suggests": "words such as “seldom” do not look negative",
+   "next": "which word comes first, and does it limit?"
+  },
+  "overlooks-the-if": {
+   "looks": "does not see that “if” is hidden",
+   "suggests": "the word itself is missing",
+   "next": "put “if” in front: does the sentence stay the same?"
+  },
+  "overlooks-the-echo": {
+   "looks": "does not see that it answers another sentence",
+   "suggests": "the short line has lost its verb",
+   "next": "which sentence came before it?"
+  },
+  "leaves-the-order": {
+   "looks": "leaves subject before helper",
+   "suggests": "that is the usual order",
+   "next": "put the first helper in front of the subject"
+  },
+  "moves-the-main-verb": {
+   "looks": "moves the main verb",
+   "suggests": "old books do so",
+   "next": "bring in do, does or did"
+  },
+  "takes-another-helper": {
+   "looks": "takes a helper that does not belong there",
+   "suggests": "may have looked only at the subject",
+   "next": "which helper is in the first sentence, and in which time?"
+  },
+  "turns-yes-into-no": {
+   "looks": "agrees where it should deny, or the other way round",
+   "suggests": "“so” and “neither” are easy to swap",
+   "next": "is the first sentence a yes or a no?"
+  },
+  "overlooks-the-question": {
+   "looks": "takes a question for another kind of turned sentence",
+   "suggests": "has learned that turned order can have other reasons",
+   "next": "does it want an answer? look at the end mark"
+  }
+ },
+ "tasks": [
+  {
+   "id": "why-is-it-turned",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "why",
+    "groups": {
+     "q": "It asks",
+     "n": "A limiting word stands in front",
+     "i": "It replaces “if”",
+     "e": "It echoes the sentence before"
+    },
+    "items": [
+     {
+      "t": "Have the lamps been mended?",
+      "g": "q",
+      "w": "q1",
+      "e": {
+       "n": "overlooks-the-question",
+       "i": "overlooks-the-question",
+       "e": "overlooks-the-question"
+      }
+     },
+     {
+      "t": "Seldom does the baker smile before noon.",
+      "g": "n",
+      "w": "n1",
+      "e": {
+       "q": "takes-it-for-a-question",
+       "i": "overlooks-the-opening",
+       "e": "overlooks-the-opening"
+      }
+     },
+     {
+      "t": "Had I seen the sign, I would have stopped.",
+      "g": "i",
+      "w": "i1",
+      "e": {
+       "q": "takes-it-for-a-question",
+       "n": "overlooks-the-if",
+       "e": "overlooks-the-if"
+      }
+     },
+     {
+      "t": "Noor plays chess. So does her aunt.",
+      "g": "e",
+      "w": "e1",
+      "e": {
+       "q": "takes-it-for-a-question",
+       "n": "overlooks-the-echo",
+       "i": "overlooks-the-echo"
+      }
+     },
+     {
+      "t": "What did the inspector find?",
+      "g": "q",
+      "w": "q2",
+      "e": {
+       "n": "overlooks-the-question",
+       "i": "overlooks-the-question",
+       "e": "overlooks-the-question"
+      }
+     },
+     {
+      "t": "Not until the spring did the letters arrive.",
+      "g": "n",
+      "w": "n2",
+      "e": {
+       "q": "takes-it-for-a-question",
+       "i": "overlooks-the-opening",
+       "e": "overlooks-the-opening"
+      }
+     },
+     {
+      "t": "Should you need a blanket, ring the bell.",
+      "g": "i",
+      "w": "i2",
+      "e": {
+       "q": "takes-it-for-a-question",
+       "n": "overlooks-the-if",
+       "e": "overlooks-the-if"
+      }
+     },
+     {
+      "t": "I can’t swim. Neither can my dad.",
+      "g": "e",
+      "w": "e2",
+      "e": {
+       "q": "takes-it-for-a-question",
+       "n": "overlooks-the-echo",
+       "i": "overlooks-the-echo"
+      }
+     },
+     {
+      "t": "Can your parrot whistle?",
+      "g": "q",
+      "w": "q3",
+      "e": {
+       "n": "overlooks-the-question",
+       "i": "overlooks-the-question",
+       "e": "overlooks-the-question"
+      }
+     },
+     {
+      "t": "Under no circumstances may you open this box.",
+      "g": "n",
+      "w": "n3",
+      "e": {
+       "q": "takes-it-for-a-question",
+       "i": "overlooks-the-opening",
+       "e": "overlooks-the-opening"
+      }
+     },
+     {
+      "t": "Were the lake deeper, ships could use it.",
+      "g": "i",
+      "w": "i3",
+      "e": {
+       "q": "takes-it-for-a-question",
+       "n": "overlooks-the-if",
+       "e": "overlooks-the-if"
+      }
+     },
+     {
+      "t": "We were late. So was the train.",
+      "g": "e",
+      "w": "e3",
+      "e": {
+       "q": "takes-it-for-a-question",
+       "n": "overlooks-the-echo",
+       "i": "overlooks-the-echo"
+      }
+     },
+     {
+      "t": "Where were the twins hiding?",
+      "g": "q",
+      "w": "q4",
+      "e": {
+       "n": "overlooks-the-question",
+       "i": "overlooks-the-question",
+       "e": "overlooks-the-question"
+      }
+     },
+     {
+      "t": "Only after the show did he take off the mask.",
+      "g": "n",
+      "w": "n4",
+      "e": {
+       "q": "takes-it-for-a-question",
+       "i": "overlooks-the-opening",
+       "e": "overlooks-the-opening"
+      }
+     },
+     {
+      "t": "We would have waited, had anyone told us.",
+      "g": "i",
+      "w": "i4",
+      "e": {
+       "q": "takes-it-for-a-question",
+       "n": "overlooks-the-if",
+       "e": "overlooks-the-if"
+      }
+     },
+     {
+      "t": "He hasn’t called. Nor has his sister.",
+      "g": "e",
+      "w": "e4",
+      "e": {
+       "q": "takes-it-for-a-question",
+       "n": "overlooks-the-echo",
+       "i": "overlooks-the-echo"
+      }
+     },
+     {
+      "t": "Would you swap seats with me?",
+      "g": "q",
+      "w": "q5",
+      "e": {
+       "n": "overlooks-the-question",
+       "i": "overlooks-the-question",
+       "e": "overlooks-the-question"
+      }
+     },
+     {
+      "t": "No sooner had we left than the roof fell in.",
+      "g": "n",
+      "w": "n5",
+      "e": {
+       "q": "takes-it-for-a-question",
+       "i": "overlooks-the-opening",
+       "e": "overlooks-the-opening"
+      }
+     },
+     {
+      "t": "Had the rope been shorter, he would have been wet.",
+      "g": "i",
+      "w": "i5",
+      "e": {
+       "q": "takes-it-for-a-question",
+       "n": "overlooks-the-if",
+       "e": "overlooks-the-if"
+      }
+     },
+     {
+      "t": "“I love figs.” “So do I.”",
+      "g": "e",
+      "w": "e5",
+      "e": {
+       "q": "takes-it-for-a-question",
+       "n": "overlooks-the-echo",
+       "i": "overlooks-the-echo"
+      }
+     },
+     {
+      "t": "Isn’t this your umbrella?",
+      "g": "q",
+      "w": "q6",
+      "e": {
+       "n": "overlooks-the-question",
+       "i": "overlooks-the-question",
+       "e": "overlooks-the-question"
+      }
+     },
+     {
+      "t": "Little did she know who was behind the curtain.",
+      "g": "n",
+      "w": "n6",
+      "e": {
+       "q": "takes-it-for-a-question",
+       "i": "overlooks-the-opening",
+       "e": "overlooks-the-opening"
+      }
+     },
+     {
+      "t": "Should it rain, the concert moves indoors.",
+      "g": "i",
+      "w": "i6",
+      "e": {
+       "q": "takes-it-for-a-question",
+       "n": "overlooks-the-if",
+       "e": "overlooks-the-if"
+      }
+     },
+     {
+      "t": "The shop won’t open today. Neither will the café.",
+      "g": "e",
+      "w": "e6",
+      "e": {
+       "q": "takes-it-for-a-question",
+       "n": "overlooks-the-echo",
+       "i": "overlooks-the-echo"
+      }
+     },
+     {
+      "t": "How long has the clock been wrong?",
+      "g": "q",
+      "w": "q7",
+      "e": {
+       "n": "overlooks-the-question",
+       "i": "overlooks-the-question",
+       "e": "overlooks-the-question"
+      }
+     },
+     {
+      "t": "Rarely has a goat caused so much paperwork.",
+      "g": "n",
+      "w": "n7",
+      "e": {
+       "q": "takes-it-for-a-question",
+       "i": "overlooks-the-opening",
+       "e": "overlooks-the-opening"
+      }
+     },
+     {
+      "t": "Were I the captain, I would turn back.",
+      "g": "i",
+      "w": "i7",
+      "e": {
+       "q": "takes-it-for-a-question",
+       "n": "overlooks-the-if",
+       "e": "overlooks-the-if"
+      }
+     },
+     {
+      "t": "Leo has moved away, and so have the Garcias.",
+      "g": "e",
+      "w": "e7",
+      "e": {
+       "q": "takes-it-for-a-question",
+       "n": "overlooks-the-echo",
+       "i": "overlooks-the-echo"
+      }
+     },
+     {
+      "t": "Does anybody here speak Tamil?",
+      "g": "q",
+      "w": "q8",
+      "e": {
+       "n": "overlooks-the-question",
+       "i": "overlooks-the-question",
+       "e": "overlooks-the-question"
+      }
+     },
+     {
+      "t": "At no point were the climbers in danger.",
+      "g": "n",
+      "w": "n8",
+      "e": {
+       "q": "takes-it-for-a-question",
+       "i": "overlooks-the-opening",
+       "e": "overlooks-the-opening"
+      }
+     },
+     {
+      "t": "The jar would be full, had you not been so hungry.",
+      "g": "i",
+      "w": "i8",
+      "e": {
+       "q": "takes-it-for-a-question",
+       "n": "overlooks-the-if",
+       "e": "overlooks-the-if"
+      }
+     },
+     {
+      "t": "She didn’t laugh, nor did we.",
+      "g": "e",
+      "w": "e8",
+      "e": {
+       "q": "takes-it-for-a-question",
+       "n": "overlooks-the-echo",
+       "i": "overlooks-the-echo"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "turn-it-keep-the-sense",
+   "can": "turn",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "turn",
+    "items": [
+     {
+      "id": "i1",
+      "show": "I have never seen such a tall hat. Begin with “Never.”",
+      "a": "Never have I seen such a tall hat.",
+      "no": {
+       "Never I have seen such a tall hat.": "leaves-the-order",
+       "Never saw I such a tall hat.": "moves-the-main-verb"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "He rarely speaks before breakfast. Begin with “Rarely.”",
+      "a": "Rarely does he speak before breakfast.",
+      "no": {
+       "Rarely he speaks before breakfast.": "leaves-the-order",
+       "Rarely speaks he before breakfast.": "moves-the-main-verb"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "If I had known, I would have baked a cake. Leave out “if.”",
+      "a": "Had I known, I would have baked a cake.",
+      "no": {
+       "Knew I it, I would have baked a cake.": "moves-the-main-verb",
+       "I had known, I would have baked a cake.": "leaves-the-order"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“I am tired.” The other one is tired too.",
+      "a": "“So am I.”",
+      "no": {
+       "“So do I.”": "takes-another-helper",
+       "“So I am.”": "leaves-the-order"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“I don’t like crowds.” The other one feels the same.",
+      "a": "“Neither do I.”",
+      "no": {
+       "“So do I.”": "turns-yes-into-no",
+       "“Neither am I.”": "takes-another-helper"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "We did not see the damage until the morning. Begin with “Not until.”",
+      "a": "Not until the morning did we see the damage.",
+      "no": {
+       "Not until the morning we saw the damage.": "leaves-the-order",
+       "Not until the morning have we seen the damage.": "takes-another-helper"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "If you should lose the key, call this number. Leave out “if.”",
+      "a": "Should you lose the key, call this number.",
+      "no": {
+       "You should lose the key, call this number.": "leaves-the-order",
+       "Do you lose the key, call this number.": "takes-another-helper"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Kenji paints. His brother paints too.",
+      "a": "Kenji paints, and so does his brother.",
+      "no": {
+       "Kenji paints, and so his brother does.": "leaves-the-order",
+       "Kenji paints, and so is his brother.": "takes-another-helper"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "They were at no time alone. Begin with “At no time.”",
+      "a": "At no time were they alone.",
+      "no": {
+       "At no time they were alone.": "leaves-the-order",
+       "At no time did they be alone.": "takes-another-helper"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The owl has not moved. The cat has not moved.",
+      "a": "The owl has not moved, and neither has the cat.",
+      "no": {
+       "The owl has not moved, and so has the cat.": "turns-yes-into-no",
+       "The owl has not moved, and neither did the cat.": "takes-another-helper"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "She sings, and she also writes the songs. Begin with “Not only.”",
+      "a": "Not only does she sing, but she also writes the songs.",
+      "no": {
+       "Not only sings she, but she also writes the songs.": "moves-the-main-verb",
+       "Not only she sings, but she also writes the songs.": "leaves-the-order"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "If the wall were lower, we could see the sea. Leave out “if.”",
+      "a": "Were the wall lower, we could see the sea.",
+      "no": {
+       "The wall were lower, we could see the sea.": "leaves-the-order",
+       "Did the wall be lower, we could see the sea.": "takes-another-helper"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "He understood the joke only later. Begin with “Only later.”",
+      "a": "Only later did he understand the joke.",
+      "no": {
+       "Only later understood he the joke.": "moves-the-main-verb",
+       "Only later does he understand the joke.": "takes-another-helper"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“I went by boat.” The other one went by boat too.",
+      "a": "“So did I.”",
+      "no": {
+       "“So went I.”": "moves-the-main-verb",
+       "“Neither did I.”": "turns-yes-into-no"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The guests had hardly sat down when the bell rang. Begin with “Hardly.”",
+      "a": "Hardly had the guests sat down when the bell rang.",
+      "no": {
+       "Hardly the guests had sat down when the bell rang.": "leaves-the-order",
+       "Hardly sat the guests down when the bell rang.": "moves-the-main-verb"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“We can’t stay.” The others can’t stay either.",
+      "a": "“Neither can we.”",
+      "no": {
+       "“Neither we can.”": "leaves-the-order",
+       "“So can we.”": "turns-yes-into-no"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You may leave the room on no account. Begin with “On no account.”",
+      "a": "On no account may you leave the room.",
+      "no": {
+       "On no account you may leave the room.": "leaves-the-order",
+       "On no account leave you the room.": "moves-the-main-verb"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Not long ago, a fox lived here. Is anything to be turned?",
+      "a": "Not long ago, a fox lived here.",
+      "no": {
+       "Not long ago did a fox live here.": "takes-another-helper",
+       "Not long ago lived a fox here.": "moves-the-main-verb"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "They won the match, and they broke a record. Begin with “Not only.”",
+      "a": "Not only did they win the match, but they also broke a record.",
+      "no": {
+       "Not only do they win the match, but they also broke a record.": "takes-another-helper",
+       "Not only won they the match, but they also broke a record.": "moves-the-main-verb"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "If anyone had asked, we would have helped. Leave out “if.”",
+      "a": "Had anyone asked, we would have helped.",
+      "no": {
+       "Anyone had asked, we would have helped.": "leaves-the-order",
+       "Did anyone ask, we would have helped.": "takes-another-helper"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“My soup is cold.” So is the soup of the other one.",
+      "a": "“So is mine.”",
+      "no": {
+       "“So mine is.”": "leaves-the-order",
+       "“So has mine.”": "takes-another-helper"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "We have never been so wet. Begin with “Never.”",
+      "a": "Never have we been so wet.",
+      "no": {
+       "Never have been we so wet.": "moves-the-main-verb",
+       "Never we have been so wet.": "leaves-the-order"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“I haven’t slept.” The other one hasn’t either.",
+      "a": "“Nor have I.”",
+      "no": {
+       "“Nor do I.”": "takes-another-helper",
+       "“So have I.”": "turns-yes-into-no"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "She gave up at no point. Begin with “At no point.”",
+      "a": "At no point did she give up.",
+      "no": {
+       "At no point she gave up.": "leaves-the-order",
+       "At no point gave she up.": "moves-the-main-verb"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "loud-and-quiet",
+   "can": "style",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "“Never have I eaten a better soup.”",
+      "p": "“I have never eaten a better soup.”",
+      "w": "a thank-you note to a cook; a talk with a friend at lunch"
+     },
+     {
+      "t": "“Should you need help, press the button.”",
+      "p": "“If you need help, press the button.”",
+      "w": "a sign in an elevator; a grandfather explaining his radio"
+     },
+     {
+      "t": "“Had we left earlier, we would have caught the ferry.”",
+      "p": "“If we had left earlier, we would have caught the ferry.”",
+      "w": "a novel; a message to people who wait"
+     },
+     {
+      "t": "“Not once did the witness look up.”",
+      "p": "“The witness did not look up once.”",
+      "w": "a report on a trial; the minutes of a club"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "two versions: {t} {p}",
+   "ask": "find the place where they differ and ring the helper | which word weighs more in the first one? | two places: {w}. which version fits where, and why? there may be two good answers | write a third version of your own | read a page of a novel or a newspaper: can you find one turned sentence that is no question?",
+   "watch": [
+    {
+     "see": "you call the turned one better",
+     "means": "it is only more formal or louder",
+     "next": "say whom it would make smile, and whom it would tire"
+    },
+    {
+     "see": "you turn a sentence with “sometimes”",
+     "means": "“sometimes” does not limit like “never”",
+     "next": "try “rarely” or “only then”"
+    },
+    {
+     "see": "you find none on the page",
+     "means": "they are rare",
+     "next": "look for openings with “not,” “only,” “nor” or “neither”"
+    },
+    {
+     "see": "both places get the same version",
+     "means": "fine, if you can say why",
+     "next": "think of the reader who is in a hurry"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "echo-game",
+   "can": "echo",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "“I have a sister in Lima.” “I can’t whistle.” “I am hungry.”",
+      "b": "“So do I.” or “So have I.” “Neither can I.” “So am I.”"
+     },
+     {
+      "a": "“I went to bed late.” “I don’t eat olives.” “I was born in May.”",
+      "b": "“So did I.” “Neither do I.” “So was I.”"
+     },
+     {
+      "a": "“I have never skied.” “I would like a dog.” “I won’t tell.”",
+      "b": "“Neither have I.” “So would I.” “Neither will I.”"
+     },
+     {
+      "a": "“I should call home.” “I didn’t hear it.” “I sing off key.”",
+      "b": "“So should I.” “Neither did I.” “So do I.”"
+     }
+    ]
+   },
+   "materials": "slips of paper, pencil",
+   "setup": "write each sentence on a slip and mix them: {a}",
+   "ask": "draw one; answer at once that the same is so for you | the answers, one for each: {b} | now answer that it is not so for you: “I do.” “I don’t.” no turning here: why? | write six new slips, two with “have,” one with “be,” one in the past | with a partner: one draws and reads, the other echoes; then change",
+   "watch": [
+    {
+     "see": "you say “me too”",
+     "means": "right in talk; the turned echo is a second way",
+     "next": "add it: “So do I”"
+    },
+    {
+     "see": "you echo “I went” with “So was I”",
+     "means": "the helper is borrowed from another sentence",
+     "next": "ask it as a question: Did you go? then “So did I”"
+    },
+    {
+     "see": "you echo a no with “so”",
+     "means": "then you say yes",
+     "next": "a no wants “neither” or “nor”"
+    },
+    {
+     "see": "you answer “So have I” to “I have a sister”",
+     "means": "some speakers do, above all in Britain; “So do I” is usual in America",
+     "next": "both are fine"
+    }
+   ],
+   "safety": "play with the sentences on the slips; nobody has to tell true things"
+  }
+ ],
+ "left_out": {
+  "yes-or-no questions step by step, tags": "question-formation-inverted-word-order",
+  "verbs of place before a noun (Down the hill rolled the cart)": "word-order-variation-emphasis",
+  "questions without inversion in dialects": "named on the page as full ways of speaking, not scored"
+ },
+ "sources": [
+  "https://learnenglish.britishcouncil.org/grammar/english-grammar-reference/questions-and-negatives"
+ ],
+ "lines": {
+  "why": "The helper stands before the subject. Why?",
+  "why.q": "the sentence wants an answer",
+  "why.n": "the opening says no, hardly or only, and the helper follows it at once",
+  "why.i": "put “if” in front and the usual order back: the sense is the same",
+  "why.e": "“so,” “neither” or “nor” picks up what was said, and the helper follows",
+  "why.q1": "the asker wants a yes or a no",
+  "why.n1": "“seldom” means not often",
+  "why.i1": "if I had seen the sign",
+  "why.e1": "her aunt plays chess, too",
+  "why.q2": "“what” asks, and “did” comes before “the inspector”",
+  "why.n2": "“not until” holds the arrival back",
+  "why.i2": "if you should need a blanket",
+  "why.e2": "my dad can’t swim, either",
+  "why.q3": "it wants a yes or a no",
+  "why.n3": "“under no circumstances” forbids",
+  "why.i3": "if the lake were deeper",
+  "why.e3": "the train was late, too",
+  "why.q4": "“where” asks",
+  "why.n4": "“only after” rules out any time before",
+  "why.i4": "if anyone had told us; it can also stand last",
+  "why.e4": "his sister hasn’t called, either",
+  "why.q5": "a request in the form of a question",
+  "why.n5": "“no sooner” is negative",
+  "why.i5": "if the rope had been shorter",
+  "why.e5": "I love them, too",
+  "why.q6": "n’t moves along with “is”; it still asks",
+  "why.n6": "“little” means here: not at all",
+  "why.i6": "if it should rain",
+  "why.e6": "the café won’t open, either",
+  "why.q7": "“how long” asks",
+  "why.n7": "“rarely” means not often",
+  "why.i7": "if I were the captain",
+  "why.e7": "the Garcias have moved away, too",
+  "why.q8": "“does” comes in, since “speak” has no helper",
+  "why.n8": "“at no point” means never",
+  "why.i8": "if you had not been so hungry",
+  "why.e8": "we didn’t laugh, either",
+  "turn.i1": "Which version is in school English and keeps the sense?",
+  "turn.i1.why": "“have” steps before “I”",
+  "turn.i2": "Which version is in school English and keeps the sense?",
+  "turn.i2.why": "no helper, so “does” comes in and “speak” is plain",
+  "turn.i3": "Which version is in school English and keeps the sense?",
+  "turn.i3.why": "“had” steps to the front and does the work of “if”",
+  "turn.i4": "Which version is in school English and keeps the sense?",
+  "turn.i4.why": "the first sentence has “am,” so the echo has “am”",
+  "turn.i5": "Which version is in school English and keeps the sense?",
+  "turn.i5.why": "the first sentence is a no with “do”",
+  "turn.i6": "Which version is in school English and keeps the sense?",
+  "turn.i6.why": "past, so “did”",
+  "turn.i7": "Which version is in school English and keeps the sense?",
+  "turn.i7.why": "“should” steps before “you”",
+  "turn.i8": "Which version is in school English and keeps the sense?",
+  "turn.i8.why": "“paints” has no helper, so the echo takes “does”",
+  "turn.i9": "Which version is in school English and keeps the sense?",
+  "turn.i9.why": "a form of “be” moves by itself",
+  "turn.i10": "Which version is in school English and keeps the sense?",
+  "turn.i10.why": "a no with “has”: “neither has”",
+  "turn.i11": "Which version is in school English and keeps the sense?",
+  "turn.i11.why": "only the first half turns",
+  "turn.i12": "Which version is in school English and keeps the sense?",
+  "turn.i12.why": "“were” steps before “the wall”",
+  "turn.i13": "Which version is in school English and keeps the sense?",
+  "turn.i13.why": "past, so “did”; “understand” is plain",
+  "turn.i14": "Which version is in school English and keeps the sense?",
+  "turn.i14.why": "“went” has no helper, so “did” comes in",
+  "turn.i15": "Which version is in school English and keeps the sense?",
+  "turn.i15.why": "“had” steps before “the guests”",
+  "turn.i16": "Which version is in school English and keeps the sense?",
+  "turn.i16.why": "a no with “can”",
+  "turn.i17": "Which version is in school English and keeps the sense?",
+  "turn.i17.why": "“may” is the helper",
+  "turn.i18": "Which version is in usual school English?",
+  "turn.i18.why": "“not long ago” only gives a time; the fox did live here",
+  "turn.i19": "Which version is in school English and keeps the sense?",
+  "turn.i19.why": "“did” shows the past, so “win” is plain",
+  "turn.i20": "Which version is in school English and keeps the sense?",
+  "turn.i20.why": "“had” steps before “anyone”",
+  "turn.i21": "Which version is in school English and keeps the sense?",
+  "turn.i21.why": "the helper of the first sentence is “is”",
+  "turn.i22": "Which version is in school English and keeps the sense?",
+  "turn.i22.why": "only the first helper moves; “been” stays",
+  "turn.i23": "Which version is in school English and keeps the sense?",
+  "turn.i23.why": "a no with “have”",
+  "turn.i24": "Which version is in school English and keeps the sense?",
+  "turn.i24.why": "past and no helper: “did,” then plain “give”"
+ }
+}

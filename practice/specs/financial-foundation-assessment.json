@@ -1,0 +1,1149 @@
+{
+ "topic": "financial-foundation-assessment",
+ "learner": "self",
+ "understand": {
+  "four": "four checks on how sturdy a household stands: how many months the ready money lasts, how fast money can be reached, what the debts cost, how steady the income is",
+  "months": "ready money divided by the needed costs of a month",
+  "ready": "the same net worth can be ready money or a house; only ready money pays a repair on Friday",
+  "borrow": "a credit limit is no reserve: it is new debt",
+  "size": "how large a reserve should be depends on the life; even a small one helps (CFPB)",
+  "blame": "a thin reserve is often a matter of low pay, high rent or illness, not of care"
+ },
+ "can": {
+  "ready": {
+   "claim": "recognize",
+   "does": "tells ready money from money that takes time and from borrowing"
+  },
+  "months": {
+   "claim": "produce",
+   "does": "works out months of reserve, what is missing, what debts cost"
+  },
+  "weak": {
+   "claim": "explain",
+   "does": "finds the thin place in an invented household"
+  },
+  "check": {
+   "claim": "transfer",
+   "does": "makes the four checks for an invented household"
+  }
+ },
+ "errors": {
+  "howfastisitthe-as-r": {
+   "looks": "puts something else under \"ready: there within days\"",
+   "suggests": "may think that everything owned is ready",
+   "next": "must something be sold first, or a penalty be paid?"
+  },
+  "howfastisitthe-as-s": {
+   "looks": "puts something else under \"owned, but slow or costly to use\"",
+   "suggests": "may think that it must first be sold or waited for",
+   "next": "could they pay with it by Friday, and is it their own money?"
+  },
+  "howfastisitthe-as-b": {
+   "looks": "puts something else under \"no reserve: it is borrowing\"",
+   "suggests": "may take their own money for a loan",
+   "next": "must it be paid back?"
+  },
+  "counts-what-is-not-ready": {
+   "looks": "counts money that cannot be reached quickly",
+   "suggests": "everything on the list looks alike",
+   "next": "which of it could pay a bill on Friday?"
+  },
+  "uses-the-wants": {
+   "looks": "divides by the costs that could stop",
+   "suggests": "the two numbers stand side by side",
+   "next": "the needed costs decide how long it lasts"
+  },
+  "gives-the-target": {
+   "looks": "gives the whole target",
+   "suggests": "may have stopped one step early",
+   "next": "take off what is there"
+  },
+  "one-month-only": {
+   "looks": "takes one month for all of them",
+   "suggests": "may have read past the number of months",
+   "next": "times the number of months first"
+  },
+  "one-debt-only": {
+   "looks": "counts one of the debts",
+   "suggests": "may have stopped early",
+   "next": "both cost interest"
+  },
+  "uses-all-costs": {
+   "looks": "divides by all costs, also those that could stop",
+   "suggests": "the total stands there in bold",
+   "next": "in a hard month, what must be paid?"
+  },
+  "gives-what-is-there": {
+   "looks": "gives what is there already",
+   "suggests": "may have answered the other question",
+   "next": "how much is still missing?"
+  },
+  "adds-the-rates": {
+   "looks": "adds the percents and takes them from both debts together",
+   "suggests": "percents look as if they could be added",
+   "next": "work out each debt on its own"
+  },
+  "swaps-the-rates": {
+   "looks": "puts each rate on the other debt",
+   "suggests": "the numbers stand close together",
+   "next": "which rate belongs to which debt?"
+  },
+  "goes-by-income": {
+   "looks": "looks at the pay only",
+   "suggests": "high pay feels safe",
+   "next": "what if it stops for two months?"
+  },
+  "goes-by-net-worth": {
+   "looks": "looks at the net worth only",
+   "suggests": "it is the largest number",
+   "next": "could it pay a bill this week?"
+  },
+  "blames-the-person": {
+   "looks": "takes a thin cushion for a fault",
+   "suggests": "it is often said like that",
+   "next": "what do pay, rent and health have to do with it?"
+  },
+  "largest-debt-first": {
+   "looks": "looks at the size of the debt and not at its price",
+   "suggests": "large sums frighten",
+   "next": "what does each one cost in a year?"
+  },
+  "borrowing-is-reserve": {
+   "looks": "counts borrowing as a cushion",
+   "suggests": "the money is quickly there",
+   "next": "it has to be paid back, with interest"
+  },
+  "does-not-fit-the-scene": {
+   "looks": "picks something that sounds possible",
+   "suggests": "may have gone by what sounds right",
+   "next": "read the scene again: what follows from it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-fast-is-it-there",
+   "can": "ready",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "howfastisitthe",
+    "groups": {
+     "r": "ready: there within days",
+     "s": "owned, but slow or costly to use",
+     "b": "no reserve: it is borrowing"
+    },
+    "items": [
+     {
+      "t": "Cash in an envelope at home",
+      "g": "r",
+      "e": {
+       "s": "howfastisitthe-as-s",
+       "b": "howfastisitthe-as-b"
+      }
+     },
+     {
+      "t": "Money in the checking account",
+      "g": "r",
+      "e": {
+       "s": "howfastisitthe-as-s",
+       "b": "howfastisitthe-as-b"
+      }
+     },
+     {
+      "t": "A savings account at the bank around the corner",
+      "g": "r",
+      "e": {
+       "s": "howfastisitthe-as-s",
+       "b": "howfastisitthe-as-b"
+      }
+     },
+     {
+      "t": "Coins and bills in the kitchen jar",
+      "g": "r",
+      "e": {
+       "s": "howfastisitthe-as-s",
+       "b": "howfastisitthe-as-b"
+      }
+     },
+     {
+      "t": "Pay that arrived this morning",
+      "g": "r",
+      "e": {
+       "s": "howfastisitthe-as-s",
+       "b": "howfastisitthe-as-b"
+      }
+     },
+     {
+      "t": "A refund that came into the account today",
+      "g": "r",
+      "e": {
+       "s": "howfastisitthe-as-s",
+       "b": "howfastisitthe-as-b"
+      }
+     },
+     {
+      "t": "Bills in a wallet",
+      "g": "r",
+      "e": {
+       "s": "howfastisitthe-as-s",
+       "b": "howfastisitthe-as-b"
+      }
+     },
+     {
+      "t": "A second savings account with a card for the machine",
+      "g": "r",
+      "e": {
+       "s": "howfastisitthe-as-s",
+       "b": "howfastisitthe-as-b"
+      }
+     },
+     {
+      "t": "Prize money already in the account",
+      "g": "r",
+      "e": {
+       "s": "howfastisitthe-as-s",
+       "b": "howfastisitthe-as-b"
+      }
+     },
+     {
+      "t": "A cash box with 340 dollars",
+      "g": "r",
+      "e": {
+       "s": "howfastisitthe-as-s",
+       "b": "howfastisitthe-as-b"
+      }
+     },
+     {
+      "t": "The house they live in",
+      "g": "s",
+      "e": {
+       "r": "howfastisitthe-as-r",
+       "b": "howfastisitthe-as-b"
+      }
+     },
+     {
+      "t": "A retirement account with a penalty for taking money early",
+      "g": "s",
+      "e": {
+       "r": "howfastisitthe-as-r",
+       "b": "howfastisitthe-as-b"
+      }
+     },
+     {
+      "t": "A piano that would need a buyer",
+      "g": "s",
+      "e": {
+       "r": "howfastisitthe-as-r",
+       "b": "howfastisitthe-as-b"
+      }
+     },
+     {
+      "t": "Land in the next county",
+      "g": "s",
+      "e": {
+       "r": "howfastisitthe-as-r",
+       "b": "howfastisitthe-as-b"
+      }
+     },
+     {
+      "t": "Shares that have just lost a third",
+      "g": "s",
+      "e": {
+       "r": "howfastisitthe-as-r",
+       "b": "howfastisitthe-as-b"
+      }
+     },
+     {
+      "t": "A deposit the landlord returns when they move out",
+      "g": "s",
+      "e": {
+       "r": "howfastisitthe-as-r",
+       "b": "howfastisitthe-as-b"
+      }
+     },
+     {
+      "t": "A certificate with a penalty until next May",
+      "g": "s",
+      "e": {
+       "r": "howfastisitthe-as-r",
+       "b": "howfastisitthe-as-b"
+      }
+     },
+     {
+      "t": "Grandmother's ring",
+      "g": "s",
+      "e": {
+       "r": "howfastisitthe-as-r",
+       "b": "howfastisitthe-as-b"
+      }
+     },
+     {
+      "t": "A refund that the tax office pays in eight weeks",
+      "g": "s",
+      "e": {
+       "r": "howfastisitthe-as-r",
+       "b": "howfastisitthe-as-b"
+      }
+     },
+     {
+      "t": "A boat in a shed, with no buyer yet",
+      "g": "s",
+      "e": {
+       "r": "howfastisitthe-as-r",
+       "b": "howfastisitthe-as-b"
+      }
+     },
+     {
+      "t": "The unused part of a credit card limit",
+      "g": "b",
+      "e": {
+       "r": "howfastisitthe-as-r",
+       "s": "howfastisitthe-as-s"
+      }
+     },
+     {
+      "t": "A loan against next month's pay",
+      "g": "b",
+      "e": {
+       "r": "howfastisitthe-as-r",
+       "s": "howfastisitthe-as-s"
+      }
+     },
+     {
+      "t": "Money a cousin would lend",
+      "g": "b",
+      "e": {
+       "r": "howfastisitthe-as-r",
+       "s": "howfastisitthe-as-s"
+      }
+     },
+     {
+      "t": "An overdraft at the bank",
+      "g": "b",
+      "e": {
+       "r": "howfastisitthe-as-r",
+       "s": "howfastisitthe-as-s"
+      }
+     },
+     {
+      "t": "A pawnshop loan on the camera",
+      "g": "b",
+      "e": {
+       "r": "howfastisitthe-as-r",
+       "s": "howfastisitthe-as-s"
+      }
+     },
+     {
+      "t": "A cash advance on a card",
+      "g": "b",
+      "e": {
+       "r": "howfastisitthe-as-r",
+       "s": "howfastisitthe-as-s"
+      }
+     },
+     {
+      "t": "A second loan on the house",
+      "g": "b",
+      "e": {
+       "r": "howfastisitthe-as-r",
+       "s": "howfastisitthe-as-s"
+      }
+     },
+     {
+      "t": "Paying the store in four parts",
+      "g": "b",
+      "e": {
+       "r": "howfastisitthe-as-r",
+       "s": "howfastisitthe-as-s"
+      }
+     },
+     {
+      "t": "A line of credit at the credit union",
+      "g": "b",
+      "e": {
+       "r": "howfastisitthe-as-r",
+       "s": "howfastisitthe-as-s"
+      }
+     },
+     {
+      "t": "A loan from the employer",
+      "g": "b",
+      "e": {
+       "r": "howfastisitthe-as-r",
+       "s": "howfastisitthe-as-s"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-long-would-it-last",
+   "can": "months",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "howlongwouldit",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Yara has $9,500 in savings and $3,800 in a retirement account. A month costs $1,900 for needs and $500 for wants.",
+      "a": "5 months",
+      "no": {
+       "7 months": "counts-what-is-not-ready",
+       "19 months": "uses-the-wants"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Needs cost $1,000 a month. Ben would like ready money for 2 months. $200 are there.",
+      "a": "$1,800",
+      "no": {
+       "$2,000": "gives-the-target",
+       "$800": "one-month-only"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Card: $2,200 owed at 24% a year. Car loan: $2,200 at 4% a year.",
+      "a": "$616",
+      "no": {
+       "$528": "one-debt-only",
+       "$88": "one-debt-only"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Savings $4,000; a piano worth $800. Rent, food and the bus take $800 a month, fun takes $200.",
+      "a": "5 months",
+      "no": {
+       "4 months": "uses-all-costs",
+       "20 months": "uses-the-wants"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A household wants 2 months of needs in savings. One month takes $1,700. So far there are $500.",
+      "a": "$2,900",
+      "no": {
+       "$500": "gives-what-is-there",
+       "$1,200": "one-month-only"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Ivo owes $2,200 at 22% and $5,300 at 3%.",
+      "a": "$643",
+      "no": {
+       "$1,875": "adds-the-rates",
+       "$1,232": "swaps-the-rates"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The month of Rosa: needs $1,600, all costs together $1,900. In the savings account: $9,600. In a boat: $3,200.",
+      "a": "6 months",
+      "no": {
+       "8 months": "counts-what-is-not-ready",
+       "32 months": "uses-the-wants"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Sam wrote: “2 months at $1,700 each.” The account shows $2,900.",
+      "a": "$500",
+      "no": {
+       "$3,400": "gives-the-target",
+       "$1,200": "one-month-only"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Two debts. First: $1,000, 24% a year. Second: $8,800, 4% a year.",
+      "a": "$592",
+      "no": {
+       "$240": "one-debt-only",
+       "$2,152": "swaps-the-rates"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Ana has $6,000 in savings and $3,000 in a retirement account. A month costs $1,000 for needs and $200 for wants.",
+      "a": "6 months",
+      "no": {
+       "9 months": "counts-what-is-not-ready",
+       "5 months": "uses-all-costs"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Needs cost $1,700 a month. Jamal would like ready money for 4 months. $3,000 are there.",
+      "a": "$3,800",
+      "no": {
+       "$3,000": "gives-what-is-there",
+       "$1,300": "one-month-only"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Card: $2,800 owed at 22% a year. Car loan: $7,300 at 4% a year.",
+      "a": "$908",
+      "no": {
+       "$2,626": "adds-the-rates",
+       "$1,718": "swaps-the-rates"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Savings $2,800; a piano worth $1,400. Rent, food and the bus take $1,400 a month, fun takes $200.",
+      "a": "2 months",
+      "no": {
+       "3 months": "counts-what-is-not-ready",
+       "14 months": "uses-the-wants"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A household wants 4 months of needs in savings. One month takes $900. So far there are $3,000.",
+      "a": "$600",
+      "no": {
+       "$3,600": "gives-the-target",
+       "$3,000": "gives-what-is-there"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Uma owes $2,000 at 20% and $3,000 at 3%.",
+      "a": "$490",
+      "no": {
+       "$400": "one-debt-only",
+       "$1,150": "adds-the-rates"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The month of Wen: needs $1,400, all costs together $1,700. In the savings account: $4,200. In a boat: $2,800.",
+      "a": "3 months",
+      "no": {
+       "5 months": "counts-what-is-not-ready",
+       "14 months": "uses-the-wants"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Sam wrote: “3 months at $1,000 each.” The account shows $1,000.",
+      "a": "$2,000",
+      "no": {
+       "$3,000": "gives-the-target",
+       "$1,000": "gives-what-is-there"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Two debts. First: $1,700, 24% a year. Second: $4,300, 4% a year.",
+      "a": "$580",
+      "no": {
+       "$408": "one-debt-only",
+       "$172": "one-debt-only"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Wen has $4,800 in savings and $4,800 in a retirement account. A month costs $1,200 for needs and $400 for wants.",
+      "a": "4 months",
+      "no": {
+       "8 months": "counts-what-is-not-ready",
+       "3 months": "uses-all-costs"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Needs cost $1,800 a month. Chloe would like ready money for 2 months. $2,400 are there.",
+      "a": "$1,200",
+      "no": {
+       "$3,600": "gives-the-target",
+       "$2,400": "gives-what-is-there"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Card: $2,800 owed at 18% a year. Car loan: $7,200 at 4% a year.",
+      "a": "$792",
+      "no": {
+       "$504": "one-debt-only",
+       "$2,200": "adds-the-rates"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Savings $3,900; a piano worth $2,600. Rent, food and the bus take $1,300 a month, fun takes $300.",
+      "a": "3 months",
+      "no": {
+       "5 months": "counts-what-is-not-ready",
+       "13 months": "uses-the-wants"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A household wants 4 months of needs in savings. One month takes $1,400. So far there are $400.",
+      "a": "$5,200",
+      "no": {
+       "$5,600": "gives-the-target",
+       "$400": "gives-what-is-there"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Nia owes $2,200 at 25% and $3,300 at 6%.",
+      "a": "$748",
+      "no": {
+       "$550": "one-debt-only",
+       "$198": "one-debt-only"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The month of Goran: needs $1,500, all costs together $1,800. In the savings account: $9,000. In a boat: $4,500.",
+      "a": "6 months",
+      "no": {
+       "5 months": "uses-all-costs",
+       "30 months": "uses-the-wants"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Nia wrote: “2 months at $1,600 each.” The account shows $1,300.",
+      "a": "$1,900",
+      "no": {
+       "$1,300": "gives-what-is-there",
+       "$300": "one-month-only"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Two debts. First: $1,400, 24% a year. Second: $2,900, 3% a year.",
+      "a": "$423",
+      "no": {
+       "$1,161": "adds-the-rates",
+       "$738": "swaps-the-rates"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Zoe has $1,600 in savings and $3,200 in a retirement account. A month costs $800 for needs and $200 for wants.",
+      "a": "2 months",
+      "no": {
+       "6 months": "counts-what-is-not-ready",
+       "8 months": "uses-the-wants"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Needs cost $1,700 a month. Mina would like ready money for 4 months. $3,500 are there.",
+      "a": "$3,300",
+      "no": {
+       "$6,800": "gives-the-target",
+       "$1,800": "one-month-only"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Card: $2,700 owed at 20% a year. Car loan: $4,200 at 3% a year.",
+      "a": "$666",
+      "no": {
+       "$540": "one-debt-only",
+       "$126": "one-debt-only"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Savings $8,500; a piano worth $3,400. Rent, food and the bus take $1,700 a month, fun takes $400.",
+      "a": "5 months",
+      "no": {
+       "7 months": "counts-what-is-not-ready",
+       "4 months": "uses-all-costs"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "A household wants 2 months of needs in savings. One month takes $1,700. So far there are $1,000.",
+      "a": "$2,400",
+      "no": {
+       "$1,000": "gives-what-is-there",
+       "$700": "one-month-only"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Leo owes $1,700 at 22% and $8,600 at 3%.",
+      "a": "$632",
+      "no": {
+       "$2,575": "adds-the-rates",
+       "$1,943": "swaps-the-rates"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "The month of Zoe: needs $1,000, all costs together $1,500. In the savings account: $4,000. In a boat: $3,000.",
+      "a": "4 months",
+      "no": {
+       "7 months": "counts-what-is-not-ready",
+       "8 months": "uses-the-wants"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Zoe wrote: “3 months at $1,200 each.” The account shows $1,900.",
+      "a": "$1,700",
+      "no": {
+       "$3,600": "gives-the-target",
+       "$1,900": "gives-what-is-there"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Two debts. First: $2,700, 24% a year. Second: $4,800, 6% a year.",
+      "a": "$936",
+      "no": {
+       "$288": "one-debt-only",
+       "$2,250": "adds-the-rates"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-is-it-thin",
+   "can": "weak",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whereisitthin",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Net worth 90,000: a house of 90,000, no loan on it, and 40 dollars in the account.",
+      "a": "the ready money",
+      "no": {
+       "the net worth": "does-not-fit-the-scene",
+       "nothing, 90,000 is a lot": "goes-by-net-worth"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Pay 6,000 a month. Costs 6,000 a month. Savings 0.",
+      "a": "The bills cannot be paid.",
+      "no": {
+       "Nothing, 6,000 is high pay.": "goes-by-income",
+       "The net worth will pay.": "goes-by-net-worth"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Lou works at three farms, each for a season. Pay moves between 800 and 2,400.",
+      "a": "how steady the income is",
+      "no": {
+       "how large the best month is": "goes-by-income",
+       "if Lou is hardworking": "blames-the-person"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Debts: 400 dollars at 25%, 5,000 dollars at 4%.",
+      "a": "the 400 at 25%",
+      "no": {
+       "the 5,000 at 4%": "largest-debt-first",
+       "both cost the same": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“If something breaks, I have my card.” Its limit is 1,500.",
+      "a": "new debt",
+      "no": {
+       "a cushion of 1,500": "borrowing-is-reserve",
+       "a part of what is owned": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A nurse has 300 dollars saved. Rent takes more than half of the pay.",
+      "a": "that the nurse is careless",
+      "no": {
+       "that the rent is high for this pay": "does-not-fit-the-scene",
+       "that 300 is better than nothing": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Two homes, each with a net worth of 20,000. A has it in savings, B in a car and a kitchen.",
+      "a": "A",
+      "no": {
+       "B, since a car is worth more": "goes-by-net-worth",
+       "neither can without a loan": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Ready money: 2,400. Needs: 1,200 a month. Then the rent rises, and needs cost 1,600.",
+      "a": "It lasts a shorter time.",
+      "no": {
+       "It lasts as long as before.": "does-not-fit-the-scene",
+       "It grows, since more is spent.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A list says: savings 1,000, card debt 1,000 at 22%.",
+      "a": "about 220 dollars a year",
+      "no": {
+       "nothing, they cancel out": "goes-by-net-worth",
+       "1,000 dollars a year": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "All the savings are in shares of the company where Wen works.",
+      "a": "Job and savings hang on one thing.",
+      "no": {
+       "Shares are never owned for real.": "does-not-fit-the-scene",
+       "Wen earns too little.": "goes-by-income"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Diego has four small jobs. One of them ends.",
+      "a": "three others go on",
+      "no": {
+       "his net worth is high": "goes-by-net-worth",
+       "he can always borrow": "borrowing-is-reserve"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A family checks its numbers once, in a very good month.",
+      "a": "a look at a usual or bad month",
+      "no": {
+       "a list of what they paid for the car": "does-not-fit-the-scene",
+       "the best pay they ever had": "goes-by-income"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Rosa cannot save. Medicine and rent take all of her pay.",
+      "a": "Is there help with rent or medicine?",
+      "no": {
+       "Why does she not try harder?": "blames-the-person",
+       "Which card has the highest limit?": "borrowing-is-reserve"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“We own 60,000, so we need no cushion.” It is all in a retirement account.",
+      "a": "Early money costs a penalty and tax.",
+      "no": {
+       "60,000 is too little to count.": "does-not-fit-the-scene",
+       "Such accounts are really debts.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Ivo lists: loan at 3%, loan at 19%, loan at 6%. He asks which one weighs most per dollar.",
+      "a": "the rates",
+      "no": {
+       "the size of each loan": "largest-debt-first",
+       "his pay": "goes-by-income"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Ready money covers two weeks. Last year it covered three days.",
+      "a": "It grew, and it is still thin.",
+      "no": {
+       "It is worthless until it is a year.": "does-not-fit-the-scene",
+       "It shows that last year was lazy.": "blames-the-person"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Two pays come into one home, both from the same factory.",
+      "a": "trouble at the factory",
+      "no": {
+       "a rise in pay": "does-not-fit-the-scene",
+       "a high net worth": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Zoe rents out a room for 400 a month. The room is empty in winter.",
+      "a": "with a few months at zero",
+      "no": {
+       "with 400 in every month": "goes-by-income",
+       "with a loan for the winter": "borrowing-is-reserve"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A form asks only: “How much do you earn?” It then says how safe you are.",
+      "a": "savings, costs and debts",
+      "no": {
+       "the name of the employer": "does-not-fit-the-scene",
+       "how proud you are of it": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Net worth is minus 4,000. Ready money covers three months, the pay is steady.",
+      "a": "Not from these numbers.",
+      "no": {
+       "Yes, below zero means broke.": "goes-by-net-worth",
+       "Yes, only a loan can help.": "borrowing-is-reserve"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The washing machine breaks. A: takes 250 from savings. B: pays with a card at 24% and pays it off in a year.",
+      "a": "B pays interest on top.",
+      "no": {
+       "A has a new debt.": "does-not-fit-the-scene",
+       "None, both paid 250.": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“They have a big house, so they are safe.” You know nothing else.",
+      "a": "very little",
+      "no": {
+       "that it is great": "goes-by-net-worth",
+       "that their pay is high": "goes-by-income"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Kira checks her four points in May and again in November.",
+      "a": "the direction",
+      "no": {
+       "a higher pay": "does-not-fit-the-scene",
+       "proof that she is a better person": "does-not-fit-the-scene"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Needs 1,000 a month, ready money 500, and a debt of 200 at 30%.",
+      "a": "Both a cushion and the debt matter.",
+      "no": {
+       "Only the size of the debt matters.": "largest-debt-first",
+       "Neither matters with a high limit.": "borrowing-is-reserve"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-check-up",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "materials": "paper and pencil",
+   "setup": "an invented household: {p}",
+   "ask": "draw a house with four posts: months, ready, debts, income | work out for how many months of needs the ready money lasts | mark what is ready and what is slow | write beside each debt what a year of it costs | write how the income could stop | shade the thinnest post | now this happens: {e} | write which post is hit first, and one step that helps",
+   "watch": [
+    {
+     "see": "you counted the car or the house as ready",
+     "means": "it is owned, but slow",
+     "next": "ask what could be paid with it on Friday"
+    },
+    {
+     "see": "you shaded the largest debt",
+     "means": "a large loan can cost less for each dollar",
+     "next": "compare what each dollar costs in a year"
+    },
+    {
+     "see": "your step is to spend less, and only needs are left",
+     "means": "then there is nothing to cut",
+     "next": "look for help or for more income"
+    },
+    {
+     "see": "two posts look equally thin to you",
+     "means": "that can be so",
+     "next": "say which trouble is more likely to come first"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "needs 1,200 a month; savings 600; card debt 500 at 24%; one steady job",
+      "e": "the refrigerator breaks and a used one costs 200"
+     },
+     {
+      "p": "needs 1,500; savings 4,500; car worth 6,000; loan 3,000 at 5%; pay only from April to October",
+      "e": "the season begins a month late"
+     },
+     {
+      "p": "needs 2,000; savings 1,000; house worth 120,000 with a loan of 90,000 at 4%; two pays from the same store",
+      "e": "the store closes for six weeks"
+     },
+     {
+      "p": "needs 900; savings 0; no debt; three small jobs; rent takes more than half",
+      "e": "one of the jobs ends"
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "adding up net worth": "net-worth-tracking",
+  "the lowest possible month": "expense-baseline-and-discretionary-analysis",
+  "choosing and planning a goal": "financial-goal-setting",
+  "a rule of three to six months": "named as a common rule of thumb in the lesson, not scored"
+ },
+ "sources": [
+  "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/",
+  "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance"
+ ],
+ "lines": {
+  "howfastisitthe": "an invented household needs 300 dollars by Friday; what is this?",
+  "howfastisitthe.r": "it can be paid out at once or within a few days, without a loss",
+  "howfastisitthe.s": "it has to be sold, waited for, or loses a part when taken early",
+  "howfastisitthe.b": "the money belongs to somebody else and has to be paid back",
+  "howlongwouldit.i1": "How many months of needs does the ready money cover?",
+  "howlongwouldit.i1.why": "only the ready money counts, and only what must be paid; 9,500 shared by 1,900 is 5",
+  "howlongwouldit.i2": "How much is still missing?",
+  "howlongwouldit.i2.why": "1,000 times 2 is 2,000; 2,000 less 200 is 1,800",
+  "howlongwouldit.i3": "About how much interest do the two cost in a year, if neither shrinks?",
+  "howlongwouldit.i3.why": "24% of 2,200 is 528; 4% of 2,200 is 88; 528 plus 88 is 616",
+  "howlongwouldit.i4": "If the pay stops, how long could the savings pay the needs?",
+  "howlongwouldit.i4.why": "only the ready money counts, and only what must be paid; 4,000 shared by 800 is 5",
+  "howlongwouldit.i5": "How far is it to go?",
+  "howlongwouldit.i5.why": "1,700 times 2 is 3,400; 3,400 less 500 is 2,900",
+  "howlongwouldit.i6": "What do both debts cost in a year of interest, on these sums?",
+  "howlongwouldit.i6.why": "22% of 2,200 is 484; 3% of 5,300 is 159; 484 plus 159 is 643",
+  "howlongwouldit.i7": "For how many months of needs is there ready money?",
+  "howlongwouldit.i7.why": "only the ready money counts, and only what must be paid; 9,600 shared by 1,600 is 6",
+  "howlongwouldit.i8": "What has to be added?",
+  "howlongwouldit.i8.why": "1,700 times 2 is 3,400; 3,400 less 2,900 is 500",
+  "howlongwouldit.i9": "How much interest is that in one year, on what is owed today?",
+  "howlongwouldit.i9.why": "24% of 1,000 is 240; 4% of 8,800 is 352; 240 plus 352 is 592",
+  "howlongwouldit.i10": "How many months of needs does the ready money cover?",
+  "howlongwouldit.i10.why": "only the ready money counts, and only what must be paid; 6,000 shared by 1,000 is 6",
+  "howlongwouldit.i11": "How much is still missing?",
+  "howlongwouldit.i11.why": "1,700 times 4 is 6,800; 6,800 less 3,000 is 3,800",
+  "howlongwouldit.i12": "About how much interest do the two cost in a year, if neither shrinks?",
+  "howlongwouldit.i12.why": "22% of 2,800 is 616; 4% of 7,300 is 292; 616 plus 292 is 908",
+  "howlongwouldit.i13": "If the pay stops, how long could the savings pay the needs?",
+  "howlongwouldit.i13.why": "only the ready money counts, and only what must be paid; 2,800 shared by 1,400 is 2",
+  "howlongwouldit.i14": "How far is it to go?",
+  "howlongwouldit.i14.why": "900 times 4 is 3,600; 3,600 less 3,000 is 600",
+  "howlongwouldit.i15": "What do both debts cost in a year of interest, on these sums?",
+  "howlongwouldit.i15.why": "20% of 2,000 is 400; 3% of 3,000 is 90; 400 plus 90 is 490",
+  "howlongwouldit.i16": "For how many months of needs is there ready money?",
+  "howlongwouldit.i16.why": "only the ready money counts, and only what must be paid; 4,200 shared by 1,400 is 3",
+  "howlongwouldit.i17": "What has to be added?",
+  "howlongwouldit.i17.why": "1,000 times 3 is 3,000; 3,000 less 1,000 is 2,000",
+  "howlongwouldit.i18": "How much interest is that in one year, on what is owed today?",
+  "howlongwouldit.i18.why": "24% of 1,700 is 408; 4% of 4,300 is 172; 408 plus 172 is 580",
+  "howlongwouldit.i19": "How many months of needs does the ready money cover?",
+  "howlongwouldit.i19.why": "only the ready money counts, and only what must be paid; 4,800 shared by 1,200 is 4",
+  "howlongwouldit.i20": "How much is still missing?",
+  "howlongwouldit.i20.why": "1,800 times 2 is 3,600; 3,600 less 2,400 is 1,200",
+  "howlongwouldit.i21": "About how much interest do the two cost in a year, if neither shrinks?",
+  "howlongwouldit.i21.why": "18% of 2,800 is 504; 4% of 7,200 is 288; 504 plus 288 is 792",
+  "howlongwouldit.i22": "If the pay stops, how long could the savings pay the needs?",
+  "howlongwouldit.i22.why": "only the ready money counts, and only what must be paid; 3,900 shared by 1,300 is 3",
+  "howlongwouldit.i23": "How far is it to go?",
+  "howlongwouldit.i23.why": "1,400 times 4 is 5,600; 5,600 less 400 is 5,200",
+  "howlongwouldit.i24": "What do both debts cost in a year of interest, on these sums?",
+  "howlongwouldit.i24.why": "25% of 2,200 is 550; 6% of 3,300 is 198; 550 plus 198 is 748",
+  "howlongwouldit.i25": "For how many months of needs is there ready money?",
+  "howlongwouldit.i25.why": "only the ready money counts, and only what must be paid; 9,000 shared by 1,500 is 6",
+  "howlongwouldit.i26": "What has to be added?",
+  "howlongwouldit.i26.why": "1,600 times 2 is 3,200; 3,200 less 1,300 is 1,900",
+  "howlongwouldit.i27": "How much interest is that in one year, on what is owed today?",
+  "howlongwouldit.i27.why": "24% of 1,400 is 336; 3% of 2,900 is 87; 336 plus 87 is 423",
+  "howlongwouldit.i28": "How many months of needs does the ready money cover?",
+  "howlongwouldit.i28.why": "only the ready money counts, and only what must be paid; 1,600 shared by 800 is 2",
+  "howlongwouldit.i29": "How much is still missing?",
+  "howlongwouldit.i29.why": "1,700 times 4 is 6,800; 6,800 less 3,500 is 3,300",
+  "howlongwouldit.i30": "About how much interest do the two cost in a year, if neither shrinks?",
+  "howlongwouldit.i30.why": "20% of 2,700 is 540; 3% of 4,200 is 126; 540 plus 126 is 666",
+  "howlongwouldit.i31": "If the pay stops, how long could the savings pay the needs?",
+  "howlongwouldit.i31.why": "only the ready money counts, and only what must be paid; 8,500 shared by 1,700 is 5",
+  "howlongwouldit.i32": "How far is it to go?",
+  "howlongwouldit.i32.why": "1,700 times 2 is 3,400; 3,400 less 1,000 is 2,400",
+  "howlongwouldit.i33": "What do both debts cost in a year of interest, on these sums?",
+  "howlongwouldit.i33.why": "22% of 1,700 is 374; 3% of 8,600 is 258; 374 plus 258 is 632",
+  "howlongwouldit.i34": "For how many months of needs is there ready money?",
+  "howlongwouldit.i34.why": "only the ready money counts, and only what must be paid; 4,000 shared by 1,000 is 4",
+  "howlongwouldit.i35": "What has to be added?",
+  "howlongwouldit.i35.why": "1,200 times 3 is 3,600; 3,600 less 1,900 is 1,700",
+  "howlongwouldit.i36": "How much interest is that in one year, on what is owed today?",
+  "howlongwouldit.i36.why": "24% of 2,700 is 648; 6% of 4,800 is 288; 648 plus 288 is 936",
+  "whereisitthin.i1": "What is thin?",
+  "whereisitthin.i1.why": "a house cannot pay a repair on Friday",
+  "whereisitthin.i2": "What happens if the pay is two weeks late?",
+  "whereisitthin.i2.why": "high pay without ready money is not steady",
+  "whereisitthin.i3": "Which check needs a close look?",
+  "whereisitthin.i3.why": "uneven pay asks for a larger cushion",
+  "whereisitthin.i4": "Which costs more for each dollar owed?",
+  "whereisitthin.i4.why": "25 cents a year for each dollar, against 4 cents",
+  "whereisitthin.i5": "What is that?",
+  "whereisitthin.i5.why": "a limit belongs to the bank",
+  "whereisitthin.i6": "What would be unfair to say?",
+  "whereisitthin.i6.why": "the numbers show a high rent, not a lack of care",
+  "whereisitthin.i7": "Who can pay a doctor's bill of 900 more easily?",
+  "whereisitthin.i7.why": "savings are ready money",
+  "whereisitthin.i8": "What happens to the cushion?",
+  "whereisitthin.i8.why": "2,400 shared by 1,200 is 2; 2,400 shared by 1,600 is 1.5",
+  "whereisitthin.i9": "What does the household pay for holding both?",
+  "whereisitthin.i9.why": "22% of 1,000 is 220",
+  "whereisitthin.i10": "What is the thin place?",
+  "whereisitthin.i10.why": "if the company does badly, both are hit at once",
+  "whereisitthin.i11": "What keeps him standing?",
+  "whereisitthin.i11.why": "income from several places does not stop all at once",
+  "whereisitthin.i12": "What is missing?",
+  "whereisitthin.i12.why": "one good month hides thin places",
+  "whereisitthin.i13": "What is the useful next question?",
+  "whereisitthin.i13.why": "when needs take everything, planning alone cannot make a cushion",
+  "whereisitthin.i14": "What is overlooked?",
+  "whereisitthin.i14.why": "in the US a part is usually lost when it is taken early",
+  "whereisitthin.i15": "What does he need for that?",
+  "whereisitthin.i15.why": "the rate says what each dollar costs a year",
+  "whereisitthin.i16": "What can be said?",
+  "whereisitthin.i16.why": "even a small cushion can stop a small trouble from growing",
+  "whereisitthin.i17": "What could stop both at once?",
+  "whereisitthin.i17.why": "two pays from one place are less steady than they look",
+  "whereisitthin.i18": "How should she plan?",
+  "whereisitthin.i18.why": "income that stops each year is known ahead",
+  "whereisitthin.i19": "What does it leave out most?",
+  "whereisitthin.i19.why": "pay is one of four checks",
+  "whereisitthin.i20": "Is there a danger this month?",
+  "whereisitthin.i20.why": "the bills of the next weeks can be paid",
+  "whereisitthin.i21": "What is the difference?",
+  "whereisitthin.i21.why": "a cushion makes a repair cheaper",
+  "whereisitthin.i22": "What do you know about their safety?",
+  "whereisitthin.i22.why": "loan, savings and pay are not visible from outside",
+  "whereisitthin.i23": "What does the second look give her?",
+  "whereisitthin.i23.why": "two looks show what has become stronger or thinner",
+  "whereisitthin.i24": "Which two things can both be true?",
+  "whereisitthin.i24.why": "which comes first depends on how likely the next trouble is"
+ }
+}

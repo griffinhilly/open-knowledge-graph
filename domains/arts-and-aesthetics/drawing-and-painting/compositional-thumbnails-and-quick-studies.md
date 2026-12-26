@@ -23,59 +23,89 @@ status: validated
 # Compositional Thumbnails and Quick Studies
 
 ## Core Idea
-Thumbnails are small, rapid sketches exploring compositional options before committing to a full-scale drawing. They let you test focal point placement, balance, movement, and framing without investment. Quick studies of value, gesture, or color harmony accelerate decision-making and allow you to try multiple approaches rapidly, building confidence and discovery.
+Before a large picture, you can ask small, quick questions. A placement study asks where and how large, and a tone study asks how light and dark. A gesture study asks how something moves, and a color study asks which colors. Each study has one question, a few minutes and no details. Make several that differ a lot, then choose with a reason.
 
 ## How It's Best Learned
-Create 4–9 small thumbnail sketches (2×2 inches) exploring the same subject with different compositions, light directions, or framings. Use them to evaluate which arrangement feels most compelling before enlarging to full size.
+Work alone or with any partner.
+
+1. Write what you do not know yet, as a question.
+2. Choose the study that can answer it.
+3. For placement, draw frames in the form of your sheet. Divide both sides by the same number.
+4. Set a timer for two minutes each and make at least four.
+5. Change something big each time: the size, the point of view or the edge.
+6. Write one word for the mood below each.
+7. Choose one and finish the sentence: “I take this one, because in it one can see …”
+8. Carry the places over to the large sheet with light dots.
+
+If you get stuck, draw the worst idea you can think of, and then its opposite.
 
 ## Common Misconceptions
-Thumbnails are not finished work or waste; they are essential planning tools that professionals use universally. Small size frees you from detail obsession and clarifies big shapes and relationships.
+- “A study must look good.” It must answer a question.
+- “Any small frame will do.” It needs the form of the large sheet.
+- “Four tries are four ideas.” They are only if they differ in something big.
+- “All artists plan like this, always.” Many do, and some begin at once. It pays off when the picture takes long.
+- “If my first idea wins, the others were useless.” Now you know why it wins.
 
 ## Questions
 
 ```yaml
-- question: "An experienced illustrator is halfway through a detailed full-scale drawing when she realizes the focal point placement feels weak. What is the best response to this situation, and what habit would have prevented it?"
+- question: "You plan a picture. You know where all things stand, but not whether the cat will show up against the stairs. Which study helps?"
   type: multiple-choice
   options:
-    - "Continue and fix the focal point issue with stronger rendering and contrast at the intended focal point"
-    - "Start over from scratch, this time without a thumbnail phase"
-    - "Thumbnailing before starting would have caught this problem in minutes; now the structural issue cannot be fully corrected by surface rendering"
-    - "Crop the finished piece to a format where the focal point placement works better"
-  answer: 2
-  explanation: "Composition is a structural problem, and structural problems cannot be fixed by rendering more detail — this is one of the key insights about thumbnailing. Once you are deeply invested in a full-scale drawing, the cost of structural change is enormous (starting over) and the temptation is to mask compositional weakness with surface skill. Thumbnails would have caught this in thirty seconds, before any emotional investment existed. Option A specifically represents the 'losing strategy' described in the topic: trying to fix arrangement problems with surface detail."
-
-- question: "Why are compositional thumbnails kept very small — typically 2 to 3 inches — rather than drawn at a larger, more comfortable scale?"
-  type: multiple-choice
-  options:
-    - "Smaller sketches are easier to scan and upload for feedback"
-    - "The small size forces you to think in large shapes, value masses, and overall structure rather than getting drawn into detail"
-    - "It saves paper and time so you can do more sketches"
-    - "Smaller sketches are easier to compare side by side when evaluating multiple options"
+    - "quick lines of the cat’s pose"
+    - "three flat grays"
+    - "four frames of other forms"
+    - "a neat drawing of the cat"
   answer: 1
-  explanation: "The small size is functional, not incidental. At 2–3 inches, you physically cannot render fine details — which is exactly the point. You are forced to represent only what matters at the largest scale: big shapes, light/dark masses, and overall flow. This constraint makes you think about composition as such, rather than getting pulled into local rendering decisions. If thumbnails were drawn at a comfortable working size, the brain would inevitably shift into detail mode, defeating the purpose. The constraint is the feature."
+  explanation: "The question is light against dark. Flat grays answer it in two minutes."
 
-- question: "A compositional problem that is identified during the thumbnail phase is significantly less costly to fix than the same problem discovered during or after full-scale rendering."
+- question: "Your sheet is 40 centimeters wide and 30 high. Which frame fits for a thumbnail?"
+  type: multiple-choice
+  options:
+    - "6 wide, 8 high"
+    - "8 wide, 8 high"
+    - "10 wide, 5 high"
+    - "8 wide, 6 high"
+  answer: 3
+  explanation: "Divide both sides by the same number: 40 and 30 by 5 are 8 and 6. Another form would put the things in other places."
+
+- question: "A weak place for the main thing costs less time to mend in a thumbnail than in a finished drawing."
   type: true-false
   answer: true
-  explanation: "This is the economic logic of thumbnailing. A thumbnail takes thirty seconds to a few minutes; exploring eight different compositional arrangements might take ten minutes. Making the same explorations at full scale could take days, and by then the artist has accumulated hours of rendering investment and emotional attachment to the piece. Changing direction at that point means discarding real work. Thumbnails compress the feedback loop for compositional decisions so that the expensive phase — full-scale rendering — begins only after the structural questions are already solved."
+  explanation: "A new thumbnail takes two minutes. In a large drawing you may have to begin again."
 
-- question: "Professional artists who are confident in their compositional instincts typically skip the thumbnail phase and work directly at full scale, since their experience allows them to visualize the final composition mentally."
+- question: "All artists make thumbnails before each picture."
   type: true-false
   answer: false
-  explanation: "The topic states explicitly that thumbnails are 'essential planning tools that professionals use universally.' The value of thumbnailing is not compensating for inexperience — it is the efficiency of rapid iteration. Even an experienced artist cannot mentally simulate six different compositions simultaneously and compare them. Thumbnails externalize compositional options so they can be evaluated visually rather than held in working memory. The professional uses thumbnails not because they lack compositional skill but because the practice is faster and more reliable than skipping it. Abandoning thumbnails is not a mark of expertise but of a misunderstanding of what they are for."
+  explanation: "Many do, some do not, and a five-minute sketch hardly needs a plan. It is a tool, not a duty."
 
-- question: "What does it mean that thumbnailing makes the finished piece 'an act of execution rather than discovery,' and why is this distinction important for an artist's working process?"
+- question: "You have made four thumbnails that look nearly alike. What do you change for the next two, and how do you choose in the end?"
   type: short-answer
-  answer: "When compositional decisions are solved in thumbnails before full-scale work begins, the artist enters the full-scale piece knowing the structure works — their task is to execute that plan with craft and skill. Without thumbnails, the artist is simultaneously discovering and rendering, which means structural problems may emerge mid-piece when they are expensive to fix, and attention is divided between composition and technique. Execution requires focused craft; discovery requires problem-solving. Separating them makes both stages more effective."
-  explanation: "The distinction matters because discovery and execution require different mental modes. Discovery is exploratory, low-stakes, and benefits from speed and freedom to fail. Execution is focused, high-investment, and benefits from clarity about the goal. Thumbnails move all the discovery work into the cheap, fast, low-stakes phase so that execution can be fully committed. The artist who thumbnails enters the full-scale drawing with a solved compositional problem and can devote complete attention to the quality of marks, value relationships, and craft. The artist who skips thumbnails must split attention, often losing both the compositional and the technical dimension."
+  answer: "I change something big, such as the size, the point of view or the form of the frame. I choose the one that fits what the picture should tell, and I give a reason that can be seen."
+  explanation: "Small changes give nearly the same picture. A reason helps you to test your choice."
 ```
 
 ## Explainer
 
-You already understand the principles of composition — how visual weight, balance, focal points, and directional flow organize an image. Compositional thumbnails are the tool that lets you **apply** those principles before committing hours to a finished piece. A thumbnail is a small sketch, typically two to three inches across, drawn in thirty seconds to two minutes. At that size, you physically cannot render details — which is exactly the point. You are forced to think in large shapes, value masses, and overall structure.
+A large picture can cost you hours. A small question about it costs minutes. So before you begin, you can try things out in a thumbnail, which is a very small, quick sketch.
 
-The practice works because composition is a problem of **arrangement**, and arrangement is best explored through rapid iteration. Suppose you are planning a landscape drawing. Where does the horizon sit — high, low, centered? Where does the eye enter the image? What is the largest dark shape, and how does it relate to the largest light shape? A single thumbnail takes a minute; in ten minutes you can explore six to eight different answers. Trying those same experiments at full scale would take days. Thumbnails compress the feedback loop so that compositional decisions happen quickly and cheaply, before you are emotionally invested in a particular rendering.
+There are four quick studies. A placement study is a few lines in a frame. A tone study, which is about light and dark, uses three flat grays. A gesture study, about how something moves or leans, is fast lines of a pose. A color study puts patches side by side.
 
-**Quick studies** extend the same principle to specific visual problems. A five-minute value study reduces a scene to three or four tones — light, mid, dark, and perhaps one accent — forcing you to identify the essential value structure. A two-minute gesture study captures the dynamic flow of a pose before anatomy and proportion take over. A quick color study tests a palette in rough patches before you mix it into a finished painting. Each type of study isolates one compositional variable and lets you test it in isolation.
+Choose by your question. Will the gray cat be seen on the gray stairs? Make a tone study. Lines alone would not tell you.
 
-The habit of thumbnailing transforms your working process from reactive to deliberate. Without thumbnails, artists often start a piece, realize the composition is weak halfway through, and either abandon it or try to fix structural problems with surface detail — a losing strategy, because no amount of rendering can save a poor arrangement. With thumbnails, you enter the full-scale drawing having already solved the major compositional problems. The finished piece becomes an act of execution rather than discovery, and the confidence that comes from knowing your composition works frees you to focus entirely on craft.
+Here is one example from start to end. Your sheet is 40 by 30 centimeters, and you want to draw a bench in a park.
+
+1. Make the frame. Divide both sides by 5, so it is 8 by 6.
+2. Make four tries. Draw the bench small with much sky. Draw it so near that it is cut off. Then see it from above, and from behind.
+3. Write a word below each: lonely, cozy, odd, waiting.
+4. Your aim is waiting. So choose number 4, because one sees what the bench looks at.
+5. In number 4, the bench stands 2 centimeters from the left edge. On the large sheet that is 10 centimeters.
+6. Mark the places on the sheet with dots.
+
+Give each study two minutes. A timer helps, and details stay out.
+
+Make the tries differ. Moving something a finger’s width to the right is not a new idea.
+
+Choose with a reason that can be seen. Liking a sketch is a start, but it is not a reason.
+
+Many artists work like this, and some do not. For a five-minute sketch you need no plan.

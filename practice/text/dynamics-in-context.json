@@ -1,0 +1,225 @@
+{
+ "title": "Dynamics in context",
+ "intro": "You are learning what loud and soft marks mean. Their strength depends on who plays, where, and what came before.",
+ "errors": {
+  "high-means-loud": {
+   "means": "High and loud are easy to mix up.",
+   "next": "Ask only how strong each note is."
+  },
+  "mixed-up": {
+   "means": "You may have mixed up the words, or the volume may be too low to hear the step.",
+   "next": "Try the games without sound, or check the volume."
+  },
+  "picks-louder-always": {
+   "means": "You may be listening for one word only.",
+   "next": "Read the question again before you tap."
+  },
+  "picks-quieter-always": {
+   "means": "You may be listening for one word only.",
+   "next": "Read the question again before you tap."
+  },
+  "adds-the-decibels": {
+   "means": "It seems natural to add or double the numbers, but decibels do not work like that.",
+   "next": "For two equal voices, add only 3."
+  },
+  "uses-the-other-rule": {
+   "means": "You may have taken the rule for distance, or the one for ten players.",
+   "next": "Ask what changes: how many play, or how far away you are."
+  },
+  "goes-the-wrong-way": {
+   "means": "You may have read too fast and gone the wrong way.",
+   "next": "Remember: farther away is softer, and more players are louder."
+  },
+  "names-another-cause": {
+   "means": "In real life several things play a part, so another cause can look likely.",
+   "next": "Ask what is different here, and what stays the same."
+  },
+  "makes-everything-louder": {
+   "means": "The loudest often seems to win, so adding sound looks like the answer.",
+   "next": "First take away what covers the part."
+  },
+  "changes-another-thing": {
+   "means": "A change of speed or notes may help the mood, but not the balance.",
+   "next": "Ask who is too strong here."
+  }
+ },
+ "lines": {
+  "db.i1": "About how many decibels? Tap one. Then tap the check mark.",
+  "db.i1.why": "Twice as many equal players add about 3 decibels.",
+  "db.i2": "About how many decibels? Tap one. Then tap the check mark.",
+  "db.i2.why": "The number doubles twice, so add 3 and then 3 again.",
+  "db.i3": "About how many decibels? Tap one. Then tap the check mark.",
+  "db.i3.why": "Ten times as many equal players add about 10 decibels.",
+  "db.i4": "About how many decibels? Tap one. Then tap the check mark.",
+  "db.i4.why": "Twice as many equal players add about 3 decibels.",
+  "db.i5": "About how many decibels? Tap one. Then tap the check mark.",
+  "db.i5.why": "The number doubles three times, so add 3 each time.",
+  "db.i6": "About how many decibels? Tap one. Then tap the check mark.",
+  "db.i6.why": "Ten times as many equal players add about 10 decibels.",
+  "db.i7": "About how many decibels? Tap one. Then tap the check mark.",
+  "db.i7.why": "The number doubles twice, so add 3 and then 3 again.",
+  "db.i8": "About how many decibels? Tap one. Then tap the check mark.",
+  "db.i8.why": "Twice as many equal players add about 3 decibels.",
+  "db.i9": "About how many decibels? Tap one. Then tap the check mark.",
+  "db.i9.why": "Ten times as many equal players add about 10 decibels.",
+  "db.i10": "About how many decibels? Tap one. Then tap the check mark.",
+  "db.i10.why": "The number doubles three times, so add 3 each time.",
+  "db.i11": "About how many decibels? Tap one. Then tap the check mark.",
+  "db.i11.why": "The number doubles twice, so add 3 and then 3 again.",
+  "db.i12": "About how many decibels? Tap one. Then tap the check mark.",
+  "db.i12.why": "Twice as many equal players add about 3 decibels.",
+  "db.i13": "About how many decibels there? Tap one. Then tap the check mark.",
+  "db.i13.why": "In the open, double the distance takes off about 6 decibels.",
+  "db.i14": "About how many decibels there? Tap one. Then tap the check mark.",
+  "db.i14.why": "The distance doubles twice, so take off about 6 each time.",
+  "db.i15": "About how many decibels there? Tap one. Then tap the check mark.",
+  "db.i15.why": "In the open, double the distance takes off about 6 decibels.",
+  "db.i16": "About how many decibels there? Tap one. Then tap the check mark.",
+  "db.i16.why": "In the open, double the distance takes off about 6 decibels.",
+  "db.i17": "About how many decibels there? Tap one. Then tap the check mark.",
+  "db.i17.why": "The distance doubles twice, so take off about 6 each time.",
+  "db.i18": "About how many decibels there? Tap one. Then tap the check mark.",
+  "db.i18.why": "In the open, double the distance takes off about 6 decibels.",
+  "db.i19": "About how many decibels there? Tap one. Then tap the check mark.",
+  "db.i19.why": "The distance doubles three times, so take off about 6 each time.",
+  "db.i20": "How does that seem to most ears? Tap one. Then tap the check mark.",
+  "db.i20.why": "10 decibels more means ten times the power, but to the ear about twice as loud.",
+  "db.i21": "How much louder do ten seem? Tap one. Then tap the check mark.",
+  "db.i21.why": "Ten violins add about 10 decibels, and that seems about twice as loud.",
+  "db.i22": "What does the ear notice? Tap one. Then tap the check mark.",
+  "db.i22.why": "About 3 decibels more can be heard, but it is far from twice as loud.",
+  "db.i23": "What does a meter show? Tap one. Then tap the check mark.",
+  "db.i23.why": "Twice the sound adds about 3. Decibels are not added like apples.",
+  "db.i24": "Which step takes off about 6 decibels? Tap one. Then tap the check mark.",
+  "db.i24.why": "Double the distance takes off about 6 decibels.",
+  "db.i25": "By how much does the level drop? Tap one. Then tap the check mark.",
+  "db.i25.why": "Half as many singers means about 3 decibels less.",
+  "db.i26": "What does that mean? Tap one. Then tap the check mark.",
+  "db.i26.why": "0 is a reference point near the softest sound that good ears can hear; it is not nothing.",
+  "db.i27": "What follows for 90? Tap one. Then tap the check mark.",
+  "db.i27.why": "4 hours is a tenth of 40. A few decibels more cost a lot of time.",
+  "db.i28": "How does that compare? Tap one. Then tap the check mark.",
+  "db.i28.why": "120 minutes is six times 20. Turn it well down for the whole night.",
+  "db.i29": "What does this show about marks? Tap one. Then tap the check mark.",
+  "db.i29.why": "The marks name a place on each singer’s own scale.",
+  "db.i30": "Is it equally loud? Tap one. Then tap the check mark.",
+  "db.i30.why": "The percent shows how far the control is turned, not the strength at your ear.",
+  "cause": "The same mark sounds different. What makes the difference here? Tap one. Then tap the check mark.",
+  "cause.w": "Each instrument and each group has its own softest and loudest sound.",
+  "cause.b": "The ear compares a sound with what is next to it.",
+  "cause.r": "Walls, people and distance change what arrives.",
+  "cause.s": "Players read the mark by the habits of a kind of music.",
+  "cause.w1": "The harpsichord plucks its strings, so the touch has little effect.",
+  "cause.w2": "The clavichord is a very quiet keyboard instrument.",
+  "cause.w3": "Clothes and bodies take up sound.",
+  "cause.w4": "The soft style brings out voice, flute and fiddle, and the loud style gongs and drums.",
+  "cause.w5": "The scale of marks was stretched in the 19th century.",
+  "mend.i1": "What is the best first step? Tap one. Then tap the check mark.",
+  "mend.i1.why": "Take away what covers the tune. A trumpet’s f is far more than a viola’s f.",
+  "mend.i2": "What is the best first step? Tap one. Then tap the check mark.",
+  "mend.i2.why": "Shouting harms the voice, and the guitar amplifier has a knob.",
+  "mend.i3": "What is the best first step? Tap one. Then tap the check mark.",
+  "mend.i3.why": "One mark for both, but the tune needs a little more than the chords.",
+  "mend.i4": "What is the best first step? Tap one. Then tap the check mark.",
+  "mend.i4.why": "A crescendo needs room; the start decides how much.",
+  "mend.i5": "What is the best first step? Tap one. Then tap the check mark.",
+  "mend.i5.why": "Pp means as soft as it will still speak on this instrument.",
+  "mend.i6": "What is the best first step? Tap one. Then tap the check mark.",
+  "mend.i6.why": "Contrast is the distance between the two.",
+  "mend.i7": "What is the best first step? Tap one. Then tap the check mark.",
+  "mend.i7.why": "Four times as many need less strength for a good balance.",
+  "mend.i8": "What is the best first step? Tap one. Then tap the check mark.",
+  "mend.i8.why": "The room keeps old notes alive; less sound leaves less to cover the new ones.",
+  "mend.i9": "What is the best first step? Tap one. Then tap the check mark.",
+  "mend.i9.why": "No walls send sound back, so shorten the way.",
+  "mend.i10": "What is the best first step? Tap one. Then tap the check mark.",
+  "mend.i10.why": "Another tool has another scale of loudness.",
+  "mend.i11": "What is the best first step? Tap one. Then tap the check mark.",
+  "mend.i11.why": "The microphone gets too much; more distance helps, and nobody’s ff has to go.",
+  "mend.i12": "What is the best first step? Tap one. Then tap the check mark.",
+  "mend.i12.why": "Each step up covers someone else; only a common way back ends it.",
+  "mend.i13": "What is the best first step? Tap one. Then tap the check mark.",
+  "mend.i13.why": "Far away means softer.",
+  "mend.i14": "What is the best first step? Tap one. Then tap the check mark.",
+  "mend.i14.why": "P for a soloist is more than p for those who support.",
+  "mend.i15": "What is the best first step? Tap one. Then tap the check mark.",
+  "mend.i15.why": "Soft singing needs strong “t”, “k” and “s”, not more voice.",
+  "mend.i16": "What is the best first step? Tap one. Then tap the check mark.",
+  "mend.i16.why": "Raising both keeps the same gap.",
+  "mend.i17": "What is the best first step? Tap one. Then tap the check mark.",
+  "mend.i17.why": "Balance first by taking away.",
+  "mend.i18": "What does she overlook? Tap one. Then tap the check mark.",
+  "mend.i18.why": "One mark, many instruments: listen to the whole.",
+  "mend.i19": "What is the best first step? Tap one. Then tap the check mark.",
+  "mend.i19.why": "The drop at the end is too big; many small steps hide it.",
+  "mend.i20": "What is the best first step? Tap one. Then tap the check mark.",
+  "mend.i20.why": "Ringing is a warning sign: less sound, less time, rest; tell a grown-up if it stays.",
+  "mend.i21": "What is the best first step? Tap one. Then tap the check mark.",
+  "mend.i21.why": "The meter is already at its top; there is only one way to go.",
+  "mend.i22": "What is the best first step? Tap one. Then tap the check mark.",
+  "mend.i22.why": "Low sounds build up between hard walls.",
+  "mend.i23": "What is the best first step? Tap one. Then tap the check mark.",
+  "mend.i23.why": "The solo needs a space around it.",
+  "mend.i24": "What is the best first step? Tap one. Then tap the check mark.",
+  "mend.i24.why": "Fewer players at the same touch make less sound.",
+  "mend.i25": "What is the best first step? Tap one. Then tap the check mark.",
+  "mend.i25.why": "Without lower ground there are no hills.",
+  "mend.i26": "What is the best first step? Tap one. Then tap the check mark.",
+  "mend.i26.why": "Tiny speakers cannot give low notes; the fault may not be in the mix.",
+  "mend.i27": "What is the best first step? Tap one. Then tap the check mark.",
+  "mend.i27.why": "You sing against what you hear; less in the ear, less from the throat.",
+  "mend.i28": "What is the best first step? Tap one. Then tap the check mark.",
+  "mend.i28.why": "A plucked string cannot catch up with a horn.",
+  "mend.i29": "What is the best first step? Tap one. Then tap the check mark.",
+  "mend.i29.why": "The surprise comes from the ground it stands on.",
+  "mend.i30": "What is the best first step? Tap one. Then tap the check mark.",
+  "mend.i30.why": "Distance is part of the balance."
+ },
+ "tasks": {
+  "a-little-louder": {
+   "title": "A little louder",
+   "about": "This checks that you can hear which of two notes is a little louder."
+  },
+  "rules-for-loudness": {
+   "title": "Rules for loudness",
+   "about": "This checks that you can use the rules of thumb for decibels."
+  },
+  "what-makes-the-difference": {
+   "title": "What makes the difference?",
+   "about": "This checks that you can say why one mark sounds different."
+  },
+  "mend-the-balance": {
+   "title": "Mend the balance",
+   "about": "This checks that you can choose a first step toward better balance."
+  },
+  "your-own-scale": {
+   "title": "Your own loudness scale",
+   "materials": "{o}; paper, pencil; a free sound meter app if you like",
+   "setup": "Your instrument: {o}\nTwo situations: {p}",
+   "say": "Find the softest sound that can still be noticed: pp.\nFind the strongest that is still comfortable: ff. Stay below the level where someone would have to raise their voice to be heard.\nFill in p, mp, mf and f, until the steps are even.\nPlay eight taps with three marks, in both situations.\nWhat must you change so that p stays p?\nAsk a partner which marks they notice, watch the meter, or feel the table.\nFinish: “f is not a number, because …”",
+   "watch": [
+    {
+     "see": "If mf and f sound the same:",
+     "means": "The upper steps are often crowded.",
+     "next": "Start lower and leave ff for the end."
+    },
+    {
+     "see": "If everything is too strong in the second place:",
+     "means": "The room or the partner adds sound.",
+     "next": "Lower every step and keep the order."
+    },
+    {
+     "see": "If your meter shows other numbers than a friend’s:",
+     "means": "Phones differ, and so do places.",
+     "next": "Compare only numbers from one phone in one place."
+    },
+    {
+     "see": "If your ff hurts or your ears ring:",
+     "means": "It is too loud, whatever the mark says.",
+     "next": "Stop and make it softer. If ringing or dull hearing stays, tell a grown-up."
+    }
+   ],
+   "safety": "Do not shout, and keep your ears away from the source. Use no loud music for this. Keep the volume so low that you can talk over it; headphones low, or none; sing, do not shout. Nothing loud close to an ear."
+  }
+ }
+}

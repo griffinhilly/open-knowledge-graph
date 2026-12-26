@@ -1,0 +1,904 @@
+{
+ "topic": "drywall-finishing-mudding-techniques",
+ "learner": "self",
+ "understand": {
+  "level": "finish has levels from 0 to 5; what will cover the wall and how light falls on it decide which level is enough",
+  "thin": "compound shrinks as it dries, so thin coats beat one thick coat",
+  "wide": "each coat runs out wider than the last, so that a bump becomes a slope too gentle to see",
+  "light": "light along the wall shows what light from the front hides",
+  "dust": "the finest dust gets deepest into the lungs; good coats leave little to sand",
+  "who": "you judge levels, plan coats and test edges with paper; compound and dust are for grown-ups, and old compound may hold asbestos"
+ },
+ "can": {
+  "level": {
+   "claim": "recognize",
+   "does": "picks the level a wall needs"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "explains a fault by drying, width or light"
+  },
+  "shrink": {
+   "claim": "produce",
+   "does": "works out what is left after shrinking"
+  },
+  "feel": {
+   "claim": "transfer",
+   "does": "shows with paper why wide edges vanish"
+  }
+ },
+ "errors": {
+  "more-is-better": {
+   "looks": "chooses more force, more product or a bigger size",
+   "suggests": "may think that more always helps",
+   "next": "ask: where does the extra go?"
+  },
+  "reads-past-the-case": {
+   "looks": "overlooks a word or a number in the case",
+   "suggests": "may have read fast",
+   "next": "read the case again and put a finger on each number, time and place"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer that does not fit the case",
+   "suggests": "may not have met this fact yet",
+   "next": "read the reason, then find the word in the case that points to it"
+  },
+  "sure-too-soon": {
+   "looks": "calls something proved that is only possible",
+   "suggests": "may take one sign for the whole story",
+   "next": "name one other cause that would leave the same sign"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that belongs to a grown-up or a licensed professional",
+   "suggests": "may want to help or to save money, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained for it?"
+  },
+  "acts-too-early": {
+   "looks": "starts before one important thing is known",
+   "suggests": "may want to see progress",
+   "next": "ask: which single fact could change the plan? get that first"
+  },
+  "waits-too-long": {
+   "looks": "puts off something that gets worse by itself",
+   "suggests": "may look at today and not at next month",
+   "next": "ask: what does water, weight or weather do to this in a year?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "old-rule": {
+   "looks": "uses a rule that many people repeat",
+   "suggests": "may have heard it often and never tested it",
+   "next": "ask: what would have to be true for this rule to work here?"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "mixes-the-jobs": {
+   "looks": "gives one part or step the job of another",
+   "suggests": "may know the names but not yet what each one does",
+   "next": "say in one sentence what this thing does; then compare with the group names"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-level",
+   "can": "level",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "lev",
+    "groups": {
+     "a": "Level 1 or 2: tape, at most a thin coat",
+     "b": "Level 3: one more coat",
+     "c": "Level 4: flat joints, two more coats",
+     "d": "Level 5: a thin skim over all"
+    },
+    "items": [
+     {
+      "t": "The space above a hung ceiling in an office.",
+      "g": "a",
+      "e": {
+       "b": "more-is-better",
+       "c": "more-is-better",
+       "d": "more-is-better"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A garage wall that stays without paint.",
+      "g": "a",
+      "e": {
+       "b": "more-is-better",
+       "c": "more-is-better",
+       "d": "more-is-better"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The wall behind the shower tiles, on the right kind of board.",
+      "g": "a",
+      "e": {
+       "b": "more-is-better",
+       "c": "more-is-better",
+       "d": "more-is-better"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A warehouse wall behind tall racks.",
+      "g": "a",
+      "e": {
+       "b": "more-is-better",
+       "c": "more-is-better",
+       "d": "more-is-better"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A shaft for pipes, closed for good.",
+      "g": "a",
+      "e": {
+       "b": "more-is-better",
+       "c": "more-is-better",
+       "d": "more-is-better"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The back of a closet wall that will be hidden by built-in shelves from floor to ceiling.",
+      "g": "a",
+      "e": {
+       "b": "more-is-better",
+       "c": "more-is-better",
+       "d": "more-is-better"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A storage room in the basement, bare board, lit by one bulb.",
+      "g": "a",
+      "e": {
+       "b": "more-is-better",
+       "c": "more-is-better",
+       "d": "more-is-better"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The wall behind the kitchen cabinets.",
+      "g": "a",
+      "e": {
+       "b": "more-is-better",
+       "c": "more-is-better",
+       "d": "more-is-better"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A ceiling that gets a thick, bumpy spray.",
+      "g": "b",
+      "e": {
+       "a": "reads-past-the-case",
+       "c": "more-is-better",
+       "d": "more-is-better"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A hall wall under heavy texture, rolled on by hand.",
+      "g": "b",
+      "e": {
+       "a": "reads-past-the-case",
+       "c": "more-is-better",
+       "d": "more-is-better"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A stairwell with rough stucco-like plaster from a sprayer.",
+      "g": "b",
+      "e": {
+       "a": "reads-past-the-case",
+       "c": "more-is-better",
+       "d": "more-is-better"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A gym wall that will look like orange peel, with large drops.",
+      "g": "b",
+      "e": {
+       "a": "reads-past-the-case",
+       "c": "more-is-better",
+       "d": "more-is-better"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A restaurant ceiling with deep swirls made by a brush.",
+      "g": "b",
+      "e": {
+       "a": "reads-past-the-case",
+       "c": "more-is-better",
+       "d": "more-is-better"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A basement room with a coarse knockdown pattern.",
+      "g": "b",
+      "e": {
+       "a": "reads-past-the-case",
+       "c": "more-is-better",
+       "d": "more-is-better"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "An entry wall under thick, sandy coating.",
+      "g": "b",
+      "e": {
+       "a": "reads-past-the-case",
+       "c": "more-is-better",
+       "d": "more-is-better"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A porch ceiling with a pattern like popcorn, sprayed on new board.",
+      "g": "b",
+      "e": {
+       "a": "reads-past-the-case",
+       "c": "more-is-better",
+       "d": "more-is-better"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A bedroom, dull white paint, one small window.",
+      "g": "c",
+      "e": {
+       "a": "reads-past-the-case",
+       "b": "reads-past-the-case",
+       "d": "more-is-better"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A parlor under light, dull beige.",
+      "g": "c",
+      "e": {
+       "a": "reads-past-the-case",
+       "b": "reads-past-the-case",
+       "d": "more-is-better"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A nursery with patterned wallpaper of normal weight.",
+      "g": "c",
+      "e": {
+       "a": "reads-past-the-case",
+       "b": "reads-past-the-case",
+       "d": "more-is-better"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A hallway in dull cream, lamps on the ceiling.",
+      "g": "c",
+      "e": {
+       "a": "reads-past-the-case",
+       "b": "reads-past-the-case",
+       "d": "more-is-better"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A study with a very fine texture and dull paint.",
+      "g": "c",
+      "e": {
+       "a": "reads-past-the-case",
+       "b": "reads-past-the-case",
+       "d": "more-is-better"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A dining corner in pale, flat green, curtains half shut.",
+      "g": "c",
+      "e": {
+       "a": "reads-past-the-case",
+       "b": "reads-past-the-case",
+       "d": "more-is-better"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A rental, repainted in the usual matte white between tenants.",
+      "g": "c",
+      "e": {
+       "a": "reads-past-the-case",
+       "b": "reads-past-the-case",
+       "d": "more-is-better"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A black wall with silk shine behind the TV.",
+      "g": "d",
+      "e": {
+       "a": "reads-past-the-case",
+       "b": "reads-past-the-case",
+       "c": "reads-past-the-case"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A long wall with a window at its end, evening sun along it.",
+      "g": "d",
+      "e": {
+       "a": "reads-past-the-case",
+       "b": "reads-past-the-case",
+       "c": "reads-past-the-case"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A glossy red kitchen wall.",
+      "g": "d",
+      "e": {
+       "a": "reads-past-the-case",
+       "b": "reads-past-the-case",
+       "c": "reads-past-the-case"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A smooth white hall lit by lamps set close to the wall.",
+      "g": "d",
+      "e": {
+       "a": "reads-past-the-case",
+       "b": "reads-past-the-case",
+       "c": "reads-past-the-case"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A ceiling in shiny paint that runs up to a tall window.",
+      "g": "d",
+      "e": {
+       "a": "reads-past-the-case",
+       "b": "reads-past-the-case",
+       "c": "reads-past-the-case"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A museum wall with spotlights from above, close to it.",
+      "g": "d",
+      "e": {
+       "a": "reads-past-the-case",
+       "b": "reads-past-the-case",
+       "c": "reads-past-the-case"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A deep blue wall in satin, opposite a glass door.",
+      "g": "d",
+      "e": {
+       "a": "reads-past-the-case",
+       "b": "reads-past-the-case",
+       "c": "reads-past-the-case"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "fault-and-cause",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mud",
+    "items": [
+     {
+      "id": "i1",
+      "show": "One thick coat. The next morning, a sunken groove lies over the joint.",
+      "a": "Water left, and the compound shrank",
+      "no": {
+       "The tape pulled the two boards toward each other": "does-not-know-it-yet",
+       "Somebody pressed on it": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A bubble runs along the tape. Under it, it sounds hollow.",
+      "a": "A bed of fresh compound",
+      "no": {
+       "A second tape on top": "more-is-better",
+       "A coat of primer": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The joint cannot be seen at noon. At 7 p.m. it can.",
+      "a": "The light now comes low from the side",
+      "no": {
+       "The compound swells": "sure-too-soon",
+       "The paint has darkened since noon": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Coat 1 is 6 inches wide, coat 2 is 10, coat 3 is 12.",
+      "a": "The bump turns into a very gentle slope",
+      "no": {
+       "The tools get cheaper as they get wider": "goes-by-price",
+       "Each coat needs more compound to stick": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Where two short ends of board meet, there is no dip for the tape.",
+      "a": "A much wider and flatter hill",
+      "no": {
+       "A deep groove cut into both boards": "does-too-much",
+       "No tape at all": "acts-too-early"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Where two long edges meet, the board is a bit thinner.",
+      "a": "Tape and compound can lie in it",
+      "no": {
+       "The board can bend there more easily": "does-not-know-it-yet",
+       "It saves board": "goes-by-price"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "An inside corner. Both sides are coated at once. The knife scrapes one side while doing the other.",
+      "a": "One side today, the other tomorrow",
+      "no": {
+       "Both at once, but with twice as much compound": "more-is-better",
+       "Leave the corner open": "waits-too-long"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“It feels dry on the skin.” In the middle it is darker.",
+      "a": "No, dark means still wet",
+      "no": {
+       "Yes, since only the outside has to be dry for a coat": "goes-by-the-look",
+       "Yes, if you hurry": "acts-too-early"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Damp, cool basement. The pail says 24 hours.",
+      "a": "It can take longer",
+      "no": {
+       "It takes the same, for a pail does not lie": "old-rule",
+       "It takes half as long because the walls are cool": "wrong-number"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A powder mix sets in 45 minutes. It has set.",
+      "a": "No, it is hard but still damp",
+      "no": {
+       "Yes, because hard and dry are two words for one thing": "mixes-the-jobs",
+       "Yes, for each powder mix is dry once it has set": "old-rule"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A helper wants to save a coat and sand more at the end.",
+      "a": "One hour of drying for a room full of dust",
+      "no": {
+       "A bad tool for a good one": "does-not-know-it-yet",
+       "Nothing at all, since sanding is quicker than any coat": "old-rule"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The dust lies on floor, lamp and shelf.",
+      "a": "Damp, or with a vacuum with a fine filter",
+      "no": {
+       "With a broom, in quick strokes toward the open door": "stays-in-danger",
+       "With a fan": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A house from 1972. The old joints shall be sanded flat.",
+      "a": "A trained person takes a sample for asbestos",
+      "no": {
+       "A mask for everybody": "stays-in-danger",
+       "A wet sponge, just to see": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Mom has flat paint in mind. The offer says Level 5 for each room.",
+      "a": "“Would Level 4 do under flat paint?”",
+      "no": {
+       "“Can we have Level 5 inside the closets too?”": "more-is-better",
+       "“Which level is the prettiest?”": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The offer says “walls smooth”. The painter says Level 3, the family thinks of Level 5.",
+      "a": "The level, by number, for each room",
+      "no": {
+       "The word “perfectly” in front of “smooth”": "goes-by-the-look",
+       "A photo of a wall": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A wall needs 3 coats and 24 hours for each. The painter comes on Thursday at 8 a.m.",
+      "a": "Sunday, 8 a.m.",
+      "no": {
+       "Friday, 8 a.m., since coats dry together": "reads-past-the-case",
+       "Thursday night": "wrong-number"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The spot is flat to the fingers, and still a dull patch shows after painting.",
+      "a": "No primer",
+      "no": {
+       "The spot was sanded a little too flat": "sure-too-soon",
+       "Too many coats of compound below it": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Your fingertip, eyes shut, finds a ridge that your eyes had missed.",
+      "a": "Touch and side light find more than a front view",
+      "no": {
+       "Eyes are of no use for checking a wall": "old-rule",
+       "The ridge is too low to matter": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A painter wants all sanded “until it is like glass”. The wall gets coarse spray.",
+      "a": "The texture hides the smoothness",
+      "no": {
+       "Glass costs more": "goes-by-price",
+       "None: the smoother, the better": "more-is-better"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Compound over a joint without tape. After the winter there is a hairline.",
+      "a": "It ties the two boards together",
+      "no": {
+       "It makes the joint whiter": "goes-by-the-look",
+       "It helps the compound to dry": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Little craters dot the coat when it is dry.",
+      "a": "Air was stirred in",
+      "no": {
+       "The coat was left to dry for too long": "sure-too-soon",
+       "The paper was too wet": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Crumbs scratch lines into each stroke.",
+      "a": "Dry bits from the rim of the pail",
+      "no": {
+       "The compound was stirred for much too long": "old-rule",
+       "The board makes them": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A family can pay for one smooth wall. Four walls: three small ones, one with evening sun along it.",
+      "a": "The one with the sun",
+      "no": {
+       "A small one, for it costs least": "goes-by-price",
+       "None, so that all four match": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Someone puts a hot lamp close to the joint, so that it dries by noon.",
+      "a": "Cracks, and a lamp can set things on fire",
+      "no": {
+       "The wall will need one more coat of paint": "does-not-know-it-yet",
+       "None if somebody stands by": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“Sand between all coats, always hard!”",
+      "a": "Knocks off ridges and keeps the paper whole",
+      "no": {
+       "Sands until the tape shows": "more-is-better",
+       "Waits and sands all the coats at the end": "waits-too-long"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A coat of 4 millimeters shrinks by a quarter.",
+      "a": "3 millimeters",
+      "no": {
+       "1 millimeter": "wrong-number",
+       "3.75 millimeters": "wrong-number"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A thin coat of 1 millimeter shrinks by the same quarter.",
+      "a": "A quarter of a millimeter",
+      "no": {
+       "A whole millimeter, just like the thick one": "wrong-number",
+       "Not at all": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A wall has 8 joints. Each takes 20 minutes for each coat, and there are 3 coats.",
+      "a": "8 hours",
+      "no": {
+       "2 hours and 40 minutes": "reads-past-the-case",
+       "60 hours": "wrong-number"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Your job at 13 when the finisher is here.",
+      "a": "Darken the room and shine a flashlight along the dry wall",
+      "no": {
+       "Sand the corners, since your hands are small": "does-too-much",
+       "Mix the powder": "does-too-much"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A corner made of paint alone chips at each knock.",
+      "a": "A strip of metal or plastic",
+      "no": {
+       "Five coats of hard paint": "more-is-better",
+       "A thicker bed of compound": "does-not-know-it-yet"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-left-after-drying",
+   "can": "shrink",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "percent",
+   "items": 8,
+   "params": {
+    "forms": [
+     "down"
+    ]
+   },
+   "note": "read as: a coat loses a share of its thickness as it dries; what is left? The shares are chosen for the sum"
+  },
+  {
+   "id": "edges-you-can-feel",
+   "can": "feel",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "test": "stacked or stepped",
+      "light": "from the side, almost level",
+      "a": "six strips of the same width, exactly on top of each other",
+      "b": "six strips, each wider than the one before, the widest on top",
+      "key": "A has a cliff that throws a dark line. B is a slope; the shadow is faint",
+      "wall": "why each coat is wider than the last"
+     },
+     {
+      "test": "which light tells the truth",
+      "light": "first from straight above, then from the side, almost level",
+      "a": "six equal strips on top of each other",
+      "b": "six strips again, but each one wider than the last",
+      "key": "from above both look flat; from the side the cliff of A jumps out, and B stays faint",
+      "wall": "why a wall by a window needs more work"
+     },
+     {
+      "test": "shiny against dull",
+      "light": "from the side, almost level",
+      "a": "the stepped hill in plain paper",
+      "b": "the same hill, covered with smooth clear tape",
+      "key": "on the shiny one a bright streak bends at the hill; the dull one hides it",
+      "wall": "why gloss asks for a higher level"
+     },
+     {
+      "test": "coarse on top",
+      "light": "from the side, almost level",
+      "a": "the stacked hill, bare",
+      "b": "the stacked hill under a sheet of crumpled, half-flattened paper",
+      "key": "the crumples hide the edge from eye and light",
+      "wall": "why coarse texture needs fewer coats"
+     }
+    ]
+   },
+   "materials": "white paper, paper tape or strips of thin paper and a glue stick, a flashlight, a ruler, a partner or a scarf for your eyes",
+   "setup": "make a hill on each of two sheets, six layers high | today: {test}",
+   "ask": "sheet A: {a} | sheet B: {b} | shut your eyes and run a finger across both: where do you feel an edge? | make the room dark, lay the sheets flat and shine the flashlight on both {light} | draw the shadows | compare: {key} | say why the same height can jump out or vanish | write what this means for a wall: {wall}",
+   "watch": [
+    {
+     "see": "If you feel both hills alike",
+     "means": "The steps may be too narrow.",
+     "next": "Let each layer stick out by a finger’s width."
+    },
+    {
+     "see": "If you see no shadow",
+     "means": "The light is too high or the room too bright.",
+     "next": "Lay the flashlight on the table."
+    },
+    {
+     "see": "If you say “B is lower”",
+     "means": "Count the layers.",
+     "next": "Both have six; only the slope is different."
+    },
+    {
+     "see": "If you want to test your own wall",
+     "means": "Good: flashlight and eyes only.",
+     "next": "Draw what you find; scrape nothing."
+    }
+   ],
+   "safety": "paper and flashlight only; never shine into eyes | no sanding: Drywall dust: a grown-up smooths new filler with a barely damp sponge. Where sanding is needed, a grown-up does it with dust mask and eye protection, windows open, children out of the room; dust is wiped up damp, not swept. | Old wall filler, bumpy ceilings, old floor tiles and their glue, and pipe wrap may hold asbestos. Nobody can tell by looking, and a lead test does not show it. Do not sand, scrape, drill, break or sweep it; a trained professional takes the sample."
+  }
+ ],
+ "lines": {
+  "lev": "Which finish is enough for this wall?",
+  "lev.a": "hardly anybody sees it, or tile covers it",
+  "lev.b": "a coarse texture will hide the rest",
+  "lev.c": "it is the usual finish under dull paint",
+  "lev.d": "shine, dark color or side light would show each joint",
+  "lev.w1": "nobody will see it; the tape only has to close the joints",
+  "lev.w2": "closed joints are enough here",
+  "lev.w3": "tile and its glue cover all",
+  "lev.w4": "looks do not count",
+  "lev.w5": "it only has to be tight",
+  "lev.w6": "the shelves cover it",
+  "lev.w7": "closed joints will do",
+  "lev.w8": "the cabinets hide it for years",
+  "lev.w9": "the bumps swallow small marks",
+  "lev.w10": "coarse texture hides the joints",
+  "lev.w11": "its grain is larger than any ridge",
+  "lev.w12": "the texture is coarse",
+  "lev.w13": "the swirls draw the eye",
+  "lev.w14": "the flat patches break up each line",
+  "lev.w15": "sand grains hide what is below",
+  "lev.w16": "the coarse grains cover the joints",
+  "lev.w17": "dull paint scatters the light",
+  "lev.w18": "flat paint is kind to small marks",
+  "lev.w19": "smooth joints are enough below paper",
+  "lev.w20": "light from above in a wide hall is soft",
+  "lev.w21": "fine texture needs smooth joints below",
+  "lev.w22": "little light, no shine",
+  "lev.w23": "the usual finish for the usual paint",
+  "lev.w24": "dark and shiny shows it all",
+  "lev.w25": "side light throws a shadow at each ridge",
+  "lev.w26": "gloss works like a mirror",
+  "lev.w27": "the light grazes the wall",
+  "lev.w28": "shine and side light together",
+  "lev.w29": "the spots draw each joint",
+  "lev.w30": "dark, a little shiny, and bright light",
+  "mud.i1": "What happened during the night?",
+  "mud.i1.why": "the more water leaves in one go, the deeper it sinks",
+  "mud.i2": "What was missing below the tape?",
+  "mud.i2.why": "dry spots under paper do not stick",
+  "mud.i3": "What has changed?",
+  "mud.i3.why": "a low ridge throws a long shadow in low light",
+  "mud.i4": "Why wider each time?",
+  "mud.i4.why": "the eye sees edges and misses slopes",
+  "mud.i5": "What does that ask for?",
+  "mud.i5.why": "the hill stays; it only becomes too gentle to see",
+  "mud.i6": "What is this dip for?",
+  "mud.i6.why": "so the joint ends up level with the wall",
+  "mud.i7": "What do many finishers do?",
+  "mud.i7.why": "a dry side is not hurt by the knife",
+  "mud.i8": "Is it ready for the next coat?",
+  "mud.i8.why": "it is dry when it has one pale color all over",
+  "mud.i9": "What will be true here?",
+  "mud.i9.why": "damp air takes up little water; fresh air and mild warmth help",
+  "mud.i10": "Can all its water be gone?",
+  "mud.i10.why": "setting is a reaction with water; drying comes after",
+  "mud.i11": "What does he trade?",
+  "mud.i11.why": "thin coats with clean edges need little sanding",
+  "mud.i12": "How does a grown-up take it up?",
+  "mud.i12.why": "dry sweeping sends the fine part back up into the air",
+  "mud.i13": "What comes before the paper touches the wall?",
+  "mud.i13.why": "old joint compound may hold it; a lead test does not show it",
+  "mud.i14": "What can she ask?",
+  "mud.i14.why": "Level 5 is for shine, dark color and side light",
+  "mud.i15": "What should be in the offer?",
+  "mud.i15.why": "smooth means something else to each person",
+  "mud.i16": "When can primer go on at the earliest?",
+  "mud.i16.why": "3 × 24 hours after coats that follow each other without a break",
+  "mud.i17": "What explains it?",
+  "mud.i17.why": "bare compound drinks more paint than paper does",
+  "mud.i18": "What does this say about checking?",
+  "mud.i18.why": "finishers use both",
+  "mud.i19": "What is the waste?",
+  "mud.i19.why": "Level 3 would have been enough",
+  "mud.i20": "What does the tape do?",
+  "mud.i20.why": "compound alone is brittle and cracks when the boards move",
+  "mud.i21": "Where do they come from?",
+  "mud.i21.why": "slow stirring and a thin tight pass press them shut",
+  "mud.i22": "Where did they get in?",
+  "mud.i22.why": "finishers keep rim, lid and knife clean",
+  "mud.i23": "Which one gets Level 5?",
+  "mud.i23.why": "put the work where the light will look for faults",
+  "mud.i24": "What is the risk?",
+  "mud.i24.why": "water has to leave evenly; heat only dries the skin",
+  "mud.i25": "What does a finisher do instead?",
+  "mud.i25.why": "deep sanding cuts the tape and fuzzes the board",
+  "mud.i26": "What is left?",
+  "mud.i26.why": "a quarter of 4 is 1 (numbers chosen for the sum)",
+  "mud.i27": "How deep does it sink?",
+  "mud.i27.why": "less compound, less loss: the next coat has little to fill",
+  "mud.i28": "How many hours of work, without drying?",
+  "mud.i28.why": "8 × 20 × 3 is 480 minutes",
+  "mud.i29": "Which one fits?",
+  "mud.i29.why": "the light shows what is left to do; you come in when the dust is gone",
+  "mud.i30": "What do finishers put on outside corners?",
+  "mud.i30.why": "the strip takes the blow, and compound covers its edges"
+ },
+ "jobs": "counterexample: fault-and-cause (sand more, always Level 5); find the error: fault-and-cause; new place: edges-you-can-feel",
+ "left_out": {
+  "holes and backing": "in wall-and-drywall-repair",
+  "which filler for which hole": "in drywall-patch-and-hole-repair"
+ },
+ "sources": [
+  "https://www.nationalgypsum.com/ngconnects/blog/building-knowledge/gypsum-board-finish-levels (opened by the second reader: levels 0 to 5, the coats and where each one is used)",
+  "practice/SAFETY-FACTS.md: drywall dust, asbestos in old joint compound",
+  "the page itself: widths of coats, one side of a corner at a time",
+  "from memory, please check: compound is dry when it is pale all over; setting is not drying; craters from stirred air",
+  "shrink shares and times are chosen for the sums"
+ ]
+}

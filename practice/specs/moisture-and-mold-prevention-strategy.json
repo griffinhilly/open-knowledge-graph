@@ -1,0 +1,866 @@
+{
+ "topic": "moisture-and-mold-prevention-strategy",
+ "learner": "self",
+ "understand": {
+  "chain": "mold needs water, something to feed on, and time; at home only water can really be taken away",
+  "three": "a plan keeps water out, sends damp air out, and dries fast what got wet anyway",
+  "number": "a humidity meter makes damp visible: best 30 to 50 percent, below 60",
+  "cold": "damp air turns into drops on cold surfaces, so the same air can be fine in the room and wet in a cold corner",
+  "trace": "paint, perfume and bleach treat the trace; the damp makes the mold come back",
+  "who": "you read the meter, keep the log and open or switch on what the family allows; mold, wet walls, digging and roofs are for grown-ups and trained people"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells prevention from hiding the trace"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "finds the weak step in a plan and reads a log"
+  },
+  "slope": {
+   "claim": "produce",
+   "does": "carries a slope over to another length"
+  },
+  "test": {
+   "claim": "transfer",
+   "does": "makes and explains water from air"
+  }
+ },
+ "errors": {
+  "treats-the-trace": {
+   "looks": "cleans, covers or paints the sign and leaves the cause",
+   "suggests": "may think that what is out of sight is mended",
+   "next": "ask: what made this, and is it still there?"
+  },
+  "reads-past-the-case": {
+   "looks": "overlooks a word or a number in the case",
+   "suggests": "may have read fast",
+   "next": "read the case again and put a finger on each number, time and place"
+  },
+  "sure-too-soon": {
+   "looks": "calls something proved that is only possible",
+   "suggests": "may take one sign for the whole story",
+   "next": "name one other cause that would leave the same sign"
+  },
+  "does-not-know-it-yet": {
+   "looks": "picks an answer that does not fit the case",
+   "suggests": "may not have met this fact yet",
+   "next": "read the reason, then find the word in the case that points to it"
+  },
+  "old-rule": {
+   "looks": "uses a rule that many people repeat",
+   "suggests": "may have heard it often and never tested it",
+   "next": "ask: what would have to be true for this rule to work here?"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or a bigger size",
+   "suggests": "may think that more always helps",
+   "next": "ask: where does the extra go?"
+  },
+  "waits-too-long": {
+   "looks": "puts off something that gets worse by itself",
+   "suggests": "may look at today and not at next month",
+   "next": "ask: what does water, weight or weather do to this in a year?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "damp-as-k": {
+   "looks": "chooses this group by mistake",
+   "suggests": "A drier home sounds like water kept out. But this works on the vapor in the air.",
+   "next": "Ask whether rain, ground or pipe water is stopped here."
+  },
+  "damp-as-g": {
+   "looks": "chooses this group by mistake",
+   "suggests": "The place ends up drier, so it sounds like drying the air. But this stops liquid water on its way.",
+   "next": "Ask whether vapor in the air changes first."
+  },
+  "damp-as-t": {
+   "looks": "chooses this group by mistake",
+   "suggests": "It is a small step, so it may seem to hide something. But it really stops or removes water.",
+   "next": "Ask whether less water is there afterward."
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-it-do",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "damp",
+    "groups": {
+     "k": "keeps rain, ground or pipe water away",
+     "g": "makes the air drier",
+     "t": "hides the trace, the damp stays"
+    },
+    "items": [
+     {
+      "t": "The end of the downspout is moved six feet from the wall.",
+      "g": "k",
+      "e": {
+       "g": "damp-as-g",
+       "t": "damp-as-t"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A worker shapes the soil so that it falls away from the house.",
+      "g": "k",
+      "e": {
+       "g": "damp-as-g",
+       "t": "damp-as-t"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A roofer mends the metal at the chimney.",
+      "g": "k",
+      "e": {
+       "g": "damp-as-g",
+       "t": "damp-as-t"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The gutter service takes out the leaves.",
+      "g": "k",
+      "e": {
+       "g": "damp-as-g",
+       "t": "damp-as-t"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A plumber changes the dripping pipe in the wall.",
+      "g": "k",
+      "e": {
+       "g": "damp-as-g",
+       "t": "damp-as-t"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "New sealant closes the joint between tub and tiles.",
+      "g": "k",
+      "e": {
+       "g": "damp-as-g",
+       "t": "damp-as-t"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The washing machine gets a new hose before the old one bursts.",
+      "g": "k",
+      "e": {
+       "g": "damp-as-g",
+       "t": "damp-as-t"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A cover goes over the window well.",
+      "g": "k",
+      "e": {
+       "g": "damp-as-g",
+       "t": "damp-as-t"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The seal of the toilet is renewed.",
+      "g": "k",
+      "e": {
+       "g": "damp-as-g",
+       "t": "damp-as-t"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A pump in the basement floor lifts ground water out.",
+      "g": "k",
+      "e": {
+       "g": "damp-as-g",
+       "t": "damp-as-t"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The bathroom fan runs until the mirror is clear.",
+      "g": "g",
+      "e": {
+       "k": "damp-as-k",
+       "t": "damp-as-t"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Lids go on the pots.",
+      "g": "g",
+      "e": {
+       "k": "damp-as-k",
+       "t": "damp-as-t"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Laundry dries outside and not in the bedroom.",
+      "g": "g",
+      "e": {
+       "k": "damp-as-k",
+       "t": "damp-as-t"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The hood over the stove blows to the outdoors.",
+      "g": "g",
+      "e": {
+       "k": "damp-as-k",
+       "t": "damp-as-t"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Windows on two sides stand wide open for five minutes on a dry, cold day.",
+      "g": "g",
+      "e": {
+       "k": "damp-as-k",
+       "t": "damp-as-t"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A grown-up joins the dryer's hose again, so that it blows outdoors.",
+      "g": "g",
+      "e": {
+       "k": "damp-as-k",
+       "t": "damp-as-t"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A dehumidifier runs in the basement in August.",
+      "g": "g",
+      "e": {
+       "k": "damp-as-k",
+       "t": "damp-as-t"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The shower gets shorter.",
+      "g": "g",
+      "e": {
+       "k": "damp-as-k",
+       "t": "damp-as-t"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The aquarium gets a lid.",
+      "g": "g",
+      "e": {
+       "k": "damp-as-k",
+       "t": "damp-as-t"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Forty potted plants move from the small bedroom to the porch.",
+      "g": "g",
+      "e": {
+       "k": "damp-as-k",
+       "t": "damp-as-t"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Dark dots on the wall get a coat of white.",
+      "g": "t",
+      "e": {
+       "k": "treats-the-trace",
+       "g": "treats-the-trace"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A bag of lavender hangs in the musty closet.",
+      "g": "t",
+      "e": {
+       "k": "treats-the-trace",
+       "g": "treats-the-trace"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The couch is moved in front of the stain.",
+      "g": "t",
+      "e": {
+       "k": "treats-the-trace",
+       "g": "treats-the-trace"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "New wallpaper goes over the damp corner.",
+      "g": "t",
+      "e": {
+       "k": "treats-the-trace",
+       "g": "treats-the-trace"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The black joint in the shower is wiped white each week.",
+      "g": "t",
+      "e": {
+       "k": "treats-the-trace",
+       "g": "treats-the-trace"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A rug covers the soft place on the floor.",
+      "g": "t",
+      "e": {
+       "k": "treats-the-trace",
+       "g": "treats-the-trace"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Perfume spray fills the basement before guests come.",
+      "g": "t",
+      "e": {
+       "k": "treats-the-trace",
+       "g": "treats-the-trace"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The ring on the ceiling is painted before anyone has looked upstairs.",
+      "g": "t",
+      "e": {
+       "k": "treats-the-trace",
+       "g": "treats-the-trace"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A plastic sheet covers the wet patch, taped tight.",
+      "g": "t",
+      "e": {
+       "k": "treats-the-trace",
+       "g": "treats-the-trace"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Someone wipes the drops off the cold window each morning and does nothing else.",
+      "g": "t",
+      "e": {
+       "k": "treats-the-trace",
+       "g": "treats-the-trace"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-the-damp-log",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "log",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Meter in the bathroom: 48 percent before a shower, 91 right after, 50 one hour later with the fan on.",
+      "a": "The fan does its job",
+      "no": {
+       "The bathroom is wet all day long": "reads-past-the-case",
+       "That the meter must be broken": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The same bathroom, fan off: 48, 91, and 84 after one hour.",
+      "a": "The damp air stays",
+      "no": {
+       "The shower was hotter than on the other day": "sure-too-soon",
+       "Nothing": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The bedroom shows 45 percent at noon and 63 at 6 a.m., with the door and window shut.",
+      "a": "From the sleepers' breath",
+      "no": {
+       "From the paint on the walls": "does-not-know-it-yet",
+       "From a burst pipe": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "EPA: best 30 to 50 percent, and below 60. The basement shows 72 in August.",
+      "a": "Find the source, run a dehumidifier",
+      "no": {
+       "Open the basement windows on the hottest, muggiest days": "old-rule",
+       "Paint the walls white": "treats-the-trace"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A living room shows 22 percent in January.",
+      "a": "The air is dry",
+      "no": {
+       "Mold is about to grow on all four walls": "reads-past-the-case",
+       "The heating is off": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Air at 50 percent in the room. In one cold corner behind the wardrobe there are drops.",
+      "a": "The corner is colder than the room",
+      "no": {
+       "The wardrobe gives off water": "does-not-know-it-yet",
+       "The meter lies": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "How does the family make that corner drier without a machine?",
+      "a": "Pull the wardrobe a hand away from the wall",
+      "no": {
+       "Push it closer to the wall": "reads-past-the-case",
+       "Put a rug in front of it": "goes-by-price"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“Bleach killed it, and it came back in three weeks.”",
+      "a": "The damp",
+      "no": {
+       "A second bottle": "more-is-better",
+       "Three more weeks of patience": "waits-too-long"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“If there is no mold to see, there is none.” The closet smells of old cellar.",
+      "a": "There may be mold that nobody sees",
+      "no": {
+       "The coats are worn too rarely": "does-not-know-it-yet",
+       "The closet is old": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Clean water has run over the hall carpet. It is Friday, 5 p.m.",
+      "a": "By Sunday, 5 p.m. at the latest",
+      "no": {
+       "By the end of the next week": "waits-too-long",
+       "There is no hurry with clean water": "waits-too-long"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The bathroom fan hums loudly and holds no sheet of tissue. (A grown-up tested it.)",
+      "a": "It moves hardly any air",
+      "no": {
+       "It is strong, since it can be heard": "goes-by-the-look",
+       "It needs a bigger sheet of tissue": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The fan's duct ends in the attic.",
+      "a": "The damp now sits in the attic",
+      "no": {
+       "The attic gets too warm": "does-not-know-it-yet",
+       "It is not bad at all": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Soil: over 10 feet it should fall 6 inches away from the house.",
+      "a": "3 inches",
+      "no": {
+       "12 inches": "wrong-number",
+       "1 inch": "wrong-number"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A family has 200 dollars. Leaks: the gutter pours onto the wall. The basement is damp.",
+      "a": "The gutter repair",
+      "no": {
+       "A dehumidifier, the largest in the store": "treats-the-trace",
+       "Mold-proof paint": "treats-the-trace"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Dehumidifier: 300 dollars, plus 20 a month. Longer downspout: 25 dollars, once.",
+      "a": "540 and 25",
+      "no": {
+       "320 and 25": "reads-past-the-case",
+       "300 and 300": "wrong-number"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“Our house is from 2022. Mold is a problem of old houses.”",
+      "a": "New homes are tight, and damp stays in",
+      "no": {
+       "New homes are painted in lighter colors": "goes-by-the-look",
+       "New homes have no bathrooms in the basement": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Two basements. In A the wall is wet after rain. In B a cold pipe drips in August only.",
+      "a": "A sleeve for the pipe",
+      "no": {
+       "New soil around the house": "reads-past-the-case",
+       "A completely new roof for the whole house": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The wall is wet in a stripe one foot high, all year round, rain or not.",
+      "a": "Ground water creeping up",
+      "no": {
+       "Steam from the kitchen above": "sure-too-soon",
+       "A roof leak": "reads-past-the-case"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Mold on 2 by 3 feet of tile. A healthy grown-up has mask, gloves and goggles.",
+      "a": "Below 10 square feet, often a home job",
+      "no": {
+       "Above 10 square feet, so a professional is needed": "wrong-number",
+       "Size never matters": "old-rule"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A cousin wants to help mold along to its end: bleach and vinegar in one bucket.",
+      "a": "Stop: together they make poison gas",
+      "no": {
+       "Good idea, two are better than one": "stays-in-danger",
+       "Use cold water, so that nothing fumes": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Your meter costs 12 dollars. It shows 55. A friend's meter beside it shows 51.",
+      "a": "Know that small meters are a bit off",
+      "no": {
+       "Throw both of them away at once": "more-is-better",
+       "Believe the higher one": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The log says 64, 66, 65, 41, 65, 64. On the fourth day the window stood open for an hour in dry frost.",
+      "a": "What fresh air can do",
+      "no": {
+       "That the meter was read too early": "does-not-know-it-yet",
+       "That the damp is gone for good": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“Mold needs light, so we keep the closet dark.”",
+      "a": "Water and food",
+      "no": {
+       "Warmth above that of a living room": "does-not-know-it-yet",
+       "Air that never moves": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A family rents. The fan has been broken since May, and dots are growing.",
+      "a": "“Fan broken since May 3. Dots 4 inches wide on May 20. Photos added.”",
+      "no": {
+       "“It is so gross in here, and nobody ever does anything!”": "does-not-know-it-yet",
+       "“The fan is broken. Please fix it soon.”": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A shower takes 8 minutes. The fan runs during those 8 minutes only.",
+      "a": "The time after the shower",
+      "no": {
+       "A second fan in the hall": "more-is-better",
+       "Colder light": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A flood from the sewer stood in the basement.",
+      "a": "A professional firm",
+      "no": {
+       "The family together, with mops, on Saturday": "stays-in-danger",
+       "Nobody, since it will dry by itself": "waits-too-long"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Somebody wants to pull off the old wallpaper to see how much mold is below.",
+      "a": "It can set free very many spores",
+      "no": {
+       "The paper is worth more on the wall": "goes-by-price",
+       "Mold never grows below wallpaper": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The plan has 12 points. Nothing has been done for a month.",
+      "a": "One small step now",
+      "no": {
+       "A plan with 20 points in better order": "more-is-better",
+       "Another month of waiting": "waits-too-long"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“The dehumidifier's bucket was full after one day, so the basement is dry now.”",
+      "a": "How much water was in the air",
+      "no": {
+       "That the walls are dry": "sure-too-soon",
+       "That the bucket is too small": "sure-too-soon"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Kitchen, winter: the panes run with water when noodles cook.",
+      "a": "A lid and the hood",
+      "no": {
+       "A curtain and a second towel": "treats-the-trace",
+       "A wider sill under the panes": "does-not-know-it-yet"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "slope-of-the-soil",
+   "can": "slope",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "solve",
+     "table"
+    ]
+   },
+   "note": "read as: inches of fall to feet of length; the soil keeps the same fall over a shorter or longer piece"
+  },
+  {
+   "id": "water-out-of-the-air",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "which can gets wet?",
+      "key": "the cold one, if the room is not very dry. The water was in the air; the shut can loses none",
+      "home": "which wall at home is like the cold can?"
+     },
+     {
+      "q": "does the room matter? Try it in a dry room and in the kitchen while a grown-up cooks",
+      "key": "the damper the room, the sooner the drops. In very dry air the can may stay dry",
+      "home": "what makes your kitchen or bathroom damp?"
+     },
+     {
+      "q": "does a thick sock around the cold can change it? Leave a strip of metal free",
+      "key": "the free strip gets wet, and the outside of the sock stays drier, because the sock keeps room air away from the metal",
+      "home": "why do people wrap cold pipes?"
+     },
+     {
+      "q": "when does it stop? After the first 15 minutes, go on looking every 15 minutes",
+      "key": "when the can is about as warm as the room. Warm surfaces get no drops",
+      "home": "why does a wardrobe in a cold corner cause trouble?"
+     }
+    ]
+   },
+   "materials": "a metal can or box of drink, shut, from the refrigerator, a second one from the shelf, a dry cloth, a clock, paper and pencil; a humidity meter if there is one",
+   "setup": "wipe both cans dry and stand them side by side on the dry cloth | your question: {q}",
+   "ask": "write your bet | look at both cans after 5, 10 and 15 minutes and draw what you see | wipe the cold can dry: does the water come back? | where did the water come from, and how do you know that the can does not leak? | compare: {key} | now the home: {home} | write one change that would make fewer drops there",
+   "watch": [
+    {
+     "see": "If no drops come",
+     "means": "The air is dry, and that is a result.",
+     "next": "Try again in the kitchen or on a rainy day."
+    },
+    {
+     "see": "If you think that the can leaks",
+     "means": "Test it.",
+     "next": "Weigh in your hand: is it still full? Look at the warm can beside it."
+    },
+    {
+     "see": "If the drops run together",
+     "means": "More and more water is settling.",
+     "next": "Lift the can and look at the ring on the cloth."
+    },
+    {
+     "see": "If your change for the home is “wipe it”",
+     "means": "Wiping takes away the trace.",
+     "next": "Find a step that makes less steam, sends it out or warms the surface."
+    }
+   ],
+   "safety": "shut cans only, nothing electric beside them; wipe up drops on the floor | you stay away from the stove | the test needs no mold and no wet wall | Mold: you keep away from it. A healthy grown-up with an N95 mask, gloves and goggles can often clean a hard surface when the patch is under about 10 square feet. A larger patch, sewage, or mold inside walls: a professional. Never mix bleach with any other cleaner: with ammonia or an acid such as vinegar it makes poison gas."
+  }
+ ],
+ "lines": {
+  "damp": "A family wants no damp and no mold. What does this do?",
+  "damp.k": "liquid water does not get to the place",
+  "damp.g": "less vapor is made, or it is sent out",
+  "damp.t": "the sign is gone for a while, and the water is not",
+  "damp.w1": "roof water reaches the ground far away",
+  "damp.w2": "rain runs off instead of standing at the wall",
+  "damp.w3": "the joint is closed again",
+  "damp.w4": "water stays in the gutter and does not run down the wall",
+  "damp.w5": "the source inside the wall is stopped",
+  "damp.w6": "shower water stays in the tub",
+  "damp.w7": "a weak hose is a flood that has not come yet",
+  "damp.w8": "rain no longer fills it",
+  "damp.w9": "water no longer creeps under the floor",
+  "damp.w10": "it is gone before it rises to the floor",
+  "damp.w11": "steam leaves through the duct",
+  "damp.w12": "less steam gets into the kitchen",
+  "damp.w13": "a load of wash gives off liters of water",
+  "damp.w14": "vapor leaves where it is made",
+  "damp.w15": "damp air is swapped for dry air",
+  "damp.w16": "hot, wet air no longer fills the laundry room",
+  "damp.w17": "it takes water out of the air",
+  "damp.w18": "less steam is made",
+  "damp.w19": "less water rises into the room",
+  "damp.w20": "plants give off water all day",
+  "damp.w21": "the wall behind the paint is as wet as before",
+  "damp.w22": "the smell is covered",
+  "damp.w23": "nobody sees it, and it goes on",
+  "damp.w24": "the paper even feeds the mold",
+  "damp.w25": "it comes back, since the room stays wet",
+  "damp.w26": "the wood below keeps rotting",
+  "damp.w27": "the nose is fooled, the wall is not",
+  "damp.w28": "the leak is still there",
+  "damp.w29": "the water is shut in behind it",
+  "damp.w30": "that helps the sill, and the damp air makes new drops",
+  "log.i1": "What does the row show?",
+  "log.i1.why": "the peak is short, and the air comes back to where it was",
+  "log.i2": "What is different?",
+  "log.i2.why": "only the fan was changed, and one hour later 84 is left in place of 50",
+  "log.i3": "Where does the water come from?",
+  "log.i3.why": "people breathe out water all night; fresh air in the morning helps",
+  "log.i4": "What fits first?",
+  "log.i4.why": "muggy outdoor air turns to water on cool basement walls",
+  "log.i5": "What does the number say?",
+  "log.i5.why": "below 30 is dry; noses and wood notice it, mold does not",
+  "log.i6": "How can that be?",
+  "log.i6.why": "cold air next to the wall can hold less water, so some of it settles",
+  "log.i7": "What is the cheapest first step?",
+  "log.i7.why": "warm room air can then pass behind it",
+  "log.i8": "What was left out?",
+  "log.i8.why": "the EPA says: fix the water problem; killing mold does not dry a wall",
+  "log.i9": "What does the smell say?",
+  "log.i9.why": "the EPA names a moldy smell without a visible source as a sign of hidden mold",
+  "log.i10": "By when must it be dry?",
+  "log.i10.why": "24 to 48 hours, says the EPA",
+  "log.i11": "What does the test say?",
+  "log.i11.why": "noise is no air; the duct may be blocked",
+  "log.i12": "Why is that bad?",
+  "log.i12.why": "air from bath and kitchen has to go outdoors",
+  "log.i13": "How much is that over 5 feet?",
+  "log.i13.why": "half the length, half the fall",
+  "log.i14": "What is bought first?",
+  "log.i14.why": "a machine that dries a wall while rain pours on it never ends its work",
+  "log.i15": "What do they cost in the first year?",
+  "log.i15.why": "300 plus 12 × 20 (invented prices)",
+  "log.i16": "What does the saying forget?",
+  "log.i16.why": "a tight home needs planned fresh air",
+  "log.i17": "Which plan fits B?",
+  "log.i17.why": "in B damp air turns to water on cold metal; drier air helps too",
+  "log.i18": "What may be the way in?",
+  "log.i18.why": "it is low, even and has no season; a professional looks",
+  "log.i19": "What does the EPA say about the size?",
+  "log.i19.why": "2 × 3 is 6; you stay out of the room",
+  "log.i20": "What do you say?",
+  "log.i20.why": "never mix bleach with any other cleaner",
+  "log.i21": "What do you do with the 4?",
+  "log.i21.why": "for a plan it matters whether it is 45 or 75, not 51 or 55",
+  "log.i22": "What does the fourth number show?",
+  "log.i22.why": "one thing was changed on one day, and the number fell",
+  "log.i23": "What does mold really need?",
+  "log.i23.why": "it grows well in the dark",
+  "log.i24": "Which letter works best?",
+  "log.i24.why": "dates, sizes and photos show that the owner knew",
+  "log.i25": "What is missing?",
+  "log.i25.why": "the steam is still in the room when the water stops; the fan runs on until the mirror is clear",
+  "log.i26": "Who cleans?",
+  "log.i26.why": "sewage carries germs; everybody else stays out",
+  "log.i27": "Why is that a bad idea?",
+  "log.i27.why": "the EPA advises to think of a professional; in an old home the wall may hold lead or asbestos too",
+  "log.i28": "Which change helps most?",
+  "log.i28.why": "one step this week, with a name beside it; begin with the largest source of water",
+  "log.i29": "What does the full bucket show?",
+  "log.i29.why": "look at the meter: the bucket fills as long as new damp comes in",
+  "log.i30": "Which two things help at once?",
+  "log.i30.why": "less steam, and what is left goes outdoors"
+ },
+ "jobs": "counterexample: read-the-damp-log (new homes, no sight of mold); find the error: read-the-damp-log; new place: water-out-of-the-air",
+ "left_out": {
+  "which of four ways water comes in": "in moisture-intrusion-identification-and-sources",
+  "what to do in the first 48 hours": "in water-damage-mold-basics"
+ },
+ "sources": [
+  "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home (opened: 30 to 50 percent, below 60; dry within 24 to 48 hours; 10 square feet; hidden mold and wallpaper; no paint over mold; ground slopes away)",
+  "https://extension.umn.edu/moisture-and-mold-indoors/moisture-basements-causes-and-solutions (opened for the sister topic: at least 1 inch per foot for 6 feet)",
+  "the page itself: 6 inches over 10 feet",
+  "practice/SAFETY-FACTS.md: mixed cleaners",
+  "meter readings and prices are invented; muggy air on cool basement walls from memory"
+ ]
+}
